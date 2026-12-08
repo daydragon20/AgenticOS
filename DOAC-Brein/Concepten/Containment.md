@@ -1,13 +1,14 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Containment
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - De uitdaging van de eeuw: krachtige technologie beheersbaar houden door toegang, proliferatie en gebruik te beperken. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]]
+- Het beheersen van AI; Masad vindt het onmogelijk door wedijver en omdat het repressie vergt. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]]
 
 ## Advies
 - **Kijk niet weg van AI; begrijp het, grijp ermee in en vorm het mee.** — Kennis is macht; het komt eraan en je moet het kunnen anticiperen en vormgeven. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `1:35:53`
@@ -28,9 +29,10 @@ afleveringen: 1
 - Extreme samenwerking ontstond historisch alleen na catastrofes (Hiroshima, Holocaust, WOII) of bij wederzijds verzekerde vernietiging met weinig partijen (negen kernstaten); bij AI zijn er meer actoren. Daarom moet het aantal actoren met toegang tot existentiële technologieën tot een minimum worden beperkt. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `1:12:17`
 - Gain-of-function-onderzoek zou na COVID en het Wuhan-lab (waarover men het niet eens wordt: lab of vleermuizen) gesloten moeten worden: als dit onderzoek ontsnapt kunnen we de beheersing in de biologie niet claimen; voorbeeld is ook mond- en klauwzeer in de jaren 90. Het gaat niet over of het een lab was, maar dat het denkbaar is. ⚠️ — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `1:22:16`
 - Autonomie die we niet moeten nastreven: AI die zichzelf zonder menselijk toezicht verbetert, of autonome militaire robots met dodelijk geweld. Zelfrijdende auto's zijn minder zorgwekkend omdat ze in een beperkt fysiek domein werken met telemetrie. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `1:24:20`
+- Containment is volgens Masad onmogelijk door de concurrentie tussen VS, China en bedrijven; volgens Nick Bostrom vergt het totale surveillance, wat zelf een repressieve uitkomst is. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `2:16:10`
 
 ## Protocollen
 - **Tien containment-gebieden (genoemde: veiligheid, audits, choke points, belasting)**: Veiligheid: AI's ontwikkelen die andere AI's helpen beheersen → Audits: auditen wat in open-sourcemodellen wordt gebouwd → Choke points: toegang tot kabels, chips en cloud beperken → Belasting op AI-bedrijven om herscholing en onderwijs te financieren en de technologie af te remmen (internationaal gecoördineerd) — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `1:15:24`
 
 ## Verwant
-[[Transhumanism]], [[Race condition]], [[Mutually assured destruction]], [[Geopolitics]], [[Artificial intelligence]], [[Pessimism aversion trap]], [[Large language model]], [[Nation state]], [[Energy]], [[Short-termism]], [[Unemployment]], [[Scaling laws]], [[Omni-use technology]], [[Cybersecurity]], [[Synthetic pathogens]]
+[[Universal basic income]], [[Autonomous weapons]], [[Deepfake]], [[Omni-use technology]], [[Unemployment]], [[Open source]], [[Energy]], [[Radical abundance]], [[Scaling laws]], [[Geopolitics]], [[Quantum computing]], [[Transhumanism]], [[Short-termism]], [[Synthetic pathogens]], [[Precautionary principle]]

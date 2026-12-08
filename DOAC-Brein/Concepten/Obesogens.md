@@ -17,4 +17,4 @@ afleveringen: 1
 - Obesogenen zoals PFAS (teflon), tributyltin, BPA, ftalaten, parabenen en vlamvertragers bootsen hormonen na en laten vetcellen groeien los van calorieen. DDE (afbraakproduct van DDT) in de urine van zwangere vrouwen voorspelt obesitas bij het kind 11 jaar later. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:12:07`
 
 ## Verwant
-[[Cortisol]], [[Corporate interference]], [[Added sugar]], [[Visceral fat]], [[Fructose]], [[Serotonin]], [[Microbiome]], [[Fiber]], [[Endocrine disruptors]], [[Amygdala]], [[Glucose]], [[Insulin resistance]], [[Artificial sweeteners]], [[Calorie]], [[Insulin]]
+[[Microbiome]], [[Addiction]], [[Omega-3]], [[Fructose]], [[Fiber]], [[Calorie]], [[Amygdala]], [[Corporate interference]], [[Visceral fat]], [[Free will]], [[Added sugar]], [[Metabolic Matrix]], [[Serotonin]], [[Leptin]], [[Artificial sweeteners]]

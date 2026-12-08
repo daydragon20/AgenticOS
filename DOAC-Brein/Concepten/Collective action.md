@@ -39,4 +39,4 @@ afleveringen: 3
 - **Drie dingen die gewone mensen kunnen doen**: Duw terug als iemand zegt dat het te laat is → Zet druk op je politici (VS, VK en elders) → Ga naar marsen en teken donotaccept.ai — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:23:26`
 
 ## Verwant
-[[Algorithm]], [[Social media]], [[Psychedelics]], [[Outrage]], [[Extrinsic values]], [[Loneliness]], [[Cannabis legalization]], [[Deferred gratification]], [[Childhood trauma]], [[Anxiety]], [[Connection]], [[Materialism]], [[Autonomy]], [[Shame]], [[Remote work]]
+[[Social media]], [[Algorithm]], [[Materialism]], [[Extrinsic values]], [[Addiction]], [[Empathy]], [[Therapy]], [[Remote work]], [[Autonomy]], [[Childhood trauma]], [[Deferred gratification]], [[Stigma]], [[Relationship]], [[Anxiety]], [[Intrinsic values]]

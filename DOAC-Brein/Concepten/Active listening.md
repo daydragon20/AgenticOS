@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 28
 ---
 # Active listening
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - Echt begrijpen is meer dan luisteren: je zegt letterlijk dat je de ander gehoord hebt in plaats van je tegenargument voor te bereiden. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]]
@@ -25,6 +25,14 @@ afleveringen: 20
 - Luisteren zonder te onderbreken, samenvatten en valideren; werkt niet als de ander in verwijten spreekt. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
 - Wie minder praat en meer luistert, leert de waarden en motieven van de ander kennen en heeft daardoor de controle; de gast noemt het een mythe dat de prater de macht heeft. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
 - Luisteren is een leerbare vaardigheid; Sinek bleek een slechte luisteraar bij vrienden en collega's. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- Wees degene die als laatste praat; je leert veel van wat mensen zeggen en je houdt je eigen kaarten verborgen. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
+- Mensen laten praten door alleen vragen te stellen; mensen praten graag over zichzelf. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
+- Luisteren naar jezelf en anderen; empathische mensen laten anderen zich gezien voelen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
+- Herhaal wat je kind zegt en luister naar het gevoel erachter voordat je je mening geeft. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
+- Luisteren naar de intentie achter een vraag of opmerking in plaats van het oppervlak; pauzeren laat zien dat je echt hebt geluisterd. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
+- Als goede passagier in een gesprek zijn: reageren, lachen, vervolgvragen stellen; gesprekken hebben bestuurders en passagiers. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]]
+- Nieuwsgierig zijn zonder te oordelen en erkennen wat je gemeen hebt vormt de basis van verbinding. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
+- Twee derde luisteren, een derde praten; stilte laten vallen zodat de ander informatie weggeeft. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
 - Luistercues zoals knikken, hoofdkanteling, voorover leunen en de lower lid flex. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 
 ## Advies
@@ -62,6 +70,16 @@ afleveringen: 20
 - **Praat minder en stel vragen om de motivatie van de ander te achterhalen.** — Wie praat, geeft macht weg; met die kennis spreek je hem later gericht aan. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `11:27`
 - **Leer menselijke vaardigheden in je organisatie en vraag niet naar ROI.** — Verbetert productiviteit, betrokkenheid, innovatie en welzijn. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:34:30`
 - **Corrigeer in een emotionele discussie niet de feiten van je partner.** — Data hoort bij data, emotie bij emotie. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:43:20`
+- **Wees degene die als laatste praat in onderhandelingen en laat de ander eerst praten.** — Je leert veel van wat mensen zeggen en je verraadt niet wat je weet of niet weet. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `43:52`
+- **Stel vragen en laat de ander praten om informatie of een band op te bouwen.** — Mensen praten graag over zichzelf en geven dan veel onschuldige informatie. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `13:16`
+- **Luister actief naar je kind: herhaal wat het zegt en benoem het gevoel, wacht met je mening.** — Voorkomt ruzie en opent het echte gesprek; binding zorgt dat kinderen jouw waarden overnemen. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:27:16`
+- **Bereid op een date open vragen met verhaalwaarde voor.** — Gesprekken zonder haakjes lopen dood. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `40:07`
+- **Doe geen 'dream killing': maak geen antwoord dat het gesprek afkapt.** — Een kale 'nee' wordt gelezen als desinteresse. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `41:09`
+- **Vraag geen cijfervragen zonder vervolg; maak er altijd één toevoeging bij.** — Anders is het een conversatie-doodlopende weg. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `43:13`
+- **Wees een gul publiek als je niet grappig bent.** — Goede passagiers maken grappen mogelijk. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:14:07`
+- **Neem het kleine risico om iets van jezelf te delen.** — Zonder risico geen verbinding; beide kanten (jij opent of de ander graaft) werken. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:28:29`
+- **Luister naar een tegenstander door nieuwsgierig te zijn.** — Dan worden ze opener voor jouw mening en ontstaat gemeenschappelijke grond. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:31:04`
+- **Luister tweederde van de tijd en praat eenderde.** — Je krijgt informatie die je anders niet krijgt, zoals een minimumprijs. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `19:05`
 - **Let op non-verbale cues dat de ander een beurt wil.** — Het zijn subtiele signalen dat je te veel praat. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `45:55`
 - **Toon luistercues.** — Het signaleert warmte en competentie en maakt je dynamischer in het gesprek. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `2:16:59`
 
@@ -122,6 +140,16 @@ afleveringen: 20
 - Als je de dommerik van de kamer bent, wees er dan blij mee: je kunt luisteren en leren, en je hoeft niet te doen alsof je alles weet. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:24:04`
 - Menselijke vaardigheden (luisteren, ruimte houden, moeilijke gesprekken, feedback, confrontatie) zijn leerbaar door iedereen, net als fietsen; bedrijven moeten ze leren en niet naar ROI vragen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:34:30`
 - Sinek bleek een uitstekende luisteraar voor vreemden maar slecht met vrienden en collega's; een luisterklas leerde hem dat. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:41:47`
+- Soms moet je de slimste in de kamer verbergen en de ander laten praten; ben je niet de slimste, dan weet niemand dat als je zwijgt. Hij sprak altijd als laatste. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `43:52`
+- Mensen praten graag over zichzelf. Wie alleen vragen stelt en niets over zichzelf vertelt, krijgt veel informatie; bewakers, schoonmakers, taxichauffeurs en secretaresses vertellen onschuldig veel. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `13:16`
+- Wat hij als kind nodig had was een volwassene die zonder verwijt bij hem zat en luisterde; nu luistert hij naar zichzelf. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `2:08:45`
+- Een pauze voor je antwoordt laat zien dat je echt luistert: wat je daarna zegt wordt meer vertrouwd en maakt de luisteraar nieuwsgierig. Wie meteen antwoordt klinkt alsof hij niet nadacht. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `17:03`
+- Iemand overtuigen werkt niet door je kennis in hun glas te gieten: dat loopt over. Door nieuwsgierige vragen (hoe kwam je hierbij, waar leerde je dat) maak je ruimte; pas dan staat de ander open. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `46:05`
+- Een gespreksverhaal-toolkit voor terugkerende onderwerpen (weer, verkeer, waar je vandaan komt) maakt gesprekken makkelijker omdat 80-90% van small talk over dezelfde onderwerpen gaat. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `32:23`
+- Op de date hielden beide dates hun gevoelens verborgen: 'dream killing' (een vraag afkappen met 'ik ga niet veel uit') en vragen zonder vervolg (hoe lang woon je hier? twee jaar) laten gesprekken doodlopen en lijken op desinteresse, ook al was ze fysiek aangetrokken. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `40:38`
+- In een gesprek heb je bestuurders en passagiers; twee bestuurders is ook niet goed, maar een goede passagier voegt iets toe aan een antwoord en geeft de ander iets om op te reageren. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `43:44`
+- Verbinding ontstaat door 'ik ook' te vinden; nieuwsgierig zijn naar hoe iemand zijn mening kreeg en een punt vinden waar je volledig mee instemt valideert zonder te hoeven instemmen en maakt mensen opener. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:30:34`
+- Veel luisteren en weinig praten (2/3 luisteren, 1/3 praten) levert informatie op die je anders niet krijgt. Stilte in een onderhandeling zorgde ervoor dat de tegenpartij na ongeveer 90 seconden zijn minimale prijs prijsgaf. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `19:35`
 - Mensen zonder zelf in de gaten te hebben tonen non-verbale cues voor een beurt: een open mond ('open fish'); het ontbreken van wow of opgetrokken wenkbrauwen en wegkijken betekent dat de ander afhaakt. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `45:55`
 - Luistercues zijn warmte-signalen: knikken (let op cultuur, India, Bulgarije en Pakistan verschillen), hoofd kantelen (universeel warm), leunen (warm en competent) en de lower lid flex (intense focus, geen goed of slecht). — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `2:16:28`
 
@@ -136,6 +164,10 @@ afleveringen: 20
 - **Reflexief luisteren**: Laat de ander uitpraten zonder te onderbreken → Geef geen advies en vertel geen eigen verhaal → Herhaal de kern in andere woorden ('ik hoor dat...') → Haast de ander niet en laat ruimte — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `53:22`
 - **Two-in-one gesprekstechniek**: Laat de ander een onderwerp aandragen. → Stel een vervolgvraag. → Stel een tweede vervolgvraag. → Geef een bevestigende uitspraak (liefst met een eigen korte herkenbare ervaring) en stop daar. → Herhaal de cyclus: vraag, vraag, bevestig. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:23:01`
 - **Leer menselijke vaardigheden op het werk**: Erken dat je vaardigheid ontbreekt → Zoek boeken, TED-talks en klassen → Zeg tegen je team dat je oefent → Vraag feedback en oefen — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:39:42`
+- **Voorbereiden van een onderhandeling (Franzese)**: Leer de persoonlijkheid van de tegenpartij kennen → Bepaal je terugvalpositie en wat je nog aanvaardt → Laat de ander praten en spreek zelf als laatste → Houd je eigen kennis achter tot het nodig is → Zorg dat je niet in een val loopt door onvoorbereid te zijn — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `42:16`
+- **Gesprek openen om informatie te krijgen**: Geef kort wat nietszeggends over jezelf → Draai het gesprek om met een open vraag over de ander → Spiegel zijn interesses → Zoek een reden voor een volgend contact — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `13:16`
+- **Special time met je kind**: 20 minuten per dag → Doe wat je kind wil → Geen bevelen, vragen of aanwijzingen → Luister en herhaal wat je kind zegt — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:25:09`
+- **Nieuwsgierig gesprek met iemand met andere opvattingen**: Vraag 'vertel me hoe je tot je overtuiging bent gekomen, ik ben oprecht nieuwsgierig' → Blijf luisteren zonder te oordelen → Zoek iets waarmee je volledig instemt en zeg dat → Bouw vanaf die validatie verder — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:31:04`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Trust]], [[Identity]], [[Conflict resolution]], [[Trauma]], [[Parenting]], [[Growth mindset]], [[Confidence]], [[Emotional intelligence]], [[Curiosity]], [[Loneliness]], [[Communication]], [[Empathy]], [[Attachment style]]
+[[Leadership]], [[Trauma]], [[Trust]], [[Resilience]], [[Identity]], [[Conflict resolution]], [[Communication]], [[Parenting]], [[Purpose]], [[Authenticity]], [[Negotiation]], [[Empathy]], [[Loneliness]], [[Work-life balance]], [[Confidence]]

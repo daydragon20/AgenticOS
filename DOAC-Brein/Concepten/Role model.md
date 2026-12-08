@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 12
 ---
 # Role model
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een relatable rolmodel (een vriend die net voor je de stap zette) is een brug waarmee iemand die zichzelf niet in de topfiguur herkent toch de stap durft. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
@@ -16,6 +16,7 @@ afleveringen: 11
 - Kinderen kopiëren wie ze om zich heen zien; zonder rolmodel thuis kan een jeugdwerker of mentor die rol vervullen. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]]
 - Zonder voorbeeld om na te streven verandert de energie van een jongen in chaos; Russ miste iemand van wie hij wilde wat die had. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
 - Je modelleert alleen wat iemand toont; wie rolmodellen kiest op bezittingen kiest de spullen en niet de man. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- Zijn gewelddadige vader gold als voorbeeld van wat hij niet wilde worden. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]]
 
 ## Advies
 - **Vraag een relatable rolmodel om je te helpen: iemand die kort voor je dezelfde stap zette.** — Het bewijst dat het kan voor iemand zoals jij, minder intimiderend dan een gepolijste topfiguur. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `45:39`
@@ -64,7 +65,8 @@ afleveringen: 11
 - Een rolmodel moet voorleven wat hij zegt; acties spreken luider dan woorden. Charlamagne geloofde pas in trouwe mannen toen hij ze in het echt zag. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `23:07`
 - Bij het kiezen van een rolmodel modelleer je vaak de spullen (auto, Rolex) en niet de man. Je kent alleen de gepresenteerde kant; gebruik bewondering als een baken, niet als blauwdruk. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `26:48`
 - Een rolmodel hoeft niet perfect te zijn; als zijn vader eerlijk had verteld over zijn eigen angst en depressie, had Charlamagne geweten wat hij had en veel eerder de juiste weg gekozen. Dit geldt ook voor het herkennen van erfelijke patronen bij je kinderen. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:13:10`
+- Zijn vader, gewelddadig en niet in staat zijn kracht te kanaliseren, was het voorbeeld van wie hij niet wilde zijn; vechtsport gaf kracht en agressie een gereguleerde plek met regels, waar winnen wordt gevierd in plaats van veroordeeld. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `15:19`
 - White zegt dat je bij een zware jeugd wel rolmodellen had: iedereen om je heen is een rolmodel, ook als negatief voorbeeld. Hij zag zijn drinkende familieleden en koos de andere richting. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `03:36`
 
 ## Verwant
-[[Resilience]], [[Work ethic]], [[Grief]], [[Authenticity]], [[Leadership]], [[Childhood trauma]], [[Happiness]], [[Depression]], [[Social media]], [[Mental health]], [[Team building]], [[Therapy]], [[Parenting]], [[Ambition]], [[Work-life balance]]
+[[Resilience]], [[Work ethic]], [[Grief]], [[Authenticity]], [[Mental health]], [[Leadership]], [[Childhood trauma]], [[Masculinity]], [[Social media]], [[Happiness]], [[Purpose]], [[Depression]], [[Therapy]], [[Team building]], [[Exercise]]

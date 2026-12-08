@@ -13,4 +13,4 @@ afleveringen: 1
 - De vier kernmotivaties zijn RICE: reward, ideology, coercion, ego. Rangorde van sterkte: ideologie, ego, beloning, dwang. Dwang werkt slecht: wie een pistool op je hoofd houdt, verliest je vertrouwen en krijgt het niet twee keer; ideologie houdt mensen lang bij je. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `49:16`
 
 ## Verwant
-[[Perception]], [[Ego]], [[Geopolitics]], [[Sales]], [[Action]], [[Public, private and secret life]], [[Intuition]], [[Mirroring]], [[Training]], [[Motivation]], [[Customer lifetime value]], [[Time]], [[Parenting]], [[Career]], [[Childhood trauma]]
+[[Action]], [[Two-in-one technique]], [[Nuclear weapons]], [[Family]], [[Moral flexibility]], [[Recruitment]], [[Geopolitics]], [[RICE]], [[Messaging and narrative]], [[Time]], [[Mirroring]], [[Identity]], [[Sales]], [[Entrepreneurship]], [[Perspective]]

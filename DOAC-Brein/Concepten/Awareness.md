@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Awareness
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zelfbewustzijn als het stap voor stap doorknippen van touwtjes van conditionering of het aandoen van lichten in een kamer. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]]
 - Bewustzijn van het onbewuste patroon; de eerste noodzakelijke stap die de touwtjes van de poppenspeler laat verslappen. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]]
 - Het bewustzijn van een gedachte of ervaring is niet de gedachte zelf; wie zich met de waarnemer identificeert wordt vrij van de inhoud. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]]
 - Het vermogen om de puppet master in de achterkamer te zien is de eerste stap naar verandering. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]]
+- Het tijdig opmerken van je innerlijke staat of trigger; zonder dit helpt discipline niet. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]]
 
 ## Advies
 - **Luister naar je intuïtie en onderzoek wat die aanwijst, zelfs als het geen logische reden heeft.** — De grootste veranderingen in je leven kwamen ongepland; wie wil ontdekken stuit erop. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `19:11`
@@ -19,6 +20,7 @@ afleveringen: 4
 - **Begin met erkennen dat er een patroon is dat je kunt veranderen.** — Bewustzijn laat de touwtjes van de poppenspeler verslappen. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]] `1:06:14`
 - **Vraag jezelf regelmatig waarom je moeite hebt nee te zeggen tegen dingen die je niet wilt doen.** — Het onthult onbewuste patronen en overlevingsstrategieën. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]] `1:07:17`
 - **Forceer geen positieve gedachten; observeer al je gedachten.** — Jezelf positief dwingen is stressvol en mentale technieken zijn zwak. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:01:26`
+- **Raak de eerste vonk van emotie op voordat die ontploft.** — Als het hele huis in brand staat kun je het niet meer blussen. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `46:02`
 
 ## Inzichten
 - Beperkende overtuigingen vind je door te vergelijken wat je denkt, wat je voelt en wat je doet; de tegenstrijdigheid wijst het probleem aan. Wie zegt 'ik ben veganist' maar dierlijk eiwit begeert, is geen veganist; zeg liever 'ik wil veganist zijn'. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `38:22`
@@ -36,10 +38,16 @@ afleveringen: 4
 - Soms herkent hij negen manieren waarop een belangrijke tekst verkeerd begrepen kan worden en overstemt hij dat met een handmatige override (ze kennen je, ze houden van je). — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `19:21`
 - Bewustzijn van onbewuste patronen kan volgens Marcus via psychedelisch werk komen; ademwerk kan even diep zijn en volgens genoemde studies endogene DMT opwekken (niet gespecificeerd welke studies). ⚠️ — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `20:22`
 - Emoties komen als golf; boeddhisten noemen het hooked-moment (shenpa). Met bewustzijn voel je het aankomen en kun je het energetische overspoelen van een ander stoppen. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `01:14:28`
+- Een deel van de ontevredenheid komt doordat het lichaam niet gebruikt wordt zoals bedoeld: veel zitten en denken geeft een onbalans die zich uit als angst, ontevredenheid en eindeloos zoeken. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `04:44`
+- Discipline helpt niet zonder bewustzijn van het moment waarop verleiding begint; je moet de vonk zien voordat de brand te groot is. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `44:28`
+- Een uitbarsting begint al bij een klein vlammetje (bijvoorbeeld al bij het horen van een naam); je moet gevoeliger worden voor lichaam en omgeving om de bron te raken voor het te groot wordt. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `47:03`
+- Innerlijk werk begint met geloven dat het je leven verbetert; je moet licht brengen in plekken die je liever wegkijkt. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `48:38`
+- Woorden beperken een ervaring: niemand kan een gesprek echt overbrengen; ervaren moet je zelf, en kijken voorbij vorm en woorden is waar inzicht ligt. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `54:54`
+- Het verschil tussen echt en nep wordt steeds kleiner, wat de wereld verdeelt tussen natuurgericht en technologiegericht; mensen moeten oplettend zijn op wat echt is. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:13:36`
 
 ## Protocollen
 - **Driehoek denken-voelen-doen**: Schrijf op wat je denkt over een onderwerp. → Schrijf op wat je erbij voelt. → Schrijf op wat je daadwerkelijk doet. → Zoek de tegenstrijdigheid tussen die drie. → Pas een van de drie aan of benoem eerlijk dat het compartiment 2 is. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `52:18`
 - **Feminien en masculien leren herkennen**: Nodig een paar vrienden uit die vooral feminien handelen en een paar die vooral masculien handelen. → Geef elke groep een probleem om op te lossen en observeer het verschil. → Doe de waarderingsoefening: vraag iemand hoe zij het zou oplossen en probeer haar manier. → Oefen dagelijks (Mo doet dit vijf jaar) en kies een thema zoals flow. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `1:53:55`
 
 ## Verwant
-[[Relationships]], [[Self-awareness]], [[Addiction]], [[Ego]], [[Attachment]], [[Happiness]], [[Gratitude]], [[Meditation]], [[Money]], [[Acceptance]], [[Creativity]], [[Trauma]], [[Epigenetics]], [[Self-worth]], [[Stress]]
+[[Relationships]], [[Self-awareness]], [[Attachment]], [[Addiction]], [[Parenting]], [[Gratitude]], [[Meditation]], [[Ego]], [[Happiness]], [[Grief]], [[Money]], [[Self-worth]], [[Trauma]], [[Creativity]], [[Acceptance]]

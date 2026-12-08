@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 8
 ---
 # Cold exposure
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Dagelijks ongeveer drie minuten in koud water als eenvoudige training van de mentale spier. — [[0155 - Bear Grylls Man VS Failure, Anxiety & Imposter Syndrome]]
@@ -13,6 +13,8 @@ afleveringen: 6
 - Koud water van ongeveer 50 graden Fahrenheit voor 3-6 minuten, voor vetverbranding en stemming. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]]
 - Koud water van 3-6 minuten om koudeschokproteïnen en bruin vet te activeren. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]]
 - Bewust koude opzoeken (ijsbad, koud water) als training van stressrespons en als toegang tot de diepe hersenen. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
+- Koude douche of ijsbad geeft een lang aanhoudende piek van adrenaline, dopamine en norepinefrine; een toestandsverandering, geen metabole wondermiddel. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]]
+- Korte koude na hitte zorgt voor vasoconstrictie en demarginatie van witte bloedcellen. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
 
 ## Advies
 - **Kies elke dag iets moeilijks dat je mentale spier traint.** — De meeste mensen vermijden het pijnlijke en moeilijke, terwijl groei daar zit en de spier groeit met belasting. — [[0155 - Bear Grylls Man VS Failure, Anxiety & Imposter Syndrome]] `22:08`
@@ -23,6 +25,8 @@ afleveringen: 6
 - **Begin met koude blootstelling kort en rustig.** — De eerste 20 seconden zijn het moeilijkst; daarna past het lichaam zich aan en wordt het niet meer als koud ervaren. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:23:38`
 - **Neem verantwoordelijkheid (ability to respond) in plaats van slachtofferschap.** — Het geeft een gevoel van regie dat naar andere levensgebieden doorwerkt. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:16:06`
 - **Gebruik kou en ademwerk om piekergedachten te onderbreken bij rouw.** — Kou is sterker dan je denken en opent ruimte om emotie te verwerken. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `26:40`
+- **Beperk koude blootstelling tot de minimaal effectieve dosis.** — Je wilt de dopamine-, adrenaline- en norepinefrinepiek zonder uitgeput te raken. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:25:42`
+- **Ga vaker in de sauna en sluit af met een korte koude prikkel.** — Verhoogt de lichaamstemperatuur en interferonrespons; koude houdt de kern warm en kickt witte bloedcellen los. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:33:47`
 
 ## Inzichten
 - Koud douchen geeft hem een adrenalineschok, dwingt tot goed ademhalen en een 'injectie van geluk' erna; hij eindigt elke douche zo koud mogelijk. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `43:52`
@@ -40,6 +44,9 @@ afleveringen: 6
 - De eerste twintig seconden in koud water zijn een paniekpiek: een muur die je zelf maakt. Als je erdoorheen gaat is de rest minder erg; dat leert je dat veel zelfbeperkende overtuigingen constructies zijn. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:24:12`
 - Hof zegt dat cardiovasculaire ziekte de nummer één killer is en dat de methode die aanpakt via verbinding met de diepe hersenen, sterker immuunsysteem en hart-vaatsysteem. ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:23:06`
 - Hof's vrienden beschrijven dat Patrice Evra, die als kind koud water als straf kreeg, via de methode zijn koudetrauma overwon en 16 minuten in ijswater kon. ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `44:44`
+- Koude douches en ijsbaden verhogen metabolisme waarschijnlijk niet veel, maar geven een duidelijke, langdurige piek van adrenaline, dopamine en norepinefrine; dat is hun waarde: een toestandsverandering die je alerter en gemotiveerd maakt. ⚠️ — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:24:39`
+- Meer is niet beter: neem de minimaal effectieve dosis. Een vriend die 30 minuten naakt in een ijsbad zat, werd ziek en voelde zich laag. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:25:42`
+- Een korte koude aan het einde van de sauna werkt via vasoconstrictie (houdt kerntemperatuur langer hoog) en demarginatie (witte bloedcellen komen in omloop). — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:34:17`
 
 ## Protocollen
 - **Dagelijkse koude-blootstelling van Grylls**: Zoek elke dag een plek met koud water (rivier, meer, in de winter of 's nachts). → Ga ongeveer drie minuten in het water. → Houd vol ondanks de pijn; hij zegt dat het na jaren nog steeds pijn doet. → Zie het als training van de mentale spier, niet als doel op zich. — [[0155 - Bear Grylls Man VS Failure, Anxiety & Imposter Syndrome]] `22:08`
@@ -47,6 +54,8 @@ afleveringen: 6
 - **Koudwaterexpositie**: Gebruik water van ongeveer 50 graden Fahrenheit. → Blijf minimaal 3 en maximaal 6 minuten. → Doe dit dagelijks. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `1:15:58`
 - **Koude dompel**: Water ± 10 °C (50 °F) → Minimaal 3, maximaal 6 minuten → Dagelijks — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `44:30`
 - **IJsbad volgens Hof**: Doe eerst de ademoefening. → Ga in het ijskoude water, stuur je lichaam innerlijk aan om sterk te zijn. → Blijf bij je adem: lange uitademingen, blijf rustig. → Na ongeveer 20 seconden past het lichaam zich aan; blijf 2-3 minuten (Bartlett zat 6 minuten). → Doe het liefst 's ochtends. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:19:26`
+- **Koude douche of ijsbad**: Kies de minimaal effectieve dosis → Blijf tot je eruit wilt en duw nog even door → Stap eruit: 30 seconden tot 3 minuten, niet 30 → Zie het als toestandsverandering voor alertheid en motivatie — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:25:11`
+- **Sauna met koude afsluiting**: Ongeveer 20 minuten in de sauna zitten om de lichaamstemperatuur te verhogen → Eindig met ongeveer een minuut koud water of koude douche → Vermijd daarna snel afkoelen van de kern; de koude zorgt voor vasoconstrictie en demarginatie — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:34:17`
 
 ## Verwant
-[[Resilience]], [[Stress]], [[Breathwork]], [[Circadian rhythm]], [[Grounding]], [[Sleep]], [[Comfort zone]], [[Relationships]], [[Grief]], [[Leadership]], [[Trauma]], [[Gratitude]], [[Sleep hygiene]], [[Entrepreneurship]], [[Fasting]]
+[[Resilience]], [[Circadian rhythm]], [[Stress]], [[Sleep]], [[Breathwork]], [[Gratitude]], [[Relationships]], [[Blue light]], [[Grounding]], [[Emotional regulation]], [[Meditation]], [[Dopamine]], [[Cortisol]], [[Comfort zone]], [[Faith]]

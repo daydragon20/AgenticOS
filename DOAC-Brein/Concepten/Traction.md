@@ -20,4 +20,4 @@ afleveringen: 2
 - **Indistractable-model (4 stappen)**: Beheers de innerlijke triggers (benoemen, herinterpreteren, 10-minutenregel) → Maak tijd voor traction (tijdkalender op basis van waarden) → Dring de externe triggers terug (meldingen, collega's, meetings) → Voorkom afleiding met pacts (effort, price, identity) — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `09:45`
 
 ## Verwant
-[[Locus of control]], [[Pre-commitment]], [[Procrastination]], [[Loneliness]], [[Ego depletion]], [[Learned helplessness]], [[Emotion regulation]], [[Distraction]], [[Sunk cost fallacy]], [[Sleep]], [[Exposure therapy]], [[Values]], [[Psychological safety]], [[External triggers]], [[Prioritization]]
+[[Locus of control]], [[Psychological safety]], [[Addiction]], [[Willpower]], [[Prioritization]], [[Chronic pain]], [[Sleep]], [[Procrastination]], [[ADHD]], [[Sunk cost fallacy]], [[Effort pact]], [[Emotion regulation]], [[Ego depletion]], [[Trauma]], [[Distraction]]

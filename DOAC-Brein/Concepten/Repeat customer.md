@@ -17,4 +17,4 @@ afleveringen: 1
 - Tevreden terugkerende klanten zijn ook de belangrijkste bron van mondreclame, en heractivatie van oude klanten is een van de goedkoopste en meest effectieve campagnes. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:04:40`
 
 ## Verwant
-[[Competition]], [[Runway]], [[Gall's law]], [[Procrastination]], [[Sales]], [[Counter-signaling]], [[Friction]], [[Pre-order validation]], [[Market research]], [[Features vs benefits]], [[Customer lifetime value]], [[Idea generation]], [[Storytelling]], [[Human drives]], [[Creativity]]
+[[Precommitment]], [[Market research]], [[Skill acquisition]], [[Finance]], [[Scenario planning]], [[Procrastination]], [[Budgeting]], [[Habit]], [[Storytelling]], [[Gall's law]], [[Counter-signaling]], [[Goal setting]], [[Management]], [[Customer research]], [[Deconstruction]]

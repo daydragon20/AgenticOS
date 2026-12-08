@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Habituation
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gewenning aan routine, waardoor dopamine en vreugde afnemen en tijd sneller lijkt te gaan. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]]
 - Neuronen reageren niet op constante prikkels; geldt voor alle levende wezens en voor zowel goede als slechte dingen. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]]
 - Gewenning waardoor alles minder vreugde geeft; waardering is een vaardigheid die je kunt trainen. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
+- Het brein filtert wat vertrouwd klinkt of eruitziet; sales-scripts en ontworpen mails worden eruit gefilterd. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
 
 ## Advies
 - **Doorbreek routine met nieuwe ervaringen.** — Nieuwigheid voorkomt gewenning en houdt dopamine, vreugde en neuroplasticiteit in stand. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `1:26:29`
@@ -21,6 +22,9 @@ afleveringen: 3
 - **Bekijk je partner alsof je hem of haar nooit eerder zag.** — Gewenning is de vijand van verwondering; waarderen is een trainbare vaardigheid. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:09:25`
 - **Kijk lang naar één ding.** — Meer prikkels maken je geen betere waardeerder; je leert meer te waarderen wat je al hebt. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:10:27`
 - **Gebruik afstand om verwondering te herstellen.** — Het herinnert je eraan dat niemand verplicht is bij je te zijn. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:07:20`
+- **Open een verkoopgesprek anders dan alle anderen en geef autonomie.** — Het brein sluit af zodra het een script herkent. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:26:32`
+- **Maak mails onopgesmukt en persoonlijk, zonder sjablonen.** — Ontworpen mails worden als reclame gefilterd. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:29:05`
+- **Verstoor je omgeving om oude scripts te doorbreken.** — Het brein volgt oude scripts in een identieke omgeving. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:45:15`
 
 ## Inzichten
 - Groundhog Day-syndroom: de hersenen zijn efficiëntiemachines (ongeveer 25 procent van het basaalmetabolisme bij 2-3 procent van de lichaamsmassa), dus bij dagelijks hetzelfde snoeien ze opwinding en vreugde weg, wordt de dopaminerespons afgestompt en lijkt de tijd sneller te gaan. Dat de tijd sneller lijkt te gaan komt doordat het leven routine wordt, niet doordat de tijd versnelt. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `1:23:19`
@@ -41,6 +45,10 @@ afleveringen: 3
 - Naar Freud: liefde ervaren we eerst bij mensen met wie we geen seksuele band hebben; hoe vertrouwder en knusser een partner wordt, hoe meer hij op een ouder gaat lijken. Daarom werken hotels: de meubels en gordijnen kennen je geschiedenis niet en je mag even iemand zonder verleden zijn. ⚠️ — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `49:14`
 - Afstand herinnert je eraan dat niemand verplicht bij je hoort; dat herstelt verwondering. Gewoonte slokt alles op, vergelijkbaar met iemand die na ziekte voor het eerst weer een boom ziet. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:07:20`
 - Kunst is een verslag van mensen die de wereld bekijken alsof ze die voor het eerst zien; kijken en waarderen is een vaardigheid die je kunt trainen. Meer prikkels of rijkdom helpt niet als je zintuigen versleten zijn. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:08:25`
+- Een gespreksopening die niet als verkooppraatje klinkt, werkt: scripts worden door het brein herkend en weggefilterd (habituation); vreemd of oneerlijk-opener signaleert het brein dat het anders is. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:25:28`
+- Met de zin 'dit is een verkoopgesprek, je mag ophangen' geef je autonomie, wat de ander juist luisterbereid maakt. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:27:04`
+- Ongeoriënteerde, ongeontworpen mails (kleine letters, 'this sucked' als onderwerp) presteren beter omdat ze lijken op berichten van vrienden en niet op reclame. ⚠️ — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:29:05`
+- Hersenspoelformule voor jezelf: focus, emotie, agitatie, herhaling (FEAR): zorg dat het doel zichtbaar en emotioneel is, verstoor je omgeving zodat het brein niet terugvalt op oude scripts, en herhaal de blootstelling. ⚠️ — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:44:13`
 
 ## Verwant
-[[Mental health]], [[Childhood trauma]], [[Attachment style]], [[Depression]], [[Dopamine]], [[Sauna]], [[Cortisol]], [[Circadian rhythm]], [[Neuroplasticity]], [[Added sugar]], [[Nutritional psychiatry]], [[Exercise]], [[Ketogenic diet]], [[Visceral fat]], [[Bliss point]]
+[[Dopamine]], [[Mental health]], [[Attachment style]], [[Childhood trauma]], [[Depression]], [[Novelty]], [[Cholesterol]], [[Mediterranean diet]], [[Sleep]], [[Nutrient density]], [[Circadian rhythm]], [[Gut microbiome]], [[Visceral fat]], [[Bliss point]], [[Added sugar]]

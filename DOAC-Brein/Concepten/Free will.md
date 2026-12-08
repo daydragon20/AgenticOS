@@ -30,4 +30,4 @@ afleveringen: 6
 - Begrippen als zorgen, betekenis, moraliteit en vrijheid bestaan niet in het heelal maar zijn menselijke constructies die nuttig zijn om ervaring te organiseren; ze blijven waardevol. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:07:07`
 
 ## Verwant
-[[Addiction]], [[Happiness]], [[Depression]], [[Trauma]], [[Meditation]], [[Artificial intelligence]], [[Sleep]], [[Consciousness]], [[Insulin resistance]], [[Exercise]], [[Gold medal depression]], [[Free speech]], [[Chronic illness]], [[Bipolar disorder]], [[Friendship]]
+[[Addiction]], [[Depression]], [[Happiness]], [[Meditation]], [[Trauma]], [[Sleep]], [[Consciousness]], [[Artificial intelligence]], [[Insulin resistance]], [[Bipolar disorder]], [[Chronic illness]], [[Therapy]], [[Self-identity]], [[Social media]], [[Flow state]]

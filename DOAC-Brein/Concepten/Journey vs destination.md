@@ -15,4 +15,4 @@ afleveringen: 2
 - De bestemming bestaat niet: elke keer dat je ergens aankomt, verschuift het doel als een luchtspiegeling (auto, dan huis, dan huis in Zuid-Frankrijk). — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `32:04`
 
 ## Verwant
-[[Mental health]], [[Mindfulness]], [[Purpose]], [[Intrinsic motivation]], [[Social comparison]], [[Communication]], [[Authenticity]], [[Hedonic adaptation]], [[Anxiety]], [[Failure]], [[Happiness]], [[Risk management]], [[Success]], [[Money]], [[Identity]]
+[[Authenticity]], [[Mental health]], [[Social comparison]], [[Hedonic adaptation]], [[Social media]], [[Identity]], [[Communication]], [[Regret]], [[Success]], [[Anxiety]], [[Intrinsic motivation]], [[Honesty]], [[Happiness]], [[Failure]], [[Purpose]]

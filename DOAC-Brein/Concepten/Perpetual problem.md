@@ -20,4 +20,4 @@ afleveringen: 1
 - **Bagel-methode voor compromis**: Teken een binnencirkel met wat niet onderhandelbaar is. → Schrijf in de buitenring wat flexibel is (wie, waar, wanneer, kosten, duur). → Deel beide cirkels met je partner. → Zoek een compromis in de flexibele zones en bescherm elkaars kern. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `44:10`
 
 ## Verwant
-[[Cortisol]], [[Oxytocin]], [[Conflict management]], [[Compromise]], [[Loneliness]], [[Slaap]], [[Gridlock]], [[Communication]], [[Stonewalling]], [[Turning toward]], [[Attunement]], [[Sexual intimacy]], [[Shared meaning]], [[Physical touch]], [[Attachment style]]
+[[Bid for connection]], [[Repair attempt]], [[Flooding]], [[Commitment]], [[Social epidemiology]], [[Compromise]], [[Attunement]], [[Empathy]], [[Slaap]], [[Gridlock]], [[Attachment style]], [[Oxytocin]], [[Gender roles]], [[Communication]], [[Active listening]]

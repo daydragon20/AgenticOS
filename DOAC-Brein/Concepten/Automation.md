@@ -1,20 +1,35 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 7
 ---
 # Automation
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
+- Alle 'informatie erin, informatie eruit' banen zijn het eerst te automatiseren; banen met sociale en motorische vaardigheden zijn moeilijker. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
+- Overboekingen naar sparen, beleggen en rekeningen automatisch laten lopen zodat je er niet aan hoeft te denken. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
 - Technologie, outsourcing en robots verlagen de waarde van arbeid voor veel werknemers. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 - Technologie die het werk van mensen overneemt of versterkt; historisch leidde het tot meer productiviteit, hogere inkomens en meer banen. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]]
 - Robots en AI die werk van mensen overnemen, zoals zelfrijdende vrachtwagens en geautomatiseerde fabrieken. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]]
 
 ## Advies
+- **Laat repeterend (kind) werk door AI doen en richt je op het strategische deel.** — Taken die in kind omgevingen vallen, worden geautomatiseerd; menselijk oordeel verschuift naar strategie. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:34:36`
+- **Kies een beroep of ontwikkel een combinatie van vaardigheden die sociaal en motorisch is, niet alleen informatie verwerken.** — Pure informatiebanen zijn het eerst te automatiseren. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:00:22`
+- **Bouw psychologische flexibiliteit op om je meerdere keren opnieuw uit te vinden.** — De AI-revolutie begint pas; omscholing is een psychologische, niet alleen een vaardigheidsuitdaging. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:01:26`
+- **Stel een automatische maandelijkse overboeking in naar je belegging.** — Het wordt een gewoonte, net als tandenpoetsen, en je ziet het pas maanden later groeien. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `07:50`
+- **Richt je geld automatisch in.** — Zo hoef je er niet meer over na te denken. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `10:29`
 - **Ga zelf aan de slag met AI-tools in je werk zodat je productiever wordt en nieuwe waarde kunt toevoegen.** — AI vergroot je hefboom; wie het gebruikt wordt waardevoller. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `55:14`
 
 ## Inzichten
+- Het ATM-voorbeeld: na de invoering rond 1970 steeg het aantal bankbedienden, niet daalde het, omdat kantoren goedkoper werden en het werk verschoof van repeterende transacties naar marketing, klantenservice en advies. Als kind-taken worden uitbesteed, verschuiven mensen naar strategisch werk. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:35:37`
+- Na Deep Blue organiseerde Kasparov freestyle schaaktoernooien; winnaars waren niet supercomputers of grootmeesters maar twee amateurs met drie laptops die konden coachen waar de computers moesten zoeken. Taken uitbesteden verandert wie de beste is en verschuift mensen naar strategie. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:37:40`
+- Zelfs als AI beter wordt in alles, blijft comparatief voordeel belangrijk omdat de modellen energie-intensief zijn; wat de grootste zorg is, is de schok van de overgang. Tijdens de Industriele Revolutie was er ongeveer 40 jaar vertraging tussen productiviteit en loongroei, en nu werken mensen als een 'onzichtbare fabriek' zonder gezamenlijke actie. ⚠️ — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:40:13`
+- Een koffiemachine die vooraf geprogrammeerd is, is geen AI; het wordt AI wanneer die leert wat jij lekker vindt, zelf beslist en een nieuw drankje bedenkt dat niemand programmeerde. Harari noemt dit groter dan de drukpers en de atoombom. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `08:53`
+- Alle banen met 'informatie erin, informatie eruit' zijn het eerst te automatiseren (coders, bepaalde accountants, advocaten, artsen die alleen bloeduitslagen lezen en een recept schrijven). Banen met een combinatie van sociale en motorische vaardigheden, zoals een verpleegkundige die een kind verbindt, zijn veel moeilijker te automatiseren. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `59:21`
+- Het grote probleem is niet dat er geen nieuwe banen komen maar de steeds herhaalde omscholing, ook psychologisch: mensen moeten zich vier, vijf of zes keer opnieuw uitvinden, wat enorme psychische stress geeft. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:00:53`
+- Menselijke verbinding is moeilijk te automatiseren: mensen kijken niet naar robots die tegen elkaar rennen omdat menselijke zwakheden en het omgaan daarmee sport interessant maken; een priester zou technisch makkelijk te vervangen zijn, maar mensen willen iemand van vlees en bloed die pijn en liefde kent. Dit geldt ook voor retraites. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:02:59`
+- Een beleggingsrekening is een plek om vermogen op te bouwen en geen betaalrekening; wie er geld uit haalt voor rekeningen verliest het compounding-effect. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `09:27`
 - Technologie heeft tussenpersonen weggesneden (videotheek naar Netflix, cd-winkel naar Spotify) en de waarde van arbeid verlaagd doordat werk makkelijk te outsourcen of te automatiseren is. Met AI en robots daalt die waarde verder; de oplossing is volgens Priestley bezit, niet alleen betere arbeidsvoorwaarden. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `23:21`
 - In de Engels' pause (ongeveer 1790-1840) gingen vrijwel alle mensen behalve eigenaren van kapitaal 50-75 jaar achteruit door technologie (stoommachine, weefgetouw, tractor). Pas na vakbonden en arbeidsnormen kregen werkenden iets terug. Hanauer en Priestley zien daar een parallel met de huidige K-shaped economie. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `45:10`
 - AI kan banen vervangen, maar bedrijven concurreren via goedkoper of beter. Hanauer: één persoon met goede AI-tools kan het werk van vijf doen en je kunt die persoon houden en concurrenten verslaan; zo gingen computers en rekenmachines ook niet over banenverlies maar over méér werk. ⚠️ — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:03:12`
@@ -28,5 +43,9 @@ afleveringen: 4
 - AI en robotica zijn volgens Sanders transformerender dan het industriële tijdperk, maar het Congres doet er niets mee. Niemand weet hoeveel banen verdwijnen of wanneer, maar CEO's van AI-bedrijven spreken over miljoenen banen. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `36:09`
 - Innovatie is niet automatisch goed: werk en menselijke relaties zijn van waarde en een wereld waarin niemand meer hoeft te werken is geen wereld die de meeste mensen willen. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `1:10:17`
 
+## Protocollen
+- **Geldstroom automatiseren**: Loon komt op je betaalrekening → Automatisch door naar spaarrekeningen per doel (vakantie, autoaanbetaling) → Automatisch naar de beleggingsrekening (5-10% van netto-inkomen) → Vrij besteden zonder schuldgevoel → Creditcard elke maand automatisch volledig aflossen — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `10:29`
+- **Beginnen met beleggen**: Kies een goedkoop brokerage (Vanguard, Fidelity, Schwab of lokaal) → Open een account en kies één target date fund voor je pensioenjaar → Stel een maandelijkse automatische overboeking in → Controleer elke 3 tot 6 maanden op desktop en pas niets aan — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `03:06`
+
 ## Verwant
-[[Artificial intelligence]], [[Inequality]], [[Minimum wage]], [[Compound interest]], [[Leadership]], [[Agency]], [[Wealth tax]], [[Competition]], [[Optionality]], [[Innovation]], [[Baby bond]], [[K-shaped economy]], [[Sovereign wealth fund]], [[Bargaining power]], [[Ownership]]
+[[Artificial intelligence]], [[Compound interest]], [[Inequality]], [[Hiring]], [[Attention]], [[Lifelong learning]], [[Democracy]], [[Trust]], [[Tax avoidance]], [[Ownership]], [[Minimum wage]], [[Agency]], [[Leadership]], [[Wealth tax]], [[Grit]]

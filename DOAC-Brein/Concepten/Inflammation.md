@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 21
 ---
 # Inflammation
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 21 aflevering(en).*
 
 ## Hoe gasten het zien
 - Cytokinen-activiteit van het immuunsysteem die awe en prosociale emoties dempen. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]]
@@ -18,6 +18,9 @@ afleveringen: 17
 - Hogere ontsteking in brein en lichaam van mensen met metabole en mentale stoornissen. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
 - Trauma verhoogt ontstekingsmarkers, met gevolgen voor bloedvaten, immuunsysteem en gewicht. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
 - Chronische ontsteking is giftig voor eicel- en spermakwaliteit. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]]
+- Ontsteking, genoemd als gevolg van glucosepieken. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]]
+- Systemische ontsteking is een blijvende belasting van het budget, omdat het immuunsysteem duur is om te draaien. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
+- Ontsteking is de gemeenschappelijke bodem voor veel chronische ziekten en voedt kanker als benzine op een smeulend vuur. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
 - Creatine verlaagt ontstekingsmarkers vooral bij lang duursport (Ironman) en spierschade-markers bij krachttraining, geen vervanging voor ibuprofen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Chronische of stressgedreven ontsteking (CRP) beïnvloedt bloedmarkers; verlaging kan cholesterol normaliseren. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - Chronische lage ontsteking verschuift microglia naar destructief en verbreekt de controle van de prefrontale cortex over de amygdala. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -30,6 +33,7 @@ afleveringen: 17
 - **Houd toegevoegde suikers onder 25 g per dag.** — Anti-inflammatoire voeding is de tweede pijler van haar Galveston Diet. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `33:56`
 - **Eet vis of neem omega-3 en verzorg je tandvlees.** — Verminderen ontsteking; 93% heeft omega-3-tekort (Amen). — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `36:34`
 - **Zoek verbinding met anderen.** — Eenzaamheid versnelt dementie. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `36:34`
+- **Neem omega-3 (hoog) en weinig omega-6, en eventueel een kinderaspirine met eten ter vermindering van ontsteking, alleen met toestemming van een arts.** — Om systemische ontsteking, een metabole last, te verminderen. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:28:46`
 
 ## Inzichten
 - Na de diagnose veranderde ze niet de grote levenskeuzes (omdat die al bewust waren), maar wel haar leefstijl: haar dieet en beweging, gericht op minder ontsteking, omdat het een immuunziekte betreft. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `55:51`
@@ -65,6 +69,16 @@ afleveringen: 17
 - Slaap is de simpelste hefboom: 7,5-8 uur laat het lichaam herstellen van normale ontsteking en ondersteunt hormoonproductie en -interpretatie. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `54:08`
 - Bewerkt vlees is een carcinogeen van klasse 1; bewerkte voeding en geraffineerde suiker hangen samen met slechtere sperma- en eicelkwaliteit. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `56:45`
 - Endometriose is een inflammatoire, auto-immuunachtige aandoening waarbij het lichaam normale uitgezaaide menstruatiecellen aanvalt; ze groeien mee met oestrogeen en geven pijn en littekenweefsel en verstopte eileiders. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:37:23`
+- Twee mensen met dezelfde 2000 calorieën per dag kunnen er heel verschillend aan toe zijn: wie veel pieken heeft kan vol hunkering, uitgeput, ontstoken, sneller verouderend, slechter slapend zijn, mentale klachten hebben, PCOS hebben of aankomen. ⚠️ — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `12:28`
+- Snelle aankomst van veel suiker beschadigt volgens de gast de mitochondriën en veroorzaakt pieken en ontsteking. ⚠️ — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `18:14`
+- Kendall Jenner had post-COVID-angst door ontsteking in het brein; behandeling was een ontstekingsremmende combinatie, geen psychedelicum. Infecties zoals COVID kunnen de hersenen ontsteken. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `31:30`
+- Depressiesymptomen passen bij kostenbesparing (vermoeidheid, concentratieproblemen, minder gevoeligheid voor de context) en bij verhoogde kosten: zo'n 70% van de depressieve mensen heeft systemische ontsteking, een blijvende belasting voor het budget. ⚠️ — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:11:26`
+- Tijdens diepe slaap daalt insuline en verbrandt het metabolisme vet; wie chronisch slecht slaapt, bouwt brandstof op en krijgt meer ontsteking. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `28:05`
+- Microplastics komen uit plastic in contact met voedsel, worden gevonden in hersenen, bloed, borstmelk, testikels, sperma en penisweefsel en hangen samen met ontsteking. Dat het volume 'een plastic picknicklepel' in het brein is, is zijn weergave van een studie. ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `33:46`
+- Japanners leven lang mede doordat ze niet te veel eten (hara hachi bu: stop bij 80% vol). Overeten versnelt veroudering en veroorzaakt ontsteking. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:16:19`
+- Visceraal vet groeit voorbij zijn eigen bloedvoorziening, wordt zuurstofarm en ontstekingsrijk, drukt op organen en lekt ontsteking, wat kanker voedt als benzine op een smeulend vuur. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:29:49`
+- Bij 3.000 normaal gebouwde Zweedse vrouwen (Cornell) had wie te veel lichaamsvet had volgens DEXA over 13 jaar een drievoudig risico op borstkanker, gekoppeld aan hogere ontstekingsmarkers; visceraal vet is gekoppeld aan 14 andere kankers. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:32:29`
+- Lactobacillus reuteri verlaagt ontsteking, bouwt immuniteit op, stimuleert oxytocine en, gekauwd, doodt bacteriën van gaatjes en tandvleesziekte. ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:55:58`
 - Creatine verlaagt ontstekingsmarkers vooral bij langdurig duursport (Ironman: 20 g/dag, 5 dagen vooraf) en spierschade-markers bij krachttraining; het is geen ontstekingsremmer zoals ibuprofen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `40:43`
 - Een cliënt met totaal cholesterol 347 ging naar 223 met meer vezels en forse stressreductie, en CRP van 2 naar 0,2; van 223 naar 163 kwam er een statine van zijn medisch team bij. Leefstijl én geneeskunde samen werkten beter dan één van beide. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 - Bloedwaarden zijn niet statisch maar reageren op het hele systeem: sommige (CRP, glucose, deels cholesterol) gaan omhoog bij stress en ontsteking, andere (vitamine D) omlaag; dit heet acute-fase-reactanten. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:11:17`
@@ -76,4 +90,4 @@ afleveringen: 17
 - Maagzuurremmers (PPI's) veranderen de pH van de darm en de bacteriën, kunnen de darmwand lekkend maken, waardoor ontstekingsstoffen de hersenen bereiken en microglia verschuiven. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:18:49`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Exercise]], [[Depression]], [[Loneliness]], [[Alzheimer's disease]], [[Stress]], [[Protein]], [[Mitochondria]], [[Aging]], [[Omega-3]], [[Circadian rhythm]], [[Trauma]], [[Fiber]], [[Dopamine]]
+[[Sleep]], [[Insulin resistance]], [[Exercise]], [[Depression]], [[Stress]], [[Trauma]], [[Alzheimer's disease]], [[Mitochondria]], [[Dopamine]], [[Omega-3]], [[Alcohol]], [[Circadian rhythm]], [[Loneliness]], [[Fiber]], [[Protein]]

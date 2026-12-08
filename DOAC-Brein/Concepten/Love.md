@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 12
 ---
 # Love
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Aria definieert liefde als het bevorderen van de emotionele en spirituele groei van een ander. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -51,7 +51,11 @@ afleveringen: 9
 - Het soulmate-idee is slecht voor mensen: het suggereert dat een ontevreden gevoel betekent dat je de verkeerde koos, terwijl je vermoedelijk met veel mensen gelukkig had kunnen zijn. Kijk naar relaties als hoofdstukken: werd je er een beter mens van? ⚠️ — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:37:43`
 - Je kunt vreemdgaan en toch van je partner houden: Sexton ziet mensen die uitwendig toegewijd lijken en toch affaires hebben. Hij vergelijkt het met een cheat meal. ⚠️ — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `2:02:38`
 - Sexton definieert ware liefde via een pizza-herinnering van zijn vader: het gaat niet om opoffering maar om de vreugde van de ander die jou meer vervult dan zelf het stuk eten. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `2:15:08`
+- Nieuwe liefde lijkt op dopamine, blijvende liefde meer op opiaten; een breuk bij nieuwe liefde lijkt op cocaïne afkicken, het verlies van lange liefde op heroïne afkicken. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:44:57`
+- Liefde voor een ander mens (falling in love) vraagt vallen, kwetsbaarheid en het toelaten dat grenzen smelten; mensen stoppen zodra er een conflict of pijn komt. Pornografie berooft je van dat vermogen tot betovering, romantiek en transgressie. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:12:04`
+- Liefde ligt volgens Machin in het centrum van het mens-zijn: na voedsel en water zijn relaties het eerste wat je nodig hebt, en liefde is de grootste factor in gezondheid, levensduur en geluk. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `02:34`
+- Een studie (Renée Atel, Cerebral Cortex 2024) liet beperkte limbische activatie zien bij liefde voor huisdieren en natuur, wat Machin verbaasde omdat andere studies dierliefde gelijkstellen aan ouderliefde; romantische en ouderliefde activeren het meest complexe patroon, vriendschap iets minder. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `02:11:37`
 - Liefde is volgens hem datgene waarvoor je bereid bent te sterven; voor hem is dat zijn gezin. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:37:37`
 
 ## Verwant
-[[Mindfulness]], [[Resilience]], [[Mental health]], [[Purpose]], [[Childhood trauma]], [[Entrepreneurship]], [[Addiction]], [[Forgiveness]], [[Ego]], [[Grief]], [[Intimacy]], [[Marriage]], [[Psychedelics]], [[Relationships]], [[Communication]]
+[[Mental health]], [[Parenting]], [[Purpose]], [[Resilience]], [[Addiction]], [[Entrepreneurship]], [[Childhood trauma]], [[Emotional regulation]], [[Marriage]], [[Grief]], [[Mindfulness]], [[Relationships]], [[Social media]], [[Communication]], [[Psychedelics]]

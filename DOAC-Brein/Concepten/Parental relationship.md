@@ -17,4 +17,4 @@ afleveringen: 1
 - Als je de herkomst van een gedragspatroon (zoals woede over een crashende bewerkingssoftware) kunt aanwijzen, kun je het beter beheersen. — [[0127 - Jaackmaate The Untold Story Of My Battle With Health Anxiety & OCD]] `19:14`
 
 ## Verwant
-[[Arrival fallacy]], [[Alcohol]], [[Purpose]], [[Comedy]], [[Anger]], [[Boundaries]], [[Sleep]], [[Podcasting]], [[Authenticity]], [[Fatherhood]], [[Career]], [[Imposter syndrome]], [[Self-deprecating humor]], [[OCD]], [[Health anxiety]]
+[[OCD]], [[Authenticity]], [[Health anxiety]], [[Content creation]], [[Sleep]], [[Self-deprecating humor]], [[Therapy]], [[Social media]], [[Podcasting]], [[Overjustification effect]], [[Freedom]], [[Fatherhood]], [[Imposter syndrome]], [[Comedy]], [[Alcohol]]

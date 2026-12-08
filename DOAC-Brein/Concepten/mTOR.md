@@ -21,4 +21,4 @@ afleveringen: 2
 - Je hebt balans nodig tussen mTOR-activering (spieropbouw via eiwit) en -remming (vasten); wie te extreem remt, bijvoorbeeld door veganistisch te gaan en weinig te eten, verliest spier. Het werkt als inademen en uitademen. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `46:58`
 
 ## Verwant
-[[Microbiome]], [[Magnesium]], [[Autophagy]], [[Insulin resistance]], [[Intermittent fasting]], [[Muscle mass]], [[Cortisol]], [[Circadian rhythm]], [[Calorie set point]], [[Continuous glucose monitor]], [[Progesterone]], [[Zinc]], [[Ketone]], [[Toxins]], [[Gut health]]
+[[Microbiome]], [[Muscle mass]], [[Intermittent fasting]], [[Autophagy]], [[Magnesium]], [[Insulin resistance]], [[Continuous glucose monitor]], [[Gut health]], [[Vitamin D]], [[Blood sugar]], [[Progesterone]], [[Fasting]], [[Feast-famine cycling]], [[Circadian rhythm]], [[Toxins]]

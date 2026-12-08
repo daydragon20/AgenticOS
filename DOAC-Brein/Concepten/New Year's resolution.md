@@ -16,4 +16,4 @@ afleveringen: 1
 - Nieuwjaarsvoornemens zijn effectief ondanks de hoge faalkans: na 6 maanden slaagde 46% van de voornemers tegenover 4% bij een vergelijkbaar doel zonder voornemen, en voornemers veranderen volgens John Norcross meer dan 10 keer zo vaak. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]] `02:03`
 
 ## Verwant
-[[Question-behavior effect]], [[Willpower depletion]], [[Habit replacement]], [[Sleep]], [[Marshmallow experiment]], [[Cognitive dissonance]], [[Extrinsic motivation]], [[Goal setting]], [[Stress]], [[Intrinsic motivation]], [[Cue]], [[Dopamine]], [[Glycemic index]], [[Delayed gratification]], [[Basal ganglia]]
+[[Habit loop]], [[Delayed gratification]], [[Extrinsic motivation]], [[Question-behavior effect]], [[Intrinsic motivation]], [[Cognitive dissonance]], [[Glycemic index]], [[Stress]], [[Cue]], [[Thought suppression]], [[Sleep]], [[Marshmallow experiment]], [[Willpower depletion]], [[Dopamine]], [[Habit replacement]]

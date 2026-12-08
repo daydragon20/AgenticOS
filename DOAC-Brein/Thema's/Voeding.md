@@ -3,10 +3,10 @@ type: thema
 ---
 # Voeding
 
-44 afleveringen.
+58 afleveringen.
 
 ## Kernconcepten
-[[Insulin resistance]], [[Sleep]], [[Intermittent fasting]], [[Ultra-processed food]], [[Gut microbiome]], [[Circadian rhythm]], [[Cortisol]], [[Protein]], [[Alcohol]], [[Ketogenic diet]], [[Muscle mass]], [[Depression]], [[Omega-3]], [[Exercise]], [[Fiber]], [[Visceral fat]], [[Dopamine]], [[Mitochondria]], [[Inflammation]], [[Sarcopenia]], [[Fasting]], [[Sugar]], [[Caffeine]], [[Vitamin D]], [[GLP-1]], [[Anxiety]], [[Resistance training]], [[Alzheimer's disease]], [[Autophagy]], [[Menopause]], [[ADHD]], [[Obesity]], [[Added sugar]], [[Satiety]], [[Addiction]], [[Breathwork]], [[Chronic inflammation]], [[Sleep apnea]], [[Estrogen]], [[Trauma]]
+[[Insulin resistance]], [[Sleep]], [[Intermittent fasting]], [[Gut microbiome]], [[Ultra-processed food]], [[Cortisol]], [[Protein]], [[Circadian rhythm]], [[Ketogenic diet]], [[Sugar]], [[Alcohol]], [[Mitochondria]], [[Omega-3]], [[Fiber]], [[Inflammation]], [[Sarcopenia]], [[Fasting]], [[Exercise]], [[Muscle mass]], [[Resistance training]], [[Visceral fat]], [[Vitamin D]], [[Dopamine]], [[Alzheimer's disease]], [[Menopause]], [[Depression]], [[Caffeine]], [[Hormone replacement therapy]], [[Creatine]], [[GLP-1]], [[Anxiety]], [[Obesity]], [[Estrogen]], [[Stress]], [[ADHD]], [[Added sugar]], [[Satiety]], [[Breathwork]], [[Chronic inflammation]], [[Continuous glucose monitor]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -16,6 +16,20 @@ type: thema
 - [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
+- [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
+- [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
+- [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
+- [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
+- [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
+- [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
+- [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]]
+- [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]]
+- [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]]
+- [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]]
+- [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
+- [[0386 - Glucose Goddess The Scary New Research On Sugar!]]
+- [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
 - [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
 - [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
 - [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]

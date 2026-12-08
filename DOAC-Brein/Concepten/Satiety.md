@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Satiety
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Verzadiging; eiwit, vezels en heel voedsel verhogen die, vloeibare suiker niet. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -13,6 +13,7 @@ afleveringen: 6
 - Verzadiging per calorie; onverwerkt eten vult meer, sterk verwerkt eten vult veel minder. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]]
 - Eiwit activeert peptide YY, vet cholecystokinine en maaguitrekking geeft een stopsignaal; geraffineerde koolhydraten en frisdrank activeren dat nauwelijks. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
 - Het gevoel van verzadiging; volgens Paul Kenny heeft de hersenen naast het beloningssysteem een apart verzadigingssysteem dat ultrabewerkt voedsel uitschakelt en dat de middelen weer aanzetten. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
+- Verzadiging; signalen komen vooral lager in de darm en het duurt ongeveer 10 tot 20 minuten voor volle verzadiging. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
 
 ## Advies
 - **Gebruik eiwit en vezels om verzadigd te blijven.** — Eiwit verteert langzaam en kost veel energie. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `43:04`
@@ -22,6 +23,7 @@ afleveringen: 6
 - **Kies onverwerkt eten met weinig ingrediënten en eet verzadigend voedsel.** — Onverwerkt voedsel verzadigt meer per calorie, waardoor je minder eet (500 kcal minder per dag in de NIH-studie). — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `46:13`
 - **Ga na bij overgewicht niet voor calorieen tellen maar voor het beheersen van honger en hormonen.** — Zo blijft insuline laag en heb je minder honger zonder wilskracht. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `07:12`
 - **Eet langzamer en tot ± 80% vol, gebruik kleine hapjes uit verschillende gerechten door elkaar (Japanse methode).** — Het lichaam heeft tijd nodig om volheid te voelen; het vertraagt het eten. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:01:25`
+- **Eet langzamer en kauw vaker.** — Verzadigingssignalen hebben 10-20 minuten nodig; langzame eters eten gemiddeld 120 kcal per dag minder. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `14:31`
 
 ## Inzichten
 - Een studie van Alexandra Johnstone (Rowett Institute, Aberdeen) liet deelnemers dezelfde calorieen eten, vooral bij ontbijt of vooral bij avondeten. Het gewichtsverlies was gelijk; wie vroeg meer at voelde zich overdag minder hongerig. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `36:51`
@@ -51,10 +53,11 @@ afleveringen: 6
 - Paul Kenny's 'Cheesecake Park'-experiment: ratten met natuurlijk rattenvoer eten precies genoeg; krijgen ze Amerikaans eten (cheesecake, spek, Snickers) dan raken ze binnen weken obees, verliezen verzadiging en blijven eten ondanks elektrische schokken. Als het natuurlijke voer terugkomt weigeren ze het en verhongeren bijna. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `23:40`
 - Het eten dat we eten ondermijnt ons gevoel van verzadiging; de middelen herstellen dat gevoel, ze lossen dus een kunstmatig probleem kunstmatig op (Michael Lowe), terwijl het voedselsysteem het eigenlijke probleem is. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `27:17`
 - In Japanse scholen werkt wettelijk een gekwalificeerde voedingsdeskundige, is verwerkt eten verboden, wordt alles dagelijks vers gekookt, is meebrengen van lunch niet toegestaan, leren kinderen tot 80% vol te eten (hara hachi bu) en eten ze in kleine hapjes afwisselend van verschillende gerechten, wat de eetsnelheid vertraagt. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:00:23`
+- Volledige verzadiging duurt ongeveer 10 tot 20 minuten; sterk bewerkte snacks worden hoger in de darm opgenomen, terwijl volkoren en noten lager komen waar meer verzadigingssignalen zitten. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `11:25`
 
 ## Protocollen
 - **Verzadigingschecklist**: Eiwit prioriteren → Vezels toevoegen → Voedsel met veel water kiezen en op dorst letten — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `43:15`
 - **Japanse schoollunch-principes**: Gekwalificeerde voedingsdeskundige ontwerpt de maaltijd → Alles verse bereiding op dezelfde dag, geen verwerkt voedsel → Vijf kleine onderdelen per maaltijd → Wissel af tussen onderdelen en eet tot 80% vol → Leer kinderen waarom (bijv. calcium) elke voedingsgroep belangrijk is — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:00:23`
 
 ## Verwant
-[[Exercise]], [[Ultra-processed food]], [[Obesity]], [[Intermittent fasting]], [[Weight stigma]], [[Added sugar]], [[Ketogenic diet]], [[Genetics]], [[Protein]], [[Metabolism]], [[Food environment]], [[Muscle mass]], [[Leptin]], [[Cortisol]], [[Insulin resistance]]
+[[Ultra-processed food]], [[Exercise]], [[Obesity]], [[Intermittent fasting]], [[Dietary fiber]], [[Muscle mass]], [[Food environment]], [[Added sugar]], [[Genetics]], [[Leptin]], [[Weight stigma]], [[Protein]], [[Metabolism]], [[Ketogenic diet]], [[Cholesterol]]

@@ -12,4 +12,4 @@ afleveringen: 1
 - Leven en dood zijn een continuüm; in de biologie is geprogrammeerde celdood (apoptose) normaal en een kankercel is een cel die vergeet te sterven. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:02:27`
 
 ## Verwant
-[[Awareness]], [[Mindfulness]], [[Relationships]], [[Artificial intelligence]], [[Social comparison]], [[Uncertainty]], [[Communication]], [[Acceptance]], [[Drama]], [[Sleep]], [[Mind-body connection]], [[Alzheimer's disease]], [[Parenting]], [[Self-awareness]], [[Creativity]]
+[[Mind-body connection]], [[Limbic resonance]], [[Addiction]], [[Inflammation]], [[Sleep]], [[Social comparison]], [[Empathy]], [[Parasympathetic nervous system]], [[Strengths]], [[Relationships]], [[Social media]], [[Affirmations]], [[Attachment style]], [[Amygdala]], [[Enlightenment]]

@@ -27,4 +27,4 @@ afleveringen: 4
 - Chemicaliën uit plastic, teflon, thermisch papier en warm opgewarmde takeaway-verpakkingen kunnen in voeding lekken; cohortstudies koppelen blootstelling aan lastiger zwanger worden. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `51:29`
 
 ## Verwant
-[[Cortisol]], [[Insulin resistance]], [[Dopamine]], [[Progesterone]], [[Microbiome]], [[Estrogen]], [[Testosterone]], [[Menopause]], [[Menstrual cycle]], [[Sleep]], [[Stress]], [[Circadian rhythm]], [[Calorie set point]], [[mTOR]], [[Continuous glucose monitor]]
+[[Cortisol]], [[Insulin resistance]], [[Dopamine]], [[Microbiome]], [[Progesterone]], [[Estrogen]], [[Menstrual cycle]], [[Menopause]], [[Testosterone]], [[Sleep]], [[Stress]], [[Continuous glucose monitor]], [[Gut health]], [[Vitamin D]], [[Blood sugar]]

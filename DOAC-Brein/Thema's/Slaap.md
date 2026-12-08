@@ -3,15 +3,19 @@ type: thema
 ---
 # Slaap
 
-23 afleveringen.
+27 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Circadian rhythm]], [[Heart rate variability]], [[Caffeine]], [[Stress]], [[Cortisol]], [[Melatonin]], [[Alcohol]], [[Omega-3]], [[Gratitude]], [[REM sleep]], [[Dopamine]], [[Protein]], [[Glymphatic system]], [[Vitamin D]], [[Intermittent fasting]], [[Sleep apnea]], [[Anxiety]], [[Insomnia]], [[Sleep debt]], [[Sleep hygiene]], [[Prefrontal cortex]], [[Breathwork]], [[Blue light]], [[Neuroplasticity]], [[Gut microbiome]], [[Chronotype]], [[Adenosine]], [[Inflammation]], [[Depression]], [[Supplement]], [[Psychedelics]], [[Meditation]], [[Cold exposure]], [[Ultra-processed food]], [[ADHD]], [[Alzheimer's disease]], [[Longevity]], [[Fiber]], [[Fermented food]]
+[[Sleep]], [[Circadian rhythm]], [[Heart rate variability]], [[Caffeine]], [[Melatonin]], [[Alcohol]], [[REM sleep]], [[Stress]], [[Protein]], [[Cortisol]], [[Vitamin D]], [[Intermittent fasting]], [[Sleep apnea]], [[Omega-3]], [[Gratitude]], [[Sleep debt]], [[Sleep hygiene]], [[Blue light]], [[Dopamine]], [[Chronotype]], [[Glymphatic system]], [[Anxiety]], [[Insomnia]], [[Prefrontal cortex]], [[Breathwork]], [[Cold exposure]], [[Ultra-processed food]], [[Neuroplasticity]], [[Gut microbiome]], [[Adenosine]], [[Inflammation]], [[Longevity]], [[Depression]], [[Supplement]], [[Psychedelics]], [[Meditation]], [[Sauna]], [[Dietary fiber]], [[ADHD]], [[Deep sleep]]
 
 ## Afleveringen
 - [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
+- [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
+- [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
+- [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
+- [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
 - [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
 - [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]]
 - [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]

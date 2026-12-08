@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 19
+afleveringen: 20
 ---
 # Money
 
-*Komt voor in 19 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Geld levert vooral plezier op, geen blijvend geluk. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -20,6 +20,7 @@ afleveringen: 19
 - Geld haalt de stress van rekeningen weg maar lost trauma of pijn niet op. — [[0181 - Maisie Williams The Painful Past Of A Game Of Thrones Star]]
 - Geld zonder vrijheid, liefde en gezondheid is waardeloos; echte rijkdom is wat je niet kunt kopen. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]]
 - De Spotify-deal bevestigde dat haar merk waardevol is maar veranderde haar dagelijks niet. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]]
+- Fallon zegt dat hij nooit om geld gaf en vooral van de ervaring van werken hield. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
 
 ## Advies
 - **Hang geen geluk aan het najagen van bezit zoals een sportwagen of villa.** — Plezier is vluchtig en vraagt steeds meer, waardoor je een plezierverslaafde wordt. — [[0002 - E2 Happiness, Meditation & Weird Wins]] `08:06`
@@ -103,6 +104,8 @@ afleveringen: 19
 - De economie op basis van schuld vereist groei van het BBP om schulden af te betalen; daarom 'moet' elk bedrijf groeien. Mo betoogt dat een bedrijf ook gewoon producten kan maken, salarissen betalen en redelijke winst kunnen maken zonder jaarlijkse groei van 2-20%. ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:47:04`
 - De drijfveer achter technologie is volgens Mo geld, niet het verbeteren van het menselijk leven, en dat geld komt uit onzekerheid of ego. Ook status zoeken is menselijk (de vraag is welke plek in de stam je wilt: rijkste of vriendelijkste). — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:57:05`
 - Veel miljardairs die Mo kent zijn ongelukkig en gestrest, en weten niet hoe te stoppen; Steven ontmoette een miljardair wiens familie zei dat hij ongelukkig was, maar die niet van 'het Monopoly-bord' af kon. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:05:25`
+- Hij werkte vanaf zijn 13e en gaf nooit om geld; het ging hem om de ervaring van werken, mogelijk omdat hij zijn vader wilde navolgen. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `14:28`
+- Bij The Improv in LA was een optreden 7,25 dollar waard; het ging om de podiumtijd om een act en persona op te bouwen. Een zaterdagoptreden betaalde zo'n 20 dollar plus eten. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `16:02`
 
 ## Verwant
-[[Relationships]], [[Happiness]], [[Social media]], [[Purpose]], [[Authenticity]], [[Anxiety]], [[Gratitude]], [[Parenting]], [[Hedonic adaptation]], [[Therapy]], [[Entrepreneurship]], [[Depression]], [[Meditation]], [[Mental health]], [[Communication]]
+[[Authenticity]], [[Relationships]], [[Social media]], [[Happiness]], [[Purpose]], [[Anxiety]], [[Parenting]], [[Gratitude]], [[Hedonic adaptation]], [[Mental health]], [[Communication]], [[Therapy]], [[Grief]], [[Entrepreneurship]], [[Meditation]]

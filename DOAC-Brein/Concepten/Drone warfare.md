@@ -13,4 +13,4 @@ afleveringen: 1
 - O'Leary: de oorlog is de eerste 'tech war' met GPS vanuit de ruimte en goedkope drones; verdediging moet goedkoper en het Pentagon heeft veel compute nodig. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:12:13`
 
 ## Verwant
-[[Campaign finance]], [[Robotics]], [[Mixed economy]], [[Lobbying]], [[Geopolitics]], [[Artificial intelligence]], [[Humanoid robot]], [[Universal basic income]], [[Data center]], [[Socialism]], [[Creative destruction]], [[Oil price]], [[Unemployment]], [[Income inequality]], [[Interregnum]]
+[[Lobbying]], [[Unemployment]], [[Campaign finance]], [[Robotics]], [[Wealth tax]], [[Geopolitics]], [[Middle-out economics]], [[Income inequality]], [[Interregnum]], [[Capitalism]], [[Universal basic income]], [[Strait of Hormuz]], [[Oil price]], [[Creative destruction]], [[Artificial intelligence]]

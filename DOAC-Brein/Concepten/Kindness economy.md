@@ -18,4 +18,4 @@ afleveringen: 1
 - Kind worden betekent eerst je bedrijfsdoel doorgronden (verwijzing naar Simon Sinek's 'why'), dan verbinden aan loon, inspiratie, klanten en productie; van 'ik' naar 'wij'. Planeet komt voor winst: de planeet gaat door zonder ons. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]] `01:14:22`
 
 ## Verwant
-[[Emotional regulation]], [[Mental health]], [[Mindfulness]], [[Purpose]], [[Business]], [[Relationships]], [[Ego]], [[Innovation]], [[Grief]], [[Loneliness]], [[Anger]], [[Intuition]], [[High street]], [[Sustainability]], [[Acceptance]]
+[[Consumerism]], [[Labels]], [[Authenticity]], [[Feminine energy]], [[Social infrastructure]], [[Gratitude]], [[Family]], [[Mental health]], [[Joy]], [[Environment]], [[Business]], [[Human connection]], [[Relationships]], [[Philosophy]], [[Work culture]]

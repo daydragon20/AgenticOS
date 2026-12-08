@@ -18,4 +18,4 @@ afleveringen: 1
 - Therapeuten die iets proberen te veranderen dat niet verandert kunnen daar zelf onder lijden; Peters raadt beheren eerst aan, en verwerken daarna opnieuw proberen. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `42:04`
 
 ## Verwant
-[[Laughter]], [[People pleasing]], [[Peer pressure]], [[Chimp model]], [[Grief]], [[Emotion regulation]], [[Criticism]], [[Acceptance]], [[Assertiveness]], [[Motivation]], [[Parenting]], [[Self-compassion]], [[Cognitive dissonance]], [[Values]], [[Trauma]]
+[[Assertiveness]], [[Belief system]], [[Commitment]], [[Habit formation]], [[People pleasing]], [[Exercising the chimp]], [[Social media]], [[Emotion regulation]], [[Relationship with self]], [[Chimp model]], [[Brain development]], [[Cognitive dissonance]], [[Criticism]], [[Trauma]], [[Parenting]]

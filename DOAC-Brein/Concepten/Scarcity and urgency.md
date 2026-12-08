@@ -13,4 +13,4 @@ afleveringen: 1
 - Schaarsheid (aantal eenheden) en urgentie (tijd) verhogen waarde zonder het product te veranderen, bijvoorbeeld de laatste Gatorade of een aangekondigde stop op digitale Harry Potter-boeken. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `01:22:30`
 
 ## Verwant
-[[Expectation]], [[Negative motivation]], [[Sales]], [[Hedonic adaptation]], [[Impulse control]], [[Resilience]], [[Autonomy]], [[Leverage]], [[Skill stacking]], [[Value equation]], [[Deliberate practice]], [[Market selection]], [[Flow]], [[Niche]], [[Empathy]]
+[[Impulse control]], [[Skill stacking]], [[Capital]], [[Empathy]], [[Expectation]], [[Negative motivation]], [[Hedonic adaptation]], [[Sales]], [[Autonomy]], [[Value equation]], [[Leverage]], [[Flow]], [[Input-output thinking]], [[Resilience]], [[Niche]]

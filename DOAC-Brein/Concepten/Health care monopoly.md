@@ -17,4 +17,4 @@ afleveringen: 1
 - Gezondheidsbeleid werkt door in sterfte: de grote wet van vorig jaar zou volgens onpartijdige schattingen 51.000 Amerikanen per jaar onnodig doen sterven door zorgbezuinigingen. ⚠️ — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `39:16`
 
 ## Verwant
-[[Checks and balances]], [[Campaign finance reform]], [[Term limits]], [[Wealth inequality]], [[Systemic reform]], [[Gerrymandering]], [[AI dividend]], [[Labor union]], [[Artificial intelligence regulation]], [[Child tax credit]], [[Carried interest loophole]], [[Crony capitalism]], [[Powell Memo]], [[Wealth tax]], [[Job displacement]]
+[[Tax policy]], [[Wealth tax]], [[Labor union]], [[AI dividend]], [[Term limits]], [[Crony capitalism]], [[Campaign finance reform]], [[Wealth inequality]], [[Systemic reform]], [[Faith]], [[Job displacement]], [[Loving your neighbor]], [[Artificial intelligence regulation]], [[Powell Memo]], [[Checks and balances]]

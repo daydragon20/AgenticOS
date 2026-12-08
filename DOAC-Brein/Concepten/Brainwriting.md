@@ -21,4 +21,4 @@ afleveringen: 1
 - **Brainwriting**: Laat iedereen apart eigen ideeën opschrijven. → Verzamel alle ideeën (eventueel laat een ander ze voordragen om anonimiteit te bewaren). → Laat iedereen onafhankelijk de ideeën beoordelen voordat ze elkaars oordeel horen. → Neem de hoogst beoordeelde ideeën en werk ze gezamenlijk uit. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:11:27`
 
 ## Verwant
-[[Procrastination]], [[Disagreeable giver]], [[Communication]], [[Perfectionism]], [[Originality]], [[Psychological safety]], [[Growth mindset]], [[Feedback vs advice]], [[Resilience]], [[Challenge network]], [[Delayed gratification]], [[Cognitive entrenchment]], [[Risk taking]], [[Team culture]], [[Child prodigy]]
+[[Disagreeable giver]], [[Delayed gratification]], [[Tempered radical]], [[Psychological safety]], [[Scientific thinking]], [[Procrastination]], [[Risk taking]], [[Idea promotion]], [[Habit formation]], [[Feedback vs advice]], [[Impostor syndrome]], [[Communication]], [[Regret]], [[Child prodigy]], [[Givers and takers]]

@@ -20,4 +20,4 @@ afleveringen: 2
 - Als de hersenen te weinig input krijgen (blindheid, gehoorverlies) maken ze eigen beelden of geluiden; gehoorverlies is verbonden met cognitieve achteruitgang, dus zorg voor je gehoor. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:51:26`
 
 ## Verwant
-[[Sleep]], [[Alzheimer's disease]], [[Depression]], [[Freshness]], [[Cancer]], [[Specialty coffee]], [[Epidemiology]], [[Coffee grinder]], [[Communication skills]], [[Adenosine]], [[Coffee]], [[Caffeine]], [[Habit]], [[Anxiety]], [[Gut microbiome]]
+[[Sleep]], [[Alzheimer's disease]], [[Depression]], [[Caffeine withdrawal]], [[Coffee]], [[All-cause mortality]], [[Empathy]], [[Habit]], [[Decaf coffee]], [[Gut microbiome]], [[Caffeine tolerance]], [[Epidemiology]], [[Communication skills]], [[Anxiety]], [[Cancer]]

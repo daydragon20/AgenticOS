@@ -3,10 +3,10 @@ type: thema
 ---
 # Creativiteit
 
-31 afleveringen.
+34 afleveringen.
 
 ## Kernconcepten
-[[Authenticity]], [[Creativity]], [[Resilience]], [[Social media]], [[Gratitude]], [[Imposter syndrome]], [[Therapy]], [[Parenting]], [[Happiness]], [[Fame]], [[Mentorship]], [[Burnout]], [[Anxiety]], [[Work-life balance]], [[Mental health]], [[Fatherhood]], [[Relationship]], [[Entrepreneurship]], [[Addiction]], [[ADHD]], [[Perfectionism]], [[Artificial intelligence]], [[Consistency]], [[Self-awareness]], [[Loneliness]], [[Purpose]], [[Storytelling]], [[People pleasing]], [[Grief]], [[Persistence]], [[Work ethic]], [[Legacy]], [[Curiosity]], [[Risk taking]], [[Alcohol]], [[Deliberate practice]], [[Luck]], [[Vulnerability]], [[Networking]], [[Bullying]]
+[[Creativity]], [[Authenticity]], [[Resilience]], [[Social media]], [[Imposter syndrome]], [[Therapy]], [[Parenting]], [[Gratitude]], [[Happiness]], [[Fame]], [[Burnout]], [[Anxiety]], [[Mentorship]], [[Self-awareness]], [[Purpose]], [[Fatherhood]], [[Artificial intelligence]], [[Storytelling]], [[Work-life balance]], [[Grief]], [[Mental health]], [[Relationship]], [[Entrepreneurship]], [[Addiction]], [[ADHD]], [[Perfectionism]], [[Luck]], [[Consistency]], [[Vulnerability]], [[Loneliness]], [[People pleasing]], [[Persistence]], [[Work ethic]], [[Legacy]], [[Curiosity]], [[Risk taking]], [[Alcohol]], [[Deliberate practice]], [[Trauma]], [[Identity]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -14,6 +14,9 @@ type: thema
 - [[0618 - Druski They're Lying To You About Overnight Success!]]
 - [[0617 - How Do You Know When Your Art Is Actually Finished]]
 - [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
+- [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
+- [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
+- [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
 - [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
 - [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 - [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]

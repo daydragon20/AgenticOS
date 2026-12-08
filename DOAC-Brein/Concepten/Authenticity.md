@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 75
+afleveringen: 85
 ---
 # Authenticity
 
-*Komt voor in 75 aflevering(en).*
+*Komt voor in 85 aflevering(en).*
 
 ## Hoe gasten het zien
 - Eerlijk, ongescript en onopgesmukt je verhaal vertellen werkt harder dan een gepolijst product. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -69,6 +69,15 @@ afleveringen: 75
 - Een stevige eigen identiteit werkt averechts op narcisten: ze proberen die te ontmantelen of haken af. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]]
 - Wie je zegt dat je bent ook echt zijn; geen masker uit onzekerheid of angst, want God kan niet zegenen wie je voorwendt te zijn. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 - Laat artiesten zichzelf zijn; geen stylist, geen gerepeteerde spiel. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
+- Rauw, onbeschaamd spreken komt authentiek over en wint vertrouwen, ook als het feitelijk niet klopt. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
+- Een van vijf charisma-types: je zegt wat je denkt, dus mensen vertrouwen je. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
+- Genuine zijn in plaats van geliefd willen zijn; aanpassen aan je gesprekspartner zonder te manipuleren. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
+- Leven zonder leugens geeft rust; eerlijk zijn is op de lange termijn makkelijker dan liegen. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]]
+- Bewijs van menselijkheid en echtheid wordt waardevol omdat alles wat nagemaakt kan worden, minder waard wordt. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]]
+- Perfectie komt onecht over; AI-teksten en overdreven voorbereide sollicitanten verbergen wie iemand is. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
+- Wees jezelf; veranderen om haters tevreden te stellen werkt niet en leidt tot zelfhaat. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
+- Alleen producten promoten die je zelf gebruikt; anders verlies je het vertrouwen van je publiek. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
+- Mensen willen het echte van een politicus zien, ook ongepolijst; wie je kent, kun je voorspellen en vertrouwen. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - Godin noemt authenticiteit een valkuil; professionals zijn consistent en houden hun belofte. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
 ## Advies
@@ -153,6 +162,16 @@ afleveringen: 75
 - **Leef zoals je zegt dat je bent.** — Dat is voor hem een goede man zijn. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `27:52`
 - **Doe niet alsof je alles weet.** — Anders word je belachelijk en vertrouw je verkeerde mensen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `34:29`
 - **Laat talent zichzelf zijn en overdenk de selectie niet.** — Het publiek voelt wat echt is. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:58:46`
+- **Bouw geen perfect imago; geef toe dat je onvolmaakt bent.** — Een perfect merk maakt je aanvalbaar bij elke tegenstrijdigheid; openlijke onvolmaaktheid beschermt in een tijd van cancel culture. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `41:12`
+- **Vraag niet om aardig gevonden te worden maar wees van dienst.** — Charme is manipulatie; genuine mensen worden langdurig gemogen. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `2:05:37`
+- **Vertel de waarheid en neem de gevolgen van je keuzes op je.** — Liegen kost elke dag moeite om de leugens te onthouden en onder druk te staan om ontdekt te worden; eerlijkheid is op de lange termijn makkelijker. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `59:52`
+- **Luister naar anderen en toon liefde en geduld.** — We hebben meer gemeen dan niet, en liefde is wat mensen echt willen. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `1:30:03`
+- **Investeer in authenticiteit en bewijs van menselijkheid.** — Dingen die te vervalsen zijn worden gedevalueerd. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `58:23`
+- **Gebruik AI niet om je excuses of emotionele berichten te schrijven.** — Een onhandig menselijk excuus brengt je dichter bij elkaar dan een perfect AI-antwoord. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `51:50`
+- **Gebruik minder polijsten in sollicitaties en berichten; laat zien wie je bent.** — Te veel perfectie verbergt wie je bent en maakt kiezen moeilijker. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `17:06`
+- **Wees jezelf bij haat of kritiek.** — Wie verandert voor haters, krijgt nieuwe haters en gaat zichzelf haten. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:04:09`
+- **Neem alleen sponsor- of promotieaanbiedingen aan voor producten die je zelf gebruikt.** — Authenticiteit is je belangrijkste bezit; zodra het publiek twijfelt ben je klaar. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:43:34`
+- **Wees ongefilterd en toon wie je bent.** — Mensen vertrouwen wat ze kunnen voorspellen. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `1:01:06`
 - **Kies een belofte die je gelukkig consistent kunt volhouden.** — Professionals zijn consistent, niet authentiek. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:33:39`
 
 ## Inzichten
@@ -390,6 +409,31 @@ afleveringen: 75
 - Doe niet alsof je expert bent: producenten lachen om A&R-mensen die doen alsof (de wacometer-anekdote). — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `33:57`
 - Een artiest herken je aan persoonlijkheid en uitstraling; het is een gevoel, geen data of spreadsheet. Overdenk het niet en laat ze zichzelf zijn. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:57:09`
 - Een stylist, repetitie en scriptjes maken artiesten onecht; One Direction mocht zelf kleding en platen kiezen en kreeg het advies geen stylist te nemen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:59:17`
+- Wees eerlijk over wie je bent en wat je bedrijfscultuur is; wie doet alsof hij perfect is, wordt later gecanceld wanneer de waarheid bekend wordt. Haar voorbeeld: ik ben intens en soms moeilijk om voor te werken, maar mijn mensen verdienen er meer dan elders. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `01:59:27`
+- Trump's succes volgt het ultieme zakelijke principe 'als iedereen zigt, zag jij': na decennia gladde, voorzichtige politici leek hij rauw en authentiek, en tikte hij grieven en woede aan, ook bij wie zijn uitspraken niet gelooft. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `16:11`
+- Het Rogan-gesprek humaniseerde Trump en maakte hem sympathieker; zelfs een uitgesproken anti-Trump feministische kennis moest er om lachen. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `20:51`
+- Wie een perfect imago bouwt, wordt daar genadeloos aan getoetst; Trump heeft een 'heuvel van slordigheid' gebouwd waar niets nog verbaast, terwijl Harris op een andere ladder wordt beoordeeld. De beste bescherming in cancel culture is toegeven hoe onvolmaakt je bent. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `41:12`
+- Wat uit elkaar valt was vaak al niet duurzaam; als je leven je uitput om het bijeen te houden is het niet echt. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `54:26`
+- Vijf charisma-types: hoge overtuiging (McGregor, Jobs, Trump), authentiek (Rogan), grappig, empathisch (Oprah) en energiek (Will Smith, Jack Black). Je kunt er meerdere zijn; overtuiging en empathie gaan zelden samen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:26:13`
+- Hoe je klinkt heeft meer impact dan wat je zegt; je stem draagt wat anderen je leerden ('wees lief'), en je gebruikt vaak niet je ware stem. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:20:29`
+- Je hebt het respect van iedereen niet nodig; wie geliefd wil zijn maakt het over zichzelf. Wees een dienaar: wat kan ik voor de ander doen? — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `2:04:36`
+- Probeer niet charmant of charismatisch te zijn: het is manipulatie en een rode vlag voor narcistische persoonlijkheidsstoornis. Wees genuine maar pas je aan je gesprekspartner aan. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `2:08:13`
+- Bijna vijf jaar lang zat de angst om betrapt te worden achter in zijn hoofd; zijn lichaam werd gevoelloos van de angst. Hij leefde drie levens (vrouw, vriendin, drugs, politie) en zegt dat het nooit goed voelt. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `32:55`
+- De arrestatie in 1992 voelde als de grootste opluchting van zijn leven: de angst en de leugens (tegen vrouw, kinderen, werk en zichzelf) waren weg. Hij zou die rust in een fles willen doen. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `57:17`
+- Authenticiteit wordt 'de munt van het rijk': alles wat te vervalsen is wordt minder waard en spontane live uitingen (jazz, interactieve comedy) worden gewaardeerd. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `58:23`
+- Als iedereen met ChatGPT schrijft voelt het internet onecht; mensen trekken de tekst van een bekende af omdat ze het niet meer als zijn of haar mening zien. Fouten en oudere woorden worden een teken van menselijkheid. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `12:54`
+- Wabi-sabi: dingen met de hand gemaakt zijn mooi omdat ze onvolmaakt zijn; dat geldt ook voor mensen, die we niet mooi vinden om hun perfectie maar om hun fouten. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `13:26`
+- Kunstenaars moeten affidavits tekenen dat ze het zelf maakten; en handgemaakte luxe (een Ferrari duurt 39 maanden) is duur ook omdat het traag en door mensen is gemaakt. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `15:01`
+- Schaken tussen computers is voorspelbaar en perfect; de vraag naar mens tegen mens is hoger door de menselijke fouten. In sport maakt de fout het drama. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `16:04`
+- Bij een eerste date of sollicitatie presenteren we perfectie, wat onecht is; de sweet spot ligt tussen te perfect en te slordig. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `16:35`
+- Een excuus van ChatGPT na een ruzie werkt niet: het haalt de menselijkheid weg; je komt dichterbij door het fout te doen en samen te worstelen. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `50:47`
+- Mensen willen mensen, menselijke ervaringen en door mensen gemaakte dingen; onvolkomenheid is het teken van mens zijn, ook in conflict. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `53:23`
+- Sinek verwacht een rebellie tegen AI waarbij handgemaakt waardevoller en duurder wordt; het is een pendule. ⚠️ — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `58:33`
+- Vriendschap vraagt inspanning en opvolging; bel of schrijf een brief om menselijk te zijn, er komt een premie op menselijkheid. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:59:27`
+- Voor een people pleaser is haat het ergste. Je kunt niet iedereen aanspreken; veranderen voor haters laat de oorspronkelijke fans haken en leidt tot zelfhaat. Hij citeert de Beastie Boys: wees jezelf en je valt nooit. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:04:09`
+- Als je merk groot wordt, beoordeel je elke aanbieding met: zou ik dit product of deze dienst zelf gebruiken? Zodra je publiek denkt dat je niet authentiek bent, ben je klaar. Hij steunt alleen merken waar hij aandeelhouder en gebruiker van is. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:43:34`
+- In een glazen-doos-wereld is gepolijste PR voorbij; mensen willen meer van wie je echt bent. Zelfs ruwe onvolkomenheden maken een politicus voorspelbaar en dus vertrouwd. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `59:03`
+- Voor Newsom is het publieke imago tweedimensionaal; thuis is het rommelig. Mensen zien niet de realiteit achter het podium. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `41:50`
 - Authenticiteit is voor amateurs: vrienden willen het, niemand anders. Professionals zijn consistent: ze beloven iets en leveren het steeds. Kies een belofte die je gelukkig kunt volhouden. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:30:32`
 - Je authentieke zelf verandert door de beloftes die je maakt en de mensen om je heen; Godin accepteerde jaren lagere status om te worden wie hij wilde zijn; maak van een hobby geen werk, wel van je werk een hobby. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:34:11`
 
@@ -400,4 +444,4 @@ afleveringen: 75
 - **Vier vragen om nee te leren zeggen**: Vraag je af: waar in mijn leven zeg ik geen nee terwijl nee gezegd wil worden? → Welk geloof zit achter het niet nee zeggen (bijv. ik wil de ander niet teleurstellen, ik ben afhankelijk van zijn liking)? → Waar heb ik dit geloof geleerd (als kind afhankelijk van ouders)? → Wie zou ik zijn zonder dit geloof? → Herhaal dit regelmatig en oefen. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `53:35`
 
 ## Verwant
-[[Social media]], [[Resilience]], [[Happiness]], [[Parenting]], [[Work-life balance]], [[Purpose]], [[Creativity]], [[Relationships]], [[Anxiety]], [[Therapy]], [[Grief]], [[Leadership]], [[Communication]], [[Mental health]], [[Vulnerability]]
+[[Resilience]], [[Social media]], [[Parenting]], [[Happiness]], [[Leadership]], [[Work-life balance]], [[Purpose]], [[Creativity]], [[Relationships]], [[Communication]], [[Anxiety]], [[Grief]], [[Therapy]], [[Entrepreneurship]], [[Mental health]]

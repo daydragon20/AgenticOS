@@ -14,4 +14,4 @@ afleveringen: 1
 - Een non-official-cover-agent (NOC) leeft 20 tot 30 jaar onder een gewone baan; bedrijven helpen de CIA hieraan mee uit patriottisme, terwijl officiële diplomaten na 2 tot 4 jaar vertrekken. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:31:57`
 
 ## Verwant
-[[Honeypot]], [[Social engineering]], [[Pillow talk]], [[Isolation]], [[Due diligence]], [[Reverse engineering]], [[Mirroring]], [[Communication]], [[Motivation]], [[Body language]], [[Backstopping]], [[Gaslighting]], [[Archetype]], [[Manipulation]], [[Dissociation]]
+[[Archetype]], [[Social engineering]], [[Information control]], [[Mirroring]], [[Gaslighting]], [[Espionage]], [[Reciprocity]], [[Communication]], [[Sleeper agent]], [[Honeypot]], [[Emotional dependency]], [[Sociopathy]], [[Pillow talk]], [[Love bombing]], [[Isolation]]

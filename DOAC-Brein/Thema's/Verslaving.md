@@ -3,16 +3,23 @@ type: thema
 ---
 # Verslaving
 
-39 afleveringen.
+46 afleveringen.
 
 ## Kernconcepten
-[[Addiction]], [[Therapy]], [[Resilience]], [[Grief]], [[Loneliness]], [[Childhood trauma]], [[Social media]], [[Shame]], [[Boundaries]], [[Trauma]], [[Self-worth]], [[Authenticity]], [[Sobriety]], [[Parenting]], [[Meditation]], [[Gratitude]], [[Work-life balance]], [[Emotional regulation]], [[Masculinity]], [[Mental health]], [[Spirituality]], [[Attachment style]], [[Creativity]], [[Dopamine]], [[Hedonic adaptation]], [[Integrity]], [[Identity]], [[Depression]], [[Anxiety]], [[Fame]], [[People pleasing]], [[Burnout]], [[Happiness]], [[Self-talk]], [[Forgiveness]], [[Twelve-step program]], [[Mentorship]], [[Self-esteem]], [[Imposter syndrome]], [[Fatherhood]]
+[[Addiction]], [[Loneliness]], [[Therapy]], [[Resilience]], [[Grief]], [[Dopamine]], [[Trauma]], [[Authenticity]], [[Childhood trauma]], [[Social media]], [[Shame]], [[Meditation]], [[Gratitude]], [[Boundaries]], [[Pornography addiction]], [[Self-worth]], [[Emotional regulation]], [[Masculinity]], [[Sobriety]], [[Parenting]], [[Work-life balance]], [[Attachment style]], [[Creativity]], [[Neuroplasticity]], [[Mental health]], [[Stress]], [[Forgiveness]], [[Spirituality]], [[Hedonic adaptation]], [[Artificial intelligence]], [[Integrity]], [[Identity]], [[Depression]], [[Anxiety]], [[Psychedelics]], [[Fame]], [[People pleasing]], [[Purpose]], [[Burnout]], [[Happiness]]
 
 ## Afleveringen
 - [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]]
 - [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]]
 - [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 - [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
+- [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
+- [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]]
+- [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]]
+- [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]]
+- [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]]
+- [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]]
+- [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]]
 - [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
 - [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
 - [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]

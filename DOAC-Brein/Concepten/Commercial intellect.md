@@ -13,4 +13,4 @@ afleveringen: 1
 - Caudwell was goed in alles maar niet de beste in alles; hij zocht per discipline iemand die beter was dan hij. Zijn zes kritieke succesfactoren zijn ambitie, drive, veerkracht, passie, commercieel inzicht en leiderschap, met commercieel inzicht en veerkracht als sterkste. — [[0124 - Phones 4u Founder The Pain Of Becoming A Billionaire John Caudwell]] `23:31`
 
 ## Verwant
-[[Mental health]], [[Delegation]], [[Philanthropy]], [[Purpose]], [[Ego]], [[Relationships]], [[PANSPANDAS]], [[Supplier dependency]], [[Lyme disease]], [[Generational trauma]], [[Leadership]], [[Resilience]], [[Self-criticism]], [[Work-life balance]], [[Employee motivation]]
+[[Philanthropy]], [[Mental health]], [[Incentive design]], [[Negotiation]], [[Empathy]], [[Relationships]], [[Entrepreneurship]], [[Lyme disease]], [[Change management]], [[Self-criticism]], [[Ego]], [[Work-life balance]], [[Burnout]], [[Happiness]], [[PANSPANDAS]]

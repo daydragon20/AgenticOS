@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 17
 ---
 # Dating
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een groot pijnpunt (geen zelfvertrouwen om iemand te ontmoeten of om weg te gaan); James vergelijkt het met marketing en prospecting. — [[0174 - James Smith Become Confident In 100 Minutes]]
@@ -13,6 +13,8 @@ afleveringen: 13
 - Voor hoogopgeleide vrouwen wordt de pool kleiner; ruimer kiezen en meer daten helpt. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]]
 - Perfectionisme en craving naar iets beters zijn de hoofdproblemen; breek patronen en wees kwetsbaar. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]]
 - In 2019 hield ze een jaar-van-de-liefde-experiment met ongeveer 50 dates omdat ze achterliep in dating. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
+- Daten is moeilijker geworden; vrouwen daten ouder en kiezen kieskeuriger, mannen hebben een plek nodig om uitmuntendheid te tonen. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
+- Aantrekking vraagt om algemene menselijke aantrekkingskracht en authentieke standaarden voorbij uiterlijk. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
 
 ## Advies
 - **Wees kwetsbaar op een eerste date op kleine, echte manieren.** — Zo bouw je echte verbinding zonder je wonden direct te dumpen. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `1:03:00`
@@ -35,6 +37,15 @@ afleveringen: 13
 - **Neem het initiatief en leer het verschil tussen nastreven en predatie.** — Het vermogen contact te initiëren is fundamenteel voor succes. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:22:07`
 - **Zoek een partner die jou aanvult, niet een kloon.** — Verschil is aantrekkelijk en maakt relaties gelukkiger; een partner meer als jezelf willen is egoïsme. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:05:20`
 - **Neem de tijd om te daten en probeer er een experiment van te maken als je achterloopt.** — Ze liep achter op dating en relaties. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:09:56`
+- **Wees de man met wie je zelf zou willen daten.** — Een man heeft een omgeving nodig om uitmuntendheid te tonen; afwijzing is beheersbaar en beide partijen komen er goed uit. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:42:04`
+- **Beperk porno, alcohol en wiet tot matig gebruik.** — Te veel van wat dan ook, ook porno, vermindert de drang om risico te nemen, te sporten en iemand te ontmoeten. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:44:39`
+- **Ga vaker uit, drink af en toe, en zoek toevallige ontmoetingen.** — Jonge mensen isoleren zich en worden eenzamer en minder empathisch; togetherness en toevallige ontmoetingen werken tegen eenzaamheid. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:43:38`
+- **Geef een tweede kop koffie aan een man die aardig is maar niet meteen vonkt.** — Aantrekking groeit vaak; driekwart van de langdurig gehuwde stellen zegt dat één van hen eerst veel meer geïnteresseerd was. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:43:06`
+- **Doe activiteitsdates als je gespannen bent.** — Bewegen maakt een brede houding natuurlijk. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `2:03:17`
+- **Gebruik een niet-generieke openingszin in sociale situaties.** — Vermijdt de vragen die zij al tienmiljoen keer hoorde en laat zien dat je veel mensen kent. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:42:10`
+- **Vul je agenda met een sociaal leven en eigen plannen.** — Het maakt je charismatischer, 'beschikbaarheid' is vaak onaantrekkelijk. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:46:18`
+- **Oefen afwijzing met een bewust 'nee'-doel.** — Succesvolle mensen hebben veel nee's overleefd; weerbaarheid tegen afwijzing is de vaardigheid. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:12:02`
+- **Ga in plaats van meteen af te haken naar een tweede date als de eerste 'oké' was.** — Slow burners, zoals Urys man, worden anders gemist. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `46:43`
 
 ## Inzichten
 - Kwetsbaar zijn bij daten betekent niet alle wonden meteen delen: een compliment, lachen om iemands grap, passie voor iets nerdy tonen of iets benoemen waar je aan werkt zijn kleine kwetsbare daden; naarmate iemand je beter kent kun je meer delen. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `1:01:25`
@@ -65,6 +76,16 @@ afleveringen: 13
 - Het onderscheid tussen nastreven en predatie is belangrijk; een man als initiatiefnemer in romantiek is volgens Galloway onderdeel van succes. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:21:34`
 - Zoek in een partner een aanvulling, geen kloon. Gelukkige huwelijken zijn vaak tussen een introvert en een extravert die elkaar waarderen. Dating-apps slagen slecht omdat ze mensen aan elkaar koppelen op gelijkheid: je krijgt je broer of zus, en verschil is aantrekkelijk. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:05:20`
 - Het gedrag van haar ouders gaf haar het idee dat een relatie pijn en afhankelijkheid betekent; daardoor ging ze jarenlang niet daten om niet als haar moeder te eindigen. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `12:05`
+- Jonge mannen gaan conservatiever, jonge vrouwen progressiever. Dat is ook een relatieprobleem: politiek is nu een genderkloof geworden en een extra reden om niet te daten of te paren. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `23:59`
+- De 'high heels effect'-analogie: vrouwen worden metaforisch steeds 'langer' (inkomen, opleiding, macht) en mannen 'korter', waardoor de pool van geschikte partners voor beide kleiner wordt. Mannen zonder vooruitzicht op een relatie ontsporen en steken energie in vapen, gaming en porno; vrouwen investeren in vriendschap en werk. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `28:11`
+- Seksuele motivatie is een grote drijfveer: Galloway zegt dat hij zijn studie afmaakte omdat hij hoopte vrouwen op de campus te ontmoeten; te veel porn als surrogaat vermindert de drang om te sporten, mooi te willen zijn en risico's te nemen. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:41:33`
+- Mannen zijn minder kieskeurig omdat de nadelen van seks voor hen kleiner zijn; uit onderzoek onder huwelijken van 30+ jaar zegt driekwart dat één partner in het begin veel meer geïnteresseerd was, vaak de man. Vrouwen kunnen dus beter een tweede kans geven aan een aardige man die zijn kwaliteiten kan tonen. ⚠️ — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:43:06`
+- Wat vrouwen volgens Houpert aantrekkelijk vinden: algemene menselijke aantrekkingskracht (vult ze gaten in het gesprek aan?), overtuiging die niet breekt bij een koele start, een eerste zin die niet generiek is, en authentieke standaarden voorbij uiterlijk. ⚠️ — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:41:38`
+- Mannen met maar één standaard (uiterlijk) zetten de vrouw op een voetstuk; wie communiceert dat hij meer waardeert (humor, affectie) verschuift de machtsbalans. ⚠️ — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:43:44`
+- Niet beschikbaar zijn voor iemand in de eerste dagen werkt, maar alleen als het waar is: vul je agenda en bouw een leven op in plaats van spelletjes spelen. ⚠️ — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:46:18`
+- Meer dan 50% van de 18-24-jarige mannen heeft nooit een vrouw persoonlijk uitgevraagd (Pew); sinds 2017 is online de belangrijkste manier om partners te ontmoeten. Ury ziet dat mensen niet durven benaderen uit angst voor 'creepy' en virale schaamvideo's. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:14:05`
+- Veel mannen denken dat ze perfect moeten zijn, maar vrouwen verwachten vooral inspanning: de naam van haar beste vriendin onthouden, vragen hoe haar vergadering ging, een doordachte date plannen. Daarmee zit je al boven 90% van de mannen. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:21:21`
+- Aantrekkelijke mannen die kunnen kiezen krijgen vaak beslissingsverlamming; sommigen zijn op 40 nog ongetrouwd en onderschatten de opportuniteitskosten van kinderen. Voor vrouwen is leeftijd sneller een nadeel dan voor mannen. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:26:29`
 
 ## Protocollen
 - **Kwetsbaar zijn bij daten**: Begin met kleine echte daden: een compliment, lachen om een grap, een passie of nerdy hobby delen, iets benoemen waar je aan werkt. → Vermijd de PR-versie en zelfkritiek om de ander voor te zijn. → Deel diepere onzekerheden naarmate de ander je beter kent. → Onthul niet al je wonden meteen. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `1:03:00`
@@ -73,4 +94,4 @@ afleveringen: 13
 - **Zoveel mogelijk toevallige contacten voor een partner**: Accepteer altijd uitnodigingen voor etentjes → Praat met mensen in de koffierij en spreek interesse uit → Vraag iemand die je leuk vindt voor een koffie → Geef geen balans meer op voor die periode en investeer je overige energie in veel willekeurige contacten — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `26:33`
 
 ## Verwant
-[[Parenting]], [[Purpose]], [[Relationships]], [[Resilience]], [[Alcohol]], [[Communication]], [[Trauma]], [[Vulnerability]], [[Empathy]], [[Mental health]], [[Anxiety]], [[Therapy]], [[Social media]], [[Loneliness]], [[Gratitude]]
+[[Parenting]], [[Relationships]], [[Communication]], [[Resilience]], [[Purpose]], [[Loneliness]], [[Vulnerability]], [[Empathy]], [[Trauma]], [[Attraction]], [[Confidence]], [[Alcohol]], [[Social media]], [[Authenticity]], [[Mental health]]

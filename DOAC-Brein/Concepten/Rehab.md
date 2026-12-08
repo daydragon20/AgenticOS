@@ -19,4 +19,4 @@ afleveringen: 1
 - **Herstelsteun voor iemand met een verslaving**: Wees eerlijk over je worsteling (overgave) → Ga naar 12-stappenmeetings → Zoek een sponsor en werk de stappen → Volg therapie en laat je mentale gezondheid beoordelen → Help andere verslaafden — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `14:41`
 
 ## Verwant
-[[Surrender]], [[Twelve-step program]], [[Ego]], [[Fentanyl]], [[Exercise]], [[Service]], [[Rock bottom]], [[Al-Anon]], [[Authenticity]], [[Victimhood]], [[Gaslighting]], [[Creativity]], [[Compassion]], [[Fear of missing out]], [[Trauma]]
+[[Fear of missing out]], [[Authenticity]], [[Gratitude]], [[Instant gratification]], [[Addiction]], [[ADHD]], [[Social media]], [[Family communication]], [[Enabling]], [[Gaslighting]], [[Trauma]], [[Ego]], [[Exercise]], [[Al-Anon]], [[Relapse]]

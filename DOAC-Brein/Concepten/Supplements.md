@@ -1,19 +1,21 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Supplements
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een optimaal dieet zou geen supplementen mogen vragen. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]]
 - Meestal niet nodig, niet gereguleerd, kunnen bijwerkingen en interacties hebben en leiden af van wat werkt. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
+- Overschat: slaap, stress, krachttraining en beweging zijn de grote rotsen. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
 - Volgens de gast net zo gevaarlijk als medicijnen zonder kennis; alleen nemen bij een aanwijsbaar probleem en met logboek. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 
 ## Advies
 - **Verbeter herstel met voeding, hydratatie, mindfulness en vaste tijden.** — De verkeerde supplementen zijn erger dan geen; routine laat het lichaam sneller herstellen. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `1:00:29`
 - **Gebruik alleen supplementen met een specifieke medische reden.** — Weinig bewijs, ongereguleerd, bijwerkingen en geldverspilling. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `58:51`
+- **Gebruik whey- of caseine-eiwit als het handig is, maar zie het als voedsel.** — Niet verplicht, wel handig. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:16:27`
 - **Probeer eerst gedragsmatige slaapmaatregelen en laat supplementen weg als die genoeg zijn.** — Als dat al werkt, is verder prutsen met supplementen overbodig. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:25:08`
 - **Neem geen supplementen, zeker geen vitamine D, als er niets mis met je is.** — Supplementen zijn volgens de gast net zo riskant als medicijnen. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:29:48`
 - **Houd een logboek bij van je klachten wanneer je begint met suppleren.** — Mensen vergeten dat klachten bestonden als ze weg zijn en denken dan dat het niet werkt. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:29:17`
@@ -29,8 +31,11 @@ afleveringen: 4
 - Drie schaden van supplementen: ze werken meestal niet, je slaat gezonde dingen over omdat je een shortcut denkt te hebben, en je besteedt beperkt zorgbudget aan dure beloftes in plaats van echte behandeling. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `59:22`
 - Supplementen hebben bijwerkingen en interacties met medicijnen; te veel B-vitamines of antioxidanten kunnen pro-inflammatoir worden. Ze zijn niet FDA-gereguleerd: tests halen producten uit de schappen met ontbrekende ingrediënten of 5-10x het label (bijvoorbeeld vitamine A). ⚠️ — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:00:24`
 - Zonder goedkeuring kun je een 'wonderformule' verkopen zolang je geen ziekteclaim maakt en buzzwords gebruikt (immuunondersteuning, natuurlijk); dat levert veel geld op. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:02:30`
+- Pre-workout en cafeine zijn optioneel; bovengrens waar gezondheidsproblemen kunnen beginnen is ongeveer 1000 mg cafeine per dag; sommige pre-workouts bevatten 250-550 mg per portie. Begin met zo weinig mogelijk dat je op gang helpt. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `49:34`
+- Creatine laden is onnodig: met 20 g per dag zit je in 4-5 dagen op niveau, met 5 g per dag in 7-10 dagen; omdat je het maanden of levenslang neemt maakt dat niets uit. Creatine geeft ongeveer 2 kg waterretentie en helpt niet bij afvallen. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:14:52`
+- Supplementen zijn zwaar overschat en horen niet bij de top 10 van belangrijke dingen; de grote rotsen zijn voldoende slaap, stressbeheer, consequent krachttrainen en veel beweging. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:16:27`
 - Vitamines zijn een vorm van biohacking en even gevaarlijk als medicijnen; wie niet weet wat hij doet, krijgt dezelfde klachten terug of erger. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `19:19`
 - Studies met een vaste D-dosis (bijv. 4.000 IE) zonder bloedspiegel, seizoen of zonblootstelling gemeten zijn slecht opgezet, want hormonen horen in een smalle band te blijven. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `47:39`
 
 ## Verwant
-[[Sleep]], [[Longevity]], [[Exercise]], [[Resilience]], [[REM sleep]], [[Autonomic nervous system]], [[Sleep apnea]], [[Gut microbiome]], [[Nicotine]], [[Sauna]], [[Emotional regulation]], [[Competition]], [[Alcohol]], [[Behavior change]], [[Feedback]]
+[[Sleep]], [[Longevity]], [[Gratitude]], [[Autonomic nervous system]], [[Exercise]], [[Motivation]], [[Resilience]], [[Recovery]], [[REM sleep]], [[Calories in calories out]], [[Resistance training]], [[Sleep apnea]], [[Gut microbiome]], [[Trauma]], [[Nicotine]]

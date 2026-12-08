@@ -12,4 +12,4 @@ afleveringen: 1
 - Blessurepreventie komt niet van stretchen, mobiliteit of warming-up maar van slaap, stressreductie en passend beheer van trainingsbelasting. ⚠️ — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `2:10:06`
 
 ## Verwant
-[[Sarcopenia]], [[Artificial sweetener]], [[Mindfulness]], [[Adherence]], [[Creatine]], [[Exercise]], [[Ketogenic diet]], [[Basal metabolic rate]], [[Visceral fat]], [[Progressive overload]], [[Sleep]], [[Motivation]], [[NEAT]], [[Binge eating]], [[Appetite regulation]]
+[[Sleep]], [[Calorie deficit]], [[Basal metabolic rate]], [[Accountability]], [[Hypertrophy]], [[Gut microbiome]], [[Progressive overload]], [[Visceral fat]], [[Habit identity]], [[Intermittent fasting]], [[NEAT]], [[Healthy user bias]], [[Trauma]], [[GLP-1 agonist]], [[Exercise]]

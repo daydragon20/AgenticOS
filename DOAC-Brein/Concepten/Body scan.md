@@ -19,4 +19,4 @@ afleveringen: 1
 - **Lichaamsscan**: Sluit je ogen en haal diep adem → Scan je lichaam van kruin tot tenen → Voel waar het pijn doet → Vraag je af hoe effectief je zou zijn zonder die pijn — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:03:32`
 
 ## Verwant
-[[Meetings]], [[Comfort zone]], [[Scarcity vs abundance]], [[Purpose]], [[Relationships]], [[Grief]], [[Artificial intelligence]], [[Intuition]], [[Communication]], [[Social connection]], [[Boundaries]], [[Sleep]], [[Time]], [[Parenting]], [[Creativity]]
+[[Noise]], [[Priorities]], [[Gratitude]], [[Status]], [[Focus]], [[Limit, learn, lesson]], [[Panic]], [[Sleep]], [[Meetings]], [[Parasympathetic nervous system]], [[Pareto principle]], [[Longevity]], [[Relationships]], [[Anticipation of threat]], [[Time]]

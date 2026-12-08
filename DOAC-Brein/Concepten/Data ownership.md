@@ -17,4 +17,4 @@ afleveringen: 1
 - Er bestaat nog geen 'aspirationele GPS' waarin jij een doel stelt (zoals 194 pond op een datum) en een systeem dat van jou is je daarheen leidt. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]] `59:28`
 
 ## Verwant
-[[Competition]], [[Artificial intelligence]], [[Future thinking]], [[Parenting]], [[Creativity]], [[Fatherhood]], [[Anxiety]], [[Humility]], [[Mentorship]], [[Mental health stigma]], [[ADHD]], [[Distortion]], [[Likeness rights]], [[Shame and guilt]], [[Entrepreneurship]]
+[[Fear of judgment]], [[Likeness rights]], [[Future thinking]], [[Generative AI]], [[Legacy]], [[ADHD]], [[Humility]], [[Entrepreneurship]], [[Fatherhood]], [[Distortion]], [[Shame and guilt]], [[Parenting]], [[Relationship]], [[Anxiety]], [[Artificial intelligence]]

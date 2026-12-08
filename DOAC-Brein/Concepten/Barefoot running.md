@@ -20,4 +20,4 @@ afleveringen: 1
 - **Voeten versterken en plantaire fasciitis aanpakken**: Gebruik zolen tijdelijk voor de pijn → Doe voetdoming-oefeningen → Draag soepele, minimale schoenen zonder boogsteun → Loop vaak blootsvoets → Verhoog het aandeel geleidelijk, niet te snel — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `54:01`
 
 ## Verwant
-[[Workplace]], [[Senescence]], [[Sarcopenia]], [[Cancer]], [[Running]], [[Steps]], [[Hypertension]], [[Sedentary behavior]], [[Diet]], [[Exercise]], [[Aging]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]], [[Genetics]]
+[[Prevention]], [[Sugar]], [[Strength training]], [[Mismatch disease]], [[Evolutionary medicine]], [[Sleep]], [[Habit formation]], [[Workplace]], [[Blood sugar]], [[Muscle mass]], [[Diet]], [[Dysevolution]], [[Steps]], [[Commitment contract]], [[Running]]

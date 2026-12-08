@@ -13,4 +13,4 @@ afleveringen: 1
 - Kleine, schijnbaar triviale ontmoetingen op kantoor (een praatje, een grap, een babbel) vormen volgens Jane Jacobs een sociale infrastructuur: de som is niet triviaal maar een web van veiligheid dat ons menselijk maakt. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]] `28:10`
 
 ## Verwant
-[[Emotional regulation]], [[Kindness economy]], [[Mental health]], [[Mindfulness]], [[Purpose]], [[Business]], [[Relationships]], [[Ego]], [[Innovation]], [[Grief]], [[Loneliness]], [[Anger]], [[Intuition]], [[High street]], [[Sustainability]]
+[[Consumerism]], [[Labels]], [[Authenticity]], [[Feminine energy]], [[Gratitude]], [[Family]], [[Mental health]], [[Joy]], [[Environment]], [[Business]], [[Human connection]], [[Relationships]], [[Philosophy]], [[Work culture]], [[Social media]]

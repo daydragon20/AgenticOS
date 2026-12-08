@@ -14,4 +14,4 @@ afleveringen: 1
 - Luxe voor een betaalbare prijs is haar heilige graal: ze houdt van kwaliteit maar niet van de uitsluiting die bij luxeprijzen hoort. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `59:47`
 
 ## Verwant
-[[Idea filtering]], [[Deathbed test]], [[Retail]], [[Exit strategy]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Innovation]], [[Delegation]], [[Grief]], [[Exercise]], [[Sales]], [[Self-belief]], [[Employee retention]], [[Entrepreneurial mindset]]
+[[Pattern recognition]], [[Gratitude]], [[Retail]], [[Behavioral economics]], [[Employee retention]], [[Risk taking]], [[Curiosity]], [[Relationships]], [[Deathbed test]], [[Lifetime value]], [[Product-market fit]], [[Management]], [[Customer experience]], [[Agency]], [[Identity]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Een ramp is nooit alleen van de patiënt: het werkt als een domino-effect op familie, ook op haar 14-jarige broer, en iedereen verwerkt dat anders. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]] `48:27`
 
 ## Verwant
-[[Amputation]], [[Forgiveness]], [[Hyperbaric oxygen therapy]], [[Vulnerability]], [[Suicidal ideation]], [[Peer support]], [[Purpose]], [[Women's health advocacy]], [[Healthcare inequality]], [[Toxic shock syndrome]], [[Tampon safety]], [[Resilience]], [[Depression]], [[Acceptance]], [[Prosthetics]]
+[[Women's health advocacy]], [[Disability stigma]], [[Prosthetics]], [[Healthcare inequality]], [[Purpose]], [[Acceptance]], [[Forgiveness]], [[Vulnerability]], [[Peer support]], [[Toxic shock syndrome]], [[Suicidal ideation]], [[Sepsis]], [[Depression]], [[Hyperbaric oxygen therapy]], [[Tampon safety]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 12
 ---
 # Cancer
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Borstkanker (2016), terugkeer als stadium vier, nu in 'uitstekende remissie'. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]]
@@ -12,6 +12,9 @@ afleveringen: 9
 - Volgens hem een ziekte van overvloedige energie; cellen concurreren om energie en meer hormonen verhogen risico. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]]
 - De meeste meta-analyses zien lagere incidentie bij koffiedrinkers, niet universeel. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]]
 - Ontstaat door zelfzuchtige cellen na mutaties; sterk gerelateerd aan energieoverschot, hormoonniveaus en toxines. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]]
+- Kanker beschreven als één type ziekte met een gemeenschappelijke energiestoornis, ongeacht het orgaan. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]]
+- Kanker wordt volgens de gast sterk door omgeving bepaald, niet alleen door genen; de incidentie schuift naar jongere leeftijden. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]]
+- Elke dag ontstaan 10.000 DNA-fouten (microscopische kankers) in het lichaam; kanker wordt pas een ziekte als de afweer ze niet opruimt. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
 - Volgens de gast een mitochondriale stofwisselingsziekte met ongecontroleerde celgroei, geen primair genetische ziekte. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 - Ziekte die kan ontstaan als herprogrammering te ver doorschiet en cellen embryonaal worden; ook genoemd als gevolg van verschuivende epigenetische schakelaars. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]]
 
@@ -35,6 +38,28 @@ afleveringen: 9
 - Kanker is deels onvermijdelijk (komt voor in alle meercellige dieren), maar is sterk energie-gerelateerd: meer eten, inactiviteit, hoge insuline en blootstelling aan carcinogenen verhogen het risico. Rijkere landen hebben meer kanker. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `53:18`
 - Een gemiddelde moderne vrouw heeft ± 350-500 menstruatiecycli in haar leven, een jager-verzamelaar rond 50. Elke cyclus is een golf van oestrogeen en progesteron, wat het risico op borstkanker verhoogt. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `56:26`
 - Suiker is kankervoedend; ze noemt ook bewerkt vlees, suikerrijke ontbijtgranen, giftige oliën, donuts en pakjes yoghurt als slecht voor kinderen. Ze verwijst naar een studie die bewerkt vlees aan leukemie bij kinderen koppelde, maar kent de details niet. ⚠️ — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:04:32`
+- Seyfried noemt kanker een wereldwijde epidemie die erger wordt zonder grote daling van sterfte; in de VS 1.700 doden per dag (ca. 70 per uur), volgens cijfers van de American Cancer Society. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `02:33`
+- De 30-33% daling in kankersterfte sinds de jaren 90 komt volgens de gast door minder roken (preventie), niet door betere behandeling. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `05:43`
+- Alle kankers hebben één gemeenschappelijk kenmerk: ze zijn afhankelijk van energie zonder zuurstof (gisting), ongeacht het orgaan. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `07:16`
+- Overgang van normale cel naar kankercel gebeurt niet in één klap maar door chronische schade aan de mitochondriën; een snelle breuk zou de cel doden. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `16:36`
+- Kanker was volgens waarnemers als Albert Schweitzer extreem zeldzaam bij traditioneel levende Afrikanen, Arctische volken en aboriginals, en nam toe met moderne leefstijl. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `21:52`
+- Vroege kanker (onder 50) steeg met ca. 80% tussen 1990 en 2019 (BMJ Oncology, genoemd door host) terwijl er veel geld in onderzoek ging. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `41:00`
+- Een gezonde dertiger kan zonder kanker de Paleolithic zone zoeken door lage GKI; dat zou kanker voorkomen omdat mitochondriën gezond blijven. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `54:23`
+- Erfelijke kankers (kiembaanmutaties) bestaan, maar familiegeschiedenis komt vaak door gedeelde omgeving; echt genetisch zijn ziekten als Huntington en Tay-Sachs. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `1:11:59`
+- Hormoonverstorende stoffen worden gekoppeld aan kinderleukemie, neurologische ontwikkelingsachterstand, obesitas bij kinderen en verergering van ADHD en autisme; studies correleren gemeten stoffen in urine/bloed met de ernst. ⚠️ — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `18:43`
+- Kanker is volgens de gast niet alleen genetisch; omgeving en leefstijl (ook van voorouders) bepalen of een aanleg zoals BRCA tot ziekte leidt, en de kankerleeftijd schuift naar eerder. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `32:12`
+- In een studie verwijderden vrouwen zonder borstkanker 28 dagen ftalaat- en soortgelijke ingrediënten uit huidverzorging, deodorant en shampoo; de expressie van borstkankergenen in borstweefsel daalde daarna. Details van de studie noemt ze niet precies. ⚠️ — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `33:18`
+- PFAS worden gekoppeld aan nier- en teelbalkanker, schildklierproblemen, miskraam, vroeggeboorte, pre-eclampsie, obesitas, endometriose en PCOS; iedereen heeft PFAS in het lichaam, maar of ze schaden hangt af van de totale belasting. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `52:37`
+- Antitranspirant bevat aluminiumzouten die zweetkanalen blokkeren; aluminium werkt in het lichaam als oestrogeen en de gast noemt een verhoogd risico op borstkanker bij jonge meisjes dat antitranspirant gebruiken. ⚠️ — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:14:26`
+- Producten voor zwarte vrouwen bevatten meer hormoonverstorende stoffen (Harvard Health: ca. 50% tegenover ongeveer 7% voor witte vrouwen); de gast noemt dit environmental injustice en ziet zwarte vrouwen met het hoogste risico op borstkanker onder de 40. ⚠️ — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:25:56`
+- Wierook geeft volgens de gast meer ultrafijne deeltjes en vervuiling dan sigarettenrook; kanker komt vaker voor bij tempelwerkers en bijna drie keer vaker bij kinderen van ouders die thuis wierook branden. ⚠️ — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:37:18`
+- Het lichaam maakt bij het kopiëren van 40 biljoen cellen dagelijks ongeveer 10.000 DNA-fouten die niet worden opgemerkt; elk is een microscopische kanker. We worden er niet ziek van omdat ingebouwde verdedigingssystemen ze opruimen, als een politieauto die criminelen oppakt. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `08:21`
+- Kanker die je kunt voelen (bijvoorbeeld 1 cm in de borst) heeft al ongeveer een miljard cellen en vraagt 100 miljoen bloedvaten; je hebt dus een goede immuunrespons nodig, niet alleen chemo of hormoontherapie. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `12:31`
+- Zodra één bloedvat een kleine tumor raakt, groeit die in twee weken 16.000 keer (labonderzoek). Voeding en leefstijl die immuniteit en angiogenese ondersteunen verlagen daarom het kankerrisico. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `14:04`
+- De incidentie van kanker op jonge leeftijd steeg wereldwijd met ongeveer 80% tussen 1990 en 2019 volgens een aangehaald artikel; colorectale kanker bij 25-49-jarigen nam in 24 landen toe. Li vermoedt een combinatie van meer schadelijke blootstellingen en verzwakte verdediging. ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `30:10`
+- Bewerkte vleeswaren (salami, bologna, vleeswaren) worden door de WHO als kankerverwekkend beschouwd en zijn gelinkt aan darmkanker; dagelijks gebruik geeft de darm langdurige blootstelling. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `47:45`
+- Immunotherapie wekt het eigen immuunsysteem. Een gepersonaliseerd peptidevaccin (sequencen van tumor en normaal weefsel, AI filtert de 'smoking gun'-mutaties, print een eiwit en spuit dat in) liet bij meer dan 100 glioblastoompatiënten in Nature Communications zien dat sommigen overleven en kankervrij blijven. ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:03:17`
+- Bij 3.000 normaal gebouwde Zweedse vrouwen (Cornell) had wie te veel lichaamsvet had volgens DEXA over 13 jaar een drievoudig risico op borstkanker, gekoppeld aan hogere ontstekingsmarkers; visceraal vet is gekoppeld aan 14 andere kankers. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:32:29`
 - Kanker en alle chronische ziekten zouden voortkomen uit schade aan de mitochondrien; als dat organel onder chronische stress ten onder gaat, ontstaat ofwel celdood (bijv. neuronen bij Parkinson) ofwel compenserende fermentatie met ongeremde groei (kanker). ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `00:31`
 - Verschillende oorzaken van kanker (carcinogenen, virussen, chronische ontsteking, intermitterende hypoxie, zeldzame kiemlijnmutaties) hebben een gemeenschappelijk mechanisme: ze beschadigen de energieproductie van de mitochondrien. Zo lost de gast de door Szent-Gyorgyi geformuleerde 'oncogene paradox' op. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `14:28`
 - Onder de elektronenmicroscoop zijn de mitochondrien in kankercellen vervormd met ontbrekende cristae ('spookmitochondrien'); structuur bepaalt functie, dus de energieproductie moet wel gestoord zijn. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `20:38`
@@ -45,5 +70,8 @@ afleveringen: 9
 - Een echte controle van studies die zeggen dat kankercellen vetzuren of ketonen verbranden, wijst volgens de gast steeds uit dat er toch glucose en glutamine in het kweekmedium zat. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:36:19`
 - Het risico van herprogrammering is dat een te hoge dosis de cel in een embryo verandert en kanker veroorzaakt; wat nu nog resteert is een engineeringvraag naar de juiste dosis en cellen. Hij verwacht binnen enkele jaren menselijke trials. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:41:50`
 
+## Protocollen
+- **Gepersonaliseerd kankervaccin (peptidevaccin)**: Neem een biopsie van de tumor en sequenceer het volledige genoom, plus normaal bloed/cellen → Laat AI/machine learning de normale mutaties aftrekken zodat ongeveer enkele honderden 'smoking gun'-mutaties overblijven → Kies mutaties en koppel ze aan elkaar (pearl necklace) → Print het als eiwit en injecteer het onder de huid om het eigen immuunsysteem te trainen — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:03:17`
+
 ## Verwant
-[[Sleep]], [[Relationships]], [[Communication]], [[Resilience]], [[Exercise]], [[Forgiveness]], [[People pleasing]], [[Purpose]], [[Grief]], [[Parenting]], [[Leadership]], [[Trauma]], [[Networking]], [[Legacy]], [[Passion]]
+[[Sleep]], [[Exercise]], [[Microplastics]], [[Relationships]], [[Communication]], [[Resilience]], [[Habit]], [[Inflammation]], [[Diet]], [[Gut microbiome]], [[Intermittent fasting]], [[Cortisol]], [[Ketogenic diet]], [[Mitochondria]], [[People pleasing]]

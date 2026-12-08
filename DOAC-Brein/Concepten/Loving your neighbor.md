@@ -18,4 +18,4 @@ afleveringen: 1
 - Liefde vraagt verantwoording: zoals je een vriend de autosleutels afneemt als hij dronken wil rijden, zo houd je een politieke tegenstander aan zijn gedrag, ook als dat vijandig lijkt. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `1:20:42`
 
 ## Verwant
-[[Checks and balances]], [[Campaign finance reform]], [[Term limits]], [[Wealth inequality]], [[Systemic reform]], [[Gerrymandering]], [[AI dividend]], [[Labor union]], [[Artificial intelligence regulation]], [[Child tax credit]], [[Carried interest loophole]], [[Crony capitalism]], [[Powell Memo]], [[Wealth tax]], [[Job displacement]]
+[[Health care monopoly]], [[Tax policy]], [[Wealth tax]], [[Labor union]], [[AI dividend]], [[Term limits]], [[Crony capitalism]], [[Campaign finance reform]], [[Wealth inequality]], [[Systemic reform]], [[Faith]], [[Job displacement]], [[Artificial intelligence regulation]], [[Powell Memo]], [[Checks and balances]]

@@ -25,4 +25,4 @@ afleveringen: 4
 - Wie stress zelf opzoekt (kou, vasten, bewuste inspanning) bouwt een buffer; wie niet naar de kou gaat, krijgt de kou toch. Een lichaam dat sterk van binnen is, kan stress beter aan. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:01:08`
 
 ## Verwant
-[[Intermittent fasting]], [[Circadian rhythm]], [[Ketogenic diet]], [[Melatonin]], [[Sleep]], [[Caffeine]], [[Protein]], [[Insulin resistance]], [[Dementia]], [[Chronic stress]], [[Meditation]], [[Breathwork]], [[Autonomic nervous system]], [[Carbon dioxide]], [[Sauna]]
+[[Intermittent fasting]], [[Sleep]], [[Circadian rhythm]], [[Chronic stress]], [[Caffeine]], [[Melatonin]], [[Protein]], [[Insulin resistance]], [[Dementia]], [[Ketogenic diet]], [[Autonomic nervous system]], [[Meditation]], [[Breathwork]], [[Carbon dioxide]], [[Cholesterol]]

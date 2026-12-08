@@ -18,4 +18,4 @@ afleveringen: 2
 - Online haat raakte hem eerst en maakte hem kwaad, tot hij zag dat een beledigende reageerder een oninteressante onbekende was. Mensen die trollen zijn zelf ongelukkig en projecteren dat op wie slaagt; sindsdien hindert het hem niet meer. — [[0159 - Chris Eubank Jr. Opens Up About His Grief, Living In His Father’s Shadow]] `1:04:55`
 
 ## Verwant
-[[Mental health]], [[Confidence]], [[Regret]], [[Happiness]], [[Social comparison]], [[Grief]], [[Identity]], [[Jealousy]], [[Purpose]], [[Education system]], [[Communication]], [[Hedonic adaptation]], [[Preventive therapy]], [[Authenticity]], [[Self-fulfilling prophecy]]
+[[Social comparison]], [[Regret]], [[Identity]], [[Grief]], [[Confidence]], [[Mental health]], [[Happiness]], [[Authenticity]], [[Control]], [[Long-term success]], [[Human connection]], [[Social media]], [[Extrinsic motivation]], [[Online anonymity]], [[Loss of control]]

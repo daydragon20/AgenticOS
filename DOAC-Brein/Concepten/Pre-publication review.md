@@ -1,0 +1,20 @@
+---
+type: concept
+afleveringen: 1
+---
+# Pre-publication review
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Het DOPSR-proces waarmee voormalig overheidspersoneel boeken laat toetsen; zijn boek duurde bijna een jaar met redacties. — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]]
+
+## Advies
+- **Ga door de wettelijke toetsing als je gevoelige ervaringen publiceert.** — Zo blijf je legaal en vermijd je gevangenisstraf. — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `32:00`
+
+## Inzichten
+- Hij mag nu zeggen dat de overheid exotisch materiaal bezit dat niet door ons lijkt gemaakt; dat werd pas toegestaan na de toetsing van zijn boek, daarvoor had hij getekend nooit hierover te spreken, met gevangenisstraf als risico. ⚠️ — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `41:51`
+- Het boek ging bijna een jaar door de DOPSR-toetsing en bevat zwartgemaakte delen; zo blijft hij legaal en vermijdt hij gevangenisstraf. — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `32:00`
+
+## Verwant
+[[Threat assessment]], [[Military-industrial complex]], [[Hypersonic velocity]], [[Open-mindedness]], [[Scale of the universe]], [[Intelligence sharing]], [[Anthropomorphism]], [[Stigma]], [[AATIP]], [[Pale blue dot]], [[Classified information]], [[Instantaneous acceleration]], [[UAP]], [[Observables]], [[Fear]]

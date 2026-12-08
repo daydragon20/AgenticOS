@@ -24,4 +24,4 @@ afleveringen: 3
 - Tienermeisjes zijn extreem gevoelig voor wat sociaal normaal is (mode, slang, besmettelijke aandoeningen). Daardoor is het idee dat preuts zijn cringe is zo sterk doorgedrongen dat meisjes zeggen vernederende of kwetsende seks te hebben toegelaten om cool te lijken. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `21:57`
 
 ## Verwant
-[[Parenting]], [[Forgiveness]], [[Rehabilitation]], [[Mental health]], [[Institutionalisation]], [[Racism]], [[Prison reform]], [[Miscarriage of justice]], [[Hope]], [[Fatherhood]], [[Childhood trauma]], [[Wrongful conviction]], [[Resilience]], [[Love]], [[Media]]
+[[Parenting]], [[Mental health]], [[Hope]], [[Role models]], [[Forgiveness]], [[Judgment]], [[Agency]], [[Identity]], [[Childhood trauma]], [[Media]], [[Fatherhood]], [[Prison reform]], [[Education]], [[Wrongful conviction]], [[Resilience]]

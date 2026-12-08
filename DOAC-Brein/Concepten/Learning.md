@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 16
 ---
 # Learning
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Leren is een van de grootste bronnen van plezier en geld kan er niets aan versnellen. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]]
 - Leren en onzekerheid verslaan constante gemakkelijke beloning; mensen kiezen het spel met iets te leren. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]]
+- De output van het leven is leren; je leert altijd, de vraag is of het is wat je wilt. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
 
 ## Advies
 - **Neem bouwstenen over van verschillende mensen die in iets uitblinken.** — Je kunt niemand helemaal kopieren; combineren geeft een kans om verder te komen dan de besten. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `27:15`
@@ -19,6 +20,7 @@ afleveringen: 14
 - **Besteed na elk uur podcast of boek een uur aan toepassen.** — Leren is niet hetzelfde als luisteren; zonder toepassing verandert niets. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `36:44`
 - **Maak iemand eerst 10 tot 15 procent deskundig om nieuwsgierigheid te wekken.** — Vanaf nul zie je niet wat interessant is. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `44:24`
 - **Leer nieuwe dingen buiten je routine als je in midlife vastloopt.** — Vooruitgang en leren zijn essentieel voor geluk en het vult het gebrek aan variatie. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `35:20`
+- **Blijf nieuwe dingen leren in je werk.** — Stagnatie verhoogt Alzheimerrisico. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:53:53`
 - **Leer als jongere met agents werken.** — Wie het doet is veel productiever dan wie het niet doet. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `43:38`
 - **Schrijf op wat je niet begrijpt en zoek iemand die het uitlegt als je in een nieuw vakgebied stapt.** — Hij kwam als literatuurstudent bij JP Morgan en moest de taal van de rente leren. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `1:56:08`
 
@@ -43,7 +45,10 @@ afleveringen: 14
 - Lezen is meer activerend dan video kijken doordat je visualiseert, in je eigen tempo gaat en associaties maakt met je eigen leven. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `30:06`
 - Verveling is zo aversief dat mensen zich liever een schok toedienen dan niets doen (studie in Science). ⚠️ — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `44:16`
 - Als je de dommerik van de kamer bent, wees er dan blij mee: je kunt luisteren en leren, en je hoeft niet te doen alsof je alles weet. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:24:04`
+- Wie een baan heeft zonder nieuw leren heeft een hoger risico op Alzheimer; blijf leren op het werk. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:53:53`
+- De waarde van een vaardigheid is het verschil: wie $50.000 verdient en kan leren een miljoen te verdienen verliest elk jaar $950.000; beoordeel opleiding naar dat verschil, niet naar wat je nu in je portemonnee hebt. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:35:13`
+- Entertainers houden aandacht vast, educators veranderen gedrag; educatie is tijd kopen omdat je ervaring van anderen consumeert. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:38:50`
 - Jongeren moeten agents leren; wie het doet is veel productiever. Met een smartphone of bibliotheek-pc is geen vraag onbeantwoord, maar je moet tijd nemen om te lezen en betere vragen te stellen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `43:08`
 
 ## Verwant
-[[Leadership]], [[Relationships]], [[Parenting]], [[Entrepreneurship]], [[Exercise]], [[Communication]], [[Motivation]], [[Resilience]], [[Creativity]], [[Career]], [[Vulnerability]], [[Purpose]], [[Depression]], [[Happiness]], [[Hiring]]
+[[Leadership]], [[Parenting]], [[Relationships]], [[Exercise]], [[Happiness]], [[Entrepreneurship]], [[Communication]], [[Motivation]], [[Career]], [[Resilience]], [[Purpose]], [[Hiring]], [[Work-life balance]], [[Vulnerability]], [[Creativity]]

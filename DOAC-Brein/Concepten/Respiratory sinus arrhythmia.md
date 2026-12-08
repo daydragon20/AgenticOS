@@ -16,4 +16,4 @@ afleveringen: 1
 - Een lange uitademing verlaagt de hartslag via respiratory sinus arrhythmia en signaleert veiligheid; zo kun je het zenuwstelsel 'foppen'. Bij sommigen daalt de bloeddruk 10 tot 15 punten na enkele minuten anders ademen. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:11:34`
 
 ## Verwant
-[[Sleep apnea]], [[Vagus nerve]], [[Heart rate variability]], [[Email apnea]], [[Diabetes]], [[Nasal breathing]], [[Industrial food]], [[BOLT score]], [[Hyperventilation]], [[Facial development]], [[Indoor air quality]], [[Sleep]], [[Posture]], [[Asthma]], [[Lung capacity]]
+[[Heart rate variability]], [[Diabetes]], [[Sympathetic nervous system]], [[Diaphragm]], [[Sleep]], [[Parasympathetic nervous system]], [[Lung capacity]], [[Longevity]], [[ADHD]], [[Industrial food]], [[Cognitive performance]], [[Hyperventilation]], [[Carbon dioxide]], [[BOLT score]], [[Vagus nerve]]

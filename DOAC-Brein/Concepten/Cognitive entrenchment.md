@@ -19,4 +19,4 @@ afleveringen: 1
 - Pixar had in 2000 de lat al hoog en haalde toch een onbewezen regisseur (Brad Bird) die een groep dwarse misfits kreeg; De Incredibles kwam in 3 jaar, onder budget en werd de succesvolste film. Succesvolle organisaties hebben het minste vermogen zichzelf te verstoren, terwijl ze het meest zouden moeten. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:00:38`
 
 ## Verwant
-[[Procrastination]], [[Disagreeable giver]], [[Communication]], [[Perfectionism]], [[Originality]], [[Psychological safety]], [[Growth mindset]], [[Feedback vs advice]], [[Resilience]], [[Challenge network]], [[Delayed gratification]], [[Risk taking]], [[Team culture]], [[Brainwriting]], [[Child prodigy]]
+[[Disagreeable giver]], [[Delayed gratification]], [[Tempered radical]], [[Psychological safety]], [[Scientific thinking]], [[Procrastination]], [[Risk taking]], [[Idea promotion]], [[Habit formation]], [[Feedback vs advice]], [[Impostor syndrome]], [[Communication]], [[Regret]], [[Child prodigy]], [[Givers and takers]]

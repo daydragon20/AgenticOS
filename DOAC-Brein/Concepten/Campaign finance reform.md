@@ -17,4 +17,4 @@ afleveringen: 1
 - Politici zijn grotendeels rationele actoren die herkozen willen worden; het systeem (Citizens United, gerrymandering, tweepartijensysteem, media) beloont extremisme en corruptie. Verwissel je de persoon maar niet de incentives, dan krijg je hetzelfde resultaat. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `26:16`
 
 ## Verwant
-[[Checks and balances]], [[Term limits]], [[Wealth inequality]], [[Systemic reform]], [[Gerrymandering]], [[AI dividend]], [[Labor union]], [[Artificial intelligence regulation]], [[Child tax credit]], [[Carried interest loophole]], [[Crony capitalism]], [[Powell Memo]], [[Wealth tax]], [[Job displacement]], [[Trickle-down economics]]
+[[Health care monopoly]], [[Tax policy]], [[Wealth tax]], [[Labor union]], [[AI dividend]], [[Term limits]], [[Crony capitalism]], [[Wealth inequality]], [[Systemic reform]], [[Faith]], [[Job displacement]], [[Loving your neighbor]], [[Artificial intelligence regulation]], [[Powell Memo]], [[Checks and balances]]

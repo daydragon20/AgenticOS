@@ -16,4 +16,4 @@ afleveringen: 1
 - Ook bij zwaar beperkte AI-voortgang krijg je nog een radicale transformatie in de jaren 2030 door steeds meer datacenters, chips en robots; in het scenario is in 2031 een vijfde van het cognitieve werk door AI gedaan en zijn er in 2033 60 miljoen AI's op 100 keer menselijke snelheid. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `1:23:51`
 
 ## Verwant
-[[Pre-training]], [[Transparency]], [[Technological unemployment]], [[AI 2027]], [[Loss of control]], [[Rationalization]], [[Concentration of power]], [[Intelligence explosion]], [[Inference]], [[Superintelligence]], [[Recursive self-improvement]], [[Safety case]], [[AI regulation]], [[Neural network]], [[Interpretability]]
+[[Rationalization]], [[Transparency]], [[AGI]], [[Safety case]], [[Lie detection]], [[Race dynamics]], [[Reinforcement learning]], [[Loss of control]], [[Interpretability]], [[AI 2027]], [[Pre-training]], [[Inference]], [[Existential risk]], [[Technological unemployment]], [[Citizens dividend]]

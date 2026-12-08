@@ -22,4 +22,4 @@ afleveringen: 1
 - **So what-test voor ideeën**: Vertel jezelf je idee. → Vraag 'so what?' en leg in één zin uit waarom iemand het zou willen. → Lukt dat niet, dan is het idee niet goed genoeg. → Laat de overgebleven ideeën weken of maanden liggen. → Houd de ideeën over die steeds bovenaan terugkomen en die je zelf zou kopen. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `56:05`
 
 ## Verwant
-[[Deathbed test]], [[Retail]], [[Exit strategy]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Innovation]], [[Delegation]], [[Grief]], [[Exercise]], [[Sales]], [[Self-belief]], [[Employee retention]], [[Entrepreneurial mindset]], [[Motivation]]
+[[Pattern recognition]], [[Gratitude]], [[Retail]], [[Behavioral economics]], [[Employee retention]], [[Risk taking]], [[Curiosity]], [[Relationships]], [[Deathbed test]], [[Lifetime value]], [[Product-market fit]], [[Management]], [[Customer experience]], [[Agency]], [[Identity]]

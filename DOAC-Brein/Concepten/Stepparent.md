@@ -17,4 +17,4 @@ afleveringen: 1
 - Het is makkelijk jezelf bij ontevredenheid in een relatie wijs te maken dat alles beter wordt met iemand anders; het stiefouderrisico is een reden dat te toetsen. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:14:39`
 
 ## Verwant
-[[Oxytocin]], [[Peer pressure]], [[Contraception]], [[Intuition]], [[Hypergamy]], [[Pornography]], [[Parenting]], [[Sex differences]], [[Polygamy]], [[Testosterone]], [[Mimetic behavior]], [[Dating apps]], [[Divorce]], [[Consent]], [[Monogamy]]
+[[Addiction]], [[Casual sex]], [[Polygamy]], [[Dating apps]], [[Oxytocin]], [[Monogamy]], [[Gender roles]], [[Sexual revolution]], [[Divorce]], [[Sex differences]], [[Parenting]], [[Mimetic behavior]], [[Hypergamy]], [[Marriage]], [[Peer pressure]]

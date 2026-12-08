@@ -14,4 +14,4 @@ afleveringen: 1
 - Als Poetin geen energietruce wil, vroeg Zelenskyy luchtverdedigingsraketten (gefinancierd door Europa) om zijn energiesector te beschermen, maar die gaan naar het Midden-Oosten. Hij ziet de Straat van Hormuz als de echte oorzaak van hogere prijzen. ⚠️ — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:44:20`
 
 ## Verwant
-[[Forgiveness]], [[Information warfare]], [[Ceasefire]], [[Grief]], [[Energy ceasefire]], [[Leadership under pressure]], [[Nuclear deterrence]], [[Disinformation]], [[Resilience]], [[Crisis management]], [[Family]], [[Security guarantees]], [[Mobilization]], [[Empire]], [[Justice]]
+[[Family]], [[Disinformation]], [[Security guarantees]], [[Forgiveness]], [[Leadership under pressure]], [[Mobilization]], [[Ceasefire]], [[Identity]], [[Sanctions]], [[Justice]], [[Nuclear deterrence]], [[Grief]], [[Resilience]], [[Deterrence]], [[Energy ceasefire]]

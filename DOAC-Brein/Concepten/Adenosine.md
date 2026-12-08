@@ -30,4 +30,4 @@ afleveringen: 5
 - **Cafeine afbouwen**: Bepaal je huidige dosis (Jeff: ongeveer 600 mg per dag) → Verlaag elke dag met 5% → Na ongeveer drie weken is het weg → Verwacht geen onthouding of hoofdpijn bij dit tempo — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `59:00`
 
 ## Verwant
-[[Sleep]], [[Caffeine]], [[Circadian rhythm]], [[Neuroplasticity]], [[Anxiety]], [[Meditation]], [[Habit]], [[Depression]], [[Gratitude]], [[Spirituality]], [[Melatonin]], [[Alzheimer's disease]], [[Glymphatic system]], [[Cortisol]], [[Cerebellum]]
+[[Sleep]], [[Caffeine]], [[Circadian rhythm]], [[Meditation]], [[Anxiety]], [[Neuroplasticity]], [[Gratitude]], [[Habit]], [[Depression]], [[Spirituality]], [[Glymphatic system]], [[Alzheimer's disease]], [[Melatonin]], [[Vitamin D]], [[Cerebellum]]

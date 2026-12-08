@@ -24,4 +24,4 @@ afleveringen: 2
 - **Mindfulness-knuffel (Thich Nhat Hanh)**: Omhels iemand en voel dat hij of zij er is → Sluit je ogen en stel je voor dat dit de laatste keer is voor hij of zij sterft → Open je ogen en besef dat de ander nog leeft — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:27:58`
 
 ## Verwant
-[[Emotional regulation]], [[Delegation]], [[Expectation]], [[Vipassana]], [[Distraction]], [[Self-awareness]], [[Perfectionism]], [[Compassion]], [[Equanimity]], [[Trauma]], [[Screen time]], [[Dissatisfaction]], [[Dating]], [[Shame]], [[Emotional maturity]]
+[[Dating]], [[Addiction]], [[Vulnerability]], [[Emotional maturity]], [[Expectation]], [[Craving]], [[Productivity]], [[Screen time]], [[Radical honesty]], [[Identity]], [[Dissatisfaction]], [[Compassionate design]], [[Emotional regulation]], [[Meditation]], [[Self-love]]

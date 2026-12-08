@@ -22,4 +22,4 @@ afleveringen: 3
 - Ze wil haar dochter leren omgaan met angst en de innerlijke criticus, bij moeilijke emoties blijven zitten, in de schaduw kijken en weten dat haar waarde niet uit prestaties komt; zingeving is wel nodig om gelukkig te zijn. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `1:24:35`
 
 ## Verwant
-[[Ego]], [[Cancel culture]], [[Emotional regulation]], [[Relationships]], [[Trauma]], [[Accountability]], [[Happiness]], [[Self-esteem]], [[Zelfkennis]], [[Relatie]], [[Geld]], [[Klasse]], [[Roem]], [[Identiteit]], [[Trigger]]
+[[Cancel culture]], [[Ego]], [[Relationships]], [[Accountability]], [[Emotional regulation]], [[Trauma]], [[Happiness]], [[Self-esteem]], [[Familie en cultuur]], [[Zelfkennis]], [[Ouderlijke invloed]], [[Veiligheid]], [[Vooroordeel]], [[Intrinsieke motivatie]], [[Mentorschap]]

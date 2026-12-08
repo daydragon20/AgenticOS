@@ -12,4 +12,4 @@ afleveringen: 1
 - Steven citeert tweedehands dat Sam Altman en een miljardair-vriend een piek in vraag naar echte, live entertainment verwachten; tegenpolen groeien samen (digitaal en vinyl). ⚠️ — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `2:03:55`
 
 ## Verwant
-[[Consumer perspective]], [[Rehabilitation]], [[Mental health]], [[Fame]], [[Sunk cost]], [[Grief]], [[Exercise]], [[Artificial intelligence]], [[Talent scouting]], [[Risk]], [[Intuition]], [[Customer insight]], [[Sleep]], [[Courage]], [[Authenticity]]
+[[Authenticity]], [[Persistence]], [[Television]], [[Mental health]], [[Differentiation]], [[Negotiation]], [[Debt]], [[Sleep]], [[Music industry]], [[Curiosity]], [[Risk]], [[Therapy]], [[Legacy]], [[Responsibility]], [[Intellectual property]]

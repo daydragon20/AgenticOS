@@ -21,4 +21,4 @@ afleveringen: 1
 - **Dip of doodlopende weg**: Zie de Dip vooraf en pak in wat je nodig hebt. → Vraag of iemand erdoor is gekomen en wat het kost. → Vraag of je de middelen hebt en of meer investeren aantoonbaar helpt. → Zo niet: vergeef je oude zelf, bedank hem en stop. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:09:53`
 
 ## Verwant
-[[Sunk cost]], [[Purpose]], [[Stuck]], [[Artificial intelligence]], [[Consistency]], [[Smallest viable audience]], [[Authenticity]], [[Perfectionism]], [[Tension]], [[Entanglement]], [[Pick yourself]], [[Traction]], [[Imposter syndrome]], [[Problem versus situation]], [[Shame]]
+[[The Dip]], [[Pick yourself]], [[Authenticity]], [[Status]], [[Traction]], [[Consistency]], [[Entanglement]], [[Buridan's donkey]], [[Smallest viable audience]], [[Affiliation]], [[Regret]], [[Imposter syndrome]], [[Stuck]], [[Tension]], [[Artificial intelligence]]

@@ -3,15 +3,18 @@ type: thema
 ---
 # Marketing & sales
 
-23 afleveringen.
+26 afleveringen.
 
 ## Kernconcepten
-[[Marketing]], [[Authenticity]], [[Sales]], [[Leadership]], [[Resilience]], [[Work-life balance]], [[Imposter syndrome]], [[Storytelling]], [[Empathy]], [[Autonomy]], [[Self-awareness]], [[Creativity]], [[Entrepreneurship]], [[Loneliness]], [[Focus]], [[Compound interest]], [[Vulnerability]], [[Failure]], [[Gratitude]], [[Product-market fit]], [[Social comparison]], [[Mentorship]], [[Goal setting]], [[Purpose]], [[Self-compassion]], [[Branding]], [[Risk taking]], [[Community]], [[Long-term thinking]], [[Therapy]], [[Anxiety]], [[Brand building]], [[Company culture]], [[Competition]], [[Hiring]], [[Depression]], [[Parenting]], [[Delegation]], [[Deliberate practice]], [[Fear]]
+[[Sales]], [[Work-life balance]], [[Leadership]], [[Marketing]], [[Authenticity]], [[Imposter syndrome]], [[Mentorship]], [[Storytelling]], [[Empathy]], [[Focus]], [[Resilience]], [[Product-market fit]], [[Hiring]], [[Autonomy]], [[Self-awareness]], [[Creativity]], [[Community]], [[Entrepreneurship]], [[Brand building]], [[Company culture]], [[Loneliness]], [[Fear]], [[Compound interest]], [[Vulnerability]], [[Failure]], [[Gratitude]], [[Social comparison]], [[Goal setting]], [[Purpose]], [[Self-compassion]], [[Experimentation]], [[Branding]], [[Risk taking]], [[Long-term thinking]], [[Therapy]], [[Anxiety]], [[Competition]], [[Depression]], [[Parenting]], [[Ownership]]
 
 ## Afleveringen
 - [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 - [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
+- [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
+- [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
+- [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]
 - [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
 - [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]

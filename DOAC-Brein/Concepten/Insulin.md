@@ -1,16 +1,18 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 10
 ---
 # Insulin
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hormoon van de alvleesklier dat extra glucose opbergt in spieren, lever en vetcellen; veel insuline maakt vetcellen een 'eenrichtingsstraat' naar binnen. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]]
 - Anabool hormoon dat energie opslaat; hoge insuline houdt verband met kanker, beweging verlaagt het. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]]
 - Hormoon dat stijgt als je eet en het lichaam opdraagt energie op te slaan; bij lage insuline kan lichaamsvet worden verbrand. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
 - Opslaghormoon en groeifactor; volgens Lustig de kern van obesitas, diabetes, hartziekte en kanker, en het blokkeert leptine. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
+- Hormoon dat samen met glucose pieken vertoont en volgens de gast ook beheerst moet worden. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]]
+- Niet alleen bloedsuikerregelaar maar een meester-hormoon dat stress-, voortplantings-, verzadigings- en hongerhormonen aanstuurt in elke cel. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
 - Hoog insuline drukt ketonen omlaag; samen met hoge glucose zit je in de rode zone. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 
 ## Advies
@@ -21,6 +23,9 @@ afleveringen: 7
 - **Ga na bij overgewicht niet voor calorieen tellen maar voor het beheersen van honger en hormonen.** — Zo blijft insuline laag en heb je minder honger zonder wilskracht. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `07:12`
 - **Drink geen gesuikerde of dieetfrisdrank.** — Een gesuikerde drank per dag verhoogt het diabetesrisico met 29%, twee met 58%; dieetdrank is half zo schadelijk door insulinerespons en microbioomschade. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `27:28`
 - **Verlaag je insuline door geraffineerde koolhydraten en suiker te schrappen.** — Insuline is de energieopslaghormoon; zonder insuline geen gewichtstoename en minder honger. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `41:42`
+- **Drink voor een maaltijd één eetlepel azijn in een groot glas water.** — Kan de glucosepiek met tot 30% en de insulinepiek met tot 20% verlagen (azijnzuur vertraagt afbraak en laat spieren glucose opnemen). Handig als je toch dat koekje wilt. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `22:52`
+- **Gebruik een continue glucosemeter om te zien hoe je lichaam op eten, beweging en leefstijl reageert.** — Maakt glucosereacties zichtbaar, vooral nuttig bij mentale of fysieke gezondheidsklachten. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:31:18`
+- **Vermijd het eten van zes keer per dag en bouw dieetrust in tussen maaltijden.** — Constant eten houdt insuline de klok rond hoog en verhindert vetverbranding en herstel. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `40:36`
 - **Vermijd sterk bewerkte koolhydraten, maisstroop met hoge fructose en snacken de hele dag.** — Ze jagen bloedsuiker en insuline omhoog en beschadigen chronisch de mitochondrien. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:16:41`
 
 ## Inzichten
@@ -47,6 +52,14 @@ afleveringen: 7
 - Glucose beschadigt kleine bloedvaten (oog, nier, zenuwen) terwijl insuline celgroei stimuleert en daardoor hartziekte en kanker bevordert. Een diabeet met goede A1c kan toch sterven door insuline-gedreven grote-vatziekte of kanker. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `31:41`
 - Het jojo-effect ontstaat niet door calorierestrictie zelf maar door insulineresistentie: hoge insuline blokkeert leptine, waardoor de hersenen het gewichtsset-point hoger zetten. Gewicht komt terug door brood, rijst, pasta, aardappel en suiker, niet door vis en groente. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `40:38`
 - Er is geen gewichtstoename zonder insuline: kinderen met hypothalamustumoren die veel insuline afgaven, vielen af en gingen spontaan sporten toen een medicijn de insulineafgifte remde. Gedrag zoals gulzigheid en luiheid is dus secundair aan de biochemie. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `41:42`
+- Het brein is een energieverslindend elektrisch orgaan en verliest bij verkeerd eten geleidelijk het vermogen om schone energie te maken. Dat draait vooral om glucose én insuline omlaag krijgen, want insuline is de laag onder glucose. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `20:51`
+- Ketogeen eten is niet gebonden aan een voedsellijst; het kan vegan, vegetarisch, omnivoor of carnivoor. Wat insuline verhoogt: geraffineerde en hele koolhydraten, geraffineerde eiwitten zoals poeders, en hele eiwitten. Vet raakt insuline nauwelijks aan. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `45:44`
+- Het ketodieet stabiliseert honger-, verzadigings-, stress- en voortplantingshormonen, waardoor cellen tussen maaltijden energie krijgen. Daardoor is het volgens Ede het makkelijkst vol te houden dieet dat zij ooit probeerde; ketose werkt als een 'harnas', niet als onkwetsbaarheid. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `39:04`
+- Insuline is een meester-hormoon dat elke cel via insulinereceptoren aanstuurt en daarmee ook cortisol, adrenaline, oestrogeen, testosteron, bloeddrukhormonen en verzadigings- en hongerhormonen beïnvloedt. Een glucose-insuline-achtbaan maakt je daardoor van binnen onstabiel. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:10:05`
+- Voedsel kan stress veroorzaken en stress kan eten uitlokken: bij gezonde tienerjongens verviervoudigde adrenaline 4 tot 5 uur na gesuikerde cola, bij suikervrije cola niet. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:11:08`
+- Je kunt geen vet verbranden als insuline te hoog is; als je niet in ketose bent, ziet het brein de lichaamsvetvoorraad niet als beschikbare energie en blijft het om koolhydraten vragen. Vetverlies hangt dus aan insuline, niet alleen aan calorieën. ⚠️ — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:29:14`
+- Een glucosemeter laat insuline niet zien; je kunt een mooie stabiele glucose hebben en toch te hoge insuline. Een ketonenmeter toont of je vet verbrandt en is in feite een spiegel van je insulineniveau. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:31:18`
+- Slaap beïnvloedt hormonen binnen 24 uur: één slechte nacht verhoogt insuline en cortisol, geeft honger en meer trek in koolhydraten. Slechts ongeveer 2% heeft het kortslaapgen. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:50:36`
 - Een lage GKI betekent dat je in de zones leeft waar de paleolithische mens leefde; daar is het erg moeilijk chronische ziekten of kanker te krijgen. Hoge glucose met lage ketonen (insuline drijft glucose op) is de risicozone. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `52:11`
 - Voedingsadvies in ziekenhuizen is vaak 'eet wat je binnenkrijgt', met suikerrijke shakes en ijs; dat voedt volgens de gast en de presentator de tumor juist, omdat het glucose en insuline opjaagt. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:10:58`
 
@@ -54,4 +67,4 @@ afleveringen: 7
 - **Insuline-voorbeeld: dezelfde 1500 calorieen, andere uitkomst**: Eet 1500 calorieen verspreid over de hele dag met veel koolhydraten: insuline blijft hoog en je verbruik zakt mee → Eet dezelfde 1500 calorieen met intermittent fasting: insuline daalt → Het lichaam verbrandt 2000 en haalt 500 uit lichaamsvet → Terug naar 2000 geeft geen gewichtstoename — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `29:24`
 
 ## Verwant
-[[Exercise]], [[Sleep]], [[Dopamine]], [[Insulin resistance]], [[Inflammation]], [[Mitochondria]], [[Intermittent fasting]], [[Ultra-processed food]], [[Carbohydrate]], [[Breakfast]], [[Alzheimer's disease]], [[Fiber]], [[Protein]], [[Blood sugar]], [[Lang leven & veroudering]]
+[[Sleep]], [[Exercise]], [[Mitochondria]], [[Insulin resistance]], [[Intermittent fasting]], [[Fiber]], [[Inflammation]], [[Dopamine]], [[Cortisol]], [[Ultra-processed food]], [[Ketogenic diet]], [[Sugar]], [[Strength training]], [[Weight loss]], [[Gut microbiome]]

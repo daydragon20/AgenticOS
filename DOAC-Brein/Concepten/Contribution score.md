@@ -16,4 +16,4 @@ afleveringen: 1
 - Praat niet om te praten: spreek alleen als je iets waardevols toevoegt. Steven noemt dit je contribution score: wie alleen iets zegt als het waarde heeft, krijgt de volle aandacht van de kamer. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:21:31`
 
 ## Verwant
-[[Cortisol]], [[Emotional regulation]], [[Mental health]], [[Relationships]], [[Exercise]], [[Risk]], [[Communication]], [[Motivation]], [[Boundaries]], [[Body language]], [[Parenting]], [[Victimhood]], [[Conflict resolution]], [[Leadership]], [[Integrity]]
+[[Standards]], [[Labeling theory]], [[Social circle]], [[Mental health]], [[Risk]], [[Eye contact]], [[Relationships]], [[Responsibility]], [[Paralinguistics]], [[Therapy]], [[Accountability]], [[Lie detection]], [[Conflict resolution]], [[Screen time]], [[Identity]]

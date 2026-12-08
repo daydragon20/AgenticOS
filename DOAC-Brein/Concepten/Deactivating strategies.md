@@ -14,4 +14,4 @@ afleveringen: 1
 - Ons brein heeft een negativity bias: het blijft eerder hangen op wat er mis is met iemand. Dat was evolutionair nuttig (weten welke ex je wilde doden) maar zorgt ervoor dat vermijdend gehechten kleine gebreken (een wit T-shirt dat aan een oom doet denken) voor valide redenen houden terwijl het een excuus is om niet dichterbij te komen. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `13:32`
 
 ## Verwant
-[[Anxious-avoidant loop]], [[Partial reward schedule]], [[Alcohol]], [[Secure attachment]], [[Ick]], [[Distraction]], [[Communication]], [[Hedonic adaptation]], [[Authenticity]], [[Storytelling]], [[Conflict resolution]], [[Digital body language]], [[Pet peeve vs deal breaker]], [[Attachment style]], [[Hesitator]]
+[[Mindset]], [[Slow burn]], [[Optimal stopping]], [[Authenticity]], [[Gratitude]], [[Post-date eight]], [[Flooding]], [[Digital body language]], [[Vulnerability]], [[Dating apps]], [[Storytelling]], [[Hedonic adaptation]], [[Conflict resolution]], [[Decide, don't slide]], [[Attachment style]]

@@ -17,4 +17,4 @@ afleveringen: 2
 - Shinrin-yoku (bosbaden): zelfs enkele minuten bewust in de natuur zijn met alle zintuigen verlaagt ontsteking en stresshormonen, balanceert het immuunsysteem en verbetert volgens onderzoek het microbioom. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `31:11`
 
 ## Verwant
-[[Mental health]], [[Jealousy]], [[Purpose]], [[Education system]], [[Communication]], [[Hedonic adaptation]], [[Preventive therapy]], [[Authenticity]], [[Self-fulfilling prophecy]], [[Independence]], [[Building blocks]], [[Altruism]], [[Confidence]], [[Skill]], [[Narrative control]]
+[[Authenticity]], [[Control]], [[Social comparison]], [[Long-term success]], [[Human connection]], [[Social media]], [[Extrinsic motivation]], [[Online anonymity]], [[Loss of control]], [[Communication]], [[Regret]], [[Advice]], [[Reality TV]], [[Anxiety]], [[Echo chamber]]

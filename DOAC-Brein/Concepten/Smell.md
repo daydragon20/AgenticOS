@@ -12,4 +12,4 @@ afleveringen: 1
 - Geur is nauw verbonden met geheugen en stemming; verlies van reuk (ook na covid) hangt samen met depressie. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:52:28`
 
 ## Verwant
-[[Sleep apnea]], [[Circadian rhythm]], [[Sleep restriction]], [[Alcohol]], [[Narcolepsy]], [[Sleep tracker]], [[Restless legs syndrome]], [[Predictive brain]], [[Sleep]], [[Melatonin]], [[Alzheimer's disease]], [[Sleep deprivation]], [[Cognitive decline]], [[Genetics]], [[Magnesium]]
+[[Glymphatic system]], [[Sleepwalking]], [[Blue light]], [[Sleep]], [[Sleep deprivation]], [[Sleep tracker]], [[Cognitive decline]], [[Synesthesia]], [[Insomnia]], [[Circadian rhythm]], [[Predictive brain]], [[Sleep reactivity]], [[Parasomnia]], [[Free will]], [[Trauma]]

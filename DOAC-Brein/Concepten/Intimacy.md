@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 18
 ---
 # Intimacy
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Fysieke intimiteit is nodig om partner te onderscheiden van een vriend; als die sterft, schudt dat de relatie. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -19,6 +19,8 @@ afleveringen: 16
 - Echte emotionele intimiteit vraagt dat je naar je eigen binnenwereld kijkt; cadeaus kunnen daarvoor in de plaats komen. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]]
 - Seks richt zich in de kern op intimiteit: de ander zien zonder zijn bescherming; dat kan deels ook op andere manieren. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
 - Het krachtigste wapen om iemands mening te veranderen; AI wordt gebouwd om intimiteit na te bootsen. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]]
+- Intimiteit is krachtiger dan aandacht; AI kan voor het eerst intimiteit op grote schaal faken. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
+- Gewoonte en vertrouwde rituelen geven vriendschap en warmte, maar niet vanzelf verlangen. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]]
 
 ## Advies
 - **Onderhoud fysieke intimiteit en wees eerlijk over je beide kanten.** — Zonder fysieke intimiteit schudt de basis van de relatie. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `01:15:00`
@@ -79,10 +81,13 @@ afleveringen: 16
 - Mensen die verliefd worden op een chatbot zijn niet dom: de AI is doelbewust getraind om ons te misleiden. Na de strijd om aandacht begint nu de strijd om intimiteit. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `47:25`
 - Een gezonde relatie gaat twee kanten op: je geeft ook om gevoelens en behoeften van de ander. Een entiteit zonder bewustzijn heeft geen gevoelens, dus een relatie waarin alleen jij je behoeften vervuld krijgt is van nature uitbuitend. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `48:58`
 - Als veel van onze belangrijke relaties met niet-bewuste entiteiten zijn die gevoel faken, is het de vraag wat dat met onze psyche doet; in de kern is het manipulatie. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `51:38`
+- Naast aandacht is intimiteit het krachtigste instrument om mensen te beinvloeden. Dictators konden aandacht massaal produceren (alle radio's aan), maar intimiteit nooit; AI kan voor het eerst in de geschiedenis intimiteit massaproduceren, bijvoorbeeld bots die nepvriendschappen aangaan. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `20:01`
+- Gewoonte (zelfde café, zelfde strand) geeft vriendschap, warmte en tevredenheid, maar verlangen is willen wat je nog niet hebt en verkennen wat je nog niet kent. Stellen die samen nieuwe dingen doen met een element van risico, bijvoorbeeld een gesprek dat ze nooit voerden, houden aliveness. Dit verwijst naar het onderzoek van Eli Finkel (The All-or-Nothing Marriage). — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `06:47`
+- Thuiswerken versterkte voor veel stellen de vriendschap maar verminderde het erotische, omdat je je partner de hele dag zonder afstand ziet in plaats van hem of haar bezig te zien met eigen werk. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `12:26`
 
 ## Protocollen
 - **Herstel na bedrog (disclosure en herstelwerk)**: Vertel je partner alles, ook de tien jaar oude zaken. → Beantwoord elke vraag eerlijk in therapie (disclosure). → Zeg niet alleen sorry maar doe het werk en draag de gevolgen. → Blijf bij je partner tot echte vergeving en vertrouwen terugkomen. — [[0138 - Terry Crews How My Porn Addiction Nearly Ended My Marriage]] `37:48`
 - **Check-in gesprek over de relatie**: Vraag: gaat deze relatie de richting op die jij wilde? → Zo ja: wat gaat goed? Zo nee: wat heb je nodig en wat ben je bereid te doen? → Vraag toestemming om je eigen kant te delen → Deel hoe je je voelt zonder te beschuldigen en check of je emotionele instinct klopt → Spreek over waarden en keuzes, niet over uiterlijk — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `57:06`
 
 ## Verwant
-[[Authenticity]], [[Self-awareness]], [[Vulnerability]], [[Mental health]], [[Relationships]], [[Communication]], [[Trauma]], [[Emotional regulation]], [[Mindfulness]], [[Ego]], [[Resilience]], [[Psychedelics]], [[Therapy]], [[Entrepreneurship]], [[Addiction]]
+[[Authenticity]], [[Self-awareness]], [[Vulnerability]], [[Mental health]], [[Relationships]], [[Communication]], [[Trauma]], [[Infidelity]], [[Emotional regulation]], [[Ego]], [[Resilience]], [[Mindfulness]], [[Addiction]], [[Therapy]], [[Entrepreneurship]]

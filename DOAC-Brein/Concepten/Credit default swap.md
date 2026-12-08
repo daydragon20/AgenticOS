@@ -17,4 +17,4 @@ afleveringen: 1
 - **Credit default swap als verzekering**: Kies een obligatie (bijv. GE-bonds) → Vraag bij een bank de prijs voor verzekering tegen faillissement, bijv. 0,5% per jaar → Betaal die premie → Bij faillissement keert de bank de nominale waarde uit → Je hoeft de obligatie niet te bezitten om de verzekering te kopen — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `10:16`
 
 ## Verwant
-[[Management integrity]], [[Real estate]], [[Grief]], [[Artificial intelligence]], [[Data center]], [[Token maxing]], [[Index fund]], [[Dollar-cost averaging]], [[Aptitude]], [[US Treasury]], [[Incentives]], [[Short selling]], [[Gold]], [[Economic moat]], [[Concentration risk]]
+[[Cryptocurrency]], [[Securitization]], [[Subprime mortgage]], [[Gold]], [[Economic moat]], [[Aptitude]], [[Dollar-cost averaging]], [[Duopoly]], [[Incentives]], [[AI capex]], [[Artificial intelligence]], [[US Treasury]], [[Token maxing]], [[Concentration risk]], [[Index fund]]

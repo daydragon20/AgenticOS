@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 11
 ---
 # Technology
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Technologie en AI zijn neutraal en onvermijdelijk; ze kunnen diagnose verbeteren en tijd voor creativiteit vrijmaken. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]]
@@ -23,9 +23,13 @@ afleveringen: 8
 - De mens combineert een middeleeuws, tribaal brein met moderne capaciteiten (wapens, technologie); dat is gevaarlijk en volgens hem is de wereld nu in grote onrust, met een mogelijk risico op uitsterven. ⚠️ — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `11:32`
 - Technologie is neutraal en onvermijdelijk; AI en machine learning verbeteren precisiediagnose en interventie. Chopra denkt dat AI-systemen als Prometheus artsen deels vervangen en dat mensen daardoor meer tijd voor creativiteit en vreugde krijgen. ⚠️ — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:06:39`
 - Zonder sociale media, streaming en telefoons was er geen seksrecessie: we raken seks kwijt doordat we te veel afleiding hebben, minder face-to-face communiceren en elkaar onhandig vinden. ⚠️ — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `39:51`
+- AirPods ruinen micro-momenten van contact, de 'weak ties'. Die losse contacten zijn belangrijk voor geluk, vriendschap, liefde en zakelijke kansen; hybride werk versterkt het verlies. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `2:19:25`
+- Kisin: de Westerse cultuur is nu één geheel, dus wetten op spraakbeperking in het VK of de EU hebben effect in de VS en andersom; Musk probeert volgens hem de Britse politiek te beïnvloeden vanuit een visie van optimisme en pioniersgeest. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:01:14`
+- Het veranderen van de informatieruimte (de boekdrukkunst) leidde tot twee eeuwen religieuze oorlog; Kisin hoopt dat ongecensureerde platforms dat nu voorkomen door verschillende ideeën te laten botsen. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:23:32`
+- Op korte termijn is AI slecht voor het brein omdat het brein minder werk doet; technologie heeft ontwikkeling gestolen zonder neurowetenschappelijk onderzoek. ChatGPT maakt vaak fouten bij medisch advies. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:58:40`
 - In slaap vallen met een podcast, tv of boek is meestal een cognitieve uitschakelaar die slaap later verstoort; los liever de oorzaak op (cognitief afschakelen) dan hem te maskeren. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `26:25`
 - Voor bed is niet blauw licht zelf het hoofdprobleem maar de prikkeling door zoeken naar nieuwigheid (social, spel, puzzel); tv, tablet, telefoon en lezen kunnen even storend zijn, afhankelijk van hoe boeiend de inhoud is. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `38:15`
 - AI-tools kunnen een bruikbaar startprogramma geven, maar persoonlijke begeleiding is juist weer populair omdat informatie nooit het probleem was; mensen betalen voor verbinding, verantwoording, echte verhalen en bewezen ervaring. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:56:40`
 
 ## Verwant
-[[Parenting]], [[Relationships]], [[Leadership]], [[Communication]], [[Feedback]], [[Sleep]], [[Vulnerability]], [[Happiness]], [[Entrepreneurship]], [[Stress]], [[Social media]], [[Mental health]], [[Authenticity]], [[Resilience]], [[Work-life balance]]
+[[Parenting]], [[Communication]], [[Stress]], [[Sleep]], [[Vulnerability]], [[Relationships]], [[Entrepreneurship]], [[Happiness]], [[Leadership]], [[Social media]], [[Feedback]], [[Learning]], [[Education]], [[Loneliness]], [[Inflammation]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Zijn visie op de toekomst: de winnaar in food maakt van transactioneel bestellen een emotionele, sociale ervaring, met content van restaurants, reviews en verhalen van chefs, niet alleen als je honger hebt. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `1:16:02`
 
 ## Verwant
-[[Focus]], [[Verantwoordelijkheid]], [[Identiteit en werk]], [[Emotieregulatie]], [[Network effect]], [[Medeoprichter]], [[Schaamte]], [[Gig economy]], [[Schaal en cultuur]], [[Fundraising]], [[Beperking als voordeel]], [[Rust nemen]], [[Iteratie]], [[Dogfooding]], [[Relaties]]
+[[Ambitie]], [[Schaal en cultuur]], [[Focus]], [[Dogfooding]], [[Geld en geluk]], [[Identiteit en werk]], [[Relaties]], [[Angst en stress]], [[Product-market fit]], [[Timing]], [[Marktpenetratie]], [[Bootstrapping]], [[Gig economy]], [[Veerkracht]], [[Eenzaamheid]]

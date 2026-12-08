@@ -19,4 +19,4 @@ afleveringen: 1
 - Als je plateau bereikt moet je het tekort opnieuw creeren: minder eten, meer bewegen of beide. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `58:51`
 
 ## Verwant
-[[Sarcopenia]], [[Artificial sweetener]], [[Mindfulness]], [[Adherence]], [[Creatine]], [[Exercise]], [[Ketogenic diet]], [[Basal metabolic rate]], [[Visceral fat]], [[Progressive overload]], [[Sleep]], [[Motivation]], [[NEAT]], [[Binge eating]], [[Appetite regulation]]
+[[Sleep]], [[Calorie deficit]], [[Basal metabolic rate]], [[Accountability]], [[Hypertrophy]], [[Gut microbiome]], [[Load management]], [[Progressive overload]], [[Visceral fat]], [[Habit identity]], [[Intermittent fasting]], [[NEAT]], [[Healthy user bias]], [[Trauma]], [[GLP-1 agonist]]

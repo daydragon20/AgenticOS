@@ -14,4 +14,4 @@ afleveringen: 1
 - Immersie, zelf in het verhaal stappen (een koe kopen, een huis bouwen, psychedelica nemen), levert een perspectief op dat een buitenstaander niet kan krijgen; geinspireerd door Paper Lion van George Plimpton. — [[0158 - Michael Pollan How To Change Your Mind]] `06:11`
 
 ## Verwant
-[[Circadian rhythm]], [[Neuroplasticity]], [[Psychedelics]], [[Mental health]], [[Plants]], [[Social change]], [[Sleep]], [[Adenosine]], [[Caffeine]], [[Habit]], [[Anxiety]], [[Resilience]], [[Awe]], [[Psilocybin]], [[Systems thinking]]
+[[Gratitude]], [[Mental health]], [[Addiction]], [[Social change]], [[Sleep]], [[Ego dissolution]], [[Curiosity]], [[Habit]], [[Rumination]], [[Circadian rhythm]], [[Psilocybin]], [[Meditation]], [[Consciousness]], [[Anxiety]], [[Depression]]

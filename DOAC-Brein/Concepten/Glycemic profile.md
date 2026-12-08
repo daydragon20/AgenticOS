@@ -14,4 +14,4 @@ afleveringen: 1
 - Brecka noemt bloedsuiker 'de wortel van alle kwaad'; ook mensen die weinig suiker eten kunnen insulineresistent zijn; hoge insuline blokkeert vetverbranding en gaat samen met hoge triglyceriden. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `12:28`
 
 ## Verwant
-[[Cortisol]], [[Mineral deficiency]], [[Circadian rhythm]], [[Mental health]], [[Hypertension]], [[Water filtration]], [[Vitamin D3]], [[Homocysteine]], [[Purpose]], [[Obesity]], [[Loneliness]], [[Insurance]], [[Aging]], [[LDL]], [[Toxins]]
+[[Photobiomodulation]], [[Strength training]], [[Cholesterol]], [[Mental health]], [[Life expectancy]], [[Routine]], [[Neurotransmitter]], [[Inflammation]], [[Mineral deficiency]], [[Sleep]], [[Immune system]], [[Omega-3]], [[Amino acids]], [[Longevity]], [[Habit]]

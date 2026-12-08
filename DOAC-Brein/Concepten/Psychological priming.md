@@ -17,4 +17,4 @@ afleveringen: 1
 - Woorden sturen gedrag: medische studenten die woorden als Florida, beach en bungalow zagen, liepen langzamer weg. Daarom let ze op woorden als need en op taal van gebrek. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:53:30`
 
 ## Verwant
-[[Cortisol]], [[Gut-brain axis]], [[Oxytocin]], [[Neuroplasticity]], [[Purpose]], [[Heart rate variability]], [[Intuition]], [[Sleep]], [[Generational trauma]], [[Myelination]], [[Accountability]], [[Epigenetics]], [[Intermittent fasting]], [[Neuroaesthetics]], [[Neurogenesis]]
+[[BDNF]], [[Heart rate variability]], [[Social contagion]], [[Glymphatic system]], [[Sleep]], [[Metacognition]], [[Accountability]], [[Myelination]], [[Neurogenesis]], [[Oxytocin]], [[Intermittent fasting]], [[Gut-brain axis]], [[Manifestation]], [[Intuition]], [[Generational trauma]]

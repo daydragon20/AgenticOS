@@ -16,4 +16,4 @@ afleveringen: 1
 - Aandachtsresidu: bij multitasken sleep je de vorige taak mee, waardoor je langer doet over afmaken; zoek cognitieve afsluiting voor je overstapt. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `2:04:58`
 
 ## Verwant
-[[Short-form content]], [[Circadian rhythm]], [[Neuroplasticity]], [[Progress principle]], [[Artificial intelligence]], [[Parkinson's law]], [[Variable reward]], [[Social connection]], [[Sleep]], [[VIP notifications]], [[Meaning of life]], [[Default settings]], [[Focus sprint]], [[Strategic automaticity]], [[Grayscale]]
+[[Variable reward]], [[Digital hygiene]], [[Multitasking]], [[Meaning of life]], [[Short-form content]], [[Sleep]], [[Grayscale]], [[Most important tasks]], [[Switch cost]], [[Rumination]], [[Circadian rhythm]], [[Brain break]], [[Progress principle]], [[VIP notifications]], [[Cognitive bias]]

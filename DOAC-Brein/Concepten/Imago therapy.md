@@ -18,4 +18,4 @@ afleveringen: 1
 - Met de dialoogmethode van Imago voelden zij en haar partner zich gehoord; haar drive en zijn behoefte stonden niet meer tegenover elkaar. Hij had geen tijd nodig maar aanwezigheid. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `53:36`
 
 ## Verwant
-[[Consumption vs creation]], [[Procrastination]], [[Risk aversion]], [[Figureoutable mindset]], [[Action]], [[Intuition]], [[Communication]], [[Wanting to want]], [[Self-compassion]], [[Perfectionism]], [[Authenticity]], [[Creativity]], [[Core belief]], [[Childhood trauma]], [[Imposter syndrome]]
+[[Action]], [[Authenticity]], [[Priorities]], [[Ten-year test]], [[Ambition]], [[Procrastination]], [[Consumption vs creation]], [[Social media]], [[Time management]], [[Attachment style]], [[Communication]], [[Childhood trauma]], [[Imposter syndrome]], [[Core belief]], [[Multi-passionate]]

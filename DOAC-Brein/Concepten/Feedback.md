@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 20
 ---
 # Feedback
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zeggen hoe iemand het moet doen leidt tot 'word meer zoals ik'; geef liever je reactie en aandacht. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]]
@@ -13,6 +13,8 @@ afleveringen: 17
 - Slecht nieuws zonder emotie, goed nieuws met veel emotie; de complimentensandwich werkt niet. — [[0176 - Simon Sinek The Advice Young People NEED To Hear]]
 - Alleen luisteren en bedanken; een emotionele reactie wijst erop dat het mogelijk waar is. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]]
 - Te veel feedback verwerken kan je creatieve werk verpesten; je weegt liever of het goed voelt en of mensen die je vertrouwt het goed vinden. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
+- Kritiek is een afwijking tussen werkelijk en gewenst gedrag; een belediging is het oordeel erbij. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
+- Alle feedback is waardevol; wat telt is hoe je ze implementeert, zoals de snelle bijschrift-balk in Snapchat. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
 - Een goede producer luistert, vraagt door en zegt eerlijk wat hij ervan vindt, maar geeft geen oordeel over of iemand het mag maken. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -34,6 +36,13 @@ afleveringen: 17
 - **Bel een oude ex en vraag naar zijn of haar perspectief op hoe jij was in de relatie.** — Je leert hoe je overkwam en wat je zelf niet ziet; je kunt niets meer verknoeien. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `48:57`
 - **Reageer op feedback alleen met 'dank je' en let op je emotionele reactie.** — Je kunt het negeren als je het oneens bent, maar de nerf die geraakt wordt is informatie. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `50:02`
 - **Beperk de feedback die je op je creatieve werk binnenlaat.** — Feedback kan je laten maken wat anderen willen en de schoonheid van je werk vernietigen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:08:59`
+- **Zoek feedback bij slimme sceptici in plaats van bij mensen die je idee leuk vinden.** — Contrarian ideeën hebben minder concurrentie; als iedereen het goed vindt is het waarschijnlijk geen groot idee. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `33:58`
+- **Geef bij gedragsproblemen concrete stop/start/keep-feedback in plaats van een oordeel.** — 'Je bent lui' is een belediging zonder handeling; specifiek gedrag kan veranderen. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:11:34`
+- **Voer moeilijke gesprekken meteen en corrigeer ook kleine fouten.** — Kind, niet nice: stilte leert de slechte norm en houdt bedrijven stuk. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:10:02`
+- **Bouw een eerste versie binnen weken of enkele maanden en leg die voor aan echte gebruikers.** — Je weet pas of je een goed idee hebt als mensen het gebruiken; vroege feedback toonde dat gebruikers met foto's wilden praten. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `19:07`
+- **Behandel alle feedback als waardevol, maar bepaal zelf hoe je ze uitwerkt.** — De uitvoering, niet het verzoek zelf, maakt het product onderscheidend. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `27:20`
+- **Wees vriendelijk in plaats van aardig: geef directe, helpende feedback.** — Gewoon geruststellen laat mensen niet groeien. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `52:40`
+- **Pas je toon aan als je klinkt als op kantoor.** — Een scherpe, agressieve toon zorgt dat mensen niet luisteren. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:16:24`
 - **Leer het onderscheid tussen wat jij echt vindt en wat je van anderen hebt overgenomen.** — Advies is gebaseerd op het verhaal van de adviseur, niet op dat van jou. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:10:22`
 - **Vraag bij een creatieve samenwerking eerst wat iemand wil bereiken en luister echt.** — Mensen worden zelden echt gehoord en vertellen zelf wat ze willen als iemand luistert. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `44:34`
 - **Geef feedback direct en eerlijk zonder het persoonlijk te maken.** — Dan zijn er geen gekrenkte gevoelens en blijft de kwaliteit hoog. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `22:12`
@@ -64,6 +73,19 @@ afleveringen: 17
 - Bij feedback zeg je alleen dankjewel; een emotionele reactie zoals woede wijst erop dat het mogelijk waar is. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `50:02`
 - Narcisten kunnen geen feedback verwerken; alleen van iemand met veel meer macht luisteren ze, en dan als compliance. Daarna verhalen ze die frustratie op een kwetsbaarder doelwit thuis. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:04:48`
 - Het hele feedbackprobleem: wie constant luistert naar wat het publiek wil, gaat dingen maken om te behagen en vernietigt wat zijn werk goed maakt. Reacties zijn geldig voor degene die ze heeft, maar je hoeft ze niet te gebruiken om je werk te programmeren; kijk of het goed voelt, of het grappig is en of mensen die je vertrouwt het goed vinden. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:08:27`
+- De pijn van afscheid nemen van een slechte medewerker voelt verkeerd maar is de pijn van iets rechtzetten, zoals de waarheid na een affaire; bedrijven blijven jaren vastzitten omdat ze het gesprek mijden. Stille ontevredenheid is een virus en de gedoogde norm wordt de standaard. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:00:13`
+- Gedrag leer je met directe feedback: een hond die direct een koekje krijgt leert snel, na 10 seconden ongeveer drie keer zoveel herhalingen, na een minuut nooit; het koekje versterkt dan wat er vlak voor gebeurde. ⚠️ — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:05:21`
+- 'Kind, niet nice': wie geen kleine fouten corrigeert helpt iemand niet slagen; mensen verliezen banen door honderd kleine dingen. Criticism is een afwijking tussen werkelijk en gewenst; insult is het oordeel ('je bent lui'). — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:10:02`
+- Een regeldirecteur 'iedereen vindt je een eikel' veranderde in een week door concrete stop/start/keep-gedragingen (laat mensen uitpraten, geef geen ongevraagd advies); hij wist niet hoe hij zich moest gedragen. Training heeft condities en gedrag nodig. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:11:34`
+- Future Freshmen faalde door een distributienadeel (concurrent Naviance zat via schoolcounselors in de scholen), door klanten die elk jaar vervangen moesten worden, en door 18 maanden bouwen voor er echte feedback was. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `16:32`
+- Haal feedback zo vroeg mogelijk op, desnoods op een servet. Pickaboo (verdwijnende berichten) werd in een paar maanden gebouwd; snel bleek dat mensen met foto's wilden praten, en de pitch '10 keer sneller dan een foto via sms' sloeg aan. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `19:37`
+- De eerste hypothese is bijna altijd fout; je taak is niet gelijk hebben maar succesvol zijn. Je moet trouw blijven aan je visie, maar hoe klanten over het product denken is uiteindelijk juist, of je het ermee eens bent of niet. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `20:38`
+- Alle feedback is goed; het gaat om hoe je haar uitvoert. Voor bijschriften bouwde Snap geen onhandig bijschriftgereedschap maar een tik op de foto, een balk over de foto en direct door naar de ontvangerlijst; daarom is de zwarte balk nu synoniem met Snapchat. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `27:20`
+- Het kantoor aan de Venice-boulevard (het Blue House, met een groot spook-logo) bracht dagelijks bezoekers die feedback gaven of hulp vroegen; het team zat midden tussen de gebruikers. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `35:08`
+- Het spel is meer ideeen en meer feedback, niet het perfecte idee vinden: je bent niet goed in gokken, dus moet je de leersnelheid maximaliseren. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `47:00`
+- Vriendelijk is niet aardig: aardig is doen alsof er niets is, vriendelijk is zeggen dat er iets tussen je tanden zit. Bij iemand die worstelt is aardig hem geruststellen, vriendelijk is helpen slagen met directe feedback over wat er misgaat. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `52:40`
+- Hij heeft een scherpe, directe toon uit zijn opvoeding (vader procesadvocaat), en zijn vrouw geeft eerlijke feedback dat hij hetzelfde zachter kan zeggen zodat mensen luisteren. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:16:24`
+- Spiegel traint zijn intuitie voor wat gebruikers aanspreekt, zodat hij vaak de variant kan schrijven die een A/B-test wint, dankzij 13 jaar dagelijks naar werk kijken. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `2:22:35`
 - Een goede coach luistert werkelijk: mensen hebben zelden iemand die écht luistert, en door gehoord te worden vertellen ze zelf wat ze willen. Zijn werk is de blokkades weghalen die ze zichzelf in de weg leggen. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `45:04`
 - Rubin heeft geen vertrouwen in recepten: iedereen geeft advies op basis van eigen verhaal. Luister naar veel, liefst tegenstrijdige bronnen, en neem de tijd tot je weet wat voor jou het juiste antwoord is. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:09:51`
 - White is zelf hardcore fan en daarom de klant: hij duwt productie, matchmaking en sponsoring dagelijks tot het is zoals hij het wil. Zijn producer krijgt vrijheid om te experimenteren en krijgt direct eerlijke feedback zonder gekrenkte gevoelens. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `21:40`
@@ -75,6 +97,8 @@ afleveringen: 17
 - **Slecht nieuws geven**: Kondig aan dat je moeilijk nieuws hebt → Haal de emotie eruit en wees recht voor zijn raap → Geen complimentensandwich — [[0176 - Simon Sinek The Advice Young People NEED To Hear]] `1:14:56`
 - **Eerlijke feedback bij emotionele ander**: Zeg in het moment iets waars en steunends → Wacht tot de adrenaline weg is → Bel de volgende dag en geef rationele feedback — [[0176 - Simon Sinek The Advice Young People NEED To Hear]] `1:39:12`
 - **Gesprek met een ex over de relatie**: Wacht tot de breuk wat is gezakt → Bel en bied eerst excuses aan → Vraag hoe zij jou in de relatie zagen → Luister en zeg alleen dankjewel → Bekijk wat bij je raakt en neem verantwoordelijkheid zonder beschuldiging — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `48:57`
+- **Stop, start, keep voor gedrag**: Verzamel concrete gedragingen achter het oordeel → Geef per gedrag de conditie en wat je in plaats daarvan wilt → Maak de verwachting klein en meetbaar (bijv. reageer binnen 10 minuten) → Volg binnen een week op — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:13:05`
+- **Product valideren zoals Snap deed**: Bouw een simpel prototype in enkele maanden → Laat vrienden en gebruikers het dagelijks gebruiken en luister naar wat ze willen toevoegen → Implementeer feedback zo snel en eenvoudig mogelijk (bijschrift: tik, typ, enter) → Verzamel een jaar aan gebruiksdata om investeerders te overtuigen (drie tot vijf dia's met data) — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `19:37`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Parenting]], [[Mental health]], [[Communication]], [[Entrepreneurship]], [[Self-awareness]], [[Happiness]], [[Social media]], [[Purpose]], [[Authenticity]], [[Empathy]], [[Trauma]], [[Work-life balance]], [[Vulnerability]]
+[[Leadership]], [[Resilience]], [[Parenting]], [[Social media]], [[Entrepreneurship]], [[Communication]], [[Happiness]], [[Self-awareness]], [[Mental health]], [[Work-life balance]], [[Career]], [[Company culture]], [[Authenticity]], [[Empathy]], [[Purpose]]

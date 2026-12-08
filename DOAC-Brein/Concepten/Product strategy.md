@@ -15,4 +15,4 @@ afleveringen: 2
 - Gall's law: een werkend complex systeem is voortgekomen uit een simpeler werkend systeem. Begin simpel; elke extra complexiteit moet zijn kosten rechtvaardigen. Meer features veranderen het kader (Whoop met een klok wordt een horloge). — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:35:02`
 
 ## Verwant
-[[Competition]], [[Decision making]], [[Entrepreneurship]], [[Sauna]], [[Emotional regulation]], [[Alcohol]], [[Supplements]], [[Behavior change]], [[Feedback]], [[Heart rate variability]], [[Customer feedback]], [[Exercise]], [[Board of directors]], [[Overtraining]], [[Sleep]]
+[[Entrepreneurship]], [[Decision making]], [[Competition]], [[Behavior change]], [[Gratitude]], [[Heart rate variability]], [[Board of directors]], [[Focus]], [[Customer feedback]], [[Blue light]], [[Brand identity]], [[Sleep]], [[Strain]], [[Subscription model]], [[Longevity]]

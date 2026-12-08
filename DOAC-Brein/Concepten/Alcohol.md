@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 38
+afleveringen: 47
 ---
 # Alcohol
 
-*Komt voor in 38 aflevering(en).*
+*Komt voor in 47 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens de bekende schadeschaal van David Nutt de schadelijkste drug voor jou en anderen; Angermayer heeft nooit gedronken. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -36,6 +36,13 @@ afleveringen: 38
 - Droogt uit en kan menopauzale klachten verergeren; het brein is zeer gevoelig voor uitdroging. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
 - Nooit een gezondheidsvoedsel; remt vetverbranding en ontgifting van de lever, maar een kleine hoeveelheid schone alcohol kan ontspannen en verbinden. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
 - Werkt kortdurend sederend maar verslechtert de slaapkwaliteit onder meer door chemisch effect, volle blaas en meer snurken. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
+- Matige tot hoge consumptie geeft meer gefragmenteerde slaap en meer ontwakingen. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
+- Haalt de rem van het brein, verstoort witte stof, remt stamcelvorming en verhoogt Alzheimer- en kankerrisico. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
+- Elk drankje verhoogt de rusthartslag en verlaagt HRV, sterker op dagen met sport. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
+- Galloway ziet minder drinken als verlies van sociaal smeermiddel; Ury noemt het verband met gezondheid en angst. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]]
+- Ethanol is bij geen enkele dosis gezond, maar bij zeer lage hoeveelheden nauwelijks toxisch. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
+- Een universeel gif voor brein, lever en hart; niet het alcohol maar de polyphenolen in rode wijn zijn mogelijk nuttig. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
+- Alcohol als zelfmedicatie, met een familiegeschiedenis van alcoholisme. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - Ethanol is een toxine dat energie kost om af te breken en geeft dus geen energie. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Neurotoxisch; elke consumptie is waarschijnlijk niet goed voor de hersenen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -71,6 +78,14 @@ afleveringen: 38
 - **Stop met roken, cannabis en drugs en beperk alcohol.** — Verlaagt eicel- en zaadkwaliteit, verhoogt miskraam, versnelt menopauze. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `50:28`
 - **Beperk alcohol tijdens de overgang.** — Het is een trigger en droogt het brein uit. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:18:09`
 - **Drink geen alcohol of veel koffie laat op de avond en vermijd een zware koolhydraatmaaltijd vlak voor bed.** — Betere slaapkwaliteit. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `40:46`
+- **Vermijd alcohol, cafeïne, vette gefrituurde maaltijden, tomaatsaus bij reflux en suikerrijke koolhydraten vlak voor bed.** — Slechte slaapkwaliteit en meer ontwakingen. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `29:12`
+- **Hydrateer in het vliegtuig en pas alvast je slaap- en eetmomenten aan de nieuwe tijdzone aan.** — Uitdroging, cafeïne en alcohol verergeren jetlag en maken slapen lastiger. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:11:18`
+- **Beperk of vermijd alcohol voor belangrijke dagen en drink bij voorkeur ochtend of vroege middag, niet voor bed.** — Alcohol geeft meer gefragmenteerde slaap en meer ontwakingen. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:29:30`
+- **Stop met alcohol of drink zo weinig mogelijk.** — Alcohol schaadt het brein, verhoogt Alzheimer- en kankerrisico en verstoort slaap. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `14:10`
+- **Sport minder op dagen dat je drinkt of anders 'misbehaves'; doe positieve gewoonten juist op sportdagen.** — Ongepubliceerde Whoop-data tonen dat sport het effect versterkt; het mechanisme is onbekend. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:42:06`
+- **Stop met alcohol of beperk het om je HRV te verbeteren.** — Het zien van je eigen data motiveert blijvende gedragsverandering. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:52:18`
+- **Beperk alcohol bewust.** — Ethanol is niet gezond, maar bij zeer lage hoeveelheden nauwelijks toxisch. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:35:31`
+- **Beperk zout, toegevoegde suiker en alcohol, en eet bewerkte vleeswaren hooguit af en toe.** — Deze nemen je verdediging naar beneden. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `17:43`
 - **Vermijd of beperk alcohol en andere toxines als je energie wilt.** — Het kost energie om af te breken; je voelt je er de volgende dag minder energiek door. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `55:50`
 - **Laat alcohol weg of beperk het sterk.** — Alcohol is een neurotoxine en polariseert microglia naar destructief. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:05:41`
 
@@ -138,6 +153,22 @@ afleveringen: 38
 - Alcohol legt de leverfunctie vetverbranding en ontgifting lam en is niet goed voor brein of hormonen; warmteopvliegers nemen toe na een glas wijn. Pelz benadrukt dat het nooit een gezondheidsvoedsel is. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:38:08`
 - Af en toe een glas schone wijn kan tijdelijk cortisol verlagen en ontspanning plus verbinding (oxytocine) mogelijk maken, maar niet als dagelijkse gewoonte, omdat dat tot verslaving leidt. ⚠️ — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:39:11`
 - Alcohol sedeert kort maar verslechtert slaapkwaliteit door chemisch effect, volle blaas en meer snurken; een zware koolhydraatmaaltijd voor bed geeft bloedsuikerschommelingen en reflux. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `40:46`
+- Wat de slaap verpest: alcohol als slaapmutsje, cafeïne, zware gefrituurde en vette maaltijden, tomaatgebaseerd eten (kan zure reflux geven) en suikerrijke koolhydraten. Het onderzoeksveld naar voeding en slaap is nog jong; kleine studies suggereren meer ontwakingen na bepaalde voeding. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `29:12`
+- In het vliegtuig: hydrateren (uitdroging verergert jetlag), slaap- en maaltijdtijden alvast op de nieuwe tijdzone zetten, een reisslaapkit (oogmasker, oordoppen, noise cancelling koptelefoon, eigen kussen), cafeïne en alcohol minimaal houden. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:11:18`
+- Matige tot hoge alcoholconsumptie geeft meer gefragmenteerde slaap en ontwakingen; de slaapkwaliteit wordt sterk verminderd. Mah noemt geen precies percentage. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:29:30`
+- Alcohol haalt de rem van het brein: delen die zeggen 'zeg of doe dat niet' gaan offline. Eén drankje verslechtert besluitvorming licht, chronisch gebruik laat het leven ontsporen. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `13:07`
+- Een Spaanse studie vond bij zelfs lichte drinkers verstoringen in de witte stof, de 'snelwegen' van het brein; Amen noemt het 'gaten in de weg'. Veel drinken verouderd het brein voortijdig. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `14:10`
+- Op SPECT-scans zie je bij alcoholbrein 'scalloping': een golvend, verschrompeld beeld met globaal verminderde activiteit, in plaats van een vol, symmetrisch, rond brein. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `15:48`
+- De hippocampus maakt dagelijks ongeveer 700 nieuwe stamcellen aan; alcohol voorkomt dat die wortel schieten. Gevolg: geheugen-, stemmings-, oordeels- en impulsproblemen. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `16:52`
+- Drank onderdrukt ANTs maar ze komen sterker terug, waardoor je meer drinkt; zo begint verslaving. Alcohol verstoort ook REM-slaap sterk (voorbeeld uit Stevens notities: 2 drankjes ~1 uur REM, 4 ~30 min, 6 <2 min). ⚠️ — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `51:28`
+- Whoop-data (ongepubliceerd, mogelijk fout): sport versterkt het effect van andere gedragingen. Slechte gewoonten zoals alcohol hebben meer impact op dagen dat je sport; goede gewoonten zoals dimlicht en blauwlichtbrillen hebben meer positieve impact op sportdagen. Vergelijking binnen één persoon. ⚠️ — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:41:33`
+- Elk alcoholisch drankje verhoogt de rusthartslag met ongeveer 1 tot 1,5 slag en verlaagt de HRV met ongeveer 3 punten, lineair tot minstens tien drankjes. Het effect is kleiner op dagen met weinig beweging. Mogelijke verklaring: hydratatie of dubbele stress. ⚠️ — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:42:06`
+- Alcohol verlaagt HRV niet alleen die nacht maar zeven tot negen nachten; zien van de data op een wearable is een krachtige motivator voor gedragsverandering. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:52:18`
+- Galloway: er is te weinig drinken; alcohol was een sociaal smeermiddel dat de eerste drempels voor een romantische relatie verlaagt; Gen Z geeft ongeveer 2 miljard uit tegen 30 miljard door millennials, en neemt minder risico's. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:17:43`
+- Er is geen overtuigend bewijs dat alcohol gezond is; ethanol is bij geen enkele dosis gezond, maar bij ≤ 15 g per dag (een standaardglas) is toxiciteit moeilijk meetbaar en kan een sociaal voordeel opwegen; vanaf ± 30 g per dag is er volgens hem geen sociale winst die dat compenseert. ⚠️ — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:33:20`
+- Alcohol maakt voorspellingen slordiger en je neemt minder voorspellingsfouten op, dus leer je niet bij en is je gedrag minder goed afgestemd op de situatie. Ze zegt zelf dat ze geen expert is in het alcoholmetabolisme en extrapoleert; effecten verschillen per context. ⚠️ — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:39:41`
+- Alcohol is een universeel gif voor brein, lever en hart. De mogelijke voordelen van rode wijn komen van de polyphenolen (resveratrol), niet van de alcohol. Incidenteel drinken is herstelbaar, chronisch drinken breekt de verdediging. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `21:24`
+- Als jonge burgemeester ontbrak emotionele volwassenheid: scheiding, verlies van zijn moeder, drinken en een buitenechtelijke relatie. Een vriendin dwong hem de rol van burgemeester ook echt te spelen. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `43:25`
 - Alcohol geeft geen energie maar kost energie, want de lever moet het afbreken; in een stofwisselingskamer stijgt het energieverbruik na drinken. Ook pesticiden, parasieten en infecties kosten energie. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `55:50`
 - Hij stopte met drinken op zijn 21e omdat hij vond dat hij zijn ambities niet kon halen met alcohol en zag hoe drank familieleden beperkte. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `04:07`
 - Het idee van een gezonde U-curve voor alcohol (één tot twee glazen) is achterhaald: elke alcohol is waarschijnlijk niet goed voor de hersenen; het is direct toxisch voor neuronen en polariseert microglia naar destructief. Polyfenolen kun je beter uit koffie en olijfolie halen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:05:11`
@@ -148,4 +179,4 @@ afleveringen: 38
 - **Eerste date zonder drank**: Stel voor om iets te doen met beweging of kort: zwemmen, wandelen, ijs of koffie. → Houd het op 20 tot 30 minuten. → Zie meerdere mensen per week in plaats van één avond zwaar drinken. → Gebruik de activiteit om gesprekken minder op een interview te laten lijken (lopen of in de auto). — [[0174 - James Smith Become Confident In 100 Minutes]] `47:27`
 
 ## Verwant
-[[Sleep]], [[Parenting]], [[Trauma]], [[Exercise]], [[Resilience]], [[Mental health]], [[Creativity]], [[Happiness]], [[Loneliness]], [[Purpose]], [[Social media]], [[Communication]], [[Depression]], [[Anxiety]], [[Therapy]]
+[[Sleep]], [[Trauma]], [[Parenting]], [[Exercise]], [[Happiness]], [[Loneliness]], [[Anxiety]], [[Resilience]], [[Insulin resistance]], [[Mental health]], [[Communication]], [[Depression]], [[Social media]], [[Purpose]], [[Creativity]]

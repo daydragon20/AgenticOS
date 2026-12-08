@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Self-belief
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Op een gegeven moment moet je zelf beslissen dat je waardig bent, in plaats van te wachten op erkenning. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]]
@@ -13,6 +13,7 @@ afleveringen: 8
 - Zelfvertrouwen dat volgens Sloth de enige constante was die hem onderscheidde van anderen uit zijn omgeving; hij gelooft dat 'impossible is nothing'. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]]
 - Hij visualiseert dat elke kans een goal wordt en gedijt onder druk. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]]
 - Je moet geloven in het idee dat anderen delusioneel noemen; het is pas delusioneel tot het werkt. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
+- Vrienden en moeder die in hem geloofden voedden zijn eigen geloof; later werd het zelfovertuiging. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
 - Je moet je visie zelf zien voordat anderen dat doen; wachten op een kans is niet op jezelf wedden. — [[0618 - Druski They're Lying To You About Overnight Success!]]
 
 ## Advies
@@ -25,6 +26,7 @@ afleveringen: 8
 - **Visualiseer succes voor je een kans krijgt: zie jezelf scoren.** — Wie in zijn hoofd 'ik ga dit doen' heeft, heeft meer kans. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:18:24`
 - **Dwaal niet bij gemiste kansen, schud het af.** — Een jonge teamgenoot werd beter door dit loslaten. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:42:49`
 - **Wees egoistisch, maniakaal en compromisloos in het najagen van je bestemming.** — Zonder grote opoffering en groot risico is er geen grote beloning. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `58:12`
+- **Praat met jezelf alsof je jouw jongere zelf toespreekt tijdens een moeilijke periode.** — Het geeft perspectief en herinnert je eraan dat dit later betaalt. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `40:35`
 - **Schrijf je doelen op met datum en ga all-in zonder plan B.** — Zijn moeder leerde hem dat opschrijven helpt; duidelijk commitment maakt het ernst. — [[0618 - Druski They're Lying To You About Overnight Success!]] `43:34`
 
 ## Inzichten
@@ -46,6 +48,8 @@ afleveringen: 8
 - Zijn grootste drijfveer was zijn vader kunnen zeggen: ik heb het je gezegd. Hij schreef dit op een briefje op zijn muur en keek er elke dag naar. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `40:23`
 - Zonder groot offer en groot risico is er geen grote beloning; je moet egoistisch, maniakaal en compromisloos zijn in het najagen van je bestemming. ⚠️ — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `58:12`
 - Je moet geloven in je waanidee, want het heet pas waanzin tot het werkt; daarna wordt het genialiteit. ⚠️ — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `59:16`
+- Als dertienjarige keek hij naar SNL en wilde hij daar bij horen; elke verjaardagswens ging over SNL, wat zijn druk en richting gaf. Zijn klasgenoten kozen hem als meest waarschijnlijke opvolger van Letterman. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `23:19`
+- Zijn boodschap aan zijn jongere zelf: je doet wat je moet doen om mij te worden; de ellende is training. Later kijk je er charmant op terug. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `40:35`
 - Een video van Steve Harvey over een sprong in het diepe en dat een terugkerende visie betekent dat er meer is, gaf de doorslag om te stoppen met studeren. — [[0618 - Druski They're Lying To You About Overnight Success!]] `35:46`
 - Nadat een gewapende overval met een pistool tegen zijn hoofd hem raakte, besloot hij alles op comedy te zetten: een plan B bestond niet meer. — [[0618 - Druski They're Lying To You About Overnight Success!]] `42:32`
 - Wachten op een kans is niet op jezelf wedden: wie zijn verdiensten niet in eigen content steekt, gelooft niet echt in zichzelf. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:26:14`
@@ -55,4 +59,4 @@ afleveringen: 8
 - **Ritueel 'I can' voor kinderen**: Zeg elke ochtend voor ze naar school gaan: 'I can.' → Laat je kind antwoorden: 'I know I can.' → Herhaal dagelijks, bijvoorbeeld in de lagere school. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `34:51`
 
 ## Verwant
-[[Resilience]], [[Purpose]], [[Motivation]], [[Growth mindset]], [[Passion]], [[Parenting]], [[Relationships]], [[Delegation]], [[Grief]], [[Leadership]], [[Imposter syndrome]], [[Team culture]], [[Product-market fit]], [[Trust]], [[Community]]
+[[Resilience]], [[Parenting]], [[Motivation]], [[Growth mindset]], [[Grief]], [[Passion]], [[Purpose]], [[Mental health]], [[Relationships]], [[Product-market fit]], [[Imposter syndrome]], [[Community]], [[Team culture]], [[Trust]], [[Creativity]]

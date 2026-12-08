@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Crisis management
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - In een crisis schakelt Sebastian naar een concrete uitvoeringsmodus en voelt hij adrenaline in plaats van stress. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]]
 - Op de festivaldag ontbraken systemen, team en communicatie; paniek op basis van geruchten leidde tot annulering. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]]
 - Bij een ongeluk snel ter plaatse zijn, de familie ontmoeten en de pers te woord staan. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]]
 - In een crisis neem je principebeslissingen, handel je snel, denk je aan alle stakeholders en bewaak je je eigen psychologie. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]]
+- Beslissen onder onzekerheid en tegenstrijdig wetenschappelijk advies, met de beslissing die uiteindelijk boven bij de leider ligt. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]]
 - In het begin van de invasie handelde Zelenskyy snel en gericht: blokkades openen, communicatie, voedsel en water, banken laten werken; pas later kwam het besef van de tragedie. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]]
 
 ## Advies
@@ -21,6 +22,7 @@ afleveringen: 7
 - **Wees eerlijk en transparant bij een datalek of crisis.** — Klanten gingen het bedrijf meer vertrouwen; eerlijkheid was zijn waardenstructuur. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `40:40`
 - **Neem in een crisis principebeslissingen.** — Uitkomst is onzeker; principes blijven. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:09:12`
 - **Bewaak je eigen optimisme en psychologie in een crisis.** — Teams lezen je gezicht; optimisme maakt creativiteit mogelijk. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:10:45`
+- **Wacht met verontschuldigen tot de feiten vaststaan en verontschuldig je dan alleen voor wat echt gebeurde.** — Een blanket-excuus lijkt elke aantijging te bevestigen en wordt onterecht ook op onschuldigen betrokken. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:46:35`
 - **Handel direct in een crisis en los het eerst de kritieke dingen op.** — Snelheid verslaat de vijand; reflectie komt later. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:01:14`
 
 ## Inzichten
@@ -44,6 +46,9 @@ afleveringen: 7
 - In een crisis neem je principebeslissingen, geen businessbeslissingen: onafhankelijk van de uitkomst, gebaseerd op hoe je herinnerd wilt worden. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:09:12`
 - Data-gedreven mensen hebben het moeilijk in een crisis omdat de data veranderen; je moet intuïtief beslissen, snel handelen, met alle stakeholders in gedachten en contant geld bewaren. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:09:44`
 - In een crisis is je eigen psychologie het lastigst te beheersen; optimisme gebaseerd op feiten is de voorwaarde voor creativiteit, die vaak het derde pad vindt tussen twee slechte opties. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:10:15`
+- Het keerpunt voor hem was de situatie in Italië: hij kende het Italiaanse zorgstelsel als uitstekend en realiseerde zich dat het VK even oud was en dus ook zwaar getroffen kon worden. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:22:32`
+- Het regionale tier-systeem was in principe logisch (Cornwall had weinig covid), maar grenzen trekken werd onhoudbaar en onrechtvaardig; achteraf noemt hij het in zijn boek 'bonkers'. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:29:51`
+- Johnson vindt dat zijn blanket-excuus in de partygate-kwestie fout was: het deed alle aantijgingen (zoals braken en vechtpartijen, die onwaar bleken) geloofwaardig lijken en schaadde medewerkers. Beter eerst feiten vaststellen en dan voor de werkelijke feiten bij uitstek verontschuldigen. ⚠️ — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:44:30`
 - Hij voelde geen angst maar werkte laserfocus; pas ongeveer 20 dagen in de oorlog drong het volle besef door. Als anderen in shock zijn trekt hij zich samen en handelt. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `59:40`
 - In de eerste dagen sliep hij ongeveer 15 minuten per keer, belde leiders midden in de nacht en regelde logistiek voor wapens, voedsel, water en bankkaarten voor een gedigitaliseerd land. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:02:17`
 - Rusland wilde de luchthaven Hostomel nemen voor een grote landing, Kyiv blokkeren, tv-torens grijpen en de leider laten vluchten. Het veld wisselde van hand en Oekraïne won het terug; Zelenskyy zegt dat een val het grootste deel van de hoofdstad had kunnen kosten. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:12:12`
@@ -53,4 +58,4 @@ afleveringen: 7
 - **Crisisprincipes**: Handel beslissend en snel. → Houd rekening met alle stakeholders. → Denk aan hoe je herinnerd wilt worden. → Bewaar cash. → Richt je op winnen in de volgende cyclus. → Behandel de crisis als kans en houd je optimisme gebaseerd op feiten. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `1:09:44`
 
 ## Verwant
-[[Forgiveness]], [[Parenting]], [[Leadership]], [[Mental health]], [[Purpose]], [[Anxiety]], [[Resilience]], [[Marketing]], [[Competition]], [[Entrepreneurship]], [[Delegation]], [[Product-market fit]], [[Grief]], [[Insecurity]], [[Anger]]
+[[Forgiveness]], [[Leadership]], [[Mental health]], [[Parenting]], [[Purpose]], [[Communication]], [[Anxiety]], [[Grief]], [[Resilience]], [[Marketing]], [[Entrepreneurship]], [[Competition]], [[Relationships]], [[Product-market fit]], [[Accountability]]

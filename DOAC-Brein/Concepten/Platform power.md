@@ -13,4 +13,4 @@ afleveringen: 1
 - Ek vindt Apple een fantastisch bedrijf met geweldige producten dat zich nog als underdog ziet maar Goliath is geworden; 30% commissie en geen directe communicatie met eigen klanten remmen innovatie en schaden consumenten. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `01:09:13`
 
 ## Verwant
-[[Culture]], [[Competition]], [[Ideas]], [[Purpose]], [[Relationships]], [[Innovation]], [[Funding]], [[Delegation]], [[Simplicity]], [[Platform strategy]], [[Equity]], [[Hedonic adaptation]], [[Self-awareness]], [[Parenting]], [[Asymmetric bet]]
+[[Personalization]], [[Status]], [[Ambition]], [[Effort]], [[Risk taking]], [[Relationships]], [[Hedonic adaptation]], [[Careers]], [[Culture]], [[Asymmetric bet]], [[Team building]], [[Entrepreneurship]], [[Strengths-based development]], [[Networking]], [[Strategy]]

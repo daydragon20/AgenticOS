@@ -19,4 +19,4 @@ afleveringen: 1
 - Na een ejaculatie verandert de psychologie van een man (hot-cold empathy gap): als je geil bent kun je je geen laag libido voorstellen en andersom; een relatie wordt beter als intimiteit niet door masturbatie wordt weggenomen. ⚠️ — [[0174 - James Smith Become Confident In 100 Minutes]] `1:05:34`
 
 ## Verwant
-[[Comfort zone]], [[Availability bias]], [[Alcohol]], [[Mental health]], [[Procrastination]], [[Pain point]], [[Social comparison]], [[Expectation effect]], [[Sunk cost fallacy]], [[Motivation]], [[Audacity]], [[Hot-cold empathy gap]], [[Growth mindset]], [[Habit]], [[Anxiety]]
+[[Audacity]], [[Dating]], [[Expectation effect]], [[Mental health]], [[Procrastination]], [[Social comparison]], [[Habit]], [[Hot-cold empathy gap]], [[Sunk cost fallacy]], [[Availability bias]], [[Monogamy]], [[Compound effect]], [[Imposter syndrome]], [[Pain point]], [[Trauma]]

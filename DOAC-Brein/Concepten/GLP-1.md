@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 12
 ---
 # GLP-1
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Darmhormoon dat verzadiging geeft; kan via prebiotisch voedsel van nature worden geactiveerd. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]]
@@ -14,6 +14,8 @@ afleveringen: 10
 - Darmhormoon dat het signaal 'genoeg gegeten' afgeeft; blijft van nature slechts enkele minuten actief. Semaglutide is een kopie die een week in het lichaam blijft. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
 - Vermageringsmiddelen; in de ene studie bleef zaadkwaliteit verbeterd zolang het gewichtsverlies standhield. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]]
 - Peptidehormoon dat darm (L-cellen) en hersenen zelf maken; verlaagt eetlust, laat de alvleesklier tijdig insuline afgeven en heeft volgens Moore ook ontstekingsremmende en regeneratieve effecten. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
+- Ozempic-achtige middelen onderdrukken eetlust maar leiden tot verlies van spiermassa als er geen kracht- en voedingsgedrag bij komt. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
+- Afslankmedicijnen als Wegovy/Ozempic lijken craving en alcoholgebruik te verminderen; placebogecontroleerde studies tonen dit. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]]
 - Afslankinjecties (Ozempic, Mounjaro) waarvan seksuele bijwerkingen bij vrouwen nauwelijks zijn onderzocht. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - Medicijnklasse (zoals Ozempic) die bloedsuiker verlaagt; de gast zegt dat de effecten op ketonen en GKI nog niet onderzocht zijn. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 - Hormoon dat honger onderdrukt; medicijnen als tirzepatide en retatrutide verhogen het enorm. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
@@ -52,10 +54,12 @@ afleveringen: 10
 - GLP-1 wordt ook in specifieke hersengebieden aangemaakt met receptoren door het hele brein; Moore denkt dat het cognitieve effect cruciaal is en dat je dan ook neuro-inflammatie moet verlagen met leefstijl en hersenondersteunende supplementen. ⚠️ — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:20:30`
 - Bij verslavingen (alcohol, roken, cocaïne, shoppen) zien mensen volgens haar minder drang; in rattenstudies zochten dieren onder semaglutide minder de zoet-vette emulsie op en bleven ze rat chow eten; libido zou niet worden uitgeschakeld. ⚠️ — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:22:35`
 - Leptine, ghreline, insuline en GLP-1 spelen samen als orkest; zonder GLP-1 klopt het niet, en een hoge dosis als monotherapie is 'één grote basdrum' die alles platdrukt in plaats van harmoniseert. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:27:44`
+- Ozempic (GLP-1) dempt eetlust en zorgt voor snel gewichtsverlies, maar dat is vooral spiermassa; zonder leren van gedragsverandering, kracht en voeding komt het gewicht terug. Het is een geweldig hulpmiddel bij ernstige obesitas, maar niet voor de 10 'ijdelheidskilo's'. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `50:36`
+- GLP-1-middelen (Wegovy, Ozempic) verminderen craving en alcoholgebruik; placebogecontroleerde, geblindeerde studies tonen een afname, wat wijst op een algemene reset van craving en eetlust. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `57:59`
 - Over seksuele bijwerkingen van GLP-1's bij vrouwen is geen gepubliceerd onderzoek; in een eigen enquete (1.000 vrouwen, nog niet gepubliceerd) meldde ongeveer 25% seksuele effecten, waarvan de helft negatief en een kwart positief. ⚠️ — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `17:34`
 - GLP-1-medicijnen verhogen het hormoon duizendvoudig en onderdrukken honger en mogelijk ontsteking; retatrutide (GLP-1, glucagon en GIP) gaf in fase 3 ongeveer een derde gewichtsverlies; risico's zijn apathie en bij een structurele afwijking van de oogzenuw mogelijk slechtziendheid. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:05:09`
 - Bij een vriendin met chronische vermoeidheid hielp microdosering tirzepatide (eens per 10 dagen) energie en ontstekingsmarkers; dit is anekdotisch en niet door RCT's gedekt. ⚠️ — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:05:40`
 - Bij GLP-1-gebruik is een oogscan van de oogzenuwkop (eye pressure/optische zenuw) verstandig; de claim dat GLP-1 veel mensen blind maakt is volgens Huberman overdreven. ⚠️ — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:10:21`
 
 ## Verwant
-[[Ultra-processed food]], [[Exercise]], [[Sleep]], [[Obesity]], [[Insulin resistance]], [[Longevity]], [[Mitochondria]], [[Semaglutide]], [[Cortisol]], [[Sarcopenia]], [[Purpose]], [[Protein]], [[Strength training]], [[Circadian rhythm]], [[Testosterone]]
+[[Sleep]], [[Ultra-processed food]], [[Exercise]], [[Insulin resistance]], [[Longevity]], [[Obesity]], [[Cortisol]], [[Mitochondria]], [[Protein]], [[Circadian rhythm]], [[Gut microbiome]], [[Semaglutide]], [[Fasting]], [[Dopamine]], [[Adverse childhood experiences]]

@@ -10,4 +10,4 @@ afleveringen: 1
 - Littekenweefsel in de penis dat een kromming geeft; 5-10% van de mannen, behandelbaar. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]]
 
 ## Verwant
-[[Alcohol]], [[Testicular cancer]], [[Prostate cancer]], [[Obesity]], [[Varicocele]], [[Exercise]], [[Endocrine disruptor]], [[Paternal age]], [[Male fertility]], [[Sleep]], [[Replacement rate]], [[Pelvic floor]], [[Testosterone]], [[Microplastics]], [[Testosterone replacement therapy]]
+[[Heat exposure]], [[Antioxidants]], [[Endocrine disruptor]], [[Varicocele]], [[Sleep]], [[Male fertility]], [[Testicular cancer]], [[Exercise]], [[Replacement rate]], [[Erectile dysfunction]], [[Alcohol]], [[Sperm count]], [[GLP-1]], [[Microplastics]], [[Prostate cancer]]

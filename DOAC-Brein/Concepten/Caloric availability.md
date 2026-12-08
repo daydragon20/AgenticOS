@@ -17,4 +17,4 @@ afleveringen: 1
 - Rauwe selderij levert ongeveer 6 calorieen, gekookt ongeveer 30; koken werkt als een verlengde van je maag en breekt vezels af. Daarom zijn calorielabels bewegende doelen. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `49:16`
 
 ## Verwant
-[[Weight stigma]], [[Obesity]], [[Added sugar]], [[Ketogenic diet]], [[Body positivity]], [[Orthorexia]], [[BMI]], [[Gluten intolerance]], [[MC4R]], [[Fiber]], [[Genetics]], [[Veganism]], [[Alkaline diet]], [[Lactose intolerance]], [[Set point]]
+[[BMI]], [[Alkaline diet]], [[Gluten intolerance]], [[MC4R]], [[Safe fat carrying capacity]], [[Muscle mass]], [[Fiber]], [[Calorie]], [[Food environment]], [[Fruit juice]], [[Veganism]], [[Orthorexia]], [[Intermittent fasting]], [[Added sugar]], [[Genetics]]

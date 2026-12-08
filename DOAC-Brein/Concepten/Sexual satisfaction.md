@@ -21,4 +21,4 @@ afleveringen: 2
 - Seksuele positiviteit neemt toe in media en socials maar is nog niet doorgedrongen tot de therapiekamer; de eerste seksuele ervaring beïnvloedt seksuele tevredenheid levenslang. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:23:30`
 
 ## Verwant
-[[Michelangelo effect]], [[Limerence]], [[Arranged marriage]], [[Self-acceptance]], [[Hypergamy]], [[Assortative mating]], [[Narcissism]], [[Authenticity]], [[Cognitive dissonance]], [[Values]], [[Mate value]], [[Conflict resolution]], [[Premium effect]], [[Self-actualization]], [[Attachment style]]
+[[Authenticity]], [[Premium effect]], [[Limerence]], [[Metacognition]], [[Habit formation]], [[Dating apps]], [[Intergenerational trauma]], [[Dark tetrad]], [[Therapy]], [[Conflict resolution]], [[Attachment style]], [[Mate value]], [[Active listening]], [[Self-actualization]], [[Cognitive dissonance]]

@@ -22,4 +22,4 @@ afleveringen: 2
 - **Failure resume**: Lijst je mislukkingen (persoonlijk, professioneel, academisch) → Wat deed je → Wat leerde je → Wat ga je de volgende keer anders doen → Hoe bereid je je voor — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `36:46`
 
 ## Verwant
-[[Manifestation]], [[Experimentation]], [[Pitching]], [[Circadian rhythm]], [[If-then reward]], [[Purpose]], [[Choice architecture]], [[Intrinsic motivation]], [[Sales]], [[Counterfactual thinking]], [[Social comparison]], [[Communication]], [[Social connection]], [[Perspective taking]], [[Self-compassion]]
+[[Experimentation]], [[Manifestation]], [[Persistence]], [[Social connection]], [[If-then reward]], [[Social comparison]], [[Birth lottery]], [[Storytelling]], [[Circadian rhythm]], [[Mastery]], [[Interrogative self-talk]], [[Sales]], [[Autonomy]], [[Communication]], [[Mimicry]]

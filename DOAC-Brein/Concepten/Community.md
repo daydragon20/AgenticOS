@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 25
+afleveringen: 30
 ---
 # Community
 
-*Komt voor in 25 aflevering(en).*
+*Komt voor in 30 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ze noemt haar volgers 'familia'; een community bouwen waarin elke stem gehoord wordt via een steunteam. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -26,6 +26,10 @@ afleveringen: 25
 - Sociale netwerken bepalen gezondheid en gedrag; gezondheid is 'besmettelijk' via vrienden. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
 - Carr stelt dat blue zone-mensen oud worden door samen eten, gesprek en samenhorigheid, niet door olijfolie. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
 - Gemeenschap geeft saamhorigheid maar is niet genoeg; de vriend is de laatste stap voor echte verbondenheid. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- Een groep mensen met wie je activiteiten deelt; Noah ziet dat veel mensen nu gemeenschap vinden in gedeelde haat. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]]
+- Verbondenheid en synchroniciteit met anderen is de kern van veiligheid en herstel. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]]
+- Mensen willen in 2025 samenkomen en iets tastbaars meemaken; merken moeten staan voor iets. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
+- Een groep mensen die afspreekt samen te groeien; vrienden zijn minstens twee mensen die dat doen. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
 
 ## Advies
 - **Luister en erken mensen die je persoonlijke berichten sturen, maar probeer geen mentale problemen op te lossen.** — Verkeerd advies kan schade doen; luisteren geeft het gevoel erbij te horen. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `45:12`
@@ -50,6 +54,13 @@ afleveringen: 25
 - **Bouw een gemeenschap op gedeelde waarden in plaats van op tribalisme.** — Mensen overtuigen dezelfde gedachten te hebben is tijdverspilling; het splitsen in groepen voedt isolatie. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:32:56`
 - **Bouw een sociaal netwerk en doe gezondheid in een groep.** — Gezondheid is sociaal besmettelijk; gemeenschap voorkomt eenzaamheid. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `57:49`
 - **Maak tijd voor plezier, rust en diepe gesprekken.** — Plezier hoort bij lang leven; gezien en gehoord worden werkt als medicijn. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:30:29`
+- **Zoek je mensen en plek in plaats van alleen te blijven, en vermijd gemeenschap gebaseerd op haat.** — Het is de meest belonende investering, en gedeelde negativiteit verteert je. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:36:46`
+- **Voed kinderen niet alleen op; betrek een gemeenschap van volwassenen.** — Een kleine kern geeft de volle last van de pathologie van de ouders aan het kind; andere volwassenen laten het kind perspectief zien. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:54:09`
+- **Neem deel aan een sportteam, muziek-, zang- of theatergroep om herstel en veiligheid te voelen.** — Het geeft verbondenheid en een gevoel van erbij horen dat praten niet geeft. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:57:17`
+- **Gebruik schermen minder als vervanging van echt contact en meer samen creëren.** — Schermen geven goedkope dopamine zonder dat je leert met mensen om te gaan. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:19:45`
+- **Bouw een merk met echte-wereld ervaringen en gemeenschap.** — Na covid willen mensen samen zijn en tastbare herinneringen. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:08:51`
+- **Neem de tijd om met een tegenstander of vriend in de gedeelde worsteling te groeien.** — Gedeelde worsteling versterkt relaties via verbondenheid. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `54:57`
+- **Sluit je aan bij of start offline community met een gedeelde interesse of doel.** — Offline is het nieuwe online; gemeenschap is wat blijft nu maken bijna gratis is. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:12:28`
 
 ## Inzichten
 - Na een viral video over depressie (30 miljoen views) kreeg ze 8000 dm's in een week; ze is niet gekwalificeerd om mentale problemen op te lossen en kan alleen luisteren en erkennen. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `43:40`
@@ -112,10 +123,31 @@ afleveringen: 25
 - Religie bood een code en morele plicht; Victoriaanse weldoeners gaven zonder belastingvoordeel uit morele verplichting. Nu religie afneemt zoeken mensen elders naar gemeenschap en betekenis. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `31:50`
 - Kerken verliezen leden door irrelevantie; moderniseren (muziek, kleding, taal) zonder het geloof te veranderen trekt jongeren aan, zoals Hillsong en de Sunday Service van Kanye. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `33:23`
 - Een groot zakelijk gat: gemeenschap, geloof en waarden bieden waar mensen naar zoeken en nu bij het eerste het beste aanhaken. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `36:33`
+- Anonimiteit online heeft ook een positieve kant: mensen kunnen veilig kwetsbaar zijn. Noah sloot echte vriendschappen via een online game en ziet Reddit als een plek waar mannen eerlijk durven te zijn. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:01:17`
+- Noah vindt gemeenschap de belangrijkste factor in het leven en kiest zijn werk en woonplaats nu op basis van vrienden. Vriendschappen zijn spaarpotten: je stort erin en breekt ze later open. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:14:19`
+- Mensen vinden nu gemeenschap in negativiteit (samen haten), maar dat verteert hen. Gemeenschap rond iets wat je graag doet is duurzamer. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:37:17`
+- In een AI-gedreven digitale wereld groeit de waarde van digitale gemeenschappen én van natuur en ervaringen; banen zoals gids in de natuur worden niet snel vervangen. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `38:14`
+- Vakantie is na thuiswerken geen luxe meer maar een noodzaak: eenzaamheid drijft mensen naar gelijkgestemden; de grootste online interessegroep is crypto. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `41:23`
+- Trauma is volgens hem deels een breuk in de verbinding en synchroniciteit tussen mensen; zijn aandacht is verschoven van trauma zelf naar hoe mensen een relatie met zichzelf en anderen opbouwen. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `03:36`
+- Trauma is overweldigende hulpeloosheid. Rampen zoals overstromingen laten mensen meestal goed herstellen omdat de gemeenschap samenkomt en betekenis geeft. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `06:48`
+- Ouders herhalen vaak automatisch wat hun ouders deden. Pas wanneer je dat bewust ziet kun je kiezen anders te zijn; dat voelt als bevrijding en als afscheid van je stam, wat moeilijk is omdat mensen erbij willen horen. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `22:33`
+- Gedeelde fysieke ervaring (marcheren, zingen, obstakelbaan in de militaire basisopleiding) maakt mensen binnen 12 weken competent en verbonden, niet door praten maar door diep gezamenlijk fysiek beleven. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `36:44`
+- Veteranen herstelden doordat ze groepen vormden en elkaar steunden; verbonden zijn met anderen is hoe mensen trauma overleven. Gevaar creëert diepe mannelijke vriendschap. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:16:03`
+- Zijn stichting wil mensen laten musiceren, theater maken en projecten samen doen; hij ziet gezamenlijke fysieke creatie als kern van wat mensen zijn, en dat ontbreekt in de geestelijke gezondheidszorg die praat en pillen geeft. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:19:13`
+- Voed kinderen niet alleen op: in een kleine kern komt de volle last van je eigen pathologie bij het kind; het kind heeft meerdere volwassenen nodig zodat het ziet dat je ouders veilig maar ook feilbaar zijn. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:54:09`
+- Trauma is hulpeloosheid zonder redder. Herstel vraagt ervaringen waarin mensen wél komen helpen, bijvoorbeeld in een sportteam, theatergroep of muziekgroep; ritme en synchroniciteit zijn de kern van veiligheid en saamhorigheid. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:55:13`
+- Samen sporten, muziek maken of in een theatergroep zitten helpt vooral door de verbinding, niet alleen door de beweging; veel mannen missen dit in hun volwassen leven. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:59:22`
+- In 2025 werkt fysieke, ervaringsgerichte klantcontact het best: SKIMS opende een winkel op Sunset en koppelde die aan een 'geskimified' diner; sloten waren binnen vijf minuten uitverkocht. Mensen willen samen zijn en tastbare herinneringen. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:08:20`
+- Community en een doel dat verder gaat dan het product zijn de weg; een app werkt alleen bij zeer sterke merkliefde. Good American staat voor iets en evolueerde, onder meer via B Corp-certificering. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:10:56`
+- Relaties worden sterker door gedeelde worsteling; oxytocine komt vrij bij gezamenlijke moeilijkheid zoals bootcamp of een natuurramp. ⚠️ — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `54:25`
+- Als maken bijna gratis wordt, houdt distributie en community waarde; Sinek denkt dat we aan de rand van een community-revolutie staan en dat offline het nieuwe online is. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:10:55`
+- Een community is een groep mensen die afspreekt samen te groeien; vrienden zijn minstens twee mensen die dat doen. Gedeelde interesses, gedeelde doelen en gedeelde waarden zijn de startpunten; het verschil met publiek is relatie en waarden. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:11:57`
+- Een goede basis tegen eenzaamheid is iemand hebben die om je geeft; bij slechte mentale gezondheid leun je op wie van je houdt. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:22:47`
+- Verbinding ontstaat door 'ik ook' te vinden; nieuwsgierig zijn naar hoe iemand zijn mening kreeg en een punt vinden waar je volledig mee instemt valideert zonder te hoeven instemmen en maakt mensen opener. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:30:34`
 
 ## Protocollen
 - **Fysieke community laten ontstaan als lidmaatschapsbedrijf**: Bel mensen zelf en leg uit wat je wilt doen om een eerste commissie te vormen → Verzamel de eerste 500 leden via die commissie → Luister naar wat leden vragen (een huis op het platteland, een pop-up in Cannes, een huis in New York) → Laat leden mee investeren om nieuwe locaties te financieren → Begin elke nieuwe locatie met een leeg vel papier en verbeter wat je kunt voor het lid — [[0163 - Soho House Founder How I Built The World’s Most Exclusive Club Nick Jones]] `25:46`
 - **Vijf F's voor gezondheid (Daniel Plan)**: Faith (geloof/zingeving) → Friends (vrienden en gemeenschap) → Food (echt voedsel) → Fitness (beweging) → Focus (mindset en doel) → Doe het in een kleine wekelijkse groep met een curriculum — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `58:20`
 
 ## Verwant
-[[Leadership]], [[Work-life balance]], [[Purpose]], [[Entrepreneurship]], [[Grief]], [[Loneliness]], [[Resilience]], [[Parenting]], [[Social media]], [[Creativity]], [[Product-market fit]], [[Innovation]], [[Failure]], [[Relationships]], [[Company culture]]
+[[Leadership]], [[Loneliness]], [[Work-life balance]], [[Purpose]], [[Parenting]], [[Entrepreneurship]], [[Resilience]], [[Grief]], [[Social media]], [[Creativity]], [[Innovation]], [[Product-market fit]], [[Communication]], [[Friendship]], [[Failure]]

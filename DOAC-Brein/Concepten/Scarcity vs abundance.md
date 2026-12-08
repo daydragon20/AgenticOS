@@ -13,4 +13,4 @@ afleveringen: 1
 - Schaarste vs overvloed: met commodity-intelligentie (Mo: 'je steekt de stekker in en krijgt 400 IQ-punten erbij') kunnen producten bijna gratis worden en honger of kanker worden opgelost, maar het kapitalistische systeem geeft dat voordeel aan de bouwer. Het verschil is of je 400.000 volgers nodig hebt of vijf vrienden. ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:58:39`
 
 ## Verwant
-[[Meetings]], [[Comfort zone]], [[Purpose]], [[Relationships]], [[Grief]], [[Artificial intelligence]], [[Intuition]], [[Communication]], [[Social connection]], [[Boundaries]], [[Sleep]], [[Time]], [[Parenting]], [[Creativity]], [[Friendship]]
+[[Noise]], [[Priorities]], [[Gratitude]], [[Status]], [[Focus]], [[Limit, learn, lesson]], [[Body scan]], [[Panic]], [[Sleep]], [[Meetings]], [[Parasympathetic nervous system]], [[Pareto principle]], [[Longevity]], [[Relationships]], [[Anticipation of threat]]

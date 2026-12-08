@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 31
+afleveringen: 40
 ---
 # Longevity
 
-*Komt voor in 31 aflevering(en).*
+*Komt voor in 40 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het verlengen en verbeteren van de gezonde levensduur; geen onsterfelijkheid maar vertraging, stopzetting en omkering van veroudering. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -15,6 +15,11 @@ afleveringen: 31
 - Lange levensduur; Nestor stelt dat longen daarin onderbelicht zijn naast voeding en beweging. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]]
 - Doorbreken van het plafond van ~120 jaar via gentherapie en andere krachtigere interventies. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]]
 - Naast hart en longen noemt Sinek de dijspieren (mobiliteit, sociaal contact) als belangrijke orgaan voor lang leven. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- Relaties geven volgens sociale epidemiologie gezondheid en een langer leven. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
+- Niet anti-aging maar goed ouder worden; spiermassa en kracht zijn volgens Lyon de basis. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
+- Fallon wil gezond oud worden voor zijn kinderen: beter eten, dagelijks wandelen, minder drinken, checkups. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
+- Vanaf je 30e sturen op eten, drinken, slaap en beweging, met het oog op leven tot 120. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
+- De gast wil dat alle 'schakels' (organen) sterk blijven en niet slechts de zwakste worden gecompenseerd door medicijnen. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
 - Honderden jaren leven acht Greene mogelijk, eeuwig leven niet. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
 - Kerr waarschuwt voor illusie en gebrek aan bewijs in de longevity-beweging en pleit voor goed leven en healthspan. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
 
@@ -30,6 +35,10 @@ afleveringen: 31
 - **Geloof niet alle beloftes die mensen je doen; bouw een vak waarmee je zelfstandig kunt staan.** — Een snelle hit verdwijnt; je eigen DNA duurt. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `30:17`
 - **Houd je longcapaciteit op peil met cardio, yoga en ademoefeningen.** — Longfunctie daalt na je dertigste en is volgens hem dé indicator van levensduur. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `55:57`
 - **Eet een fytochemisch rijk dieet met ongeveer driekwart van het bord groente en vooral kleurrijke groenten, goede vetten en goede eiwitten.** — Fytochemicaliën activeren longevity-schakelaars. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:19:04`
+- **Laat bloedwerk en tests doen en leid de oorzaak van klachten af.** — Zo zie je bewijs voor wat moet veranderen en bepaal je waar de beperking zit. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `12:26`
+- **Werk aan gezondheid voor je kinderen.** — Hij wil er lang zijn voor zijn kinderen. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:23:36`
+- **Begin in je dertigers met sturen op longevity.** — Je kunt volgens hem 120 worden en voelt je er nu al beter door. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:46:39`
+- **Onderhoud relaties in persoon en investeer erin.** — Relaties zijn de grootste factor in gezondheid en levensduur. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `02:04:22`
 - **Focus op goed leven in plaats van op levensverlenging op zich.** — Bewijs voor veel longevity-interventies ontbreekt en genetica bepaalt deels; stervenden willen healthspan. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `42:54`
 
 ## Inzichten
@@ -76,6 +85,26 @@ afleveringen: 31
 - Vriendschap is het sterkste 'biohack': mensen met hechte vriendschappen zijn gezonder, leven langer, gaan beter met stress om en raken minder snel verslaafd. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `06:43`
 - Blue Zones: mensen eten samen; sommige longevity-biohackers zijn eenzaam en ongelukkig en leven vermoedelijk niet lang. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `15:35`
 - Naar Sinek is na hart en longen het derde belangrijkste orgaan voor lang leven de dijspier, omdat mobiliteit sociale contacten onderhoudt. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `16:07`
+- Vermindering van lichaamsvet, meer spiermassa en regelmatige matige tot hoge activiteit is volgens Israetel zo dicht bij een wondermiddel als er bestaat. Zijn bloedwaarden waren zelfs tijdens een zware steroidenkuur uitstekend door magerte en activiteit. ⚠️ — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `09:18`
+- Sociale epidemiologie toont volgens John dat relaties levensverlengend zijn en bij de huidige behandeling van chronische ziekten het verschil maken. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `2:02:44`
+- Gezondheid is de grote gelijkmaker: niemand gaat verder dan hun eigen gezondheid toelaat, en hoogpresteerders betalen een voorspelbare prijs als ze er doorheen duwen. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `02:37`
+- Als mensen geen tijd hebben voor gezondheid, hoe gaan ze dan tijd hebben voor ziekte; ziekte kost veel meer tijd en komt als verrassing omdat we niet geloven dat we ziek of dood gaan. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `14:30`
+- Veroudering is geen ziekte; hoe we ouder worden is grotendeels aan ons. Het eindpunt (bijvoorbeeld heupbreuk in het ziekenhuis) is voorspelbaar als je niet traint. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `15:30`
+- Vergelijken met anderen op uiterlijk is een mindvirus: wie zich op uiterlijk richt, jaagt een spel na dat hij niet wint, omdat veroudering onvermijdelijk is. Richt je op fysieke paraatheid: prestatie, vaardigheid en kracht. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `33:41`
+- Aan het einde van het leven hoor je spijt, niet dat men nog een föhnbeurt had gewild; korte termijn genot is beperkt en wie zich alleen daarop richt, bouwt zijn toekomst niet. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `39:25`
+- De huidige richtlijn (150 minuten matig tot intensief plus 2 dagen krachttraining) houdt je op de been maar is volgens Lyon niet genoeg om veroudering te beheersen; je moet jezelf aan een hogere standaard houden. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `44:06`
+- Iedereen kan op elke leeftijd sterker worden en spier opbouwen; wat wij bij onze ouders zien als normale veroudering komt deels doordat we spier loskoppelden van gezondheid. Mensen geloven herhaling als waarheid. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `48:17`
+- Stijgende levensverwachting zegt niets over kwaliteit: je kunt iemand in leven houden op bedrust. Zonder goede spier is er geen goede kwaliteit van leven en autonomie, zoals je eigen boodschappen kunnen dragen. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `56:12`
+- Lyons vader (74) heeft testosteron rond 800 zonder hormonen, goede HbA1c, nuchtere glucose en cholesterol en loopt tot drie uur; ze noemt hem de gezondste oudere die ze kent. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:37:41`
+- Het uiteindelijke doel is vrijheid; spier en geneeskunde zijn de ingang. Kinderen moeten niet alleen horen maar zien hoe je voor je gezondheid zorgt. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:51:10`
+- Voordelen van een stabiele partner volgens Stephen: thuisfront-stabiliteit voor ondernemers (Alex Ferguson vroeg spelers naar hun relatie), huwelijk maakt vertrek minder 'wegwerpbaar' zodat je eerst therapie probeert, en stats: ~4% meer inkomsten per jaar en langer leven (Waldinger). ⚠️ — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:05:56`
+- Hij laat zijn moeder lichaamsscans, beweging en vitaminen doen en stress verminderen, zodat ze actief kan zijn als hij kinderen krijgt: wat ze nu doet bepaalt hoe actief ze later is. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:39:03`
+- Het verlies van zijn moeder en zijn leeftijd (50) wakkerden zijn zorg om gezondheid aan: zijn ouders leefden ongezond; hij wil er voor zijn kinderen zijn en financieel stabiel zijn. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:22:35`
+- Start in je dertigers met longevity: let op eten, drinken, slaap en beweging, want je kunt 120 worden en je voelt je er ook beter door. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:46:39`
+- Relaties zijn volgens de meta-analyse van Julianne Holt-Lunstad (2010, sindsdien herhaald) de grootste factor in gezondheid, welzijn en levensduur, boven niet roken, gewicht, bewegen en groenten eten. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `02:04:22`
+- Seheult ziet het lichaam als een ketting van schakels (organen); medicijnen beschermen de zwakste schakel ten koste van andere, dus leefstijl moet alle schakels versterken. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `03:35`
+- Chronische ziekten die hij tijdens COVID op de IC zag (obesitas, hartziekte, nierziekte, dementie) delen mitochondriale dysfunctie; de output van mitochondria daalt met leeftijd met ongeveer 70%. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `20:45`
+- Een Zweedse studie uit 2011 (20 tot 30 duizend vrouwen, 20 jaar gevolgd) vond dat wie het meest buiten kwam de laagste sterfte had; weinig buiten zijn was even riskant als roken. Het is een associatie, maar met dosis-responscurve (Bradford Hill). ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `47:40`
 - Veroudering is geen universele excuus: slaap neemt iets af, maar je kunt veel weerstand bieden; Galpin vindt longevity als 'niet verouderen' saai en wil dat je kunt doen wat je wilt (bijv. nog dunken op je 70e), dus prestatie en niet alleen gezondheidsduur. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:25:13`
 - Dood is toename van entropie; verouderingsprocessen kunnen mogelijk worden vertraagd, maar niet op kosmische tijdschaal. Honderden jaren zijn mogelijk, eeuwig leven niet. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `25:29`
 - Ook als we 500 jaar leefden zouden we op 450 hetzelfde denken als nu op 70 of 80: de ontkenning van de dood en het ritme van het leven blijven. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `27:35`
@@ -90,4 +119,4 @@ afleveringen: 31
 - **Longevity-basis volgens Young Forever**: Eet echt voedsel; elimineer ultrabewerkt voedsel → Beperk suiker en bloemproducten drastisch → Houd 12-14 uur nachtvasten aan en eet 3 uur voor bedtijd niets → Begin de dag met 30-40 g eiwit → Bouw je bord op met circa 75% kleurrijke groenten en circa 25% eiwit, plus goede vetten → Doe krachttraining minstens 3 keer per week 20 minuten → Beheer stress (meditatie, natuur) → Investeer in gemeenschap en relaties → Heb plezier — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:18:01`
 
 ## Verwant
-[[Sleep]], [[Anxiety]], [[Resilience]], [[Mental health]], [[Addiction]], [[Trauma]], [[Relationships]], [[Stress]], [[Circadian rhythm]], [[Grief]], [[Parenting]], [[Gratitude]], [[Loneliness]], [[Heart rate variability]], [[Exercise]]
+[[Sleep]], [[Resilience]], [[Mental health]], [[Parenting]], [[Gratitude]], [[Relationships]], [[Anxiety]], [[Trauma]], [[Loneliness]], [[Stress]], [[Circadian rhythm]], [[Addiction]], [[Leadership]], [[Motivation]], [[Grief]]

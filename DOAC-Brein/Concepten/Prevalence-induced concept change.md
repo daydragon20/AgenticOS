@@ -14,4 +14,4 @@ afleveringen: 1
 - Slechts 6% van de Amerikanen denkt dat de wereld verbetert, terwijl de wereld in 500 jaar duidelijk beter werd (langer leven, geletterdheid, minder honger). — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `59:34`
 
 ## Verwant
-[[Snacking]], [[Comfort zone]], [[Sarcopenia]], [[Perceived exertion]], [[Exercise]], [[Loneliness]], [[Near miss]], [[Dunbar's number]], [[Self-efficacy]], [[Variable reward]], [[Uncertainty]], [[Hedonic adaptation]], [[Scarcity]], [[Rucking]], [[Satiety]]
+[[Variable reward]], [[Noise]], [[Status]], [[Gratitude]], [[Addiction]], [[Scarcity loop]], [[Hedonic adaptation]], [[Intermittent fasting]], [[Hero's journey]], [[Snacking]], [[Exercise]], [[Dunbar's number]], [[Perceived exertion]], [[Evolutionary mismatch]], [[Solitude]]

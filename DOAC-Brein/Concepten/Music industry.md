@@ -20,4 +20,4 @@ afleveringen: 3
 - Hij zegt dat het aantal Britse artiesten dat de laatste zeven jaar wereldwijd doorbrak is gedaald tot misschien drie. ⚠️ — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `2:02:20`
 
 ## Verwant
-[[Mental health]], [[Fame]], [[Authenticity]], [[Creativity]], [[Intuition]], [[Entrepreneurship]], [[Depression]], [[Relationship]], [[Burnout]], [[Bullying]], [[Sleep]], [[Parenting]], [[Resilience]], [[Mentorship]], [[Happiness]]
+[[Authenticity]], [[Mental health]], [[Creativity]], [[Fame]], [[Entrepreneurship]], [[Relationship]], [[Burnout]], [[Intuition]], [[Bullying]], [[Depression]], [[Sleep]], [[Parenting]], [[Happiness]], [[Resilience]], [[Mentorship]]

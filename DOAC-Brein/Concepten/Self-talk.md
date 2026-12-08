@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Self-talk
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hardop uitspreken laat de mens luisteren naar de chimp, waardoor je rationaliseert; basis van veel therapieën. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
@@ -14,6 +14,7 @@ afleveringen: 9
 - De innerlijke dialoog, vooral op het moment dat plannen mislukken. Wie die leert horen, opschrijven en toetsen op waarheid, kan hem bijstellen. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]]
 - De innerlijke criticus die ons voortdurend vertelt dat we falen en dat bepaalt wat we over onszelf denken en doen. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]
 - De negatieve innerlijke stem wordt door herhaling sterker en vertelt niet de waarheid. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
+- Hardop of in gedachten jezelf toespreken ('stop', 'cancel') om gedachten te onderbreken. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
 
 ## Advies
 - **Praat hardop tegen jezelf als iets blijft malen.** — Als het drie uur later nog speelt, kan het schaden als je het niet adresseert; Bartlett merkte dat dit hielp (Rio bespreekt het met zijn vrouw). — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `1:04:51`
@@ -30,6 +31,7 @@ afleveringen: 9
 - **Probeer een evenwichtige combinatie van affirmaties en andere hulpmiddelen en houd het licht.** — Affirmaties helpen sommigen; mensen hebben toestemming nodig om te kiezen wat bij hen past. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `19:11`
 - **Herken negatieve zelfpraat en spreek haar tegen.** — Elke herhaling versterkt de gedachte alsof ze waar is; tegenspraak laat haar verzwakken. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:36:13`
 - **Reageer op een trigger met nieuwsgierigheid en een schouderophaal, niet met zelfverwijt.** — Zelfverwijt versterkt het trauma; een trigger betekent niet dat het werk faalde. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:38:46`
+- **Onderbreek catastroferende gedachten door hardop 'stop' of 'cancel, cancel' te zeggen.** — Je bent niet je gedachten; zo doorbreek je het patroon. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:37:35`
 
 ## Inzichten
 - Hardop praten laat de chimp zijn gedachten uiten terwijl de mens luistert; je rationaliseert door te luisteren, en dit is de basis van veel therapieën. In zakelijke teams zeggen mensen na het uitspreken vaak dat ze het er niet mee eens zijn. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `46:37`
@@ -60,6 +62,8 @@ afleveringen: 9
 - Angst kalmeerde bij haar doordat ze zorgen waarvan ze vreesde dat ze zouden uitkomen opschreef en later zag dat ze niet uitkwamen. Hierdoor werd angst voorspelbaarder en minder persoonlijk, en voelde ze zich niet meer alleen maar met zichzelf bezig. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `48:39`
 - We zijn wezens van neuronale gewoonte: gedachten die vaak herhaald worden worden sterker en verdwijnen alleen door verval in de tijd. Als we een negatieve leugen steeds herhalen, behandelt het brein haar als waar. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:35:11`
 - Een trigger op een slechte dag betekent niet dat het werk mislukte. Kijk met verwondering hoe sterk de inprenting is en haal er de schouders over op: het komt in je hoofd maar vertelt niet de waarheid. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:38:46`
+- Onderbreek catastroferen door hardop 'stop' of 'cancel, cancel' te zeggen; je bent niet je gedachten. De host verwijst naar Mo Gawdat die zijn brein 'Becky' noemt. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:37:35`
+- In training leerde ze zichzelf door stressvolle scenario's praten met korte tactische woorden; dat ruimt de rommel in je hoofd op. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:40:08`
 
 ## Protocollen
 - **Chimp laten praten en feiten tegenover zetten**: Stop de strijd met je emotie. → Vraag je chimp: wat probeer je me te vertellen, waar ben je bang voor? → Spreek het hardop uit zonder te oordelen en luister. → Toets: is dit feit of indruk? → Vervang valse gedachten door feiten die voor jou resoneren (niet door lege geruststelling). — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `49:42`
@@ -71,6 +75,7 @@ afleveringen: 9
 - **Vriendentest voor zelfpraat**: Schrijf de naam van iemand van wie je houdt midden op een pagina → Schrijf op wat je tegen die persoon zou zeggen als hij van zijn pad was geraakt en je hem erdoorheen moest helpen → Streep zijn naam door en schrijf je eigen naam → Neem dat advies over en gebruik het bij je eigen terugval — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `21:45`
 - **Luisteren naar zelfpraat**: Probeer een kleine gewoonte te veranderen om het volume van je zelfpraat omhoog te zetten → Vraag nieuwsgierig en meelevend wat je tegen jezelf zegt en wat je aannames zijn over wat je verdient → Schrijf het op en vraag of je dat tegen een ander zou zeggen → Zoek waar het vandaan komt en of het waar is → Stel bij met echt bewijs — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `46:34`
 - **Een verborgen trauma openleggen en verwerken**: Herken dat er symptomen zijn (stemming, slaap, gedrag, verslaving) en vraag waarom. → Bouw het levensnarratief op: vorige generaties, ouders, broers en zussen, vroege ervaringen. → Spreek het trauma uit tegenover een veilig persoon of therapeut en voel schaamte en schuld zonder ze als waarheid te nemen. → Geef de gebeurtenis een nieuwe betekenis zodat schaamte naar de juiste plek gaat. → Herzie oude lessen en spreek negatieve zelfpraat tegen; herhaal tot de gedachte afneemt. → Verwacht triggers en reageer met nieuwsgierigheid, niet met zelfverwijt. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:22:11`
+- **Gedachten onderbreken**: Merk catastroferen of piekeren op. → Zeg hardop 'stop' of 'cancel, cancel'. → Spreek jezelf toe en kies de volgende stap. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:37:35`
 
 ## Verwant
-[[Addiction]], [[Motivation]], [[Parenting]], [[Career]], [[Habit]], [[Curiosity]], [[Identity]], [[Social media]], [[Anxiety]], [[Boundaries]], [[Relationships]], [[Grief]], [[Resilience]], [[Therapy]], [[Happiness]]
+[[Addiction]], [[Parenting]], [[Career]], [[Anxiety]], [[Boundaries]], [[Curiosity]], [[Habit]], [[Relationships]], [[Social media]], [[Identity]], [[Motivation]], [[Resilience]], [[Grief]], [[Authenticity]], [[Therapy]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - **Gepolariseerd trainingsprotocol voor HRV**: 2-3 keer per week zone 5 (maximale inspanning). → 200-300 minuten per week zone 2 (~60% max. hartslag). → Krachttraining enkele keren per week. → Breek zittijd elk half uur tot uur met 5 minuten bewegen. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:27:05`
 
 ## Verwant
-[[Cortisol]], [[Oxytocin]], [[Circadian rhythm]], [[Alcohol]], [[Mental health]], [[Shift work]], [[Sedentary behavior]], [[Heart rate variability]], [[Melatonin]], [[Motivation]], [[Sleep]], [[Non-neutrality]], [[Discipline equation]], [[Leadership]], [[Psychological safety]]
+[[Gratitude]], [[Zone 2 training]], [[Heart rate variability]], [[Psychological safety]], [[Physiological sigh]], [[Mental health]], [[Blue light]], [[Sleep]], [[Habit formation]], [[Parasympathetic nervous system]], [[Longevity]], [[Circadian rhythm]], [[Circadian disruption]], [[Oxytocin]], [[Non-neutrality]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Self-trust
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vertrouwen dat je het wel uitvogelt, gebouwd op eerdere sprongen. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]]
@@ -30,6 +30,8 @@ afleveringen: 3
 - Een te grote eerste stap zet je op voor falen. Het doel is niet de perfecte routine morgen maar je routine over 50 jaar nog volhouden; kleine stappen stapelen door 'latente hefboom' (zijn Spotify-grafiek: lang niets, dan alles). — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `30:24`
 - Een gemiste gewoonte hoeft geen drama te zijn: een slechte workout of drie gemiste dagen verandert je waarde als persoon niet. Je pakt de draad weer op omdat je om jezelf geeft. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `35:05`
 - Een rigide plan werkt niet omdat zes maanden intense groei het vernietigt; principes zijn robuuster. Williamsons principes: bewust zijn, aandacht, focus, discipline, beloftes aan jezelf houden, de waarheid vertellen. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:50:18`
+- Vertrouwen in jezelf betekent geloven dat je gevoel klopt en je niet laten wegpraten; achteraf blijkt vaak dat je het wist. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `20:11`
+- Als je een carrièrekeuze maakt en iedereen vraagt wat te doen, is het absurd: jij moet er elke ochtend uit. Je vertrouwt jezelf meer door vaker naar jezelf te luisteren en minder anderen te vragen. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `31:00`
 - Creativiteit is niet voor enkelen: we hebben allemaal slechte informatie gekregen ('je kunt niet zingen', 'je bent niet slim genoeg') die zich vastzet. Je hoeft niet de beste te worden, maar kunt wel beter worden in alles waar je in geïnteresseerd bent. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `31:34`
 - Een goede coach luistert werkelijk: mensen hebben zelden iemand die écht luistert, en door gehoord te worden vertellen ze zelf wat ze willen. Zijn werk is de blokkades weghalen die ze zichzelf in de weg leggen. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `45:04`
 - Gebrek aan zelfvertrouwen is de norm; zowel onzekere als overmoedige mensen zitten vaak aan twee kanten van dezelfde munt. Het doel is de middenweg: wat vind ik echt, net als welke van twee pizza's beter smaakt. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `46:40`
@@ -41,4 +43,4 @@ afleveringen: 3
 - **Raadplegen voor een beslissing zonder je eigen stem kwijt te raken**: Duik diep in het medium of onderwerp → Verzamel zoveel mogelijk (liefst tegenstrijdige) informatie van anderen → Neem de tijd om naar binnen te luisteren → Kies pas als je weet wat voor jou het juiste antwoord is; weet je het niet, dan is er nog meer onderzoek nodig — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:10:54`
 
 ## Verwant
-[[Authenticity]], [[Identity]], [[Quitting]], [[Emotional regulation]], [[Comfort zone]], [[Retail]], [[Compassionate ruthlessness]], [[Chimp model]], [[Social connection]], [[Societal pressure]], [[Gender bias]], [[Radical candor]], [[Onboarding]], [[Anxiety]], [[Work-life balance]]
+[[Authenticity]], [[Identity]], [[Anxiety]], [[Quitting]], [[Relationships]], [[Communication]], [[Intuition]], [[Milgram experiment]], [[Compassionate ruthlessness]], [[Retail]], [[Compassionate honesty]], [[Disagree and commit]], [[Comfort zone]], [[Winning behaviours]], [[Career change]]

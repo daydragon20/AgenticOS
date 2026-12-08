@@ -13,4 +13,4 @@ afleveringen: 1
 - Veel peptiden (zoals BPC-157) zijn legaal als supplement of spray verkrijgbaar en zouden regeneratief en ontstekingsremmend zijn; Moore ziet semaglutide als 'gewoon een ander peptide' dat farmaceutisch in een hoge dosis wordt ingezet. ⚠️ — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:11:08`
 
 ## Verwant
-[[Sarcopenia]], [[Circadian rhythm]], [[Risk-reward ratio]], [[Fertility]], [[PCOS]], [[Metabolic dysfunction]], [[Psoriatic arthritis]], [[Semaglutide]], [[Compounding pharmacy]], [[Protein]], [[Insulin resistance]], [[Epigenetics]], [[Bioidentical hormone replacement]], [[Gut microbiome]], [[Leptin resistance]]
+[[Strength training]], [[Addiction]], [[Fertility]], [[Neuroinflammation]], [[Food noise]], [[Circadian rhythm]], [[Compounding pharmacy]], [[Gut microbiome]], [[Heat shock proteins]], [[Microdosing]], [[Metabolic dysfunction]], [[Leptin resistance]], [[Risk-reward ratio]], [[GLP-1]], [[Semaglutide]]

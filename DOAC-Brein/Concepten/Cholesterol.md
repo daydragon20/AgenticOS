@@ -1,19 +1,22 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Cholesterol
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij heeft zeer hoog totaal cholesterol maar ook hoog HDL en vindt niet bewezen dat cholesterol zelf plaque veroorzaakt. — [[0079 - Russell Kane How To Build Confidence & Stay Young]]
 - Zit in plaque maar is mogelijk reparatie van schade door suiker; LDL is volgens hem niet de maat om op te sturen. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]]
 - Vitale molecule voor celmembranen, hormonen en immuunsysteem; zonder zou je sterven. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
+- LDL-cholesterol bepaalt hart- en vaatrisico; dietair cholesterol heeft weinig invloed binnen normale hoeveelheden. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
 - Indirecte marker voor hartgezondheid; interpretatie hangt af van context (familie, obesitas, dieet, stress) en van directe beelden van het hart. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 
 ## Advies
 - **Laat je cholesterol en microbioom meten als je vetrijk eet.** — Genetica verschilt; een vetrijk dieet kan voor sommigen gevaarlijk zijn. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:29:07`
+- **Beperk rundertalg, reuzel, veel boter, zichtbaar vleesvet en palmolie.** — Verzadigd vet verhoogt de leverproductie van cholesterol. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:32:21`
+- **Eet gerust 1 tot 2 eieren per dag, maar niet 10.** — Leverproductie, niet voedingscholesterol, stuurt het LDL. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:26:03`
 - **Laat bij hoog cholesterol je hart scannen en bespreek het met je arts.** — Cholesterol is indirect; de scan toont wat telt. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:09:44`
 - **Probeer meer vezels en minder stress als eerste stap bij verhoogd cholesterol, onder begeleiding van je arts.** — Vezels binden cholesterol; stress en CRP drukken markers omhoog. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
@@ -25,6 +28,8 @@ afleveringen: 7
 - Statines verlagen LDL maar verstoren de aanmaak van hormonen en celmembranen; hij zag in honderden overlijdensdossiers geen centenarian zonder klinisch verhoogd LDL, wat volgens hem LDL als longevity-marker kan zijn. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `48:55`
 - Het cholesterolverhaal: de relatie met hartziekte zit alleen bij zeer hoge waarden (bijvoorbeeld totaal boven 10, LDL boven 7-8 mmol/l, vaak door familiale hypercholesterolemie bij 1 op 250); voor circa 95% van de bevolking in het midden was er geen relatie. De meeste LDL is genetisch (80%). ⚠️ — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:18:48`
 - Cholesterol is vitaal (celmembranen, hormonen, immuunsysteem). Je kunt het profiel (triglyceriden, HDL, LDL) via dieet veranderen maar het is vooral erfelijk. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:20:20`
+- LDL is het cholesterol dat naar weefsels gaat en bij ontsteking aderverkalking kan veroorzaken; HDL helpt cholesterol terug naar de lever. Het LDL-niveau is belangrijk voor hart- en vaatrisico en sterfte. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:23:26`
+- Dietair cholesterol (bijvoorbeeld uit eieren) heeft binnen normale hoeveelheden nauwelijks invloed op circulerend cholesterol; verzadigd vet en geraffineerde koolhydraten verhogen de leverproductie wel. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:25:32`
 - Bloedwaarden zijn secundaire, indirecte maten voor een uitkomst (hartgezondheid); de waarde zit niet in de data maar in de interpretatie. Cholesterol heeft leef-, voedings- en familiaire oorzaken; zonder obesitas of alcohol, met familiegeschiedenis, is het actionable. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:03:31`
 - Verzadigd vet is niet slecht op zich: er zijn geen kwade voedingsmiddelen, alleen kwade context. Stijgt cholesterol na meer verzadigd vet, dan is dat geen positief signaal, maar dat maakt keto niet automatisch onveilig. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:06:06`
 - Een indirecte marker is niets waard zonder direct zicht op wat hij voorspelt: laat bij hoog cholesterol en familiegeschiedenis je hart scannen. Een verdikte linkerventrikelwand kan een gezonde trainingsaanpassing zijn; zorgwekkend zijn blokkades of plaque. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:07:09`
@@ -35,4 +40,4 @@ afleveringen: 7
 - **Cholesterol-aanpak van een cliënt (voorbeeld)**: Meer vezels eten. → Forse stressreductie. → Controleer CRP en cholesterol (347 naar 223; CRP 2 naar 0,2). → Daarna via zijn medisch team een statine (naar 163). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
 ## Verwant
-[[Sleep]], [[Longevity]], [[Insulin resistance]], [[Mental health]], [[Circadian rhythm]], [[Exercise]], [[Ultra-processed food]], [[Loneliness]], [[Mitochondria]], [[Stress]], [[Obesity]], [[Social connection]], [[Autophagy]], [[Intermittent fasting]], [[Cortisol]]
+[[Sleep]], [[Longevity]], [[Insulin resistance]], [[Ultra-processed food]], [[Mental health]], [[Mediterranean diet]], [[Circadian rhythm]], [[Exercise]], [[Mitochondria]], [[Loneliness]], [[Stress]], [[Saturated fat]], [[Intermittent fasting]], [[Autophagy]], [[Obesity]]

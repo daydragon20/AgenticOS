@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Brand building
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Honor Active is bewust niet trendgericht maar bouwt op tijdloze, terugkerende producten. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -12,6 +12,7 @@ afleveringen: 6
 - Provocatieve, goedkope stunts werken alleen als ze aansluiten op waar het bedrijf voor staat; anders zijn ze hol. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]]
 - Merk en bekendheid maken zaken makkelijker: klanten vergeven fouten, accepteren hogere prijzen en reageren beter op directe marketing. — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]]
 - Een merk dat een gevoel geeft (hoed, tote bag, humor) bouwt een volgers- en trouwheidsbasis die geen directe download-ROI nodig heeft. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]]
+- Merken bouwen via ervaring in het echt, community en een doel, niet alleen via betaalde social ads. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
 
 ## Advies
 - **Laat elke provocatieve stunt terugkoppelen naar waar je bedrijf voor staat.** — Anders is de actie hol en nep. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]] `28:38`
@@ -20,6 +21,7 @@ afleveringen: 6
 - **Verdeel marketingbudget ruwweg 60/40 in het voordeel van merk en massamedia, maar optimaliseer eerst de onderkant van de funnel.** — Merk en prestatiemarketing versterken elkaar; reclame zonder goede conversie verspilt geld. — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `01:08:23`
 - **Bouw een merk dat een gevoel geeft, ook zonder ROI-knop.** — Het bouwt loyaliteit en een wereldwijde fanbasis die geen performance-campagne kan evenaren. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `36:28`
 - **Reageer op een gelekt of verdraaid verhaal met een eigen, bold verhaal.** — Zo neem je de regie over het narratief terug. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `1:00:25`
+- **Bouw een merk met echte-wereld ervaringen en gemeenschap.** — Na covid willen mensen samen zijn en tastbare herinneringen. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:08:51`
 
 ## Inzichten
 - Fitness gaat niet over uiterlijk maar over hoe het voelt; ze zet bewust een atleet met een ander lichaamstype in haar app voor representatie. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `01:45:03`
@@ -41,6 +43,14 @@ afleveringen: 6
 - Organisatorisch scheidde ze het marketingteam van de technische infrastructuur, zodat marketing zonder afleiding kon experimenteren terwijl techniek grote problemen oploste. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `38:34`
 - Toen media haar naam aan Bumble koppelden en het verhaal als 'wraak van een afgewezen vrouw' framen, huilde ze kort en draaide daarna het verhaal om met een lanceervideo van parachutespringende medewerkers: wie uit een vliegtuig springt, kan ook als eerste een bericht sturen. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `58:50`
 - Bumble won door vrouwenproblemen echt op te lossen én door vrouwen aan te spreken met een schattig, warm, zacht merk in plaats van een sexy merk (gele koekjes in plaats van de Tinder-aanpak). — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `1:17:37`
+- Over kopieerders: Emma is er niet door gestoord; tegen de tijd dat ze kopiëren is zij al anderhalf jaar verder. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `52:46`
+- Het idee voor Good American ontstond uit ergernis: ze werd voor endorsement-deals met equity betaald met een vaste fee terwijl de waarde van het bedrijf omhoogschoot (bij Pharrell), dus maakte ze zelf een bedrijf met een talent als aandeelhouder. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:00:31`
+- Ze wist denim-marketing maar niet hoe je een product maakt; de doorbraak was dat een beleggers-diner onthulde dat plussize snel groeide terwijl het aanbod lelijk was. Haar plan: alle maten altijd maken en iedereen er goed laten uitzien. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:02:35`
+- Good American maakte één product in 19 maten, zonder aparte plus-size afdeling, en liet de klant kiezen; vrouwen kochten het niet omdat het nergens beschikbaar was, niet omdat ze het niet wilden. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:04:37`
+- De social-media-arbitrage van 2018 (goedkoop klanten werven via Facebook en Instagram) is grotendeels verdwenen; Emma's board (Andrew Rosen, John Howard) dwong winstgevendheid af in plaats van 'spenderen, spenderen' en ze bouwde snel eigen winkels en wholesale, wat haar na de val dekte. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:06:12`
+- In 2025 werkt fysieke, ervaringsgerichte klantcontact het best: SKIMS opende een winkel op Sunset en koppelde die aan een 'geskimified' diner; sloten waren binnen vijf minuten uitverkocht. Mensen willen samen zijn en tastbare herinneringen. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:08:20`
+- Community en een doel dat verder gaat dan het product zijn de weg; een app werkt alleen bij zeer sterke merkliefde. Good American staat voor iets en evolueerde, onder meer via B Corp-certificering. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:10:56`
+- Mislukkingen analyseren is belangrijk: ze sloot na 18 maanden haar kantoor in LA omdat ze dacht dat haar Londense reputatie zou overgaan, terwijl LA een gesloten gemeenschap is. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:30:36`
 
 ## Protocollen
 - **Marketing-dubbeltoets**: Vraag: zou of kan een ander bedrijf dit ook doen? Zo ja, overweeg ernstig waarom je het doet. → Vraag: geeft een pond hier 10x rendement vergeleken met hoe een concurrent dat pond zou besteden? → Controleer of de actie terugkoppelt aan wat je gelooft en waarvoor je bedrijf bestaat. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]] `27:03`
@@ -48,4 +58,4 @@ afleveringen: 6
 - **Opnieuw opstarten na een publiek verhaal**: Geef jezelf even tijd om te huilen en te verwerken. → Bel je kernteam en leg uit dat de pers de kern mist. → Herkader met een eigen, gedurfde boodschap in plaats van verdediging (de parachutesprong). → Houd de missie centraal in plaats van jezelf. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `59:55`
 
 ## Verwant
-[[Work-life balance]], [[Entrepreneurship]], [[Authenticity]], [[Depression]], [[Self-awareness]], [[Burnout]], [[Intrinsic motivation]], [[Community]], [[Regret]], [[Social media]], [[Purpose]], [[Communication]], [[Motivation]], [[Childhood trauma]], [[Trauma]]
+[[Work-life balance]], [[Entrepreneurship]], [[Authenticity]], [[Community]], [[Depression]], [[Empathy]], [[Burnout]], [[Self-awareness]], [[Leadership]], [[Self-worth]], [[Social media]], [[Regret]], [[Intrinsic motivation]], [[Addiction]], [[Therapy]]

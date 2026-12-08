@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Cognitive reframing
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een oude scene als volwassene opnieuw bekijken en zien dat de kinderlijke conclusie niet klopt. — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]]
@@ -17,6 +17,7 @@ afleveringen: 1
 - Het zien van een kinderlijke conclusie en haar corrigeren kan genezing versnellen: cliënt Ryan stopte volgens Marisa volledig met drinken nadat hij zag dat hij niet kapot was maar dat zijn opvoeding gebrekkig was. ⚠️ — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]] `14:34`
 - Steven's relatieangst volgt dezelfde logica: zijn overtuiging dat een relatie een gevangenis is kwam van de ouders; zodra hij zag dat het een kinderlijke conclusie was, verloor die kracht. — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]] `35:10`
 - Wie een overtuiging bevraagt, gaat eraan twijfelen; daarom vraagt een goede therapeut: ben je echt altijd een mislukkeling? Dat opent een kier dat het niet waar hoeft te zijn. — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]] `36:11`
+- Onderbreek catastroferen door hardop 'stop' of 'cancel, cancel' te zeggen; je bent niet je gedachten. De host verwijst naar Mo Gawdat die zijn brein 'Becky' noemt. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:37:35`
 
 ## Verwant
-[[Emotional regulation]], [[Visualization]], [[Subconscious mind]], [[Limiting belief]], [[Parenting]], [[Perfectionism]], [[Self-talk]], [[Habit]], [[Connection]], [[Attachment style]], [[Responsibility]], [[Depression]], [[Hardwired behavior]], [[Addiction]], [[Rapid Transformational Therapy]]
+[[Parenting]], [[Self-talk]], [[Addiction]], [[Curiosity]], [[Habit]], [[Responsibility]], [[Attachment style]], [[Hardwired behavior]], [[Identity]], [[Emotional regulation]], [[Active listening]], [[Visualization]], [[Limiting belief]], [[Perfectionism]], [[Emotional eating]]

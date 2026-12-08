@@ -19,4 +19,4 @@ afleveringen: 1
 - **Bewaking van kwaliteit bij groei**: Neem operationeel sterke professionals aan en vertrouw hen. → Laat alle leiders de operatie kunnen uitvoeren (Eckbert is gecertificeerd). → Mystery shop elke locatie twee keer per week op 120 punten. → Betaal incentives aan topwinkels. → Bij structureel lage score: beoordeel winkelleiding, waarden en training. → Laat elke GM jaarlijks presenteren (juni-augustus) aan de CEO. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]] `48:46`
 
 ## Verwant
-[[Freshness]], [[Mental health]], [[Operational leadership]], [[Relationships]], [[Firing]], [[Technology in service]], [[Emotional connection]], [[Self-awareness]], [[Incentive compensation]], [[Leadership]], [[Negative selling]], [[Career]], [[Internal promotion]], [[Trauma]], [[Word of mouth]]
+[[Incentive compensation]], [[Mental health]], [[Focus]], [[Negative selling]], [[Emotional connection]], [[Vulnerability]], [[Feedback culture]], [[Therapy]], [[Relationships]], [[Internal promotion]], [[Firing]], [[Divorce]], [[Technology in service]], [[Shadow self]], [[Trauma]]

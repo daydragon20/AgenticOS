@@ -15,4 +15,4 @@ afleveringen: 2
 - Markteconomieën groeien het best in het midden tussen laissez-faire en socialisme (de 'narrow corridor' van Acemoglu en Robinson). In de VS was BBP-groei 4-4,5% in de jaren 40-60 en daalde naar 3% en daarna 2% na het neoliberale beleid vanaf 1975; toen productiviteit en lonen uit elkaar gingen, zakte de groei. ⚠️ — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:35:20`
 
 ## Verwant
-[[Competition]], [[Mental health]], [[Individualism]], [[Loneliness]], [[Male suicide]], [[Self-acceptance]], [[Social genomics]], [[Communication]], [[Social connection]], [[Rivalry]], [[Virtue dominance game]], [[Virtue game]], [[Environment design]], [[Perfectionism]], [[Storytelling]]
+[[Competition]], [[Status]], [[Status game]], [[Mental health]], [[Addiction]], [[Inner critic]], [[Storytelling]], [[Success game]], [[Copy flatter conform]], [[Male suicide]], [[Communication]], [[Individualism]], [[Hero's journey]], [[Virtue game]], [[Trauma]]

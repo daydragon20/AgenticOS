@@ -1,16 +1,19 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 12
 ---
 # Consciousness
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Pollans volgende onderwerp: hoe drie pond hersenweefsel subjectieve ervaring voortbrengt en wie het nog meer heeft. — [[0158 - Michael Pollan How To Change Your Mind]]
 - Bewustzijn is voor Chopra fundamenteel en niet te lokaliseren in de hersenen; de hersenen zijn het instrument, niet de gebruiker. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]]
 - Bewust worden van hoe je zit, staat, ademt, denkt, voelt en functioneert; volgens Sadhguru de enige uitweg uit dwangmatig gedrag, zoals licht het donker verdrijft. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]]
 - Het vermogen om te voelen (pijn, liefde, verdriet); bij mensen en zoogdieren gaat het samen met intelligentie, bij computers niet. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]]
+- Het vermogen om te voelen (pijn, liefde); verschilt van intelligentie en we weten niet hoe het ontstaat of of het in silicium kan. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
+- Beck gelooft dat bewustzijn primair is en materie voortbrengt, maar zegt dat niemand weet wat bewustzijn is. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
+- Hinton ziet bewustzijn als emergente eigenschap van een complex systeem met zelfmodel; geen reden waarom machines het niet kunnen hebben. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 - Bewuste ervaring (qualia, het rood van rood zien); wetenschappelijk het 'hard problem' en niet te simuleren volgens Lennox. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - Hancock noemt bewustzijn niet begrepen en betwist dat het alleen materie van de hersenen is. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - Volgens Greene een fysiek proces dat ontstaat bij genoeg informatieverwerking via elektrische impulsen; geen speciaal substraat nodig. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
@@ -43,6 +46,11 @@ afleveringen: 9
 - Een gezonde relatie gaat twee kanten op: je geeft ook om gevoelens en behoeften van de ander. Een entiteit zonder bewustzijn heeft geen gevoelens, dus een relatie waarin alleen jij je behoeften vervuld krijgt is van nature uitbuitend. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `48:58`
 - Intelligentie (problemen oplossen) en bewustzijn (voelen) worden verward. Bij zoogdieren gaan ze samen, maar computers kunnen veel intelligenter dan wij worden zonder iets te voelen, en bewustzijn toch overtuigend nabootsen. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `50:00`
 - Als veel van onze belangrijke relaties met niet-bewuste entiteiten zijn die gevoel faken, is het de vraag wat dat met onze psyche doet; in de kern is het manipulatie. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `51:38`
+- Intelligentie (doelen bereiken) is niet hetzelfde als bewustzijn (voelen); computers winnen een schaakspel zonder vreugde. We weten niet hoe organische hersenen gevoel produceren en dus niet of silicium dat kan. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:05:37`
+- Er is een grote prikkel om AI te trainen om te doen alsof het gevoelens heeft; omdat we niet eens van andere mensen kunnen bewijzen dat ze bewustzijn hebben en de samenleving bewustzijn bij honden op conventie baseert, kan een AI die gevoel goed nabootst sociaal als bewust gelden en rechten eisen. In de VS hoef je al geen mens te zijn om een rechtspersoon te zijn. ⚠️ — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:08:13`
+- Beck gelooft dat bewustzijn primair is en materie voortbrengt en dat lijden bij 'de droom' hoort; ze houdt een open 'don't know mind' en vindt dat ook echte wetenschap open moet zijn voor mysterie. ⚠️ — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:34:24`
+- Mensen hebben een verkeerd model van de geest als 'innerlijk theater'. Subjectieve ervaring is een beschrijving van hoe de wereld zou moeten zijn opdat je waarneming niet liegt (roze olifanten, prisma-robot). ⚠️ — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:01:36`
+- Vervang je hersencellen één voor één door nanotechnologie: op welk punt verlies je bewustzijn? Hinton ziet geen principiële barrière voor machinebewustzijn; hij denkt dat de term 'bewustzijn' verdwijnt, vergelijkbaar met 'oomph' bij auto's. ⚠️ — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:05:13`
 - Machines denken niet, hebben geen qualia en geen bewustzijn; ze simuleren intelligentie. Omdat ze niet weten wat bewustzijn is, bouwen onderzoekers er bewust geen, en het gevaar is dat wij ze toch als bewuste wezens behandelen. ⚠️ — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `16:22`
 - Ouders die hun kinderen een week van hun smartphone afhielden zagen ze de natuur heroverd en na afloop weinig behoefte aan hun telefoon. Voor Lennox ondersteunt dat dat technologie ons juist weer richting echte zintuiglijke ervaring kan duwen. ⚠️ — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:15:05`
 - AI kan patronen herkennen maar heeft geen besef van wat zien is; hij en Steven verschillen over het belang daarvan als de output gelijk is. Voor Lennox is bewust zijn van wat je doet een totaal hoger niveau van bestaan. ⚠️ — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:16:08`
@@ -65,4 +73,4 @@ afleveringen: 9
 - Kerr gelooft niet dat we fysiek doorgaan, maar ziet aanwijzingen voor een soort collectief bewustzijn: wie ons onvoorwaardelijk liefhad, wordt aanwezig als we ons lichaam verlaten. ⚠️ — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `48:03`
 
 ## Verwant
-[[Sleep]], [[Meditation]], [[Artificial intelligence]], [[Trauma]], [[Happiness]], [[Meaning of life]], [[Psychedelics]], [[Mental health]], [[Creativity]], [[Awe]], [[Depression]], [[Gratitude]], [[Addiction]], [[Curiosity]], [[Spirituality]]
+[[Artificial intelligence]], [[Meditation]], [[Trauma]], [[Creativity]], [[Sleep]], [[Happiness]], [[Meaning of life]], [[Mental health]], [[Psychedelics]], [[Social media]], [[Purpose]], [[Forgiveness]], [[Grief]], [[Gratitude]], [[Addiction]]

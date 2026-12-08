@@ -1,15 +1,19 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 10
 ---
 # Faith
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een stille, persoonlijke overtuiging dat je niet alleen bent en geliefd, met twijfel en geloof als twee kanten van een munt. — [[0155 - Bear Grylls Man VS Failure, Anxiety & Imposter Syndrome]]
 - Zijn geloof geeft hem meer voldoening dan therapie en staat bovenaan zijn prioriteiten. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - Het tegenovergestelde van geloof is twijfel en zorg; je kunt kinderen niet opvoeden vanuit angst. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- Zijn christelijk geloof en de predikanten Greg Laurie en Dr. Taylor droegen bij aan verandering. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
+- Geloof als bewust vertrouwen zonder bewijs, anders dan kennis; Keating scheidt wat hij weet (gravitatie) van wat hij op geloof aanneemt. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]]
+- Alles wat belangrijk is (trouwen, spreken) doe je op geloof in iets zonder bewijs; de vraag is geloof in wat. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]]
+- Vertrouwen in een ondersteunende God of gemeenschap hangt samen met minder angst en depressie, maar is vooral associatief bewijs. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
 - Geloof in God als bron van orde, hoop en verplichting om de waarheid te spreken en te handelen. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]]
 - Vertaald als vertrouwen in plaats van geloof in concepten: een lichamelijke ontspanning, vergeleken met niet vechten tegen het water bij zwemmen. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]]
 - Hij scheidt een persoonlijke relatie met God van georganiseerde religie en baseert zijn zelfvertrouwen op die relatie. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
@@ -18,6 +22,8 @@ afleveringen: 6
 - **Praat eerlijk met je partner over wat niet goed gaat en laat je op je onzin aanspreken.** — Een goede partner is ook je spiegel. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `59:08`
 - **Voed kinderen op uit liefde en geloof in plaats van angst.** — Angst en discipline zonder uitleg veroorzaakten bij hem onzekerheid en angst. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `29:28`
 - **Gebruik dagelijkse affirmaties en gebed om jezelf op te peppen.** — Helpt hem bij onzekerheid en depressie. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `32:40`
+- **Zie jezelf niet als vast bepaald door je verleden en zoek vergeving en verandering.** — Dat gesprek plantte het zaad voor zijn omkeer. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `2:03:06`
+- **Wees bereid om met de vraag naar God te worstelen in plaats van haar af te doen of blind te omarmen.** — Wie zijn kinderlijke antwoorden accepteert of afwijst, blijft stilstaan; Einstein stelde juist de lastige vragen. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `37:17`
 - **Geloof in God en richt je op je gezin.** — Volgens Jiang bracht materialisme hem in zijn 20-40er jaren boosheid en depressie; geloof geeft hoop en orde in chaos. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:35:39`
 - **Spreek de waarheid en neem actie.** — Geloof zonder actie is volgens hem niet voldoende; je moet deelnemen aan de wereld. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:37:15`
 - **Zie crisis als kans om te onderzoeken wat echt belangrijk voor je is.** — In een wereld in crisis komen mensen volgens Jiang uit bij liefde voor de mensen om hen heen. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:39:51`
@@ -35,6 +41,25 @@ afleveringen: 6
 - Een partner die je op je onzin aanspreekt is een rol die voldoening en steun geeft. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `59:08`
 - Ouderschap heeft geen handleiding. Hij wil de volwassene zijn die hij als kind nodig had, aanwezig en opvoedend uit liefde. Het tegenovergestelde van geloof is twijfel en je kunt kinderen niet opvoeden vanuit angst. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `28:56`
 - God geeft wat je vraagt, maar je moet er klaar voor zijn; veel mensen krijgen succes of een partner waar ze niet op voorbereid zijn en houden het daarom niet vast. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `57:33`
+- In de isolatie hielp zijn Walkman, de bijbel, de radiopreken van Greg Laurie en telefoon- en bezoekcontact met zijn gezin; contact verliezen verdeelde zijn eigen ouders. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:38:10`
+- De vraag naar de schepper en de vraag naar de schepping zijn voor Keating onlosmakelijk gekoppeld. Hij hoopt met harde data te kunnen zien welk scheppingsverhaal het best bij de natuurkunde past. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `07:13`
+- Zodra het signaal wél wordt gevonden verwacht Keating dat zowel gelovigen (bewijs van 'Let there be light') als atheïsten (kwantumfluctuatie) het als bewijs voor hun kant zullen claimen. Het is dus geen definitief antwoord over God. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `19:41`
+- Je kunt God niet bewijzen of weerleggen. Keating vindt het even indrukwekkend (of meer) dat een schepper in een eerste cel de mogelijkheid van bewustzijn heeft gelegd als dat natuurlijke processen dit voortbrengen. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `24:22`
+- Homo sapiens bestaat ~200.000 jaar, dus de gedachte aan God bestaat pas zo lang. Steven stelt dat je kunt zeggen dat God maar 200.000 jaar bestaat. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `25:23`
+- Keating gelooft dat een God met gezond verstand je niet hard zou oordelen als je serieus probeert te begrijpen, ook als je de verkeerde religie koos. Steven (voormalig gelovige) kwam via Dawkins tot dezelfde conclusie en werd daarom agnost. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `32:39`
+- Er is waarde in het praktiseren van gedrag zonder zekerheid, net als in trouwen voor wie een scheiding heeft meegemaakt: het opent een volledige menselijke ervaring die anders ontbreekt. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `37:17`
+- Keating keurt wetenschappers af die God als dom afdoen, maar ook gelovigen die alles aan God toeschrijven. Een regenboog 'door God gemaakt' noemen is onwetendheid en ook een kleinering van God; blijf waarom vragen tot je bij 'ik weet het niet' uitkomt. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `39:51`
+- Keating zou zonder religie zijn gedrag niet veranderen omdat de voordelen (gemeenschap, weldadigheid, doorgeven van cultuur) concreet zijn; hij is een 'behaviorist' en oordeelt op wat werkt. Hij geeft 10% van zijn inkomen aan goede doelen omdat zijn religie dat gebiedt en zou dat anders mogelijk niet doen. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `48:37`
+- Mensen weten altijd iets van het goede, anders kun je niet handelen: positieve emoties volgen de voortgang richting een doel. Doelen zijn genest, met aan de top het goede zelf, dat Peterson als definitie God noemt (het goede waar alle goeden naar wijzen). ⚠️ — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `11:34`
+- Zeg wat je denkt: alles wat belangrijk is doe je op geloof, zoals trouwen op 23 zonder bewijs. Zijn meta-strategie is zeggen wat hij denkt en zien wat er gebeurt; geloof in de waarheid. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `22:02`
+- Een huwelijk is een fort: liefde alleen is naief, want in 40 jaar zijn er jaren zonder geluk en zonder liefde; het gelofte betekent door dik en dun. Het huwelijksgelofte voor een gemeenschap en wet en het metafysische zijn extra versterkingen. Kinderen zijn een multigenerationele verbintenis. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `52:18`
+- Peterson gelooft dat Christus de belichaming van profeten en wet is; Christus neemt de zonden van de wereld op zich, wat hetzelfde is als alle problemen vrijwillig onder ogen zien. Het patroon van de passie is vrijwillig confronteren en verwelkomen van alles wat gebeurt; de geest van terugdeinzen is niet goddelijk. ⚠️ — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `2:00:08`
+- Peterson verloor drie jaar bijna al zijn kracht door pijn: hij liep 12 mijl per dag omdat hij niet kon zitten en voelde zich een last, zijn vrouw stierf bijna en zijn dochter was ziek. Zijn geloof werd uitgedaagd; ook Christus roept wanhopig op het kruis. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `2:03:13`
+- Vertrouwen in een ondersteunende God hangt samen met minder angst en depressie; het bewijs is associatief, niet van het gerandomiseerde type. Bij een vijandig godsbeeld is de relatie negatief. ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:41:03`
+- In Krauses onderzoek vergaven mensen die geloofden dat God hen had vergeven 2,5 keer vaker onvoorwaardelijk; onvoorwaardelijk vergeven hing samen met minder depressie en angst. ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:42:03`
+- In gerandomiseerde studies werkte cognitieve gedragstherapie beter wanneer elementen van het geloof van de patiënt erin werden verwerkt; alleen met toestemming. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:44:38`
+- Seheult vertelt een geval van een 22-jarige met ernstige hersenschade na een operatie die ondanks de prognose herstelde, en trekt de les dat artsen nederig moeten zijn over wat ze weten. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:49:18`
+- Hij beweert dat de structuur van de tabernakel (Exodus 25-30) overeenkomt met de opbouw van het lichaam en de cel; dat is zijn religieuze interpretatie, niet wetenschappelijk bewijs. ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:57:04`
 - Zijn grootste zorg over AI is dat het de menselijke ervaring ontwaardt: als we vooral op computers focussen, leiden we af van onze eigenlijke taak, namelijk liefhebben, verbeelden en vriendelijk zijn. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:42:27`
 - Jiang ziet crisis als middel voor spiritueel ontwaken: rijkdom, roem en macht verhinderen empathie en liefde, en een wereld in crisis dwingt mensen te vragen wat echt belangrijk is, wat volgens hem een spirituele ontwaking van de mensheid kan inluiden. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:39:19`
 - Geloof is in de oorspronkelijke talen vertaalbaar als vertrouwen; voor hem is het een lichamelijke ontspanning, vergeleken met niet vechten tegen het water in zwemles, waardoor het water jou draagt. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `1:27:58`
@@ -46,5 +71,8 @@ afleveringen: 6
 - Hij scheidde vroeg God van religie: elke religie is een manier om mensen beter te laten worden, en hij vond meer overeenkomsten dan verschillen tussen religies. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:24:21`
 - Hij gelooft niet in toeval; alles is deel van een groter plan, en hoe meer je dat gelooft, hoe echter het wordt. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:41:59`
 
+## Protocollen
+- **Waarom-keten (kinderen en wetenschap)**: Neem een verschijnsel, bv. een regenboog. → Leg uit hoe waterdruppels licht breken en welke golflengtes kleuren geven. → Vraag steeds 'waar komt dat vandaan' tot het antwoord 'ik weet het niet' is. → Gebruik de overgebleven onbekende pas als plek voor vragen over God. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `40:22`
+
 ## Verwant
-[[Authenticity]], [[Resilience]], [[Comfort zone]], [[Relationships]], [[Grief]], [[Leadership]], [[Trauma]], [[Work-life balance]], [[Gratitude]], [[Self-worth]], [[Fatherhood]], [[Fear]], [[Mentorship]], [[Therapy]], [[Social media]]
+[[Authenticity]], [[Gratitude]], [[Trauma]], [[Work-life balance]], [[Grief]], [[Resilience]], [[Parenting]], [[Forgiveness]], [[Self-worth]], [[Relationships]], [[Comfort zone]], [[Imposter syndrome]], [[Cold exposure]], [[Leadership]], [[Confidence]]

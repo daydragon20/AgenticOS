@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 22
+afleveringen: 27
 ---
 # Self-esteem
 
-*Komt voor in 22 aflevering(en).*
+*Komt voor in 27 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Syed overschat en fragiel: wie alleen succes ervaart, stort in bij het eerste echte falen. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]]
@@ -26,6 +26,9 @@ afleveringen: 22
 - Zelfwaardering; hoge zelfwaardering vermindert behoefte aan externe validatie en leidt tot betere partnerkeuze. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
 - Zelfwaardering komt uit de persoon worden die dingen doet (naar de sportschool gaan), niet uit het resultaat. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
 - Rebel haalde zelfwaarde vooral uit prestaties en lof (tien op alles, prijzen), omdat emoties thuis niet werden uitgesproken. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
+- Een fragiel zelfbeeld maakt mensen defensief en laat hen hun ware zelf verbergen. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
+- Kinderen die ouders zien scheiden voelen zich verantwoordelijk; Johnson herstelde zelfvertrouwen via academisch werk. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]]
+- Laag zelfvertrouwen maakt dat je een partner kiest om de buitenwereld te behagen en kwetsbaar bent voor manipulatoren. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]]
 
 ## Advies
 - **Bouw veerkracht op in plaats van zelfvertrouwen, bij jezelf en je kinderen.** — Zelfvertrouwen gebaseerd op steeds slagen is fragiel; veerkracht laat je blijven proberen. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:27:30`
@@ -49,6 +52,13 @@ afleveringen: 22
 - **Zeg dagelijks 'ik ben genoeg'.** — Zonder die overtuiging zoek je meer chocola, volgers, drank en shopping. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `1:18:54`
 - **Bouw zelfwaardering op met kleine, haalbare acties.** — Zelfwaardering verkleint behoefte aan externe validatie en verbetert partnerkeuze. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `55:52`
 - **Houd kleine beloften aan jezelf.** — Elke gehouden of gebroken belofte schrijft aan je zelfbeeld; consistentie bouwt gewoonten. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `57:28`
+- **Benader dates met nieuwsgierigheid naar de ander in plaats van bezorgdheid over de indruk die je maakt.** — Zo ben je minder gespannen en echter. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `14:32`
+- **Let op hoe iemand je laat voelen over jezelf.** — Bepaalt hoe de relatie voelt. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `46:36`
+- **Bouw zelfvertrouwen door de realiteit te zien en overweeg therapie.** — Geïdealiseerde beelden maken onzeker. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `36:08`
+- **Probeer emotionele pijn te verwerken door jezelf te verliezen in zinvol werk of studie.** — Johnson noemt het de beste therapie tegen emotionele pijn, omdat de pijn over zelfwaardering gaat. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `12:02`
+- **Maak kinderen duidelijk dat ze niet schuldig zijn aan een scheiding.** — Kinderen nemen het op zichzelf en denken dat ze tekortschieten; dat klopt niet. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `17:16`
+- **Werk aan je eigen zelfvertrouwen vóór je serieus gaat zoeken.** — Selectie op onzekerheid levert oppervlakkige matches of manipulatoren op. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:32:30`
+- **Haast je niet om een partner of kind te vinden alleen vanwege de biologische klok.** — Een kind met de verkeerde partner veroorzaakt stress en schade voor jou en het kind. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:35:05`
 
 ## Inzichten
 - Een enkele negatieve opmerking uit je jeugd kan je leven lang je grootste zwakte worden; Joe droeg jaren geen bril nadat een meisje zei dat hij er suf mee uitzag, en zijn tanden werden een complex. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `21:43`
@@ -130,10 +140,23 @@ afleveringen: 22
 - Ze deed bewust brutale dingen op school om aandacht en reputatie te krijgen, tegen haar natuur in; volgens haar was dit nodig om gezien te worden en leidde het tot populariteit, waarna ze dat niet meer nodig had. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `25:42`
 - Na het afvallen kreeg ze veel positieve aandacht (deuren die opengehouden werden, boodschappen gedragen) wat ze zag als 'positief vooroordeel' voor aantrekkelijke mensen; ze vond het moeilijk om niet van die validatie te gaan houden. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:16:09`
 - Het donkerste punt in haar leven was op 13: ze voelde zich onbemind en onwaardig en leefde geïsoleerd in de bush. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:25:34`
+- Wie schaamte of onzekerheid voelt, verstopt zich en presenteert een geïdealiseerd beeld op apps of feestjes; mensen wijzen dan dat beeld af, niet jou. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `07:15`
+- Door kritiek in jeugd of werk geloven veel mensen niet dat ze liefde waard zijn; dat is volgens Julie het verdriet onder veel datingproblemen. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `09:20`
+- Iedereen is interessant en aantrekkelijk wanneer de ander oprecht nieuwsgierig is; de sociale context maakt het verschil, niet het individu. Daten is kunstmatig doordat iedereen wordt beoordeeld. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `11:57`
+- Lichaamstaal is een symptoom van wat er binnen gebeurt: wie overmoedig is leunt achterover, wie echt betrokken is leunt naar voren, is ontspannen, kijkt even weg om na te denken en dan weer terug; veel 'ik, mij, mijn' wijst op spanning. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `32:30`
+- Defensiviteit heeft twee vormen: de onschuldig slachtoffer (kermen) of de tegenaanval. Bij een fragiel zelfbeeld voelt een klacht als vallen in een lavaput van zelfhaat en kan het met trauma te maken hebben. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:24:17`
+- Johnson vindt werk de beste therapie voor emotionele pijn: je verliest jezelf erin. Emotionele pijn gaat volgens hem over zelfwaardering, en bij een scheiding denken kinderen onterecht dat zij tekortschoten. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `12:02`
+- Voorkeuren voor lengte, wijd-schouder/smalle-taille ('golden mean') zijn deels evolutionair maar ook door socialisatie (Disney). Awareness geeft autonomie: vraag je af waarom je zes feet zoekt en hoe belangrijk dat echt is. ⚠️ — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:21:33`
+- Aantrekking tot een partner is grotendeels gebaseerd op eigen zelfvertrouwen: wie laag zelfvertrouwen heeft, heeft de bevestiging van de buitenwereld nodig en kiest een 'trofee'-partner; wie hoog zelfvertrouwen heeft, trekt zich niets aan van de blik van anderen. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:28:21`
+- Late bloomers (verlegen, later in de sportschool) zien zichzelf niet als aantrekkelijk; ze kiezen op uiterlijk-op-mijn-arm en wijzen goede matches af, en trekken narcisten of psychopaten aan die zwak welzijn uitbuiten. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:30:55`
+- Eigen welzijn werkt als muur tegen slechte mensen en als magneet voor goede; mensen met hoog welzijn trekken en omringen zich met anderen met hoog welzijn. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:33:32`
+- Een kind krijgen met 'wie dan ook' vanwege de biologische klok leidt tot stress, ziekte (bv. auto-immuun), minder aanwezige ouderschap en problemen bij het kind; je hebt nog niet de helft van je leven geleefd. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:35:05`
+- Mannen met maar één standaard (uiterlijk) zetten de vrouw op een voetstuk; wie communiceert dat hij meer waardeert (humor, affectie) verschuift de machtsbalans. ⚠️ — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:43:44`
+- Kinderen meten hun belang voor hun vader aan tijd die hij met hen doorbrengt en aan enthousiasme voor hun interesses; dat bepaalt hun zelfwaardering. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `59:16`
 
 ## Protocollen
 - **Wie ben ik: de blanco bladzijde**: Pak een blanco vel papier → Schrijf op wie je wilt zijn en welk gedrag je wilt, niet wat je niet wilt → Herken dat afwijkingen interferentie zijn van chimp of computer → Bouw daarop: identificeer wat niet bij jou past en pak dat aan — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:12:06`
 - **Zelfwaardering opbouwen**: Oefen zelfcompassie: journalen, mediteren of bewegen → Zet haalbare doelen en haal ze → Leer iets kleins tot meesterschap (bijvoorbeeld piano) → Omring je met mensen met hoge zelfwaardering → Houd dagelijks kleine beloften aan jezelf — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `55:52`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Trauma]], [[Purpose]], [[Communication]], [[Therapy]], [[Happiness]], [[Grief]], [[Social media]], [[Anxiety]], [[Confidence]], [[Emotional regulation]], [[Mental health]], [[Relationships]], [[Motivation]]
+[[Parenting]], [[Communication]], [[Resilience]], [[Trauma]], [[Purpose]], [[Social media]], [[Grief]], [[Mental health]], [[Therapy]], [[Relationships]], [[Happiness]], [[Confidence]], [[Entrepreneurship]], [[Emotional regulation]], [[Anxiety]]

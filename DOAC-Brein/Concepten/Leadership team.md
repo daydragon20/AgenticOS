@@ -18,4 +18,4 @@ afleveringen: 1
 - Jobs noemde zijn beste product niet de iPhone of Mac maar het team dat producten blijft bouwen; teambouwen is het hoogste werk. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:04:10`
 
 ## Verwant
-[[Mission]], [[Culture]], [[Know thyself]], [[Mental health]], [[Delegation]], [[Loneliness]], [[Surge]], [[Cannibalization]], [[Iteration]], [[Disruption]], [[Parenting]], [[Storytelling]], [[Bipolar disorder]], [[Cost reduction]], [[Career]]
+[[Manufacturing]], [[Know thyself]], [[Autism spectrum]], [[Psychological safety]], [[Family]], [[Mental health]], [[Forcing function]], [[Bipolar disorder]], [[Risk taking]], [[Empathy]], [[Curiosity]], [[Cost reduction]], [[Storytelling]], [[Reality distortion field]], [[Accountability]]

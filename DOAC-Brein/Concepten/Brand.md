@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 7
 ---
 # Brand
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Merk als menselijk, transparant en anders dan de gevestigde partijen; ook mission en values vroeg uitdragen. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]]
 - Een merk is een gevoel en een gemeenschap, niet alleen utiliteit zoals snelheid en prijs. — [[0112 - Gymshark CEO How I Built A $1.5 Billion Business At 19 Ben Francis]]
 - Een merk is wat mensen doen en ervaren; Virgin groeit door consistente kwaliteit in alle categorieën. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]]
 - Een eigenzinnige naam en toon (Nasty Gal) sneed door de ruis in een markt vol hippie-vintage. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]]
+- Mensen kopen het verhaal en de associatie, niet het product; waarde is vaak irrationeel. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
 
 ## Advies
 - **Bouw een merk door authentiek, menselijk en transparant te zijn.** — Vertrouwen en menselijkheid ten opzichte van onpersoonlijke grote spelers werkte zonder marketingbudget. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `37:00`
@@ -37,6 +38,10 @@ afleveringen: 5
 - Ze begon vintage te verkopen omdat ze in een tijd van auctions zag dat klanten absurde prijzen betaalden voor styling die zij zelf beter kon; ze wilde niet ondernemer zijn maar niet voor iemand anders werken. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `39:54`
 - Zij reverse-engineerde wat andere eBay-verkopers deden en deed het tienmaal beter: sterke copywriting, styling, modellen, toenemend betere fotografie en een eigen scherpe toon. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `44:05`
 - Een eigenzinnige merknaam (Nasty Gal) sneed door de ruis; vanuit overleven leer je van wat anderen goed deden en maak je dat eigen. Volledig anders doen dan iedereen was waarschijnlijk dood geweest. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `46:10`
+- Kunstenaars moeten affidavits tekenen dat ze het zelf maakten; en handgemaakte luxe (een Ferrari duurt 39 maanden) is duur ook omdat het traag en door mensen is gemaakt. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `15:01`
+- Waarde zit in het verhaal en de investering: je koopt niet de Mona Lisa of het boek maar het verhaal van het maken; celebrities zoeken de paparazzi om hun verhaal relevant te houden. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `55:27`
+- Een Apple-winkel lijkt een galerie en maakt de iPhone waardevoller door schaarste in beeld; mensen willen dat dingen waardevol voelen, niet alleen zijn, en merken zijn irrationeel. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `57:00`
+- Apple gaat volgens hem niet ten onder: merk, ecosysteem (AppleCare, berichten over alle apparaten) en een consistente OS houden klanten vast, ook al is een laptop elders voor 330 dollar te koop versus 1.800. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:29:31`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Marketing]], [[Parenting]], [[Work-life balance]], [[Entrepreneurship]], [[Hiring]], [[Failure]], [[Mental health]], [[Purpose]], [[Feedback]], [[Anxiety]], [[Risk taking]], [[Product-market fit]], [[Angel investing]]
+[[Resilience]], [[Leadership]], [[Work-life balance]], [[Entrepreneurship]], [[Hiring]], [[Marketing]], [[Failure]], [[Authenticity]], [[Parenting]], [[Purpose]], [[Mental health]], [[Risk taking]], [[Product-market fit]], [[Unit economics]], [[Anxiety]]

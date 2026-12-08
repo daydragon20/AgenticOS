@@ -1,16 +1,18 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # AI regulation
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
+- Regels die bedrijven dwingen maatschappelijk nuttig te zijn voor winst; Europese regels sluiten militair gebruik uit. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 - Overheidsregels voor AI-ontwikkeling; de gast wil transparantie en tijdelijke stop op training. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - Wetgeving en toezicht op AI-bedrijven; Zitron wil aansprakelijkheid en rechtszaken, Soares chiptoezicht en een verdrag. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]]
 
 ## Advies
+- **Oefen druk uit op je overheid om AI-bedrijven te dwingen aan veiligheid te werken.** — Individuele acties hebben weinig effect, net als plastic scheiden bij klimaat; wetgeving beslist. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:19:09`
 - **Neem AI-risico's serieus en praat erover met anderen.** — Het kernprobleem is dat mensen het nog niet serieus nemen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `1:49:47`
 - **Vraag politieke kandidaten naar hun mening over AI en stem op wie het beste standpunt heeft.** — Het is volgens de gast het belangrijkste dat er in ons leven gebeurt. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `1:51:19`
 - **Informeer jezelf in plaats van je kop in het zand te steken, en lees de aanbevolen bronnen.** — AI wordt overal, ook in carriere en leven. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `1:58:08`
@@ -21,6 +23,12 @@ afleveringen: 2
 - **Spreek met overheden en publiek over de risico's en maak het onderwerp zichtbaar.** — Het opmerken door de wereld is de eerste voorwaarde voor een rem. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `2:01:11`
 
 ## Inzichten
+- AI wordt niet gestopt omdat ze voor te veel doelen nuttig is (zorg, onderwijs, industrie) en militair interessant; in tegenstelling tot de atoombom die maar één ding kon. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `09:46`
+- Europese AI-regels bevatten een clausule dat ze niet gelden voor militair gebruik: overheden reguleren bedrijven en burgers maar niet zichzelf. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `10:17`
+- Grote bedrijven zijn wettelijk verplicht winst te maximaliseren; dat is niet wat je wilt van wie AI ontwikkelt. Kapitalisme heeft strakke regels nodig zodat winst alleen te halen is door dingen die goed zijn voor mensen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `11:18`
+- Regulering is er juist om bedrijven te beletten winst te maken ten koste van de samenleving; het aanbevelen van steeds extremere inhoud is een bekend probleem waar politici op kunnen ingrijpen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `22:16`
+- Vertragen van AI is onrealistisch: concurrentie tussen landen en bedrijven versnelt alles, en als de VS vertraagt doet China dat niet. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `38:15`
+- Gewone mensen kunnen weinig doen, vergelijkbaar met plastic scheiden bij klimaatverandering; wat telt is druk op overheden om bedrijven te dwingen AI-veiligheid serieus te nemen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:18:37`
 - De gast wijst er op dat overheden sneller en harder ingrepen dan verwacht, onder meer exportcontroles op Mythos en een bedreiging van Anthropic met de Defense Production Act; ook is Anthropic van tweede naar eerste plaats gestegen, waarschijnlijk door talent en strategie, niet door meer middelen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `37:38`
 - Anthropic zegt en doet volgens de gast eerder dingen die hun omzet en macht kosten (bijvoorbeeld het conflict met het Department of War), maar niemand van deze CEO's zou zoveel macht mogen hebben. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `43:52`
 - Twee stralen van hoop: als de wereld wakker wordt kunnen regels en internationale verdragen de prikkels veranderen; en CEO's kunnen vrijwillig stoppen als ze duidelijk bewijs zien dat hun AI niet te vertrouwen is (zoals in het keuzepunt van AI 2027). — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `45:24`
@@ -45,4 +53,4 @@ afleveringen: 2
 - Zitron: de echte regulering nu is compute afknijpen en mensen aansprakelijk stellen voor 'felony hacking'; als de industrie vertraagt is er het probleem van 1,3 biljoen dollar aan compute-verplichtingen, dat in het gesprek niet aan bod kwam. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `2:18:52`
 
 ## Verwant
-[[Technological unemployment]], [[Superintelligence]], [[Recursive self-improvement]], [[AI alignment]], [[Pre-training]], [[AI 2040 Plan A]], [[Transparency]], [[AI 2027]], [[Loss of control]], [[Rationalization]], [[Concentration of power]], [[Intelligence explosion]], [[Inference]], [[Safety case]], [[Neural network]]
+[[Superintelligence]], [[Existential risk]], [[Neural network]], [[Technological unemployment]], [[AI alignment]], [[Recursive self-improvement]], [[Lethal autonomous weapons]], [[Knowledge distillation]], [[Capitalism]], [[Universal basic income]], [[Wealth inequality]], [[AI safety]], [[Consciousness]], [[Job displacement]], [[Echo chamber]]

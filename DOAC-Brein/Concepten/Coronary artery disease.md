@@ -17,4 +17,4 @@ afleveringen: 1
 - Een jonge, fitte vriend met normaal bloedbeeld liet tóch een CT-angiogram doen en had 50% blokkade in de 'widow maker'; beeldvorming redde zijn leven. Leef niet in angst, maar kijk. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:09:13`
 
 ## Verwant
-[[Sleep apnea]], [[Adaptive thermogenesis]], [[Circadian rhythm]], [[Light exposure]], [[Sarcopenia]], [[Behavior change]], [[Goal setting]], [[Creatine]], [[Fat loss]], [[Energy management]], [[Exercise]], [[Sleep resilience]], [[Aging]], [[Progressive overload]], [[Sleep]]
+[[Noise]], [[Behavior change]], [[Cholesterol]], [[Health anxiety]], [[Muscle power]], [[Vitamin D]], [[Sleep]], [[Omega-3]], [[Longevity]], [[Goal setting]], [[Circadian rhythm]], [[Fiber]], [[Light exposure]], [[Fat loss]], [[SAID principle]]

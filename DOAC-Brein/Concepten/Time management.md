@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 9
 ---
 # Time management
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een druk bestaan combineer je met gezin door je agenda te sturen en aanwezig te zijn als je er bent. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]]
@@ -12,6 +12,8 @@ afleveringen: 6
 - Pogingen om je tijd te optimaliseren; volgens Burkeman vaak een poging om limietloos te worden en dus een vorm van ontkenning van eindigheid. — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]]
 - Niet krampachtig plannen en agenda manipuleren; prioriteiten en waarden sturen vanzelf wat gebeurt. — [[0181 - Maisie Williams The Painful Past Of A Game Of Thrones Star]]
 - Houd zeven dagen je tijd bij om te zien waar die blijft; één primair project geeft ruimte en focus. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]]
+- Kwantificeer waaraan je tijd gaat en koop je tijd terug met de juiste hires. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
+- Uren als echte valuta; autopilot-avonden compounderen over decennia in een ander leven. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
 
 ## Advies
 - **Beheer je agenda zodat je kwaliteitstijd met je gezin hebt en wees er dan echt.** — Anders ben je fysiek maar niet mentaal aanwezig; passie voor werk en gezin kunnen samengaan. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `1:10:36`
@@ -24,6 +26,8 @@ afleveringen: 6
 - **Houd één primair project tegelijk en laat de rest secundair.** — Als alles belangrijk is, is niets belangrijk; één project geeft ruimte en focus. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `01:02:53`
 - **Richt je omgeving, technologie en brein in om dagelijks te slagen en niet op motivatie te leunen.** — Motivatie is onbetrouwbaar. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `01:03:23`
 - **Behandel je tijd als kapitaal en verdeel je online uren opnieuw.** — Jongeren hebben weinig geld maar veel tijd. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `22:56`
+- **Houd een week lang je tijd bij in blokken van 15 minuten en besteed dan uit.** — Je ziet welk deel (bv. 40%) je kunt uitbesteden voor veel minder dan de waarde. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:12:33`
+- **Bouw een avondroutine die niet op autopilot loopt.** — Uren zijn je echte valuta en compounderen. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `1:27:00`
 
 ## Inzichten
 - Een druk leven combineren met een relatie vraagt communicatie en tijdmanagement: de agenda sturen voor kwaliteitstijd, en als je thuis bent, ook echt aanwezig zijn. Voetbalmanagers zijn thuis fysiek maar niet mentaal aanwezig, en daarom wilde Rio nooit manager worden. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `1:10:06`
@@ -41,10 +45,15 @@ afleveringen: 6
 - 'Geen tijd' is meestal een excuus: wie tijd heeft voor sociale media of podcasts heeft tijd; bij belangrijke dingen maak je tijd. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `25:55`
 - Als alles belangrijk is, is niets belangrijk; met één primair project is er ruimte, focus en kun je makkelijker nee zeggen. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `01:02:23`
 - Ze ontwerpt haar omgeving en technologie zo dat afleiding minimaal is en bouwt op follow-through in plaats van motivatie, waarvan ze zegt dat het het stomste is om op te vertrouwen. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `01:03:23`
+- Leads binnen 60 seconden bellen kan conversie 4-5x verhogen volgens research die Hormozi noemt; een restauratiebedrijf converteerde 55% van de leads met een tante van $60.000 per jaar die alleen leads belt (2-3 per dag). ⚠️ — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:00:41`
+- Jonge oprichters die tot burn-out neigen hebben geen executive team: elk probleem komt bij hen, wat de zenuwstelsel uitput; het leven wordt dragelijker als je de lagen daartussen invult. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:11:00`
+- Een 'unicorn' vinden is onrealistisch; splits wat je doet in delen en huur drie mensen die elk een deel beter doen. Zo koop je tijd terug en kun je het bedrijf verder brengen; de eigenaar neemt dan uitkeringen. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:15:08`
+- Hij beoordeelt geluk door te kijken of hij iets doet wat hij niet wil. Omdat hij dat niet hoeft, voelt hij zich gelukkiger naarmate hij ouder wordt. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:39:56`
 
 ## Protocollen
 - **Zeven dagen tijdsregistratie**: Noteer zeven dagen lang nauwkeurig hoe je je tijd besteedt. → Zie wat weinig waarde oplevert. → Gebruik de vrijgekomen tijd voor wandelen, nadenken, rust of creatieve bezigheden. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `26:27`
 - **Tijd herverdelen voor jonge mannen**: Kijk naar schermtijd en ontdek 10-50 uur per week → Verdeel die over geld verdienen → 4-6 uur per week fitness → Tijd op plekken met vreemden → Minder porno en online — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `22:56`
+- **15-minutentijdlog**: Maak een Google-sheet met vakken van 15 minuten → Zet een timer; schrijf bij elk signaal 1-2 woorden op → Doe het een week → Bereken welk percentage van je tijd waaraan gaat → Kies welke rol je kunt uitbesteden en bepaal de prijs — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:12:33`
 
 ## Verwant
-[[Social media]], [[Alcohol]], [[Relationships]], [[Creativity]], [[Ambition]], [[Happiness]], [[Culture]], [[Mental health]], [[Exercise]], [[Communication]], [[Motivation]], [[Parenting]], [[Identity]], [[Focus]], [[People pleasing]]
+[[Happiness]], [[Social media]], [[Creativity]], [[Focus]], [[Ambition]], [[Relationships]], [[Identity]], [[Alcohol]], [[Motivation]], [[Authenticity]], [[Opportunity cost]], [[Compound interest]], [[Artificial intelligence]], [[Index fund]], [[Mental health]]

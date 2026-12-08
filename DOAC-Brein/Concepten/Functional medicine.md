@@ -23,4 +23,4 @@ afleveringen: 2
 - Alzheimer en andere complexe ziekten hebben meerdere oorzaken en vragen meerdere gelijktijdige interventies; één wondermiddel is onwaarschijnlijk. Een studie met dieet, beweging en behandeling van risicofactoren liet regressie van Alzheimer zien. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `05:40`
 
 ## Verwant
-[[Microbiome]], [[Insulin resistance]], [[Adverse childhood experiences]], [[Intermittent fasting]], [[Meditation]], [[Dairy]], [[Gut-brain axis]], [[Vagus nerve]], [[Alcohol]], [[Homocysteine]], [[Metabolic flexibility]], [[Chronic inflammation]], [[Boundaries]], [[Gluten]], [[Hormesis]]
+[[Dairy]], [[Microbiome]], [[Adverse childhood experiences]], [[Intermittent fasting]], [[Meditation]], [[Insulin resistance]], [[Sugar]], [[Bio-individuality]], [[Metabolic flexibility]], [[Intergenerational trauma]], [[Gluten]], [[Autoimmunity]], [[Polyvagal theory]], [[Autonomic nervous system]], [[Vagus nerve]]

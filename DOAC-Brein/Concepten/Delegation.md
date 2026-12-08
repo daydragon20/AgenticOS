@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 26
+afleveringen: 27
 ---
 # Delegation
 
-*Komt voor in 26 aflevering(en).*
+*Komt voor in 27 aflevering(en).*
 
 ## Hoe gasten het zien
 - Experts aannemen die beter zijn dan jij, zodat het bedrijf niet beperkt blijft tot de grootte van één persoon. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]]
@@ -25,6 +25,7 @@ afleveringen: 26
 - Taken en tijd uitbesteden aan staf, zodat je eigen energie bewaard blijft. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]]
 - Mensen aanstellen die dingen beter doen zodat je kunt doen wat alleen jij kunt. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]]
 - Musk delegeert moeilijk en focust maniakaal op specifieke zaken. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
+- Doe waar je het best in bent en delegeer de rest; micromanagen haalt je weg bij je beste talent. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
 - Zoek geen eenhoorn maar drie specialisten die samen het werk doen. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 
 ## Advies
@@ -54,6 +55,7 @@ afleveringen: 26
 - **Plan je agenda door en kijk wat je kunt schrappen of delegeren.** — Anders loopt je jaar over. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `1:01:44`
 - **Kies een enkel ding en word er goed in in plaats van portfolio-werk.** — Halve inzet verliest van volle inzet en leidt tot wrok. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `52:09`
 - **Laat je team of onderleiders zelf de plannen maken.** — Eigenaarschap, jij ziet vanaf afstand de gaten, en je kunt omhoog en naar buiten kijken. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `27:02`
+- **Doe wat je het beste kunt en delegeer de rest, en motiveer je mensen.** — Je kunt niet alles goed doen en micromanagen haalt je weg van je sterkste bijdrage. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `2:01:01`
 - **Controleer eerst je marge als je tijd tekortkomt.** — Dunne marges zijn het symptoom van een verkeerd aanbod of prijs. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `17:58`
 - **Zoek drie mensen in plaats van een eenhoorn.** — Een kloon van jezelf bestaat niet. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `20:31`
 
@@ -103,6 +105,7 @@ afleveringen: 26
 - Musk delegeert minder en heeft minder diepe bank dan Jobs; zonder hem is Tesla minder zeker, maar zijn maniakale detailzin leert hem raketten in een baan te brengen waar Boeing faalt. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:05:11`
 - Goede SEAL-leiders staan open voor ideeën en laten onderleiders de plannen maken. Redenen: ze krijgen eigenaarschap, de leider kan als buitenstaander gaten zien, en hij kan omhoog en naar buiten kijken (vervolgacties, inlichtingen, andere eenheden) terwijl het team naar binnen en omlaag kijkt. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `26:30`
 - Bij delegeren geldt een bijsturing naar kwaliteit: een 80-procentsplan van je medewerker loop je gewoon uit; bij 70 procent stel je een vraag; bij 20 procent stel je een paar vragen en laat je hem opnieuw bouwen. Het trainen van medewerkers kost nu tijd maar levert na maanden betere plannen dan de leider zelf. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `30:12`
+- Micromanagen haalt je weg van je beste talent; doe waar je het beste in bent, delegeer de rest en motiveer mensen zodat je het meeste uit hen haalt. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `2:01:01`
 - 'Ik kan niemand vertrouwen' is vaak ego: bedrijven bestaan voor klanten, niet voor onze emotionele behoefte om nodig te zijn; je kunt het in een tiende van de tijd leren overdragen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `19:30`
 - Wie een kloon van zichzelf zoekt (eenhoorn) vindt niemand; zoek drie mensen die samen die rol dekken, zoals een neushoorn voor de hoorn, een paard en vuurvliegjes voor de glans. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `20:31`
 
@@ -110,4 +113,4 @@ afleveringen: 26
 - **Delegeren van planning met kwaliteitscheck**: Vraag het team een plan te maken en te verdedigen. → Beoordeel waar het plan staat: 80 procent, laat staan; 70 procent, stel een bijsturende vraag; 20 procent, stel enkele vragen en laat opnieuw bouwen. → Gebruik de tijd om vooruit en naar buiten te kijken (vervolgacties, inlichtingen, andere eenheden). → Blijf coachen zodat ze zelf steeds betere plannen maken. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `27:02`
 
 ## Verwant
-[[Work-life balance]], [[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Purpose]], [[Parenting]], [[Imposter syndrome]], [[Mental health]], [[Relationships]], [[Communication]], [[Self-awareness]], [[Hiring]], [[Focus]], [[Innovation]], [[Trauma]]
+[[Work-life balance]], [[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Parenting]], [[Purpose]], [[Imposter syndrome]], [[Mental health]], [[Relationships]], [[Communication]], [[Trauma]], [[Self-awareness]], [[Focus]], [[Hiring]], [[Innovation]]

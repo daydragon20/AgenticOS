@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Inner critic
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - De innerlijke negatieve stem die hem klein houdt, maar ook drijfveer en perfectionisme voedt. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]]
 - De stem in je hoofd rechtvaardigt vaak emoties; ideaal is een ouder die streng maar liefdevol is. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]]
 - Romesh noemt het een prik in zijn hoofd: een stem die hem altijd zegt dat hij slecht is als vader, echtgenoot en comedian, ongeacht het bewijs. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]]
+- De 'duivelsstem' die zegt dat je walgelijk en een mislukking bent; integreren en in vrede leren leven in plaats van wegduwen. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 
 ## Advies
 - **Neem aan dat negatieve stemmen nooit helemaal verdwijnen en leer ze in plaats daarvan bevragen.** — Het doel is de macht ervan te verkleinen, niet te elimineren; zoeken naar 100% leidt tot extra frustratie. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `1:08:30`
@@ -29,9 +30,12 @@ afleveringen: 3
 - Zijn hypothese over de oorsprong van de stem: na een jeugd waarin veel misging wordt slecht nieuws je standaard, en goed nieuws voelt dan tegen je aard; zo raakt negatief denken ingeprogrammeerd en weiger je positieve dingen te accepteren. ⚠️ — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `27:55`
 - De stem zegt dat zijn egoistische jeugdmomenten laten zien wie hij werkelijk is en dat zijn vriendelijkheid slechts conditionering is. Zijn tegenreactie: sociale conditionering leert je een bepaald denkpad volgen. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `28:26`
 - Het herkennen dat je donker wordt, zonder de gedachten te blokkeren, geeft controle: de gedachten zijn irrationeel en het is oke zo te voelen. Voor hij die tools had was het toeval wanneer hij eruit kwam. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `33:04`
+- Zichzelf aanvallen en haten dreef zijn drang om een succesvol acteur te zijn: 'ik haat mezelf, dus laat anderen mij maar liefhebben'; ook als monnik ontstond sterke hechting aan vrienden omdat hij niet alleen met zichzelf kon zijn. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:02:51`
+- Zichzelf aanvallen en haten dreef zijn drang om een succesvol acteur te zijn: 'ik haat mezelf, dus laat anderen mij maar liefhebben'; ook als monnik ontstond sterke hechting aan vrienden omdat hij niet alleen met zichzelf kon zijn. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:02:51`
+- Onderdrukte pijn werkt als een vulkaan: de druk leidt tot een terugslag in de vorm van innerlijke, zelfgerichte woede (de 'duivelsstem'). — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `17:42`
 
 ## Protocollen
 - **Omgaan met de innerlijke stem (Romesh)**: Herken dat je donker wordt en benoem het. → Blokkeer de gedachten niet; accepteer dat het oke is zo te voelen en dat ze irrationeel zijn. → Kies perspectief: je bent niet het middelpunt, en de ergste uitkomst valt mee. → Keer terug naar het huidige moment en laat uitkomsten los. → Herstel de basis: voeding, sport, slaap, Headspace of andere meditatie. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `33:04`
 
 ## Verwant
-[[Mental health]], [[Therapie]], [[Perfectionism]], [[Imposter syndrome]], [[Trauma]], [[Parenting]], [[Creativity]], [[Career]], [[Happiness]], [[Expectation]], [[Comparison]], [[Risk]], [[Stiff upper lip]], [[Idle time]], [[10,000 hours]]
+[[Mental health]], [[Trauma]], [[Imposter syndrome]], [[Perfectionism]], [[Attention]], [[Therapie]], [[Addiction]], [[Parenting]], [[Happiness]], [[Creativity]], [[Career]], [[Grief]], [[Mindfulness]], [[Purpose]], [[Vulnerability]]

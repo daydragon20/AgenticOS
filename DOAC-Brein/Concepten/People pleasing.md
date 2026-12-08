@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 22
+afleveringen: 25
 ---
 # People pleasing
 
-*Komt voor in 22 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Je waarde baseren op het gelukkig maken van anderen, wat leidt tot conflictvermijding, uitbuiting en niet weten wie je zelf bent. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]]
@@ -28,6 +28,9 @@ afleveringen: 22
 - Kates patroon van anderen voorrang geven en zichzelf verwaarlozen; Blueprint maakte dit zichtbaar. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]]
 - Een patroon waarin iemand zijn waarde ontleent aan goedkeuring van anderen; bij Henry begonnen met het willen plezieren van zijn vader. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
 - Gedrag voortgekomen uit angst om afgewezen of belachelijk gemaakt te worden; grenzen zetten is het antwoord. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- Altijd ja zeggen en te veel sorry zeggen; je leert grenzen te stellen met woorden van dankbaarheid en een duidelijk nee. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
+- De neiging om meteen ja te zeicellen; Michelle leert haar dochters dit te doorbreken. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]]
+- Fallon wil mensen blij maken; dat is zijn drijfveer maar maakt kritiek en haat extra pijnlijk. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
 
 ## Advies
 - **Zeg eerlijk nee en zeg wat je voelt in plaats van te pleasen.** — Een echt 'ja' heeft betekenis en je voorkomt conflictvermijding en ongemerkt opgebouwde onvrede. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `27:57`
@@ -52,6 +55,10 @@ afleveringen: 22
 - **Stop en kijk naar je data als je lichaam signalen geeft, in plaats van jezelf te forceren om anderen te imponeren.** — Kate's mensen-pleasen liet haar tegen haar lichaam in gaan. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:19:26`
 - **Zorg eerst voor jezelf, dan voor anderen.** — Je functioneert beter en kunt dan meer betekenen voor anderen. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:13:12`
 - **Zet grenzen als je jezelf ongemakkelijk moet maken om iemand te plezieren.** — People-pleasing voortkomend uit trauma. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `15:13`
+- **Vervang overmatig sorry door dankbaarheid.** — Over-verontschuldigen sloopt je zelfwaardering; dankbaarheid laat de ander zich gewaardeerd voelen. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `34:46`
+- **Zeg nee met een duidelijk 'nee' voorop, dan dankbaarheid en vriendelijkheid, en zonder reden.** — Het 'maar' wist alles wat voor kwam; een reden dwingt tot rechtvaardigen en laat angst opkomen. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:56:23`
+- **Neem bedenktijd voordat je op een verzoek antwoordt.** — Pleasers geven te snel antwoord; een nee verandert zelden andermans leven. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:24:44`
+- **Wees jezelf bij haat of kritiek.** — Wie verandert voor haters, krijgt nieuwe haters en gaat zichzelf haten. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:04:09`
 
 ## Inzichten
 - Als vrouw opgegroeid in de jaren 80 en 90 geloofde Elizabeth dat haar waarde afhing van het gelukkig maken van anderen; ze had van 19 tot 36 jaar aaneengesloten relaties met een gat van hooguit een maand, omdat ze zonder ander niet wist wie ze was. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `21:16`
@@ -119,9 +126,18 @@ afleveringen: 22
 - Steven wijst erop dat mensen die ouders willen plezieren vaak empathisch en mensenpleaser worden, vergelijkbaar met komieken die hun depressieve ouder wilden laten lachen. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `48:58`
 - Hij blijft mensen plezieren; hij ziet het als een goede ruil zolang hij zijn eigen geluk niet vergeet. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:48:26`
 - Het misbruik werkt door als people-pleasing: hij liet het gebeuren om niet uitgemaakt te worden voor lelijk. Grenzen zetten is nodig als jezelf ongemakkelijk maken de enige manier is om iemand te plezieren. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `14:41`
+- Constant sorry zeggen voor dingen die geen fout zijn knaagt druppel voor druppel aan je zelfwaardering; vervang het door dankbaarheid ('bedankt voor het wachten'). — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `34:14`
+- Een 'maybe' blijft in je hoofd hangen en kost emotionele energie; een eerlijk nee bevrijdt. Een verzonnen excuus is niet oprecht en kan uitkomen. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:53:18`
+- 'Ik kan het niet laten passen' signaleert dat je andere dingen te doen hebt zonder te zeggen dat de ander geen prioriteit is. Bewaar je sorry voor echte fouten. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `2:01:01`
+- Grenzen stellen is een vaardigheid die decennia oefening vraagt. Een tip: zeg niet meteen ja, vraag bedenktijd. Mensen die pleasen willen direct antwoorden, maar je hoeft dat niet. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:24:12`
+- Je nee verandert zelden andermans leven: mensen zijn teleurgesteld en vinden dan iemand anders. De wereld draait door. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:25:16`
+- Fallon wil sinds kind mensen plezieren; die drijfveer verbindt zijn acteren, comedy, producten en rides. Hij herkent het als de rode draad van zijn leven. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `02:33`
+- Voor een people pleaser is haat het ergste. Je kunt niet iedereen aanspreken; veranderen voor haters laat de oorspronkelijke fans haken en leidt tot zelfhaat. Hij citeert de Beastie Boys: wees jezelf en je valt nooit. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:04:09`
 
 ## Protocollen
 - **Vier vragen om nee te leren zeggen**: Vraag je af: waar in mijn leven zeg ik geen nee terwijl nee gezegd wil worden? → Welk geloof zit achter het niet nee zeggen (bijv. ik wil de ander niet teleurstellen, ik ben afhankelijk van zijn liking)? → Waar heb ik dit geloof geleerd (als kind afhankelijk van ouders)? → Wie zou ik zijn zonder dit geloof? → Herhaal dit regelmatig en oefen. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `53:35`
+- **Nee zeggen met een zachte landing**: Begin met het nee ('ik kan het niet laten passen') → Voeg dankbaarheid toe ('bedankt voor het uitnodigen') → Eindig met een vleugje vriendelijkheid ('ik hoop dat het geweldig wordt') → Geef geen reden tenzij die echt en kort is — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:56:23`
+- **Nee zeicellen oefenen**: Zeg niet meteen ja → Zeg 'laat me erover nadenken' → Ga weg, overweeg of het voor jou werkt → Oefen de formulering van je nee → Onthoud dat de wereld doorgaat en de ander een ander vindt — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:24:44`
 
 ## Verwant
-[[Therapy]], [[Relationships]], [[Social media]], [[Parenting]], [[Authenticity]], [[Trauma]], [[Boundaries]], [[Resilience]], [[Vulnerability]], [[Anxiety]], [[Gratitude]], [[Self-awareness]], [[Grief]], [[Loneliness]], [[Communication]]
+[[Therapy]], [[Parenting]], [[Relationships]], [[Social media]], [[Authenticity]], [[Trauma]], [[Boundaries]], [[Resilience]], [[Vulnerability]], [[Communication]], [[Grief]], [[Gratitude]], [[Anxiety]], [[Creativity]], [[Purpose]]

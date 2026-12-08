@@ -42,4 +42,4 @@ afleveringen: 5
 - Jonge voetballers worden miljonair zonder financiële opvoeding; hij kon niet bij zijn ouders terecht en moest het zelf uitzoeken. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:00:43`
 
 ## Verwant
-[[Authenticity]], [[Therapy]], [[Resilience]], [[Fame]], [[Product-market fit]], [[Social media]], [[Goal setting]], [[Privacy]], [[Mental health]], [[Grief]], [[Independence]], [[Trust]], [[Racism]], [[Parenting]], [[Fatherhood]]
+[[Authenticity]], [[Therapy]], [[Resilience]], [[Privacy]], [[Product-market fit]], [[Social media]], [[Goal setting]], [[Fame]], [[Mental health]], [[Independence]], [[Trust]], [[Grief]], [[Mindset]], [[Focus]], [[Fatherhood]]

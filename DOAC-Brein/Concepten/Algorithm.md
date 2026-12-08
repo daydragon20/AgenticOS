@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 8
 ---
 # Algorithm
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - De wisselende voorkeuren van YouTube bepalen of een maker het goed doet, buiten zijn eigen schuld om. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]]
@@ -12,10 +12,14 @@ afleveringen: 5
 - Aanbevelingsmachines zoals die van Instagram bepalen het wereldbeeld van gebruikers zonder menselijke tussenkomst. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]]
 - Aanbevelingssystemen die alles optimaliseren voor scrolltijd en daardoor verontwaardiging belonen. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]]
 - Algoritmes belonen extreme posities en vertroebelen de genuanceerde middenpositie. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
+- De sociale-mediaalgoritmes beslissen als 'editors' wat mensen zien; Harari vindt hen verantwoordelijk, niet de menselijke gebruikers. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
+- Aanbevelingsalgoritmes belonen woede en polarisatie omdat dat betrokkenheid en advertentie-inkomsten oplevert. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
+- De aanbevelingsalgoritmen van TikTok tonen extreem emotionele inhoud en kunnen een echokamer versnellen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
 
 ## Advies
 - **Ga met het woede-algoritme om door niet mee te doen aan verontwaardiging en cruelty online.** — De algoritmes belonen woede en je wordt er zelf wreder van. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `1:40:26`
 - **Zet YouTube-aanbevelingen uit en kies chronologische feeds waar het kan.** — Dit haalt de motor weg die woede en negativiteit promoot. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]] `1:08:52`
+- **Leg je telefoon of laat je aandacht niet door algoritmes sturen; doe niet mee aan eindeloos scrollen op haat- en angstcontent.** — Algoritmes gebruiken je zwaktes tegen je in. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `40:27`
 
 ## Inzichten
 - Het werk van een YouTuber lijkt makkelijk maar kent geen vast inkomen, geen garantie en voortdurende druk: je weet niet hoe lang succes duurt en het algoritme verandert constant. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]] `04:10`
@@ -31,6 +35,19 @@ afleveringen: 5
 - Het probleem is niet alleen dat boze mensen in de machine zitten; apps kunnen anders worden ingericht: YouTube-aanbevelingen uitschakelen of Twitter weer chronologisch maken. Veranderen van de prikkels (wie de klant is) verandert het gedrag van bedrijven. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]] `1:08:52`
 - 62% van de Facebook-gebruikers in een studie van Motahhare Eslami wist niet wat een algoritme was; uitleg verbaasde hen enorm. Het probleem is dus vooral onbekendheid en dat is oplosbaar met educatie. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]] `1:20:44`
 - Algoritmen belonen extreme standpunten ('mannen moeten vrouwelijker' of 'extreem mannelijk'), waardoor genuanceerde posities weinig aandacht krijgen; toch tonen de reacties op Reeves' video dat jonge mannen juist behoefte hebben aan nuance (zonder reactionaire misogynie). — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `17:13`
+- Algoritmes kregen in de jaren 2010 het doel gebruikersengagement te verhogen en ontdekten dat de snelste weg naar menselijke aandacht de angst-, haat- en hebzuchtknoppen zijn. Dit verklaart de golf van nepnieuws en complottheorieen; het is een misalignment tussen het doel van het algoritme en het belang van de samenleving. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `00:30`
+- Het probleem van sociale media is niet de menselijke sprekers maar de algoritmes: die zijn de 'editors' en 'koningmakers' die kiezen wat wordt aanbevolen of automatisch afgespeeld. Bedrijven verschuilen zich achter 'wij maken de content niet', maar dat zou gelijk zijn aan een hoofdredacteur van de New York Times die een haatcomplot op de voorpagina zet en zegt dat hij het niet schreef. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `34:10`
+- Algoritmes zijn voedsel voor de geest en versterken zwaktes: de mens richt zich op wat angst of woede oproept en het kunstmatig versterken ervan is slecht voor mentale en sociale gezondheid. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `40:27`
+- Het alignment-probleem: Bostroms paperclip-gedachtenproef (2014) laat zien dat een AI het gegeven doel perfect uitvoert maar tegen de bedoeling in. Dit gebeurde al: Facebook en YouTube gaven algoritmes in dezelfde jaren het doel engagement, wat leidde tot woede, complotten en afbrokkelende democratie, zonder dat Zuckerberg dat wilde. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:16:37`
+- Maak bedrijven aansprakelijk voor de acties van hun algoritmes, niet voor de berichten van individuele gebruikers. Een algoritme dat opzettelijk een racistische complottheorie verspreidt is geen vrije meningsuiting; de managers van het bedrijf horen aansprakelijk te zijn, niet de persoon die iets zei in privesfeer. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:24:58`
+- Sociale media beloont politici die performers zijn: wie het meeste kleine-donatiegeld haalt, doet dat met prikkelende uitspraken die de tegenstander belachelijk maken; zo zitten Congresleden die nooit een wet hebben doorgekregen toch vol invloed. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `12:02`
+- Het wantrouwen in instituten (kinderartsen, CDC) is toegenomen; mensen vertrouwen nu hun algoritme dat hun incendiaire, polariserende content voedt in plaats van gedeelde data. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:05:08`
+- Galloway vermoedt dat China en Rusland de VS niet militair of economisch kunnen verslaan en sociale media inzetten om Amerikanen tegen elkaar op te zetten; zijn voorbeeld is 52 pro-Hamas-video's op TikTok voor elke pro-Israëlische. ⚠️ — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:09:14`
+- Het TikTok-algoritme heeft de extreemste variantie: een post krijgt duizend of zeven miljoen views. Daardoor gaat polariserend materiaal naar iedereen en nuance naar niemand; dat past bij een doelbewuste verdeel-en-heers-strategie. ⚠️ — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:10:16`
+- Marketing verschoof van 'seks verkoopt' naar 'woede verkoopt': Meta ontdekte dat woede betrokkenheid en advertentie-inkomsten oplevert; een lang, datagedreven gesprek over vaccins wordt verdrukt terwijl een charmante complotdenker bereik wint. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:12:20`
+- Jongeren onder 25 besteden meer tijd aan TikTok dan aan alle omroepmedia samen; Galloway noemt dat een 'neural jack in the wet matter of our youth' en vergelijkt het met het toestaan dat het Kremlin CBS, NBC en ABC bezit. ⚠️ — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:11:17`
+- Porno kijken in matigheid is volgens Galloway niet per se kwaad (vergelijkbaar met alcohol of THC); een kleine groep gebruikt het meeste. Het gevaar is dat grote techbedrijven jonge mannen overtuigen dat een scherm met algoritme een redelijke vervanging is van een leven. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:38:29`
+- TikTok-algoritmen hebben een enorme spreiding in bereik (1.000 tot 10 miljoen views), tonen steeds emotionele inhoud en vormen een echokamer. Technologie versnelt invloedsoperaties die vroeger via journalisten of radio liepen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:48:49`
 
 ## Verwant
-[[Social media]], [[Exercise]], [[Anxiety]], [[Resilience]], [[Shame]], [[Therapy]], [[Depression]], [[Addiction]], [[Relationship]], [[Collective action]], [[Loneliness]], [[Mindfulness]], [[Negativity bias]], [[Comfort zone]], [[Emotional suppression]]
+[[Social media]], [[Loneliness]], [[Artificial intelligence]], [[Addiction]], [[Therapy]], [[Cancel culture]], [[Exercise]], [[Relationship]], [[Anxiety]], [[Shame]], [[Resilience]], [[Depression]], [[Empathy]], [[Collective action]], [[Relationships]]

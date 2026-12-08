@@ -10,4 +10,4 @@ afleveringen: 1
 - De discussie of riders werknemers of zelfstandigen zijn; Will vindt het huidige model het beste voor riders maar zegt dat het kan verbeteren. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]]
 
 ## Verwant
-[[Focus]], [[Verantwoordelijkheid]], [[Identiteit en werk]], [[Emotieregulatie]], [[Network effect]], [[Medeoprichter]], [[Schaamte]], [[Schaal en cultuur]], [[Fundraising]], [[Beperking als voordeel]], [[Rust nemen]], [[Iteratie]], [[Dogfooding]], [[Relaties]], [[Emotionele connectie met eten]]
+[[Ambitie]], [[Schaal en cultuur]], [[Focus]], [[Emotionele connectie met eten]], [[Dogfooding]], [[Geld en geluk]], [[Identiteit en werk]], [[Relaties]], [[Angst en stress]], [[Product-market fit]], [[Timing]], [[Marktpenetratie]], [[Bootstrapping]], [[Veerkracht]], [[Eenzaamheid]]

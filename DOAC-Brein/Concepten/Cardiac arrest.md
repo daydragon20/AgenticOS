@@ -15,4 +15,4 @@ afleveringen: 2
 - Een hartstilstand kan willekeurig optreden na een hartaanval (ongeacht de grootte) door ventriculaire fibrillatie, een 'schokbaar ritme'. Een defibrillator kan het hart dan herstarten; zonder behandeling sterft de patiënt na 20-30 minuten. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:15:06`
 
 ## Verwant
-[[Alcohol]], [[Mental health]], [[Prostate cancer]], [[Purpose]], [[Grief]], [[Avoidance]], [[Hobby]], [[Communication]], [[Parenting]], [[Leadership]], [[Trauma]], [[Resilience]], [[Imposter syndrome]], [[Networking]], [[Spontaneity]]
+[[Dating]], [[Mental health]], [[Empathy]], [[Therapy]], [[Communication]], [[Networking]], [[Imposter syndrome]], [[Hobby]], [[Parenting]], [[Trauma]], [[Marriage]], [[Alcohol]], [[Prostate cancer]], [[Masculinity]], [[Menopause]]

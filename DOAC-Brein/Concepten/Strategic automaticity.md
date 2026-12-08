@@ -13,4 +13,4 @@ afleveringen: 1
 - Strategic automaticity is het doel van gewoontevorming en ook wat techbedrijven willen: gedrag zonder deliberatie. Yousef kreeg herhaaldelijk aanbiedingen (één met vier keer haar salaris) om haar onderzoek bij een techbedrijf in te zetten voor stickiness. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:48:05`
 
 ## Verwant
-[[Short-form content]], [[Circadian rhythm]], [[Neuroplasticity]], [[Progress principle]], [[Artificial intelligence]], [[Parkinson's law]], [[Variable reward]], [[Social connection]], [[Sleep]], [[VIP notifications]], [[Meaning of life]], [[Default settings]], [[Focus sprint]], [[Grayscale]], [[Dopamine]]
+[[Variable reward]], [[Digital hygiene]], [[Multitasking]], [[Meaning of life]], [[Short-form content]], [[Sleep]], [[Grayscale]], [[Most important tasks]], [[Switch cost]], [[Rumination]], [[Circadian rhythm]], [[Brain break]], [[Attentional residue]], [[Progress principle]], [[VIP notifications]]

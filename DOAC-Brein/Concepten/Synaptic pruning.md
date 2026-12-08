@@ -14,4 +14,4 @@ afleveringen: 1
 - Alzheimer wordt nu een synaptopathie genoemd: verlies van synapsen. Vrouwen hebben twee keer het risico omdat de daling van estradiol bij de menopauze synapsen markeert met een complement-'eat-me'-signaal (werk van Beth Stevens, Harvard) waarna M1-microglia ze afbreken; het komt niet alleen door langer leven. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:08:17`
 
 ## Verwant
-[[Metformin]], [[Oxytocin]], [[Myokines]], [[Alcohol]], [[Homocysteine]], [[Exercise]], [[Ketogenic diet]], [[Visceral fat]], [[Continuous glucose monitor]], [[Gamma oscillation]], [[Social connection]], [[APOE4]], [[Sleep]], [[Microglia]], [[Gluten]]
+[[Beta amyloid]], [[BDNF]], [[Continuous glucose monitor]], [[Glymphatic system]], [[Sleep]], [[Omega-3]], [[Blood sugar]], [[Gluten]], [[Gamma oscillation]], [[Myokines]], [[Metformin]], [[Gut microbiome]], [[Oxytocin]], [[Visceral fat]], [[Prefrontal cortex]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Cultiveer mitfreude: confronteer de lelijke emotie en maak jezelf bewust blij voor andermans succes. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:04:25`
 
 ## Verwant
-[[Death ground strategy]], [[Emotional regulation]], [[Reinvention]], [[Sense of urgency]], [[Purpose]], [[Micro-expression]], [[Plan B]], [[Self-awareness]], [[Narcissism]], [[Body language]], [[Amor fati]], [[Frenemy]], [[Mastery]], [[The sublime]], [[Politics]]
+[[Sense of urgency]], [[Frenemy]], [[Stoicism]], [[Mastery]], [[Emotional regulation]], [[Shadow self]], [[Death ground strategy]], [[Strategy]], [[Mortality]], [[Plan B]], [[Reinvention]], [[Narcissism]], [[Self-awareness]], [[Emotional contagion]], [[Micro-expression]]

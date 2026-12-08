@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 26
+afleveringen: 34
 ---
 # Emotional regulation
 
-*Komt voor in 26 aflevering(en).*
+*Komt voor in 34 aflevering(en).*
 
 ## Hoe gasten het zien
 - Door emoties niet te onderdrukken en bewust te handelen voorkom je overhaaste reacties. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -26,6 +26,10 @@ afleveringen: 26
 - Alternatieve manieren om negatieve emoties te beheren zodat porn of drugs niet nodig zijn. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
 - Niet reageren op provocaties; schrijf de boze mail maar verstuur hem niet en vertraag je reactie. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
 - Beslissingen op feiten en rationaliteit, met emoties erbuiten; een presidentiele werkwijze volgens de gast. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
+- Bij slaaptekort reageert men met meer emotie en irritatie, vermoedelijk onder meer via de amygdala. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
+- Een gezonde ouder blijft kalm in de storm en reguleert zo het kind. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
+- Vermogen stress en gevoelens te reguleren; volgens Komisar ontstaat het doordat een moeder het kind van moment tot moment troost. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]]
+- Emoties begrijpen, patronen herkennen en reguleren is eerste stap bij gedragsverandering. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
 
 ## Advies
 - **Herinner jezelf aan de realiteit en schrijf het op.** — Op een kalm moment geschreven wijsheid herstelt je perspectief als je emotioneel bent. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `16:38`
@@ -68,6 +72,12 @@ afleveringen: 26
 - **Speel situaties vooraf door en reageer niet emotioneel.** — Emotie leidt tot slechte strategie. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:42:27`
 - **Pauzeer voordat je reageert op kritiek of disrespect.** — Voorkomt een ego-reactie of ten onrechte tolereren. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `23:17`
 - **Neem beslissingen op feiten en breng pro's en con's in kaart, zonder emotie.** — Emotionele beslissingen leiden tot dingen waar je spijt van krijgt. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `37:44`
+- **Gebruik de compassionate observer om gedachten en gevoelens te hanteren.** — Het limbische systeem kent de tijd niet; reconciliatie met alleen denken of voelen is zinloos. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `3:31:51`
+- **Schreeuw niet tegen je kinderen; regel je eigen emoties.** — Een gezonde, gereguleerde ouder produceert een gezond kind. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `22:05`
+- **Voorzie de moeilijke momenten van je dag en bedenk vooraf een alternatief.** — Onder druk kun je geen nieuwe oplossingen bedenken; reflexen nemen het over. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `47:36`
+- **Oefen alternate nostril breathing 5 tot 15 minuten per dag, en gebruik het bij een drang.** — De handeling eist aandacht en kalmeert het zenuwstelsel; een tweede oplossing doorbreekt de verslavingscyclus. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `49:33`
+- **Laat gedachten opkomen zonder erop te handelen.** — Het probleem is de overtuiging dat je moet handelen, niet de gedachte zelf. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:34:27`
+- **Werk als man aan het begrijpen van je emoties en patronen als eerste stap in relaties.** — Veel mannen kunnen liefde niet geven of ontvangen; Tinder-profiel of sportschool lost dat niet op. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `44:00`
 
 ## Inzichten
 - Als de emotie sterk is en je helder denkt, kan een eerder geschreven herinnering je mentale paradigma herstellen op het moment dat je met een vertroebelde bril kijkt. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `19:47`
@@ -149,6 +159,18 @@ afleveringen: 26
 - Beslissers op het hoogste niveau werken rationeel: voordelen en nadelen en feiten wegen, debatteren zonder te schreeuwen. De gast heeft nooit een president horen schreeuwen. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `35:38`
 - Beslissen op feiten haalt de emotie eruit; een emotionele beslisser zegt dingen waar hij later spijt van krijgt, en de schuld ligt altijd bij jezelf omdat je de governor van jezelf bent. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `37:44`
 - Een mentale bubbel als bescherming (geen escalatie bij een grenscontrole) werkt in de ogen van de gast beter dan weerstand: wie escaleert, wordt anders gezien. De vraag is of de energie het resultaat waard is. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:58:05`
+- Bij slaaptekort regeert men meer vanuit instinct en emotie, minder strategisch; Mah vermoedt een combinatie van hersengebieden (zoals de amygdala, het centrum van angst en emotie) en hormonen. Steven zegt op slechte-slaapdagen bewust 'in zijn amygdala' te zitten en geen beslissingen te nemen of veel mensen te spreken. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `39:37`
+- Het limbische systeem kent geen klok of kalender (Paul Conti): gevoelens denken dat je acht jaar bent. Martha Becks 'compassionate observer' neemt een derde positie in boven de strijd van gedachten en gevoelens en zit met het lijden; daarna kies je de beste volgende stap voor de komende vijf minuten. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `3:31:20`
+- Zelfbeheersing ligt aan alle wetten ten grondslag: je moet emoties niet onderdrukken maar kanaliseren, want sommige gedragingen worden gelezen als hysterisch of incompetent. Je leert het door fouten. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:39:20`
+- Een emotioneel gereguleerde, gezonde ouder (goed zelfbeeld, kalm in de storm, gevoelig en empathisch) produceert een gezond kind. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `22:05`
+- Komisar: een kind heeft een primaire hechtingsfiguur nodig in de eerste drie jaar; die troost en buffert stress, daaruit ontstaat emotionele regulatie. Depressie, angst en ADHD zijn volgens haar emotionele regulatieproblemen. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `1:08:18`
+- Ondernemen betekent binnen een halfuur van catastrofe naar euforie gaan. Het beheren van verwachtingen en je emotionele navigatie is onderdeel van het vak, en mag je niet van het signaal afhouden. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `14:28`
+- Vaders stimuleren pro-sociaal gedrag: delen, zorgen, emotieregulatie en inhibitie, en leergedrag in de klas. Beide ouders bijdragen even veel aan academische resultaten. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `47:56`
+- Je kunt alleen je eigen innerlijke toestand sturen; energie steken in het vormen van de wereld naar jouw voorkeur (zoals airconditioning of grenzen) veroorzaakt conflict en uiteindelijk oorlogen. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `04:06`
+- Een slechte nacht leidt niet noodzakelijk tot een slechte dag; die keten is te doorbreken als je de innerlijke causaliteit kent, net zoals een Rubiks kubus makkelijk wordt als je weet hoe. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `08:15`
+- Als je lijdt kun je geen nieuwe oplossingen bedenken, want reflexen en innovatie zijn tegenpolen; bouw emotionele vaardigheden vooraf op, zoals een brandkraan voor de brand. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `47:36`
+- Mensen vermijden alleen zijn met hun gedachten omdat we negativiteit onderdrukken; zelfbeschadiging en porno zijn manieren om niet bij onszelf te hoeven zijn. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:30:17`
+- Het probleem is niet het opkomen van een gedachte maar de overtuiging dat je er direct op moet handelen. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:34:27`
 
 ## Protocollen
 - **Verwerking van verraad en verlies (Aria)**: Bewustwording en acceptatie: voel en verwelkom elke emotie, zie dat ze komen en gaan. → Herinner jezelf aan de realiteit: ontmantel je interne model van de toekomst en accepteer dat het voorbij is. → Schrijf herinneringen, inzichten en hoe je het proces wilt doorlopen op je telefoon en lees ze terug als emoties je blik vertroebelen. → Houd je aan de hoogste standaard en kies handelingen waar je trots op kunt zijn; het hoe is belangrijker dan het tempo. → Laat je niet in schuldgevoel of schaamte trekken als de geest daar redenen voor verzint. → Na verwerking (bij Aria na een jaar) vergeving oefenen. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `15:06`
@@ -166,4 +188,4 @@ afleveringen: 26
 - **Strategisch reageren op provocatie**: Beslis niet te reageren en neem afstand → Vraag wat de ander wil en wat de situatie oplost → Speel door hoe ze reageren op jouw zet → Kies de zet die jou controle geeft → Schrijf een emotionele reactie, bewaar die als concept en lees na een week — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:42:27`
 
 ## Verwant
-[[Identity]], [[Resilience]], [[Relationships]], [[Social media]], [[Trauma]], [[Ego]], [[Mental health]], [[Purpose]], [[Communication]], [[Parenting]], [[Mindfulness]], [[Grief]], [[Self-awareness]], [[Leadership]], [[Anxiety]]
+[[Resilience]], [[Identity]], [[Relationships]], [[Social media]], [[Parenting]], [[Mental health]], [[Communication]], [[Purpose]], [[Trauma]], [[Self-awareness]], [[Addiction]], [[Ego]], [[Anxiety]], [[Happiness]], [[Motivation]]

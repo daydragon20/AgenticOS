@@ -15,4 +15,4 @@ afleveringen: 1
 - Jonge ondernemers maken van vertrek een persoonlijk verhaal vol angst; met meer ervaring zie je het als onvermijdelijk systeem. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `34:18`
 
 ## Verwant
-[[Idea filtering]], [[Deathbed test]], [[Retail]], [[Exit strategy]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Innovation]], [[Delegation]], [[Grief]], [[Exercise]], [[Sales]], [[Self-belief]], [[Entrepreneurial mindset]], [[Motivation]]
+[[Pattern recognition]], [[Gratitude]], [[Retail]], [[Behavioral economics]], [[Risk taking]], [[Curiosity]], [[Relationships]], [[Deathbed test]], [[Lifetime value]], [[Product-market fit]], [[Management]], [[Customer experience]], [[Agency]], [[Identity]], [[Democratization of luxury]]

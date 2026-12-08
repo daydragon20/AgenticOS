@@ -13,4 +13,4 @@ afleveringen: 1
 - Digital body language: Hinge-onderzoek bevestigt signalen. Eenwoordsantwoorden, geen wedervragen en geen spiegelende stijl wijzen op desinteresse. 'Maak niemand een prioriteit die jou een optie maakt'. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `43:57`
 
 ## Verwant
-[[Anxious-avoidant loop]], [[Partial reward schedule]], [[Alcohol]], [[Secure attachment]], [[Ick]], [[Deactivating strategies]], [[Distraction]], [[Communication]], [[Hedonic adaptation]], [[Authenticity]], [[Storytelling]], [[Conflict resolution]], [[Pet peeve vs deal breaker]], [[Attachment style]], [[Hesitator]]
+[[Mindset]], [[Slow burn]], [[Optimal stopping]], [[Authenticity]], [[Gratitude]], [[Post-date eight]], [[Flooding]], [[Deactivating strategies]], [[Vulnerability]], [[Dating apps]], [[Storytelling]], [[Hedonic adaptation]], [[Conflict resolution]], [[Decide, don't slide]], [[Attachment style]]

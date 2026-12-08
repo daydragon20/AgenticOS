@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 12
 ---
 # Personal branding
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Begin op het platform waar je je het minst een bedrogen voelt (voor Dan LinkedIn) en bouw van daaruit vertrouwen op. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -16,6 +16,7 @@ afleveringen: 11
 - Iedereen heeft een persoonlijk merk, of je het wilt of niet; je kunt het beter bewust vormgeven. — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]]
 - De oprichter en zijn avonturen worden de merkidentiteit; daden zeggen meer dan woorden. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]]
 - Hij is twee personen: Mike (privé, grappig, gewoon) en Michael Bublé (podiumpersonage, cool en onaantastbaar); zijn naam werd een merk voor commercials. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- Kleuren, achtergronden en props in profielen activeren neurale netwerken die mensen aantrekken of afstoten. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]]
 
 ## Advies
 - **Begin je personal brand op het platform waar je je het minst een oplichter voelt.** — Zo bouw je vertrouwen op en kan het later naar andere platformen groeien. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `29:34`
@@ -27,6 +28,9 @@ afleveringen: 11
 - **Wees een duidelijk karakter en kies een kant als je een publiek wilt.** — Neutrale figuren veroorzaken geen emotie en krijgen geen aandacht; zowel fans als haters kopen tickets. — [[0159 - Chris Eubank Jr. Opens Up About His Grief, Living In His Father’s Shadow]] `1:08:06`
 - **Bouw bewust aan je persoonlijke merk en omarm je zwaktes.** — Je hebt een persoonlijk merk, bewust of niet. — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `01:15:38`
 - **Laat je merk-beslissingen leiden door authenticiteit: wijs aanbiedingen af die niet bij je passen, ook voor veel geld.** — Anders verlaat je jezelf. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `51:21`
+- **Controleer je profielfoto op de drie grootste fouten: angstogen, een eenzijdige glimlach (minachting) en een nepglimlach.** — Deze cues sturen onbedoeld angst, minachting of onoprechtheid. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `15:30`
+- **Bepaal welke emotie je publiek of lezer moet voelen en kies je mechanisme.** — Mensen voelen zich gezien. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:49:52`
+- **Kies foto's die activeren wat jij zoekt en laat mensen afhaken die niet passen.** — Foto's activeren neurale netwerken; het gaat om aantrekken en afstoten. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:57:34`
 
 ## Inzichten
 - Een angst om op internet te komen komt vaak van een angst voor het oordeel van oude schoolvrienden; Dan schat dat 90% van zijn angst voor wat mensen denken daarop gebaseerd is. Je identiteit verandert en je moet wie je weg wilt laten uit je leven afwegen. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `35:43`
@@ -61,6 +65,10 @@ afleveringen: 11
 - Hij is twee personen: Mike (grappig, fantasyfootball-idioot) en Michael Bublé, het podiumpersonage dat de man is die hij altijd wilde zijn: cool, onaantastbaar. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `52:22`
 - Commerciële aanvragen gingen van 'zing iets' naar 'wees Bublé zonder zingen'; werken met regisseur Taika Waititi aan een Asda-advertentie gaf hem veel vreugde omdat het zijn persoonlijkheid was. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `57:04`
 - De merknaam komt uit eerbetoon aan zijn grootvader (Fraser en Thompson, rivieren in British Columbia), omdat alle muzikale namen al bezet waren; een authentiek verhaal geeft merkkracht. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:02:16`
+- Kleur, props en achtergrond activeren neurale netwerken. Op een profielfoto wil je de netwerken activeren van de partner of vriend die je zoekt en mensen afstoten die niet bij je passen. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:57:34`
+
+## Protocollen
+- **Profiel of datingfoto's samenstellen**: Bepaal wie je zoekt. → Kies foto's met activiteiten, plekken en props die die persoon aanspreken. → Toon warme en competente lichaamstaal: oprechte glimlach, symmetrische mond, oorlel ver van schouder. → Laat bewust ook 'allergieën' toe voor wie niet past. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:57:34`
 
 ## Verwant
-[[Happiness]], [[Entrepreneurship]], [[Resilience]], [[Anxiety]], [[Relationships]], [[Failure]], [[Depression]], [[Mental health]], [[Authenticity]], [[Regret]], [[Focus]], [[Privacy]], [[Intrinsic motivation]], [[Sleep]], [[Imposter syndrome]]
+[[Entrepreneurship]], [[Happiness]], [[Resilience]], [[Anxiety]], [[Relationships]], [[Depression]], [[Failure]], [[Authenticity]], [[Mental health]], [[Focus]], [[Communication]], [[Regret]], [[Privacy]], [[Sleep]], [[Imposter syndrome]]

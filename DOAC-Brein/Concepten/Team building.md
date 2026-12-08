@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Team building
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een team van acht mensen voor producer, booker, pr, video, social, sponsors en assistent. — [[0094 - How I Make $1.2 Million A Year From This Podcast]]
@@ -48,9 +48,11 @@ afleveringen: 9
 - Ze is slecht in wiskunde, juridisch werk, vergaderingen en wijdlopige verhalen, en ongeduldig; ze compenseerde met een partner die sterk was in cijfers en recht. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `26:00`
 - Plezier met je mensen zette ze boven alles: lachen samen is een groot gelijkmakend middel dat concurrerende verkopers dichter bij elkaar brengt en ideeën oplevert. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `36:15`
 - Omring je niet alleen met jaknikkers of optimisten; je hebt de sceptici nodig. Een sceptische CFO met een luchtige verkoper (of omgekeerd) kan een goede combinatie zijn. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `54:10`
+- Over tientallen jaren en alle sectoren zijn de meeste succesvolle vroege investeringen na 5-7 jaar bedrijven onder leiding van vrouwen. Verklaring: zij stellen haalbare groeidoelen (15-16% tegenover vaak 30% bij mannen) en halen die in 90%+ van de gevallen tegenover 65%, waardoor het team stabiel blijft. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `18:03`
+- Hij neemt mensen eerst 4-6 maanden aan als contractor tegen hoger loon zonder opties en voordelen. Zo test hij of iemand echt kan uitvoeren in zijn team, en dat is beter dan afgaan op het cv. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `29:52`
 - Zijn superkracht is de juiste mensen kiezen; hij ontsloeg mensen die niet pasten direct. Talent, werkethiek, drive en akkoord zijn met de visie zijn de eisen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `20:40`
 - Met een goed team wordt een organisatie een goed geoliede machine; hij raadpleegt zijn PR-hoofd bij bijna elke stap. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `22:44`
 - Zijn levensstijl is niet voor iedereen; wie dicht bij hem werkt moet een killer zijn, maar een organisatie heeft ook 9-tot-5-mensen nodig. Wie ondernemer wil worden moet weten wat het echt kost. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:19:20`
 
 ## Verwant
-[[Self-awareness]], [[Resilience]], [[Imposter syndrome]], [[Product-market fit]], [[Entrepreneurship]], [[Work-life balance]], [[Authenticity]], [[Networking]], [[Vulnerability]], [[Anxiety]], [[Burnout]], [[Leadership]], [[Company culture]], [[Marketing]], [[Strategy]]
+[[Resilience]], [[Self-awareness]], [[Entrepreneurship]], [[Work-life balance]], [[Authenticity]], [[Product-market fit]], [[Imposter syndrome]], [[Leadership]], [[Vulnerability]], [[Networking]], [[Anxiety]], [[Burnout]], [[Negotiation]], [[Strategy]], [[Happiness]]

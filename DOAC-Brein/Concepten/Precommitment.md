@@ -19,4 +19,4 @@ afleveringen: 1
 - **Vijf stappen om snel een vaardigheid te leren**: Kies een klein concreet doel dat je écht belangrijk vindt → Focus op één vaardigheid tegelijk → Definieer het doelprestatieniveau → Ontleed de vaardigheid in subvaardigheden en kies wat eerst → Doe net genoeg onderzoek, verwijder drempels en oefen veel en snel (kwantiteit boven perfectie) → Leg je vooraf vast op 20 uur, ca. 40 minuten per dag — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:44:30`
 
 ## Verwant
-[[Competition]], [[Runway]], [[Gall's law]], [[Procrastination]], [[Sales]], [[Counter-signaling]], [[Friction]], [[Pre-order validation]], [[Market research]], [[Features vs benefits]], [[Customer lifetime value]], [[Idea generation]], [[Storytelling]], [[Human drives]], [[Creativity]]
+[[Market research]], [[Skill acquisition]], [[Finance]], [[Scenario planning]], [[Repeat customer]], [[Procrastination]], [[Budgeting]], [[Habit]], [[Storytelling]], [[Gall's law]], [[Counter-signaling]], [[Goal setting]], [[Management]], [[Customer research]], [[Deconstruction]]

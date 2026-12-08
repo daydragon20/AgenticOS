@@ -30,4 +30,4 @@ afleveringen: 4
 - **Patronen doorbreken en vervangen**: Zie de gedachte en onderbreek hem → Vervang hem door een betere (bijvoorbeeld 'wat als het goed komt') → Begrijp het onderliggende mechanisme (bij angst) → Werk aan het zenuwstelsel zelf — [[0108 - Mel Robbins This One Hack Will Unlock Your Happier Life]] `37:28`
 
 ## Verwant
-[[Anxiety]], [[Purpose]], [[Habit]], [[Trauma]], [[Panic attack]], [[Identity]], [[Longevity]], [[Cortisol]], [[Emotional regulation]], [[Visualization]], [[Stuck]], [[Behavioral activation]], [[Procrastination]], [[Reappraisal]], [[Self-compassion]]
+[[Anxiety]], [[Habit]], [[Trauma]], [[Panic attack]], [[Purpose]], [[Identity]], [[Longevity]], [[Gratitude]], [[Psychological safety]], [[High Five Habit]], [[Procrastination]], [[Affirmation]], [[Self-forgiveness]], [[Emotional regulation]], [[Stuck]]

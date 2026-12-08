@@ -1,13 +1,14 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 13
 ---
 # Geopolitics
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bustamante's visie: de VS blijft liefst de enige supermacht; machtsovergang met een 'near peer' maakt de wereld instabieler. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
+- De machtsverhoudingen tussen Rusland, China, Iran en het Westen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
 - AI-race met China, oorlog met Iran en invloed van Israël als hoofdthema's van het gesprek. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
 - De AI-wedloop tussen de VS en China, waarbij andere landen risico lopen derdewereldland te worden. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - Zijn uitleg van Iran, Hormuz, het akkoord en de verhouding VS-Israël vanuit zijn insiderpositie. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
@@ -33,6 +34,20 @@ afleveringen: 11
 - Het echte conflict VS-China gaat niet over goedkope goederen maar over de positie van netto-exporteur van hoogtechnologie (elektrische voertuigen, telecom) en het bieden van een alternatief aan de ontwikkelingslanden. ⚠️ — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `59:47`
 - Zijn voorspelling: alleen Michelle Obama kan Donald Trump verslaan, en na de aanslag in Butler (13 juli) zou ze moeten kiezen. Het is een persoonlijke mening; hij vindt het mogelijk maar niet waarschijnlijk. ⚠️ — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:00:48`
 - Hij meent dat de Amerikaanse 'bullystrategie' sinds 1950 een spel van afnemende opbrengsten is; Trump zou die verdubbelen, terwijl Michelle Obama het anders kan doen. ⚠️ — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:04:27`
+- Trump won met een onverwacht grote overwinning, ook onder vrouwen en voorstadskiezers; Baker denkt dat de Democraten weinig zelfreflectie tonen. ⚠️ — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `35:46`
+- Oekraine staat onder druk: energie-infrastructuur is zwaar beschadigd, een instituut in Kiev meldt dat de bereidheid om onbeperkt te vechten daalde van 73% naar 63%, de Russen hebben ongeveer drie keer zoveel manschappen en controleren circa 20% van het land. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `38:52`
+- Poetin noemt het uiteenvallen van de Sovjet-Unie de grootste ramp van de 20e eeuw en wil een bufferzone tussen zich en de NAVO. Baker raadt aan hem op zijn woord te geloven. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `40:58`
+- Zelensky vroeg totale overwinning, maar volledig terugkrijgen van alle gebied is volgens Baker niet realistisch. Westerse steun houdt Oekraine in de strijd, en Poetin heeft de NAVO-steun misrekend. ⚠️ — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `42:34`
+- Noord-Korea stuurde ongeveer 10.000 tot 12.000 soldaten naar Rusland; Kim krijgt geld, gevechtservaring en wapentechnologie, Poetin krijgt lichamen en vermijdt een impopulaire nieuwe dienstplicht. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `48:48`
+- Baker voorspelt een onderhandeld akkoord in 2025 waarbij de lijnen ongeveer als voor de invasie liggen, mogelijk met een gedemilitariseerde zone onder VN-toezicht en zonder NAVO-lidmaatschap voor Oekraine; het gebied bij Koersk gaat terug naar Rusland. ⚠️ — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `56:08`
+- Wie vrede wil, moet Oekraine voldoende blijven steunen zodat het vanuit relatieve kracht kan onderhandelen; als Poetin denkt te winnen, onderhandelt hij niet. ⚠️ — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:16:02`
+- Xi heeft de grootste militaire oefening ooit rond Taiwan gehouden en kijkt hoe het Westen op Oekraine reageert. De absorptie van Taiwan zit vast aan zijn nagedachtenis. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `55:04`
+- Het China-plan voor 2049 is verkort; Baker denkt dat de overname binnen Xis ambtstermijn valt, en het kan militair of als zachte overname zoals Hongkong gaan. Neem Xi en Poetin letterlijk, in tegenstelling tot Trump die vaak los praat. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `58:12`
+- De VS geeft om Taiwan vanwege democratische waarden en omdat het een belangrijke chipproducent is; Baker denkt niet dat Amerika troepen stuurt, wel middelen zoals bij Oekraine. ⚠️ — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:00:50`
+- China is volgens experts al in de oorlogsmodus tegenover het Westen en wil een wereldorde zonder de VS aan de top; het is voor Baker de grootste zorg. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:04:56`
+- Iran heeft aanslagplannen op Trump en andere Amerikaanse functionarissen (genoemd: Pompeo, Milley, Esper, Hook) uit wraak voor de dood van Soleimani, en bouwde een netwerk van proxies dat Israel wil vernietigen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:06:28`
+- Poetin valt aan wanneer hij denkt te weten wat de reactie wordt: Krim onder Obama, invasie onder Biden. ⚠️ — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:44:11`
+- AI is een hulpmiddel: net als radio die niet door televisie verdween. Zijn grootste zorg is oorlogsvoering; het land met de beste AI, datacenters en chips wint de oorlogen van de toekomst (drones en robots). ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:26:56`
 - O'Leary: oorlog wordt in de toekomst met AI gevoerd en het land met de beste AI wint; daarom moet de VS de compute-race met China winnen, niet stoppen. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `13:29`
 - O'Leary: China bouwde in 19 maanden 400 gigawatt kolenstroom en kan daardoor snel datacenters neerzetten; in de VS blokkeren vergunningen en lokaal verzet nieuwe stroom. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `14:02`
 - Uygur ziet in 2028 een dubbele crisis: werkloosheid door AI en gevolgen van de oorlog. Zijn enige hoop is het verkiezen van een slimme, voorbereide leider. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `25:31`
@@ -89,4 +104,4 @@ afleveringen: 11
 - Het goede gesprek is niet 'hoe lossen we alle problemen op', maar 'kunnen we het gevaar erkennen en onze vijandschap begraven', zoals Egypte en Israel (een koude, maar echte vrede). — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:47:41`
 
 ## Verwant
-[[Artificial intelligence]], [[Entrepreneurship]], [[Universal basic income]], [[Parenting]], [[Unemployment]], [[Leadership]], [[Strait of Hormuz]], [[Capitalism]], [[Transhumanism]], [[Mutually assured destruction]], [[Autonomous weapons]], [[Superintelligence]], [[Regulation]], [[Existential risk]], [[Sales]]
+[[Artificial intelligence]], [[Entrepreneurship]], [[Universal basic income]], [[Parenting]], [[Leadership]], [[Unemployment]], [[Active listening]], [[Work-life balance]], [[Decision making]], [[Happiness]], [[Capitalism]], [[Strait of Hormuz]], [[Transhumanism]], [[Mutually assured destruction]], [[Existential risk]]

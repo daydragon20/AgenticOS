@@ -28,4 +28,4 @@ afleveringen: 5
 - Iedereen draagt een onzichtbaar bordje met: laat me me belangrijk voelen. Zie een succes als teamwerk en erken iedereen in de ruimte, van de deurwachter tot de cameraman. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `08:21`
 
 ## Verwant
-[[Mental health]], [[Relationships]], [[Grief]], [[Exercise]], [[Communication]], [[Parenting]], [[Leadership]], [[Career]], [[Social media]], [[Fame]], [[Purpose]], [[Work-life balance]], [[Resilience]], [[Ego]], [[Motivation]]
+[[Mental health]], [[Relationships]], [[Social media]], [[Communication]], [[Parenting]], [[Exercise]], [[Career]], [[Grief]], [[Leadership]], [[Work-life balance]], [[Fame]], [[Purpose]], [[Resilience]], [[Ambition]], [[Curiosity]]

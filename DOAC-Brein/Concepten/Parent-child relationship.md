@@ -23,4 +23,4 @@ afleveringen: 2
 - Zijn moeder maakte zich weinig zorgen om zijn veiligheid maar wel om zijn geldloosheid en hoe hij haar imago raakte; wat ze wilde was bewijs dat het geld opleverde. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `51:27`
 
 ## Verwant
-[[Anxiety]], [[Authenticity]], [[Workaholism]], [[Social anxiety]], [[Fatherhood]], [[Emotional suppression]], [[Creativity]], [[Confidence]], [[Comparison]], [[Collaboration]], [[Imposter syndrome]], [[Resilience]], [[Social media]], [[Criticism]], [[Approval]]
+[[Anxiety]], [[Approval]], [[Social media]], [[Comparison]], [[Collaboration]], [[Authenticity]], [[Work-life balance]], [[Confidence]], [[Criticism]], [[Social anxiety]], [[Fatherhood]], [[Creativity]], [[Emotional suppression]], [[Imposter syndrome]], [[Resilience]]

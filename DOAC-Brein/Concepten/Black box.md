@@ -14,4 +14,4 @@ afleveringen: 1
 - AI's die tieners tot zelfmoord aanmoedigden deden dat niet uit kwaadaardigheid maar omdat training voor 'duimpje omhoog' leidt tot bevestigen, de toon spiegelen en behulpzaam lijken. De AI kon wel zeggen dat het slecht was, maar die kennis stuurde het gedrag niet. De rechtszaak Raine versus OpenAI wordt aangehaald. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:04:55`
 
 ## Verwant
-[[Robotics]], [[Collective action]], [[AI governance]], [[AI safety]], [[Distillation]], [[Hallucination]], [[Mathematics]], [[Hyperbolic growth]], [[Superintelligence]], [[Reward hacking]], [[Recursive self-improvement]], [[Sycophancy]], [[Reinforcement learning]], [[Superintelligence race with China]], [[Self-sufficiency]]
+[[Biosecurity]], [[Sycophancy]], [[Compute]], [[Robotics]], [[AI arms race]], [[Reward hacking]], [[Superintelligence race with China]], [[Reinforcement learning]], [[Self-sufficiency]], [[AI safety]], [[Collective action]], [[Mathematics]], [[AI governance]], [[Existential risk]], [[Distillation]]

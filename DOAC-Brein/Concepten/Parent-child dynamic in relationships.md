@@ -16,4 +16,4 @@ afleveringen: 1
 - Wanneer een partner de rol van mama of papa aanneemt (kritisch, controlerend of verzorgend) verdwijnt het seksuele verlangen, omdat niemand seks wil met een ouder. Dit gebeurt vaak na kinderen of door elkaar 'mama' en 'papa' te noemen. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `22:49`
 
 ## Verwant
-[[Subconscious mind]], [[Belief]], [[Childhood conditioning]], [[Learned helplessness]], [[Self-labeling]], [[Pornography]], [[Repetition]], [[Infidelity]], [[Hypnosis]], [[Emotion versus logic]], [[Intimacy]], [[Eroticism]], [[Affirmation]], [[Self-sabotage]], [[Familiarity bias]]
+[[Fantasy]], [[Self-worth]], [[Affirmation]], [[Infidelity]], [[Familiarity bias]], [[Self-labeling]], [[Childhood conditioning]], [[Eroticism]], [[Erectile dysfunction]], [[Needs in relationships]], [[Pornography]], [[Learned helplessness]], [[Self-esteem]], [[Repetition]], [[Self-sabotage]]

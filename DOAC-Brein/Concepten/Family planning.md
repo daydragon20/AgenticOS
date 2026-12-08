@@ -19,4 +19,4 @@ afleveringen: 1
 - Stop anticonceptie vóór je zwanger wilt worden om je cyclus en eventuele signalen te zien. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `2:12:55`
 
 ## Verwant
-[[Smoking]], [[Alcohol]], [[Fertility]], [[Vaping]], [[Infertility]], [[PCOS]], [[Exercise]], [[Grief]], [[Loneliness]], [[Progesterone]], [[Endometriosis]], [[Cannabis]], [[Ovarian reserve]], [[Embryo banking]], [[Ovulation]]
+[[Egg quality]], [[Embryo banking]], [[Sleep]], [[Fertility]], [[IVF]], [[Progesterone]], [[Birth control pill]], [[Vaping]], [[Endometriosis]], [[Estrogen]], [[Miscarriage]], [[Third-party reproduction]], [[Regret]], [[Ovarian reserve]], [[Sperm health]]

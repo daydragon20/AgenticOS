@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 11
 ---
 # Wealth
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Meer geld geeft meer financiele onzekerheid en toekomstangst, geen rust. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]]
@@ -28,8 +28,13 @@ afleveringen: 8
 - Rijk zijn is genoeg geld hebben om te kopen wat je wilt; wealth is geld dat je niet hebt uitgegeven. Wie zegt miljonair te willen worden, bedoelt vaak een miljoen te willen uitgeven. Gespaard geld is een stuk toekomst dat je bezit en geeft onafhankelijkheid. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `05:38`
 - Taleb: je bent rijk wanneer het geld dat je weigert beter smaakt dan het geld dat je accepteert. En: de wereld is verdeeld tussen mensen die niet weten hoe ze moeten beginnen met geld verdienen en mensen die niet weten wanneer ze moeten stoppen. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `14:57`
 - Financieel adviseurs vinden het moeilijkst om cliënten die altijd gespaard hebben te laten uitgeven bij pensioen. Leer wat voor jou een rijk leven is (Housel: bank, joggingbroek, boek, wandelen met zijn vrouw; Ramit Sethi: eersteklas vliegen). — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `54:35`
+- Levensveranderend geld is relatief: 10 miljoen verandert niets voor wie het al heeft, 1000 dollar kan het leven van iemand redden die er een kind mee naar school stuurt of medicijnen mee koopt. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `01:32:34`
+- Reële lonen zijn decennialang niet gestegen; de American dream en een comfortabel pensioen zijn voor de meeste mensen niet meer waar. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `07:13`
+- Een eerste huis kostte Pal op zijn 30e 3,5 keer salaris in Londen; nu is dat voor een vergelijkbare bankier 8-10 keer. Millennials (gemiddeld 36) kunnen daardoor minder kopen met dezelfde inkomsten en zitten vast met studieschuld. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `07:45`
+- Dit is de eerste generatie die het niet beter krijgt dan haar ouders; de babyboomers waren de rijkste generatie ooit. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `10:22`
+- Wie rijk wil worden hoeft zijn verlangen niet oneindig te maken: boven 100 miljoen kun je alleen nog grote dingen kopen; qua consumptie (restaurants, hotels, auto's) kom je met ongeveer 20-25 miljoen een heel eind. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `35:26`
 - Rijkdom veranderde alles omdat hij kon doen wat hij wilde, bijvoorbeeld de Mavs kopen; het draait om controle over je eigen tijd, iets dat zijn ouders nooit hadden. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:01:13`
 - Als je ellendig bent als je arm bent, ben je dat waarschijnlijk ook als je rijk bent: geld verandert niet wie je bent, je aanpak of hoe je over jezelf denkt. Hij houdt dezelfde vrienden. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:02:15`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Entrepreneurship]], [[Relationships]], [[Purpose]], [[Self-awareness]], [[Leadership]], [[Work-life balance]], [[Accountability]], [[Hedonic adaptation]], [[Autonomy]], [[Compound interest]], [[Grief]], [[Career]], [[Anxiety]]
+[[Entrepreneurship]], [[Parenting]], [[Resilience]], [[Purpose]], [[Relationships]], [[Work-life balance]], [[Career]], [[Masculinity]], [[Happiness]], [[Compound interest]], [[Persistence]], [[Self-awareness]], [[Grief]], [[Company culture]], [[Leadership]]

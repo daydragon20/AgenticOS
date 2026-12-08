@@ -17,4 +17,4 @@ afleveringen: 1
 - Hij beweert dat het hem niet uitmaakt of mensen hem leuk vinden, maar dat belediging hem wel raakt; daarom luistert hij naar geen van beide kanten. — [[0087 - The Rise, The Fall & The Rebuild Of True Geordie]] `1:35:31`
 
 ## Verwant
-[[Creator economy]], [[Forgiveness]], [[Boxing]], [[Alcohol]], [[Mental health]], [[Purpose]], [[Grief]], [[Exercise]], [[Insecurity]], [[Anger]], [[Validation]], [[Peace]], [[Communication]], [[Sleep]], [[Motivation]]
+[[Authenticity]], [[Peace]], [[Mental health]], [[Privacy]], [[Ambition]], [[Boxing]], [[Negotiation]], [[Sleep]], [[Bipolar disorder]], [[Impulse spending]], [[Empathy]], [[Self-worth]], [[Crisis management]], [[Validation]], [[Intellectual property]]

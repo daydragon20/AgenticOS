@@ -18,4 +18,4 @@ afleveringen: 1
 - Het babble-effect: wie meer praat in een vergadering wordt eerder tot leider gekozen, ook al is die niet beter. We verwarren vertrouwen met competentie; leiders zouden vrijgevigheid en nederigheid moeten tonen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `51:52`
 
 ## Verwant
-[[Procrastination]], [[Disagreeable giver]], [[Communication]], [[Perfectionism]], [[Originality]], [[Psychological safety]], [[Growth mindset]], [[Feedback vs advice]], [[Resilience]], [[Challenge network]], [[Delayed gratification]], [[Cognitive entrenchment]], [[Risk taking]], [[Team culture]], [[Brainwriting]]
+[[Disagreeable giver]], [[Delayed gratification]], [[Tempered radical]], [[Psychological safety]], [[Scientific thinking]], [[Procrastination]], [[Risk taking]], [[Idea promotion]], [[Habit formation]], [[Feedback vs advice]], [[Impostor syndrome]], [[Communication]], [[Regret]], [[Child prodigy]], [[Cognitive entrenchment]]

@@ -19,4 +19,4 @@ afleveringen: 2
 - Vrouwen die in de middelbare leeftijd fit zijn hebben 30 procent minder kans op dementie op oudere leeftijd dan sedentaire vrouwen. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:13:26`
 
 ## Verwant
-[[Alcohol]], [[Zone 2 training]], [[Sarcopenia]], [[Eulogy virtues]], [[Lipoprotein(a)]], [[Slaap]], [[Stability]], [[Lifespan]], [[Fast death vs slow death]], [[VO2 max]], [[Rucking]], [[ApoB]], [[Eiwit]], [[Hazard ratio]], [[Trauma]]
+[[Zone 2 training]], [[Alcohol]], [[Lipoprotein(a)]], [[VO2 max]], [[Voeding]], [[All-cause mortality]], [[Fast death vs slow death]], [[Slaap]], [[Muscle mass]], [[Hormoonvervangende therapie]], [[Compound interest]], [[Intermittent fasting]], [[Comfort crisis]], [[Trauma]], [[Maladaptive behavior]]

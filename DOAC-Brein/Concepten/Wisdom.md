@@ -21,4 +21,4 @@ afleveringen: 3
 - **Driedelig protocol voor het vinden van zingeving**: Schrijf op wat je moreel goed en fout vindt en wat je morele onderhandelbaren zijn; maak een plan om ernaar te leven. → Contemplatie: begin met 5 minuten per dag stilzitten zonder telefoon (mindfulness, gebed, uit het raam kijken). → Wijsheid: lees 15 minuten per dag uit wijsheidsliteratuur (Stoïcijnen, Aristoteles, Bhagavad Gita, Koran, Bijbel). — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `47:33`
 
 ## Verwant
-[[Altruism]], [[Meaning]], [[Habit]], [[Addiction]], [[Metacognition]], [[Progress]], [[Emotion regulation]], [[Racism]], [[Polarization]], [[Resilience]], [[Art]], [[Soundbite]], [[Stardust]], [[Mortality]], [[Science communication]]
+[[Altruism]], [[Meaning]], [[Addiction]], [[Metacognition]], [[Habit]], [[Scientific method]], [[Curiosity]], [[Polarization]], [[Social media]], [[Life extension]], [[Emotion regulation]], [[Soundbite]], [[Active listening]], [[Effective communication]], [[Objective truth]]

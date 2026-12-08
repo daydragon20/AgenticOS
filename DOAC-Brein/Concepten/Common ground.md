@@ -19,4 +19,4 @@ afleveringen: 1
 - **Gedeelde grond voor overtuiging**: Zoek waar je het mee eens bent of een gemeenschappelijk doel. → Benoem dat eerst. → Vertel daarna pas je standpunt vanuit hun perspectief. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `24:19`
 
 ## Verwant
-[[Anticipation]], [[Memory]], [[Optimism bias]], [[Relationships]], [[Innovation]], [[Misinformation]], [[Exercise]], [[Sense of control]], [[Optimism]], [[Risk]], [[Uncertainty]], [[Explanatory style]], [[Investing]], [[Hedonic adaptation]], [[Motivation]]
+[[Gratitude]], [[Choice rationalization]], [[Behavioral design]], [[Optimism]], [[Parenthood]], [[Investing]], [[Risk]], [[Relationships]], [[U-shape of happiness]], [[Storytelling]], [[Hedonic adaptation]], [[Exploration vs exploitation]], [[Pygmalion effect]], [[Anticipation]], [[Entrepreneurship]]

@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Attention to detail
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Alles controleren wat je kunt controleren, zodat het ongecontroleerde beter beheersbaar wordt. — [[0143 - The Man Who Coached Michael Jordan AND Kobe Bryant To WIN! Tim Grover]]
 - Het verschil tussen een goed idee en een duurzaam bedrijf zit in uitvoering en onderhoud, juist in details. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]]
 - Geen steen onbewerkt laten en alle kleine verbeteringen optellen, omdat marginale winst samen het verschil maakt. — [[0186 - Christian Horner The Truth Behind Red Bull Racing's Success!]]
 - Zorg voor schoonheid van onzichtbare onderdelen, zoals de achterkant van de schutting of de printplaat in de Mac. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
+- Hij controleert verpakking, schappen en verkoopcijfers persoonlijk om te weten wat er op het consumentenpunt gebeurt. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
 
 ## Advies
 - **Beheer elk detail dat je kunt controleren, ook als anderen het onbelangrijk vinden.** — Wie alles controleert wat kan, beheerst beter wat niet te controleren valt. — [[0143 - The Man Who Coached Michael Jordan AND Kobe Bryant To WIN! Tim Grover]] `36:32`
@@ -18,6 +19,7 @@ afleveringen: 6
 - **Let op details en spreek erover als ze afwijken.** — Details bepalen of een merk blijft; het is hygiëne, geen smaak. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `34:53`
 - **Corrigeer kleine relatiefouten meteen.** — Kleine dingen bepalen je traject; de rest wordt gewoonte. — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:44:09`
 - **Zorg voor het detail en de schoonheid van het onzichtbare.** — Jij weet het, en perfectie in details trekt de rest omhoog. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:06:13`
+- **Ken je product in elke schakel van productie tot schap.** — Alleen zo vind je waar het misgaat en kun je de industrie veranderen. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:16:11`
 
 ## Inzichten
 - Legt een leider uit waarom iets goed moet zijn, niet alleen dát het fout is, dan leren mensen op de werkvloer en groeien ze in rollen waarvoor ze niet zijn aangenomen. Detailgerichtheid is een filosofie van hoge standaarden. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `1:31:40`
@@ -34,9 +36,13 @@ afleveringen: 6
 - Passie voor perfectie betekent zorgen voor het onzichtbare: Jobs' vader liet hem de achterkant van de schutting net zo mooi maken, 'jij weet het'; Jobs liet de printplaat van de Mac mooi maken terwijl niemand hem zag. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:06:13`
 - Musk verdiepte zich op de avond dat Twitter zijn bod accepteerde twee uur in een lekkende methaan-klep van de Raptor; details eerst, de rest volgt. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:07:14`
 - Isaacsons les van Jobs: weet altijd of je hoeken afsnijdt, ook in dingen die niemand ziet; passie voor het product in plaats van winst levert uiteindelijk ook het meeste op. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:17:40`
+- Zijn eerste repen braken als glas en de doos viel van het schap omdat hij niet wist dat pakketingenieurs bestaan. Hij liet verborgen GoPro's in Walmarts plaatsen om te zien waarom dozen vielen en betaalde ± 100.000 dollar per week om gebroken repen te vervangen. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:11:30`
+- Hij bezoekt zelf winkels, scant producten en bekijkt dagelijkse verkoopsnelheden; hij reed van Washington naar huis langs ± 30 Walmarts om het chocoladeschap te bekijken. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:14:36`
+- Hij vindt Feastables bouwen even leuk en even moeilijk als YouTube; een week in West-Afrika van boon tot reep liet hem zien dat hij ondernemen en complexe problemen oplossen waardeert. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:17:12`
 
 ## Protocollen
 - **Detail-feedback geven**: Vraag beleefd naar stoffer en blik. → Veeg het detail zelf op. → Leg uit dat dat het enige was wat je opviel. → Bespreek daarna alles wat goed gaat. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `34:53`
+- **Productfouten opsporen in de winkel**: Plaats verborgen camera's bij het schap om te zien wat er gebeurt. → Betaal iemand om wekelijks in elke winkel kapotte producten weg te halen (hij betaalde ± 28 dollar per winkel). → Huur een pakketingenieur voor verpakking en balans. → Controleer zelf schappen en verkoopcijfers. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:12:33`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Trauma]], [[Resilience]], [[Work-life balance]], [[Friendship]], [[Accountability]], [[Happiness]], [[Boundaries]], [[Anxiety]], [[Therapy]], [[Empathy]], [[Purpose]], [[Feedback]], [[Communication]]
+[[Leadership]], [[Parenting]], [[Trauma]], [[Resilience]], [[Work-life balance]], [[Anxiety]], [[Empathy]], [[Therapy]], [[Accountability]], [[Motivation]], [[Purpose]], [[Mentorship]], [[Sleep]], [[Friendship]], [[Hiring]]

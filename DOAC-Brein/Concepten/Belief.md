@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Belief
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Om te kunnen opofferen moet je er vast in geloven dat de beloning komt. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]]
 - Iemand die in je gelooft op een kantelmoment kan je carrière redden. — [[0196 - Peter Crouch Opens Up About His Dark Times & Crying Himself To Sleep]]
 - Een gedachte die je steeds herhaalt tot hij vastligt in de hersenen; meestal gebaseerd op het verleden. — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]]
 - Een overtuiging is volgens Peer gewoon een gedachte die je vaak genoeg denkt; je kunt ze kiezen en bijwerken. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]]
+- Een gedachte die je steeds opnieuw denkt of waaraan je geprogrammeerd bent. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
 - Geloof wordt pas gemeten als alles instort, niet als iedereen je een genie noemt. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
 
 ## Advies
@@ -19,6 +20,8 @@ afleveringen: 5
 - **Bij terugval of twijfel: ga zitten en verander je staat opnieuw.** — Als je merkt dat je niet meer gelooft, ben je teruggevallen op de emotie van je verleden. — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `28:53`
 - **Bevraag je overtuigingen en vervang ze door betere.** — Een belief is een herhaalde gedachte; de geest maakt wat je denkt waar. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `02:36`
 - **Verander hoe je over een situatie denkt in plaats van de situatie zelf.** — Je andere gedachte geeft een andere reactie op dezelfde gebeurtenis. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `07:18`
+- **Neem een besluit tot verandering met volle emotie en leg het vast.** — Een sterke emotie maakt er een langetermijngeheugen van. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `43:50`
+- **Vermijd gedachten als ik ben te moe of ik heb geen zin.** — Zulke gedachten laten je de keuze niet maken. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `46:26`
 
 ## Inzichten
 - Om op te offeren moet je 100% geloven dat het loont; Steven geloofde dat altijd, ook toen hij als arme student eten zocht bij afhaalzaken en pizza's meenam zonder te betalen. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]] `04:21`
@@ -36,10 +39,14 @@ afleveringen: 5
 - Je hoeft gebeurtenissen niet te veranderen, wel hoe je erover denkt: lawaaiige buren of een drukke forens kunnen anders voelen als je het anders benoemt. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `07:18`
 - Bij een visualisatie waarbij je arm 'soepel als pasta' wordt, reikt de arm verder; Peer ziet dit als bewijs dat geloof het lichaam verandert. ⚠️ — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `12:27`
 - Erectieproblemen kunnen gedachtegestuurd zijn: wie denkt 'ik kan niet' maakt het waar, en wie het tegendeel gelooft (bijvoorbeeld via een opname) kan verbetering ervaren. ⚠️ — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `13:28`
+- Verandering vraagt bewustwording van onbewuste overtuigingen, gewoonten en emoties. Volgens Dispenza is rond het midden van het leven 95 procent van wie we zijn geprogrammeerd (houdingen, overtuigingen, gewoonten, emotionele reacties). ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `19:14`
+- Een overtuiging is een gedachte die je steeds opnieuw denkt. In meditatie kun je mentaal repeteren hoe je wilt zijn (bijv. met je ex of baas); herhaling installeert hardware en uiteindelijk software. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `33:23`
+- Een besluit tot verandering werkt als je het met zo'n sterke emotie neemt dat het een langetermijngeheugen wordt (weten waar en wanneer je koos). Dan geeft het lichaam geen waarschuwing meer dat je liegt. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `43:17`
 - Zonder geloof maak je niets uit niets; geloof wordt gemeten in moeilijke tijden, als zelfs vrienden twijfelen en de telefoon niet rinkelt. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `30:41`
 
 ## Protocollen
 - **Arm-oefening (geloof maakt flexibeler)**: Strek je rechterarm en draai hem achter je zo ver als kan; let op waar hij komt. → Sluit je ogen en zeg tegen je geest dat de arm een derde verder gaat; stel je spieren soepel voor, als gekookte pasta. → Open je ogen en draai opnieuw; merk dat je verder komt. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `12:27`
+- **Besluit tot verandering vastleggen**: Kies expliciet welk aspect van je identiteit je wilt veranderen → Neem de beslissing met intense emotie en onthoud wanneer en waar → Schrijf de keuzes op en herinner jezelf aan het waarom — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `43:17`
 
 ## Verwant
-[[Purpose]], [[Hard work]], [[Work-life balance]], [[Leadership]], [[Resilience]], [[Subconscious mind]], [[Calm within the chaos]], [[Responsibility for employees]], [[Fear of commitment]], [[Sacrifice]], [[Loneliness]], [[Quality of relationships]], [[Materialism]], [[Men's mental health]], [[Defense mechanism]]
+[[Subconscious mind]], [[Hard work]], [[Work-life balance]], [[Purpose]], [[Resilience]], [[Leadership]], [[Metacognition]], [[Meditation]], [[Trauma]], [[Mental rehearsal]], [[Heart coherence]], [[Neuroplasticity]], [[Brain waves]], [[Epigenetics]], [[Stress response]]

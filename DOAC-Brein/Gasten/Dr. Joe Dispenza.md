@@ -7,6 +7,7 @@ Onderzoeker, bestsellerauteur en veelgevraagd spreker over de kracht van de gees
 
 ## Afleveringen
 - [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] — Dispenza stelt dat ongeveer 95 procent van wie we zijn op ons 35e als automatisch programma draait en dat gedachten, gewoonten en emoties ons biologisch vastzetten (en ziek kunnen maken)
+- [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] — Dispenza stelt dat de meeste mensen leven vanuit een geheugen van emoties uit het verleden: het lichaam herbeleeft oude emoties tientallen keren per dag en raakt verslaafd aan stresshormonen
 
 ## Belangrijkste concepten
-[[Habit]], [[Subconscious mind]], [[Neuroplasticity]], [[Metacognition]], [[Mental rehearsal]], [[Meditation]], [[Brain waves]], [[Heart coherence]], [[Brain coherence]], [[Stress response]], [[Fight or flight]], [[Epigenetics]], [[Emotion]], [[Addiction]], [[Belief]]
+[[Subconscious mind]], [[Neuroplasticity]], [[Metacognition]], [[Mental rehearsal]], [[Meditation]], [[Brain waves]], [[Heart coherence]], [[Stress response]], [[Epigenetics]], [[Belief]], [[Trauma]], [[Habit]], [[Brain coherence]], [[Fight or flight]], [[Emotion]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Zaadkwaliteit kan een barometer zijn voor algehele gezondheid; vaders worden ouder met meer comorbiditeit (hoge bloeddruk, hoge vetten, obesitas) wat mogelijk transgenerationele effecten op kinderen heeft. Het risico is klein. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:26:05`
 
 ## Verwant
-[[Alcohol]], [[Testicular cancer]], [[Prostate cancer]], [[Obesity]], [[Varicocele]], [[Exercise]], [[Endocrine disruptor]], [[Male fertility]], [[Sleep]], [[Replacement rate]], [[Pelvic floor]], [[Testosterone]], [[Microplastics]], [[Testosterone replacement therapy]], [[Heat exposure]]
+[[Heat exposure]], [[Antioxidants]], [[Endocrine disruptor]], [[Varicocele]], [[Sleep]], [[Male fertility]], [[Testicular cancer]], [[Exercise]], [[Peyronie's disease]], [[Replacement rate]], [[Erectile dysfunction]], [[Alcohol]], [[Sperm count]], [[GLP-1]], [[Microplastics]]

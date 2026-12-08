@@ -3,10 +3,10 @@ type: thema
 ---
 # Wetenschap & toekomst
 
-23 afleveringen.
+36 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Universal basic income]], [[Existential risk]], [[Superintelligence]], [[Recursive self-improvement]], [[AI alignment]], [[Sleep]], [[Consciousness]], [[Geopolitics]], [[Circadian rhythm]], [[Psychedelics]], [[Curiosity]], [[Ultra-processed food]], [[Cybersecurity]], [[Large language model]], [[Autonomous weapons]], [[Mutually assured destruction]], [[Free will]], [[Strait of Hormuz]], [[Reward hacking]], [[Depression]], [[Meditation]], [[Addiction]], [[Scientific method]], [[Cognitive bias]], [[Social media]], [[Marriage]], [[Mortality]], [[Exercise]], [[AGI]], [[Prisoner's dilemma]], [[Job displacement]], [[Human connection]], [[Creativity]], [[Regulation]], [[Scaling laws]], [[Transhumanism]], [[Unemployment]], [[AI safety]], [[AI arms race]]
+[[Artificial intelligence]], [[Universal basic income]], [[Existential risk]], [[Superintelligence]], [[Consciousness]], [[AI alignment]], [[Recursive self-improvement]], [[Sleep]], [[Autonomous weapons]], [[Job displacement]], [[Large language model]], [[Cancer]], [[Mitochondria]], [[Microplastics]], [[Geopolitics]], [[Circadian rhythm]], [[Psychedelics]], [[Meditation]], [[Curiosity]], [[Scientific method]], [[Polarization]], [[Social media]], [[Ultra-processed food]], [[Exercise]], [[AGI]], [[Cybersecurity]], [[Deepfake]], [[Mutually assured destruction]], [[AI safety]], [[Free will]], [[Big Bang]], [[Simulation hypothesis]], [[Meaning of life]], [[AI agent]], [[AI regulation]], [[Capitalism]], [[Strait of Hormuz]], [[Reward hacking]], [[Depression]], [[Addiction]]
 
 ## Afleveringen
 - [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]]
@@ -23,6 +23,19 @@ type: thema
 - [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
+- [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
+- [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]
+- [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
+- [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]]
+- [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
+- [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]]
+- [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
+- [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]]
+- [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]]
+- [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]]
+- [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]]
+- [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
+- [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]]
 - [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
 - [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]]
 - [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]

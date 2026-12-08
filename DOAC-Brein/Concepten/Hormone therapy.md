@@ -1,18 +1,21 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Hormone therapy
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
+- Menopauzale hormoontherapie dient om symptomen te verzachten met lage fysiologische dosis, niet om jong te blijven. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
 - Het aanvullen van estrogeen, progesteron, testosteron of vaginale hormonen bij een tekort, vooral in peri- en menopauze, als individueel afgestemde keuze. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 
 ## Advies
+- **Zoek een professional bij onduidelijke symptomen en overweeg menopauzale hormoontherapie als laatste redmiddel na leefstijl.** — Therapie dempt symptomen, maar werkt niet tegen verouderen of dementie. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:45:20`
 - **Begin hormoontherapie op basis van symptomen en doelen, niet op een vaste leeftijd.** — Hormonale klachten beginnen vaak al in de perimenopauze en je hoeft niet te wachten tot alles faalt. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `39:18`
 
 ## Inzichten
+- Menopauzale hormoontherapie is geen hormoonvervanging naar jeugdniveau maar een lage fysiologische dosis om klachten en lichaamssamenstellingsverandering te dempen; er is geen bewijs dat het dementie voorkomt en het is geen antiverouderingsmiddel. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:50:27`
 - Zelfs de rijkste en beroemdste vrouwen krijgen geen goede hormoon- en seksuele zorg, omdat artsen er niet voor zijn opgeleid. De opleiding in medische school en residentie bevat het nauwelijks. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `03:35`
 - Artsen zeggen vaak 'nee, dat mag u niet' bij hormoontherapie omdat ze niet getraind zijn, hun gezicht willen redden en maar 10 minuten hebben; in de mannelijke gezondheidszorg is gedeelde besluitvorming de norm. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `05:38`
 - De Women's Health Initiative uit de vroege jaren 2000 werd verkeerd geinterpreteerd en leidde tot angst voor hormoontherapie; dezelfde auteurs publiceerden in 2025 dat deze therapie onder 70 jaar geen verhoogd risico op hart- en vaatziekten of beroerte geeft. Slechts 1,7% van de vrouwen die er recht op hebben krijgt het. ⚠️ — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `27:57`
@@ -25,4 +28,4 @@ afleveringen: 1
 - **Hormoontherapie stap voor stap (voorbeeldpatient)**: Start met vaginale hormonen bij droogte, pijn, UTI's → Voeg bij opvliegers, nachtzweet en botverlies estrogeen toe, met progesteron 's avonds als je een baarmoeder hebt → Voeg bij aanhoudend laag libido testosteron toe; verwacht 4-6 maanden voor effect → Controleer botdichtheid en bespreek gedeeld besluit — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `41:21`
 
 ## Verwant
-[[Hormonal contraception]], [[Progesterone]], [[Informed consent]], [[Communication]], [[Sex recession]], [[Pornography]], [[Vaginal estrogen]], [[Libido]], [[Pelvic floor]], [[Estrogen]], [[Shared decision-making]], [[Testosterone]], [[Genitourinary syndrome of menopause]], [[Sex therapy]], [[Menopause]]
+[[GLP-1]], [[Menopause]], [[Perimenopause]], [[Vitamin D]], [[ACL injury]], [[Sleep]], [[Jet lag]], [[Omega-3]], [[Fasting]], [[Endometriosis]], [[Circadian rhythm]], [[Gut microbiome]], [[Q angle]], [[Sex differences]], [[Menstrual cycle]]

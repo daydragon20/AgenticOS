@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 13
 ---
 # Bullying
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gepest worden op school (moustache, geen vrienden) vormde haar en maakte haar moeilijk te breken. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -18,12 +18,14 @@ afleveringen: 12
 - Systematische sociale uitsluiting en lastercampagnes, vaak gedreven door statusbehoefte; 'sociale dood'. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]]
 - Disproportioneel machtsgebruik; slachtofferschap is stabiel en leidt tot depressie, angst en afhankelijkheid, dadership tot criminaliteit. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
 - Pesterijen op school wegens zijn gemengde afkomst; magie leidde de aandacht af. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]]
+- Pesters zoeken de zwakste schakel en voelen zich zelf zwak; wie zich laat zien als niet-prooi, wordt overgeslagen. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
 
 ## Advies
 - **Pak pesten in je bedrijf direct aan met nultolerantie.** — Pesten werd vroeger genegeerd, maar het schaadt de cultuur. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `58:22`
 - **Vertel over pesten aan iemand die je vertrouwt, maar houd er rekening mee dat het na schooltijd kan doorgaan.** — Een bekendmaking via school kan het pesten doen verplaatsen en verergeren; vaak luisteren zelfs ouders niet. — [[0135 - Craig David Opens Up About His Painful Rise, Fall & Redemption]] `03:07`
 - **Pak pesten in drie stappen aan.** — Meestal richten we ons alleen op de eerste stap. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `1:18:30`
 - **Als omstander van pesten: grijp vroeg in en zeg dat het niet oké is.** — Vroeg ingrijpen voorkomt escalatie; dat is waar omstanders het verschil maken. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `1:16:20`
+- **Confronteer een pester privé en met respect.** — Je behoudt zijn waardigheid, voorkomt escalatie en hij verontschuldigt zich. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:06:03`
 
 ## Inzichten
 - Arun werd gepest en zag zichzelf als lange, nerdachtige Aziatische schaker; dat zoeken naar goedkeuring en de smartphone die hij kreeg werden de springplank naar zijn YouTube-carrière. Nu is hij niet meer onzeker en doet hij dingen omdat hij ze wil. — [[0095 - How To Build A Following Of 10 Million + Mrwhosetheboss]] `03:08`
@@ -50,9 +52,13 @@ afleveringen: 12
 - Een gepest kind blijft vaak slachtoffer; pesten is disproportioneel machtsgebruik (Dan Olweus). Pesters worden vaak crimineel, slachtoffers depressief, angstig en afhankelijk. Dat slachtoffersjabloon komt in je huwelijk terug als de partner jou als pester ziet. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `45:48`
 - Als je niet kunt weerleggen dat je een pester bent, is dat een vraag voor zielenonderzoek: ben ik hard, zoals mijn vader? Maar dan moet je ook uitzoeken hoe je zou zijn als je het niet was. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `48:21`
 - Magie bood Dynamo als kind bescherming tegen pesten: het leidde aandacht af en liet hem op een andere manier opvallen. Zijn grootvader introduceerde het na het zien van de pesterijen bij de schoolpoort. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `19:10`
+- Pesters zoeken de zwakste schakel; als ze merken dat je terugpakt, gaan ze door naar iemand anders. Wie weg blijft van conflict, houdt de dynamiek in stand. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:09:40`
+- Predators zijn niet wat tv suggereert; Evy zegt dat ze nooit iemand verhoorde die ze eng vond, ook geen terroristen. Ze zijn zwak en pakken wie zwakker is om zich sterk te voelen. Slachtoffers zijn vaak kinderen, vrouwen en ouderen. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:11:12`
+- Studie in New York: opnames van lopende mensen aan veroordeelde misdadigers; die kozen allemaal dezelfde mensen als prooi. Slordig/afwezig en klein/timide lopen zijn prooi, een middelmatige, bewuste, gecontroleerde loop niet. ⚠️ — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:15:21`
 
 ## Protocollen
 - **Pesten in drie stappen**: Spreek de pester aan (niet vechten) → Zorg voor het gepeste slachtoffer → Meld het bij een autoriteit — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `1:18:30`
+- **Een pester aanspreken (trappenhuis-methode)**: Wacht tot je kalm bent; reageer niet in het moment. → Neem de persoon later apart. → Erken wat klopt. → Benoem het specifieke incident en dat je voortaan anders aangesproken wilt worden. → Houd het kort en respectvol, zeg dat er geen volgende keer hoeft te zijn. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:06:03`
 
 ## Verwant
-[[Authenticity]], [[Resilience]], [[Anxiety]], [[Social media]], [[Purpose]], [[Relationships]], [[Sleep]], [[Burnout]], [[Parenting]], [[Leadership]], [[Self-confidence]], [[Depression]], [[People pleasing]], [[Money]], [[Grief]]
+[[Authenticity]], [[Resilience]], [[Anxiety]], [[Relationships]], [[Parenting]], [[Leadership]], [[Social media]], [[Sleep]], [[Burnout]], [[Purpose]], [[Trauma]], [[Confidence]], [[Self-confidence]], [[Depression]], [[People pleasing]]

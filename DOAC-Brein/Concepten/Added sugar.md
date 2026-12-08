@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Added sugar
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Suiker die niet in vezels zit (siropen, poeders, sap); houden op maximaal 5 procent van de energie. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -12,6 +12,7 @@ afleveringen: 5
 - Toegevoegde suikers (ook ahornsiroop, agave) maximaal 5% van de energie. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]]
 - Door de industrie toegevoegde suiker (262 namen), aanwezig in 73% van de supermarktproducten. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
 - Toegevoegde of vrije suikers (ook sap, honing, siropen); volgens hem geen voedingsbehoefte, WHO-maximum 6 theelepels. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
+- Toegevoegde suiker houdt bloedsuiker hoog en put het insulinesysteem uit; fruit is geen probleem. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
 
 ## Advies
 - **Richt je op drie getallen in plaats van op calorieen: ongeveer 16 procent van je energie uit eiwit, 30 gram vezels per dag en maximaal 5 procent toegevoegde suiker.** — Dit zijn de factoren die verzadiging en gezondheid bepalen en maken afvallen duurzamer. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `1:32:29`
@@ -27,6 +28,7 @@ afleveringen: 5
 - **Eet echt voedsel: dat wat uit de grond komt of van dieren die dat aten.** — De supermarkt is een mijnenveld; toegevoegde suiker maakt voedsel metabool schadelijk, ook al is het verrijkt met vitamines. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `46:25`
 - **Verwijder suiker en vermijd 'gezond' op het etiket te geloven.** — Fabrikanten gebruiken misleidende claims; voorbeeld: Kelloggs raisin bran met rozijnen in suikeroplossing. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `48:31`
 - **Beperk toegevoegde suiker tot maximaal zes theelepels per dag, liefst nul.** — Er is geen voedingsbehoefte aan toegevoegde suiker; snelle glucosepieken geven chronisch hoge insuline en honger. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:32:49`
+- **Beperk zout, toegevoegde suiker en alcohol, en eet bewerkte vleeswaren hooguit af en toe.** — Deze nemen je verdediging naar beneden. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `17:43`
 
 ## Inzichten
 - Sinaasappel- en appelsap hebben ongeveer dezelfde suikerconcentratie (circa 12 procent) als cola. De hele sinaasappel is anders: je kauwt, de vezel vertraagt opname en je voelt je voller, terwijl sap de suiker meteen in het bloed brengt. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `1:16:51`
@@ -44,10 +46,11 @@ afleveringen: 5
 - Sappen en snelle glucosepieken geven insulinepieken, chronisch verhoogde insuline en een snelle daling die honger aanjaagt. Hele vrucht is volgens hem prima door de vezels; een glas sinaasappelsap bevat het sap van ongeveer zes sinaasappels. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:34:26`
 - Ongeveer 70% van de producten in Amerikaanse supermarkten heeft toegevoegde suiker, ook in schijnbaar gezonde producten zoals magere yoghurt, omdat suiker smaak en consumptie verhoogt. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:35:29`
 - Belastingen op sigaretten verlaagden het rokersaandeel in het VK van 50% (1970) naar ongeveer 17%; hij ziet daarin een model voor suiker- en ultrabewerkt-voedselbeleid. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:37:02`
+- Een aanhoudend hoge bloedsuiker door toegevoegde suiker en ultraverwerkt eten put het insulinesysteem uit; fruit is geen probleem. Li gebruikt liever de termen 'glucosepieken' niet: een gezond lichaam heeft zachte golven. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `19:39`
 
 ## Protocollen
 - **Drie getallen voor duurzaam afvallen**: Houd ongeveer 16 procent van je dagelijkse energie uit eiwit (bonen, tofu, vlees, wat dan ook) → Eet zo veel mogelijk vezels, mik op 30 gram per dag (nu gemiddeld circa 15 gram) → Beperk toegevoegde suiker tot hooguit 5 procent van je energie, inclusief siropen en agavenectar → Pas dit toe op elk dieet naar keuze — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `1:32:29`
 - **Drie voedingsgetallen (Yeo)**: 16% van de energie uit eiwit → 30 gram vezels per dag → Toegevoegde suikers maximaal 5% van de energie → Toepasbaar op elk dieet — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `06:15`
 
 ## Verwant
-[[Ultra-processed food]], [[Fiber]], [[Protein]], [[Cortisol]], [[Sleep]], [[Insulin resistance]], [[Dopamine]], [[Ketogenic diet]], [[Satiety]], [[Calorie]], [[Intermittent fasting]], [[Muscle mass]], [[Resistance training]], [[Leptin]], [[Circadian rhythm]]
+[[Sleep]], [[Cortisol]], [[Ultra-processed food]], [[Fiber]], [[Intermittent fasting]], [[Protein]], [[Mediterranean diet]], [[Visceral fat]], [[Insulin resistance]], [[Dopamine]], [[Muscle mass]], [[Calorie]], [[Leptin]], [[Satiety]], [[Resistance training]]

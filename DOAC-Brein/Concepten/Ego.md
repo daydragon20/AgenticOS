@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 26
+afleveringen: 29
 ---
 # Ego
 
-*Komt voor in 26 aflevering(en).*
+*Komt voor in 29 aflevering(en).*
 
 ## Hoe gasten het zien
 - Woede ontstaat wanneer je vergroeit met je ego (mijn vrouw, mijn huis); je kunt je ego zien in plaats van het te zijn. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -28,6 +28,8 @@ afleveringen: 26
 - Alles over hoe iemand zichzelf ziet, ook bij mensen zonder groot ego; bijvoorbeeld Moeder Teresa wilde gezien worden als opofferend. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
 - Het deel dat vergelijkt (ahamkara); social media versterkt het en leidt tot minderwaardigheid. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
 - Een sterke kracht die in de militaire geschiedenis en in bedrijven tot fatale fouten leidt. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
+- Het eigen ego opzij zetten voor wat de kans op succes van het bedrijf vergroot was volgens Randolph zijn beste beslissing. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
+- Hij probeert zijn ego niet de baas te laten zijn, ook niet bij de Jon Jones-situatie. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 - Ego en verlangen zijn hetzelfde woord: groot verlangen is nodig om groots te bouwen, maar moet beheerst worden omdat het blind maakt voor fouten. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
 
 ## Advies
@@ -43,6 +45,8 @@ afleveringen: 26
 - **Maak kunst vanuit intentie en laat de uitkomst los.** — Wie zijn identiteit op cijfers baseert is altijd teleurgesteld; berekenen werkt niet. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `32:25`
 - **Luister zo lang mogelijk en actief, en stel je volgende vraag op basis van wat je net hoorde.** — Het geeft de beste vragen en het meeste inzicht in wat iemand nodig heeft. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `16:36`
 - **Beloof jezelf in een crisis welk leven je wilt en houd je eraan.** — Dat gaf hem richting na de diagnose van zijn zoon. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `46:40`
+- **Zorg dat je geen ruzie hoeft te winnen: wees ervaren in het zoeken naar het juiste antwoord, niet in gelijk krijgen.** — Seniore ondernemers geven om succes, niet om hun oorspronkelijke hypothese. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `26:37`
+- **Vraag jezelf regelmatig af of jij de juiste persoon bent voor wat het bedrijf morgen nodig heeft.** — Randolph's stap terug als CEO was zijn slimste beslissing en leidde tot de renaissance van Netflix. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `46:01`
 - **Stel bij een veel groter aanbod dan gepland eerst jezelf de vraag: wat is mijn bedoeling en ben ik klaar voor zoveel geld?** — Het ego werd bij Neumann wakker en hij verloor de missie. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:05:22`
 
 ## Inzichten
@@ -112,6 +116,13 @@ afleveringen: 26
 - Mensen denken dat externe dingen (promotie, partner, geld) innerlijke problemen oplossen; maar het brein verplaatst de doelpalen steeds en blijvend geluk komt daar niet van. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `03:06`
 - Extreme ownership is pijnlijk omdat je ego ertegen vecht, maar ook bevrijdend: als de problemen door jou komen, kun jij ze ook oplossen. Zo krijg je controle over je lot. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `16:38`
 - Ego is zo sterk dat mensen er in de militaire geschiedenis door zijn omgekomen, en in bedrijven maakt het dramatische fouten. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:07:10`
+- Elk idee is slecht en je weet alleen nog niet waarom; door vanuit die aanname te starten voorkom je het ergste wat een ondernemer kan doen: verliefd worden op het eigen idee en er in zijn hoofd een uitgebreid bouwwerk omheen zetten. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `17:10`
+- Er zijn twee soorten ondernemers: de jonge die gelijk wil hebben met de eerste hypothese, en de ervaren die succesvol wil zijn ongeacht van wie het idee was. Randolph en Hastings zaten in het tweede kamp; discussiëren als kat en hond en dan samen achter het besluit staan zonder wie gelijk had te onthouden. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `26:06`
+- Randolph zou niet wezenlijk anders hebben geleefd met die verkoop; hij had eerder startups en beursgangen meegemaakt en vond het interessanter de kans te nemen om te zien wat Netflix kon worden. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `38:06`
+- Eind 1999 kwam Hastings met een powerpoint over Randolph's zwakten als CEO en wilde zelf voltijds CEO worden, met Randolph als COO. Randolph's eerste reactie was woede en verdriet; na een avond nadenken besloot hij dat het bedrijf de beste kansen zou hebben onder Hastings. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `41:17`
+- Het dromen van een succesvol bedrijf en het dromen van zelf CEO zijn twee verschillende dromen; het ego opzij zetten was volgens Randolph de slimste beslissing die hij bij Netflix nam en leidde tot de renaissance van het bedrijf. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `43:57`
+- Kandidaten met indrukwekkende cv's (profsporters, een ex-honkballer van de Diamondbacks) vallen vaak snel uit: ze zijn gewend de beste te zijn, en instructeurs prikken juist in dat ego. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `23:17`
+- Haters en mensen die zeiden dat hij pundit kon worden, motiveerden hem om terug te komen; hij weigerde 'gewone mensen' te laten bepalen hoe hij functioneert. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:10:27`
 - Het grote aanbod van 4,2 miljard dollar (terwijl hij 300-400 miljoen zocht) liet zijn ego omhoog komen onderweg naar kantoor; hij vergat de missie en het ging om geld. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:09:01`
 - Ego is hetzelfde als verlangen: groot verlangen is nodig voor grote dingen, maar als het je overneemt word je blind en maak je meer fouten in een bedrijf waar 98 van de 100 beslissingen goed moeten zijn. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:10:02`
 - Als de leider zijn koers verliest, verliest iedereen de koers; dat was het begin van het einde dat drie jaar later uitkwam. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:11:05`
@@ -122,4 +133,4 @@ afleveringen: 26
 - **Meditatie plus gebed**: Zit of loop zonder afleiding → Luister naar de stem van je ego zonder haar te geloven of te volgen → Noteer wat ze zei (bijvoorbeeld 'ik ben waardeloos') → Spreek na afloop een niet-religieus gebed om hulp je eigen waarde te herkennen — [[0116 - Fearne Cotton THIS Is How To Build Confidence & Set Yourself Free]] `59:05`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Leadership]], [[Social media]], [[Mental health]], [[Purpose]], [[Parenting]], [[Work-life balance]], [[Emotional regulation]], [[Authenticity]], [[Communication]], [[Entrepreneurship]], [[Empathy]], [[Identity]], [[Motivation]]
+[[Resilience]], [[Relationships]], [[Social media]], [[Purpose]], [[Leadership]], [[Parenting]], [[Work-life balance]], [[Mental health]], [[Empathy]], [[Identity]], [[Communication]], [[Authenticity]], [[Emotional regulation]], [[Entrepreneurship]], [[Motivation]]

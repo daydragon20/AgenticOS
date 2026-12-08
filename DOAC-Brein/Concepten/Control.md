@@ -39,4 +39,4 @@ afleveringen: 8
 - Je verspilt enorm veel energie met pogingen anderen te controleren; de snelste manier om je leven te sturen is stoppen anderen te willen sturen. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `40:19`
 
 ## Verwant
-[[Authenticity]], [[Happiness]], [[Social media]], [[Mindfulness]], [[Hedonic adaptation]], [[Anxiety]], [[Depression]], [[Resilience]], [[Forgiveness]], [[Relationships]], [[Leadership]], [[Gratitude]], [[Money]], [[Purpose]], [[Communication]]
+[[Authenticity]], [[Social media]], [[Happiness]], [[Hedonic adaptation]], [[Anxiety]], [[Mindfulness]], [[Depression]], [[Resilience]], [[Gratitude]], [[Relationships]], [[Forgiveness]], [[Leadership]], [[Money]], [[Communication]], [[Therapy]]

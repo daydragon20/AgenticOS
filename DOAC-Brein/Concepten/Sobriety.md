@@ -42,4 +42,4 @@ afleveringen: 7
 - Hij besloot volledig te stoppen met alcohol: het geeft slechts een snelle dopaminekick en dient niets; zijn vrouw en vriend kunnen wel matigen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `27:09`
 
 ## Verwant
-[[Therapy]], [[Creativity]], [[Addiction]], [[Social media]], [[People pleasing]], [[Mental health]], [[Loneliness]], [[Parenting]], [[Resilience]], [[Attachment style]], [[Grief]], [[Purpose]], [[Relationships]], [[Perfectionism]], [[Happiness]]
+[[Therapy]], [[Addiction]], [[Social media]], [[Creativity]], [[Mental health]], [[People pleasing]], [[Parenting]], [[Loneliness]], [[Attachment style]], [[Resilience]], [[Grief]], [[Relationships]], [[Meditation]], [[Burnout]], [[Happiness]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Doelen nastreven is niet het probleem; het probleem is de volledige waarde van wat je nu doet in toekomstige uitkomsten leggen. Je moet deels op de toekomst gericht zijn, maar niet uitsluitend, want dat schaadt zelfs het product dat je maakt. — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]] `18:42`
 
 ## Verwant
-[[Efficiency trap]], [[Cosmic insignificance]], [[Middling priorities]], [[Procrastination]], [[Fixed mindset]], [[Radical incrementalism]], [[Distraction]], [[Self-awareness]], [[Prioritisation]], [[Finitude]], [[Perfectionism]], [[Impatience]], [[Mortality]], [[Productivity]], [[Happiness]]
+[[Fixed mindset]], [[Radical incrementalism]], [[Addiction to speed]], [[Focus]], [[Ambition]], [[Discomfort tolerance]], [[Procrastination]], [[Self-worth]], [[Enoughness]], [[Displacement activity]], [[Positive thinking]], [[Productivity]], [[Time management]], [[Patience]], [[Impostor syndrome]]

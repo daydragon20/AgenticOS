@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 19
 ---
 # Cancel culture
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 19 aflevering(en).*
 
 ## Hoe gasten het zien
 - Afrekenen op standpunten tot perfectie; Grace vindt het in sommige gevallen terecht maar vaak overdreven. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]]
@@ -24,6 +24,7 @@ afleveringen: 18
 - Online woede en uitsluiting die iemand de kans ontneemt iets te leren en die mensen stil maakt. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]]
 - Reacties op comedians; Tim vindt dat mensen die er woedend over zijn te veel aandacht krijgen en dat comedians weinig echte macht hebben. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
 - Carr noemt het het nieuwe boekverbranden: ideeën mag je bekritiseren, mensen cancel je niet. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Wie een perfect imago bouwt, wordt daarop afgerekend; Steven en Galloway wijzen op beschermend effect van openlijke onvolkomenheid. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
 
 ## Advies
 - **Verwijder of adresseer oude, schadelijke online uitspraken voordat je publiek wordt.** — Het voorkomt dat het op een slecht moment opduikt en de narratief overneemt. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]] `22:45`
@@ -38,6 +39,7 @@ afleveringen: 18
 - **Geef geen publieke reactie vlak na een tragische gebeurtenis en wacht met reageren.** — Te vroeg reageren veroorzaakte de haat. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:50:19`
 - **Richt je energie op machtigere doelen dan een comedian wanneer je boos bent over een grap.** — Er is maar een kleine kans dat een grap echt gewicht heeft; aandacht kun je beter elders besteden. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `32:40`
 - **Bij een cancel-golf: stel jezelf de vraag 'wie ben ik?' en schaal het probleem terug tot de feiten.** — Het voelt in het moment catastrofaal maar is meestal klein. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:06:36`
+- **Bouw geen perfect imago; geef toe dat je onvolmaakt bent.** — Een perfect merk maakt je aanvalbaar bij elke tegenstrijdigheid; openlijke onvolmaaktheid beschermt in een tijd van cancel culture. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `41:12`
 
 ## Inzichten
 - Wie ergens voor staat, wordt afgerekend op perfectie: één menselijke misstap en men valt je aan. Grace herkent dat uit haar veganistische ervaring en zegt dat het deels projectie is, omdat mensen graag zien wat anderen inconsequent doen. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `1:09:36`
@@ -79,10 +81,11 @@ afleveringen: 18
 - Comedians hebben weinig echte macht, dus wie boos is moet zijn energie op machtigere partijen richten. Hij vindt dat er de afgelopen vier jaar te veel aandacht is besteed aan wie boos is over grappen. ⚠️ — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `33:12`
 - Respectabiliteit is een gevangenis met open poorten waar mensen binnen willen; grappen zijn magneten die aantrekken en afstoten, en je bent niet voor iedereen. Cancel culture is het nieuwe boekverbranden: bekritiseer ideeën, cancel geen mensen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:02:28`
 - Bij cancelen: vraag jezelf 'wie is Jimmy Carr?' (een edgy comedian, dus geen probleem) en 'schaal het terug': je vertelde een grap en sommigen vonden het niet leuk. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:06:36`
+- Wie een perfect imago bouwt, wordt daar genadeloos aan getoetst; Trump heeft een 'heuvel van slordigheid' gebouwd waar niets nog verbaast, terwijl Harris op een andere ladder wordt beoordeeld. De beste bescherming in cancel culture is toegeven hoe onvolmaakt je bent. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `41:12`
 
 ## Protocollen
 - **Omgaan met een online storm**: Zet reacties en DM's uit → Laat een partner of collega de telefoon bewaren en je team inlichten → Pauzeer werk een week indien nodig → Laat een collega de berichten doorlopen en samenvatten → Reageer niet uit emotie; verdedig je niet tegenover mensen die al een mening hebben — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]] `01:07:15`
 - **Carr's plan bij de volgende cancel-golf**: Maak op de dag zelf een publieke verklaring: 'Het spijt me' → Als men zegt dat je het niet meent, antwoord: 'Dan geef je toe dat ik iets kan zeggen zonder het te menen' → Bedenk wie je bent en schaal het terug naar de feiten — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:48:31`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Happiness]], [[Social media]], [[Purpose]], [[Communication]], [[Failure]], [[Trauma]], [[Anxiety]], [[Relationships]], [[Identity]], [[Therapy]], [[Entrepreneurship]], [[Addiction]], [[Authenticity]]
+[[Resilience]], [[Mental health]], [[Social media]], [[Happiness]], [[Communication]], [[Failure]], [[Purpose]], [[Relationships]], [[Trauma]], [[Anxiety]], [[Authenticity]], [[Masculinity]], [[Identity]], [[Therapy]], [[Addiction]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Zijn geluk zit in kleine dingen: Match of the Day, Loose Ends op Radio 4 tijdens het koken, familietijd. Een grote vakantie voelt eerder als stress. — [[0198 - Louis Theroux The Thing That Makes Me Great At Work, Makes Me Bad At Life]] `1:10:56`
 
 ## Verwant
-[[People pleasing]], [[Mental health]], [[Psychedelics]], [[Risk aversion]], [[Self-awareness]], [[Authenticity]], [[Parenting]], [[Anxiety]], [[Imposter syndrome]], [[Humility]], [[Mentorship]], [[Work-life balance]], [[Interviewing]], [[Fulfilment]], [[Intimacy]]
+[[Authenticity]], [[Mental health]], [[People pleasing]], [[Curiosity]], [[Validation seeking]], [[Humility]], [[Entrepreneurship]], [[Imposter syndrome]], [[Parenting]], [[Relationship]], [[Anxiety]], [[Education]], [[Work-life balance]], [[Self-deception]], [[Self-awareness]]

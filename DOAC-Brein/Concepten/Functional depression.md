@@ -15,4 +15,4 @@ afleveringen: 1
 - Werk als scherm gaf haar een uur rust (Super Sunday), maar thuis alleen kwam alles terug; ze stortte zich in nog meer werk om niet met zichzelf te hoeven zitten. — [[0182 - Alex Scott I’ve Never Told The FULL Truth About My Past]] `1:03:57`
 
 ## Verwant
-[[People pleasing]], [[Alcohol]], [[Resentment]], [[Emotional suppression]], [[Loneliness]], [[Motivation]], [[Self-awareness]], [[Cyberbullying]], [[Conflict resolution]], [[Anxiety]], [[Trauma]], [[Imposter syndrome]], [[Attachment style]], [[Escapism]], [[Representation]]
+[[People pleasing]], [[Speech impediment]], [[Emotional suppression]], [[Therapy]], [[Conflict resolution]], [[Resentment]], [[Attachment style]], [[Imposter syndrome]], [[Success]], [[Trauma]], [[Anxiety]], [[Alcohol]], [[Cyberbullying]], [[Happiness]], [[Fear of failure]]

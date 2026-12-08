@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 27
+afleveringen: 36
 ---
 # Forgiveness
 
-*Komt voor in 27 aflevering(en).*
+*Komt voor in 36 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vergeven is de gevangene laten gaan en beseffen dat jij die gevangene was; wrok weegt vooral jezelf. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -23,6 +23,14 @@ afleveringen: 27
 - Lauren voelt geen vergeving voor bedrijven die winst boven veiligheid zetten; ze zet woede om in strijd. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]]
 - Geen automatisch gevolg van naderend einde: je moet kiezen om te vergeven en de gesprekken te voeren. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]]
 - Vergeven is volgens Ashley eerst een gunst aan jezelf, omdat wrok vooral de wrokker raakt; hij zegt het zelf nog niet bij iedereen gedaan te hebben. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]]
+- Franzese vergaf zijn vader, en gelooft dat mensen verandering en vergeving verdienen. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
+- Vergeving is een emotionele overlevingsstrategie die haat en woede loslaat, ook zonder wederkerigheid. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]]
+- Vergeven is volgens zijn moeder niet vergeten maar loslaten wat de ander nog van je vasthoudt. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]]
+- Vergeven is niet verplicht; je hoeft alleen je eigen waarheid en integriteit te vinden, dan is er uiteindelijk niets meer te vergeven. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
+- Het overstijgen van de emotie, waarna het hart opent; vergeving is volgens Dispenza een bijwerking en geen daad. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
+- Hij kan vergeven maar nooit vergeten, behalve bij dopinggebruik zonder verantwoording. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
+- Geen opgeven maar jezelf bevrijden van een giftige last; de grudge vasthouden is als een gloeiende kool in je hand houden. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
+- Onvoorwaardelijk vergeven hing samen met minder depressie en angst; Seheult beschrijft een onderzoek van Krause. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
 - Het centrale aanbod van het christendom: echte vergeving en vrede, ook voor de ergste daden. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - Hij moest zijn vader vergeven om vooruit te kunnen; een wrok is een last voor jezelf die niets met de ander te maken heeft. — [[0618 - Druski They're Lying To You About Overnight Success!]]
 - Verzoening en vergeving komen vaak voor aan het einde, soms getriggerd door een verontrustende droom. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
@@ -42,6 +50,12 @@ afleveringen: 27
 - **Kies bewust om te vergeven en gesprekken te voeren als het einde nadert.** — Vergeving gebeurt niet automatisch bij finaliteit. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `1:16:17`
 - **Vergeef mensen die je gekwetst hebben, vooral voor je eigen bestwil.** — Wrok schaadt vooral jezelf; de ander is je vaak vergeten. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `1:03:59`
 - **Maak een lijst van mensen die je hebt benadeeld en bied je excuses aan.** — Het is moeilijk maar nodig om over de drempel van herstel heen te komen; Tim bedoelt ook jezelf en anderen vergeven. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `27:28`
+- **Zie jezelf niet als vast bepaald door je verleden en zoek vergeving en verandering.** — Dat gesprek plantte het zaad voor zijn omkeer. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `2:03:06`
+- **Vergeef als eerste om rancune te beeindigen.** — Het is een emotionele overlevingsstrategie; zonder vergeving vult je hart zich met woede. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `2:18:14`
+- **Overstijg de emotie in plaats van te dwingen te vergeven.** — Vergeving volgt als bijwerking; houdt je energie bij jezelf. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `52:39`
+- **Neem contact op, ook als de ander eerder negatief was, als hij de eerste stap zet.** — Een gesloten deur negeren kan het herstel van een relatie voorgoed kosten. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `14:30`
+- **Probeer wie je pijn deed te begrijpen door van perspectief te wisselen.** — Het verlicht de last zonder het gedrag goed te praten; we zijn allemaal in de war en doen ons best, soms heel slecht. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:17:18`
+- **Laat wrok los om jezelf te bevrijden.** — Wrok is giftig voor jou; de ander wint als jij blijft lijden. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:14:12`
 - **Vergeef wie je pijn deed, ook in je hoofd en indien mogelijk face to face.** — Een wrok is een last op jezelf en houdt je tegen om grote dingen te bereiken. — [[0618 - Druski They're Lying To You About Overnight Success!]] `17:05`
 - **Vergeef mensen die je pijn deden, voor jezelf.** — Het maakt het leven makkelijker voor jou. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:43:00`
 
@@ -79,6 +93,23 @@ afleveringen: 27
 - Toen Peters kanker terminaal werd, verdween alle boosheid, maar vergeving was geen automatisme: ze moesten kiezen om te vergeven, de gesprekken te voeren en elke dag te bepalen hoe ze zich op het einde voorbereidden. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `1:15:45`
 - Door zijn vader in de laatste weken te filmen en uit te horen zag Ashley dat die een analfabete maar zeer straatwijze en intelligente man was met een slechte jeugd; dat nam zijn haat weg en gaf begrip. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `17:14`
 - Vergeving begint bij jezelf: de mensen die je niet vergeeft zijn je vergeten, terwijl jij blijft piekeren; wie vergeeft, helpt zichzelf eerst. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `1:03:59`
+- Zijn vader verdedigde hem niet in een cruciale vergadering over een krantenartikel dat zei dat Franzese een eigen familie zou starten; dat beschouwde hij als verraad, maar hij vergaf hem later. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:09:26`
+- Hij herstelde pas contact met zijn vader na ongeveer tien jaar, bij een gesprek om 5:30 uur; hun band werd nooit meer hetzelfde. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:48:30`
+- Je wordt niet gedefinieerd door je verleden: dezelfde mens met andere waarden en doel, die mogelijkheid tot verandering en vergeving verdient. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `2:04:38`
+- Vergeving geven zonder te wachten op de ander is een emotionele overlevingsstrategie: zonder vergeving vult je hart zich met woede en wrok, waardoor je minder andere emoties voelt en nog meer pijn aantrekt. Familie-ruzies blijven bestaan omdat beide partijen op de ander wachten. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `2:17:12`
+- Een scheuring met Michael Gove noemt hij niet definitief: hij ziet geen breuk als eindig en benoemde Gove later weer in het kabinet. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:50:46`
+- Vergeven is niet vergeten, maar loslaten wat de ander van je vasthoudt. Noah komt er per moment: soms voelt hij begrip en medelijden, soms niet. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `41:43`
+- Vergeven is niet verplicht: vind je eigen waarheid en integriteit, dan blijkt er niets meer te vergeven. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:10:18`
+- Vergeving is het overstijgen van de emotie en geen beslissing: het hart opent, oxytocine komt vrij, dat signaleert stikstofmonoxide en verwijdt de kransslagaders. Bij verhoogde oxytocine is het volgens hem moeilijk wrok te houden. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `51:36`
+- Waar je aandacht is, zit je energie: overstijg je de emotie, dan haal je energie terug van de ander en heb je energie om te helen en te creeren. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `52:39`
+- Dispenza vindt dat je altijd moet vergeven omdat je jezelf alleen zo bevrijdt van de ander of het verleden. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `54:12`
+- Respect voor zijn tegenstander kwam doordat Benn een veel grotere vechtlust toonde dan hij verwachtte; maar hij weigert hem de hand te schudden zolang er geen verantwoording voor dopinggebruik is. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `1:06:33`
+- Een publieke daad (ei-klap) als symbool maakt dat een gebeurtenis blijft hangen in het collectief geheugen; hij ziet het als gerechtigheid en niet als geweld, en wilde dat de dopingzaak niet onder het tapijt verdween. ⚠️ — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `1:12:51`
+- Rouw kwam bij hem 's nachts het hardst; uiteindelijk hielp het om liefde in de 'vlammen' van verdriet, woede en wanhoop te sturen. Het veranderde ook zijn vergeving naar de dader. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:07:28`
+- Wrok vasthouden is als een gloeiende kool in je hand vasthouden; de ander 'wint' juist omdat jij blijft lijden. Vergeving is een kracht en gaat om jezelf bevrijden, niet de ander. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:13:11`
+- Het gaat er meer om de gevoelens te vergeven die incidenten opwekten dan de mensen zelf; en lijden kan als 'compost' dienen voor mentale transformatie. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:15:45`
+- Kijk naar het lijden waardoor de ander zich zo gedroeg; wie jou pijn deed was gevangen in zijn eigen verwarring en pijn. Dat vermindert het persoonlijk nemen zonder het gedrag goed te praten. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:16:45`
+- In Krauses onderzoek vergaven mensen die geloofden dat God hen had vergeven 2,5 keer vaker onvoorwaardelijk; onvoorwaardelijk vergeven hing samen met minder depressie en angst. ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:42:03`
 - Utopie bouwen met AI en transhumanisme faalt volgens Lennox omdat men het zondeprobleem niet aanpakt: de schade die mensen zichzelf en elkaar aandoen. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `29:48`
 - Christus biedt volgens Lennox drie vormen van vrede: zekerheid van echte vergeving, een vriend om altijd mee te praten, en een nieuw leven dat niet eindigt bij de dood. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `30:20`
 - Een goed en vriendelijk leven is volgens Lennox niet waar God om draait; hij biedt vergeving en nieuwe kracht, omdat wij zonder die kracht niet leven zoals we zouden moeten, bijvoorbeeld afgemeten aan de Bergrede. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `57:26`
@@ -101,6 +132,8 @@ afleveringen: 27
 - **Vergevingsoefening tijdens het hardlopen**: Visualiseer de persoon. → Zeg hardop: 'Ik vergeef je.' → Zeg: 'Ik stuur je mijn liefde.' → Zeg: 'Ik wens je het beste voor de toekomst.' → Herhaal dit meerdere keren per week (Aria: twee of drie keer per week, vijf tot zes weken voor de man) tot de spanning verdwijnt en je het meent. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `29:40`
 - **Vergevingsvisualisatie**: Ga op je rug liggen met je handpalmen omhoog. → Sluit je ogen en stel je stralen licht van vergeving voor die uit je handen gaan. → Laat het licht naar het hart van de ander gaan (haar moeder in het ziekenhuis). → Zeg herhaald dat je alles vergeeft en dat ze in vrede mag gaan. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:44:08`
 - **REACH-vergeving (Worthington)**: Recall: herinner de pijn gedetailleerd → Empathize: probeer te begrijpen wat de ander voelt of vreest → Altruistic gift: geef vergeving als geschenk → Commit: leg je hardop vast → Hold: houd vast aan de vergeving — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `38:40`
+- **Verheven emoties trainen**: Wissel angst, wrok of frustratie bewust voor dankbaarheid, waardering of liefde → Gebruik ademhaling en aandacht op het hart → Herhaal dagelijks tot het hart coherent wordt — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `12:59`
+- **Van perspectief wisselen met de ander**: Ga zitten en stel je voor dat je de persoon bent die je pijn deed. → Kijk door zijn ogen naar de wereld. → Denk na over het lijden dat hem tot dat gedrag dreef. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:17:49`
 
 ## Verwant
-[[Resilience]], [[Grief]], [[Purpose]], [[Parenting]], [[Relationships]], [[Leadership]], [[Authenticity]], [[Happiness]], [[Addiction]], [[Anxiety]], [[Mental health]], [[Communication]], [[Trauma]], [[Entrepreneurship]], [[Social media]]
+[[Resilience]], [[Grief]], [[Purpose]], [[Parenting]], [[Trauma]], [[Relationships]], [[Leadership]], [[Addiction]], [[Communication]], [[Social media]], [[Authenticity]], [[Anxiety]], [[Happiness]], [[Mental health]], [[Mindfulness]]

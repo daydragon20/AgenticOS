@@ -23,4 +23,4 @@ afleveringen: 4
 - Etiketten zoals advocaat of kindster beperken mensen; gatekeeping is overal, maar elke portier heeft een zijingang en je moet voor jezelf vechten. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `1:14:08`
 
 ## Verwant
-[[Authenticity]], [[Mental health]], [[Purpose]], [[Social media]], [[Mindfulness]], [[Anxiety]], [[Identity]], [[Communication]], [[Stress]], [[Regret]], [[Human connection]], [[Relationship]], [[Grief]], [[Panic attack]], [[Emotional regulation]]
+[[Authenticity]], [[Social media]], [[Anxiety]], [[Identity]], [[Mindfulness]], [[Purpose]], [[Mental health]], [[Human connection]], [[Communication]], [[Regret]], [[Grief]], [[Panic attack]], [[Relationship]], [[Stress]], [[Emotional regulation]]

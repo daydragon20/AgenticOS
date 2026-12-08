@@ -14,4 +14,4 @@ afleveringen: 1
 - Hij zegt dat opgroeien in een diverse, ruwe buitenwijk hem acceptatie en samenleven leerde; hij zou het opnieuw doen, maar zijn kinderen wil hij het niet laten meemaken. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `06:17`
 
 ## Verwant
-[[People pleasing]], [[Emotional suppression]], [[Elite sport academy]], [[Identity loss after sport]], [[Attachment]], [[Self-awareness]], [[Parenting]], [[Perfectionism]], [[Inner child]], [[Leadership]], [[Work-life balance]], [[Vulnerability]], [[Habit formation]], [[Therapy]], [[Depression]]
+[[Elite sport academy]], [[Mental health in men]], [[Vulnerability]], [[People pleasing]], [[Empathy]], [[Habit formation]], [[Emotional suppression]], [[Legacy]], [[Therapy]], [[Regret]], [[Familiarity bias]], [[Inner child]], [[Parenting]], [[Work-life balance]], [[Masculinity]]

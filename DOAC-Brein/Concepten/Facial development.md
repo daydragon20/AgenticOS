@@ -19,4 +19,4 @@ afleveringen: 1
 - Volgens experts die Nestor sprak helpt de kauwbelasting van borstvoeding (voorouders tot 2 jaar, daarna volwassen voedsel) het gezicht naar voren te trekken en de luchtweg te vergroten. Flesvoeding is volgens hem prima en schade kan later gecompenseerd worden met kauwen en orthodontie. ⚠️ — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `42:18`
 
 ## Verwant
-[[Sleep apnea]], [[Vagus nerve]], [[Heart rate variability]], [[Email apnea]], [[Diabetes]], [[Nasal breathing]], [[Industrial food]], [[BOLT score]], [[Hyperventilation]], [[Indoor air quality]], [[Sleep]], [[Posture]], [[Asthma]], [[Lung capacity]], [[Sympathetic nervous system]]
+[[Heart rate variability]], [[Diabetes]], [[Sympathetic nervous system]], [[Diaphragm]], [[Sleep]], [[Parasympathetic nervous system]], [[Lung capacity]], [[Longevity]], [[ADHD]], [[Industrial food]], [[Cognitive performance]], [[Hyperventilation]], [[Carbon dioxide]], [[BOLT score]], [[Vagus nerve]]

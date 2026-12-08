@@ -19,4 +19,4 @@ afleveringen: 1
 - Een geplande, ongeformaliseerde terugblik (wat werkte, wat niet) werkt beter dan wachten tot mensen zelf komen; Eckbert nam dit pas met tegenzin over. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]] `1:10:01`
 
 ## Verwant
-[[Freshness]], [[Mental health]], [[Operational leadership]], [[Relationships]], [[Mystery shopping]], [[Firing]], [[Technology in service]], [[Emotional connection]], [[Self-awareness]], [[Incentive compensation]], [[Leadership]], [[Negative selling]], [[Career]], [[Internal promotion]], [[Trauma]]
+[[Incentive compensation]], [[Mental health]], [[Focus]], [[Negative selling]], [[Emotional connection]], [[Vulnerability]], [[Therapy]], [[Relationships]], [[Internal promotion]], [[Firing]], [[Divorce]], [[Technology in service]], [[Shadow self]], [[Trauma]], [[Delivery]]

@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Sugar addiction
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Suiker activeert de beloningscentra even sterk als of sterker dan heroïne; de trek wordt kleiner na afkicken. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]]
 - Cyclus van piek, daling en trek in meer zoet, versterkt door dopamine. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]]
 - Suikercraving verdwijnt volgens Pelz en Steven na ongeveer 3 dagen zonder suiker. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
 - Suiker op zichzelf lijkt niet verslavend; hyperpalatabele combinaties van suiker, vet, zout en textuur geven eerder verslavingsachtig gedrag. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]]
+- Suiker activeert dezelfde beloningsroute; ontwenning duurt ongeveer 2 weken met sterke craving. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]]
 
 ## Advies
 - **Stop met suiker en bewerkt voedsel en geef afkicken de tijd.** — Suiker werkt als verslaving en zijn eigen trek naar koekjes verdween. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `1:12:25`
@@ -24,6 +25,7 @@ afleveringen: 4
 - Suiker op zichzelf lijkt niet verslavend. Voedsel dat moeilijk te stoppen is, combineert suiker, vet, zout en textuur (taart, koekjes, chips, frietjes); die kunnen verslavingsachtige eigenschappen hebben. ⚠️ — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:05:35`
 - Het gevoel van een suikercyclus is lastig los te zien van psychologie en verwachting; chocolade bevat ook vet en voelt goed in de mond. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:08:11`
 - Moderne omgeving met onbeperkte, goedkope, hyperpalatabele voeding maakt gewichtsregulatie moeilijker, zeker voor mensen met een sterkere beloningsrespons op voedsel. Hij vergelijkt het met een gokverslaafde die toch een paar keer per dag moet gokken. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:53:15`
+- Suiker is verslavend: dopamine in de nucleus accumbens, een come-down en ongeveer 2 weken intense craving bij stoppen. Die craving verdwijnt met de tijd, maar nieuwe blootstelling trekt je meteen terug in de vortex. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:58:25`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Resistance training]], [[Visceral fat]], [[Continuous glucose monitor]], [[Metabolic health]], [[Exercise]], [[Blood sugar]], [[Insulin]], [[Dopamine]], [[Autophagy]], [[Intermittent fasting]], [[Fasting glucose]], [[Sleep apnea]], [[HDL cholesterol]]
+[[Sleep]], [[Resistance training]], [[Insulin resistance]], [[Exercise]], [[Dopamine]], [[Continuous glucose monitor]], [[Visceral fat]], [[Metabolic health]], [[Blood sugar]], [[Insulin]], [[Intermittent fasting]], [[Autophagy]], [[Trauma]], [[Mindfulness]], [[Sugar]]

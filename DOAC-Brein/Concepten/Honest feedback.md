@@ -15,4 +15,4 @@ afleveringen: 1
 - De overgang van Newcastle naar Peterborough was een terugslag die hij nodig had; hij vroeg zijn agent en vader om brute eerlijkheid en hoorde dat Newcastle hem nog niet goed genoeg vond. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `16:39`
 
 ## Verwant
-[[Career decision]], [[Mental health]], [[Emotional suppression]], [[Self-belief]], [[Defense mechanism]], [[Racism]], [[Motivation]], [[Parenting]], [[Fatherhood]], [[Leadership]], [[Growth mindset]], [[Fear]], [[Reputation]], [[Resilience]], [[Humility]]
+[[Mindset]], [[Sanctions and deterrence]], [[Defense mechanism]], [[Mental health]], [[Focus]], [[Complacency]], [[Emotional suppression]], [[Humility]], [[Accountability]], [[Patience]], [[Reputation]], [[Gambling addiction]], [[Fatherhood]], [[Parenting]], [[Visualisation]]

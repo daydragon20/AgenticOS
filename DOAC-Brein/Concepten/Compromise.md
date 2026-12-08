@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Compromise
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - In gesloten systemen (Hollywood) kunnen minderheidsverhalen alleen deels gemaakt worden; progressie gaat stap voor stap (70% nu, 80% later). — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]]
@@ -23,9 +23,10 @@ afleveringen: 4
 - Soms zijn dromen echt onverenigbaar (voorbeeld: zij moest in Zwitserland blijven voor haar autistische zoon, hij werkte in Oeganda); dan is uit elkaar gaan met helderheid over de reden terecht. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `39:19`
 - Perpetual problems kun je niet oplossen maar wel aanpassen, erom lachen en aan de randen compromissen sluiten; wie je kiest, kiest zijn problemen voor de komende 50 jaar. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `41:28`
 - Een door vermijdende patronen gekenmerkte relatie werkt omdat zijn vriendin initiatief nam en omdat hij iemand ontmoette voor wie hij wél compromissen wilde sluiten; Steven herkent dit en ziet er hoop in voor vermijdende mensen. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `55:27`
+- Orion is een voorstander van selectiviteit en eerlijk egoisme in relaties en wantrouwt compromis, omdat het schuld en verplichting creeert (ik geef nu op, jij moet later offeren). Vind iemand die jouw voorkeuren kan hebben of er zelfs van geniet. ⚠️ — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `2:00:01`
 
 ## Protocollen
 - **Bagel-methode voor compromis**: Teken een binnencirkel met wat niet onderhandelbaar is. → Schrijf in de buitenring wat flexibel is (wie, waar, wanneer, kosten, duur). → Deel beide cirkels met je partner. → Zoek een compromis in de flexibele zones en bescherm elkaars kern. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `44:10`
 
 ## Verwant
-[[Mental health]], [[Communication]], [[Authenticity]], [[Relationship]], [[Routine]], [[Purpose]], [[Empathy]], [[Commitment]], [[Adaptation]], [[Vaginismus]], [[Mindfulness]], [[Asexuality]], [[Feedback]], [[Fight-or-flight response]], [[Technology distraction]]
+[[Communication]], [[Authenticity]], [[Novelty]], [[Mental health]], [[Routine]], [[Relationship]], [[Attachment]], [[Commitment]], [[Empathy]], [[Forgiveness]], [[Purpose]], [[Loneliness]], [[Compatibility]], [[Technology distraction]], [[Independence]]

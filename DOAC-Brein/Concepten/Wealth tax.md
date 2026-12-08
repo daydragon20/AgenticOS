@@ -1,12 +1,13 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Wealth tax
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
+- Een jaarlijkse belasting op vermogen boven een drempel; Stevenson stelt 1% boven 10 miljoen voor. Priestley zegt dat het onuitvoerbaar is en miljonairs verdrijft. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]]
 - O'Leary: te hoge belasting jaagt rijken weg (Florida, Texas, Monaco); Uygur: dreigen met vertrek is geen argument. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
 - Moeilijk uitvoerbaar (waardering, vlucht, verkoop van bezit); alternatieven zijn gestapelde belastingbasis en erfbelasting. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 - Vermogensbelasting als variant van een onroerendgoedbelasting; legitiem als deel van het belastingpakket, maar praktisch lastig. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]]
@@ -19,6 +20,12 @@ afleveringen: 6
 - **Belast miljardairs met een jaarlijkse vermogensbelasting van 5%.** — Miljardairs betalen vaak lager effectief tarief dan werkende mensen. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `27:55`
 
 ## Inzichten
+- Een kringloop: als miljonairs vertrekken moeten de overblijvers meer belasting betalen, wat meer miljonairs wegjaagt. Priestley: 1% betaalt 30% en 10% betaalt 60% van de belasting; als miljonairs weggaan verdubbelt de rekening voor de rest. ⚠️ — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `34:42`
+- Vermogen is mobiel: in 1975 was 75% van de waarde van de S&P 500 fysiek, nu minder dan 10% (ongeveer 5%) en ongeveer 95% immaterieel. Rijken kunnen overal wonen, bedrijven overal hun hoofdkantoor zetten, dus een nationale vermogensbelasting is volgens Priestley kwetsbaar. ⚠️ — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `39:21`
+- Stevenson geeft toe dat het erg moeilijk is om de rijken te belasten, maar zegt dat dat geen reden is het niet te doen: landen die doen wat noodzakelijk maar moeilijk is, houden kinderen uit armoede. Hij noemt ook dat Amazon en Facebook winst naar Luxemburg en Ierland verschuiven. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `48:41`
+- Waardering van een vermogen is lastig: vermogen is niet gerealiseerd (huisprijs, startupwaarde); wie bepaalt wat iets waard is, en hoe voorkom je dat mensen een tweede bedrijf elders oprichten? Stevenson erkent dat het moeilijk is maar noemt een marginale belasting (1% boven 10 miljoen) en schat de opbrengst op ongeveer 20 miljard. ⚠️ — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `54:22`
+- Stevenson wil belasting verlagen voor werkenden en verhogen voor wie 20 tot 500 miljoen aan bezit opstapelt; Priestley is het daarmee deels eens (lagere belasting op werk) maar wil niet dat rijke ondernemers worden gestraft. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `1:09:25`
+- Stevenson wil niet herverdelen maar de herverdeling stoppen die al gebeurt: bezit stroomt van middenklasse en overheid naar de rijken. Hij zegt dat zelfs een belasting van 1% op de rijken ze niet zal stoppen om de rest weg te persen. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `1:34:51`
 - O'Leary: belastingen boven ca. 50% (Californië, New York, Massachusetts) jagen rijken weg naar Florida, Texas of Tennessee; hij noemt Frankrijk, Engeland en Monaco als voorbeelden. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `30:12`
 - Een vermogensbelasting dwingt tot verkoop van bezit, is lastig te waarderen en vermindert investeringen; een gestapelde belastingbasis bij overlijden is een alternatief dat de economie minder schaadt. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `59:25`
 - Belasten van de rijken levert niet genoeg op, ze vertrekken, en landen reageren met retroactieve wetten of kapitaalcontroles. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `1:12:23`
@@ -38,4 +45,4 @@ afleveringen: 6
 - **Economisch pakket volgens Buttigieg (hoe je ongelijkheid aanpakt)**: Hogere belastingtarieven op bedrijfswinsten en de rijkste individuen, niet op alle Amerikanen. → Maak het moeilijker om vermogen te verbergen of te verplaatsen zodat er nooit belasting over wordt betaald (erfenissen, lenen tegen aandelen). → Gebruik de opbrengst voor een zorgsysteem dat niet aan een baan hangt. → Investeer in onderwijs dat leert denken, niet alleen werken. → Maak gezinsvorming makkelijker met betaald ouderschapsverlof en belastingkrediet voor mantelzorgers. → Voer nationale dienst in zodat mensen deel zijn van iets groters. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:35:43`
 
 ## Verwant
-[[Artificial intelligence]], [[Campaign finance]], [[Populism]], [[Lobbying]], [[Geopolitics]], [[Socialism]], [[Unemployment]], [[Income inequality]], [[Strait of Hormuz]], [[Trickle-down economics]], [[Capitalism]], [[Regulation]], [[Inflation]], [[Education]], [[Checks and balances]]
+[[Artificial intelligence]], [[Inflation]], [[Campaign finance]], [[Populism]], [[Entrepreneurship]], [[Wealth inequality]], [[Government spending]], [[Lobbying]], [[Unemployment]], [[Geopolitics]], [[Income inequality]], [[Capitalism]], [[Strait of Hormuz]], [[Socialism]], [[Trickle-down economics]]

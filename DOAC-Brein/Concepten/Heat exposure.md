@@ -22,4 +22,4 @@ afleveringen: 1
 - Taxi- en vrachtwagenchauffeurs en wielrenners hebben afwijkende zaadkwaliteit, waarschijnlijk door hitte en zitten. Fietsen meer dan 5 uur per week hangt samen met lagere zaadaantallen. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `32:43`
 
 ## Verwant
-[[Alcohol]], [[Testicular cancer]], [[Prostate cancer]], [[Obesity]], [[Varicocele]], [[Exercise]], [[Endocrine disruptor]], [[Paternal age]], [[Male fertility]], [[Sleep]], [[Replacement rate]], [[Pelvic floor]], [[Testosterone]], [[Microplastics]], [[Testosterone replacement therapy]]
+[[Antioxidants]], [[Endocrine disruptor]], [[Varicocele]], [[Sleep]], [[Male fertility]], [[Testicular cancer]], [[Exercise]], [[Peyronie's disease]], [[Replacement rate]], [[Erectile dysfunction]], [[Alcohol]], [[Sperm count]], [[GLP-1]], [[Microplastics]], [[Prostate cancer]]

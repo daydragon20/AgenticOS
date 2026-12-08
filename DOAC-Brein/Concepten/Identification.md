@@ -14,4 +14,4 @@ afleveringen: 1
 - Piekeren noemt hij 'mentale diarree': geen overdenken maar te weinig denken. Het stopt niet zolang je je met iets identificeert dat je niet bent; onderdrukken ('dichtstoppen') werkt niet, net als bij fysieke diarree moet je uitzoeken wat je 'gegeten' hebt. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `22:48`
 
 ## Verwant
-[[Emotional regulation]], [[Competition]], [[Mental health]], [[Purpose]], [[Suicide]], [[Artificial intelligence]], [[Inner engineering]], [[Meaning of life]], [[Suffering]], [[Trauma]], [[Intellect]], [[Nutrition]], [[Endocannabinoid]], [[Soil health]], [[Meditation]]
+[[Mental health]], [[Endocannabinoid]], [[Meaning of life]], [[Inner engineering]], [[Intellect]], [[Breathing]], [[Suicide]], [[Emotional regulation]], [[Meditation]], [[Trauma]], [[Soil health]], [[Consciousness]], [[Compulsion]], [[Artificial intelligence]], [[Competition]]

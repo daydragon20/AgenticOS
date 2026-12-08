@@ -22,4 +22,4 @@ afleveringen: 1
 - **Narcistische leidinggevende documenteren**: Bewaar e-mails, sms'jes, voicemails en notulen. → Vermijd vergaderingen alleen met de persoon. → Probeer binnen het bedrijf naar een andere manager te verhuizen. → Lukt dat niet, zoek een andere baan en zoek steun bij collega's. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:16:36`
 
 ## Verwant
-[[Radical acceptance]], [[Grandiose narcissism]], [[Euphoric recall]], [[Feedback]], [[Grief]], [[Malignant narcissism]], [[Verslaving]], [[Seks]], [[Boundaries]], [[Self-awareness]], [[Narcissism]], [[Authenticity]], [[Parenting]], [[Gaslighting]], [[Narcissistic personality disorder]]
+[[Euphoric recall]], [[Communal narcissism]], [[Authenticity]], [[Psychopathy]], [[Privilege and entitlement]], [[Narcissistic supply]], [[Empathy]], [[Dark tetrad]], [[Therapy]], [[Social media]], [[Rumination]], [[Accountability]], [[Malignant narcissism]], [[Temperament]], [[Narcissistic personality disorder]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Mobiele advertentie-ID's laten apps je locatie delen met databrokers, die ze weer doorverkopen aan derden, ook aan politie en het publiek; zo kan iemand patronen (winkel, tijd, dag) van jou afleiden zonder overheidstechnologie. — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `1:03:20`
 
 ## Verwant
-[[Data breach]], [[Session cookie]], [[Parental monitoring]], [[Faraday bag]], [[Artificial intelligence]], [[Two-factor authentication]], [[VLAN]], [[Sextortion]], [[Identity theft]], [[Wi-Fi security]], [[Data broker]], [[Remote access trojan]], [[Rolling code]], [[Zero-day exploit]], [[Hardware security key]]
+[[Two-factor authentication]], [[Spyware]], [[Rolling code]], [[Identity theft]], [[Online grooming]], [[Parental monitoring]], [[Credit freeze]], [[Data broker]], [[Zero-day exploit]], [[Faraday bag]], [[Digital footprint]], [[Artificial intelligence]], [[Internet of things]], [[Data breach]], [[Session cookie]]

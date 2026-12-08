@@ -26,4 +26,4 @@ afleveringen: 1
 - Huwelijk als papier definieert liefde niet; zij wil vooral een kleine, intieme bruiloft en het gevoel dat iemand je echt begrijpt. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `01:23:48`
 
 ## Verwant
-[[Intrinsic motivation]], [[Exercise as therapy]], [[Brand building]], [[Cultural differences]], [[Authenticity]], [[Friendship]], [[Self-criticism]], [[Co-founder relationship]], [[Work-life balance]], [[Representation]], [[Habit formation]], [[Entrepreneurship]], [[Self-confidence]], [[Depression]], [[Presence]]
+[[Authenticity]], [[Co-founder relationship]], [[Self-worth]], [[Habit formation]], [[Social media]], [[Exercise as therapy]], [[Entrepreneurship]], [[Gambling addiction]], [[Regret]], [[Self-criticism]], [[Community]], [[Friendship]], [[Intrinsic motivation]], [[Work-life balance]], [[Brand building]]

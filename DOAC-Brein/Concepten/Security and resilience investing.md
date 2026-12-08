@@ -19,4 +19,4 @@ afleveringen: 1
 - **De vijf voorspellingen voor 2027**: AI-aandelen herstellen deels en leveren bescheiden rendement → Security and resilience investing (defensie, luchtvaart, scheepsbouw, landbouw, farma-grondstoffen, stroomnet) → Zorgaandelen aanhouden → AI-apparatuurbedrijven (net, stroom) zijn het interessantst binnen AI → Online sportweddenschappen en prediction markets lopen tegen een regelgevende terugslag aan — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `54:24`
 
 ## Verwant
-[[Healthcare stocks]], [[Free cash flow]], [[Token routing]], [[Circular financing]], [[Neocloud]], [[Total factor productivity]], [[Nvidia]], [[Commodity prices]], [[Reserve currency]], [[Retirement savings rate]], [[Sports betting]], [[Cost of capital]], [[Labor market AI impact]], [[Kessler effect]], [[Credit spread]]
+[[Labor market AI impact]], [[Retirement savings rate]], [[Cost of capital]], [[Recession]], [[Open-weight model]], [[Circular financing]], [[Sports betting]], [[Commodity prices]], [[Total factor productivity]], [[PEG ratio]], [[Cash vs bonds]], [[Nvidia]], [[Credit spread]], [[Yield curve]], [[Neocloud]]

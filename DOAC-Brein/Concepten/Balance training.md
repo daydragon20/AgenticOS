@@ -21,4 +21,4 @@ afleveringen: 1
 - **Evenwichtstraining in het dagelijks leven**: Sta op één been tijdens het tandenpoetsen → Doe snelheids- en behendigheidsoefeningen — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `50:23`
 
 ## Verwant
-[[Body recomposition]], [[Sarcopenia]], [[Sedentary death syndrome]], [[Temporal disconnect]], [[Sprint interval training]], [[Leucine]], [[Progressive overload]], [[Sarcobesity]], [[Motivation]], [[VO2 max]], [[Sugar]], [[Fiber]], [[Estrogen]], [[Klotho]], [[Habit]]
+[[Sugar]], [[Zone 2 training]], [[VO2 max]], [[Vitamin D]], [[Habit]], [[Mobility]], [[Muscle mass]], [[Fiber]], [[Frozen shoulder]], [[Estrogen]], [[Cognitive function]], [[Hip fracture]], [[Sprint interval training]], [[Bone density]], [[Body recomposition]]

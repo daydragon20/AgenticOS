@@ -23,4 +23,4 @@ afleveringen: 1
 - Een terugkeer naar de UFC schat hij op 5% en dalend; hij zou zich moeten laten herkeuren op dopingtesten, zes maanden schone tests nodig hebben en zijn vrouw overtuigen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:19:53`
 
 ## Verwant
-[[Purpose]], [[Philanthropy]], [[CTE]], [[Relationship support]], [[Identity loss]], [[Absent father]], [[Childhood trauma]], [[Resilience]], [[Humility]], [[Impulsivity]], [[Gambling]], [[Accountability]], [[Alcohol addiction]], [[Therapy]], [[Public shame]]
+[[Philanthropy]], [[Gambling]], [[Absent father]], [[Therapy]], [[Legacy]], [[Humility]], [[Accountability]], [[CTE]], [[Sobriety]], [[Impulsivity]], [[Financial planning]], [[Childhood trauma]], [[Public shame]], [[Identity loss]], [[Codependency]]

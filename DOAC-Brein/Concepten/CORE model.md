@@ -16,4 +16,4 @@ afleveringen: 1
 - Sport was een dictatoriaal model met coaches die bepalen. Brailsford en Steve Peters wilden eigenaarschap bij de atleten leggen; mensen presteren en reageren beter als ze iets te zeggen hebben. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `33:41`
 
 ## Verwant
-[[Emotional hijack]], [[Intrinsic motivation]], [[Performance]], [[Success and complacency]], [[Self-awareness]], [[Ownership]], [[Compound interest]], [[Resilience]], [[Team culture]], [[Core values]], [[Habit formation]], [[Decision making]], [[Fear of failure]], [[Choking under pressure]], [[First principles thinking]]
+[[Mental skills training]], [[Emotional hijack]], [[Process vs outcome]], [[Habit formation]], [[Empathy]], [[Core values]], [[Mortality awareness]], [[Compound interest]], [[Choking under pressure]], [[Performance]], [[Success and complacency]], [[Ownership]], [[Decision making]], [[Intrinsic motivation]], [[Marginal gains]]

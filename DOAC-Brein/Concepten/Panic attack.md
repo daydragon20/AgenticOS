@@ -51,4 +51,4 @@ afleveringen: 11
 - Zijn eerste paniekaanval had hij al in de eerste klas. Een latere grote tijdens een rit naar Orangeburg na zijn vierde ontslag: snelle hartslag, droge mond, zweet, duizeligheid. Hij ging naar de spoedeisende hulp omdat hij dacht een hartaanval te hebben. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `43:00`
 
 ## Verwant
-[[Authenticity]], [[Anxiety]], [[Meditation]], [[Purpose]], [[Gratitude]], [[Depression]], [[Social media]], [[Identity]], [[Resilience]], [[Impostor syndrome]], [[Therapy]], [[Imposter syndrome]], [[Relationship]], [[Grief]], [[Exercise]]
+[[Authenticity]], [[Anxiety]], [[Meditation]], [[Purpose]], [[Gratitude]], [[Social media]], [[Identity]], [[Depression]], [[Resilience]], [[Impostor syndrome]], [[Therapy]], [[Exercise]], [[Grief]], [[Money]], [[Imposter syndrome]]

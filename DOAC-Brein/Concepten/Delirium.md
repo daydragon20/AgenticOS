@@ -13,4 +13,4 @@ afleveringen: 1
 - Visioenen zijn geen delirium: Kerr screende patiënten dagelijks op delirium en zag dat deze ervaringen scherp worden herinnerd, op echte gebeurtenissen gebaseerd zijn en comfort geven in plaats van angst. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `16:15`
 
 ## Verwant
-[[Forgiveness]], [[Psychedelics]], [[Mindfulness]], [[Relationships]], [[Grief]], [[Loneliness]], [[Palliative care]], [[Acceptance]], [[Sleep]], [[Blue zones]], [[Meaning of life]], [[Hope]], [[Death]], [[Trauma]], [[Attachment style]]
+[[Gratitude]], [[Meaning of life]], [[Hospice care]], [[Palliative care]], [[Sleep]], [[Longevity]], [[Hope]], [[Relationships]], [[Forgiveness]], [[Attachment style]], [[Death]], [[Children and death]], [[Regret]], [[Trauma]], [[Consciousness]]

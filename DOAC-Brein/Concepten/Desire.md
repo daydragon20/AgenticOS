@@ -1,14 +1,16 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 4
 ---
 # Desire
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Verlangen heeft ruimte nodig; zekerheid en veiligheid kunnen het doven, afstand en spanning voeden het. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
 - Verlangen heeft afstand, mysterie en nieuwheid nodig; vertrouwdheid brengt warmte maar niet automatisch begeerte. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]]
+- Verlangen is fluïde en contextueel; het komt voort uit interactie, niet uit een directe reactie op iemands uiterlijk. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
+- Wanten werkt als een cyclus: wie krijgt wat hij wil, wil meteen weer iets anders; onder verlangen zit een gevoel van gemis. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 
 ## Advies
 - **Blijf trouw aan jezelf in een relatie en verlies je ruwe kanten niet.** — Het verlies van wie je was, verstikte het verlangen in zijn huwelijk. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `01:06:10`
@@ -19,6 +21,12 @@ afleveringen: 2
 - **Als seks stokt, kijk naar heel het plaatje: aanraking, genegenheid, medicatie, gezondheid, trauma, wrok.** — Seksloosheid is zelden alleen frequentie; oorzaken zijn divers. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:20:04`
 - **Als je als man medicijnen met seksuele bijwerkingen gebruikt, zoek hulp en ontdek ander plezier in plaats van op te geven.** — De penis beslist niet; de persoon beslist. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:24:45`
 - **Laat je partner in zijn of haar element zien en kijk met nieuwe ogen.** — Aantrekking ontstaat als de ander een apart, mysterieus mens is die jou niet nodig heeft. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:45:02`
+- **Schrijf een bericht met nieuwsgierigheid en energie.** — Het toont dat je een persoon met leven en interesse bent; flirten en interesse tonen trekken aan. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `12:01`
+- **Vraag jezelf af wat er achter het verlies van aantrekking zit.** — Aantrekking is onderdeel van interactie en context, niet een instant reactie. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `30:48`
+- **Schrijf een eerlijke brief om de intimiteit te heropenen.** — Vermijden, omcirkelen en verdedigen houdt het patroon in stand; verlangen kan terugkomen. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `42:51`
+- **Laat het oordeel over je meditatiesessie los.** — Meditatie voelt niet als sensatie; wie een high verwacht komt vanuit gemis en raakt eraan verslaafd (zoals zijn leraar zei: 'je bent een junkie'). — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:33:52`
+- **Koppel meditatie aan wat je er echt van wilt, om het vol te houden.** — Als het een 'moeten' wordt, haak je af; als je ziet dat het je echte verlangen vervult, wil je het. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:43:08`
+- **Gebruik meditatie als hulp bij verslaving: werk aan de geest, niet alleen aan het stoppen.** — Alleen onthouden is een kooi; je moet het gat van gemis vullen. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `24:29`
 
 ## Inzichten
 - Mensen zoeken in de ander een deel van zichzelf dat ze kwijt zijn. Zijn vrouw was verstandig en pragmatisch, hij speelser en risicovoller; zo ontstond chemie. Maar hij werd gaandeweg voorzichtiger, verloor de 'wild child' en werd een gesaneerde versie, wat het verlangen verstikte. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `01:01:25`
@@ -38,6 +46,23 @@ afleveringen: 2
 - Volgens onderzoek van Eli Finkel (The All-or-Nothing Marriage) geven vaste gewoontes vriendschap en warmte, maar verlangen vraagt iets wat je nog niet hebt en iets wat je nog niet kent. Nieuwe dingen samen met een element van risico, ook een nieuw gesprek of hotel, houden dat levend. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:42:29`
 - Mensen voelen zich het meest tot hun partner aangetrokken als: (1) ze de partner in hun element zien, gepassioneerd en bekwaam, als aparte persoon die hen niet nodig heeft (veruit het belangrijkste); (2) bij hereniging na afstand; (3) als ze de partner door de ogen van een derde zien. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:44:31`
 - Het enige genderspecifieke antwoord is dat vrouwen zich aangetrokken voelen als hun partner met de kinderen speelt, omdat vrouwen dat 'moederlijk' heet. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:46:38`
+- Aantrekking is fluïde en contextueel, en deel van interactie (dezelfde etymologische wortel): drie uur Netflix en scrollen en dan zeggen 'je bent zo aantrekkelijk' werkt niet. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `31:19`
+- Niet meer aangetrokken zijn is niet hetzelfde als geen verlangen hebben. Na een kwetsuur kan het lichaam gesloten blijven ook al is alles uitgepraat; het lichaam draagt de woede en de pijn. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `32:21`
+- Vrouwen vervelen zich volgens Perel sneller in monogamie dan mannen; wat mannen zien als 'ze wil geen seks' is eerder 'ze wil geen seks die niet de moeite waard is'. Vrouwen hebben meer fantasie, risico, verbinding en aandacht nodig. ⚠️ — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `33:26`
+- Verlangen heeft intermitterende verduisteringen, zoals de maan: het verdwijnt maar kan terugkomen als beiden zich opnieuw willen inzetten. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `43:52`
+- We zijn materieel comfortabeler dan ooit maar emotioneel ongemakkelijker; de gast koppelt dat aan de mechanismen van verlangen in een cultuur die je steeds de volgende hit belooft. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `06:11`
+- Het zoeken naar geluk is zelf een gewoonte die tot meer zoeken leidt; wie krijgt wat hij wil, wil bijna meteen iets anders, en eindigt dus met veel maar een leeg gevoel. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `07:13`
+- Dopamine zakt weg vlak voordat je krijgt wat je wilt, dus de jacht is spannender dan het bezit; daardoor is wat je krijgt nooit genoeg. ⚠️ — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `08:46`
+- Wat we bij het krijgen van wat we willen voelen is eigenlijk de afwezigheid van wanten, een vrijheid van verlangen; we zoeken eigenlijk vrijheid. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `09:48`
+- De consumentencultuur moet je vertellen dat er iets ontbreekt om te blijven verkopen; die boodschap via telefoon en media beïnvloedt stress en zelfvertrouwen. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `07:44`
+- Als je meditatie gebruikt om je goed te voelen, kom je vanuit gemis en wordt het een soort drug; laat het oordeel over 'ging het goed' los (quality control loslaten). — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:34:24`
+- Meditatie wordt een 'moeten' op de to-doelijst als je jezelf dwingt; je houdt het vol door te beseffen dat het geeft wat je zocht in koffie, alcohol, seks of drugs: vrijheid en geluk. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:43:08`
+- Celibatair zijn en geen intoxicatie voelde niet als opoffering maar als een opluchting en 'rehab'; zonder seksuele chemie ontstaan hartsvriendschappen en voelde hij zich niet eenzaam. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `20:19`
+- Onthouding alleen is niet genoeg bij verslaving: je moet ook de geest aanpakken die ernaar verlangde, en het gat vullen met iets positiefs. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `24:29`
+- Achter verlangen zit een gevoel van gemis of hopeloosheid; meditatie vult dat met licht en liefde. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `25:00`
+
+## Protocollen
+- **Brief om intimiteit in de relatie te heropenen**: Zeg dat je na het gesprek merkte dat dit een groter gat is dat jullie lieten ontstaan en dat jij daaraan bijdroeg. → Benoem dat je niet bij een vluchtige reactie wilt blijven en daarom schrijft. → Zeg dat er iets lang geleden is gestorven, dat je het awkward vindt, maar dat je het mist en jou mist. → Vraag of de ander wil heropenen en samen het licht terug wil brengen. → Zeg dat jij je deel gaat doen en vraag of de ander het zijne wil doen. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `42:51`
 
 ## Verwant
-[[Infidelity]], [[Emotional regulation]], [[Forgiveness]], [[Social script]], [[Mindfulness]], [[Ego]], [[Attachment to outcomes]], [[Grief]], [[Acceptance]], [[Emotional awareness]], [[Cognitive defusion]], [[Authenticity]], [[Resilience]], [[Love]], [[Intimacy]]
+[[Infidelity]], [[Trauma]], [[Forgiveness]], [[Monogamy]], [[Grief]], [[Resilience]], [[Mindfulness]], [[Acceptance]], [[Conflict]], [[Eroticism]], [[Ambiguous loss]], [[Loneliness]], [[Pornography]], [[Attention]], [[Social script]]

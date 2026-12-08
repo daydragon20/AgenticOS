@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Risk management
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ze noemt zichzelf geen risiconemer en baseerde de stap naar fulltime creator op een Excel-projectie en een parttime overgang. — [[0091 - Patricia Bright How She Made Her Millions]]
@@ -15,6 +15,7 @@ afleveringen: 5
 - **Maak een Excel-projectie voordat je je baan opzegt.** — Zo komt je vertrouwen uit cijfers in plaats van uit een gok; Patricia noemt zichzelf geen risiconemer. — [[0091 - Patricia Bright How She Made Her Millions]] `31:33`
 - **Bouw de overstap geleidelijk op.** — Zo beperk je het risico en test je het nieuwe pad. — [[0091 - Patricia Bright How She Made Her Millions]] `32:05`
 - **Beperk het neerwaartse risico bij een grote nieuwe stap.** — Zo kan een mislukking het bestaande bedrijf niet breken. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `33:56`
+- **Maak onderzoek en weer-/omstandighedencontrole standaard vóór een risicovolle onderneming.** — Het verhoogt de kans op succes bij een gevaarlijke poging. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `55:22`
 
 ## Inzichten
 - Steven toont met een voorbeeld hoe kansdenken emotie vervangt: als één persoon de wachtwoorden van klanten had kunnen zien, is de kans op misbruik minder dan 1 procent. Alle klanten bellen verhoogt de kans op schade; een mail die tweestapsverificatie aanbeveelt brengt die naar nul. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `11:55`
@@ -31,4 +32,4 @@ afleveringen: 5
 - **Overstap van baan naar creator volgens Patricia**: Maak een Excel-projectie van je inkomen en levensstijl in de huidige baan. → Maak dezelfde projectie voor de nieuwe route en vergelijk. → Kies pas bij gezonde cijfers, ook als het maar voor twee jaar is. → Zeg je baan op maar neem een parttimebaan om te blijven verdienen. → Maak ondertussen content en bouw door. — [[0091 - Patricia Bright How She Made Her Millions]] `31:33`
 
 ## Verwant
-[[Mental health]], [[Intrinsic motivation]], [[Authenticity]], [[Personal branding]], [[Anxiety]], [[Failure]], [[Success]], [[Social media]], [[Honesty]], [[Focus]], [[Competition]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Journey vs destination]]
+[[Mental health]], [[Failure]], [[Authenticity]], [[Focus]], [[Social media]], [[Success]], [[Anxiety]], [[Intrinsic motivation]], [[Honesty]], [[Resilience]], [[Personal branding]], [[Purpose]], [[Mindset]], [[Consistency]], [[Journey vs destination]]

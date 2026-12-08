@@ -1,18 +1,23 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 6
 ---
 # Confirmation bias
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Je omringen met mensen en media die het met je eens zijn; hij volgt bewust mensen met andere ideeën. — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]]
 - We nemen informatie die onze overtuiging bevestigt beter op dan informatie die haar tegenspreekt. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]]
 - Je zoekt bewijs voor wat je gekozen hebt te geloven en vindt het ook. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]]
+- Mensen zoeken bevestiging van wat ze al denken; volgens de gast kan dat je letterlijk kwetsbaar maken. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]]
+- Galloway geeft toe dat zijn verwachting dat Harris wint deels hoop is die hij onderbouwt met passende redenen. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
+- We zoeken wat we willen geloven en delen het door, waardoor desinformatie zich verspreidt. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
 
 ## Advies
 - **Volg bewust ook mensen met wie je het oneens bent.** — Voorkomt dat je alleen hoort wat je wilt horen (confirmation bias). — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]] `36:42`
+- **Vraag AI om zeggen wat je moet weten, niet wat je wilt horen.** — Een AI die op je goedkeuring reageert wordt een hal van spiegels. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `1:31:24`
+- **Check de bron van informatie voordat je het doorstuurt.** — Het individu met een smartphone is de enige echte verdediging tegen desinformatie. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:54:09`
 
 ## Inzichten
 - Vroeger hoorde je vooral van doeners; nu horen we vooral klagers, die anoniem een stem hebben. Mensen gaan hen uiteindelijk geloven, een paradox. Je moet door de ruis heen kunnen kijken. — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]] `35:39`
@@ -22,6 +27,12 @@ afleveringen: 3
 - Wie als eerste feiten tegen iemands standpunt inbrengt, laat de ander dichtklappen en bedenken waarom hij toch gelijk heeft; beginnen met gemeenschappelijke grond opent. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `23:48`
 - Door bevestigingsvooroordeel zoek je bewijs voor wat je gekozen hebt te geloven; wie denkt dat honden gevaarlijk zijn, voelt zich angstig en maakt dat waar. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `02:36`
 - Wat je zoekt, vind je: wie zoekt naar wat nog steeds hetzelfde is als vroeger, vindt dat (de rommelige kamer lijkt op het chaotische huis), wie zoekt naar wat anders is, vindt dat ook. Praat jezelf eruit in plaats van erin. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `58:05`
+- Scholen leren niet hoe denken werkt; wie dat wel begrijpt, weet dat bevestigingsbias je kan 'doden', want troost helpt niet bij het kleiner maken van je kwetsbaarheid. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `48:04`
+- Mensen schrijven een loonsverhoging toe aan eigen inzet, maar prijsstijgingen aan de regering; daardoor wordt inflatie politiek zwaarder gewogen dan het reële koopkrachtherstel. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `10:31`
+- Galloway wedt 358.000 dollar op Harris op Polymarket: gebruikers daar zijn jonger, mannelijker en pro-Trump, dus de odds (ongeveer 62-38) overschatten Trump; bij een bijna gelijke kans is een uitbetaling van circa 2,8 tegen 1 risicogecorrigeerd gunstig. ⚠️ — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `57:20`
+- Redenen waarom Harris volgens hem kan winnen: bodily autonomy mobiliseert vrouwen, vrouwen zijn beter georganiseerd en dus eerder stemmend, jonge mannen hebben een prefrontale cortex die pas rond 25 volgroeid is en 'komen er niet toe', en het Puerto Rico-incident. Hij waarschuwt dat dit voor een deel bevestigingsvooroordeel is. ⚠️ — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:00:28`
+- De vraag 'ben je er beter aan toe dan vier jaar geleden?' werkt altijd omdat mensen het verleden door een roze bril zien en vergeten wat er slecht was; wie onder 45 is, heeft nooit echte inflatie meegemaakt en voelt prijsstijgingen daarom extra hard. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:06:10`
+- Het enige echte verdedigingsmiddel is de individuele gebruiker: stoppen en vragen waar dit vandaan komt en of het geloofwaardig is voordat je het doorstuurt; confirmation bias maakt dat lastig. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:54:09`
 
 ## Verwant
-[[Relationships]], [[Resilience]], [[Happiness]], [[Depression]], [[Gratitude]], [[Manifestation]], [[People pleasing]], [[Mental health]], [[Fame]], [[Purpose]], [[Post-achievement crash]], [[Boundaries]], [[Martial arts]], [[Authenticity]], [[Parenting]]
+[[Relationships]], [[Pornography]], [[Authenticity]], [[Gratitude]], [[Social media]], [[Cancel culture]], [[Parenting]], [[Manifestation]], [[Happiness]], [[Masculinity]], [[Resilience]], [[Depression]], [[Storytelling]], [[Marketing]], [[Artificial intelligence]]

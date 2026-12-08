@@ -17,4 +17,4 @@ afleveringen: 1
 - Vrouwen worden vaak het zwijgen opgelegd met het verwijt dat ze 'oversharen'; Elizabeth deelt juist omdat veel mensen schaamte voelen die ze niet hoeven voelen. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `1:23:17`
 
 ## Verwant
-[[Emotional regulation]], [[People pleasing]], [[Fertility]], [[Relationships]], [[Expectation]], [[Grief]], [[Comparison]], [[Exercise]], [[Loneliness]], [[Communication]], [[External validation]], [[Thought observation]], [[Creativity]], [[Career]], [[Leadership]]
+[[Personal responsibility]], [[Thought observation]], [[Ambition]], [[External validation]], [[Vulnerability]], [[People pleasing]], [[Self-worth]], [[Fertility]], [[Expectation]], [[Therapy]], [[Relationships]], [[Scarcity mindset]], [[Social media]], [[Cancel culture]], [[Social expectations]]

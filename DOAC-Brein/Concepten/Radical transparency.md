@@ -28,4 +28,4 @@ afleveringen: 2
 - **Eerste test van een goed-doel-idee in een avond**: Krijg een locatie en een uur open bar gratis. → Laat gasten bij de ingang 20 dollar in een doorzichtige doos doen. → Beloof dat 100% van de doos naar het doel gaat. → Hang foto's op van het probleem en de oplossing. → Tel het geld en deel foto's van de eerste put of het eerste resultaat met iedereen die kwam. — [[0153 - How I Raised $700 Million Charity Water Founder]] `53:22`
 
 ## Verwant
-[[Brand building]], [[Fundraising ask]], [[Early adopters]], [[Clean water]], [[Generosity]], [[Service]], [[Nonprofit business model]], [[Fundraising]], [[Environment design]], [[Storytelling]], [[Integrity]], [[Marketing & sales]], [[Resilience]], [[Mentorship]], [[Work-life balance]]
+[[Brand building]], [[Generosity]], [[Addiction]], [[Nonprofit business model]], [[Storytelling]], [[Identity]], [[Dark side]], [[Environment design]], [[Work-life balance]], [[Overhead]], [[Integrity]], [[Fundraising ask]], [[Early adopters]], [[Fear of failure]], [[Resilience]]

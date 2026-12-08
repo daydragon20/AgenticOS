@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Influence
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Passief effect: de ander denkt aan jou zonder dat je praat. Kost veel tijd en vertrouwen om op te bouwen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
@@ -20,6 +20,7 @@ afleveringen: 4
 - Een klant kreeg door een Everyday Spy-framework een loonsverhoging van circa 31.000-32.000 dollar en een promotie na jaren vruchteloos vragen; een ander (Emanuel) won een baan met het mirroring-framework na ontslag. ⚠️ — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:33:56`
 - Invloed en overtuigen zijn niet hetzelfde: persuasion kost actieve energie; influence is wat je hebt wanneer je niet praat en mensen aan jou denken. Frameworks passen in elkaar als Russische poppen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:38:34`
 - Power of polarity: wie voor iets staat creëert vijanden én vrienden; vrienden verdedigen je en vallen daardoor dieper in vertrouwen. Inconsistentie (zoals een vriend met wisselende LinkedIn-standpunten over alcohol) kost invloed. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:47:56`
+- Evy wenst je zoveel mogelijk afwijzing: wie die opzoekt bouwt veerkracht en vertrouwen op en wordt minder bang ervoor. Influence is willen worden omgeven door mensen, geen trucjes. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `2:11:50`
 
 ## Verwant
-[[Anxiety]], [[Motivation]], [[Leadership]], [[Entrepreneurship]], [[Marketing]], [[Hedonic adaptation]], [[Parenting]], [[Depression]], [[Trauma]], [[Happiness]], [[Learning]], [[Exercise]], [[Resilience]], [[Fear]], [[Persuasion]]
+[[Anxiety]], [[Leadership]], [[Trauma]], [[Motivation]], [[Resilience]], [[Parenting]], [[Entrepreneurship]], [[Fear]], [[Marketing]], [[Sales]], [[Authenticity]], [[Conflict]], [[Communication]], [[Self-awareness]], [[Empathy]]

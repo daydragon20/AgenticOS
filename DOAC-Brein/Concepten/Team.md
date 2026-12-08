@@ -19,4 +19,4 @@ afleveringen: 2
 - Bescheiden teamleden komen bij botsingen tussen afdelingen (hardware, software, data, design) tot het beste antwoord voor het bedrijf, niet tot het antwoord van wie het bedacht. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `30:51`
 
 ## Verwant
-[[Exercise]], [[Sleep]], [[Resilience]], [[Gratitude]], [[Burnout]], [[Mental health]], [[Gold medal depression]], [[Fatherhood]], [[Career]], [[Imposter syndrome]], [[Mentorship]], [[Uniqueness]], [[Songwriting]], [[Work-life balance]], [[Trendsetting]]
+[[Gratitude]], [[Sleep]], [[Exercise]], [[Burnout]], [[Resilience]], [[Mental health]], [[Trendsetting]], [[Social media]], [[Curation]], [[Songwriting]], [[Gold medal depression]], [[Fatherhood]], [[Imposter syndrome]], [[Relationship]], [[Work-life balance]]

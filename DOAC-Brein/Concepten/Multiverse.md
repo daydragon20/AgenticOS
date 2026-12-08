@@ -17,4 +17,4 @@ afleveringen: 2
 - Greene is werkzaam aan modellen van een eindig heelal; zijn gevoel is dat het heelal met matig vertrouwen oneindig is. ⚠️ — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:12:50`
 
 ## Verwant
-[[Meaning of life]], [[Extraterrestrial life]], [[Simulation hypothesis]], [[Big Bang]], [[Psychedelics]], [[Exponential growth]], [[Tidal force]], [[Space law]], [[Time dilation]], [[Exoplanet]], [[Event horizon]], [[Escape velocity]], [[Scaling laws]], [[Surface tension]], [[Photosynthesis]]
+[[Meaning of life]], [[Big Bang]], [[Simulation hypothesis]], [[Extraterrestrial life]], [[Scientific method]], [[Belief system]], [[Time dilation]], [[Pay it forward]], [[Scaling laws]], [[Dark matter]], [[Curiosity]], [[Space debris]], [[Agnosticism]], [[Black hole]], [[Cognitive bias]]

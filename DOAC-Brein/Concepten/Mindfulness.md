@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 32
+afleveringen: 37
 ---
 # Mindfulness
 
-*Komt voor in 32 aflevering(en).*
+*Komt voor in 37 aflevering(en).*
 
 ## Hoe gasten het zien
 - Aanwezig zijn in het nu: depressie hoort bij het verleden, angst bij de toekomst, rust bij het heden. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -25,6 +25,10 @@ afleveringen: 32
 - Aandacht op sensaties tijdens seks verbetert verlangen, opwinding, smering en orgasme (vooral verlangen) bij vrouwen. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]]
 - De oefening van Thich Nhat Hanh om een knuffel bewust te ervaren door je de dood van de ander voor te stellen. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
 - Aandachtstraining; volgens Hof werkt zijn methode in één studie beter dan mindfulness en meditatie. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
+- Hardop benoemen wat je ziet om je aandacht uit een lus te halen en in het nu te brengen. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]]
+- Genieten van het heden; snelste weg is delusioneel zelfvergevend zijn. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
+- Aanwezig zijn in het moment zonder te hunkeren naar een beloning erna, en het ongemak toelaten. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]]
+- Aanwezig zijn en minder gestuurd worden door afleiding en negatief denken; ook inzetbaar in microscopische momenten overdag. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 
 ## Advies
 - **Probeer meditatie, ook als je hoofd nooit stilstaat.** — Het helpt in het heden te zijn, wat angst over de toekomst en piekeren over het verleden vermindert. — [[0002 - E2 Happiness, Meditation & Weird Wins]] `37:15`
@@ -56,6 +60,12 @@ afleveringen: 32
 - **Oefen mindfulness tijdens seks.** — Verbetert verlangen, opwinding en orgasme. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:23:49`
 - **Geniet meer en wees meer aanwezig in je jonge jaren; focus op het proces.** — Carr's spijt over zijn 20-jarige zelf. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:51:04`
 - **Waardeer wie je liefhebt nu, bewust van de vergankelijkheid.** — Wie vergankelijkheid onthoudt, geniet meer en vertraagt het wegglijden. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:27:58`
+- **Haal jezelf uit een piekerlus door hardop te beschrijven wat je ziet.** — Het brengt je brein uit de lus en verandert je stemming tegen het einde van de wandeling. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:09:09`
+- **Zie jezelf als waarnemer van je gedachten en zoom in en uit op een situatie.** — Een vastzittende lens maakt dat je het geheel niet meer ziet; de juiste zoom geeft betekenis terug. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:08:09`
+- **Wees delusioneel zelfvergevend over het verleden.** — Het houdt je in het heden in plaats van in spijt. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:59:48`
+- **Laat ongemak toe en wees aanwezig zonder te mikken op een beloning erna.** — Controleverlies over comfort loslaten maakt minder angstig en geeft ruimte voor vreugde; acceptatie verlicht lijden. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:08:29`
+- **Pas je doen aan in plaats van in je verleden te blijven hangen: je bent wat je nu doet.** — Identiteit is geen essentie; wat je nu doet bepaalt de ervaring. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `2:01:03`
+- **Doe micro-momenten van meditatie in wachtrijen, files en luchthavens.** — Je herbedraadt je stressreactie en leert dat je met stilstand kalm kunt omgaan, waardoor je minder angstig wordt. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:25:00`
 - **Neem de tijd om in het moment aanwezig te zijn en schoonheid te zien.** — Kerr leerde dit door zijn kanker; betekenis zit in beleving, niet in presteren. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:14:26`
 
 ## Inzichten
@@ -93,6 +103,14 @@ afleveringen: 32
 - Mindfulness verbetert seksuele functie, vooral verlangen; focus op sensaties in plaats van prestatiezorgen leidt tot meer plezier en verlangen. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:23:49`
 - Als je jonger had willen zijn: geniet meer en wees meer aanwezig; hij maakte zich destijds zorgen om resultaten (graad) in plaats van proces. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:51:04`
 - In een studie met 540 mensen in Australië zou de Wim Hof-methode beter werken dan meditatie en mindfulness: stressresilientie en cognitief bewustzijn omhoog, ervaren stress omlaag, met maar één ronde. ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:10:16`
+- Het beeld van jezelf als waarnemer van je gedachten helpt: je bent niet je gedachten. Door in en uit te zoomen verandert hetzelfde moment van zinloos naar zeer betekenisvol. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:08:09`
+- Genieten in het nu is de meest magnetische menselijke eigenschap. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `29:10`
+- Als je jezelf bijna waanzinnig vergeeft voor alles uit het verleden, kun je makkelijker in het nu blijven. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:59:17`
+- We leven rond beloningen en projecteren onze psyche naar de toekomst in plaats van in het moment te zijn. 'Be here now' betekent hier zijn en je ongemakkelijk durven voelen en niet proberen je ervaring te beheersen. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:05:21`
+- Door te doen alsof er na een gebeurtenis geen beloning komt en discomfort toe te laten, wordt ze minder angstig en komt er vreugde. De cultuur schept de verwachting dat we altijd gelukkig moeten zijn, wat volgens Lembke niet klopt: leven is fundamenteel ongemakkelijk. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:08:29`
+- Het deel van je geest dat naar je woede kijkt kan niet zelf boos zijn; zo ontdek je een observerend bewustzijn dat groter is dan de emotie, zoals de lucht groter is dan de wolken. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `36:50`
+- Meditatie maakt een CEO niet slap of afgestompt maar precies en aanwezig; je werkt harder met minder vermoeidheid en vraagt je meer af waarom je doet wat je doet. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `41:32`
+- Kalmte betekent niet getranquilliseerd zijn maar met een koel hoofd onder druk precies en doelgericht kunnen blijven. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `45:13`
 - Hij ging naar ibogaine om aanwezig te zijn bij zijn zoon en vrouw omdat zijn gedachten altijd bij zijn zaken waren. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `51:41`
 - Na zijn eigen diagnose (stadium 4 kanker) is Kerr niet langer bang voor het sterfproces: angst werd minder gericht op zichzelf, hij kwam tot stilstand en leerde aanwezig te zijn, wat hem schoonheid liet zien in dingen als wilgenbomen die hij decennia eerder plantte. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:12:52`
 - Betekenis zit in de beleving, niet in doen of presteren, zoals Frankl beschrijft: gevangenen die samen naar een zonsondergang kijken. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:15:27`
@@ -109,6 +127,9 @@ afleveringen: 32
 - **Impulsief of emotioneel eten onderbreken**: Benoem het patroon hardop bij de aanleiding, bijvoorbeeld na een zware werkdag → Plak een briefje bij de snoepkast: heb ik honger of ben ik overstuur? → Plaats een kleine barriere, zoals een slot dat je moet openen → Kijk achteraf wat de aanleiding was en bedenk een extra barriere — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `15:16`
 - **Intimiteit inplannen**: Zet intimiteit (geen seks) in de agenda. → Laat telefoons weg. → Wees samen, raak aan of kleed uit, zonder verwachting van seks. → Bouw langzaam op en herhaal om verbinding terug te krijgen. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `28:02`
 - **Mindfulness-knuffel (Thich Nhat Hanh)**: Omhels iemand en voel dat hij of zij er is → Sluit je ogen en stel je voor dat dit de laatste keer is voor hij of zij sterft → Open je ogen en besef dat de ander nog leeft — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:27:58`
+- **Hardop beschrijven om een piekerlus te doorbreken**: Ga naar buiten en loop. → Benoem hardop wat je ziet (rode deur, groen dak, duif op de goot, grijze auto). → Blijf kijken tot iets je oog vangt of je aandacht nieuw wordt. → Controleer aan het einde van de wandeling of je stemming veranderd is. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:09:09`
+- **Zoomtechniek bij vastzittende gedachten**: Herken dat je zit in een lus (alles lijkt zinloos). → Zeg: ik ben de waarnemer, niet mijn gedachten. → Zoom uit: erken dat het zinloos kan lijken. → Zoom in: kies dit gesprek, deze omhelzing, deze maaltijd en voel het volledig. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:08:09`
+- **Micro-moment van mindfulness**: Voel de grond onder je voeten. → Merk je schouders op en laat ze zakken. → Merk je ademhaling op. → Doe dit in wachtrijen en files in plaats van je telefoon te pakken. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:25:00`
 
 ## Verwant
-[[Relationships]], [[Authenticity]], [[Grief]], [[Purpose]], [[Trauma]], [[Happiness]], [[Social media]], [[Communication]], [[Parenting]], [[Resilience]], [[Exercise]], [[Sleep]], [[Leadership]], [[Stress]], [[Creativity]]
+[[Trauma]], [[Relationships]], [[Grief]], [[Purpose]], [[Authenticity]], [[Communication]], [[Parenting]], [[Sleep]], [[Social media]], [[Happiness]], [[Resilience]], [[Exercise]], [[Stress]], [[Loneliness]], [[Leadership]]

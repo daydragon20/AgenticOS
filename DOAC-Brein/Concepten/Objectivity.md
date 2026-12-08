@@ -19,4 +19,4 @@ afleveringen: 1
 - Wie kritiek op zijn werk (de metrum is goed, het bijvoeglijk naamwoord te voor de hand liggend) kan ontvangen en bedanken, werkt beter; kritiek op wie je bent (lelijk, onbeminnelijk) blijft pijn doen en is niet objectief weg te nemen. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `21:17`
 
 ## Verwant
-[[Comfort zone]], [[Relative age effect]], [[Hair loss]], [[Mental health]], [[Obesity]], [[Social connection]], [[Self-awareness]], [[Genetics]], [[Infidelity]], [[Autophagy]], [[Biohacking]], [[Upward social comparison]], [[Performance anxiety]], [[Intermittent fasting]], [[Black box thinking]]
+[[Black box thinking]], [[Personal responsibility]], [[Cholesterol]], [[Mental health]], [[Addiction]], [[NAD]], [[Longevity]], [[Relative age effect]], [[Age discrimination]], [[Cancel culture]], [[Infidelity]], [[Low-carb diet]], [[Inequality]], [[Intermittent fasting]], [[Genetics]]

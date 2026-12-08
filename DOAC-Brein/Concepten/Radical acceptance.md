@@ -26,4 +26,4 @@ afleveringen: 2
 - **Blijven in een relatie met een narcist: radicale acceptatie**: Beslis bewust dat je blijft (veiligheid uitgezonderd). → Accepteer dat het gedrag niet wezenlijk verandert; laat 'ooit wordt het beter' los. → Verwerk de rouw om wat je hoopte dat het zou zijn. → Pas verwachtingen aan zodat je niet meer verrast wordt. → Bouw een netwerk van gezonde, empathische mensen (vrienden, therapie, steungroep). → Zoek kleine gedeelde dingen die werken en bouw een eigen rijk leven. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:19:10`
 
 ## Verwant
-[[Grief]], [[Self-awareness]], [[Therapy]], [[Rumination]], [[Neuroplasticity]], [[Visualization]], [[Perception]], [[Chimp model]], [[Innovation]], [[Comparison]], [[Performance]], [[Fixed mindset]], [[Isolation]], [[One degree of change]], [[Optimism]]
+[[Therapy]], [[Rumination]], [[Self-awareness]], [[Grief]], [[Fixed mindset]], [[One degree of change]], [[Personal responsibility]], [[Consistency]], [[Optimism]], [[Expectations]], [[Vulnerability]], [[Strengths]], [[Praise]], [[Perspective]], [[Chimp model]]

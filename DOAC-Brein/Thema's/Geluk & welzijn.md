@@ -3,10 +3,10 @@ type: thema
 ---
 # Geluk & welzijn
 
-114 afleveringen.
+132 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Social media]], [[Anxiety]], [[Gratitude]], [[Authenticity]], [[Grief]], [[Purpose]], [[Happiness]], [[Loneliness]], [[Hedonic adaptation]], [[Imposter syndrome]], [[Therapy]], [[Burnout]], [[Work-life balance]], [[Meditation]], [[Depression]], [[Parenting]], [[Identity]], [[Trauma]], [[Childhood trauma]], [[Addiction]], [[Creativity]], [[Relationships]], [[Fame]], [[Entrepreneurship]], [[Self-awareness]], [[Vulnerability]], [[Boundaries]], [[Leadership]], [[Social comparison]], [[Failure]], [[Comfort zone]], [[Mortality]], [[Meaning]], [[Mental health]], [[Sleep]], [[Self-esteem]], [[Intrinsic motivation]], [[Ego]], [[Self-compassion]]
+[[Resilience]], [[Gratitude]], [[Anxiety]], [[Social media]], [[Grief]], [[Loneliness]], [[Authenticity]], [[Purpose]], [[Happiness]], [[Hedonic adaptation]], [[Imposter syndrome]], [[Burnout]], [[Therapy]], [[Parenting]], [[Work-life balance]], [[Depression]], [[Identity]], [[Trauma]], [[Meditation]], [[Addiction]], [[Creativity]], [[Relationships]], [[Childhood trauma]], [[Fame]], [[Sleep]], [[Self-awareness]], [[Friendship]], [[Mental health]], [[Dopamine]], [[Stress]], [[Entrepreneurship]], [[Leadership]], [[Social comparison]], [[Comfort zone]], [[Meaning]], [[Vulnerability]], [[Boundaries]], [[Self-esteem]], [[Mentorship]], [[Self-compassion]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -17,6 +17,24 @@ type: thema
 - [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
+- [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
+- [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
+- [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
+- [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
+- [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
+- [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
+- [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]]
+- [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
+- [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
+- [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
+- [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
+- [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]]
+- [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
+- [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]]
+- [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]]
+- [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
+- [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]]
+- [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]]
 - [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
 - [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 - [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]

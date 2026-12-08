@@ -19,4 +19,4 @@ afleveringen: 1
 - **Relatie levend houden**: Ontdek en spreek de liefdestaal van je partner → Blijf bids plaatsen; verwacht niet direct een terugslag → Plan intentionele tijd, bijvoorbeeld elke avond samen eten en een wekelijkse date — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `33:52`
 
 ## Verwant
-[[Lagging metrics]], [[Self-improvement]], [[Stress response]], [[Paradox of choice]], [[Alcohol]], [[Chemistry]], [[Relationships]], [[Loneliness]], [[Social comparison]], [[Communication]], [[Social connection]], [[Planning]], [[Boundaries]], [[Sleep]], [[Gender differences]]
+[[Emotional intimacy]], [[Compatibility]], [[Quality over quantity]], [[Gratitude]], [[Dating]], [[Customer avatar]], [[Lagging metrics]], [[Sleep]], [[Expectations]], [[Social comparison]], [[Dating apps]], [[Longevity]], [[Therapy]], [[Erotic blueprint]], [[Compounding effort]]

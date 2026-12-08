@@ -23,4 +23,4 @@ afleveringen: 2
 - **Goede koffie thuis met klein budget**: Koop een schijfmolen van ongeveer 100-200 pond (liefst 150) → Koop een simpele filterbrouwer of pour-over kegel (ongeveer 20 pond) → Koop hele bonen → Maal vlak voor het zetten → Zet filterkoffie (pour-over of filterapparaat) → Drink hem zwart en laat hem afkoelen om de smaak te laten openen — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `48:23`
 
 ## Verwant
-[[Mental health]], [[Operational leadership]], [[Relationships]], [[Mystery shopping]], [[Firing]], [[Technology in service]], [[Emotional connection]], [[Self-awareness]], [[Incentive compensation]], [[Leadership]], [[Negative selling]], [[Career]], [[Internal promotion]], [[Trauma]], [[Word of mouth]]
+[[Incentive compensation]], [[Mental health]], [[Focus]], [[Negative selling]], [[Emotional connection]], [[Vulnerability]], [[Feedback culture]], [[Therapy]], [[Relationships]], [[Internal promotion]], [[Firing]], [[Divorce]], [[Technology in service]], [[Shadow self]], [[Trauma]]

@@ -3,10 +3,10 @@ type: thema
 ---
 # Maatschappij & politiek
 
-58 afleveringen.
+77 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Resilience]], [[Loneliness]], [[Social media]], [[Universal basic income]], [[Addiction]], [[Geopolitics]], [[Grief]], [[AI alignment]], [[Superintelligence]], [[Remote work]], [[Therapy]], [[Job displacement]], [[Existential risk]], [[Wealth tax]], [[Childhood trauma]], [[Regulation]], [[Depression]], [[Psychedelics]], [[Authenticity]], [[Parenting]], [[Identity]], [[Vulnerability]], [[Trauma]], [[Masculinity]], [[Inequality]], [[Recursive self-improvement]], [[Happiness]], [[Empathy]], [[Sleep]], [[Ultra-processed food]], [[Leadership]], [[Misinformation]], [[Mental health]], [[Honesty]], [[Pornography]], [[Entrepreneurship]], [[Forgiveness]], [[Fatherhood]], [[Marriage]]
+[[Artificial intelligence]], [[Social media]], [[Loneliness]], [[Universal basic income]], [[Resilience]], [[Addiction]], [[Authenticity]], [[Parenting]], [[Masculinity]], [[Geopolitics]], [[Remote work]], [[Grief]], [[Pornography]], [[Job displacement]], [[AI alignment]], [[Existential risk]], [[Superintelligence]], [[Entrepreneurship]], [[Inequality]], [[Wealth tax]], [[Childhood trauma]], [[Algorithm]], [[Therapy]], [[Empathy]], [[Leadership]], [[Misinformation]], [[Deepfake]], [[Regulation]], [[Depression]], [[Psychedelics]], [[Mental health]], [[Echo chamber]], [[Identity]], [[Vulnerability]], [[Trauma]], [[Honesty]], [[Polarization]], [[Education]], [[Cybersecurity]], [[Large language model]]
 
 ## Afleveringen
 - [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]
@@ -37,6 +37,25 @@ type: thema
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
+- [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
+- [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]
+- [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]]
+- [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
+- [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]]
+- [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
+- [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]]
+- [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]]
+- [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]]
+- [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]]
+- [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
+- [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]]
+- [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
+- [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]]
+- [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]]
+- [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]]
+- [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
+- [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]]
 - [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
 - [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
 - [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]

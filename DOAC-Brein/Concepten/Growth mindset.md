@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 20
 ---
 # Growth mindset
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - De overtuiging dat je altijd kunt blijven leren en verbeteren; Anna's moeder zette dit vroeg in haar neer door steeds te vragen wie of wat er nog meer kan helpen. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -19,6 +19,7 @@ afleveringen: 18
 - Zelfeducatie en nieuwsgierigheid als drijfveer bij gebrek aan formele kansen. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]]
 - Geloof dat groei mogelijk is; volgens Holmes rust het op een fysiologisch fundament van goede gewoonten. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
 - Potentieel is niet vast: vaardigheden en plafonds zijn verlegbaar door uitdaging en oefening. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
+- Hij leerde meer van zijn eerste verloren titelgevecht dan van een winst, en paste dat daarna toe. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]]
 - Zijn vader wees altijd op wat beter kon, ook na twee of drie doelpunten; er is altijd marge voor verbetering. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
 
 ## Advies
@@ -30,6 +31,8 @@ afleveringen: 18
 - **Accepteer dat je gemiddeld bent en haal je trots uit leren.** — Het brein is ontworpen om te veranderen, dus onvermogen is niet permanent. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `05:41`
 - **Stel realistische doelen per taak in plaats van perfectie na te streven.** — Er bestaat geen perfecte 10 en je groeit door moeilijker te oefenen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `29:35`
 - **Zet door ondanks ongemak en neem de sprong zonder te wachten op zelfvertrouwen.** — Vertrouwen volgt op doen, niet andersom. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:17:14`
+- **Leer van je eerste grote nederlaag door ze als les in te zetten.** — Dat gevecht werd het belangrijkste voor wat erna kwam. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `01:17:26`
+- **Ontwikkel passies en praat er enthousiast over.** — Het toont groei en perspectief, ook als je nu weinig verdient. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:20:20`
 - **Geef lof en maak duidelijk dat je meer verwacht.** — Hij heeft die lof nodig om naar het volgende niveau te gaan (zoals zijn vader deed). — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `39:08`
 - **Stel kennismakingsvragen over niveau 2 pas nadat niveau 1 is geslaagd.** — Doelen activeren dopamine en motivatie en laten mensen zich gehoord voelen. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `30:30`
 
@@ -68,8 +71,9 @@ afleveringen: 18
 - Zelfvertrouwen bouw je door de sprong te nemen, niet door erop te wachten: je wordt klaar door situaties aan te gaan waarin je nog niet uitblinkt. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:17:14`
 - Basering van je identiteit op wat je denkt dat waar is maakt ongelijk toegeven bedreigend; baseer je identiteit op waarden (zoals nieuwsgierigheid) dan is van mening veranderen groei. Houd principes vast en wees flexibel over praktijken en beleid. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:34:22`
 - Zie jezelf als iets dat steeds verandert (becoming): je bent niet de ervaring die je hebt gehad, en wie denkt alles te weten, is volgens haar achterhaald. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:39:01`
+- Zonder voorgeschiedenis in sport wist hij niet hoe je je op een titelgevecht voorbereidt; zijn verloren eerste titelgevecht werd het belangrijkste gevecht van zijn carrière omdat hij daarna alles wat hij leerde toepaste. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `01:17:26`
 - Zijn vader wees na een wedstrijd met twee of drie doelpunten juist op wat slechter ging. Daardoor leerde Fernandes jong met kritiek omgaan: het doet geen pijn, verandert zijn gedrag niet, maar laat hem zien wat te verbeteren valt. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `03:38`
 - Vragen over doelen en groei ('wat wil je altijd al leren?', 'wat is je grootste doel nu?') activeren dopamine en toekomstig zelf; gebruik tijdsankers zoals verjaardag, nieuwjaar of een nieuw kwartaal. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `30:30`
 
 ## Verwant
-[[Resilience]], [[Confidence]], [[Motivation]], [[Leadership]], [[Mental health]], [[Parenting]], [[Trust]], [[Identity]], [[Purpose]], [[Communication]], [[Hedonic adaptation]], [[Imposter syndrome]], [[Failure]], [[Relationships]], [[Active listening]]
+[[Resilience]], [[Confidence]], [[Mental health]], [[Motivation]], [[Leadership]], [[Parenting]], [[Communication]], [[Purpose]], [[Failure]], [[Relationships]], [[Identity]], [[Trust]], [[Social media]], [[Exercise]], [[Hedonic adaptation]]

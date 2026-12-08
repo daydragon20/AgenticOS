@@ -13,4 +13,4 @@ afleveringen: 1
 - **Lees Taleb en bestudeer toegepaste statistiek.** — AI kan je niet een voortdurende stroom gezond verstand geven bij real-time beslissingen. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:34:46`
 
 ## Verwant
-[[Preferred stock]], [[Purpose]], [[Engineering]], [[Real estate]], [[Exercise]], [[Artificial intelligence]], [[First-mover advantage]], [[Credibility]], [[Social environment]], [[Digital transformation]], [[S-curve]], [[Time horizon]], [[Attitude]], [[Free market]], [[Capital asset]]
+[[Preferred stock]], [[Long-termism]], [[Focus]], [[Digital channels]], [[S-curve]], [[Virality]], [[Bitcoin]], [[Moat]], [[Credibility]], [[Convertible bond]], [[Product-market fit]], [[Keeping promises]], [[Compound interest]], [[Entrepreneurship]], [[Think for yourself]]

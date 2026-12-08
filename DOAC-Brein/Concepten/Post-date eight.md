@@ -19,4 +19,4 @@ afleveringen: 1
 - **Post-date eight**: Vraag na de date: lachten we samen? → Voel ik me gewenst in hun nabijheid? → Geeft de persoon me meer of minder energie? → Welke kant van mij brengt de persoon naar boven? → Vergelijk na elke date of je interesse stijgt. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `1:21:39`
 
 ## Verwant
-[[Anxious-avoidant loop]], [[Partial reward schedule]], [[Alcohol]], [[Secure attachment]], [[Ick]], [[Deactivating strategies]], [[Distraction]], [[Communication]], [[Hedonic adaptation]], [[Authenticity]], [[Storytelling]], [[Conflict resolution]], [[Digital body language]], [[Pet peeve vs deal breaker]], [[Attachment style]]
+[[Mindset]], [[Slow burn]], [[Optimal stopping]], [[Authenticity]], [[Gratitude]], [[Flooding]], [[Digital body language]], [[Deactivating strategies]], [[Vulnerability]], [[Dating apps]], [[Storytelling]], [[Hedonic adaptation]], [[Conflict resolution]], [[Decide, don't slide]], [[Attachment style]]

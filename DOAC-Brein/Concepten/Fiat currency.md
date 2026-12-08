@@ -17,4 +17,4 @@ afleveringen: 1
 - Er zijn meerdere winnaars: goud, S&P, tech-aandelen en Bitcoin. Maar wie in een land met instortende valuta woont (Turkije, Argentinië, Brazilië, Mexico, Venezuela, Afrika), heeft geen toegang tot goud, S&P of QQQ; Bitcoin is daar de realistische optie, en in een oorlogsgebied omdat je het niet door een checkpoint hoeft te dragen. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `16:04`
 
 ## Verwant
-[[Preferred stock]], [[Purpose]], [[Engineering]], [[Real estate]], [[Exercise]], [[Artificial intelligence]], [[First-mover advantage]], [[Credibility]], [[Social environment]], [[Digital transformation]], [[S-curve]], [[Time horizon]], [[Attitude]], [[Free market]], [[Capital asset]]
+[[Preferred stock]], [[Long-termism]], [[Focus]], [[Digital channels]], [[S-curve]], [[Virality]], [[Applied statistics]], [[Bitcoin]], [[Moat]], [[Credibility]], [[Convertible bond]], [[Product-market fit]], [[Keeping promises]], [[Compound interest]], [[Entrepreneurship]]

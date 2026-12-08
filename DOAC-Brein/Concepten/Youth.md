@@ -12,4 +12,4 @@ afleveringen: 1
 - Jongeren zien de voordelen van hun jeugd niet: energie op je twintigste is een enorm voordeel ten opzichte van wie ouder is. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:35:04`
 
 ## Verwant
-[[Mental health]], [[Purpose]], [[Delegation]], [[Innovation]], [[Character]], [[Communication]], [[Hedonic treadmill]], [[Parenting]], [[Authenticity]], [[Creativity]], [[Friendship]], [[Career]], [[Entitlement]], [[Confidence]], [[Specialization]]
+[[Authenticity]], [[Novelty]], [[Skin]], [[Agency]], [[Entrepreneurship]], [[Communication]], [[Regret]], [[Community]], [[Anxiety]], [[Alcohol]], [[Self-image]], [[Creativity]], [[Career]], [[Loneliness]], [[Delegation]]

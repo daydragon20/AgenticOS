@@ -1,13 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 6
 ---
 # Bitcoin
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens hem een store of value en de pop-cultuurversie van goud voor jongere generaties. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
+- Schaars digitaal bezit (max 21 miljoen) en volgens Pal de veilige basis van een cryptoportefeuille. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]]
+- Door Wood gezien als nieuwe activaklasse, digitaal goud en mogelijk wereldwijd monetair systeem; ARK-doelkoers 1,5 miljoen dollar in 2030. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]]
+- Voor O'Leary een soort digitaal goud waarbij je door de volatiliteit heen moet leven. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
 - Door Dalio voor ± 1% van zijn portefeuille gebruikt; hij geeft de voorkeur aan goud vanwege privacy, controle en overheidsingrijpen. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 - Digitaal, versleuteld kapitaal dat met een privésleutel aan een persoon, bedrijf of land is gebonden en dat sterkere partijen niet kunnen afpakken; schaars (21 miljoen). — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]]
 
@@ -19,6 +22,17 @@ afleveringen: 3
 ## Inzichten
 - Alle grote valuta worden tegelijk gedevalueerd door geldprinten van politici; op een horizon van tien jaar is cash de gevaarlijkste asset class en zijn kwaliteitsassets zoals aandelen en bitcoin aantrekkelijk, met tactisch cash als buffer voor crashes. ⚠️ — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `1:37:08`
 - Bitcoin is volgens hem een store of value, de pop-cultuurversie van goud voor een tienjarige; het goud-argument (geen intrinsieke waarde, maar een afspraak van de maatschappij) geldt ook voor bitcoin. ⚠️ — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `1:38:41`
+- Vergelijking van rendementen: S&P 500 circa 10-11% per jaar, Nasdaq circa 18%, Bitcoin sinds 2011 circa 145% per jaar ondanks drie dalingen van 80%; volgens Pal is de S&P 500 daarom je tijd niet waard voor wie snel wil bouwen. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `22:17`
+- Blockchain schept digitale schaarste: een digitaal object kan niet gekopieerd worden, en schaarste geeft waarde. Bitcoin is beperkt tot 21 miljoen. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:11:26`
+- Bitcoin is deelbaar (je kunt een fractie kopen) en volgens Pal de enige wereldwijd gelijkwaardige asset: dezelfde in Nigeria als in Londen, zonder bank of makelaar. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:15:35`
+- Een prijsvoorspelling geeft valse zekerheid en stopt je eigen werk; Pal doet er niet meer aan. Wel verwacht hij dat de markt in tien jaar enorm groeit; zijn eerste Bitcoin-stuk in 2012-13 noemde 1 miljoen bij een prijs van 200 en zei dat zelfs 90% fout nog de beste trade ooit was. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:41:35`
+- Bitcoin kan de drie rollen van geld vervullen (ruilmiddel, waardeopslag, rekeneenheid). Art Laffer noemde het wat hij had gewacht sinds de VS in 1971 het gouden standaardvenster sloot. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `41:26`
+- Bitcoin is een nieuwe activaklasse omdat het zich anders gedraagt dan andere activa en dus diversificatie biedt. Instituten moeten het overwegen omdat ze elkaar beconcurreren: zet er één in, dan moeten de anderen volgen. ⚠️ — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `44:07`
+- Het aanbod van Bitcoin is eindig (21 miljoen), terwijl instituten met biljoenen beheer net beginnen te kopen sinds de goedkeuring van de spot-ETF. Om aan die vraag te voldoen moet iemand verkopen, wat de prijs opdrijft. ⚠️ — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `45:11`
+- Bitcoin en stablecoins zijn belangrijk voor opkomende markten waar beleidsmakers geen fiscale of monetaire discipline tonen en burgers een verzekering nodig hebben, zoals in Venezuela. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `47:50`
+- Bitcoin is volatiel, maar wordt minder volatiel naarmate meer beleggers het aanhouden. Het is gebouwd op het grootste computernetwerk ter wereld, en de basislaag is volgens Wood sinds 2009 niet gehackt. ⚠️ — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `48:54`
+- Ethereum en Solana zijn samen met Bitcoin de grote drie. Wood verwacht dat alle drie slagen, Bitcoin het meest, en dat de meeste van de miljoenen andere cryptoactiva uiteindelijk verdwijnen. ⚠️ — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `1:02:34`
+- Het stablecoin-wetsvoorstel (Genius Act) maakt van crypto een betaalmiddel: een overboeking in USDC duurt minder dan een seconde en kost een fractie van de huidige 200 basispunten en een week wachten. Dat verschilt van speculeren met Bitcoin. Hij verwacht dat crypto de twaalfde S&P-sector wordt. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:00:34`
 - Hard money (goud) is geld dat niet geprint kan worden; bitcoin kan door quantum computing of overheidsingrijpen worden bedreigd of belast, en centrale banken willen goud, geen bitcoin. ⚠️ — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `28:43`
 - Cash is permissiegeld: je kunt het niet vrij over grenzen brengen (luchthaven), de bank beslist of je het terugkrijgt en rapporteert grote opnames aan de overheid; internationale overschrijvingen hebben toestemming van meerdere banken nodig. Bitcoin kan met een privésleutel in seconden overal heen zonder tussenpartij. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `05:08`
 - De kern van Bitcoin volgens Saylor: economische energie omzetten naar digitale vorm en strak binden aan persoon, gezin, bedrijf of land, zodat een machtiger partij het niet kan afnemen; dat beschermt de kleine en zwakke. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `04:06`
@@ -33,4 +47,4 @@ afleveringen: 3
 - Kapitaal dat je overal mee naartoe kunt nemen heeft voordeel boven Airbnb/vastgoed (aan een stad gebonden, onderhoud, risico) en afzonderlijke aandelen (angst, veel mislukkingen). — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:33:12`
 
 ## Verwant
-[[Inflation]], [[Entrepreneurship]], [[Purpose]], [[Artificial intelligence]], [[Leverage]], [[Diversification]], [[Education]], [[Alcohol]], [[Psychedelics]], [[Mental health]], [[Visualization]], [[Aging]], [[Technological change]], [[Sleep]], [[Scaling]]
+[[Entrepreneurship]], [[Artificial intelligence]], [[Inflation]], [[Compound interest]], [[Leverage]], [[Career]], [[Diversification]], [[Nature]], [[Longevity]], [[Community]], [[Work-life balance]], [[Purpose]], [[Debt]], [[Risk]], [[Goal setting]]

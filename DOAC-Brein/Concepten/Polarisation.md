@@ -13,4 +13,4 @@ afleveringen: 1
 - Het debat is gepolariseerd: je mag je niet vergissen in woorden, anders volgt 'othering' of 'toe-eigening'-kritiek, en aan de andere kant staan xenofobie en racisme. Hij mist een gemoedelijk gesprek in het midden en vindt dat controversiële onderwerpen nauwelijks meer besproken kunnen worden. ⚠️ — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `40:26`
 
 ## Verwant
-[[Mental health]], [[Jealousy]], [[Purpose]], [[Education system]], [[Communication]], [[Hedonic adaptation]], [[Preventive therapy]], [[Authenticity]], [[Self-fulfilling prophecy]], [[Independence]], [[Building blocks]], [[Altruism]], [[Confidence]], [[Skill]], [[Narrative control]]
+[[Authenticity]], [[Control]], [[Social comparison]], [[Long-term success]], [[Human connection]], [[Social media]], [[Extrinsic motivation]], [[Online anonymity]], [[Loss of control]], [[Communication]], [[Regret]], [[Advice]], [[Reality TV]], [[Anxiety]], [[Echo chamber]]

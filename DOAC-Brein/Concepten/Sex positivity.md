@@ -16,4 +16,4 @@ afleveringen: 1
 - Seksualiteit is niet slecht; problematisch zijn het ontbreken van toestemming, misbruik en gedrag waar je achteraf spijt van hebt. Vraag jezelf of je iets doet vanuit een traumarespons of omdat je het echt wilt. — [[0257 - Queer Eye Star Opens Up About Hitting Rock Bottom Jonathan Van Ness]] `32:28`
 
 ## Verwant
-[[12-step program]], [[Mindfulness]], [[Internal Family Systems]], [[Secure attachment]], [[Relationships]], [[Grief]], [[Boundaries]], [[Rock bottom]], [[Pets]], [[Authenticity]], [[Sexual abuse]], [[Creativity]], [[Sex addiction]], [[Trauma]], [[PACT therapy]]
+[[Allyship]], [[Authenticity]], [[Harm reduction]], [[Addiction]], [[Vulnerability]], [[Pets]], [[Sexual abuse]], [[Therapy]], [[Relationships]], [[Window of tolerance]], [[Sex addiction]], [[Internal Family Systems]], [[Secure attachment]], [[Trauma]], [[Negativity bias]]

@@ -25,4 +25,4 @@ afleveringen: 2
 - **CBT-I (cognitieve gedragstherapie voor insomnie)**: Pak bewuste angst en frustratie rond slapen aan. → Gebruik ontspanningstechnieken om de arousal bij het naar bed gaan te verminderen. → Beperk tijd in bed tot de werkelijk geslapen tijd (bijvoorbeeld 6 uur in bed bij 6 uur slaap). → Blijf het schema volhouden ook als de eerste nachten slecht zijn; slaapdruk bouwt zich op. → Breid de tijd in bed geleidelijk uit naarmate slaap verbetert. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:06:12`
 
 ## Verwant
-[[Circadian rhythm]], [[Alcohol]], [[Sleep]], [[Melatonin]], [[Alzheimer's disease]], [[Sleep deprivation]], [[Sleep hygiene]], [[Trauma]], [[Insulin resistance]], [[Chronotype]], [[Glymphatic system]], [[Insomnia]], [[REM sleep]], [[Blue light]], [[Obesity]]
+[[Glymphatic system]], [[Blue light]], [[Sleep]], [[Sleep deprivation]], [[Insomnia]], [[Circadian rhythm]], [[Trauma]], [[Alcohol]], [[Alzheimer's disease]], [[REM sleep]], [[Melatonin]], [[Insulin resistance]], [[Chronotype]], [[Sleep hygiene]], [[Deep sleep]]

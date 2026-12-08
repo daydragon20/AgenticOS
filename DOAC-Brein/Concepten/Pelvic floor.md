@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Pelvic floor
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bekkenbodem: spieren in het bekken die organen ondersteunt en betrokken is bij plassen, ontlasting, orgasme en seksuele functie; kan te zwak, te gespannen of ongecoördineerd zijn. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]]
 - Een te gespannen bekkenbodem kan plas-, scrotale en seksuele klachten geven; overtrainen is af te raden zonder probleem. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]]
+- De PC-spier (pubococcygeus), het kegelgebied, wordt in de ME breath samengeknepen om opwinding te remmen. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]]
 - Spiergroep in het bekken die bij seks moet kunnen ontspannen en samentrekken; problemen geven pijn, verminderde opwinding of orgasmeproblemen. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - Een hangmat van spieren die organen op hun plek houdt; bij vrouwen mechanisch kwetsbaarder door drie openingen, hormonen en zwangerschap. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
@@ -17,6 +18,7 @@ afleveringen: 4
 - **Ga naar een bekkenbodemfysiotherapeut bij klachten.** — Het kan te zwak of te gespannen zijn; een professional beoordeelt dat. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:32:34`
 - **Laat plasklachten onderzoeken door je huisarts of uroloog.** — Kan prostaatvergroting zijn, maar ook een te gespannen bekkenbodem. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:10:27`
 - **Werk bij ontspannen bekkenbodemklachten met een bekkenbodemtherapeut.** — Een te gespannen bekkenbodem geeft plas- en scrotale klachten. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:04:46`
+- **Pas de ME-breath toe tegen te snel klaarkomen.** — Het leert ejaculatory choice; het is een lichaamstechniek zoals autorijden of golf. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `1:02:53`
 - **Vraag een gespecialiseerde arts bij pijn bij seks en laat je diagnosticeren.** — Je verdient een diagnose; oorzaken liggen in huid, spieren, zenuwen, endometriose of hormonen en je gynaecoloog is vaak niet getraind. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `49:11`
 - **Laat een bekkenbodemfysiotherapeut je onderzoeken bij pijn, orgasmeproblemen of verminderde opwinding.** — Spieren moeten bij seks kunnen ontspannen en samentrekken. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `55:20`
 - **Laat de vrouw eerst klaarkomen, zeker bij penetratie.** — Orgasme geeft bekkenbodemontspanning, maakt penetratie prettiger en vrouwen kunnen meerdere orgasmes hebben. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `1:27:23`
@@ -34,6 +36,7 @@ afleveringen: 4
 - Een 'losse' vagina komt niet van veel seks maar van zwakke bekkenbodem door kinderen, neurologische aandoeningen, bindweefselziekten of staan; orgasme versterkt juist de bekkenbodem. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:28:27`
 - Zwakke bekkenbodem veroorzaakt stress-incontinentie en prolaps; bij mannen is een minder krachtige ejaculatie het meest voorkomende teken. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:29:28`
 - Een te gespannen bekkenbodem kan plasdrang, urgentie, scrotale pijn en seksuele klachten geven. Bekkenbodemtherapeuten leren ontspannen en versterken. Zonder klacht afraden: overtrainen kan juist problemen geven ('the enemy of good is better'). — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:04:16`
+- De vagina is geen binnenstebuiten gekeerde penis en houdt niet van stijf piston-achtig wrijven; ontspannen bekkenbeweging versnelt de zaadlozing niet en voelt voor haar goed. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `1:04:26`
 - Pijn bij seks is niet normaal: tot 75% van de vrouwen heeft het ooit (10-20% chronisch in de VS, in de menopauze 20% tot bijna de helft); oorzaken zijn huid, bekkenbodemspieren, zenuwen (bijv. rug), endometriose of hormonen. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `47:39`
 - De bekkenbodem moet bij seks kunnen ontspannen (voor penetratie) en samentrekken (voor orgasme); disfunctie kan pijn, zwakker of pijnlijk orgasme, minder zwelling en verminderde gevoeligheid geven. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `52:45`
 - Vibratie op de clitoris helpt bloedtoevoer en opwinding; een staaf kan ook spanning in bekkenbodemspieren verminderen. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `1:00:00`
@@ -42,6 +45,7 @@ afleveringen: 4
 
 ## Protocollen
 - **Bekkenbodemoefening (Kegel) stap voor stap**: Lokaliseer de spieren: stop plassen, til je penis zonder aanraken of houd een wind op. → Knijp 5 seconden aan en ontspan 5 seconden (rep). → Begin liggend zodat alleen die spieren werken. → Ga zodra het lukt naar zittend, dan staand of overal. → Doe niet te veel en zorg voor echte ontspanning; bij pijn stoppen en professionele hulp zoeken. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:30:30`
+- **ME-breath (ejaculatory choice)**: Knijp de PC-spier samen. → Gebruik de 'cool draw'-ademhaling (Taoïstisch). → Maak een ontspannen bekkenrotatie in plaats van piston-beweging. → Oefen eerst tijdens masturbatie met trage tijd. → Pas het toe tijdens vrijen en blijf aanwezig, uit je hoofd. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `1:03:24`
 
 ## Verwant
-[[Sleep]], [[Testosterone]], [[Cortisol]], [[Pornography]], [[Sex therapy]], [[Responsive desire]], [[Sperm count]], [[Clitoris]], [[Erectile dysfunction]], [[GLP-1]], [[Menopause]], [[Penile health]], [[Mindfulness]], [[Foreplay]], [[Relationships]]
+[[Sleep]], [[Pornography]], [[Cortisol]], [[Testosterone]], [[Sex education]], [[Sex therapy]], [[Erectile dysfunction]], [[Sperm count]], [[Clitoris]], [[Responsive desire]], [[Foreplay]], [[GLP-1]], [[Orgasm gap]], [[Communication]], [[Menopause]]

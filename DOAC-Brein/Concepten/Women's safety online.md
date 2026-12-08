@@ -18,4 +18,4 @@ afleveringen: 1
 - **Bumble-spelregel: vrouwen eerst, 24 uur**: Alleen vrouwen mogen het eerste bericht sturen in een match. → Ze hebben 24 uur om te reageren, anders verloopt de match (Assepoester-principe). → Mannen kunnen één keer per dag verlengen om de aandacht te vangen. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `1:17:05`
 
 ## Verwant
-[[Naivety]], [[Guerrilla marketing]], [[Purpose]], [[Network effect]], [[Brand building]], [[Loneliness]], [[Postpartum depression]], [[Sleep]], [[Perspective taking]], [[Authenticity]], [[Self-compassion]], [[Cyberbullying]], [[Leadership]], [[Nature vs nurture]], [[Gender equality]]
+[[Guerrilla marketing]], [[Authenticity]], [[Influencer marketing]], [[Sleep]], [[Risk taking]], [[Vulnerability]], [[Naivety]], [[Product-market fit]], [[Nature vs nurture]], [[Trauma]], [[First principles thinking]], [[Work-life balance]], [[Perspective taking]], [[Cyberbullying]], [[Brand building]]

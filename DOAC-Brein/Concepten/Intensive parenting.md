@@ -16,4 +16,4 @@ afleveringen: 1
 - Moeders besteden nu meer tijd aan kinderzorg dan in 1980 door intensief ouderschap, terwijl ze tegelijk volledig 'aan' moeten zijn op het werk (hustle culture). Dat verklaart de mentale crisis. — [[0149 - How I Taught Millions Of Women The Most Important Skill Girls Who Code Fo]] `54:25`
 
 ## Verwant
-[[Paid leave]], [[Mental health]], [[Social entrepreneurship]], [[Boundaries]], [[Sleep]], [[Storytelling]], [[Leadership]], [[Career]], [[Imposter syndrome]], [[Systemic change]], [[Risk taking]], [[Hustle culture]], [[Representation]], [[Failure]], [[Gender gap]]
+[[Mental health]], [[Sleep]], [[Risk taking]], [[Storytelling]], [[Social entrepreneurship]], [[Systemic change]], [[Imposter syndrome]], [[Childcare]], [[Bhagavad Gita]], [[Hiring]], [[Failure]], [[Career]], [[Gender gap]], [[Boundaries]], [[Representation]]

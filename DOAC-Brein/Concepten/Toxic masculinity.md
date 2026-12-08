@@ -25,4 +25,4 @@ afleveringen: 3
 - 'Toxic femininity' zou volgens hem neerkomen op relationele pesterijen en uitsluiting (Mean Girls), versterkt door sociale media; maar etiketten met 'toxic' ervoor zijn intellectueel en cultureel een slechte zet. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:26:21`
 
 ## Verwant
-[[Fatherhood]], [[Trauma]], [[Forgiveness]], [[Authority]], [[Child sexual abuse]], [[Mental health]], [[Technologie & AI]], [[Communicatie & invloed]], [[Racism]], [[Self-care]], [[Psychologie & gedrag]], [[Relaties & liefde]], [[Conflict resolution]], [[Safe space]], [[Leadership]]
+[[Fatherhood]], [[Trauma]], [[Mental health]], [[Addiction]], [[Vulnerability]], [[Safe space]], [[Football]], [[Self-care]], [[Forgiveness]], [[Conflict resolution]], [[Identity]], [[Active listening]], [[Sport & topprestatie]], [[Technologie & AI]], [[Shame]]

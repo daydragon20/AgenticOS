@@ -14,4 +14,4 @@ afleveringen: 1
 - AI is nog niet goed genoeg om zijn theorie te beoordelen: het napraat nog mensen en hij herkent individuele collega's in antwoorden. AI moet voorbij de mens gaan voordat het onafhankelijk kan oordelen. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:19:07`
 
 ## Verwant
-[[Transhumanism]], [[Prompt engineering]], [[Geopolitics]], [[Artificial intelligence]], [[AI safety]], [[Hypocrisy budget]], [[Parenting]], [[Self-compassion]], [[Special access program]], [[Agentic AI]], [[Leadership]], [[Peer review]], [[Labor market]], [[Maatschappij]], [[Artificial life]]
+[[Air gap]], [[Special access program]], [[Nuclear weapons]], [[Maatschappij]], [[Geopolitics]], [[Managed reality]], [[Labor market]], [[Transhumanism]], [[Wetenschap]], [[Race dynamics]], [[Capitalism]], [[Universal basic income]], [[AI safety]], [[Prompt engineering]], [[Parenting]]

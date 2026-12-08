@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 15
 ---
 # Deliberate practice
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Jarenlange saaie, herhaalde oefening is de enige weg naar vaardigheid; geen shortcuts. — [[0079 - Russell Kane How To Build Confidence & Stay Young]]
@@ -16,6 +16,7 @@ afleveringen: 14
 - Elke sessie een klein stapje beter worden; ook honderden of duizenden keren dezelfde trick herhalen en alle varianten onderzoeken. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]]
 - Veel herhalingen met snelle feedback, bij voorkeur met mentor, om een vaardigheid snel op te bouwen. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]]
 - Gerichte, bewuste oefening waar de vaardigheid daadwerkelijk wordt opgebouwd, niet in onderzoek. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
+- De theorie dat expertise alleen voortkomt uit veel inspannende, foutcorrigerende oefening; Epstein vindt dat ze buiten voorspelbare, 'kind-domeinen te veel wordt overschat. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]]
 - Train afwerken en passes in de laatste derde als je moe bent, zodat je brein in de laatste 20 minuten blijft werken. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
 - Je wordt goed in wat je veel tijd geeft, niet per se in je passie; beter worden voedt zelfvertrouwen en leerhonger. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 - Hij behandelde stand-up als een echte baan van acht uur per dag, zeven dagen per week, en telde bij concurrenten hoeveel lachers ze in een set haalden. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
@@ -32,6 +33,7 @@ afleveringen: 14
 - **Als je ouder wordt, verlegg je focus naar lage-impact technische vaardigheden om gezond door te kunnen gaan.** — Het houdt hem gezond en hij houdt van doorgaan. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `42:16`
 - **Doe een periode hoog-volume sales en stel jezelf bloot aan veel afwijzing.** — Veel herhaling en snelle feedback bouwen de vaardigheid en leren je met afwijzing om te gaan; het helpt later bij marketing en teamcommunicatie. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `39:45`
 - **Beperk onderzoek en begin snel met gerichte oefening.** — De vaardigheid ontstaat in oefening. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:49:38`
+- **Faal bewust in ongeveer 15-20% van je oefentijd.** — Zonder falen zit je niet in je zone van optimale uitdaging en leer je minder snel. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `26:52`
 - **Train de gevoelige onderdelen als je moe bent.** — In de laatste 20 minuten van de wedstrijd werkt je hoofd langzamer; zo wen je brein en lichaam eraan. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `59:50`
 - **Word echt goed in één ding en bouw daar je bedrijf op.** — Als je uitblinkt gaan deuren open en kun je er een bedrijf van maken. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `12:07`
 - **Behandel je roeping als een echte baan.** — Zo kan geen concurrent je bijbenen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:02:54`
@@ -72,6 +74,13 @@ afleveringen: 14
 - De 10.000-uren-regel (Anders Ericsson) betreft meesterschap in zeer competitieve prestatieactiviteiten, zoals eerste viool in een orkest; de meeste volwassen leerdoelen zijn iets nieuws voor het eerst kunnen, waarvoor 20 uur volstaat. ⚠️ — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:42:21`
 - Doe slechts genoeg onderzoek voor context en begin dan met gerichte oefening; de vaardigheid ontstaat in oefenen, niet in onderzoeken. Veel mensen blijven in onderzoek hangen uit ongemak. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:49:06`
 - Benadruk kwantiteit en snelheid vroeg: veel nummers niet perfect spelen of mixen leert meer dan één stuk perfect maken, omdat je de gemeenschappelijke fundamenten (akkoorden, tempo) leert. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:57:27`
+- De 10.000-urenregel is gebaseerd op de deliberate-practice-theorie, die ook aanneemt dat talentverschillen niet bestaan en dat twee mensen op hetzelfde niveau evenveel vooruitgaan per oefenuur. Dat laatste (monotonic benefits) is volgens Epstein onwaar. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `15:30`
+- Het gemiddelde zegt niets over individuele spreiding: in schaken duurt het gemiddeld 11.053 uur tot International Master, maar sommigen halen het in 3.000 uur en anderen halen het na 20.000 uur niet. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `16:30`
+- Het oorspronkelijke 1993-onderzoek naar 30 violisten aan een topacademie had beperkt bereik (restriction of range): als je alleen al sterk voorgeselecteerde mensen bestudeert, verdwijnen variabelen die er wel toe doen. Analogie: bij alleen NBA-spelers lijkt lengte niet te helpen of zelfs negatief te correleren. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `18:08`
+- Het onderzoek rapporteerde alleen gemiddelden; na Epsteins kritiek bleek uit latere data dat er geen volledige overeenkomst was: sommigen met minder oefening waren beter dan sommigen met meer, met enorme individuele variatie en andere factoren zoals slaap (topgroep sliep ongeveer 60 uur per week). — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `20:13`
+- Als je bij iets dat je oefent niet ongeveer 15-20% van de tijd faalt, zit je niet in je zone van optimale uitdaging en word je niet zo snel beter als mogelijk. ⚠️ — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `26:52`
+- Anders Ericsson erkende in zijn eigen boek dat het 10.000-uurskader geldt voor taken waarvan we exact weten hoe je goed wordt en waar een coach elke fout kan corrigeren; programmeren, managen en ondernemen vallen daar buiten. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `51:15`
+- Talent bij de start (baseline) is soms gecorreleerd met hoe snel je verbetert, maar vaak niet. Trainability (hoe je op training reageert) is volgens Epstein belangrijker dan baseline-talent, en verschilt per persoon net als medicijnen; je moet dus experimenteren met trainingen die bij je passen. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:43:16`
 - Hij traint altijd op 100% en doet extra als de training niet genoeg was. Hij oefent afwerken en passes in de laatste derde juist als hij moe is, zodat zijn lichaam en brein in de laatste 20 minuten blijven werken. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `59:19`
 - Om miljonair te worden moet je echt goed zijn in iets (verkopen, programmeren, tekenen, creëren) en dat tot een bedrijf maken; zonder echte vaardigheid lukt geen bedrijf. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `11:06`
 - Je wordt goed in waar je tijd aan besteedt, niet in je passie. Als je merkt beter te zijn dan de mensen om je heen stijgt je zelfvertrouwen en leerhonger. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `12:38`
@@ -92,4 +101,4 @@ afleveringen: 14
 - **Concurrentie passeren op lachers**: Schrijf de namen op van ongeveer 300 werkende concurrenten → Tel in hun set van 15 minuten hoe vaak er gelachen wordt → Doel: meer lachers in dezelfde tijd → Schrap iemands naam pas als je hem voorbij bent — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:01:51`
 
 ## Verwant
-[[Resilience]], [[Perfectionism]], [[Mental health]], [[Fame]], [[Parenting]], [[Leadership]], [[Happiness]], [[Entrepreneurship]], [[Creativity]], [[Sales]], [[Self-awareness]], [[Public speaking]], [[Hedonic adaptation]], [[Motivation]], [[Habit]]
+[[Resilience]], [[Entrepreneurship]], [[Perfectionism]], [[Creativity]], [[Mental health]], [[Parenting]], [[Happiness]], [[Fame]], [[Leadership]], [[Sales]], [[Self-awareness]], [[Habit]], [[Hedonic adaptation]], [[Public speaking]], [[Motivation]]

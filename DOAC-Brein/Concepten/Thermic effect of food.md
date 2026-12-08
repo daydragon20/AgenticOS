@@ -14,4 +14,4 @@ afleveringen: 1
 - Thermisch effect verschilt per macro: vet 0-3 procent, koolhydraten 5-10 procent (afhankelijk van vezels) en eiwit 70-80 procent. Dus niet elke calorie levert evenveel netto energie, maar het blijft binnen de energiebalans. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `37:32`
 
 ## Verwant
-[[Sarcopenia]], [[Artificial sweetener]], [[Mindfulness]], [[Adherence]], [[Creatine]], [[Exercise]], [[Ketogenic diet]], [[Basal metabolic rate]], [[Visceral fat]], [[Progressive overload]], [[Sleep]], [[Motivation]], [[NEAT]], [[Binge eating]], [[Appetite regulation]]
+[[Sleep]], [[Calorie deficit]], [[Basal metabolic rate]], [[Accountability]], [[Hypertrophy]], [[Gut microbiome]], [[Load management]], [[Progressive overload]], [[Visceral fat]], [[Habit identity]], [[Intermittent fasting]], [[NEAT]], [[Healthy user bias]], [[Trauma]], [[GLP-1 agonist]]

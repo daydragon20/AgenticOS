@@ -31,4 +31,4 @@ afleveringen: 2
 - **Gym Launch licentie-verkoop (hoe het ontstond)**: Neem je interne trainings- en sales-materiaal → Maak een white-label landingspagina voor de gym → Licentieer geteste advertenties (video's en teksten) en leer ze die te draaien → Verkoop het pakket (6.000 tot 12.000 dollar in het begin) → Laat de gym zelf de verkoper en consulten doen, zodat hun marge hoog is — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `28:39`
 
 ## Verwant
-[[Value equation]], [[Expectation]], [[Negative motivation]], [[Sales]], [[Hedonic adaptation]], [[Scarcity and urgency]], [[Impulse control]], [[Resilience]], [[Autonomy]], [[Leverage]], [[Skill stacking]], [[Deliberate practice]], [[Market selection]], [[Flow]], [[Niche]]
+[[Value equation]], [[Impulse control]], [[Skill stacking]], [[Capital]], [[Empathy]], [[Expectation]], [[Negative motivation]], [[Hedonic adaptation]], [[Scarcity and urgency]], [[Sales]], [[Autonomy]], [[Leverage]], [[Flow]], [[Input-output thinking]], [[Resilience]]

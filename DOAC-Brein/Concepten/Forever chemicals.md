@@ -13,4 +13,4 @@ afleveringen: 1
 - **Zorg voor gefilterd water en beperk blootstelling aan forever chemicals en microplastics.** — Deze stoffen beschadigen de oxidatieve fosforylering volgens de gast. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:29:05`
 
 ## Verwant
-[[Cachexia]], [[Cancer]], [[Press-pulse strategy]], [[Exercise]], [[Chronic inflammation]], [[Sleep]], [[Ketosis]], [[Glucose]], [[Hyperbaric oxygen therapy]], [[Insulin]], [[Lang leven & veroudering]], [[Microplastics]], [[Metabolic therapy]], [[Metastasis]], [[Glucose Ketone Index]]
+[[Glucose ketone index]], [[Sleep]], [[Fermentation]], [[Hyperbaric oxygen therapy]], [[Reactive oxygen species]], [[Fasting]], [[Cachexia]], [[Warburg effect]], [[Somatic mutation theory]], [[Exercise]], [[Chronic stress]], [[Chemotherapy]], [[Cancer]], [[Ketone bodies]], [[Ketosis]]

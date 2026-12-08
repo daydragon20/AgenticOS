@@ -32,4 +32,4 @@ afleveringen: 3
 - **Basisregel echt voedsel**: Eet wat in de grond groeit (plantaardig). → Eet wat die planten eet (dierlijk). → Laat bewerkt, verpakt voedsel en suiker staan. → Kies binnen dat kader het dieet dat bij je past (carnivoor, keto, Mediterraan, paleo, vegan). — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `39:06`
 
 ## Verwant
-[[Continuous glucose monitor]], [[Sleep]], [[Insulin resistance]], [[Whole food]], [[Gut microbiome]], [[Fasting glucose]], [[Sleep apnea]], [[HDL cholesterol]], [[Supplements]], [[Gary Taubes]], [[Heart disease]], [[Cardio]], [[Visceral fat]], [[Vegan diet]], [[Sugar]]
+[[Continuous glucose monitor]], [[Whole food]], [[Sleep]], [[Insulin resistance]], [[Gut microbiome]], [[Sugar]], [[Cholesterol]], [[HDL cholesterol]], [[Longevity]], [[Visceral fat]], [[Cardio]], [[Triglycerides]], [[Fasting glucose]], [[Metabolic health]], [[Supplements]]

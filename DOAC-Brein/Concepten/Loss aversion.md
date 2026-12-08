@@ -1,14 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 5
 ---
 # Loss aversion
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Verlies weegt zwaarder dan een gelijkwaardige winst (volgens Kahneman en Tversky minstens twee keer); het beeld van verlies bepaalt iemands gedrag. — [[0147 - FBI’s Top Hostage Negotiator The Art Of Negotiating To Get Whatever You W]]
 - Verlies weegt zwaarder dan winst; verklaart waarom mensen blijven in banen en relaties die niet goed zijn (Kahneman). — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
+- Verlies voelt erger dan winst goed voelt; de late fee van Blockbuster voelde als een straf voor de klant. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
+- De neiging om te blijven bij wat je hebt uit angst voor verlies, ook in een baan die niet meer past. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]]
 - Mensen haten verlies; verlies van 10 pond wordt niet goedgemaakt door 10 pond vinden. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
 ## Advies
@@ -20,8 +22,12 @@ afleveringen: 3
 - Verlies weegt zwaarder dan winst (Kahneman en Tversky, prospect theory): minimaal twee keer zo zwaar, mogelijk zelfs tot negen keer, daarom is er geen exact getal. ⚠️ — [[0147 - FBI’s Top Hostage Negotiator The Art Of Negotiating To Get Whatever You W]] `11:53`
 - Verliesaversie gebruiken is een botte vorm van druk: zeg je letterlijk 'je hebt veel te verliezen', dan lijk je zelf een gijzelnemer. Je moet het met empathie doen en de ander zelf laten zien wat er op het spel staat. — [[0147 - FBI’s Top Hostage Negotiator The Art Of Negotiating To Get Whatever You W]] `13:28`
 - Een groot deel van onze externe uitdagingen creëren we zelf door geen grenzen te stellen. Voorbeeld: een vriendin die in een slechte relatie bleef omdat ze samen een appartement deelden, terwijl een kamergenoot ook een optie was. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:17:41`
+- Blockbuster's late fees waren zijn achilleshiel en zaten in het businessmodel, dus ze konden er niet makkelijk van af. Boetes van $3-4 per dag voelden als onterechte straf achteraf. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:09:13`
+- Steven koppelt de late fee aan Kahnemans verliesaversie (verlies weegt zwaarder dan winst; bijvoorbeeld $10 verliezen vraagt 20 of 30 winst om de pijn te compenseren) en aan de peak-end rule: de ervaring bij Blockbuster eindigde met een straf. Randolph vond dat een nieuwe en passende verklaring. ⚠️ — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:09:44`
+- Noah verliet The Daily Show omdat het tijd was en omdat de pandemie hem liet zien dat hij werk boven alles had gezet. Hij wilde meer tijd voor geliefden, Zuid-Afrika, talen en reizen. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:43:46`
+- Loss aversion houdt mensen vast in banen die niet meer passen; je moet iets oud loslaten om iets nieuws vast te pakken. Noah was niet ongelukkig maar wilde zijn leven op iets anders richten. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:46:21`
 - Sunk cost werkt overal: parkeerapp (35 dollar vooruit betaald maar een gratis plek passeren), aandelen en relaties. Let op: wie elke drie weken weggaat doet het verkeerd; het gaat om echte vooruitblik. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `48:11`
 - Verlies pijnlijker dan winst: tien pond verliezen vraagt twintig vinden. Een hypothese is evolutionair (wat je hebt behouden), maar het patroon geldt ook voor wilde dieren die verandering haten. ⚠️ — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `50:16`
 
 ## Verwant
-[[Trauma]], [[Post-traumatic growth]], [[Purpose]], [[Artificial intelligence]], [[Status]], [[Oxytocin]], [[Drama triangle]], [[Guided discovery]], [[Emotion regulation]], [[Mirroring]], [[That's right]], [[Reputation]], [[Mentor advice]], [[Slow thinking]], [[Tactical empathy]]
+[[Trauma]], [[Purpose]], [[Empathy]], [[Emotion regulation]], [[Post-traumatic growth]], [[Gratitude]], [[Status]], [[Sleep]], [[Attachment style]], [[Friendship]], [[Parenting]], [[Artificial intelligence]], [[Creativity]], [[Resilience]], [[Negotiation]]

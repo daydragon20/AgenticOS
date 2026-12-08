@@ -17,4 +17,4 @@ afleveringen: 1
 - Steven wijst op de belastingvrije lening tegen aandelenpositie als manier waarop miljardairs inkomen krijgen zonder belasting; Sanders erkent dat dit gat gesloten kan worden. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `33:05`
 
 ## Verwant
-[[Campaign finance]], [[Scandinavian model]], [[Lobbying]], [[Artificial intelligence]], [[Minimum wage]], [[Healthcare]], [[Leadership]], [[Automation]], [[Income inequality]], [[Oligarchy]], [[Medicare for All]], [[Corporate media]], [[Presidential veto]], [[Superintelligence]], [[Democracy]]
+[[Lobbying]], [[Campaign finance]], [[Privacy]], [[Wealth tax]], [[Oligarchy]], [[Income inequality]], [[Minimum wage]], [[Democracy]], [[Healthcare]], [[Artificial intelligence]], [[Automation]], [[Medicare for All]], [[Scandinavian model]], [[Populism]], [[Corporate media]]

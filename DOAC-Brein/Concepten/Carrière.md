@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Carrière
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 
@@ -19,6 +19,7 @@ afleveringen: 4
 - Een carrière-expert hoeft niet te managen om meer te verdienen. Shopify betaalt senior individuele bijdragers hetzelfde als een senior manager, zodat goede ambachtslieden niet gedwongen worden om te stoppen met wat ze goed kunnen. — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `20:12`
 - Het duurde vijf jaar na het visioen voordat ze geld kon verdienen met acteren; ze schreef haar eerste toneelstuk op 21, dat een prijs won, en besefte dat ze haar eigen materiaal moest schrijven omdat niemand haar als dramatische actrice zag. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `39:19`
 - Voor Bridesmaids kreeg ze 3.500 dollar, waarvan ze het meeste aan de vakbond betaalde; ze leefde een jaar op ongeveer 60 dollar per week in LA voordat de film uitkwam. Daarna boekte ze zes films, waaronder Pitch Perfect. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `50:10`
+- Veel van je uitkomsten in werk en relaties komen neer op hoe je communiceert: iemand met een geweldig cv zonder communicatievermogen krijgt de baan niet, en wie zijn behoeften niet kan uitspreken blijft in dezelfde relatiepatronen zitten. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `05:42`
 
 ## Verwant
-[[Self-awareness]], [[Prioritization]], [[Imposter syndrome]], [[Resilience]], [[Geluk]], [[Parenting]], [[Hobbies]], [[Comfort zone]], [[Earning potential]], [[Relationships]], [[Sales]], [[Optimism]], [[Social comparison]], [[Acceptance]], [[Hedonic adaptation]]
+[[Parenting]], [[Gratitude]], [[Prioritization]], [[Relationships]], [[Sales]], [[Imposter syndrome]], [[Self-awareness]], [[Resilience]], [[Geluk]], [[Trigger]], [[Vulnerability]], [[Communication]], [[Ambition]], [[Addiction]], [[Meaning of life]]

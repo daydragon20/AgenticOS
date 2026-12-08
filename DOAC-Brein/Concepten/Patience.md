@@ -43,4 +43,4 @@ afleveringen: 8
 - **Drie uur naar een schilderij kijken**: Kies een schilderij → Ga drie uur op een bankje voor het werk zitten → Maak eventueel aantekeningen maar sta niet op → Houd het ongemak van het eerste uur vol en zie wat je eerder miste — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]] `1:00:45`
 
 ## Verwant
-[[Parenting]], [[Grief]], [[Authenticity]], [[Creativity]], [[Resilience]], [[Entrepreneurship]], [[Happiness]], [[Mental health]], [[Leadership]], [[Fear]], [[Work-life balance]], [[Gratitude]], [[Social media]], [[Therapy]], [[Persistence]]
+[[Parenting]], [[Authenticity]], [[Creativity]], [[Grief]], [[Resilience]], [[Entrepreneurship]], [[Happiness]], [[Gratitude]], [[Mental health]], [[Social media]], [[Work-life balance]], [[Fear]], [[Leadership]], [[Persistence]], [[Therapy]]

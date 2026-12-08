@@ -3,10 +3,10 @@ type: thema
 ---
 # Geld & beleggen
 
-31 afleveringen.
+41 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Resilience]], [[Compound interest]], [[Wealth tax]], [[Grief]], [[Index fund]], [[Geopolitics]], [[Inflation]], [[Hiring]], [[Cryptocurrency]], [[Diversification]], [[Mental health]], [[Alcohol]], [[Entrepreneurship]], [[Work-life balance]], [[Bitcoin]], [[Parenting]], [[Financial literacy]], [[Product-market fit]], [[Regulation]], [[Social comparison]], [[Minimum wage]], [[Universal basic income]], [[Data center]], [[Campaign finance]], [[Capitalism]], [[Strait of Hormuz]], [[Inequality]], [[Automation]], [[Real estate]], [[Focus]], [[Job displacement]], [[Addiction]], [[Aging]], [[Sleep]], [[Love]], [[Scaling]], [[Depression]], [[Trauma]], [[Insecurity]]
+[[Artificial intelligence]], [[Compound interest]], [[Index fund]], [[Inflation]], [[Resilience]], [[Wealth tax]], [[Bitcoin]], [[Cryptocurrency]], [[Diversification]], [[Entrepreneurship]], [[Grief]], [[Hiring]], [[Opportunity cost]], [[Geopolitics]], [[Parenting]], [[Product-market fit]], [[Ownership]], [[Social comparison]], [[Target date fund]], [[Leverage]], [[Automation]], [[Real estate]], [[Mental health]], [[Alcohol]], [[Work-life balance]], [[Authenticity]], [[Financial literacy]], [[Money psychology]], [[Imposter syndrome]], [[Mentorship]], [[Mindset]], [[Regulation]], [[Remote work]], [[Independence]], [[Lifestyle inflation]], [[Deal structuring]], [[Delayed gratification]], [[Conscious spending plan]], [[Minimum wage]], [[Endurance]]
 
 ## Afleveringen
 - [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]
@@ -27,6 +27,16 @@ type: thema
 - [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 - [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
+- [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
+- [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]]
+- [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
+- [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]]
+- [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
+- [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]]
+- [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]]
+- [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]]
+- [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]
 - [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
 - [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
 - [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]]

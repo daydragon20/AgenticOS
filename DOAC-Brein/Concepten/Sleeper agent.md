@@ -13,4 +13,4 @@ afleveringen: 1
 - Slapende agenten leven jaren onopgemerkt (voorbeeld: een lerares in Arlington en Jack Barsky in Brooklyn die uit de activering stapte en zich bij de FBI meldde). — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:46:21`
 
 ## Verwant
-[[Honeypot]], [[Social engineering]], [[Pillow talk]], [[Isolation]], [[Due diligence]], [[Reverse engineering]], [[Mirroring]], [[Communication]], [[Motivation]], [[Body language]], [[Backstopping]], [[Gaslighting]], [[Archetype]], [[Deep cover]], [[Manipulation]]
+[[Archetype]], [[Social engineering]], [[Information control]], [[Mirroring]], [[Gaslighting]], [[Espionage]], [[Reciprocity]], [[Communication]], [[Honeypot]], [[Emotional dependency]], [[Sociopathy]], [[Pillow talk]], [[Love bombing]], [[Isolation]], [[Manipulation]]

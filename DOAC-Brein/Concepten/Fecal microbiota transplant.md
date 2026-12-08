@@ -13,4 +13,4 @@ afleveringen: 1
 - Fecale transplantatie werkt bewezen bij C. difficile, maar bij colitis ulcerosa niet algemeen; in één kleine studie gingen enkele mensen in remissie met dezelfde donor, wat wijst op specifieke donoren voor specifieke ziekten. Capsules met gevriesdroogde ontlasting zijn de opkomende vorm. ⚠️ — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `42:31`
 
 ## Verwant
-[[Gut-brain axis]], [[Alcohol]], [[Postbiotics]], [[Prebiotics]], [[Chronic inflammation]], [[Semaglutide]], [[Social connection]], [[Fermented food]], [[Serotonin]], [[Fiber]], [[Colorectal cancer]], [[Childhood trauma]], [[Gut transit time]], [[Short-chain fatty acids]], [[Legumes]]
+[[Lipopolysaccharide]], [[Legumes]], [[Calorie balance]], [[Gut microbiome]], [[Fiber]], [[Childhood trauma]], [[Postbiotics]], [[F-goals]], [[Prebiotics]], [[Gut-brain axis]], [[Serotonin]], [[Plant diversity]], [[Alcohol]], [[Gut transit time]], [[GLP-1]]

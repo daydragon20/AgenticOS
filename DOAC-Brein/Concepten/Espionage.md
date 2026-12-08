@@ -26,4 +26,4 @@ afleveringen: 2
 - John noemt de 'deep state' in feite de federale bureaucratie: ambtenaren blijven 25 tot 35 jaar terwijl presidenten komen en gaan, en ze wachten op orders die ze niet willen uitvoeren tot de president weg is. ⚠️ — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:41:13`
 
 ## Verwant
-[[Mirroring]], [[Motivation]], [[Manipulation]], [[Perception]], [[Coercion]], [[Ego]], [[Geopolitics]], [[Sales]], [[Action]], [[Public, private and secret life]], [[Intuition]], [[Training]], [[Customer lifetime value]], [[Time]], [[Parenting]]
+[[Mirroring]], [[Manipulation]], [[Motivation]], [[Action]], [[Two-in-one technique]], [[Nuclear weapons]], [[Family]], [[Moral flexibility]], [[Recruitment]], [[Geopolitics]], [[RICE]], [[Messaging and narrative]], [[Time]], [[Identity]], [[Sales]]

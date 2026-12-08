@@ -17,4 +17,4 @@ afleveringen: 2
 - Na een leven met gevechtsintensiteit blijft niets dat evenaren, maar Jocko wil niet als Uncle Rico (Napoleon Dynamite) in het verleden leven: onthouden, niet blijven hangen. Hij wil de herinnering niet bezoedelen door terug te gaan. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:08:44`
 
 ## Verwant
-[[Action]], [[Career]], [[Leadership]], [[Habit]], [[Decision making]], [[Gratitude]], [[Grit]], [[Anticipation]], [[Weather]], [[Relationships]], [[Well-being]], [[Artificial intelligence]], [[Loneliness]], [[Symbols]], [[Acceptance]]
+[[Action]], [[Grit]], [[Gratitude]], [[Habit]], [[Decision making]], [[Career]], [[Leadership]], [[Color psychology]], [[Mindset]], [[Nature]], [[Recombination]], [[Nine-ending crisis]], [[Availability heuristic]], [[Stuckness]], [[Addiction]]

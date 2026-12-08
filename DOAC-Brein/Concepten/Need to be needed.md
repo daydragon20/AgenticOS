@@ -24,4 +24,4 @@ afleveringen: 1
 - Mannen daten later en zijn vaker single; ze kunnen tot hun late twintiger jaren zonder iemand zitten die hen nodig heeft (ouders, partner, werk), wat het gevoel van overbodigheid vergroot. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `59:39`
 
 ## Verwant
-[[Male friendship]], [[Male therapists]], [[Men's sheds]], [[Loneliness]], [[Male suicide]], [[Evolutionary psychology]], [[Provider role]], [[Fatherhood]], [[Gender equality]], [[Algorithm]], [[Dating apps]], [[Shoulder-to-shoulder communication]], [[Exit power]], [[Mature masculinity]], [[Overlapping distribution]]
+[[Toxic masculinity]], [[Dating apps]], [[Shoulder-to-shoulder communication]], [[Role models]], [[Evolutionary psychology]], [[Male suicide]], [[Exit power]], [[Fatherhood]], [[Algorithm]], [[Men's sheds]], [[Mature masculinity]], [[Overlapping distribution]], [[Education]], [[Marriage]], [[Male therapists]]

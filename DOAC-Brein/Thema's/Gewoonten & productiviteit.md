@@ -3,16 +3,23 @@ type: thema
 ---
 # Gewoonten & productiviteit
 
-35 afleveringen.
+42 afleveringen.
 
 ## Kernconcepten
-[[Motivation]], [[Loneliness]], [[Habit]], [[Gratitude]], [[Sleep]], [[Resilience]], [[Trauma]], [[Burnout]], [[Anxiety]], [[Procrastination]], [[Stress]], [[Intrinsic motivation]], [[Self-awareness]], [[Comfort zone]], [[Exercise]], [[Values]], [[Social media]], [[Addiction]], [[Self-compassion]], [[Circadian rhythm]], [[Imposter syndrome]], [[Consistency]], [[Social connection]], [[Opportunity cost]], [[Purpose]], [[Mindset]], [[Fear of failure]], [[Identity]], [[Grief]], [[Cortisol]], [[Dopamine]], [[Psychological safety]], [[Goal setting]], [[Neuroplasticity]], [[Extrinsic motivation]], [[Multitasking]], [[Time management]], [[Compound interest]], [[Authenticity]], [[Status]]
+[[Loneliness]], [[Motivation]], [[Sleep]], [[Habit]], [[Gratitude]], [[Stress]], [[Addiction]], [[Resilience]], [[Trauma]], [[Dopamine]], [[Circadian rhythm]], [[Intrinsic motivation]], [[Burnout]], [[Anxiety]], [[Exercise]], [[Procrastination]], [[Neuroplasticity]], [[Self-awareness]], [[Comfort zone]], [[Identity]], [[Values]], [[Social media]], [[Cortisol]], [[Self-compassion]], [[Psychological safety]], [[Habit formation]], [[Imposter syndrome]], [[Discipline]], [[Melatonin]], [[Consistency]], [[Social connection]], [[Opportunity cost]], [[Purpose]], [[Mindset]], [[Creativity]], [[Fear of failure]], [[Grief]], [[Emotional regulation]], [[Alcohol]], [[Attention]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
 - [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]]
 - [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
+- [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
+- [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]]
+- [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
+- [[0386 - Glucose Goddess The Scary New Research On Sugar!]]
+- [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]]
+- [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]]
+- [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
 - [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
 - [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
 - [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - De toekomst volgens de natuurkunde (Empire State Building-metafoor): de zon zwelt en maakt leven onmogelijk, verre sterrenstelsels verdwijnen achter de horizon, de Aarde spiraalt in de dode zon, sterren in zwarte gaten, protonen vervallen, denken wordt onmogelijk wegens warmte, zwarte gaten verdampen. ⚠️ — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:57:33`
 
 ## Verwant
-[[Wormhole]], [[Artificial intelligence]], [[Time travel]], [[Large language model]], [[Denial of death]], [[Animal consciousness]], [[Meaning of life]], [[Creativity]], [[World model]], [[Veganism]], [[Multiverse]], [[String theory]], [[Extraterrestrial life]], [[Time perspective]], [[Simulation hypothesis]]
+[[String theory]], [[Time travel]], [[World model]], [[Meaning of life]], [[Wormhole]], [[Longevity]], [[Multiverse]], [[Religion]], [[Big Bang]], [[Time perspective]], [[Free will]], [[Veganism]], [[Cosmic microwave background]], [[Simulation hypothesis]], [[Consciousness]]

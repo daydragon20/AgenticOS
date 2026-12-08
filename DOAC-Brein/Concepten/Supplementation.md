@@ -19,4 +19,4 @@ afleveringen: 1
 - Anti-angstmedicatie werkt bij deze groep vaak niet en maakt zombie-achtig; Brecka stelt dat men eerst moet zien of het lichaam de grondstoffen (B-vitaminen) heeft. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `21:19`
 
 ## Verwant
-[[Cortisol]], [[Glycemic profile]], [[Mineral deficiency]], [[Circadian rhythm]], [[Mental health]], [[Hypertension]], [[Water filtration]], [[Vitamin D3]], [[Homocysteine]], [[Purpose]], [[Obesity]], [[Loneliness]], [[Insurance]], [[Aging]], [[LDL]]
+[[Photobiomodulation]], [[Strength training]], [[Cholesterol]], [[Mental health]], [[Life expectancy]], [[Routine]], [[Neurotransmitter]], [[Inflammation]], [[Mineral deficiency]], [[Sleep]], [[Immune system]], [[Omega-3]], [[Amino acids]], [[Longevity]], [[Habit]]

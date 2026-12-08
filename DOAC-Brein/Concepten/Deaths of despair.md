@@ -10,4 +10,4 @@ afleveringen: 1
 - Verslaving, zelfdoding en afglijden door gebrek aan perspectief. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]]
 
 ## Verwant
-[[Self-improvement]], [[Culture]], [[Alcohol]], [[Mental health]], [[Online dating]], [[Suicide]], [[Vocational training]], [[Relationships]], [[Purpose]], [[Misinformation]], [[Exercise]], [[Loneliness]], [[Artificial intelligence]], [[Frugality]], [[Gender]]
+[[Grit]], [[Frugality]], [[Dating]], [[Mental health]], [[Workplace relationships]], [[Addiction]], [[Vocational training]], [[Investing]], [[Intergenerational inequality]], [[Third places]], [[Relationships]], [[Online dating]], [[Gender]], [[Social media]], [[Accountability]]

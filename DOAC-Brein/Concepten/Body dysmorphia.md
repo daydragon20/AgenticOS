@@ -14,4 +14,4 @@ afleveringen: 1
 - Social media laat de mooiste mensen zien, waardoor je brein dat als normaal gaat zien en je je lelijk voelt. Het toont ook iedereen als feestend omdat je 365 mensen ziet die elk één verjaardag per jaar hebben; dat voedt FOMO. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `42:19`
 
 ## Verwant
-[[Emotional regulation]], [[Mental health]], [[Non-judgmental listening]], [[Motivational interviewing]], [[Suicide]], [[Ego]], [[Loneliness]], [[Anger]], [[Introspection]], [[25% rule]], [[Acceptance]], [[Trataka]], [[Motivation]], [[Cognitive distortion]], [[Impulse control]]
+[[Pornography addiction]], [[Introspection]], [[25% rule]], [[Thwarted belongingness]], [[Mental health]], [[Frontal lobe]], [[Impulse control]], [[Addiction]], [[Cognitive distortion]], [[Motivational interviewing]], [[Ambivalence]], [[ADHD]], [[Social media]], [[Goal setting]], [[Enabling]]

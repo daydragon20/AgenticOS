@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Manifestation
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Visualiseren en je verbeelding gebruiken, maar altijd gecombineerd met werk. — [[0126 - Israel Adesanya Becoming World Champion Was The Lowest Day Of My Life]]
@@ -26,6 +26,7 @@ afleveringen: 10
 - **Maak een lijst van kwaliteiten van je ideale partner en wees die kwaliteiten zelf.** — Je trekt mensen aan op het niveau van je waarden en je wonden. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:39:32`
 - **Gebruik een actiebord in plaats van alleen een vision board.** — Het maakt verantwoording tastbaar. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:10:38`
 - **Visualiseer vijf minuten je doel als waar en geef er dankbaarheid voor.** — Het brengt je brein van angst naar vertrouwen. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:58:10`
+- **Deel proactief je doel en wat je nodig hebt.** — Mensen helpen graag bij echte dromen (De Buried Life). — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:20:43`
 - **Bepaal wie je bent en wat je wilt bereiken en werk er elke dag aan.** — Volgens White kun je dan niet falen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `48:42`
 - **Stel een duidelijk doel en intentie voor wat je wilt bereiken, en handel erop.** — Intentie richt aandacht en gedrag. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `10:51`
 
@@ -40,6 +41,8 @@ afleveringen: 10
 - Haar manifestatie is brein-gebaseerd: je gedachten, overtuigingen en acties zijn de bron. Vision boards noemt ze actieborden; je moet het er nog steeds voor doen. ⚠️ — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:37:59`
 - Je ontmoet mensen op het niveau van je psychologische evolutie en je wond; dus wie een geweldige partner wil, moet zelf zijn wat op zijn lijst staat. Focus op wat je te bieden hebt, niet wat je wilt hebben. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:39:32`
 - Het eerste stapje voor verandering: verlaat een angstmodus en ga naar vertrouwen door 5 minuten te visualiseren dat je doel waar is en dankbaarheid te voelen. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:58:10`
+- Mindset 5: deel je doel proactief; De Buried Life-makers kregen via 'dit is wat we willen' binnen drie dagen een senator, en uiteindelijk een basketbalpartij met Obama. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:20:43`
+- Manifestatie is geen wensdenken maar je energie en je verzoek om steun achter wat het belangrijkst is zetten, en zelf bijdragen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:22:34`
 - Bij toekomstige sterren weegt eerst of ze kunnen vechten, daarna of ze een mentaliteit van manifesteren hebben; Conor McGregor liet dat zien bij het diner voordat hij werd gecontracteerd. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `47:10`
 - Manifesteren is echt, maar alleen als je ook elke dag werkt: een plan en gas geven; alleen programmeren zonder te rijden brengt je nergens. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `48:42`
 - Manifesteren werkt alleen als intentie: je stelt een doel dat je aandacht richt en gedrag aanstuurt, maar je 'manifesteert' jezelf niet in een baan of studie; je moet het werk doen. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `10:51`
@@ -49,4 +52,4 @@ afleveringen: 10
 - **Vijf minuten visualisatie en dankbaarheid**: Wees helder over wat je wilt → Visualiseer het als waar: zie, voel, proef, hoor → Geef dankbaarheid voor die uitkomst, minimaal 5 minuten — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:58:10`
 
 ## Verwant
-[[Resilience]], [[Gratitude]], [[People pleasing]], [[Purpose]], [[Happiness]], [[Mental health]], [[Relationships]], [[Boundaries]], [[Authenticity]], [[Parenting]], [[Social media]], [[Communication]], [[Leadership]], [[Regret]], [[Anxiety]]
+[[Resilience]], [[Gratitude]], [[Purpose]], [[Authenticity]], [[People pleasing]], [[Happiness]], [[Boundaries]], [[Communication]], [[Leadership]], [[Trauma]], [[Mental health]], [[Relationships]], [[Social media]], [[Parenting]], [[Regret]]

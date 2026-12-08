@@ -20,4 +20,4 @@ afleveringen: 1
 - **Geleidelijk afvallen volgens Peck**: Wees er mentaal klaar voor → Stop met extreme diëten → Maak elke dag een kleine verandering → Wandel dagelijks lange afstanden met muziek → Eet geleidelijk beter → Herhaal over meerdere jaren — [[0238 - Josh Peck The Drake & Josh Child Star Opens Up + Shares The Truth Behind]] `42:40`
 
 ## Verwant
-[[Forgiveness]], [[Grief]], [[Cause and effect]], [[Action]], [[Service]], [[Absent father]], [[Numbing]], [[Fatherhood]], [[Attachment style]], [[Alcoholics Anonymous]], [[Therapy]], [[Rejection]], [[Addiction]], [[Emotional eating]], [[Self-esteem]]
+[[Action]], [[Addiction]], [[Absent father]], [[Therapy]], [[Forgiveness]], [[Sobriety]], [[Attachment style]], [[Cause and effect]], [[Imperfection]], [[Fatherhood]], [[Humor]], [[Grief]], [[Emotional eating]], [[Rejection]], [[Service]]

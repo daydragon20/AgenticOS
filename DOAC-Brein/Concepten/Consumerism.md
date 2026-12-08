@@ -21,4 +21,4 @@ afleveringen: 2
 - Wie veel zoekt naar gezondheid is extra gevoelig voor producten en trends; wees sceptisch, want de meeste producten hebben weinig voordeel en kunnen onbedoelde gevolgen hebben. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:24:57`
 
 ## Verwant
-[[Emotional regulation]], [[Kindness economy]], [[Mental health]], [[Mindfulness]], [[Purpose]], [[Business]], [[Relationships]], [[Ego]], [[Innovation]], [[Grief]], [[Loneliness]], [[Anger]], [[Intuition]], [[High street]], [[Sustainability]]
+[[Labels]], [[Authenticity]], [[Feminine energy]], [[Social infrastructure]], [[Gratitude]], [[Family]], [[Mental health]], [[Joy]], [[Environment]], [[Business]], [[Human connection]], [[Relationships]], [[Philosophy]], [[Work culture]], [[Social media]]

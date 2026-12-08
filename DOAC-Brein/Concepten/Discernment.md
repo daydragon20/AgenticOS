@@ -19,4 +19,4 @@ afleveringen: 1
 - **Eigen oordeel behouden tegenover social media**: Luister of lees zelf meerdere keren → Vorm je eigen mening en let op wat je geest je zegt → Blokkeer berichten die je mening willen sturen → Doe meditatie om je gedachten helder te houden — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:04:49`
 
 ## Verwant
-[[People pleasing]], [[Philanthropy]], [[Relationships]], [[Grief]], [[Service]], [[Authenticity]], [[Sexual abuse]], [[Parenting]], [[Fatherhood]], [[Career]], [[Childhood trauma]], [[Fear]], [[Anxiety]], [[Resilience]], [[Materialism]]
+[[Authenticity]], [[Gratitude]], [[Philanthropy]], [[Materialism]], [[People pleasing]], [[Sexual abuse]], [[Therapy]], [[Small talk]], [[Relationships]], [[Social media]], [[Impostor syndrome]], [[Childhood trauma]], [[Fatherhood]], [[Faith]], [[Meditation]]

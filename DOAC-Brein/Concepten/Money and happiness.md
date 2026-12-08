@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Money and happiness
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Geld haalt stress weg en geeft vrijheid, maar meer geld geeft geen blijvend geluk. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
 - Geldzorgen maken ongelukkig, daarna neutraal, daarna vrijheid; verdere winst heeft afnemend rendement. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]]
 - Geld maakt je niet een ander mens, maar het wegnemen van financiële zorgen verandert wel je leven. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]]
+- Geld koopt geluk tot een niveau; daarna koopt het opties en tijd. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
 
 ## Inzichten
 - Geld nam bij Joe stress weg en geeft vrijheid: als kind leende zijn moeder melk en suiker bij buren, hij at op school gratis en zijn ouders konden schoolreisjes niet betalen. Zijn succes groeide geleidelijk, waardoor zijn ego niet opblies, en hij kocht zijn moeder een huis. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `1:07:09`
@@ -20,6 +21,8 @@ afleveringen: 3
 - Succes is breder dan rijkdom: wat vinden je vrienden van je, ben je een goed persoon, heb je mensen onderweg vertrapt. Omdat rijkdom het gemakkelijkst te meten is, meten we daar te veel op. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `54:46`
 - Zeggen dat geld niet gelukkig maakt, vindt Sebastian 'out of touch': de persoon blijft hetzelfde, maar je hoeft je nooit meer druk te maken om geld, wat je leven wezenlijk verandert. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `1:01:26`
 - Hij zegt publiekelijk dat hij zijn kinderen niets geeft vanaf 18 jaar, ook al is zijn vrouw het daar niet volledig mee eens. Geërfd vermogen maakt veel mensen ongelukkig door druk en verwachtingen; zelfvertrouwen en geloof in eigen invloed zijn de sleutel tot geluk. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `1:14:22`
+- Vanaf ongeveer 70.000 dollar per jaar stijgt geluk niet meer merkbaar met inkomen; geld koopt opties en tijd. ⚠️ — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `36:16`
+- De gelukkige rijken waren gelukkig voordat ze rijk werden; wie dacht dat geld geluk kocht of zijn doel kwijtraakte na de verkoop wordt niet gelukkig. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `37:19`
 
 ## Verwant
-[[Work-life balance]], [[Entrepreneurship]], [[Forgiveness]], [[Delegation]], [[Intrinsic motivation]], [[Communication]], [[Parenting]], [[Competition]], [[Emotional regulation]], [[Psychedelics]], [[Mental health]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Ego]]
+[[Work-life balance]], [[Entrepreneurship]], [[Authenticity]], [[Forgiveness]], [[Social media]], [[Communication]], [[Parenting]], [[Intrinsic motivation]], [[Delegation]], [[Purpose]], [[Fear of failure]], [[Competition]], [[Leadership]], [[Emotional labor]], [[Mental health]]

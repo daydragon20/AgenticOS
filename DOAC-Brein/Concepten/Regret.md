@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 30
+afleveringen: 32
 ---
 # Regret
 
-*Komt voor in 30 aflevering(en).*
+*Komt voor in 32 aflevering(en).*
 
 ## Hoe gasten het zien
 - Op het moment dat je wordt gevraagd wat je zou betreuren, antwoordt ze: niet leven en alleen werken. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -23,6 +23,7 @@ afleveringen: 30
 - Henry betreurt niets omdat fouten je vormen, maar zou zijn jongere zelf zeggen te genieten van de rit. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
 - Op de lange duur spijt ons vooral wat we niet probeerden, niet wat mislukte. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 - Spijt ontstaat als je niet wist wat je kon weten; testen en kiezen verkleint spijt. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]]
+- Wie op zijn sterfbed terugkijkt, heeft de minste spijt als familie goed achterblijft en hij trouw aan zichzelf leefde. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
 - Spijt over wat je niet deed is krachtige brandstof om vandaag te handelen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - Beslis zo dat je niet op je sterfbed denkt: had ik maar. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
 - Kerr ziet spijt zelden aan het einde ter sprake komen en vindt dat het ten onrechte als hoofdthema wordt gezien. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
@@ -54,6 +55,9 @@ afleveringen: 30
 - **Verbind opnieuw met je ouders voordat het te laat is.** — In Congo besefte Russ dat hij jaren aan wrok en trots had verspild. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:27:26`
 - **Laat vroeg je vruchtbaarheid in kaart brengen als je later kinderen wilt, via een vruchtbaarheidsarts.** — Je kunt alleen keuzes maken (invriezen, eerder proberen, gezonder leven) met data; zo verklein je spijt. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `45:48`
 - **Ga uiterlijk rond 32-33 naar een vruchtbaarheidsarts als je kinderen wilt maar nog niet klaar bent.** — Op die leeftijd is het optimale moment om in te grijpen; bewuste keuze verkleint latere spijt. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `2:00:53`
+- **Probeer het onaangevinkte vakje ook als je kunt falen.** — Je betreurt niet de mislukking maar het niet proberen. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `39:18`
+- **Vraag je af wat je later het meest zou betreuren.** — Zo vermijd je extremen zoals YOLO en FIRE. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:31:58`
+- **Plan je pensioen en betekenis, niet alleen cijfers.** — Veel mensen verliezen identiteit en worden depressief. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:56:23`
 - **Pak het ene ding aan dat je toekomstige zelf zal danken.** — Spijt over niet-doen is sterker dan over mislukken en het gedrag is besmettelijk. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:45:36`
 - **Beslis zo dat je later geen spijt hebt.** — Het ergste is op je sterfbed denken 'ik wou dat ik het had geprobeerd'. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:11:34`
 
@@ -114,6 +118,12 @@ afleveringen: 30
 - Bij de gedachte aan sterven besefte hij dat hij jaren had verspild aan wrok en trots en aan het niet verbinden met mensen die van hem houden; het leven is te kort daarvoor. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:27:26`
 - Gynaecologen adviseren vaak niet te testen op AMH bij niet-proberenden; Crawford is het daarmee oneens: je kunt geen keuzes maken op data die je niet kent, en weten stimuleert eerder proberen, invriezen of gezonder leven. ⚠️ — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `45:48`
 - De norm om eicellen in te vriezen is om rond 32-33 te beslissen; als je kinderen wilt en nog niet klaar bent, ga dan naar een vruchtbaarheidsarts, zodat je een bewuste keuze maakt. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `2:00:21`
+- Een niet-afgevinkt vakje blijft en leidt tot spijt, mogelijk op je sterfbed; je kunt het alleen laten gaan door het te proberen en te slagen of te mislukken. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `36:42`
+- De mensen die ondanks angst de dingen doen die hen bang maken, hebben vaak (niet altijd) het beste en meest vervulde leven; je betreurt niet de mislukking maar het niet proberen. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:11:53`
+- YOLO versus sparen: een collega met $25.000 creditcardschuld voor reizen overleed op 32; toch spaart de gast omdat hij op zijn sterfbed rust wil weten dat zijn gezin goed achterblijft. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:27:48`
+- Rustige doodsbedden komen vaak voor bij mensen die weten dat hun familie zichzelf kan redden; de grootste spijt volgens Bronnie Ware is een leven dat niet trouw was aan jezelf, en niemand wenst harder gewerkt te hebben. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:30:25`
+- De uitersten zijn te vermijden: FIRE-aanhangers die op 27 stoppen met $600.000 raken verveeld of depressief; YOLO-spenders komen te kort voor hun pensioen. ⚠️ — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:55:20`
+- Pensioen kan leiden tot identiteitsverlies; snel stoppen met productief zijn is een snelle weg naar depressie voor veel mensen, maar sommigen zijn er heel goed in. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:56:23`
 - Spijt over wat je niet deed (de persoon die je niet hielp, de les die je niet gaf) is sterker dan spijt over mislukkingen en is brandstof; vraag wat je toekomstige zelf je zal danken. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:45:06`
 - Het slechtste scenario is niet proberen: op je 45e dezelfde baan hebben en weten dat je het nooit probeerde. Geld was nooit de drijfveer; anders stond hij nog in de hotellobby. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:05:19`
 - Niet bang zijn om risico te nemen: je bereikt niets zonder risico, het is makkelijker als je jong bent, maar doe het ook later. Hij wilde in zijn huis nooit denken 'had ik maar'. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:11:01`
@@ -128,4 +138,4 @@ afleveringen: 30
 - **Regret-keuze maken**: Erken dat spijt onvermijdelijk is door opportunity cost → Zet de opties naast elkaar → Vraag: met welke spijt kan ik leven, welke kan ik niet missen? → Kies de optie waarvan je de spijt kunt dragen — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:39:32`
 
 ## Verwant
-[[Authenticity]], [[Communication]], [[Purpose]], [[Work-life balance]], [[Relationships]], [[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Social media]], [[Happiness]], [[Parenting]], [[Gratitude]], [[Mental health]], [[Grief]], [[Loneliness]]
+[[Communication]], [[Authenticity]], [[Purpose]], [[Resilience]], [[Work-life balance]], [[Relationships]], [[Leadership]], [[Parenting]], [[Social media]], [[Entrepreneurship]], [[Happiness]], [[Gratitude]], [[Mental health]], [[Grief]], [[Loneliness]]

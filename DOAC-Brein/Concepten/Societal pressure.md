@@ -14,4 +14,4 @@ afleveringen: 1
 - Op het moment dat ze met haar partner de sleutel in de deur van hun nieuwe huis omdraaide wist ze dat ze geen standaard leven wilde: ze kiest voor een 'lifeless ordinary'-leven zonder de conventionele pijlers. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `1:00:12`
 
 ## Verwant
-[[Emotional regulation]], [[Comfort zone]], [[Retail]], [[Compassionate ruthlessness]], [[Chimp model]], [[Social connection]], [[Gender bias]], [[Authenticity]], [[Radical candor]], [[Self-trust]], [[Onboarding]], [[Anxiety]], [[Work-life balance]], [[Team culture]], [[Mortality]]
+[[Milgram experiment]], [[Compassionate ruthlessness]], [[Authenticity]], [[Retail]], [[Compassionate honesty]], [[Disagree and commit]], [[Comfort zone]], [[Identity]], [[Winning behaviours]], [[Career change]], [[Chimp model]], [[Emotional regulation]], [[Foreboding joy]], [[Doping]], [[Mortality]]

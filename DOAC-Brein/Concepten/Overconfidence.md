@@ -18,4 +18,4 @@ afleveringen: 1
 - Overmoed kun je niet zelf diagnosticeren en anderen corrigeren je niet meer als je rijk bent. Zorg voor een tegenstem (Munger voor Buffett) en echte nederigheid. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:27:30`
 
 ## Verwant
-[[Dollar cost averaging]], [[Optionality]], [[Home ownership]], [[Risk]], [[Social comparison]], [[Time horizon]], [[Hedonic adaptation]], [[Storytelling]], [[Index fund]], [[Independence]], [[Compound interest]], [[Cash buffer]], [[Humility]], [[Expectations]], [[Resilience]]
+[[Cash buffer]], [[Complacency]], [[Independence]], [[Expectations]], [[Social comparison]], [[Risk]], [[Storytelling]], [[Long tail]], [[Humility]], [[Hedonic adaptation]], [[Compound interest]], [[Autonomy]], [[Dollar cost averaging]], [[Optionality]], [[Wealth]]

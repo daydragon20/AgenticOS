@@ -24,4 +24,4 @@ afleveringen: 2
 - **Droom en targets scheiden**: Benoem je droom (bijv. de Tour winnen) en zet die opzij → Schrijf op wat je zelf kunt beïnvloeden: gewicht, training, voeding, tactiek, team → Bouw je plan rond die targets → Als je emotioneel gekaapt raakt: herken het als emotie, zet het opzij en keer terug naar het proces van nu — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `41:30`
 
 ## Verwant
-[[Self-awareness]], [[Resilience]], [[Empathy]], [[Resentment]], [[Purpose]], [[Feedback]], [[Communication]], [[Hedonic adaptation]], [[Sleep]], [[Preventive health]], [[Parenting]], [[Authenticity]], [[Defensiveness]], [[Friendship]], [[Medication]]
+[[Self-awareness]], [[Empathy]], [[Resilience]], [[Catastrophizing]], [[Authenticity]], [[Control]], [[Intergenerational trauma]], [[Privilege]], [[Emotional suppression]], [[IBS]], [[Gut microbiome]], [[Conflict]], [[Communication]], [[Gut-brain axis]], [[Anxiety]]

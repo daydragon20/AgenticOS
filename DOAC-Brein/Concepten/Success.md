@@ -82,4 +82,4 @@ afleveringen: 16
 - **Zet de lijn tussen werk en gezin op de gezinskant**: Beeld de grens tussen gezin en werk als een lijn die je ziet. → Plaats de lijn bewust verder aan de gezinskant. → Accepteer dat je af en toe overschrijdt voor belangrijk werk; zo blijf je in overschot. → Kies welke dingen je echt beschermt, vooral de kleine zoals schoolspel of jubileum. → Zeg nee tegen extra geld zodra je een punt bereikt hebt waarop genoeg genoeg is. — [[0155 - Bear Grylls Man VS Failure, Anxiety & Imposter Syndrome]] `59:07`
 
 ## Verwant
-[[Leadership]], [[Self-awareness]], [[Parenting]], [[Happiness]], [[Mental health]], [[Anxiety]], [[Work-life balance]], [[Social media]], [[Relationships]], [[Communication]], [[Authenticity]], [[Resilience]], [[Trauma]], [[Grief]], [[Mindfulness]]
+[[Leadership]], [[Parenting]], [[Self-awareness]], [[Happiness]], [[Mental health]], [[Social media]], [[Anxiety]], [[Work-life balance]], [[Authenticity]], [[Relationships]], [[Communication]], [[Resilience]], [[Trauma]], [[Grief]], [[Entrepreneurship]]

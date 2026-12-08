@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Vaping
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Op papier minder schadelijk dan sigaretten, maar verslavend en gevaarlijk voor wie nooit rookte, vooral jongeren. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
@@ -18,6 +18,7 @@ afleveringen: 2
 - Vapen is een hulpmiddel om van sigaretten af te komen, niet een instap in nicotine; voor wie nooit rookte heeft het geen gezondheidswaarde en kan het alleen schaden. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `35:18`
 - Er bestaat vaping-gerelateerde longschade (eigen diagnosecode), kinderen zijn opgenomen en apparaten kunnen exploderen. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `35:49`
 - Vapen is minder goed onderzocht, maar eerste studies wijzen op vergelijkbare of mogelijk grotere schade dan sigaretten. ⚠️ — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `26:30`
+- Vape-vloeistoffen zijn niet getest voor inademing (smaakstoffen zijn bedoeld om te eten); de gezondheidseffecten zijn nu na 10-15 jaar slecht bekend en volgens haar zeker niet gezond. Het effect van shisha vergeleek Steven met 100 sigaretten. ⚠️ — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:38:50`
 
 ## Verwant
-[[Exercise]], [[Grief]], [[Loneliness]], [[Sleep]], [[Nutrition]], [[Relationship]], [[Supplements]], [[Misinformation]], [[Behavioral activation]], [[Advance care planning]], [[Genetic testing]], [[Gender bias]], [[Parenting]], [[Perfectionism]], [[Fiber]]
+[[Exercise]], [[Sleep]], [[Relationship]], [[Loneliness]], [[Grief]], [[Nutrition]], [[Fertility]], [[Stress]], [[Homeostasis]], [[Advance care planning]], [[Addiction]], [[Marketing claims]], [[Empathy]], [[Longevity]], [[Social media]]

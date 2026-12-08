@@ -13,4 +13,4 @@ afleveringen: 1
 - Het exposoom (alles wat je blootstelt: voeding, beweging, gedachten, microbioom, toxines, relaties) bepaalt volgens Hyman 90% van ziekte, niet het genoom; dat is goed nieuws omdat je het kunt beïnvloeden. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:25:17`
 
 ## Verwant
-[[Anabolic resistance]], [[AMPK]], [[Sarcopenia]], [[Neuroplasticity]], [[Phytochemicals]], [[Psychedelics]], [[Biological age]], [[Purpose]], [[mTOR]], [[Heart rate variability]], [[Breakfast]], [[Blue zone]], [[Loneliness]], [[Grief]], [[Metabolic dysfunction]]
+[[Preventive health]], [[Anabolic resistance]], [[Dairy]], [[Phytochemicals]], [[Heart rate variability]], [[BDNF]], [[Microbiome]], [[Adverse childhood experiences]], [[Cholesterol]], [[Strength training]], [[Willpower]], [[Food addiction]], [[Sleep]], [[Longevity]], [[Meal planning]]

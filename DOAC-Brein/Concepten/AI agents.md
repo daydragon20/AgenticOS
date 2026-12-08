@@ -19,4 +19,4 @@ afleveringen: 1
 - Jongeren moeten agents leren; wie het doet is veel productiever. Met een smartphone of bibliotheek-pc is geen vraag onbeantwoord, maar je moet tijd nemen om te lezen en betere vragen te stellen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `43:08`
 
 ## Verwant
-[[Focus]], [[Fame]], [[Innovation]], [[Intelligence]], [[Sales]], [[Artificial intelligence]], [[Meme stock]], [[Insecurity]], [[Preparation]], [[Fundraising]], [[Motivation]], [[Self-awareness]], [[Parenting]], [[Cognitive dissonance]], [[Creative destruction]]
+[[Leadership style]], [[Delayed gratification]], [[Family]], [[Focus]], [[Debt bubble]], [[Meme stock]], [[Intellectual property]], [[People skills]], [[Market bubble]], [[Productivity]], [[Compound interest]], [[Sales]], [[Entrepreneurship]], [[Autonomy]], [[Latency]]

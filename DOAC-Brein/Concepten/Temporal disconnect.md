@@ -16,4 +16,4 @@ afleveringen: 1
 - Temporal disconnect: je kent je 70-jarige zelf niet en zorgt daarom niet voor hem; gebruik daarom directe beloning, zoals hoe goed je je vandaag voelt en de kick na een zware training. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:11:42`
 
 ## Verwant
-[[Body recomposition]], [[Sarcopenia]], [[Sedentary death syndrome]], [[Sprint interval training]], [[Leucine]], [[Progressive overload]], [[Sarcobesity]], [[Motivation]], [[VO2 max]], [[Sugar]], [[Fiber]], [[Estrogen]], [[Klotho]], [[Habit]], [[Protein]]
+[[Sugar]], [[Zone 2 training]], [[VO2 max]], [[Vitamin D]], [[Habit]], [[Mobility]], [[Muscle mass]], [[Fiber]], [[Frozen shoulder]], [[Estrogen]], [[Cognitive function]], [[Hip fracture]], [[Sprint interval training]], [[Bone density]], [[Body recomposition]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - De strategie 'eerst alles opruimen, dan beginnen' werkt niet: de decks worden nooit leeg, dus je moet de drang om op te ruimen bestrijden en gewoon beginnen. — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]] `32:10`
 
 ## Verwant
-[[Efficiency trap]], [[Cosmic insignificance]], [[Middling priorities]], [[Procrastination]], [[Fixed mindset]], [[Deferred happiness]], [[Radical incrementalism]], [[Distraction]], [[Self-awareness]], [[Prioritisation]], [[Finitude]], [[Perfectionism]], [[Impatience]], [[Mortality]], [[Productivity]]
+[[Fixed mindset]], [[Radical incrementalism]], [[Addiction to speed]], [[Focus]], [[Ambition]], [[Discomfort tolerance]], [[Procrastination]], [[Self-worth]], [[Enoughness]], [[Positive thinking]], [[Productivity]], [[Time management]], [[Patience]], [[Impostor syndrome]], [[Journaling]]

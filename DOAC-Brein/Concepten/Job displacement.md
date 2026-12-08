@@ -1,13 +1,15 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 9
 ---
 # Job displacement
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - AI neemt je baan niet, een mens die AI gebruikt wel; massaal banenverlies en rijkdomskloof. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]]
+- Verdringing van banen, vooral routinematig en tekst-in-tekst-uit werk. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]]
+- AI vervangt routinematig intellectueel werk zoals spieren in de industriële revolutie werden vervangen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 - AI vervangt eerst routineus kantoor- en kenniswerk en trekt geleidelijk omhoog, tot en met middenmanagement. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - AI en robots bedreigen banen op alle niveaus, met een groter gat tussen rijk en arm als omscholing ontbreekt. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - Banenverlies door AI; volgens Zitron geen economisch bewijs voor massale vervanging. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]]
@@ -16,6 +18,8 @@ afleveringen: 6
 
 ## Advies
 - **Scholing jezelf bij in AI en gebruik het.** — Niet AI maar mensen met AI nemen banen over. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `44:52`
+- **Leer eerst hoe deze systemen werken om banenverlies op te vangen.** — Expertise is niet verloren, je kunt de volgende iteratie bouwen. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `1:34:16`
+- **Overweeg een beroep waarin fysieke handelingen belangrijk zijn, zoals loodgieter.** — Intellectueel routinewerk wordt overgenomen, fysiek werk pas als humanoïde robots komen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `50:10`
 - **Leer AI-tools gebruiken en word er zo goed mogelijk in.** — Hoe beter je AI gebruikt voor je werk, hoe groter je kans op succes; AI is niet de vijand. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:53:29`
 - **Als junior: bouw ervaring op met het gebruik van AI naast het basisambacht, want AI vergroot vooral mensen die al ervaring hebben.** — Bedrijven zoeken senior mensen die met AI een heel team kunnen vervangen; juniorrollen verdwijnen eerder. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:17:00`
 - **Volg de data over werkloosheid en loongroei in plaats van de AI-angstverhalen.** — Het is nu speculatief; empirisch is het tot nu toe niet zichtbaar. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:15:26`
@@ -24,6 +28,22 @@ afleveringen: 6
 ## Inzichten
 - Voor onze manier van leven is AI 'game over': mensen verliezen banen, de wereld verandert snel, ook al is het niet morgen. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `38:03`
 - AI neemt je baan niet; iemand die AI gebruikt neemt je baan. Mensen die opschalen doen het werk van tien anderen. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `44:52`
+- Het verhaal van de paarden in New York 1900-1913: paarden dachten dat ze altijd een plaats hielden, maar werden snel vervangen; mensen kunnen dezelfde fout maken. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `13:01`
+- Het is alsof er een nieuw continent aan miljarden remote workers met PhD's is dat 24/7 voor 25 cent per uur werkt; dat alleen al zou de samenleving ontwrichten. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `19:18`
+- Routinematig werk verdwijnt binnen een paar jaar: datainvoer, kwaliteitscontrole, accountants, en alle tekst-in-tekst-uit werk of beelden maken. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `42:17`
+- Ongereguleerde banen zijn het eerst aan de beurt; gezondheidszorg is trager door regelgeving. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `43:21`
+- Ongeveer 50% van Amerikanen met een universitair diploma gebruikt AI, lager bij mensen zonder; die kloof kan zich verbreden. ⚠️ — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `43:52`
+- Vrouwen en laagopgeleiden lopen meer automatiseringsrisico (80% van werkende vrouwen vs ruim 50% van mannen; 80% bij middelbare-schoolbanen vs 20% bij bachelors). ⚠️ — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `44:23`
+- Outsourcing naar India en de Filipijnen (businessprocesoutsourcing) die miljoenen uit armoede hielp, valt grotendeels weg. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `44:23`
+- Veel banen die nu bedreigd worden zijn de best betaalde (anesthesist); een toezichthouder per tientallen afdelingen volstaat, maar mensen verliezen status, hypotheek en doel. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `1:07:12`
+- Als AI mensen overbodig maakt in de economie bestaat het risico dat elites over 'useless eaters' gaan praten; werkloosheid op grote schaal kan een menselijke catastrofe worden. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `1:05:08`
+- Anders dan eerdere technologie (geldautomaten) vervangt AI al het routinematige intellectuele werk, dus de klassieke redenering 'er komen nieuwe banen' geldt volgens Hinton niet; je moet zeer vaardig zijn om werk te houden dat AI niet kan. ⚠️ — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `40:19`
+- Een mens met een AI-assistent doet het werk van meerdere mensen: zijn nicht beantwoordt klachtenbrieven in 5 in plaats van 25 minuten, dus er is vijf keer minder personeel nodig. In elastische sectoren zoals zorg betekent hogere efficiëntie juist meer zorg. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `41:21`
+- Industriële revolutie verving spieren, AI vervangt intelligentie: routinematig intellectueel werk is straks net zo weinig waard als spierkracht. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `42:53`
+- Loodgieters zijn minder kwetsbaar omdat AI nog lang niet zo goed is in fysieke handelingen, totdat humanoïde robots komen. Paralegals en callcenterwerk verdwijnen snel. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `50:10`
+- Banenverlies is al zichtbaar: het wordt moeilijker voor afgestudeerden om werk te vinden; een CEO zei dat zijn bedrijf van ruim 7.000 naar 3.600 werknemers ging (3.000 verwacht), want AI-agents doen 80% van de klantvragen. ⚠️ — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:26:25`
+- Het grootste kortetermijngevaar voor geluk is werkloosheid: ook met basisinkomen hebben mensen doel en inspanning nodig om zich nuttig te voelen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:25:54`
+- Een commercial opnemen in een Dubai-studio met een 6K-wand waar AI het script aan de achtergrond koppelt, kostte een fractie van een traditionele opname; een AI-versie van hem leverde een nieuwe commercial voor 9.000 dollar tegenover 400.000 dollar vanaf nul, in meerdere talen. Content wordt dramatisch goedkoper, met banenverlies als gevolg. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:24:19`
 - Banenverlies begint volgens Gawdat niet onderaan: blue-collar (timmerman, klassieke auto's restaureren) blijft lang, terwijl routinematig kantoorwerk (callcenter, assistent, reisagent) snel verdwijnt en daarna kenniswerk (paralegal, financial analist) en zelfs middenmanagement. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `10:56`
 - Gawdat voorspelt dat de impact vanaf 2027 echt zichtbaar wordt; de afgelopen jaren was het vooral een stop op aanname van instapbanen in plaats van ontslagen. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `11:29`
 - Zelfs top-CEO's kunnen vervangen worden: Max Tegmark lachte dat CEO's denken iedereen te kunnen ontslaan, maar vergeten dat AGI uiteindelijk ook het CEO-werk beter doet. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `12:00`
@@ -52,4 +72,4 @@ afleveringen: 6
 - Een AI-expert waarschuwde hem voor vijf triljonairs en 30 procent werkloosheid; hij wil investeren in wat alleen mensen kunnen (creativiteit, vindingrijkheid) met ondernemersgrants gefinancierd uit belasting op AI-bedrijven. ⚠️ — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `52:44`
 
 ## Verwant
-[[Artificial intelligence]], [[Prisoner's dilemma]], [[Creativity]], [[Human connection]], [[Universal basic income]], [[Artificial general intelligence]], [[Term limits]], [[Wealth tax]], [[Loneliness]], [[Alignment]], [[Detachment]], [[Parenting]], [[Hope]], [[Abundance mindset]], [[Singularity]]
+[[Universal basic income]], [[Artificial intelligence]], [[Creativity]], [[Human connection]], [[AGI]], [[Singularity]], [[Prisoner's dilemma]], [[Authenticity]], [[Autonomous weapons]], [[Deepfake]], [[Wealth inequality]], [[Consciousness]], [[Work-life balance]], [[Intuition]], [[Geopolitics]]

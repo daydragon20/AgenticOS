@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 11
 ---
 # Hormone replacement therapy
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - HRT kan oestrogeen, progesteron en testosteron omvatten; zij voelde zich er weer zichzelf door. — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]]
@@ -12,6 +12,11 @@ afleveringen: 6
 - Werkt alleen als productie, afbraak (darm en lever) en opname (celreceptor) kloppen; leefstijl moet daarom meegaan. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
 - Aanvulling van estrogeen, progesteron en eventueel testosteron; effectiefst als preventie in het venster rond perimenopauze. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
 - Aanvulling van oestrogeen en progesteron; volgens Mosconi het best vóór of rond de laatste menstruatie en binnen 10 jaar daarna, in lage dosis en bioidentiek. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
+- In combinatie met GLP-1-medicijnen volgens Lyon de toekomst van levensduur. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
+- Aanvullen van oestrogeen, progesteron en testosteron bij vrouwen, plus aandacht voor cortisol, schildklier en groeihormoon. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]]
+- HRT/MHT: vermindert veel symptomen en heeft mogelijk gunstige effecten op bloeddruk, cholesterol en buikvet; niet voor iedereen. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
+- Estrogeen, progesteron en testosteron die Szal bepleit als onderdeel van de aanpak, omdat volgens haar veel vrouwen die niet krijgen. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
+- Testosteron en oestrogeen activeren NO-productie, zolang het enzym functioneel is. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
 - Helpt bij slaap, stemming en opvliegers, maar gaat niet voor je trainen; combineren met leefstijl. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
 ## Advies
@@ -21,6 +26,7 @@ afleveringen: 6
 - **Begin vroeg met het controleren van je hormoonniveaus en bespreek hormoontherapie bij eerste klachten.** — Het venster van preventie voor diabetes, hartziekte en dementie is dan het grootst. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `24:33`
 - **Kies bij stollingsrisico een niet-orale vorm van estrogeen.** — Omzeilt de lever en dus de verhoogde stollingsfactoren. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `52:15`
 - **Overweeg hormoontherapie met je arts rond de overgang, niet jaren later.** — Dan zijn de receptoren nog actief en stabiliseert het de hormonen; later toedienen kan meer kwaad dan goed doen. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `48:00`
+- **Bespreek HRT met een arts als je overgangsklachten hebt.** — Bewijs voor symptoomverlichting is sterk; mogelijk gunstig voor bloeddruk, cholesterol en buikvet. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:51:40`
 
 ## Inzichten
 - Menopauze kan vrouwen met topcarrières doen stoppen door angst, lage eigenwaarde en hersenmist. Een hedgefondsvriendin nam testosteron om haar baan niet kwijt te raken; vrouwen hebben testosteron nodig dat daalt in de midlife. ⚠️ — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]] `56:08`
@@ -41,10 +47,16 @@ afleveringen: 6
 - Voor de hersenen werkt hormoontherapie het best binnen ± 10 jaar na de laatste menstruatie, en idealiter al vóór de laatste menstruatie, omdat het de hormoonspiegel stabiliseert zodat de klachten mogelijk niet ontstaan. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `48:00`
 - Hormoontherapie is nu alleen goedgekeurd voor vasomotorische klachten (hete vlagen, nachtzweten); off-label wordt het voor slaap en milde depressie gebruikt. Voor hersenmist is het niet aanbevolen, hoewel Mosconi vindt dat dit onderzocht moet worden. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `50:37`
 - Er bestaat nog geen klinische trial die met hersenscans de werking van hormoontherapie bij perimenopauzale vrouwen test; Mosconi doet er nu een. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:49:29`
+- Voor wie jarenlang tobt met gewicht, kunnen GLP-1-medicijnen mentale ruimte geven (minder drang tot eetbuien of drinken); Lyon denkt dat deze middelen samen met hormoonvervanging de toekomst van langleven zijn. ⚠️ — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:06:05`
+- Vrouwen maken meer testosteron dan enig ander hormoon. Terugbrengen van testosteron bij vrouwen verbetert libido, spiermassa, botdichtheid, welzijn en soms cognitie. In de VS is er geen goedgekeurd testosteronproduct voor vrouwen, dus wordt een tiende van de mannendosis off-label gebruikt. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `44:24`
+- HRT bij vrouwen betekent meestal oestrogeen en progesteron zonder testosteron. Khera ziet een driehoek van oestrogeen, progesteron en testosteron, met daaromheen cortisol, schildklier en groeihormoon. Hormonen optimaliseren is maar 50 procent van het verhaal; de andere 50 procent is voeding, beweging, slaap en stress. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `47:00`
+- Naar eigen zeggen krijgt 73-75% van de vrouwen niet de behandeling voor perimenopauze en menopauze die ze verdient, zoals hormoontherapie. Daarnaast zijn krachttraining, cardio en voeding nodig om glucose af te voeren (input-outputvergelijking). ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `56:00`
+- Veel menopauzeklachten zijn volgens Szal vermijdbaar met vroege hormoontherapie en leefstijl; artsen zeggen vaak alleen 'u wordt ouder' of schrijven de pil voor, wat ze niet de juiste oplossing vindt. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:15:20`
+- NO en hormonen zijn tweerichtingsverkeer: testosteron (mannen) en oestrogeen (vrouwen) activeren NO-productie; dat zou de cardioprotectie van hormoontherapie verklaren zolang het NO-enzym functioneel is. ⚠️ — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `1:01:42`
 - Medicijnen, ook hormoontherapie, worden vaak met voordelen gekoppeld en bijwerkingen ontkend; hormonen helpen slaap, stemming en opvliegers maar gaan niet voor je trainen of grenzen stellen. Combineer menopauzale hormoontherapie met leefstijl. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:22:07`
 
 ## Protocollen
 - **Eerste bezoek menopauzearts**: Vertel je verhaal → Bloedonderzoek: hormonen (bij twijfel of hysterectomie), schildklier, vitamine D, bloedbeeld, elektrolyten → Start direct met behandeling → Bespreek seksueel welzijn: relatie, opwinding, orgasme, verlangen → Overweeg testosteron of goedgekeurde middelen (Addyi, Vyleesi) bij verminderd verlangen — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `54:49`
 
 ## Verwant
-[[Menopause]], [[Estrogen]], [[Insulin resistance]], [[Vitamin D]], [[Intermittent fasting]], [[Perimenopause]], [[Muscle mass]], [[Sleep]], [[Alcohol]], [[Purpose]], [[Grief]], [[Communication]], [[Trauma]], [[Resilience]], [[Brain fog]]
+[[Menopause]], [[Estrogen]], [[Insulin resistance]], [[Sleep]], [[Testosterone]], [[Vitamin D]], [[Intermittent fasting]], [[Perimenopause]], [[Communication]], [[Trauma]], [[Alcohol]], [[Muscle mass]], [[Cortisol]], [[Dopamine]], [[Strength training]]

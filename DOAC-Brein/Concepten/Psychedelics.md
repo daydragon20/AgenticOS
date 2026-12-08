@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 20
 ---
 # Psychedelics
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ayahuasca als begeleide, pijnlijke ervaring die Dan veel zelfinzicht gaf; alleen onder begeleiding. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -20,6 +20,9 @@ afleveringen: 17
 - Een meerdaagse ayahuasca-ceremonie liet haar de cyclus van zelfhaat zien en hielp haar eruit. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]]
 - Ketamine herordende Brians hersenpatronen; een korte periode van openheid voor nieuwe patronen. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]]
 - Middelen als psilocybine, MDMA en ibogaine die hersenfunctie veranderen en trauma, depressie en verslaving kunnen behandelen. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
+- Psilocybine en ketamine worden gehypet voor depressie; Amen waarschuwt voor psychoses en wil eerst scannen. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
+- Psilocybine zet het default mode network uit; volgens Dispenza lijkt een mystieke ervaring bij gevorderde meditators daarop. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
+- Zetten neuroplasticiteit aan; zonder begeleiding kan de 'edit-modus' van de hersenen schade aanrichten. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
 - Therapeutisch effectief (depressie, PTSS) maar volgens Hancock ook een instrument om bewustzijn en de aard van de werkelijkheid te onderzoeken. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - Tyson gebruikt ze niet omdat zijn brein al slecht werkt; hij zou ze enkel nemen als ze dichter bij objectieve realiteit brengen. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]]
 - Shawn gebruikte psilocybine, 5-MeO-DMT en ibogaine; hij ziet voordelen maar waarschuwt dat het een geestelijke wereld opent die misschien niet bedoeld is voor mensen. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
@@ -33,6 +36,7 @@ afleveringen: 17
 - **Gebruik meditatie en zo mogelijk begeleide psychedelica als hulpmiddel voor inzicht.** — Voor de meeste mensen is er weinig ander weg naar dit soort inzicht. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]] `1:42:24`
 - **Wees voorzichtig met je gedachten bij zelfhaat of doodswens; ze zijn niet altijd betrouwbaar.** — De geest bedriegt ons; wat wil sterven is vaak een deel van jezelf, niet jij. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:29:53`
 - **Pre-treat met magnesium en laat je monitoren bij gebruik van ibogaine.** — Ibogaine kan het QT-interval verlengen en een fatale hartritmestoornis geven. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:08:41`
+- **Probeer psychedelica niet op eigen houtje; gebruik ze alleen met begeleiding.** — Neuroplasticiteit maakt de hersenen kwetsbaar; zonder gids kun je trauma of paniek krijgen. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:16:14`
 - **Gebruik ayahuasca of andere grote psychedelica alleen serieus, voorbereid en in een kleine groep.** — Het werk begint na de ceremonie; grote groepen van 100+ en onverantwoorde aanbieders zijn gevaarlijk. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:28:09`
 - **Bereid je goed voor op psychedelische sessies met respect en bid indien gelovig.** — Ryan zag een ernstige negatieve ervaring en waarschuwt voor de risico's. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `55:17`
 
@@ -79,6 +83,11 @@ afleveringen: 17
 - Brians paddenstoelervaring toonde hem hoe fragiel zijn waarneming van de werkelijkheid is: een kleine capsule kan alles verschuiven, dus hij zegt weinig te kunnen vertrouwen. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `32:59`
 - Psychedelica veranderen de structuur en functie van de hersenen (o.a. via BDNF dat nieuwe verbindingen laat groeien), en hoeven anders dan gewone medicijnen maar één of twee keer te worden gebruikt voor langdurig effect. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:04:34`
 - Ibogaine zet onthoudingsverschijnselen bij verslaving in één dosis uit; Hyman speculeert dat noribogaine ook voedselverslaving zou kunnen aanpakken. Het grootste risico is verlenging van het QT-interval (hartritmestoornis), te mitigeren met magnesium en monitoring. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:07:07`
+- Psilocybine-geassocieerde psychose is volgens Amen de laatste jaren met 300% gestegen; voor kwetsbare mensen, die je vooraf niet kent, kan het een psychose uitlokken. Historisch gezien volgt elke hype (benzo's, alcohol, opioïden) hetzelfde patroon. ⚠️ — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `26:48`
+- Steven wijst op een Britse studie waarin ruim 30% van de patiënten na één dosis psilocybine na 12 weken in klinische remissie was; Amen stelt dat je eerst moet scannen en de oorzaak zoeken. ⚠️ — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `28:53`
+- Het default mode network gaat uit bij psilocybine volgens fMRI; Dispenza zegt dat hij dezelfde uitschakeling ziet bij zijn gevorderde meditators met een mystieke ervaring en plant een vergelijkende studie. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:14:27`
+- Bij hem hebben meer mensen schade van psychedelica ondervonden (angst, PTSD, paniekstoornissen) dan baat; ze zetten neuroplasticiteit aan, dus verkeerd 'bewerken' schaadt. ⚠️ — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:16:14`
+- Klinische proeven met psychedelica combineren doses met 13 weken therapie en integratie na afloop; het middel zonder begeleiding is niet hetzelfde. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:18:18`
 - Ayahuasca werkt omdat de liaan een stof bevat die het darmenzym blokkeert dat DMT afbreekt, zodat DMT oraal actief wordt en uren werkt. Gerookt werkt DMT 10 minuten. Aan Imperial College wordt DMT per infuus gegeven om de piek vast te houden; er is geen tolerantie bij DMT. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:09:59`
 - Ervaren ayahuasca-gebruikers melden vaak een morele dimensie: je voelt de pijn die je aan anderen hebt gedaan vanuit hun standpunt. Je kunt het verleden niet veranderen maar wel herhaling voorkomen. De echte werk komt na de ceremonie in de integratie. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:11:33`
 - Psychedelica zijn volgens Hancock een technologie om uit je eigen weg te gaan en andere lagen van de werkelijkheid te ervaren, zoals de microscoop bacteriën zichtbaar maakte. Mensen melden onafhankelijk dezelfde DMT-wezens, wat vragen oproept over de aard van de werkelijkheid en het bewustzijn. ⚠️ — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:21:22`
@@ -95,4 +104,4 @@ afleveringen: 17
 - **Psychedelisch kompas met integratie**: Gebruik psilocybine alleen in een medisch begeleide of goed voorbereide context (in het onderzoek ongeveer drie doses). → Laat de ervaring van verbondenheid je richting aanwijzen. → Bouw na afloop gewoontes en relaties die die verbondenheid in je dagelijks leven brengen (diepe meditatie, openstellen, wegnemen van muren). — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `1:12:28`
 
 ## Verwant
-[[Sleep]], [[Addiction]], [[Entrepreneurship]], [[Relationships]], [[Mental health]], [[Work-life balance]], [[Anxiety]], [[Happiness]], [[Depression]], [[Purpose]], [[Social media]], [[Grief]], [[Gratitude]], [[Mindfulness]], [[Parenting]]
+[[Sleep]], [[Addiction]], [[Entrepreneurship]], [[Purpose]], [[Meditation]], [[Relationships]], [[Anxiety]], [[Happiness]], [[Mental health]], [[Work-life balance]], [[Grief]], [[Depression]], [[Social media]], [[Parenting]], [[Trauma]]

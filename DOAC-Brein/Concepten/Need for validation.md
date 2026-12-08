@@ -14,4 +14,4 @@ afleveringen: 1
 - Een kernfout was dat hij geluk wilde geven aan investeerders door hen geld te laten verdienen, in plaats van hun vertrouwen te verdienen; sinds de gevangenis zegt hij liever vertrouwd te worden dan mensen blij te maken. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `11:52`
 
 ## Verwant
-[[Restitution]], [[Powerlessness]], [[Mental health]], [[Transparency]], [[Delegation]], [[Relationships]], [[Misinformation]], [[Insecurity]], [[Uncertainty]], [[Cash flow]], [[Sunk cost fallacy]], [[Self-awareness]], [[Defensiveness]], [[PTSD]], [[Impatience]]
+[[Shortcut]], [[Influencer marketing]], [[Status]], [[Mental health]], [[Fraud]], [[Remorse]], [[Focus]], [[Investor relations]], [[Pride]], [[Transparency]], [[Relationships]], [[Crisis management]], [[Humility]], [[Product-market fit]], [[Accountability]]

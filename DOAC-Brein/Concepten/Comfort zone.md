@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 21
+afleveringen: 24
 ---
 # Comfort zone
 
-*Komt voor in 21 aflevering(en).*
+*Komt voor in 24 aflevering(en).*
 
 ## Hoe gasten het zien
 - We leven vooral in het vermijden van ongemak; dat verklaart uitstel, geen lastige gesprekken en afkeer van verandering. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
@@ -27,6 +27,7 @@ afleveringen: 21
 - Twintig jaar dezelfde cyclus (schrijven, promoten, touren) is succesvol maar mist uitdaging; hij wil iets anders doen. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - Mensen houden van consistentie en haten verandering, zelfs als die goed is; het vertrouwde lijdt men liever dan het onbekende. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
 - Een samenleving die ongemak wegoptimaliseert maakt mensen zwakker; bewust ongemak zoekt dat weer op. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
+- Groei vraagt telkens kleine, bewuste stappen net voorbij je grens zonder jezelf te blesseren. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]]
 
 ## Advies
 - **Vraag je bij uitstel af welk ongemak je vermijdt.** — Uitstel komt door ongemak vermijden; benoemen maakt het zichtbaar. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]] `44:49`
@@ -52,6 +53,9 @@ afleveringen: 21
 - **Probeer kleine stappen om je comfortzone te vergroten.** — Wat gek leek, komt dan binnen bereik. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `1:20:34`
 - **Als je moet blijven in een baan of studie, geef jezelf een einddatum en herinvesteer je uren.** — We houden van vertrouwde pijn; zo neem je gecalculeerde risico's in plaats van wachten tot de wereld je duwt. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `41:39`
 - **Neem gecalculeerde risico's en maak zelf de keuze voordat het leven je dwingt.** — De wereld dwingt je anders te veranderen of te helen; de dingen die je verliest openen vaak ruimte voor iets nieuws. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `42:43`
+- **Zoek ervaringen buiten je comfortzone.** — Ervaringen zijn de echte valuta en je kunt ze niet kopen. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `2:03:21`
+- **Vraag aan anderen wat je niet weet, in plaats van het zelf uit te zoeken.** — Het rekt je comfortzone en levert magische ervaringen op. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `15:30`
+- **Stap in kleine stappen uit je comfortzone.** — Zonder buiten je comfortzone te gaan is er geen groei. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:49:43`
 
 ## Inzichten
 - Mensen houden niet van verandering omdat ze niet weten wat het oplevert en omdat het hun gewoontepatronen doorbreekt. Beloof je ze een miljoen voor het verhuizen van hun bureau, dan gaan ze direct; het gaat dus om het onbekende resultaat. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]] `28:25`
@@ -93,6 +97,12 @@ afleveringen: 21
 - Een moderne comfortcultuur (warme auto, warme douche) haalt ongemak uit het leven; wie niet zelf het ongemak opzoekt, wordt er later door verrast en is niet voorbereid. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `09:32`
 - De eerste twintig seconden in koud water zijn een paniekpiek: een muur die je zelf maakt. Als je erdoorheen gaat is de rest minder erg; dat leert je dat veel zelfbeperkende overtuigingen constructies zijn. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:24:12`
 - Mensen die extreme dingen doen (ultramarathon, koude duik) reageren volgens Hof op te veel comfort; het doel is niet extreem zijn maar emotioneel altijd 'bovenop' blijven en dat doorgeven aan kinderen. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:28:26`
+- Je comfortzone en de plek waar magie gebeurt overlappen niet; wie niet ongemakkelijk wordt, leeft 'op rekenmachine'. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `2:03:52`
+- Het verschil tussen voor en na: bereidheid je nek uit te steken en vragen te stellen die je anders voor je zou houden; dat verbreedt je comfortzone. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `15:30`
+- Pijn leren verdragen werkt door het verbreken van je comfortzone via consistentie tot het ongemak verdwijnt; je voelt pijn nog steeds, maar de verbinding tussen pijn en je beslissingen verandert. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:46:07`
+- Je comfortzone vergroot je in kleine stappen met bewuste controle; je lichaam waarschuwt ruim voordat er echt iets gebeurt, dus de limiet heeft een marge. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:49:43`
+- Onzekerheid is geen probleem maar de enige weg naar nieuwe dingen; stappen naar het onbekende maken het leven interessant. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:51:50`
+- Gewoon niet in het oude patroon blijven (bijvoorbeeld de volgende keer wel je hand opsteken) is de eenvoudigste uitbreiding van je comfortzone. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:53:22`
 
 ## Protocollen
 - **Zenuwen trainen door risicoloze oefening**: Boek na je tournee of project de kleinste, moeilijkste, onaangekondigde gelegenheden. → Loop zonder aankondiging op. → Richt je op de sceptische middengroep, niet op de fans. → Herhaal om de spier om te overtuigen scherp te houden. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:00:10`
@@ -100,4 +110,4 @@ afleveringen: 21
 - **Two-percenter dag**: Neem de trap in plaats van de roltrap → Neem telefoongesprekken wandelend, eventueel met een rugzak van 10-20 lb → Parkeer ver weg → Draag je boodschappen → Zit regelmatig op de grond — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `1:20:50`
 
 ## Verwant
-[[Resilience]], [[Purpose]], [[Authenticity]], [[Trauma]], [[Mental health]], [[Grief]], [[Leadership]], [[Anxiety]], [[Work-life balance]], [[Relationships]], [[Imposter syndrome]], [[Addiction]], [[Creativity]], [[Failure]], [[Social media]]
+[[Resilience]], [[Purpose]], [[Authenticity]], [[Trauma]], [[Grief]], [[Leadership]], [[Mental health]], [[Anxiety]], [[Work-life balance]], [[Addiction]], [[Relationships]], [[Imposter syndrome]], [[Entrepreneurship]], [[Communication]], [[Failure]]

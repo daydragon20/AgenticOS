@@ -20,4 +20,4 @@ afleveringen: 1
 - Een tekort aan vitamine D, omega-3 (DHA), vitamine C of B-vitamines laat je brein niet optimaal presteren. Een nutriëntenprofiel laat zien wat je mist. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `55:59`
 
 ## Verwant
-[[Gut-brain axis]], [[Neuroplasticity]], [[Circadian rhythm]], [[Memory]], [[Explanation effect]], [[Mindfulness]], [[Purpose]], [[Reticular activating system]], [[Exercise]], [[Procrastination]], [[Six thinking hats]], [[Motivation]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]]
+[[Mindset]], [[Sugar]], [[Limiting beliefs]], [[BDNF]], [[Microbiome]], [[Vitamin D]], [[Subvocalization]], [[Sleep]], [[Self-worth]], [[Dominant question]], [[Omega-3]], [[Environment]], [[Procrastination]], [[Longevity]], [[Zeigarnik effect]]

@@ -16,4 +16,4 @@ afleveringen: 2
 - Als AI-essays niet meer te herkennen zijn, wordt waarheid en onderwijs een groot probleem. Lennox noemt Anthony Seldons werk over AI en onderwijs. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:13:32`
 
 ## Verwant
-[[Forgiveness]], [[Authority]], [[Child sexual abuse]], [[Mental health]], [[Communicatie & invloed]], [[Racism]], [[Self-care]], [[Psychologie & gedrag]], [[Relaties & liefde]], [[Fatherhood]], [[Conflict resolution]], [[Safe space]], [[Leadership]], [[Trauma]], [[Resilience]]
+[[Forgiveness]], [[Mental health]], [[Addiction]], [[Toxic masculinity]], [[Vulnerability]], [[Safe space]], [[Football]], [[Self-care]], [[Conflict resolution]], [[Identity]], [[Active listening]], [[Fatherhood]], [[Sport & topprestatie]], [[Trauma]], [[Shame]]

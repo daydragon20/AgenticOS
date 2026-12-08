@@ -13,4 +13,4 @@ afleveringen: 1
 - Een elektromagnetische puls van de explosie kan elektronica van Marine One uitschakelen; als back-up zou de Secret Service de president in een tandem-parachutesprong eruit brengen, maar er zijn geen parachutes aan boord en die moeten gehaald worden. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `49:27`
 
 ## Verwant
-[[Nuclear war]], [[Sole presidential authority]], [[Continuity of government]], [[Mad king logic]], [[Strategic deception]], [[Conspiracy theory]], [[Nuclear triad]], [[Empathy]], [[Nuclear deterrence]], [[Mutually assured destruction]], [[Nuclear winter]], [[Trust vs suspicion]], [[Artificial intelligence]], [[Missile defense]], [[Investigative journalism]]
+[[Nuclear deterrence]], [[Nuclear triad]], [[Investigative journalism]], [[Artificial intelligence]], [[Missile defense]], [[Continuity of government]], [[Sole presidential authority]], [[Military-industrial complex]], [[Conspiracy theory]], [[Nuclear war]], [[Trust vs suspicion]], [[Mad king logic]], [[Empathy]], [[Nuclear winter]], [[Disarmament]]

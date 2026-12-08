@@ -23,4 +23,4 @@ afleveringen: 2
 - Consistentie als doel (elke dag naar de gym) werkt beter dan een resultaatdoel zoals een sixpack voor de zomer, want zodra het resultaat er is, verdwijnt de motivatie. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `37:13`
 
 ## Verwant
-[[Purpose]], [[Alcohol]], [[Comedy]], [[Parental relationship]], [[Anger]], [[Boundaries]], [[Sleep]], [[Podcasting]], [[Authenticity]], [[Fatherhood]], [[Career]], [[Imposter syndrome]], [[Self-deprecating humor]], [[OCD]], [[Health anxiety]]
+[[Purpose]], [[OCD]], [[Authenticity]], [[Health anxiety]], [[Content creation]], [[Sleep]], [[Self-deprecating humor]], [[Therapy]], [[Social media]], [[Podcasting]], [[Overjustification effect]], [[Freedom]], [[Fatherhood]], [[Imposter syndrome]], [[Comedy]]

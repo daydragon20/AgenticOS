@@ -13,4 +13,4 @@ afleveringen: 1
 - De keten is geconcentreerd: Nvidia haalt 70% van omzet uit vijf klanten (hyperscalers), die op hun beurt veel AI-omzet van Anthropic en OpenAI hebben (circa 25-30% van hun cloudomzet); 50% van Oracles 600 miljard backlog komt van OpenAI. Valt één van de twee om, dan stopt de hele keten en volgt een recessie. ⚠️ — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `21:35`
 
 ## Verwant
-[[Management integrity]], [[Real estate]], [[Grief]], [[Artificial intelligence]], [[Data center]], [[Token maxing]], [[Index fund]], [[Dollar-cost averaging]], [[Aptitude]], [[US Treasury]], [[Incentives]], [[Short selling]], [[Gold]], [[Credit default swap]], [[Economic moat]]
+[[Cryptocurrency]], [[Securitization]], [[Subprime mortgage]], [[Gold]], [[Economic moat]], [[Aptitude]], [[Dollar-cost averaging]], [[Duopoly]], [[Incentives]], [[AI capex]], [[Artificial intelligence]], [[US Treasury]], [[Token maxing]], [[Index fund]], [[Grief]]

@@ -1,19 +1,26 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 7
 ---
 # Gender roles
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Rolverwachtingen zijn onduidelijk geworden; bespreek wat betalen of zorgen voor jou en hem betekent. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
 - Veranderende rolverwachtingen vragen aanpassing van mannen en vrouwen in relaties. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
 - Rollen van mannen en vrouwen; Perry vindt dat vrouwen nu vaak naar het masculiene sjabloon worden geduwd. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
+- Rollen veranderen: vrouwen doen meer van wat vroeger mannelijk was, mannen meer van het vrouwelijke; dat zorgt voor verwarring in daten. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]]
+- Zonder gesprek vallen de offers na kinderen vaak ongelijk uit, bij de vrouw. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]]
+- Traditioneel combineren rollen privileges en verantwoordelijkheden; nu willen beide seksen de privileges zonder de plichten (Perry). — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]]
 
 ## Advies
 - **Bespreek wat betalen op een date voor beiden betekent.** — Het betekent voor iedereen iets anders; zonder gesprek ontstaat verwarring. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `50:15`
 - **Help in huis en zorg dat de to-dolijst klaar is als je erotiek wilt.** — Vrouwen hebben veiligheid en een lege to-dolijst nodig; mannen die huishouden doen hebben meer seks. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:27:12`
+- **Bespreek met je partner vóór kinderen wie welke offers brengt en wat jullie één leven samen betekent.** — Zonder gesprek ontstaan wrok, vermoeidheid en tellen en meten zodra er een baby is. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `46:22`
+- **Maak als ouders vooraf een teamplan waarbij één partner de eerste jaren minder werkt.** — Zo kan één ouder aanwezig zijn in de eerste jaren. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `1:08:18`
+- **Leer jongens agressie te kanaliseren via sport en vechtsport.** — Jonge mannelijke energie wordt dan constructief in plaats van destructief. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `2:08:46`
+- **Leer zowel jongens als meisjes empathie en menselijkheid, zonder de rollen uit te vergroten.** — Rolverwachtingen zetten ons decennia terug (Frances-White). — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `2:11:23`
 
 ## Inzichten
 - Vrouwen zeggen dat ze willen dat hun man zich opent, maar voelen zich onveilig als hij echt huilt of kwetsbaar is, door culturele programmering. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `10:52`
@@ -37,6 +44,25 @@ afleveringen: 3
 - Vrouwen aansporen het masculiene sjabloon te volgen (carrière boven moederschap) is volgens Perry diep seksistisch omdat het impliceert dat wat vrouwen doen minder waard is; ze wil het vrouwelijke juist waarderen: moeder worden, monogaam willen zijn, meer om kinderen dan om carrière geven. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:18:51`
 - In samenlevingen waar seks alleen na het huwelijk kan, motiveert dat mannen enorm om te werken, geen misdaad te plegen en een huis te regelen. Premaritale seks, porn en later seksrobots halen die natuurlijke drijfveer weg. ⚠️ — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:29:20`
 - Fysieke verschillen betekenen volgens Perry dat vrouwen niet in de frontlijn van politiewerk horen tenzij ze dezelfde hoge standaard halen (naar schatting één op duizend) en dat standaarden niet verlaagd moeten worden; vrouwen kunnen wel beter zijn in verhoren. ⚠️ — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `41:44`
+- Mannen zien zichzelf als provider; als de vrouw meer verdient moeten ze zich afvragen wie ze nog zijn naast provider (verzorger, helper, leider). Vrouwen houden vaak een geheime rekening aan om historische en veiligheidsredenen (Amerikaanse grootmoeders mochten geen rekening openen). — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `04:41`
+- Ury benadrukt dat dit geen nulsomspel is: het patriarchaat schaadt vrouwen én mannen, omdat een te smalle definitie van mannelijkheid iedereen beperkt. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `09:51`
+- Er is een omgekeerde loonkloof onder 16-24 jarigen: jonge mannen verdienen 10% minder in voltijd dan vrouwen, en hun werkloosheid is bijna twee keer zo hoog. De kloof kantelt rond 30 wanneer vrouwen kinderen krijgen en de zorglast dragen. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `26:34`
+- Galloway noemt data dat huwelijken waarin de vrouw gaat meer verdienen twee keer zo vaak eindigen in scheiding en drie keer vaker leiden tot gebruik van ED-medicatie, omdat mannen zingeving en zelfvertrouwen verliezen; tegelijk vindt hij niet dat het een misdaad is als vrouwen meer verdienen. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `29:38`
+- Vrouwen zijn gemiddeld 30% liberaler dan mannen en voor het eerst gaan meer mannen dan vrouwen naar de kerk; mannen en vrouwen denken allebei dat de ander meer macht heeft (46% elk). ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `41:02`
+- Twee onafhankelijke ambitieuze partners werken goed tot het eerste gezamenlijke project: kinderen. Dan kun je niet meer op eigen paadjes en moet je als team keuzes maken. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `45:49`
+- Als de één de last van een baby draagt en de ander zijn eigen doelen blijft najagen zonder gesprek, ontstaan wrok, vermoeidheid en 'tellen en meten'. Bespreek vooraf wat elk gaat opgeven en hoe jullie samen één leven definiëren. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `47:23`
+- Onvruchtbaarheid kan het eerste drukpunt in een huwelijk worden: de vrouw draagt schuldgevoel, hormonen, depressie en de fysieke last van IVF (wekelijkse injecties, doktersbezoeken, de zwangerschap) terwijl ze blijft werken. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `53:06`
+- Michelle wist niet wat ze moest onderhandelen toen hij ging lopen; achteraf had ze gewild dat zijn team het gezin echt waardeerde, omdat het presidentschap is ingericht rond een man zonder rekening te houden met gezin. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:03:03`
+- De tweede feministische golf was volgens Komisar 'een cabal' die zei dat elke vrouw wil werken en vrije seks wil; veel vrouwen willen monogamie en thuisblijven met maatschappelijke erkenning. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `54:42`
+- Frances-White: het overheersende verhaal blijft de romcom (trouwen voor 30, kinderen), niet losse seks; maar de manosphere-taal is onder jonge meiden gegroeid ('high value woman', body count). ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `55:42`
+- Perry: jonge mannen raken in de manosphere door technologie en economie, niet door feminisme: fysieke kracht verloor economische waarde, dienstverlening en onderwijs (vrouwvriendelijk) groeiden. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `1:04:10`
+- Perry: vrouwen willen volgens haar geen 'provider' maar 'excellent insurance': een man die kan opvangen als jij met baby thuis zit of ziek wordt. Zulke mannen zijn schaars geworden, wat wrok en dysfunctie schept. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `1:05:41`
+- Komisar: moeders produceren oxytocine die sensitief en empathisch maakt; vaders produceren oxytocine uit een ander hersengebied (speelser, risico, exploratie) en vasopressine (beschermend); verschillen in nurturing zijn overlappende bellcurves. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `1:23:48`
+- Perry: de meeste mensen willen traditionele genderrollen met flexibiliteit; politiek moet dat toestaan. Een deel van de vrouwen wil thuisblijven (66% in UK volgens haar). ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `1:26:22`
+- Perry: sommige feministen willen vrouwen zoveel mogelijk zoals mannen maken (beroepsmatig, seks 'als een man'), idealiseren dat patriarchaat en verwerpen het vrouwelijke en moederschap. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `1:36:43`
+- Perry: rollen bevatten privileges én verantwoordelijkheden; beide seksen willen de privileges zonder de plichten, ook de manosphere (geen kostwinner willen zijn) en soms feministen. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `1:43:54`
+- Perry: jonge mannen zijn zowel grootste kans als grootste gevaar voor een samenleving; die energie moet gekanaliseerd worden, o.a. via vechtsport en sport. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `2:06:42`
+- Frances-White: sociale media vraagt ons om steeds meer empathie voor steeds minder mensen, wat cultachtig werkt. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `2:09:49`
 
 ## Verwant
-[[Loneliness]], [[Dating apps]], [[Oxytocin]], [[Paradox of choice]], [[Flexibility]], [[Marriage age]], [[Grief]], [[Vitality]], [[Defense mechanism]], [[Self-compassion]], [[Equality in relationships]], [[Emotional generosity]], [[Dreams]], [[Emotional maturity]], [[Vulnerability]]
+[[Marriage]], [[Loneliness]], [[Empathy]], [[Oxytocin]], [[Communication]], [[Parenting]], [[Pornography]], [[Self-worth]], [[Dating apps]], [[Therapy]], [[Social media]], [[Grief]], [[Self-compassion]], [[Addiction]], [[Sexual revolution]]

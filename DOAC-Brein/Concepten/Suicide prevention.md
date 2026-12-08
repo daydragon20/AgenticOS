@@ -29,4 +29,4 @@ afleveringen: 1
 - **Twee keer vragen (twee-oké-regel)**: Kies drie mensen die je regelmatig spreekt. → Begin het gesprek met 'Ben je oké?'. → Voer het gesprek en keer er daarna naar terug. → Vraag opnieuw: 'Vertel, ben je écht oké?'. → Neem de uitkomst serieus en blijf in contact. — [[0123 - Roman Kemp Why Communication Is More Important Than Ever]] `47:04`
 
 ## Verwant
-[[Fame]], [[Mental health education]], [[Grief]], [[Career growth]], [[Preparation]], [[Communication]], [[Creativity]], [[Friendship]], [[Anxiety]], [[Trauma]], [[Romantic relationships]], [[Imposter syndrome]], [[Mental health language]], [[Work-life balance]], [[Male mental health]]
+[[Toxic masculinity]], [[Mental health education]], [[Communication]], [[Imposter syndrome]], [[Trauma]], [[Friendship]], [[Anxiety]], [[Male mental health]], [[Career growth]], [[Work-life balance]], [[Happiness]], [[Creativity]], [[Grief]], [[Grounding]], [[Luck]]

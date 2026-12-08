@@ -1,13 +1,14 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Sex differences
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gemiddelde fysieke en psychologische verschillen tussen man en vrouw (kracht, verlangen naar casual seks, walgdrempel), als overlappende klokcurves. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
+- Biologische verschillen tussen mannen en vrouwen in spieren, hart, longen, hormonen en stofwisseling die bepalen hoe ze het best trainen en eten. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
 
 ## Advies
 - **Leg tieners eerlijk uit hoe seks, risico's en verschillen tussen jongens en meisjes werken.** — Jonge meisjes kennen de realiteit van fysieke verschillen en risico's niet. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:16:43`
@@ -24,6 +25,18 @@ afleveringen: 1
 - Het onderbuikgevoel (de ick, vibes) is volgens Perry vaak een evolutionair afgestemd waarschuwingssysteem; vrouwen wijzen gevaarlijke straten aan die overeenkomen met echte misdaadcijfers zonder die statistieken te kennen. Het negeren van slechte vibes is gevaarlijk (verhaal uit The Gift of Fear). — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `34:22`
 - Vrouwen vinden een masculiniteit van 8-9 uit 10 het aantrekkelijkst: te macho (bodybuilder, extreme kaaklijn) signaleert risico op ongecontroleerde agressie. Mannen hebben dat omgekeerd niet: hoe vrouwelijker, hoe aantrekkelijker. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:42:24`
 - Fysieke verschillen betekenen volgens Perry dat vrouwen niet in de frontlijn van politiewerk horen tenzij ze dezelfde hoge standaard halen (naar schatting één op duizend) en dat standaarden niet verlaagd moeten worden; vrouwen kunnen wel beter zijn in verhoren. ⚠️ — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `41:44`
+- Bijna alle sport- en voedingsrichtlijnen komen uit studies met 18-22-jarige mannelijke studenten, omdat werving en onderzoeksontwerp op mannen zijn gericht en onderzoeksleiders vooral mannen zijn. Vrouwen zijn dus een kleinere versie van mannen behandeld. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `03:09`
+- Cafeine werkt bij vrouwen anders: ze verbruiken bloedsuiker snel en cafeine verlaagt die, dus een vrouw moet er bij eten; een man hoeft dat niet. Er is nauwelijks onderzoek naar cafeine bij vrouwen. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `02:37`
+- Sims' eigen resultaten in een metabolisme-lab werden weggegooid omdat ze afweken van die van mannen, omdat ze in een andere cyclusfase zat. Mannen werden bestudeerd omdat hormoonschommelingen anders storen. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `05:14`
+- Jongens worden geboren met meer snelle spiervezels (kracht), meisjes met meer duurvezels (mitochondria). Bij puberteit verschuiven lichamen sterk: bij meisjes dalen zwaartepunt en worden de heupen breder, wat de hoek tussen heup en knie (Q-hoek) verandert. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `13:09`
+- Tegen 14 jaar valt meer dan 60 procent van de voorheen sportieve meisjes uit; ze voelen zich onhandig met rennen, springen, landen omdat hun lichaam verandert en niemand het uitlegt. Brein en sociale druk versterken dat. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `14:44`
+- Essentieel vet is ongeveer 4-8 procent bij mannen en ongeveer 12 procent bij vrouwen; normale vetpercentages liggen rond 20 procent bij vrouwen en 15 procent bij mannen. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `16:47`
+- Vrouwen hebben kleiner hart, kleinere longen, minder bloedvolume, minder rode bloedcellen en minder hemoglobine (rood celaantal wordt door testosteron aangestuurd). Dat beperkt de zuurstoftoevoer en dus vermogen en sprintsnelheid, terwijl het verschil in duursport kleiner is en dichter bij elkaar komt. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `17:20`
+- Vrouwen hebben ongeveer 52 procent van de bovenlichaamskracht en 66 procent van de onderlichaamskracht van mannen, en bereiken door training 70 tot 80 procent. Onderlichaam bouwt even goed op, bovenlichaam minder. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `19:55`
+- Het onderzoek heeft pas recent vrouwen meegenomen: Ambien (slaapmiddel)-dosering voor een man van 180 pond werd ook aan een vrouw van 120 pond gegeven, waardoor ze 's ochtends nog aan het rijden verstoord waren; COVID liet sekseverschillen in uitkomst zien (vrouwen meer long COVID, mannen meer sterfte). — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `30:19`
+- Vrouwen verouderen niet lineair: puberteit, reproductieve jaren, perimenopauze en postmenopauze hebben elk een hormoonprofiel dat training en eten beinvloedt; bij mannen daalt testosteron geleidelijk vanaf eind 50. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `48:30`
+- Na training keert het metabolisme bij vrouwen binnen 30-40 minuten terug naar rust, bij mannen na 2 tot 18 uur. Vrouwen in de vruchtbare leeftijd hebben ongeveer 35 g eiwit binnen 45 minuten nodig voor spieropbouw, mannen 20 g en kunnen uren wachten. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `52:09`
+- Het gesprek is voor iedereen: mannen die de cyclus en menopauze begrijpen hebben betere relaties met vrouwen in hun leven; gezondheidslessen over cyclus en overgang zijn uit scholen geschrapt. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:56:44`
 
 ## Verwant
-[[Oxytocin]], [[Peer pressure]], [[Contraception]], [[Intuition]], [[Hypergamy]], [[Pornography]], [[Parenting]], [[Polygamy]], [[Testosterone]], [[Mimetic behavior]], [[Dating apps]], [[Divorce]], [[Consent]], [[Monogamy]], [[Addiction]]
+[[Addiction]], [[Casual sex]], [[Polygamy]], [[Dating apps]], [[Stepparent]], [[Oxytocin]], [[Monogamy]], [[Gender roles]], [[Sexual revolution]], [[Divorce]], [[Parenting]], [[Mimetic behavior]], [[Hypergamy]], [[Marriage]], [[Peer pressure]]

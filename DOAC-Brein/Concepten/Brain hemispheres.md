@@ -14,4 +14,4 @@ afleveringen: 1
 - McGilchrist vindt AI gevaarlijk omdat het de rechterkant van het brein en de rijkdom van menselijke ervaring aantast. Een gesprek met AI is volgens Lennox dun, en AI is gemaakt naar het beeld van mensen. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:20:16`
 
 ## Verwant
-[[Transhumanism]], [[Forgiveness]], [[Technologie & AI]], [[Grace]], [[Moral law]], [[Trauma & rouw]], [[Meaning of life]], [[Creativity]], [[Totalitarianism]], [[Artificial general intelligence]], [[Resurrection]], [[Hell]], [[Mathematics]], [[Job displacement]], [[Deepfake]]
+[[Reductionism]], [[Atheism]], [[Meaning of life]], [[Totalitarianism]], [[Grace]], [[Hell]], [[Resurrection]], [[Forgiveness]], [[Narrow AI]], [[Transhumanism]], [[Religion]], [[Agnosticism]], [[Trauma & rouw]], [[Mathematics]], [[Consciousness]]

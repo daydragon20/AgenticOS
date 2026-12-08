@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 24
 ---
 # Remote work
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 24 aflevering(en).*
 
 ## Hoe gasten het zien
 - Thuiswerken is volgens Bruce voor veel mensen positief, maar tast de collectieve energie en verbondenheid aan. — [[0067 - The Secret To Loving Your Work with Bruce Daisley]]
@@ -24,6 +24,10 @@ afleveringen: 20
 - Thuiswerk is een unlock voor verzorgers, maar jongeren missen ontmoetingen op kantoor. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]]
 - Na de pandemie vragen mensen zich af waarom ze 40 uur aan een ongeliefde baan moeten besteden. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
 - Thuiswerk kan mentale fitheid ondermijnen; terugkeren naar kantoor voelt als schok maar is een tegengif tegen isolatie. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- Schmidt wil mensen op kantoor, maar erkent dat de data een iets hogere productiviteit bij thuiswerken laat zien. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]]
+- Thuiswerken en globale banen verplaatsen werk naar goedkopere landen en maken ondernemers mobiel. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]]
+- Cultuur slijt als mensen alleen zijn; Snap kiest voor gemiddeld meer dan vier dagen kantoor per week. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
+- Thuiswerken neemt de rigide maar waardevolle leermomenten en relaties van kantoor weg, vooral voor beginners. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
 
 ## Advies
 - **Kies liever zelf wanneer je op kantoor werkt dan een vast percentage thuis te moeten werken.** — De hoeveelheid autonomie voorspelt welzijn meer dan het aandeel thuiswerk. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `20:45`
@@ -37,6 +41,7 @@ afleveringen: 20
 - **Beweeg en zoek mensen op om je mentale gezondheid te beschermen, ook als je een goede reden hebt thuis te blijven.** — Zonder die routines ervoer hij verminderde energie en motivatie tijdens de lockdown. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `59:38`
 - **Begin elke wekelijkse teamvergadering met 5-10 minuten waarin één persoon iets persoonlijks deelt.** — Dat deed Vivek Murthy en het werd het favoriete deel; het bouwt verbinding op afstand. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:01:50`
 - **Ga als jongere naar kantoor.** — Promoties volgen relaties en nabijheid. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:37:10`
+- **Geef een lange aanloop als je een terugkeer naar kantoor invoert.** — Mensen hebben tijd nodig om te verhuizen en hun leven aan te passen. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `2:08:04`
 
 ## Inzichten
 - De meeste mensen willen na de pandemie deels thuiswerken (drie of vier dagen per week) maar niet volledig; werknemers rapporteren dat ze thuis productiever en ongeveer even gelukkig zijn, en ouderen zijn zelfs gelukkiger als ze ruimte hebben. ⚠️ — [[0067 - The Secret To Loving Your Work with Bruce Daisley]] `04:05`
@@ -79,10 +84,14 @@ afleveringen: 20
 - Na de pandemie realiseerden veel mensen zich dat zekerheden geen garantie waren en zetten ze vraagtekens bij 40 uur werken aan een baan die ze haten, wat remote werk aantrekkelijk maakt. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:21:58`
 - Massavervoer, technologie, social media en remote werk hebben ons vermogen onderbroken om echte vrienden te maken, face-to-face. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `17:41`
 - Jonge mensen die door de pandemie aan thuiswerk gewend raakten, hebben het zwaar; terug naar kantoor is als sporten als je uit vorm bent of afkicken: het doet pijn maar werkt. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `38:36`
+- Schmidt wil mensen op kantoor, vooral twintigers die leren door gesprekken op de gang, maar erkent dat de data een iets hogere productiviteit bij thuiswerken laat zien. ⚠️ — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `1:42:07`
+- Technologie doet drie dingen: banen simpeler (en dus vervangbaar), globaal (verplaatsbaar naar de Filipijnen of India) en uiteindelijk overbodig (geautomatiseerd); 11% van de werkende leeftijd is te ziek om te werken en een op zeven mannen werkt niet. ⚠️ — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `1:18:16`
+- Na de pandemie koos Snap voor gemiddeld meer dan vier dagen op kantoor, omdat de teamgeest in de pandemie nog op eerder opgebouwd vertrouwen leunde en cultuur verslapt als mensen alleen zijn. Een lange aanloop van zes tot negen maanden gaf mensen tijd om te verhuizen. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `2:07:02`
+- Emma zegt dat ze zonder kantoorwerk in haar twintigers niet was waar ze nu is: haar beste relaties (inclusief haar man) en het leren door te kijken kwamen van kantoor. Thuiswerken verliest de snelle, directe uitwisseling. ⚠️ — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `24:39`
 - Een bedrijf bouwen vanuit huis noemt hij onmogelijk; spontane gesprekken en ideeën ontstaan doordat het team samen op kantoor is. ⚠️ — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `12:21`
 
 ## Protocollen
 - **Weekstart met een persoonlijk moment (Vivek Murthy)**: Plan een wekelijkse teamvergadering → Wijs aan het begin 5 tot 10 minuten toe aan één teamlid → Laat die persoon iets persoonlijks delen (hobby, achtergrond) → Wissel elke week van persoon — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:01:50`
 
 ## Verwant
-[[Loneliness]], [[Company culture]], [[Resilience]], [[Leadership]], [[Relationships]], [[Parenting]], [[Work-life balance]], [[Career]], [[Social media]], [[Entrepreneurship]], [[Communication]], [[Happiness]], [[Self-awareness]], [[Creativity]], [[Burnout]]
+[[Company culture]], [[Leadership]], [[Loneliness]], [[Parenting]], [[Career]], [[Resilience]], [[Social media]], [[Work-life balance]], [[Relationships]], [[Entrepreneurship]], [[Self-awareness]], [[Product-market fit]], [[Communication]], [[Happiness]], [[Creativity]]

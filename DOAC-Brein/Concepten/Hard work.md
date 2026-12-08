@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 13
 ---
 # Hard work
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij kent geen enkel voorbeeld van iemand die zeer succesvol werd zonder hard te werken, ook sporters, chefs en pianisten niet. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]]
@@ -16,6 +16,7 @@ afleveringen: 12
 - Werkethiek verslaat talent dat niet hard werkt; bij Brentford is hard werken de basis. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]]
 - Leerde van Will Smith dat je niet de getalenteerdste hoeft te zijn als je het meeste werkt en doorgaat als anderen gaan slapen. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]]
 - Je moet uren maken om goed te worden; later moet je jezelf niet kapotmaken. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
+- Randolph noemt hard werken als succesverhaal een mythe; focus op de juiste problemen maakt vrijwel al het verschil. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
 - Hard werken betreft het bedrijf, jezelf, je relatie en je kinderen; je kunt niet maar half erin zitten. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
 
 ## Advies
@@ -31,6 +32,7 @@ afleveringen: 12
 - **Beschouw een grote stap als het begin van het werk, niet als aankomst.** — Hij ervoer dat het hard werken pas begon in de Premier League. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `12:31`
 - **Doe het alsof er geen andere optie is in plaats van het te proberen.** — Wie het leeft en erin opgaat wordt gezien als de basketballer of bokser, niet als iemand die het probeert. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `38:07`
 - **Werk harder dan de rest van de kamer.** — Je hoeft niet het getalenteerdst te zijn als je het meeste werkt. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `20:54`
+- **Kies goed op welke problemen je focust en 'ren niet voor elk vliegtuig'.** — De meeste details beslissen niet de uitkomst; de juiste focus maakt 99% van het verschil. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `58:37`
 - **Als je een belofte wilt houden, definieer die van tevoren precies.** — Zo kun je woord houden zonder uitzonderingen. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:32:48`
 
 ## Inzichten
@@ -67,8 +69,10 @@ afleveringen: 12
 - Om goed te worden moet je uren maken; mensen die op eigen kracht iets opbouwden hadden talent, instinct en werkten hard. Wie om 17.30 uur vertrekt en niet gebeld wil worden, krijgt zijn vertrouwen niet. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:29:30`
 - Als je jong bent en leert, zijn 18-urige dagen prima; later, als je groove er is, moet je jezelf niet kapotmaken. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:30:02`
 - Geef anderen niet de schuld als het misgaat, vertrouw je instinct en heb een sterke werkethos. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:45:39`
+- Hard werken als oorzaak van succes is een mythe of in elk geval niet het belangrijkste. Het is nodig in sommige fasen (jong, geen idee wat je doet, fondsenwerving, overnames), zoals sprinten bij een massale triatlonwaterstart, maar niet permanent. ⚠️ — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `54:54`
+- Rennen voor het vliegtuig maakt zelden verschil: het toestel is vertraagd of al weg. Ondernemers die 's nachts fonts nakijken verliezen de deal niet daarom; die verloren ze weken eerder door ontbrekende fundamenten. Slim kiezen waar je op focust maakt 99% van het verschil. ⚠️ — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `58:04`
 - Hard werken is het belangrijkste, maar ook aan jezelf, je relatie en je kinderen; je kunt niet 80 of 90 procent erin zitten, het is 100 procent of het werkt niet. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `44:36`
 - Wanneer je 100 procent erin zit is er geen tijd voor twijfel en angst; dat kan ook met een open agenda, zoals Buffett, zolang je volledig aanwezig bent. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `45:39`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Work-life balance]], [[Purpose]], [[Anxiety]], [[Mental health]], [[Imposter syndrome]], [[Grief]], [[Identity]], [[Therapy]], [[Social media]], [[Creativity]], [[Leadership]], [[Happiness]], [[Authenticity]]
+[[Resilience]], [[Work-life balance]], [[Parenting]], [[Purpose]], [[Anxiety]], [[Mental health]], [[Imposter syndrome]], [[Happiness]], [[Creativity]], [[Grief]], [[Identity]], [[Empathy]], [[Therapy]], [[Social media]], [[Leadership]]

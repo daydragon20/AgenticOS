@@ -14,4 +14,4 @@ afleveringen: 1
 - Een gedegen aanpak tegen oplichters is niet 'dit is nep' roepen maar iets interessanters nabouwen en daarbij zeggen dat je het niet echt doet; zo is het entertainender en eerlijker. Hij liet publiek zien dat hij mediumschap verzon en toch kreeg hij later het verzoek een overleden grootmoeder te bereiken. — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]] `50:41`
 
 ## Verwant
-[[Shadow]], [[Embarrassment]], [[Relationships]], [[Law of attraction]], [[Midlife]], [[Misdirection]], [[Communication]], [[Motivation]], [[Authenticity]], [[Compassion]], [[Anxiety]], [[Trauma]], [[Hypnosis]], [[Delayed gratification]], [[Narrative]]
+[[Delayed gratification]], [[Craft mastery]], [[Authenticity]], [[Gratitude]], [[Pride]], [[Relationships]], [[Goal setting]], [[Misdirection]], [[Stoicism]], [[Narrative]], [[Communication]], [[Trauma]], [[Anxiety]], [[Shadow]], [[Meaning]]

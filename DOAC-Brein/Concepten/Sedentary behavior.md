@@ -1,21 +1,23 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Sedentary behavior
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Alle dieren zitten; het probleem is langdurig ononderbroken zitten en niets doen daarnaast. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]]
 - Langdurig zitten; aaneengesloten blokken van 4 uur hangen samen met hogere sterfte. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
 - Lang stilzitten, gemiddeld 9-10 uur per dag, gekoppeld aan hart- en vaatziekte en dementie. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]]
+- Langdurig zitten is 'het nieuwe roken'; regelmatig onderbreken is belangrijker dan staan alleen. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
 
 ## Advies
 - **Sta regelmatig op uit je stoel.** — Onderbroken zitten activeert cellulaire mechanismen en verlaagt bloedsuiker. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `07:50`
 - **Breek zittijd op.** — Aaneengesloten zitblokken van 4 uur hangen samen met hogere sterfte. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:29:39`
 - **Onderbreek lang zitten regelmatig.** — Zitten stapelt triglyceriden op, en korte onderbrekingen verbeteren insuline, triglyceriden en andere markers. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `39:17`
 - **Volg je zittijd een paar weken.** — Besef van hoeveel je zit motiveert tot verandering. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:01:29`
+- **Onderbreek zitten vaak.** — Gewrichten hebben beweging nodig; frequente pauzes zijn belangrijker dan staan. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:50:35`
 
 ## Inzichten
 - Het gangbare idee dat zitten het nieuwe roken is klopt niet: alle dieren en ook jagers-verzamelaars zitten evenveel als westerlingen. Het verschil is dat wij ononderbroken zitten en bij niet-zitten ook niets doen. ⚠️ — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `06:47`
@@ -27,9 +29,11 @@ afleveringen: 3
 - In gerandomiseerde labstudies leverde het onderbreken van 8 uur zitten met korte loopbandblokken (bijv. 2 minuten per 20 minuten) betere insuline-, triglyceriden- en andere cardiometabole markers op. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `41:18`
 - Het dementierisico stijgt niet-lineair met zitten: 10 uur zitten per dag ten opzichte van 9 uur geeft ongeveer 10% meer risico, 12 uur ongeveer 60% meer risico (vergeleken met 9-9,5 uur). Boven ongeveer 9,5 uur gaat het exponentieel omhoog. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `59:57`
 - Maar 25% van de volwassenen in de VS haalt de richtlijn van 150 minuten per week, en dat is in zo'n 20 jaar niet veranderd, ondanks alle boodschappen. Mensen zitten gemiddeld 9-10 uur per dag. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `12:57`
+- Zitten is 'het nieuwe roken': je gewrichten hebben beweging nodig om met synoviaal vocht te worden 'gebaad', en acht uur zitten plus acht uur slapen is te veel immobiliteit. Een staand bureau helpt, maar frequente pauzes zijn belangrijker. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:49:02`
+- Activiteit gespreid over de dag is gezonder dan dezelfde hoeveelheid in één blok. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:51:05`
 
 ## Protocollen
 - **Zitten onderbreken met exercise snacks**: Stel een herinnering in om elk 30 tot 45 minuten op te staan. → Loop een trap op, doe push-ups of squats, of loop 1-2 minuten stevig door (zodanig dat je niet kunt praten of zingen). → Drink meer water zodat je automatisch vaker opstaat. → Meet een paar weken je zittijd om te zien hoeveel je zit. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `39:47`
 
 ## Verwant
-[[Sleep]], [[Habit formation]], [[Alzheimer's disease]], [[Physical activity]], [[Dopamine]], [[Depression]], [[Alcohol]], [[Workplace]], [[Senescence]], [[Sarcopenia]], [[Cancer]], [[Running]], [[Steps]], [[Hypertension]], [[Diet]]
+[[Habit formation]], [[Sleep]], [[Sugar]], [[Physical activity]], [[Alzheimer's disease]], [[Sarcopenia]], [[Depression]], [[Dopamine]], [[Alcohol]], [[Melatonin]], [[Protein]], [[Prevention]], [[Strength training]], [[Mismatch disease]], [[Evolutionary medicine]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Homocysteine
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Aminozuur dat, als het niet wordt afgebroken, het bloedvatwand irriteert, vaten vernauwt en bloeddruk verhoogt. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]]
@@ -23,10 +23,11 @@ afleveringen: 4
 - Foliumzuur uit groene groenten wordt methylfolaat, dat homocysteïne omzet in methionine dat de geest kalmeert; zo kan een groen blad indirect slaap verbeteren. Dit heet methylering. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `09:53`
 - Hoge bloeddruk is in ongeveer 85 procent van de gevallen idiopathisch; Brecka stelt dat verhoogd homocysteïne vaten vernauwt zodat de druk stijgt, terwijl het hart gezond is. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `23:54`
 - Uit duizenden gevallen zegt Brecka te zien dat bij trimethylglycine homocysteïne daalt en bloeddruk normaliseert, en dat HbA1c, insuline en triglyceriden dalen bij herstel; ook zou C-reactief proteïne dalen met siliciumklei en actieve kool. Dit is geen gepubliceerd onderzoek. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `45:16`
+- Verhoogd homocysteïne (hartspecifieke ontsteking, idealiter 5-7) wijst vaak op gestoorde methylering en een tekort aan gemethyleerde B-vitamines; een CFO van 52 had 14,7 en kreeg aanvulling. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `33:19`
 - Perlmutter gebruikt gemethyleerde B-vitamines vanwege MTHFR en verhoogd homocysteïne (±25% van de wereldbevolking), en ±1.000 mg DHA per dag. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:40:24`
 
 ## Protocollen
 - **Dana White-aanpak (10 weken)**: Voer een strikt keto reset-dieet uit volgens een vaste boodschappenlijst; alleen water en supplementen daarnaast. → Balanceer hormonen en controleer glycemische index. → Gebruik aminozuren om homocysteïne te verlagen en insulineresistentie en triglyceriden aan te pakken. → Voeg het superhuman protocol toe: PEMF-mat, zuurstoftraining, roodlichtbed, dagelijks, zeven dagen per week. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `1:07:42`
 
 ## Verwant
-[[Insulin resistance]], [[Sleep]], [[MTHFR]], [[Breathwork]], [[Cortisol]], [[Circadian rhythm]], [[Vitamin D3]], [[Ketogenic diet]], [[Catecholamine]], [[COMT]], [[ADHD]], [[Methylation]], [[Grounding]], [[Vitamin B12]], [[Alcohol]]
+[[Insulin resistance]], [[Sleep]], [[Breathwork]], [[Circadian rhythm]], [[MTHFR]], [[Cortisol]], [[Methylation]], [[Ketogenic diet]], [[Alcohol]], [[Mitochondria]], [[ADHD]], [[Vitamin D3]], [[COMT]], [[Vitamin B12]], [[Grounding]]

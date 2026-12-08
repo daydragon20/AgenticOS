@@ -15,4 +15,4 @@ afleveringen: 1
 - Een vertraging van 10-20% in datacenterbouw kan juist positief zijn: hyperscalers (Google, Amazon, Microsoft) hebben nu negatieve of bijna negatieve cashflow, halen zelfs aandelenkapitaal op (Google 85 miljard) en worden afhankelijk van de obligatiemarkt. — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `32:01`
 
 ## Verwant
-[[Management integrity]], [[Real estate]], [[Grief]], [[Artificial intelligence]], [[Data center]], [[Token maxing]], [[Index fund]], [[Dollar-cost averaging]], [[Aptitude]], [[US Treasury]], [[Incentives]], [[Short selling]], [[Gold]], [[Credit default swap]], [[Economic moat]]
+[[Cryptocurrency]], [[Securitization]], [[Subprime mortgage]], [[Gold]], [[Economic moat]], [[Aptitude]], [[Dollar-cost averaging]], [[Duopoly]], [[Incentives]], [[Artificial intelligence]], [[US Treasury]], [[Token maxing]], [[Concentration risk]], [[Index fund]], [[Grief]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Volgens Eyal gaat roken steeds minder om nicotine en meer om de strijd met jezelf: roken voelt ontspannend omdat je eindelijk stopt met tegen jezelf zeggen dat het niet mag. ⚠️ — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `19:05`
 
 ## Verwant
-[[Pre-commitment]], [[Procrastination]], [[Loneliness]], [[Ego depletion]], [[Learned helplessness]], [[Emotion regulation]], [[Distraction]], [[Sunk cost fallacy]], [[Sleep]], [[Exposure therapy]], [[Values]], [[Psychological safety]], [[External triggers]], [[Prioritization]], [[Traction]]
+[[Psychological safety]], [[Traction]], [[Addiction]], [[Willpower]], [[Prioritization]], [[Chronic pain]], [[Sleep]], [[Procrastination]], [[ADHD]], [[Sunk cost fallacy]], [[Effort pact]], [[Emotion regulation]], [[Ego depletion]], [[Trauma]], [[Distraction]]

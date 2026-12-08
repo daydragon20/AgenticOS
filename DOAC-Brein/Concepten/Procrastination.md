@@ -93,4 +93,4 @@ afleveringen: 16
 - **Zorgtijd**: Schrijf de zorg of sensatie op een briefje → Ga direct terug naar de taak → Plan zorgtijd in je agenda → Bekijk de briefjes en besluit wat echt aandacht nodig heeft — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `20:37`
 
 ## Verwant
-[[Purpose]], [[Creativity]], [[Authenticity]], [[Resilience]], [[Decision making]], [[Regret]], [[Social media]], [[Perfectionism]], [[Mindfulness]], [[Communication]], [[Anxiety]], [[Perspective]], [[Burnout]], [[Sleep]], [[Habit]]
+[[Purpose]], [[Creativity]], [[Authenticity]], [[Social media]], [[Regret]], [[Decision making]], [[Resilience]], [[Perfectionism]], [[Perspective]], [[Communication]], [[Anxiety]], [[Burnout]], [[Mindfulness]], [[Sleep]], [[Habit]]

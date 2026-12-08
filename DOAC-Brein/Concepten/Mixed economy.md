@@ -13,4 +13,4 @@ afleveringen: 1
 - Uygur: bijna alle landen hebben een gemengde economie; 'socialisme' is onbepaald (Cuba of Nederland?). Hij pleit voor democratisch kapitalisme, waarbij markten door democratie worden gecontroleerd, zoals in Noord-Europa. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:37:12`
 
 ## Verwant
-[[Campaign finance]], [[Robotics]], [[Lobbying]], [[Geopolitics]], [[Artificial intelligence]], [[Humanoid robot]], [[Universal basic income]], [[Data center]], [[Socialism]], [[Creative destruction]], [[Oil price]], [[Unemployment]], [[Income inequality]], [[Interregnum]], [[Drone warfare]]
+[[Drone warfare]], [[Lobbying]], [[Unemployment]], [[Campaign finance]], [[Robotics]], [[Wealth tax]], [[Geopolitics]], [[Middle-out economics]], [[Income inequality]], [[Interregnum]], [[Capitalism]], [[Universal basic income]], [[Strait of Hormuz]], [[Oil price]], [[Creative destruction]]

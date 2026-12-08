@@ -16,4 +16,4 @@ afleveringen: 1
 - Lachen om jezelf zet de chimp uit: hij heeft geen taak meer, en bloedtoevoer en zuurstof gaan naar het human-circuit. ⚠️ — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:32:16`
 
 ## Verwant
-[[People pleasing]], [[Peer pressure]], [[Chimp model]], [[Grief]], [[Gremlin and goblin]], [[Emotion regulation]], [[Criticism]], [[Acceptance]], [[Assertiveness]], [[Motivation]], [[Parenting]], [[Self-compassion]], [[Cognitive dissonance]], [[Values]], [[Trauma]]
+[[Assertiveness]], [[Belief system]], [[Commitment]], [[Habit formation]], [[People pleasing]], [[Exercising the chimp]], [[Social media]], [[Emotion regulation]], [[Relationship with self]], [[Chimp model]], [[Brain development]], [[Cognitive dissonance]], [[Criticism]], [[Trauma]], [[Parenting]]

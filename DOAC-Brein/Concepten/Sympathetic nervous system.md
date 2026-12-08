@@ -18,4 +18,4 @@ afleveringen: 2
 - Training met hoge intensiteit bovenop een veeleisende baan houdt mensen in sympathische drive; rustiger, langer duurwerk verhoogt HRV vaak op termijn. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:30:26`
 
 ## Verwant
-[[Heart rate variability]], [[Sleep]], [[Carbon dioxide]], [[Longevity]], [[Sleep apnea]], [[Vagus nerve]], [[Email apnea]], [[Diabetes]], [[Nasal breathing]], [[Industrial food]], [[BOLT score]], [[Hyperventilation]], [[Facial development]], [[Indoor air quality]], [[Posture]]
+[[Heart rate variability]], [[Sleep]], [[Longevity]], [[Carbon dioxide]], [[Diabetes]], [[Diaphragm]], [[Parasympathetic nervous system]], [[Lung capacity]], [[ADHD]], [[Industrial food]], [[Cognitive performance]], [[Hyperventilation]], [[BOLT score]], [[Vagus nerve]], [[CO2 tolerance]]

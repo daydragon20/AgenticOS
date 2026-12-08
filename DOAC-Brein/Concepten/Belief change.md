@@ -16,4 +16,4 @@ afleveringen: 1
 - We beoordelen de waarheid van een boodschap naar de boodschapper (flat earther gelooft flat earther, niet NASA); een bug die we moeten overstijgen met een meta-cognitieve laag. ⚠️ — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]] `1:33:00`
 
 ## Verwant
-[[Provenance]], [[Substrate independence]], [[Psychedelics]], [[Misinformation]], [[Nuclear risk]], [[Humanities]], [[Epistemic crisis]], [[Echo chamber]], [[Death]], [[Artificial general intelligence]], [[Trust in institutions]], [[Attention]], [[Meditation]], [[Deepfake]], [[Narrow AI]]
+[[Epistemic crisis]], [[Narrow AI]], [[Social media]], [[Death]], [[Universal basic income]], [[Trust in institutions]], [[Meditation]], [[Artificial general intelligence]], [[Echo chamber]], [[Honesty]], [[Misinformation]], [[AI alignment]], [[Humanities]], [[Provenance]], [[Deepfake]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Mensen hebben een instinct om het rustig aan te doen; wie ongetraind is vindt beweging onaangenaam, en luiheid verwijt is dus oneerlijk. We hebben meer compassie nodig. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `22:25`
 
 ## Verwant
-[[Workplace]], [[Senescence]], [[Sarcopenia]], [[Cancer]], [[Running]], [[Steps]], [[Hypertension]], [[Sedentary behavior]], [[Diet]], [[Exercise]], [[Barefoot running]], [[Aging]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]]
+[[Prevention]], [[Sugar]], [[Strength training]], [[Mismatch disease]], [[Evolutionary medicine]], [[Barefoot running]], [[Sleep]], [[Habit formation]], [[Workplace]], [[Blood sugar]], [[Muscle mass]], [[Diet]], [[Dysevolution]], [[Steps]], [[Commitment contract]]

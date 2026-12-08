@@ -36,4 +36,4 @@ afleveringen: 6
 - **Metacognitief schrijven tegen angst**: Pak papier en schrijf op wat je op dit moment het meest vreest. → Schrijf waarom het gebeurt. → Schrijf wat het ergste is dat kan gebeuren. → Schrijf wat je dan zou doen. → Herhaal dagelijks 10 minuten; houd een lopende lijst van angsten en een faallijst. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:23:26`
 
 ## Verwant
-[[Gratitude]], [[Meaning]], [[Self-awareness]], [[Relationships]], [[Parenting]], [[Authenticity]], [[Habit]], [[Ego]], [[Workaholism]], [[Impostor syndrome]], [[Procrastination]], [[Productivity]], [[Happiness]], [[Opportunity cost]], [[Attention]]
+[[Gratitude]], [[Meaning]], [[Self-awareness]], [[Relationships]], [[Parenting]], [[Authenticity]], [[Habit]], [[Impostor syndrome]], [[Ego]], [[Workaholism]], [[Focus]], [[Procrastination]], [[Productivity]], [[Opportunity cost]], [[Happiness]]

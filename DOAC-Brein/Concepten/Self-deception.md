@@ -20,4 +20,4 @@ afleveringen: 3
 - Bijna alle SEAL-kandidaten die uitvallen (80 tot 90 procent) hebben gewoon opgegeven, maar noemen vaak een medische of familiale reden. Mensen herschrijven hun eigen stoppen als een excuus en geloven dat zelf. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `14:33`
 
 ## Verwant
-[[People pleasing]], [[Psychedelics]], [[Parenting]], [[Imposter syndrome]], [[Humility]], [[Work-life balance]], [[Discipline]], [[Mental health]], [[Risk aversion]], [[Self-awareness]], [[Authenticity]], [[Anxiety]], [[Mentorship]], [[Interviewing]], [[Fulfilment]]
+[[People pleasing]], [[Humility]], [[Imposter syndrome]], [[Parenting]], [[Work-life balance]], [[Psychedelics]], [[Discipline]], [[Authenticity]], [[Mental health]], [[Curiosity]], [[Validation seeking]], [[Entrepreneurship]], [[Relationship]], [[Anxiety]], [[Education]]

@@ -24,4 +24,4 @@ afleveringen: 1
 - Sextons kernadvies: let op wat jij voelt en wat je partner voelt, en zeg het. Alle huwelijksproblemen komen voort uit twee dingen: niet weten wat je wilt en niet weten hoe je het uitdrukt. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:07:05`
 
 ## Verwant
-[[Prenuptial agreement]], [[Mindfulness]], [[Grief]], [[Fidelity clause]], [[Social comparison]], [[Communication]], [[Postnuptial agreement]], [[Money and power]], [[Assets and liabilities]], [[Gender differences]], [[Infidelity]], [[Hit send now]], [[Tradition]], [[Love]], [[Open relationship]]
+[[Hit send now]], [[Assets and liabilities]], [[Commitment]], [[Impermanence]], [[Social comparison]], [[Tradition]], [[Infidelity]], [[Communication]], [[Divorce]], [[Gender differences]], [[Marriage]], [[Sex in relationships]], [[Money and power]], [[Postnuptial agreement]], [[Prenuptial agreement]]

@@ -29,4 +29,4 @@ afleveringen: 3
 - Wie aan AI wil blijven vasthouden zonder het winnende model te kiezen, kan beter 'picks and shovels' kopen: netwerk, servers, energie, elektrificatie en koeling. — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `01:17:21`
 
 ## Verwant
-[[Artificial intelligence]], [[Campaign finance]], [[Robotics]], [[Mixed economy]], [[Lobbying]], [[Geopolitics]], [[Humanoid robot]], [[Universal basic income]], [[Socialism]], [[Creative destruction]], [[Oil price]], [[Unemployment]], [[Income inequality]], [[Interregnum]], [[Drone warfare]]
+[[Artificial intelligence]], [[Drone warfare]], [[Lobbying]], [[Unemployment]], [[Campaign finance]], [[Robotics]], [[Wealth tax]], [[Geopolitics]], [[Middle-out economics]], [[Income inequality]], [[Interregnum]], [[Capitalism]], [[Universal basic income]], [[Strait of Hormuz]], [[Oil price]]

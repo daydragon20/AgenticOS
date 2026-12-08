@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 13
 ---
 # Psychological safety
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een omgeving waarin iedereen zich vrij voelt om eerlijk te zeggen wat hij denkt, zodat hypotheses getest worden; volgens Google de grootste voorspeller van succes bij softwareteams. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]]
@@ -17,6 +17,8 @@ afleveringen: 11
 - Door Twitter gekoesterd; Musk noemde het een vijand van urgentie en intensiteit. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
 - Mate waarin teamleden zich veilig voelen om zichzelf te zijn; daalt als de leider slaapschuld heeft. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
 - Een klimaat waarin mensen durven spreken; leiders creëren dat door eigen zwakten hardop te benoemen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
+- Een team waarin falen wordt gesignaleerd als veilig, bijvoorbeeld door een expliciete rol voor falen en experimenteren. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]]
+- Mensen komen alleen met gekke ideeen als ze niet worden uitgelachen; vriendelijkheid is dus een voorwaarde voor creativiteit. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
 
 ## Advies
 - **Behandel vergaderingen als gezamenlijke hypothesetests.** — Dit haalt het stigma van tegenspraak weg en brengt de beste strategie boven. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `24:29`
@@ -28,6 +30,10 @@ afleveringen: 11
 - **Bescherm de mensen en hun geest als een idee mislukt.** — Niet alles slaagt en creativiteit sterft sneller aan angst voor falen dan aan iets anders. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `37:47`
 - **Voorkom slaapschuld, zeker als leider.** — Executieve functie en psychologische veiligheid van je team dalen anders, zonder dat je het merkt. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:10:26`
 - **Bekritiseer jezelf hardop om anderen veilig te laten spreken.** — Je laat zien dat je kritiek kunt hebben; teams durven dan meer te spreken. Iedereen weet toch al wat je slecht kunt. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:06:48`
+- **Maak falen en experimenteren zichtbaar in je team door er een rol en ritueel voor te maken.** — Het geeft psychologische veiligheid en laat ideeen en lessen door de organisatie stromen. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `31:32`
+- **Laat de leider zelf een echt falen tonen en er open op reageren.** — De reactie van de leider bepaalt de toon voor het team. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `37:12`
+- **Laat nieuwe teamleden op dag een eigen werk laten zien.** — Het haalt de angst voor falen weg en opent creativiteit. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `42:52`
+- **Houd regelmatig een council met je team.** — Het maakt iedereen gelijk en bouwt echte verbinding, ook voor lastige keuzes. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `2:02:23`
 - **Begin elke weekvergadering met 'vertel iets goeds'.** — Het creëert veilige niveau-1-verbinding zonder dat mensen klagen. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `21:39`
 
 ## Inzichten
@@ -49,6 +55,11 @@ afleveringen: 11
 - In een zesmaandenstudie met zakelijke leiders daalde de psychologische veiligheid van hun directe medewerkers lineair met elke 45 minuten slaapschuld van de leider; de leider merkte het zelf niet. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:10:26`
 - Googles Aristotle-onderzoek vond psychologische veiligheid als beste voorspeller van teamprestatie; zulke teams brachten volgens Holmes ongeveer 4,5 miljoen dollar meer op. ⚠️ — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:12:30`
 - Vragen om input is soms niet genoeg: je moet jezelf hardop bekritiseren. In onderzoek met Constantino Sedikides gaven teams die leiders hun zwakten hoorden benoemen, een jaar later vaker constructieve kritiek. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:06:18`
+- Een expliciete 'hoofd falen'-rol in een organisatie geeft een geloofwaardig signaal dat risico gedekt is. Zo bouw je wat netwerkonderzoekers een 'import-exportbedrijf van ideeen' noemen: informatie moet door de organisatie stromen. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `31:32`
+- Een goede vraag voor teamexperimenten van oud-NASA-kennischef Ed Hoffman: waar ben je goed in dat wij niet gebruiken? Dat leidt direct tot een experiment om het wel te gebruiken. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `36:41`
+- De leider moet zelf zichtbaar en met consequenties falen in een experiment; hoe diegene daarop reageert, bepaalt de toon voor het hele team. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `37:12`
+- De waarden kind, smart, creative bestaan sinds het begin. Vriendelijkheid blijkt essentieel voor creativiteit: wie bang is uitgelachen te worden, deelt geen gekke ideeen. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `51:07`
+- Council: een kleine groep zit in een kring, spreekt en luistert vanuit het hart en is spontaan. Het bouwt diepere verbinding dan koffieautomaatpraatjes, en maakt iedereen gelijk; het hielp bij de keuze LA of Bay Area en wordt nu bij Snap door facilitators geleid. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `2:02:23`
 - Verbonden medewerkers werken beter samen; communicatiefrictie (twijfel, geen psychologische veiligheid, informatiesilo's) kost bedrijven geld. Gemakkelijke niveau-1-gesprekken maken de eerste vijf minuten van een vergadering prettig en productief. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `20:07`
 
 ## Protocollen
@@ -57,4 +68,4 @@ afleveringen: 11
 - **Challenge network opbouwen**: Merk wie je al durft te corrigeren. → Vertel hen dat ze deel uitmaken van je challenge network en leg uit wat dat is. → Zeg dat eerlijkheid de hoogste vorm van loyaliteit is en dat je ze nodig hebt. → Bekritiseer jezelf hardop en benoem je tekortkomingen om het veilig te maken. → Vraag om advies voor de toekomst in plaats van feedback. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:05:16`
 
 ## Verwant
-[[Leadership]], [[Mental health]], [[Parenting]], [[Resilience]], [[Communication]], [[Growth mindset]], [[Career]], [[Trauma]], [[Dopamine]], [[Empathy]], [[Loneliness]], [[Curiosity]], [[Feedback]], [[Habit]], [[Confidence]]
+[[Leadership]], [[Parenting]], [[Mental health]], [[Resilience]], [[Career]], [[Social media]], [[Communication]], [[Feedback]], [[Growth mindset]], [[Trauma]], [[Dopamine]], [[Empathy]], [[Habit formation]], [[Loneliness]], [[Sleep]]

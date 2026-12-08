@@ -23,4 +23,4 @@ afleveringen: 3
 - Iedereen liegt en acteert vanaf de kindertijd; beleefdheid is nodig voor sociale gladheid. Lichaamstaal, ogen en stemtoon liegen niet. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `43:57`
 
 ## Verwant
-[[Purpose]], [[Self-awareness]], [[Anxiety]], [[Envy]], [[Honesty]], [[Mortality]], [[Conscientiousness]], [[Alienation]], [[Free speech]], [[Authenticity]], [[Openness to experience]], [[Conflict resolution]], [[Career]], [[Suffering]], [[Habit]]
+[[Anxiety]], [[Honesty]], [[Self-awareness]], [[Purpose]], [[Envy]], [[Mortality]], [[Authenticity]], [[Negotiation]], [[Habit]], [[Responsibility]], [[Humility]], [[Goal setting]], [[Conflict resolution]], [[Remote work]], [[Conscientiousness]]

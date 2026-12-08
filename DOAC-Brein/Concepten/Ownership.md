@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 11
 ---
 # Ownership
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Wat bezit je na jaren werken voor anderen? Jake merkte: niets, en dat dreef hem naar een eigen podcast. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -14,6 +14,8 @@ afleveringen: 8
 - Eigendom betekent het merk bezitten, niet per se 100 procent van alles; liever een klein deel van iets groots. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]]
 - Eigenaarschap in plaats van loondienst; iedereen hoort eigendom of 'skin in the game' te hebben. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]]
 - Eigenaar zijn van haar masters en beslissingen is voor haar een wedergeboorte. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]]
+- Codie ziet eigendom als de enige weg naar vrijheid; wie niets bezit, laat anderen over zijn leven beslissen. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]
+- Eigenaar worden van bezittingen in plaats van alleen loon verdienen, omdat vermogenswinst lager belast wordt dan loon. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
 - Priestley: kapitalisme draait om bezit; iedereen moet een huis, een bedrijf en aandelen kunnen bezitten. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 
 ## Advies
@@ -26,6 +28,9 @@ afleveringen: 8
 - **Pas op voor te vrijgevig zijn in zakelijke vriendschappen.** — Hij kreeg spijt dat hij Jay-Z te veel heeft gegeven. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `1:03:17`
 - **Registreer eigendom van je intellectuele eigendom voor je ergens aan de slag gaat.** — Hierdoor kon hij Fire in the Booth meenemen van de BBC naar Apple en het daarna licentiëren. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `1:11:19`
 - **Vraag je af of je liever een klein deel van iets groots bezit dan alles van iets kleins.** — Eigendom gaat om waarde, niet om honderd procent. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `1:12:51`
+- **Vraag je baas om je eerste startkapitaal als je weggaat, of om eigendom als je topper bent.** — Een goede werknemer wil je baas vaak helpen; zo krijg je eigendom. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `35:22`
+- **Word eigenaar in plaats van alleen loontrekker.** — Vermogenswinst wordt lager belast dan loon. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `44:09`
+- **Leer je team extreme ownership en geen excuses.** — Veel dat buiten je controle leek, had je met meer nadenken toch kunnen beïnvloeden. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `20:48`
 - **Bouw bezit op: een huis, een bedrijf en aandelen in snelgroeiende bedrijven.** — Wie alleen arbeid verkoopt, concurreert met technologie en verliest dat. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `24:23`
 - **Neem niet automatisch aandelenopties als compensatie voor medewerkers.** — Hanauer zag dat het in de praktijk mislukt. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `33:15`
 
@@ -44,6 +49,14 @@ afleveringen: 8
 - We zijn volgens haar verschoven van een land van eigenaars naar een land van huurders (lijfeigenen); haar missie is mensen weer in de eigenaarsstoel te zetten in plaats van andermans architect van hun leven. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `02:32`
 - Mensen zijn arm omdat niemand de taal van deals leert; als we leerden onderhandelen over aandelen en eigendom in plaats van over salaris, zou de wereld er anders uitzien. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `19:31`
 - Iedereen zou eigendom moeten hebben maar niet iedereen wil oprichter zijn; geef 'skin in the game', ook aan assistenten, via carry of omzet. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `1:21:42`
+- Vrijheid komt via eigendom, en Codie zegt dat de wereld je dat niet gunt; ze richt zich op wie het beu is dat anderen zijn leven sturen. Eigenaar zijn is zwaar (denk aan de vrijdag waarop de salarissen betaald moeten worden zonder genoeg geld), maar broke zijn en hard werken zijn ook zwaar: kies je pijn. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `02:34`
+- Geld is een gereedschap voor vrijheid: meer geld laat je vaker nee zeggen en terugduwen. Niets in haar advies is snel rijk worden of een aandelentip. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `06:09`
+- Blijf niet jaren in een baan zonder groei: ze bleef max. 1,5 tot 2 jaar per baan, behalve vijf jaar bij First Trust waar ze eigendom had. Ondernemerschap te vroeg is gevaarlijk; werk 5 tot 7 jaar voor ondernemers en leer op andermans kosten. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `33:48`
+- Vraag je baas of je als topper eigendom kunt verwerven, bij voorkeur door ernaast te investeren in andere deals; ze nam dit model uit private equity. Verdien zoveel mogelijk uit je salaris en investeer in zijdeals voordat je een eigen bedrijf start. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `39:36`
+- Eigendom in een bedrijf is voor wie je 'door de tijd mee wilt reizen'; een medewerker is pas partner als het bedrijf zonder hem stilvalt. Jim Bowen bij First Trust vierde partnerschap, en Warren Buffett heeft volgens haar al zo'n 20 jaar dezelfde zeven medewerkers. ⚠️ — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `43:12`
+- Gebruik een 'unfair advantage'-vendiagram: je vaardigheden, je netwerk en wat je enthousiast maakt (geen sector maar bijvoorbeeld verkoop). Het snelste pad naar rijkdom is een vorm van eigendom, en de meeste mensen worstelen omdat ze zichzelf niet kennen. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `48:58`
+- Wie veel loon verdient (advocaat, chiropractor) betaalt 45 tot 52% belasting, maar wie bedrijven koopt en verkoopt betaalt veel minder over de winst. De 25 rijkste Amerikanen betalen volgens de spreker ongeveer 8%. ⚠️ — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `40:02`
+- Als je jong bent, wordt 500 dollar op je 21e op latere leeftijd ongeveer 10.000; word eigenaar in plaats van alleen loontrekker en bouw een leger van kapitaal dat voor je werkt. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `44:09`
 - Technologie heeft tussenpersonen weggesneden (videotheek naar Netflix, cd-winkel naar Spotify) en de waarde van arbeid verlaagd doordat werk makkelijk te outsourcen of te automatiseren is. Met AI en robots daalt die waarde verder; de oplossing is volgens Priestley bezit, niet alleen betere arbeidsvoorwaarden. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `23:21`
 - Aandelenopties voor iedere medewerker werken vaak niet: 90% van de werknemers heeft directe zorgen, waardeert opties niet en kiest cash als het kan. Bezit begint bij genoeg loon om te sparen. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `33:15`
 - Drie eigendomsmodellen: (1) een sovereign wealth fund waarin natuurlijke bezittingen voor alle burgers worden gehouden (Noorwegen, Singapore); (2) aandelen op naam van elke pasgeborene die 18 jaar kunnen groeien; (3) de financialization van huizen terugdraaien, want ongeveer de helft van de huiswaarde is speculatie. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `36:23`
@@ -53,4 +66,4 @@ afleveringen: 8
 - **Eigendomsprogramma voor burgers (Priestley)**: Richt een sovereign wealth fund op voor natuurlijke en strategische bezittingen → Geef elke pasgeborene aandelen die 18 jaar kunnen groeien → Stop de financialization van woningen door grote fondsen → Maak het eenvoudig om een huis, een bedrijf en aandelen te bezitten — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `36:23`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Compound interest]], [[Grief]], [[Trust]], [[Work ethic]], [[Culture]], [[Competition]], [[Mental health]], [[Intrinsic motivation]], [[Performance]], [[Social comparison]], [[Consistency]], [[Self-awareness]], [[Authenticity]]
+[[Resilience]], [[Leadership]], [[Networking]], [[Compound interest]], [[Hiring]], [[Mindset]], [[Authenticity]], [[Mental health]], [[Focus]], [[Entrepreneurship]], [[Decision making]], [[Burnout]], [[Exercise]], [[Work ethic]], [[Trust]]

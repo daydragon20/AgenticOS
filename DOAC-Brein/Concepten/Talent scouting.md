@@ -20,4 +20,4 @@ afleveringen: 1
 - Een artiest herken je aan persoonlijkheid en uitstraling; het is een gevoel, geen data of spreadsheet. Overdenk het niet en laat ze zichzelf zijn. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:57:09`
 
 ## Verwant
-[[Consumer perspective]], [[Rehabilitation]], [[Mental health]], [[Fame]], [[Sunk cost]], [[Grief]], [[Exercise]], [[Artificial intelligence]], [[Risk]], [[Intuition]], [[Customer insight]], [[Sleep]], [[Courage]], [[Authenticity]], [[Parenting]]
+[[Authenticity]], [[Persistence]], [[Television]], [[Mental health]], [[Differentiation]], [[Negotiation]], [[Debt]], [[Sleep]], [[Music industry]], [[Curiosity]], [[Risk]], [[Therapy]], [[Legacy]], [[Responsibility]], [[Intellectual property]]

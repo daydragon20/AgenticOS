@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Muscle mass
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Spiermassa bepaalt hoe gezond je oud wordt, los van je gewicht. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -16,6 +16,7 @@ afleveringen: 10
 - Spier is de 'metabole motor' en de valuta van lang leven; verlies ervan (sarcopenie) leidt tot metabole problemen. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
 - Elke vorm van snel afvallen kost spiermassa; bij Ozempic kan dit tot 20-30% van de spiermassa zijn bij sommigen. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
 - Skeletspier is metabolisch actief, scheidt hormonen af en neemt glucose op via mitochondriën. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
+- Spiermassa als maat van kracht en als opslag en buffer voor glucose. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
 - Spier opbouwen (in plaats van gewicht verliezen) is het hoofddoel; ze noemt het 'winnen in plaats van verliezen'. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
 ## Advies
@@ -30,6 +31,8 @@ afleveringen: 10
 - **Train de benen en billen minstens even hard als de bovenbouw.** — Zelfstandigheid op hoge leeftijd hangt af van beenkracht. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `38:31`
 - **Til zwaar voor kracht en vermogen.** — Voor longevity en kracht. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `39:02`
 - **Til zwaar met samengestelde oefeningen.** — Voorkomt dat vrouwen niet voldoende zwaar tillen; je wordt niet opeens enorm gespierd. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:51:02`
+- **Eet circa 1 gram eiwit per pond lichaamsgewicht, desnoods verdeeld over 4 porties of met shakes.** — Nodig voor spieropbouw, vooral bij wie moeilijk aankomt. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:26:35`
+- **Train minimaal 10, bij voorkeur ± 20 sets per week per spiergroep dicht bij falen.** — Anders is er geen trainingsprikkel. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:25:02`
 - **Ga niet voor een kleiner getal maar voor meer spier, bot en pees/band-capaciteit.** — Skinny fat (TOFI) vrouwen verliezen bot en spier door angst voor gewichten en lage calorieën. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `13:00`
 - **Til zwaar of dicht bij falen; wees niet bang om bulky te worden.** — 97-98% van de vrouwen kan niet bulken. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `25:04`
 - **Doe ongeveer 10 sets per spiergroep per week, 1-3 herhalingen van falen.** — Dat is voldoende prikkel om te groeien en niet veel. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `35:57`
@@ -66,6 +69,12 @@ afleveringen: 10
 - Bouw belasting geleidelijk op: gewrichten dragen 5-10 keer lichaamsgewicht; spier werkt als schokdemper en beschermt de gewrichten. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `55:03`
 - Richt je niet op gewicht maar op samenstelling (recompositie): calorierestrictie alleen kost 25-50% van het verlies aan spier, en bij terugkeer is de gewichtstoename 80% vet; spier is een glucose-opslag. ⚠️ — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:00:45`
 - Klotho (longevity-eiwit) was het hoogst bij 35-50-jarige masters-atleten en bij atleten boven 75, het laagst bij zittende 30-jarigen; spiercontractie stimuleert aanmaak (collega Ambrosio). — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:29:17`
+- Een Cell-studie bij ouderen: wie veel bewoog behield de mitochondriale functie in spierbiopten, wie zittend bleef niet; ook spiermassa, kracht en conditie dalen trager bij wie traint. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `10:59`
+- Jonge mensen hebben het nadeel dat ze de achteruitgang pas beseffen als die hen overkomt; spiermassa op je 30e bepaalt wanneer je de 'invaliditeitslijn' passeert. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `13:01`
+- Spiermassa is na kracht en VO2 max een van de sterkst met levensduur gecorreleerde maten en dient als glucose-buffer: hoe meer insulinegevoelige spier, hoe meer plek voor glucose en hoe moeilijker vet opslaan. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `37:34`
+- Viscerale vet is schadelijker dan onderhuids vet en niet te voorspellen uit het uiterlijk: Jack was slank maar had viscerale vet op het 50e percentiel (streef onder het 10e) en spiermassa rond het 20e percentiel. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:21:26`
+- Attia's drie vragen bij een scan: ben je metabolisch gezond (bloedtest), voldoende gespierd (boven het 50e percentiel), niet overvoed (vet en viscerale vet te hoog)? Jack was ondergespierd en overvoed: meer eiwit, minder calorieën, meer krachttraining, niet meer cardio. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:22:27`
+- Je spiergroeipotentieel wordt vooral door genetica bepaald, niet door de leeftijd waarop je begint; Attia traint sinds zijn 13e en zal nooit bodybuilder worden. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:23:59`
 - Het getal op de weegschaal is slechts je verhouding met de zwaartekracht. Waarde van vrouwen zit niet in kleiner worden; de gast wil de focus verleggen van verliezen naar winnen (spier, botdichtheid, pezen/banden). — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `03:36`
 - 97-98% van de vrouwen heeft de hormonale omgeving niet om te 'bulken'; mannen hebben 10-20 keer meer testosteron. Het gevoel van 'dikker' worden aan het begin is zwelling van de spier en een vetlaag erboven. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `25:34`
 - Spier opbouwen kan op meerdere manieren, niet alleen zwaar: meer volume, kortere rust (dichtheid) of dichter bij falen werken ook als progressieve overbelasting. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `30:15`
@@ -75,6 +84,8 @@ afleveringen: 10
 
 ## Protocollen
 - **Zwaar tillen voor vrouwen in de overgang**: Samengestelde oefeningen: bench press, pull-down, squats, deadlifts → 4 sets van 4 herhalingen, progressief opbouwen → Accessoire oefeningen: biceps, triceps, lats, delts, 4 sets van 8 — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:51:02`
+- **Spieropbouw volgens Attia**: Minimaal 10, liefst ± 20 sets per week per spiergroep → 1-2 herhalingen in reserve per set → Reeksen van 7-12 herhalingen → Intensiteit, frequentie, oefeningkeuze en techniek controleren → 1 gram eiwit per pond lichaamsgewicht — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:25:02`
+- **Drie vragen bij een lichaamsscan**: Ben je metabolisch gezond? (bloedtest) → Ben je voldoende gespierd? (boven het 50e percentiel spiermassa) → Ben je overvoed? (vet en viscerale vet; viscerale vet onder het 10e percentiel) — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:22:27`
 
 ## Verwant
-[[Intermittent fasting]], [[Protein]], [[Insulin resistance]], [[Sarcopenia]], [[Sleep]], [[Fiber]], [[Vitamin D]], [[Menopause]], [[Strength training]], [[Resistance training]], [[Cortisol]], [[Estrogen]], [[Magnesium]], [[Autophagy]], [[Dopamine]]
+[[Intermittent fasting]], [[Protein]], [[Insulin resistance]], [[Sleep]], [[Sarcopenia]], [[Strength training]], [[Fiber]], [[Vitamin D]], [[Estrogen]], [[Menopause]], [[VO2 max]], [[Resistance training]], [[Autophagy]], [[Cortisol]], [[Magnesium]]

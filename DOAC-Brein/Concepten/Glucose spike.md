@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Glucose spike
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Sterke stijging en daling van bloedsuiker na eten; bij een kwart van de mensen volgt na 3 uur een dip met honger en overeten. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]]
 - Snelle stijging van de glucoseconcentratie in het bloed na eten van zetmeel en suiker; volgens de gast de oorzaak van veel klachten, ook bij mensen zonder diabetes. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]]
+- Snelle stijging van glucose in het bloed na een maaltijd; volgens de gast gekoppeld aan hunkering, vermoeidheid, ontsteking, veroudering en andere klachten. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]]
 
 ## Advies
 - **Drink geen sinaasappelsap.** — Spector noemt het een ongezonde drank voor iedereen, met een suikerpiek. — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `30:57`
@@ -26,6 +27,10 @@ afleveringen: 2
 - **Pak je vertrouwde zoete moment 's middags aan met meerdere hacks tegelijk.** — Je houdt het plezier met minder impact op glucose. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `1:16:42`
 - **Kies je hacks zelf; je hoeft er niet alle tien tegelijk te doen.** — Maakt gedragsverandering klein en haalbaar. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `1:10:02`
 - **Als je een hartig ontbijt-wrap eet, houd het brood beperkt en bekijk de portiegrootte.** — Te veel eten of brood kan alsnog een dip geven. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `1:18:16`
+- **Eet groenten eerst, dan eiwit en vet, en eet zetmeel en suiker het laatst.** — Verlaagt de glucosepiek tot 75% bij dezelfde maaltijd. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `02:04`
+- **Stop met calorieën tellen en richt je op de effecten van eten op je glucose.** — Calorieën tellen is niet vol te houden en zegt niets over gezondheid. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `11:56`
+- **Eet een hartig ontbijt.** — Houdt de glucose stabiel en bepaalt de rest van de dag. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `15:38`
+- **Kies zelf welke hacks je gebruikt; je hoeft er geen of niet allemaal elke keer te doen.** — Het is informatie uit studies, geen verplichting. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `22:22`
 
 ## Inzichten
 - In de Zoe Predict-studie kreeg één op de vier mensen na dezelfde muffin 3 uur later een bloedsuikerdip onder de basislijn; zij aten daarna ongeveer 10% meer en voelden zich moe en hongerig (de 11-uurdip). — [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]] `22:41`
@@ -43,10 +48,15 @@ afleveringen: 2
 - Het lichaam maakt geen verschil tussen suiker uit fruit in sap en suiker uit cola; sap is vezelvrij en levert in seconden de suiker van twee appels, ongeveer evenveel suiker als een blik cola. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `1:05:53`
 - Een zoet ontbijt geeft een grote piek die de hele dag laat nawerken: het ontbijt bepaalt de glucose-achtbaan van de dag. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `1:07:58`
 - Ze kreeg mentale klachten (depersonalisatie) na een zware operatie en trauma; met een glucosemonitor zag ze een piek een aanval uitlokken, wat haar op het spoor van glucose zette. ⚠️ — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `17:03`
+- Dezelfde maaltijd in een andere volgorde eten kan de glucosepiek met tot 75% verlagen, zonder dat je minder of iets anders eet. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `02:04`
+- Wie zich op glucose richt en stopt met calorieën tellen, ziet volgens de gast zijn gezondheid sterk verbeteren. ⚠️ — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `11:56`
+- Twee mensen met dezelfde 2000 calorieën per dag kunnen er heel verschillend aan toe zijn: wie veel pieken heeft kan vol hunkering, uitgeput, ontstoken, sneller verouderend, slechter slapend zijn, mentale klachten hebben, PCOS hebben of aankomen. ⚠️ — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `12:28`
+- Snelle aankomst van veel suiker beschadigt volgens de gast de mitochondriën en veroorzaakt pieken en ontsteking. ⚠️ — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `18:14`
+- De piek van het ontbijt bepaalt de rest van de dag; een zoet ontbijt zet de hele dag op een glucose-rollercoaster. ⚠️ — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `20:18`
 
 ## Protocollen
 - **Maaltijdvolgorde (veggies first)**: Begin met groenten (ongeveer 30 procent van de maaltijd) → Ga verder met eiwit en vetten → Eindig met zetmeel en suikers → Wachten tussen de onderdelen is niet nodig — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `49:17`
 - **Azijn voor de maaltijd**: Meng een eetlepel azijn met een hoog glas water → Drink dit voor de maaltijd, verdund en niet als shot → Eet daarna de maaltijd gewoon — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]] `1:10:02`
 
 ## Verwant
-[[Exercise]], [[Calorie counting]], [[Gut-brain axis]], [[Circadian rhythm]], [[Artificial sweetener]], [[Ketogenic diet]], [[Epidemiology]], [[Gluten intolerance]], [[Sugar]], [[Fermented food]], [[Vitamin supplement]], [[Coffee]], [[Food industry lobbying]], [[ADHD]], [[Olive oil]]
+[[Calorie counting]], [[Sugar]], [[Exercise]], [[Fiber]], [[Soleus muscle]], [[Cravings]], [[Whole fruit]], [[Mitochondria]], [[Acetic acid]], [[PCOS]], [[Inflammation]], [[Insulin]], [[Coffee]], [[Gluten intolerance]], [[Olive oil]]

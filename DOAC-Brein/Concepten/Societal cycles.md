@@ -15,4 +15,4 @@ afleveringen: 1
 - Bilyeu schetst een rampscenario waarin voedseltekorten door de oorlog in Rusland China een steunpositie geven, de VS verdeeld is en China Taiwan binnenvalt, wat de VS voor de keuze zet tussen terugtreden (einde van de dollar als reservemunt) of een oorlog. Hij zegt zelf over buitenlands beleid te weinig te weten en andermans onderzoek na te praten. ⚠️ — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `50:31`
 
 ## Verwant
-[[Relationship priority]], [[Forgiveness]], [[Neuroplasticity]], [[Mental health]], [[Diet]], [[Comparison]], [[Self-belief]], [[Insecurity]], [[Detachment]], [[Self-respect]], [[Hedonic adaptation]], [[Motivation]], [[Self-awareness]], [[Polarization]], [[Parenting]]
+[[Striving]], [[Personal responsibility]], [[Skill acquisition]], [[Mental health]], [[Focus]], [[Empathy]], [[Web3]], [[Forgiveness]], [[Storytelling]], [[Hedonic adaptation]], [[Social media]], [[Rumination]], [[Polarization]], [[Diet]], [[Affirmations]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Philanthropy
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Eerst jezelf en je vaardigheden ontwikkelen maakt je later effectiever in het helpen van anderen, zoals Bill Gates. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -34,8 +34,9 @@ afleveringen: 6
 - Hebzucht en jaloezie zijn destructief; Horner vindt dat je succes moet gebruiken om iets goeds te doen en geeft toe dat hij daar te weinig tijd aan besteedt. — [[0186 - Christian Horner The Truth Behind Red Bull Racing's Success!]] `1:10:16`
 - Zijn voldoening komt uit dienstbaarheid: wat hij bouwt moet meer dan hemzelf dienen. Hij citeert Wayne Dyer: je ware doel komt door anderen te dienen. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:18:22`
 - Geven leerde hij van zijn grootmoeder en vader die altijd eten deelden. Nu hij middelen heeft begrijpt hij filantropie, zoals een beurs ter ere van zijn moeder. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:19:24`
+- Hoe meer goeds hij doet, hoe meer kritiek hij krijgt; in de VS wordt goed doen gezien als dekmantel voor een verborgen motief. Hij zegt dat wie geliefd wil zijn beter niet mensen kan helpen, omdat dat volgens hem negatief correleert met populariteit. ⚠️ — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `41:03`
 - Poirier wil de wereld beter achterlaten; zijn stichting begon spontaan toen hij vechtspullen verkocht voor het gezin van een gedode agent en groeide uit tot de Good Fight Foundation. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:29:09`
 - De stichting vult jaarlijks ± 1.300 rugzakken met alle schoolspullen en houdt alles zo goedkoop mogelijk, zonder betaalde krachten, door in bulk te kopen en zelf in te pakken. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:30:42`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Relationships]], [[Anxiety]], [[Entrepreneurship]], [[Depression]], [[Delegation]], [[Work-life balance]], [[Authenticity]], [[Happiness]], [[Gratitude]], [[Meditation]], [[Social media]], [[Career]], [[Humility]]
+[[Leadership]], [[Relationships]], [[Entrepreneurship]], [[Resilience]], [[Gratitude]], [[Anxiety]], [[Depression]], [[Work-life balance]], [[Delegation]], [[Purpose]], [[Authenticity]], [[Social media]], [[Meditation]], [[Happiness]], [[Company culture]]

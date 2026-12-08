@@ -14,4 +14,4 @@ afleveringen: 1
 - Mensen die een relatie sluiten zoeken vaak zekerheid; commitment kan ook op andere manieren (kinderen, samen een huis kopen). Wat mensen zoeken is bepalend, en mensen moeten geinformeerde keuzes maken in plaats van normen te volgen. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `1:15:05`
 
 ## Verwant
-[[Adaptation]], [[Vaginismus]], [[Mental health]], [[Compromise]], [[Mindfulness]], [[Asexuality]], [[Feedback]], [[Fight-or-flight response]], [[Technology distraction]], [[Sexual self-confidence]], [[Avoidance]], [[Communication]], [[Attachment]], [[Self-awareness]], [[Pornography]]
+[[Compatibility]], [[Technology distraction]], [[Authenticity]], [[Novelty]], [[Mental health]], [[Routine]], [[Compromise]], [[Independence]], [[Expectations]], [[Adaptation]], [[Sex education]], [[Assumption]], [[Health]], [[Asexuality]], [[Communication]]

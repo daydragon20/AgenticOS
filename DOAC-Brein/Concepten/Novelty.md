@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 10
 ---
 # Novelty
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Nieuwigheid en spanning in een jonge relatie triggeren verlangen; in een lange relatie moet je dat bewust opzoeken. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]]
@@ -12,6 +12,9 @@ afleveringen: 7
 - Nieuwe dingen samen doen met een element van risico of onvoorspelbaarheid houdt verlangen levend; gewoontes zorgen vooral voor vriendschap en tevredenheid. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]]
 - Nieuwigheid houdt verlangen levend; hersenen vervelen zich bij voorspelbaarheid. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]]
 - Nieuwe dingen trekken aandacht en blijven beter hangen; routine vervaagt naar de achtergrond. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
+- Nieuwigheid en mysterie houden seksuele interesse in een relatie levend; afstand en afwezigheid helpen. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]]
+- Het onverwachte genereert focus in het zoogdierenbrein. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
+- Samen nieuwe dingen doen met een element van risico of onvoorspelbaarheid houdt relaties levend. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]]
 
 ## Advies
 - **Verander elke keer een klein ding in je seksleven.** — Het is actionable en niet intimiderend, doorbreekt routine en houdt aandacht in het lichaam. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `27:23`
@@ -23,6 +26,11 @@ afleveringen: 7
 - **Doe nieuwe en gevarieerde dingen om meer herinneringen te maken.** — Mensen willen meer herinneringen, niet alleen langer leven. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `18:08`
 - **Gebruik geheugentechnieken: herhaling, associatie (memory palace), nieuwigheid en emotie.** — De hippocampus koppelt dingen aan elkaar en de amygdala versterkt emotioneel beladen herinneringen. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `28:01`
 - **Leer nieuwe dingen en zoek nieuwigheid.** — Leren verandert structuur en functie van de hippocampus. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `16:33`
+- **Maak je partner 'nieuw' door afwezigheid, reizen en spel.** — Mysterie en nieuwigheid houden seksuele interesse levend, vooral voor mannen. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `56:17`
+- **Open een verkoopgesprek anders dan alle anderen en geef autonomie.** — Het brein sluit af zodra het een script herkent. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:26:32`
+- **Doe regelmatig nieuwe dingen samen met je partner die een beetje risico of onvoorspelbaarheid hebben.** — Verlangen vraagt het onbekende; gewoonte geeft alleen vriendschap. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `06:47`
+- **Steek de creativiteit, aandacht, berichten en moeite die je in een affaire zou steken in je eigen relatie.** — De affaire bloeit door fantasie en aandacht, niet door de persoon. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `05:44`
+- **Zoek actief naar de nieuwigheid die er in je relatie al is.** — Nieuwigheid bestaat, maar je moet er zelf naar zoeken. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `19:11`
 
 ## Inzichten
 - Verlangen en opwinding zijn te onderscheiden: opwinding is de fysieke voorbereiding, verlangen de wens om seksueel te zijn. In een nieuwe relatie is verlangen hoog door nieuwigheid en onbekendheid; later ruilt dat voor routine en veiligheid, en daardoor zijn er minder prikkelende momenten. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `17:25`
@@ -38,10 +46,19 @@ afleveringen: 7
 - Mensen zijn niet ontworpen voor monogamie: hersenen vervelen zich en willen novelty. Wie monogaam kiest moet beseffen dat spontaan verlangen en currency zullen dalen en dat je moet werken aan novelty, aan andere versies van jezelf en aan 'het buffet in plaats van het vaste menu'. Gurney is zelf monogaam. ⚠️ — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:27:05`
 - Vier dingen laten herinneringen blijven hangen: herhaling, associatie (de hippocampus koppelt dingen aan elkaar), nieuwigheid en emotionele lading. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `28:01`
 - Nieuwe dingen trekken aandacht omdat ze gevaarlijk kunnen zijn; herhaalde dingen vervagen naar de achtergrond. Daarom werken clichés niet in marketing en onderwijs, en helpt een verrassing om iets te onthouden. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `29:34`
+- Mensen willen te veel van een partner: stabiliteit en passie, spontaan en veilig. Vroeger gaven dorp en uitgebreide familie veel van die behoeften; de kerngezinnen en isolatie zetten die last op een persoon. De liefdesrelatie is een paradox die je alleen kunt managen door te pendelen tussen veiligheid en spanning. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `54:41`
+- Novelty en afstand houden seksuele interesse levend: afwezigheid maakt je partner weer 'nieuw'. Vroeger waren mannen veel weg (de handelsreiziger, kantoor); een kantoor heeft volgens Orion meer huwelijken gered dan welke therapie ook. Met telefoons en tracking verdwijnt het mysterie en weet je niets meer te vertellen. ⚠️ — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `57:21`
+- In het Milgram-experiment gingen veel meer mensen door dan voorspeld; hij benadrukt dat novelty en eerdere kleine toezeggingen een rol speelden, niet alleen autoriteit. ⚠️ — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `15:01`
+- Novelty (iets dat het verwachte script breekt) is wat focus genereert bij zoogdieren. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:07:46`
+- Een gespreksopening die niet als verkooppraatje klinkt, werkt: scripts worden door het brein herkend en weggefilterd (habituation); vreemd of oneerlijk-opener signaleert het brein dat het anders is. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:25:28`
+- Een koud belteam liet doen alsof een hond koffie omstootte; mensen bleven daardoor 70% langer aan de lijn, door novelty en een kleine gêne. ⚠️ — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:23:54`
+- Een affaire wordt vaak ervaren als tegengif tegen 'deadheid' in de relatie. Als mensen 10% van de creatieve fantasie die ze in hun affaire steken in hun hoofdrelatie zouden steken, zou die er veel beter voor staan. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `05:44`
+- Gewoonte (zelfde café, zelfde strand) geeft vriendschap, warmte en tevredenheid, maar verlangen is willen wat je nog niet hebt en verkennen wat je nog niet kent. Stellen die samen nieuwe dingen doen met een element van risico, bijvoorbeeld een gesprek dat ze nooit voerden, houden aliveness. Dit verwijst naar het onderzoek van Eli Finkel (The All-or-Nothing Marriage). — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `06:47`
+- Door de relatie met anderen te zien wordt je partner weer nieuw: je raakt 'verkalkt' in een vaste manier van omgaan, en hoe anderen haar zien laat je haar opnieuw zien. Het zijn 'nieuwe cellen'. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `13:28`
 
 ## Protocollen
 - **Een kleine verandering per keer**: Kies een klein ding om te veranderen (licht, kleding, glijmiddel, sfeer, penetratie uitsluiten, speeltje) → Probeer dat de volgende keer → Herhaal met een ander klein ding → Houd intimiderende grote sprongen buiten beeld — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `28:54`
 - **Dishabituatie van je leven**: Neem een pauze van partner of iets leuks → Probeer nieuwe dingen samen (activiteiten, film, seks) → Verander van omgeving of beweeg → Leer iets nieuws en rouleer rollen op werk → Voer experimenten in leven uit, zoals een pauze van sociale media — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `1:25:45`
 
 ## Verwant
-[[Mindfulness]], [[Communication]], [[Trauma]], [[Dopamine]], [[Loneliness]], [[Mental health]], [[Attachment]], [[Self-awareness]], [[Pornography]], [[Authenticity]], [[Relationship]], [[Sexual desire]], [[Innovation]], [[Career]], [[Entrepreneurship]]
+[[Loneliness]], [[Communication]], [[Mindfulness]], [[Dopamine]], [[Trauma]], [[Relationship]], [[Attachment]], [[Social media]], [[Authenticity]], [[Mental health]], [[Compromise]], [[Sexual desire]], [[Pornography]], [[Self-awareness]], [[Intimacy]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Crypto: mensen die er helemaal op inzetten zagen diversificatie als saai en verloren veel. Delen van je portefeuille waar je plezier in hebt (crypto, een stuk, de bar van je vriend) mogen, maar beperkt. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `1:00:10`
 
 ## Verwant
-[[Emergency fund]], [[Impulsiviteit]], [[Conscious spending plan]], [[Income growth]], [[Fees]], [[Index fund]], [[Compound interest]], [[Target date fund]], [[Carrière & werk]], [[Prenup]], [[Rich life]], [[Opportunity cost]], [[Cryptocurrency]], [[Trader vs investor]], [[Scarcity of skills]]
+[[Cryptocurrency]], [[Emergency fund]], [[Status]], [[Automatisering]], [[Prenup]], [[Fees]], [[Conscious spending plan]], [[Compound interest]], [[Rich life]], [[Scarcity of skills]], [[Buy vs rent]], [[Trader vs investor]], [[Opportunity cost]], [[Index fund]], [[Income growth]]

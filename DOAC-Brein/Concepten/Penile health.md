@@ -21,4 +21,4 @@ afleveringen: 1
 - **Penisverlenging met traction device**: Gebruik een traction device (rekt weefsel). → Oude protocollen: 6-8 uur per dag maandenlang voor ± 2 cm. → Nieuwere devices: twee keer per dag 30 minuten. → Volg instructies; kans op blauwe plekken. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:36:41`
 
 ## Verwant
-[[Cortisol]], [[Mindfulness]], [[Foreplay]], [[Relationships]], [[Ouderschap & opvoeding]], [[Masturbation]], [[Post-nut clarity]], [[Sleep]], [[Pornography]], [[Lubricant]], [[Squirting]], [[Pelvic floor]], [[Endocrine disruptors]], [[Testosterone]], [[Spontaneous desire]]
+[[Sleep]], [[Lubricant]], [[Sex education]], [[Voeding]], [[Orgasm]], [[Relationships]], [[Sexual communication]], [[Refractory period]], [[Masturbation]], [[Post-nut clarity]], [[Trauma]], [[Spontaneous desire]], [[Sex therapy]], [[Erectile dysfunction]], [[Sperm count]]

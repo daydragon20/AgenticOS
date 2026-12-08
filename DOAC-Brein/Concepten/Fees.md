@@ -17,4 +17,4 @@ afleveringen: 1
 - Vermogen opbouwen kost geen genialiteit: vroeg beginnen, elke maand fors beleggen en kosten laag houden. Wie 30, 40 of 45 is moet nu beginnen. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `43:41`
 
 ## Verwant
-[[Emergency fund]], [[Impulsiviteit]], [[Conscious spending plan]], [[Income growth]], [[Index fund]], [[Compound interest]], [[Target date fund]], [[Carrière & werk]], [[Prenup]], [[Rich life]], [[Opportunity cost]], [[Cryptocurrency]], [[Diversificatie]], [[Trader vs investor]], [[Scarcity of skills]]
+[[Cryptocurrency]], [[Emergency fund]], [[Status]], [[Automatisering]], [[Prenup]], [[Conscious spending plan]], [[Compound interest]], [[Rich life]], [[Scarcity of skills]], [[Buy vs rent]], [[Trader vs investor]], [[Opportunity cost]], [[Index fund]], [[Income growth]], [[Carrière & werk]]

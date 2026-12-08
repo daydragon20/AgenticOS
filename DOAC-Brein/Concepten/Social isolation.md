@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Social isolation
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Weinig sociaal contact houdt het lichaam in een stressstand en schaadt gezondheid. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]]
@@ -21,6 +21,7 @@ afleveringen: 2
 - Eenzaamheid hangt samen met eerdere cognitieve achteruitgang en alzheimer; de uitgesproken schatting in het gesprek is twee keer zo groot risico. Waldinger denkt dat sociale prikkels hersenroutes stimuleren. ⚠️ — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `39:35`
 - Sociale weefsels (families, dorpen) breken af door verhuizing en economische migratie, in India en China ook. Zodra ze scheuren zijn ze moeilijk te herstellen. Hij is niet optimistisch dat dit snel keert, omdat alleen zijn voor ons een stressor is die we juist vaker tegenkomen. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:23:13`
 - Isolatie halveert volgens zijn verzekeringsdata de levensverwachting; gebroken-hartsyndroom bij oudere partners is echt; zelfs cellen leven in gemeenschap. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:23:03`
+- We worden minder comfortabel met intimiteit: je kunt alles vanaf de bank, na COVID is bijeenkomen minder aantrekkelijk en je mist de chemie (endorfine) die je naar buiten drijft, wat meer vermijdend gedrag geeft. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:43:10`
 
 ## Verwant
-[[Purpose]], [[Loneliness]], [[Inflammation]], [[Kindness]], [[Harvard Study of Adult Development]], [[Relationships]], [[Secure attachment]], [[Status and wealth]], [[Social comparison]], [[Conflict]], [[Authenticity]], [[Weak ties]], [[Career]], [[Workplace friendship]], [[Mind wandering]]
+[[Relationships]], [[Social media]], [[Kindness]], [[Marriage]], [[Loneliness]], [[Purpose]], [[Inflammation]], [[Mental health]], [[Longevity]], [[ADHD]], [[Testosterone]], [[Workplace friendship]], [[Multitasking]], [[Gratitude]], [[Authenticity]]

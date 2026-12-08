@@ -10,4 +10,4 @@ afleveringen: 1
 - Kritiek dat politici uit dezelfde bevoorrechte kringen komen, wat beslissingen zou vertekenen; Hancock ziet hier meer variatie dan gedacht. — [[0121 - Matt Hancock Opens Up About His Affair, Mistakes & The Pandemic]]
 
 ## Verwant
-[[Decision-making under uncertainty]], [[Authenticity]], [[Accountability]], [[Dyslexia]], [[Hindsight bias]], [[Public communication]], [[Stress]], [[Leadership]], [[Empathy]], [[Psychological safety]], [[Misinformation]], [[Vaccine development]], [[Herd immunity]], [[Expertise vs representation]]
+[[Vaccine development]], [[Hindsight bias]], [[Herd immunity]], [[Authenticity]], [[Psychological safety]], [[Dyslexia]], [[Misinformation]], [[Leadership]], [[Stress]], [[Expertise vs representation]], [[Empathy]], [[Decision-making under uncertainty]], [[Public communication]], [[Accountability]]

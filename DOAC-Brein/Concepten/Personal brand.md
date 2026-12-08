@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 9
 ---
 # Personal brand
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Merken waarin de oprichter nog betrokken is bij merk en product; Grace noemt branding en marketing haar onvervangbare taak. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]]
 - Molly-Mae bouwt op vertrouwen: alleen producten promoten die ze zelf gebruikt en gelooft, zodat het publiek haar aanbevelingen gelooft. — [[0110 - Molly Mae How She Became Creative Director Of PLT At 22]]
 - Zichtbaarheid komt volgens hem van zelfvertrouwen, bravoure en het durven prikkelen; onverschilligheid is het slechtste resultaat. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]]
 - Een merk bouw je door beter te presteren dan anderen, niet door te focussen op het merk zelf. — [[0143 - The Man Who Coached Michael Jordan AND Kobe Bryant To WIN! Tim Grover]]
+- Een mozaïek van tegels (content) waarvan de proporties je merk vormen; wees jezelf in plaats van iemand te kopiëren. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
 
 ## Advies
 - **Bepaal wat jij als oprichter echt beter dan anderen kunt en laat de rest aan betere mensen over.** — Je tijd levert dan het meeste op en het bedrijf groeit voorbij jouw eigen capaciteit. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `1:15:50`
@@ -18,6 +19,12 @@ afleveringen: 6
 - **Beperk je tot één of twee sociale kanalen en leer die beter dan 95 procent van de mensen.** — Het effect op je werk als auteur en ondernemer is groot als je een paar kanalen beheerst. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `48:38`
 - **Neem alleen werk aan dat je begrijpt en waar je 100% achter staat.** — Vertrouwen van je publiek is de basis van succes in dit vak; geld komt later via vertrouwen. — [[0110 - Molly Mae How She Became Creative Director Of PLT At 22]] `12:24`
 - **Bouw je merk door beter te presteren, niet door aan het merk zelf te sleutelen.** — Het merk bouwt zichzelf als je je werk beter doet dan anderen. — [[0143 - The Man Who Coached Michael Jordan AND Kobe Bryant To WIN! Tim Grover]] `53:08`
+- **Wees jezelf in content en merk, en dilueer jezelf niet.** — Je kunt iemand anders niet verslaan in zijn eigen rol; producten zijn gecommoditiseerd, merkaffiniteit beslist. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `36:29`
+- **Als nieuwe personal trainer: bouw op termijn content en ga op korte termijn outreach naar bekenden met een duidelijk aanbod.** — Mensen kopen van iemand die ze leuk vinden. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `39:03`
+- **Verspil geen tijd aan de 20% haters; wees liever gehaat om wie je bent dan geliefd voor wie je niet bent.** — Gehaat worden is een vaste kost; consistentie bouwt merkvertrouwen. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `47:19`
+- **Bouw een persoonlijk merk en koppel het aan een verdienmodel met terugkerende omzet.** — Dat is waar geld stroomt; het is goedkoper dan ooit om te beginnen. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `1:48:53`
+- **Neem alleen sponsor- of promotieaanbiedingen aan voor producten die je zelf gebruikt.** — Authenticiteit is je belangrijkste bezit; zodra het publiek twijfelt ben je klaar. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:43:34`
+- **Wijs aanbiedingen af waar je gut nee zegt, ongeacht het bedrag.** — Een verkeerde associatie kan je merk besmetten en toekomstige kansen kosten. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:50:14`
 
 ## Inzichten
 - Grace stopte met YouTube na ongeveer elf maanden zonder posten en nam bewust inkomstenverlies op de korte termijn voor de lange termijn: alles de afgelopen drie jaar was gericht op duurzaamheid. Ze koos het hoofd-omlaag-werk, crisismanagement en merkbouw boven fulltime influencer zijn. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `1:12:13`
@@ -34,6 +41,12 @@ afleveringen: 6
 - Morgan voelt zich in de 'opinion business' als hij niet trendt, en accepteert dat wie meningen geeft geliefd én gehaat wordt; Churchill zei dat vijanden betekenen dat je ergens voor stond. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]] `46:43`
 - Bij zijn nieuwe show zegt hij dat de wereld door sociale media dezelfde gesprekken voert; mensen hebben genoeg informatie en willen nu horen wat ze ervan moeten denken, daarom zit hij 'in the opinion business'. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]] `1:09:30`
 - Een persoonlijk merk bouw je door beter te presteren dan anderen; het merk bouwt zichzelf dan. Als je fundament en principes sterk zijn, kun je geluk en succes steeds opnieuw creëren, ook in andere ondernemingen. — [[0143 - The Man Who Coached Michael Jordan AND Kobe Bryant To WIN! Tim Grover]] `53:08`
+- Win in aandacht niet door de wetenschapsexperts te overtreffen maar door jezelf: jouw combinatie van filosofie, vakgebied, humor en leven en de proporties daarvan is uniek. Producten zijn gecommoditiseerd, het merk maakt dat mensen bij jou kopen (Prime als voorbeeld). — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `36:29`
+- Het winnende idee voor 2025 is de moed om jezelf te zijn; je moet vaak een diluted versie vermijden want 'verdunning' wordt het werk van iedereen. Elk groot effect roept een even grote tegenkracht op. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `39:34`
+- Een merk is een mozaïek: elke post is een tegel; pas na duizend tegels zie je het beeld. Wees jezelf en de proporties komen vanzelf; je merk mag ook veranderen omdat je leert. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `44:13`
+- Je wordt altijd door iemand niet gemogen; geliefd zijn voor wie je niet bent is erger. Om je 20% te bereiken moet je bereid zijn de 80% te irriteren (Jane Wurwand), zoals Nike's Willem Dafoe-advertentie: ongeveer 20% positief, rest neutraal of boos. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `47:19`
+- Als je merk groot wordt, beoordeel je elke aanbieding met: zou ik dit product of deze dienst zelf gebruiken? Zodra je publiek denkt dat je niet authentiek bent, ben je klaar. Hij steunt alleen merken waar hij aandeelhouder en gebruiker van is. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:43:34`
+- Bij een deal moet je goed voelen: veel deals die geweldig klinken, wijst hij af op basis van een gutgevoel dat voortkomt uit ervaring met winnaars en verliezers. Hij weigert aanbiedingen onaantrekkelijk voor zijn merk, ook als er veel geld of een aandelenbelang tegenover staat. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:49:13`
 
 ## Verwant
-[[Mental health]], [[Social media]], [[Leadership]], [[Resilience]], [[Work-life balance]], [[Cancel culture]], [[Parenting]], [[Happiness]], [[Perfectionism]], [[Work culture]], [[Friendship]], [[Imposter syndrome]], [[Trauma]], [[Burnout]], [[Focus]]
+[[Mental health]], [[Social media]], [[Work-life balance]], [[Resilience]], [[Leadership]], [[Happiness]], [[Focus]], [[Cancel culture]], [[Hiring]], [[Entrepreneurship]], [[Parenting]], [[Failure]], [[Authenticity]], [[Decision making]], [[Mentorship]]

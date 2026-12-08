@@ -12,4 +12,4 @@ afleveringen: 1
 - Vertrouw op je gevoel en doe onconventionele dingen; tv bleek een krachtig middel om vraag te creeren. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `56:59`
 
 ## Verwant
-[[Consumer perspective]], [[Rehabilitation]], [[Mental health]], [[Fame]], [[Sunk cost]], [[Grief]], [[Exercise]], [[Artificial intelligence]], [[Talent scouting]], [[Risk]], [[Intuition]], [[Customer insight]], [[Sleep]], [[Courage]], [[Authenticity]]
+[[Authenticity]], [[Persistence]], [[Mental health]], [[Differentiation]], [[Negotiation]], [[Debt]], [[Sleep]], [[Music industry]], [[Curiosity]], [[Risk]], [[Therapy]], [[Legacy]], [[Responsibility]], [[Intellectual property]], [[Social media]]

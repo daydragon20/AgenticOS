@@ -1,19 +1,32 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 8
 ---
 # Experimentation
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Denk als wetenschapper: hypothese, test, leer; ondergewaardeerd ten opzichte van plannen en zekerheid. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]]
 - Uitproberen en vooral feedback verzamelen haalt de druk weg om altijd te weten wat goed is. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
+- Een cultuur en systeem van snel veel kleine tests doen; Netflix testte honderden dingen, uiteindelijk meerdere per dag. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
+- Je nooit tevreden stellen met het huidige product en blijven testen; geen enkel experiment faalt volledig, je leert er altijd van. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]]
+- Win op snelheid en volume van experimenten en niet op een gok over wat het beste is. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
+- Hij bouwt een cultuur waarin falen na een eerlijke, onderbouwde poging acceptabel is, zodat het team durft te testen. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
 - Probeer veel dingen en geef 'gas' bij wat werkt. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
 
 ## Advies
 - **Heb een lichte voorkeur voor actie en neem kleine stappen in plaats van eerst alles uit te willen zoeken.** — Acting is een vorm van uitvogelen; op latere leeftijd wegen de dingen die je niet deed zwaarder. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]] `1:28:54`
 - **Experimenteer breed en verzamel feedback in kleine batches.** — Beperkt risico en feedback stuurt beslissingen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:32:28`
+- **Wees bereid je idee op te geven en te pivoteren naar wat de test laat zien.** — Het originele idee is bijna altijd fout, maar tests wijzen een nieuwe richting. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `25:34`
+- **Doe veel snelle en slordige tests in plaats van weinig perfecte.** — Kwaliteit van de test maakt niet uit: slechte ideeën worden niet beter, goede schijnen door en klanten reageren luid. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:03:48`
+- **Debatteer niet uren in de boardroom, maar test meer.** — Zelfs klanten weten niet wat ze willen; alleen testen laat het zien. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:12:49`
+- **Maak falen veilig en feestelijk in je organisatie.** — Anders voorkomt blaam dat mensen gaan testen. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:14:22`
+- **Blijf experimenteren en stel je niet tevreden met een goed product.** — Er bestaat geen mislukt experiment; je komt dichter bij de waarheid. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:40:35`
+- **Leun in je sterktes en je missie in plaats van je gebreken te willen overwinnen.** — Voortgang voelt goed; Freud: werk en liefde zijn alles wat je hoeft te doen. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:43:08`
+- **Win met experimenten: test titels en vorm in plaats van te gokken.** — Laat de markt beslissen; een test van $5.000-10.000 voorkomt $250.000-fouten. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:26:30`
+- **Kijk naar wat gebeurde toen iets niet werkte: zoek het knelpunt, geen binair oordeel.** — Experts verbeteren details; beginners geven op. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:52:57`
+- **Creëer een cultuur van veilig experimenteren.** — Anders blijven mensen veilige, herhaalde formats maken. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:21:20`
 - **Experimenteer veel en investeer extra in wat werkt.** — Zo vind je je gouden ader. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:03:33`
 
 ## Inzichten
@@ -22,10 +35,29 @@ afleveringen: 4
 - Experimenteren haalt de druk weg om altijd te weten wat je moet doen; we verwarren zekerheid met competentie. Bij iets nieuws is het eerlijke antwoord 'ik weet het niet, laten we het uitzoeken'. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:27:16`
 - Explore-exploit: begin met veel verkennen, ga naarmate je meer weet meer het beste exploiteren, maar blijf altijd een deel van je tijd verkennen. Vroege carrière en ondernemerschap zijn vooral exploratie. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:29:23`
 - Experimenteren werkt alleen als je de feedback verzamelt en gebruikt; geurtjes testen kan met kleine batches, blinde labels, tientallen of honderd vreemden en beoordelingen van brandende en koude kaarsen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:31:57`
+- Een idee echt proberen leidt bijna altijd naar een nieuwe richting; ondernemen is van de rug van de ene alligator naar de volgende springen. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `25:34`
+- Het oorspronkelijke Netflix (huren, vervaldatum, boetes) werkte niet: niemand huurde, en wie huurde kwam niet terug. Daarop volgde anderhalf jaar proberen van honderden dingen. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:02:16`
+- Randolph was perfectionist: tests kostten drie weken tot een maand voorbereiding. Door steeds sneller te gaan (twee weken, een week, dagelijks, meerdere per dag) werd het slordig, maar bleek het niet uit te maken: een slecht idee wordt niet beter door een perfecte test, en een goed idee schijnt dwars door een slechte test heen omdat klanten opveren en zelf bellen. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:03:17`
+- Het doel is niet een goed idee hebben maar een proces en cultuur bouwen om heel veel slechte ideeën te proberen; elk geeft een beetje informatie over wat je daarna probeert. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:05:26`
+- Netflix had geen idee dat abonnement groot zou worden en besteedt nog steeds ontzettend veel tijd aan testen van abonnementsdynamiek (wat zet iemand aan tot nemen en blijven). Abonnement 'eet de wereld op'. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:13:20`
+- Je moet niet in de boardroom debatteren maar meer tests doen: zelfs klanten weten niet wat ze willen, dus gooi allerlei dingen naar ze en kijk welke kant ze op gaan. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:12:49`
+- Bedrijven willen falen niet toestaan omdat falen tot blaam leidt. Je moet duidelijk maken dat falen verwacht en goed is; Randolph noemt het geen mislukkingen maar tests die iets leerden. Veel bedrijven prediken risico nemen maar belonen alleen de verkoopleiders met reizen naar Hawaï. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:14:22`
+- Zijn grootste spijt: het duurde bijna twee jaar voor hij bedacht zijn tijdschriftabonnementservaring voor Netflix te gebruiken; veel tijd en geld verspild. Boodschap: probeer het sneller. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:59:23`
+- Experimenteren is permanent ontevreden zijn met het huidige product, ook al is het top, en bijsturen. Er bestaat geen mislukt experiment omdat je altijd iets leert dat je dichter bij de waarheid brengt. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:40:35`
+- Vooruitgang voelt goed, welk terrein ook; Keating leert zijn studenten hun sterktes te benutten in plaats van alleen zwaktes te verbeteren. Volgens Freud gaat het leven om werk en liefde. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:43:08`
+- Ervaren (tweede- of derde-keer) oprichters weten dat hun hypothese bijna zeker fout is en dat starten betekent corrigeren; beginners zien een foute hypothese als reden om te stoppen. Voorbeeld: Facebook loste retentie met 'tien vrienden in 14 dagen'. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:51:26`
+- De mentor van Hormozi testte flyers met 5.000 stuks en daarna 5.000 per dag (ongeveer 150.000 per 30 dagen) tegenover Hormozi's 300; kleine bedrijven verwarren laag volume met volatiliteit. Zijn team maakt 450 contentstukken per week. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:18:12`
+- Stel geen vragen die met een spreadsheet (LTV, CAC) of met een test oplosbaar zijn. Hij testte titels voor het leadsboek en 'leads' won steeds; mensen willen het gat in de muur, niet de boor. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:26:30`
+- Na elke upload kijkt hij naar retentie en CTR en laat hij een analist een diepgaand rapport maken; twee weken later bespreekt het team wat misging en goed ging, vergeleken met de mediaan van de laatste tien video's. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:18:45`
+- Fouten zijn prima zolang het team ze articuleert en niet herhaalt; hij zei over zijn scenarist dat die al tientallen miljoenen aan slechte beslissingen kostte, en dat dat deel van investeren in mensen is. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:20:17`
+- Hij wil een cultuur waarin mensen durven te experimenteren: falen is oké als het een eerlijke, goed onderbouwde poging was en niet luiheid. Bij een flop vraagt hij wat er fout ging in plaats van te schreeuwen. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:21:20`
 - Een van de beste manieren om luckier te zijn is veel dingen proberen en behouden wat werkt; als iets werkt geef je extra 'benzine'. Dit is Seelig's geheime saus. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:03:02`
 
 ## Protocollen
 - **Een product testen op geur of smaak**: Maak kleine batches van bijvoorbeeld tien varianten → Gebruik blanco labels en neutrale omstandigheden (zelfs een donkere kamer) → Laat tientallen tot honderd vreemden scoren, ook brandend en niet brandend → Bel klanten achteraf met vragen — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:32:28`
+- **Testsnelheid verhogen**: Begin met een test van drie weken tot een maand voorbereiding. → Versnel naar twee weken, daarna een week. → Ga naar dagelijkse of meerdere tests per dag. → Accepteer slordige fouten; kijk of klanten reageren (bellen, aanmelden). — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:03:48`
+- **Nieuwe markt testen voor je opent**: Kies vijf kandidaat-markten → Draai je beste promotie met ongeveer $1.000 in elk → Vergelijk leadkosten → Open in de markt met de laagste kosten — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:28:02`
+- **After-action review voor video's**: Upload de video. → Kijk de volgende dag naar retentie en CTR. → Laat een analist een rapport maken: retentiegrafiek, elk afhaakmoment, vlakste en slechtste punt. → Vergelijk met de mediaan retentie van de laatste 10 video's van dezelfde lengte (voorbeeld 20 minuten: mediaan 10 min 55 s; boven die waarde is goed, eronder onder gemiddeld). → Bespreek na twee weken met de belangrijkste mensen wat misging en goed ging en wat herhaling voorkomt. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:18:45`
 
 ## Verwant
-[[Creativity]], [[Sales]], [[Storytelling]], [[Leadership]], [[Failure resume]], [[Manifestation]], [[Habit]], [[Decision making]], [[Entrepreneurship]], [[Gratitude]], [[Luck]], [[Mindset]], [[Attention]], [[Goal setting]], [[Pitching]]
+[[Creativity]], [[Gratitude]], [[Storytelling]], [[Leadership]], [[Mindset]], [[Entrepreneurship]], [[Decision making]], [[Hiring]], [[Company culture]], [[Mentorship]], [[Sales]], [[Manifestation]], [[Purpose]], [[Failure resume]], [[Habit]]

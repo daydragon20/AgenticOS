@@ -14,4 +14,4 @@ afleveringen: 1
 - Toen de politie hem op zijn 24e belde over klachten tegen dezelfde man, ontkende hij nog steeds. Hij voelde zich daarna een lafaard omdat hij andere kinderen niet had beschermd; dat schuldgevoel woog zwaarder dan het misbruik zelf. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]] `19:22`
 
 ## Verwant
-[[Forgiveness]], [[Authority]], [[Mental health]], [[Technologie & AI]], [[Communicatie & invloed]], [[Racism]], [[Self-care]], [[Psychologie & gedrag]], [[Relaties & liefde]], [[Fatherhood]], [[Conflict resolution]], [[Safe space]], [[Leadership]], [[Trauma]], [[Resilience]]
+[[Mental health]], [[Addiction]], [[Toxic masculinity]], [[Vulnerability]], [[Safe space]], [[Football]], [[Self-care]], [[Forgiveness]], [[Conflict resolution]], [[Identity]], [[Active listening]], [[Fatherhood]], [[Sport & topprestatie]], [[Trauma]], [[Technologie & AI]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - **Gehoord laten voelen bij ruzie (Chimp Paradox)**: Merk dat een ruzie in kringen blijft draaien. → Zeg dat je wilt zeker weten dat je de ander volledig hebt gehoord. → Herhaal in eigen woorden wat de ander zei. → Zie dat het emotionele deel van het brein gekalmeerd is zodra het zich begrepen voelt. — [[0156 - Tony Bellew Nothing Made Me Happy Until I Found This]] `59:17`
 
 ## Verwant
-[[Emotional regulation]], [[Fame]], [[Purpose]], [[Grief]], [[Hedonic adaptation]], [[Boxing gym]], [[Fatherhood]], [[Product of environment]], [[Imprisonment]], [[Happiness]], [[Depression]], [[Role model]], [[Loyalty]], [[Money]], [[Social media]]
+[[Protective shield]], [[Hedonic adaptation]], [[Social media]], [[Emotional regulation]], [[Fatherhood]], [[Imprisonment]], [[Product of environment]], [[Boxing gym]], [[Work ethic]], [[Happiness]], [[Masculinity]], [[Role model]], [[Grief]], [[Loyalty]], [[Fame]]

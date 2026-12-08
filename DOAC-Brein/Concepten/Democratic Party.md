@@ -13,4 +13,4 @@ afleveringen: 1
 - Over Biden: hij was bezorgd na het debat; de baan is deels communicatie met het volk. Hij denkt dat een echte voorverkiezing, zelfs op korte termijn, Kamala Harris tot een betere kandidaat zou hebben gemaakt, omdat competitie je scherp maakt (Biden in 2020 werd beter door de strijd met 20 kandidaten). ⚠️ — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:19:38`
 
 ## Verwant
-[[Campaign finance]], [[Checks and balances]], [[Dialogue across divides]], [[Identity and work]], [[Founder mindset]], [[National debt]], [[Public dividend]], [[Competition]], [[Billionaire power]], [[Alliances]], [[Artificial intelligence]], [[Credibility]], [[Foreign policy]], [[Conflict of interest]], [[American dream]]
+[[Identity and work]], [[Campaign finance]], [[Family]], [[Bureaucracy]], [[Time stewardship]], [[Wealth tax]], [[National debt]], [[Alliances]], [[Credibility]], [[Responsibility]], [[Foreign policy]], [[Israel-Palestine]], [[Democracy]], [[Paid family leave]], [[Stein's law]]

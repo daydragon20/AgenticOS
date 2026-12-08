@@ -12,4 +12,4 @@ afleveringen: 1
 - Waarde is relatief aan de context: mensen kiezen het middelste biefstuk- of tv-model omdat de omringende opties de prijs inkaderen. Met een gezondere, echte context om jezelf mee te vergelijken wordt vergelijken minder schadelijk. ⚠️ — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `34:10`
 
 ## Verwant
-[[Mental health]], [[Jealousy]], [[Purpose]], [[Education system]], [[Communication]], [[Hedonic adaptation]], [[Preventive therapy]], [[Authenticity]], [[Self-fulfilling prophecy]], [[Independence]], [[Building blocks]], [[Altruism]], [[Confidence]], [[Skill]], [[Narrative control]]
+[[Authenticity]], [[Control]], [[Social comparison]], [[Long-term success]], [[Human connection]], [[Social media]], [[Extrinsic motivation]], [[Online anonymity]], [[Loss of control]], [[Communication]], [[Regret]], [[Advice]], [[Reality TV]], [[Anxiety]], [[Echo chamber]]

@@ -10,4 +10,4 @@ afleveringen: 1
 - Partners helpen elkaars beste zelf te onthullen, zoals een beeldhouwer het beeld uit de steen bevrijdt. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
 
 ## Verwant
-[[Limerence]], [[Arranged marriage]], [[Self-acceptance]], [[Hypergamy]], [[Assortative mating]], [[Narcissism]], [[Authenticity]], [[Cognitive dissonance]], [[Values]], [[Mate value]], [[Conflict resolution]], [[Premium effect]], [[Self-actualization]], [[Attachment style]], [[Dating apps]]
+[[Authenticity]], [[Premium effect]], [[Limerence]], [[Metacognition]], [[Habit formation]], [[Dating apps]], [[Intergenerational trauma]], [[Dark tetrad]], [[Therapy]], [[Conflict resolution]], [[Attachment style]], [[Mate value]], [[Active listening]], [[Self-actualization]], [[Cognitive dissonance]]

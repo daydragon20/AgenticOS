@@ -14,4 +14,4 @@ afleveringen: 1
 - Wat in dieren belovend lijkt faalt vrijwel altijd, en daarna faalt nogmaals het grootste deel in menselijke trials; spring dus niet van dier naar mens. ⚠️ — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:19:15`
 
 ## Verwant
-[[Supplements]], [[Vaping]], [[Misinformation]], [[Exercise]], [[Behavioral activation]], [[Grief]], [[Loneliness]], [[Advance care planning]], [[Genetic testing]], [[Sleep]], [[Gender bias]], [[Parenting]], [[Perfectionism]], [[Fiber]], [[Anxiety]]
+[[Homeostasis]], [[Advance care planning]], [[Addiction]], [[Marketing claims]], [[Sleep]], [[Empathy]], [[Longevity]], [[Vaping]], [[Social media]], [[Calorie balance]], [[Gut microbiome]], [[Fiber]], [[Genetic testing]], [[Trust in science]], [[Exercise]]

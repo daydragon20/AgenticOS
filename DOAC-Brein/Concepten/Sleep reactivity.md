@@ -13,4 +13,4 @@ afleveringen: 1
 - Stress voor een examen of sollicitatie die je slaap verknalt (sleep reactivity) is een sterke voorspeller voor latere insomnie. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `50:06`
 
 ## Verwant
-[[Sleep apnea]], [[Circadian rhythm]], [[Sleep restriction]], [[Alcohol]], [[Narcolepsy]], [[Sleep tracker]], [[Restless legs syndrome]], [[Predictive brain]], [[Sleep]], [[Melatonin]], [[Alzheimer's disease]], [[Sleep deprivation]], [[Cognitive decline]], [[Genetics]], [[Magnesium]]
+[[Glymphatic system]], [[Sleepwalking]], [[Blue light]], [[Sleep]], [[Sleep deprivation]], [[Sleep tracker]], [[Cognitive decline]], [[Synesthesia]], [[Insomnia]], [[Smell]], [[Circadian rhythm]], [[Predictive brain]], [[Parasomnia]], [[Free will]], [[Trauma]]

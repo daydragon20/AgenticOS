@@ -17,4 +17,4 @@ afleveringen: 1
 - Een bodem van onderwijs, huisvesting en zorg is nodig; zonder worden mensen een last voor de samenleving (Singapore, Scandinavische landen als voorbeeld). — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `58:24`
 
 ## Verwant
-[[Geopolitics]], [[Artificial intelligence]], [[Capital controls]], [[Career]], [[Debt cycle]], [[Big cycle]], [[Bubble]], [[Unemployment]], [[Adaptability]], [[Collateral]], [[Leverage]], [[Inflation]], [[Diversification]], [[Gold]], [[Strait of Hormuz]]
+[[Unemployment]], [[Collateral]], [[Wealth tax]], [[Gold]], [[Geopolitics]], [[Bitcoin]], [[Productivity]], [[Entrepreneurship]], [[Capitalism]], [[Big cycle]], [[Leverage]], [[Bubble]], [[Strait of Hormuz]], [[Debt cycle]], [[Education]]

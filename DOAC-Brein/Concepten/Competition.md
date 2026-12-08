@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 20
 ---
 # Competition
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bestaande concurrenten bewijzen dat de markt bestaat; je hoeft niet uniek te zijn maar op een paar punten beter. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]]
@@ -18,6 +18,7 @@ afleveringen: 18
 - Spotify bereidde zich jaren op Apple Music voor door scenario's door te spelen en een strategische pijler (ubiquity) te kiezen. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
 - Beter willen zijn dan een ander betekent genieten van andermans falen; hij noemt dat een ziekte die al op school wordt aangeleerd. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]]
 - Bestaande concurrenten tonen dat er vraag is; leer van hen door hun producten te kopen en te ontleden. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
+- Grote bedrijven met veel kapitaal kopieren winnende ideeen; focus op moeilijke, onvolledig kopieerbare technologie. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
 - Kapitalisme werkt alleen met echte concurrentie; consolidatie verhoogt prijzen, verlaagt lonen en innovatie. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 - Wie aan de top staat wordt bestudeerd en bevochten; het is makkelijker om de top te bereiken dan om daar te blijven. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
 
@@ -33,6 +34,8 @@ afleveringen: 18
 - **Speel scenario's van een concurrent door voor je ze tegenkomt.** — Als de dag komt ben je voorbereid en reageer je rustig. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `01:04:02`
 - **Kies bij vergelijken liever innerlijke rust en vreugde dan beter zijn dan een ander.** — Concurreren is genieten van andermans falen, en dat noemt hij een ziekte. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `42:08`
 - **Koop en ontleed alle producten van je concurrenten.** — Gratis marktonderzoek; combineer met eigen klantgesprekken voor je eigen twist. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:17:49`
+- **Evolueer snel van feature naar platform of ecosysteem als je wordt gekopieerd.** — Een losse feature is snel nagebouwd, een ecosysteem niet. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:24:43`
+- **Leer van anderen en ga voor moeilijke producten die lang kosten om te kopieren.** — Grote partijen met kapitaal kopieren gemakkelijke zaken. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:24:12`
 - **Laat een medewerker met AI-tools meer doen in plaats van hem te ontslaan.** — Hanauer: je kunt concurreren op beter in plaats van op goedkoper. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:04:46`
 
 ## Inzichten
@@ -66,6 +69,15 @@ afleveringen: 18
 - Beter willen zijn dan anderen begint al op school met rangorde; dat betekent in feite genieten van andermans mislukking, en volgens hem is het een ziekte. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `42:39`
 - Concurrentie is een goed teken: het valideert dat er een markt is. Gevaarlijk zijn volledig nieuwe categorieën waarvoor je klanten moet opvoeden en niet weet of ze willen kopen (Segway). — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:15:43`
 - Leer van concurrenten door hun producten te kopen en te ontleden: labels, verpakking, prijzen, kanalen, reclame. Dat onderzoek is vrijwel gratis; combineer het met eigen klantgesprekken voor je eigen twist. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:17:49`
+- Competitie verhoogt energie en uitkomsten (sport, markten), maar verleidt je af te wijken van je eigen visie; creatief werk gedijt vooral op pure liefde voor het vak. Bedrijven worden destructief als ze hun missie volgen op basis van wat concurrenten doen. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:07:24`
+- De grootste investeerdersbezwaren waren dat grote techbedrijven het zouden kopieren en dat netwerkeffecten nieuwkomers uitsluiten. Een deel van de investeerders begreep de dienst gewoon niet; Lightseed deed mee omdat de dochter van een partner Snapchat gebruikte. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `29:56`
+- Een functie als Stories kopieren is makkelijk; Spiegel ziet het verschil in doel: Snapchat voor vrienden en familie, Instagram vooral voor influencers. Instagram begon pas stories toen influencers op Snapchat arriveerden. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:29:25`
+- Inspiratie ophalen bij anderen is onderdeel van innoveren: een bezoek aan ByteDance (Toutiao) inspireerde Snap om creator-/uitgeverscontent te scheiden en met ML-aanbevelingen te sturen, terwijl vriendencontent gescheiden blijft. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:23:40`
+- Als je wordt gekopieerd, moet je snel van feature naar platform of ecosysteem groeien. Een eenvoudige feature is makkelijk te kopieren; een eigen rendering-engine (Lens Core), een tool voor ontwikkelaars (Lens Studio), miljoenen gebruikers en veel lenses maken migratie moeilijk. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:24:43`
+- Of grote techbedrijven monopolisten zijn doet minder ertoe: rechtszaken duren 10+ jaar. Voor kleine bedrijven gaat het om fundamentele technologie waarmee je ze op achterstand zet, zoals Microsoft de mobiele golf miste. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:26:49`
+- Voor een bedrijf met enorme kasreserves is kopieren en veel kapitaal inzetten op meerdere gokken een effectieve strategie: gewoon wachten wie wint en dan geld op het succes gooien. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:28:55`
+- Een bedreiging door een groot bedrijf is energie voor het team als je haar framet als validatie dat je op de goede weg bent; en ontwerpers werken voor miljarden gebruikers van andere producten. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:30:26`
+- Spiegel ziet Meta's wisselende moderatiebeleid als een overlevingsreflex van een groot bedrijf onder toezicht dat de politieke wind volgt; het is ook goedkoper om niet te modereren. ⚠️ — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:38:42`
 - Singapore is het voorbeeld van competent bestuur: ambtenaren worden bevorderd en ontslagen op basis van resultaat. In het VK is volgens Priestley de kans groter om te sterven dan ontslagen te worden bij de overheid wegens slecht functioneren; de overheid ontslaat op 1/600 van het tempo van het bedrijfsleven. ⚠️ — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:13:32`
 - Consolidatie van bedrijven verhoogt prijzen, verlaagt lonen, vermindert keuze en vertraagt innovatie. Bedrijven opbreken (Amazon Retail, Prime en AWS) is daarom volgens beide gasten effectief, omdat monopolies kruissubsidiëring gebruiken om concurrenten te weren. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `2:10:11`
 - Amazon's geheim was een negatieve cash conversion cycle: klanten betaalden direct, leveranciers pas na 90 dagen, waardoor groei geld opleverde in plaats van kostte en winst niet nodig was. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `2:11:12`
@@ -77,4 +89,4 @@ afleveringen: 18
 - White denkt dat hij in boxing wint omdat de sport kapot is, hij weet hoe hij het moet repareren, en de huidige promoters het slecht doen; hij ziet zichzelf twee jaar voor op schema. ⚠️ — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:24:36`
 
 ## Verwant
-[[Entrepreneurship]], [[Parenting]], [[Leadership]], [[Resilience]], [[Communication]], [[Self-awareness]], [[Company culture]], [[Mental health]], [[Networking]], [[Decision making]], [[Focus]], [[Creativity]], [[Work-life balance]], [[Product-market fit]], [[Emotional regulation]]
+[[Entrepreneurship]], [[Parenting]], [[Leadership]], [[Resilience]], [[Self-awareness]], [[Creativity]], [[Company culture]], [[Focus]], [[Communication]], [[Product-market fit]], [[Mental health]], [[Relationships]], [[Emotional regulation]], [[Networking]], [[Decision making]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Chronische ontregeling van het zenuwstelsel voelt als vol gas geven met de handrem erop. Door angst te begrijpen en te kalmeren in geest en lichaam, en trauma te helen (EMDR, therapie, begeleide MDMA-sessies), ontstaat een nieuwe standaard: gegrond en in controle. ⚠️ — [[0175 - 4 Moments On The Diary Of A CEO That Changed My Life]] `42:38`
 
 ## Verwant
-[[Neuroplasticity]], [[Purpose]], [[Communication]], [[Pornography]], [[Sexual shame]], [[Anxiety]], [[Trauma]], [[Resilience]], [[Love languages]], [[Self-narrative]], [[Happiness]], [[Depression]], [[Gratitude]], [[Neurogenesis]], [[Negativity bias]]
+[[Personal growth]], [[Gratitude]], [[Maslow's hierarchy of needs]], [[Neurogenesis]], [[Communication]], [[Self-narrative]], [[Meditation]], [[Love languages]], [[Trauma]], [[Anxiety]], [[Negativity bias]], [[Perseverance]], [[Sexual shame]], [[Happiness]], [[Pornography]]

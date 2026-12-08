@@ -19,4 +19,4 @@ afleveringen: 1
 - Omega-3 en antioxidanten zijn geassocieerd met minder depressie in de menopauze, betere vruchtbaarheid, mildere overgang, minder menstruatiekramp en PMS. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:29:40`
 
 ## Verwant
-[[Alcohol]], [[Grandmother hypothesis]], [[Endocrine disruptor]], [[Sleep]], [[Alzheimer's disease]], [[Brain fog]], [[Antioxidant]], [[Estrogen]], [[Amygdala]], [[Caffeine]], [[Surgical menopause]], [[Menopause]], [[Amyloid plaque]], [[Mediterranean diet]], [[Selective estrogen receptor modulator]]
+[[Amyloid plaque]], [[Mediterranean diet]], [[Zone 2 training]], [[Glymphatic system]], [[Endocrine disruptor]], [[Sleep]], [[Women's Health Initiative]], [[Hydration]], [[Estrogen]], [[Neuroendocrine system]], [[Glucose metabolism]], [[Amygdala]], [[Surgical menopause]], [[Alcohol]], [[Mitochondria]]

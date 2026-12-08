@@ -16,4 +16,4 @@ afleveringen: 1
 - De deathbed test: vraag je af wat je op je sterfbed zou betreuren; ze kreeg dit van Tina Johnson (volgens haar CEO van Saks Fifth Avenue): je mist liever een conversieratio dan de afstudeerceremonie van je kind. Elke dag is een micro-deathbed test. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `1:06:05`
 
 ## Verwant
-[[Idea filtering]], [[Retail]], [[Exit strategy]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Innovation]], [[Delegation]], [[Grief]], [[Exercise]], [[Sales]], [[Self-belief]], [[Employee retention]], [[Entrepreneurial mindset]], [[Motivation]]
+[[Pattern recognition]], [[Gratitude]], [[Retail]], [[Behavioral economics]], [[Employee retention]], [[Risk taking]], [[Curiosity]], [[Relationships]], [[Lifetime value]], [[Product-market fit]], [[Management]], [[Customer experience]], [[Agency]], [[Identity]], [[Democratization of luxury]]

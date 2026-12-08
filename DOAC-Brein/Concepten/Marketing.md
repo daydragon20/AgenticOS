@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 24
+afleveringen: 27
 ---
 # Marketing
 
-*Komt voor in 24 aflevering(en).*
+*Komt voor in 27 aflevering(en).*
 
 ## Hoe gasten het zien
 - Twee toetsen: kan een ander bedrijf dit ook doen, en levert een pond hier 10x meer op dan bij een concurrent. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]]
@@ -14,6 +14,7 @@ afleveringen: 24
 - Vereist nieuwsgierigheid naar waarom mensen kiezen wat ze kiezen, en het grote geheel zien in plaats van losse problemen. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]]
 - Aandacht trekken van mensen die mogelijk geïnteresseerd zijn en nieuwsgierigheid wekken; los van verkoop. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
 - Vier P's (product, price, place, promotion); promotie met een emotionele, persuasieve boodschap weegt het zwaarst. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
+- Zig-zag-strategie: als iedereen één kant op gaat, ga de andere kant op; geïllustreerd met Shopify tegenover Amazon en Trump tegenover gladde politici. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
 - Alle bedrijfsproblemen zijn marketingproblemen: leads, nurture, sales, onboarding, retentie. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - Een waar verhaal vertellen aan de juiste mensen op een manier die hen helpt waar ze heen willen en dat ze doorvertellen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
@@ -37,6 +38,10 @@ afleveringen: 24
 - **Maak het belangrijkste, interessantste voordeel meteen duidelijk om aandacht te vangen.** — Mensen zijn overbelast en hebben weinig tijd en aandacht. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `59:26`
 - **Overtuig met een emotionele boodschap gericht op een specifieke doelgroep, niet met productkenmerken.** — Rationele voordelen zijn niet overtuigend; emotie triggert de beslissing. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:57:16`
 - **Systematiseer en meet je boodschappen voordat je je advertentiebudget opschaalt.** — Veel bureaus gooien 'spaghetti tegen de muur' zonder systeem. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:00:22`
+- **Als nieuwe personal trainer: bouw op termijn content en ga op korte termijn outreach naar bekenden met een duidelijk aanbod.** — Mensen kopen van iemand die ze leuk vinden. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `39:03`
+- **Bel nieuwe leads binnen 60 seconden en huur iemand die dat als enige taak doet.** — Hormozi noemt onderzoek dat dit 4-5x conversie geeft. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:01:12`
+- **Adverteer meer: gebruik de core four en vergroot je volume ruim.** — Kleine bedrijven doen veel te weinig; volume is wat een merk groot maakt. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:17:42`
+- **Werk met een merkformule in video's: proof, promise, plan, picture, pain in de eerste 30 seconden.** — Dit is het verschil tussen 10.000 en een miljoen views. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:42:29`
 - **Test op volume.** — Bij 300 weet je niet of iets werkt. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:16:19`
 - **Pas het klantenproces toe op het werven van personeel.** — Elk probleem is een marketingprobleem. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:35:57`
 - **Kies bewust de belofte die je voor een kleine doelgroep waarmaakt.** — Afhankelijk zijn van een platform verhoogt weerstand en verlies van vrijheid. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `11:54`
@@ -90,6 +95,13 @@ afleveringen: 24
 - Op YouTube trekken polariserende reacties meer engagement, en platforms belonen dat. Jane (oprichter van het merk 'Dermal', spelling uit transcript) zei: je moet 80% tegen je in het harnas jagen om je 20% te krijgen; liefde of haat betekent dat mensen in de vertrouwensfase zitten. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:52:06`
 - Voorbeeld Whoop: niet op features verkopen (hartslag, slaap) maar via emotionele boodschappen voor een doelgroep, zoals mannen in een relatie die hun partner willen begrijpen en bedtijdruzie willen voorkomen. Resultaten kun je meten via klikken en kijktijd. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:57:16`
 - Jonge ondernemers focussen te veel op het product, terwijl van de vier P's promotie (persuasief) belangrijker is; rationele voordelen zijn niet overtuigend, emotie wel. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:01:24`
+- Een partner krijgen en een partner houden zijn twee verschillende problemen met verschillende oplossingen; sommigen zijn geweldige partners maar slecht in marketing, en omgekeerd. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `44:45`
+- Trump's succes volgt het ultieme zakelijke principe 'als iedereen zigt, zag jij': na decennia gladde, voorzichtige politici leek hij rauw en authentiek, en tikte hij grieven en woede aan, ook bij wie zijn uitspraken niet gelooft. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `16:11`
+- Ongeveer 40% van Amerika stemt volgens Galloway puur op wie meer geld in hun zak lijkt te stoppen; velen geloven dat Trump als zakenman dat beter doet, ook al is het tekort onder zijn plan groter. ⚠️ — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `18:13`
+- Een grap die niet grappig is, schaadt dubbel: of een comedian ruime vrijheid moet krijgen is niet het punt; de grap over Puerto Rico over een 'drijvend eiland van afval' was tactisch dom omdat 400.000 Puerto Ricanen in toss-upstaat Pennsylvania wonen. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `53:09`
+- Leads binnen 60 seconden bellen kan conversie 4-5x verhogen volgens research die Hormozi noemt; een restauratiebedrijf converteerde 55% van de leads met een tante van $60.000 per jaar die alleen leads belt (2-3 per dag). ⚠️ — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:00:41`
+- De mentor van Hormozi testte flyers met 5.000 stuks en daarna 5.000 per dag (ongeveer 150.000 per 30 dagen) tegenover Hormozi's 300; kleine bedrijven verwarren laag volume met volatiliteit. Zijn team maakt 450 contentstukken per week. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:18:12`
+- Op YouTube zagen ze dat video's met proof, promise, plan het best deden, daarna kwamen picture en pain erbij; je kunt meerdere vakjes afvinken met één zin. Dat is het verschil tussen een video met 10.000 en een miljoen views. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:42:29`
 - Een bedrijf gaf 350.000 dollar uit om 11 virtuele assistenten (11.000 dollar per maand) te vervangen door AI, terwijl dat proces niet de beperkende factor was: ze misten vraag. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `03:33`
 - Start geen AI-bedrijf en adverteer niet als AI-bedrijf: gebruik AI in je bedrijf en adverteer de oplossing en uitkomst waar je klant om geeft; veel mensen zijn bang voor AI. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `04:37`
 - Twee bedrijven met even veel nieuwe klanten per jaar: A houdt klanten, B verliest ze. Beide tonen op papier 3 miljoen, maar B moet in jaar vier 600 klanten werven en krijgt hogere acquisitiekosten. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `15:25`
@@ -110,4 +122,4 @@ afleveringen: 24
 - **Klantenproces voor het werven van personeel**: Applicatie-leadgen (sollicitatietekst) → Nurture (snel plannen, case studies, VSL van 13 minuten) → Interview als verkoop (interviewscript en role play) → Onboarding (30-60-90 plan) → Retentie en groei (loopbaanpad, vraag 'wat zou je hier voor altijd houden') — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:34:24`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Mental health]], [[Parenting]], [[Entrepreneurship]], [[Happiness]], [[Authenticity]], [[Anxiety]], [[Work-life balance]], [[Product-market fit]], [[Hiring]], [[Trauma]], [[Sleep]], [[Burnout]], [[Grief]]
+[[Leadership]], [[Resilience]], [[Mental health]], [[Entrepreneurship]], [[Parenting]], [[Happiness]], [[Authenticity]], [[Product-market fit]], [[Work-life balance]], [[Anxiety]], [[Hiring]], [[Storytelling]], [[Communication]], [[Trauma]], [[Loneliness]]

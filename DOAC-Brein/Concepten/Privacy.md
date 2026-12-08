@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Privacy
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Wat kostbaar is voor je, zoals je moeder, deel je niet omdat je het niet kunt terugnemen. — [[0087 - The Rise, The Fall & The Rebuild Of True Geordie]]
@@ -20,6 +20,7 @@ afleveringen: 9
 - **Wees voorzichtig met wat je deelt over waar je woont na een veiligheidsincident.** — Het kost één verkeerd persoon om te weten waar je woont; veiligheid heeft geen prijs. — [[0110 - Molly Mae How She Became Creative Director Of PLT At 22]] `1:12:24`
 - **Houd een deel van je privéleven buiten de openbaarheid.** — Openheid laat meningen en gif binnen die een relatie kunnen beschadigen. — [[0139 - Jessie J I Quit Music, Deleted An Album, Then Changed My Mind]] `1:35:51`
 - **Houd je relatie privé en deel die niet op social media.** — Hij zag social media relaties beschadigen; sommigen proberen een gelukkig stel kapot te maken en clout-jagers misbruiken het. — [[0159 - Chris Eubank Jr. Opens Up About His Grief, Living In His Father’s Shadow]] `52:24`
+- **Deel je levensverhaal niet met iedereen.** — Het beschermt je en niet iedereen heeft er recht op. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `01:09:38`
 - **Gebruik secure DNS en burner-nummers om je privacy te beschermen.** — Apps zuigen informatie van je telefoon naar databrokers. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:34:30`
 
 ## Inzichten
@@ -37,4 +38,4 @@ afleveringen: 9
 - Naast banen zijn er zorgen over privacy (alles wat je belt, typt en waar je heen gaat kan gevolgd worden), over jongeren die bots als gezelschap gebruiken en moeite krijgen met bellen en echt contact, en over oorlog op afstand die politiek goedkoper maakt. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `39:12`
 
 ## Verwant
-[[Authenticity]], [[Happiness]], [[Personal branding]], [[Mental health]], [[Grief]], [[Boundaries]], [[Parenting]], [[Leadership]], [[Resilience]], [[Empathy]], [[Fame]], [[Habit]], [[Work-life balance]], [[Social media]], [[Goal setting]]
+[[Authenticity]], [[Happiness]], [[Mental health]], [[Grief]], [[Resilience]], [[Personal branding]], [[Gratitude]], [[Empathy]], [[Parenting]], [[Exercise]], [[Boundaries]], [[Purpose]], [[Leadership]], [[Habit]], [[Social media]]

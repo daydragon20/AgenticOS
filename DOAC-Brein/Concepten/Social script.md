@@ -24,4 +24,4 @@ afleveringen: 1
 - **Terug naar de onderliggende behoefte**: Benoem wat je denkt nodig te hebben om gelukkig te zijn (bijv. huwelijk, kinderen, omzet). → Vraag wat dat je zou geven (genegenheid, intimiteit, verbondenheid, stabiliteit, status). → Vraag of je die behoefte op een andere manier kunt vervullen dan het conventionele model. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `01:25:55`
 
 ## Verwant
-[[Emotional regulation]], [[Forgiveness]], [[Mindfulness]], [[Ego]], [[Attachment to outcomes]], [[Grief]], [[Acceptance]], [[Emotional awareness]], [[Cognitive defusion]], [[Authenticity]], [[Infidelity]], [[Resilience]], [[Love]], [[Intimacy]], [[Enmeshment]]
+[[Authenticity]], [[Sense of self]], [[Forgiveness]], [[Infidelity]], [[Desire]], [[Monogamy]], [[Emotional regulation]], [[Emotional awareness]], [[Ego]], [[Attachment to outcomes]], [[Marriage]], [[First principles thinking]], [[Evolutionary mismatch]], [[Enmeshment]], [[Grief]]

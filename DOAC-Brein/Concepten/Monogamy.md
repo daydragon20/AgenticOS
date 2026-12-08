@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 15
 ---
 # Monogamy
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Steven betwijfelt of mensen van nature monogaam zijn, maar wil zelf geen partner die met anderen slaapt. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -17,12 +17,16 @@ afleveringen: 11
 - Voor de seksdrive is het niet natuurlijk; het is een afweging tussen liefde en geborgenheid enerzijds en seksuele variatie anderzijds. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]]
 - Volgens Gurney een sociale constructie waar mensen zonder nadenken in rollen; werkt alleen met inspanning. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]]
 - Eén partner per persoon; haalt high-status mannen uit de datingpool en brengt stabiliteit en gelijkheid. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
+- Volgens Orion waarschijnlijk niet natuurlijk (eerder 'monogamish') maar nuttig voor mannen omdat het iedereen een partner garandeert. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]]
+- Volgens Perel vervelen vrouwen zich eerder dan mannen in monogamie, omdat zij seks nodig hebben die het waard is om te willen. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
+- Zowel sociale als seksuele monogamie; seksueel monogaam zijn is volgens Machin zeldzaam en vooral een sociale constructie. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
 - Mensen zijn volgens de gast 'monogaam met voordelen'; monogamie is het meest voorkomend en goed voor kinderen. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 
 ## Advies
 - **Neem verantwoordelijkheid voor je keuze over monogamie.** — Het is geen menselijke natuur maar een keuze op een bepaald moment. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `1:27:52`
 - **Zoek een nieuwe partner als je partner niet wil werken aan seks en je ook niet elders seks mag zoeken.** — Monogamie belooft seks met één persoon; als die wordt ingetrokken, blijf je met niets zitten. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `01:06:15`
 - **Test het water voor een open relatie met een gesprek of jullie bewust voor monogamie kozen.** — Zo vermijd je dat de ander het als bedreiging ervaart. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:30:46`
+- **Maak de bestaande relatie levendiger in plaats van te klagen.** — Wie geen afwegingen accepteert, blijft ontevreden; investeren is de realistische weg. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `35:35`
 
 ## Inzichten
 - Hij betwijfelt of mensen van nature monogaam zijn. Veel mensen zouden volgens hem anoniem toegeven dat ze met iemand anders zouden slapen als het geen gevolgen had, maar bijna niemand wil dat zijn partner dat doet; hij zelf wil het niet. ⚠️ — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]] `46:21`
@@ -54,8 +58,17 @@ afleveringen: 11
 - Evolutionair is seks voor een vrouw het meest ingrijpende wat ze kan doen (zwangerschap, bevalling, ± 15 jaar zorg), terwijl mannen in theorie duizenden keren per jaar kunnen voortplanten zonder betrokkenheid. Daarom zijn vrouwen kieskeuriger en willen ze signalen van commitment. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `18:52`
 - Zonder verwachting dat mensen wachten en zonder monogamie kunnen aantrekkelijke high-status mannen met meerdere vrouwen tegelijk zijn zonder te committeren; vrouwen hopen op commitment dat niet komt en minder aantrekkelijke mannen houden niets over. Dating-appdata laat dit patroon zien. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `56:28`
 - Monogamie werkt als 'seksueel socialisme': high-status mannen kunnen niet meerdere vrouwen verzamelen. Polygame systemen zijn instabieler: veel gefrustreerde, seksloze mannen met weinig te verliezen, meer huiselijk geweld en meer conflict. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `58:33`
+- Monogamie is waarschijnlijk niet natuurlijk; mensen zijn eerder 'monogamish'. Het moet expliciet worden afgesproken (is flirten vreemdgaan?). Strikte monogamie helpt vooral mannen omdat er meer vrouwen dan mannen zijn en zelfs de laagste man een partner zeker kan hebben. ⚠️ — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `59:25`
+- Zowel mannen als vrouwen verlangen naar seksuele variatie, mannen gemiddeld meer (gevonden in veel culturen). Iedereen heeft de neiging om af te dwalen, maar niet iedereen handelt ernaar. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `20:14`
+- Monogamie is als instituut wel wijdverbreid (ongeveer 85% van de gedocumenteerde culturen), maar niet 'natuurlijk' in de zin van seksuele exclusiviteit. De meeste andere culturen zijn polygyn; polyandrie is zeldzaam en komt voor als broers een vrouw delen (Tibet). — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `23:22`
+- Vrouwen vervelen zich volgens Perel sneller in monogamie dan mannen; wat mannen zien als 'ze wil geen seks' is eerder 'ze wil geen seks die niet de moeite waard is'. Vrouwen hebben meer fantasie, risico, verbinding en aandacht nodig. ⚠️ — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `33:26`
+- Mensen willen het beste van alle werelden maar accepteren geen afwegingen. Als je geen open relatie hebt, investeer dan in de relatie die je hebt in plaats van te klagen. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `36:37`
+- Veel mensen brengen de restjes naar huis en de beste kant naar het werk. Als je creativiteit, energie en nieuwsgierigheid in de relatie brengt, wordt de erotische band waarschijnlijk bevredigender. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `39:14`
+- Monogamie is vooral een sociale constructie; sociaal monogaam samenleven komt vaak voor maar seksueel monogaam zijn is zeldzaam. De ontrouwcijfers liggen rond 50% van de sociaal monogame huishoudens. Gibbons bleken bij nader onderzoek niet monogaam. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `35:05`
+- Monogamie werd opgelegd als controlemiddel via religie en wet, zodat gezagsdragers gedrag konden voorspellen en erfrecht en legitimiteit konden regelen. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `36:07`
+- Tevredenheid in polyamoreuze en monogame relaties is gelijk op dezelfde schalen; verschillen tussen mannen en vrouwen in comfort met monogamie zijn klein, terwijl gehechtheidsstijl, persoonlijkheid, ervaring en genetica meer verklaren. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `42:17`
 - Mensen verbergen ovulatie; dat stimuleert paarbinding, vermindert rivaliteit tussen vrouwen en maakt iedereen een beetje belanghebbend bij kinderen omdat vaderschap onzeker is. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:01:25`
 - Mensen zijn 'monogaam met voordelen': het grootteverschil tussen mannen en vrouwen ligt tussen dat van gorilla's en prairiewoelmuizen, en monogamie is cultureel het vaakst voorkomend omdat het goed is voor kinderen. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:21:37`
 
 ## Verwant
-[[Parenting]], [[Loneliness]], [[Anxiety]], [[Marriage]], [[Grief]], [[Resilience]], [[Dating]], [[Communication]], [[Oxytocin]], [[Purpose]], [[Social connection]], [[Motivation]], [[Evolutionary mismatch]], [[Nature]], [[Forgiveness]]
+[[Loneliness]], [[Resilience]], [[Parenting]], [[Marriage]], [[Social connection]], [[Infidelity]], [[Masculinity]], [[Attraction]], [[Communication]], [[Empathy]], [[Oxytocin]], [[Anxiety]], [[Forgiveness]], [[Grief]], [[Acceptance]]

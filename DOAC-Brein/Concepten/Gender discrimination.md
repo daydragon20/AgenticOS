@@ -15,4 +15,4 @@ afleveringen: 1
 - Veel discriminatie is onzichtbaar, bestaat uit kleine beslissingen die zich opstapelen; zulke zichtbare voorvallen zijn zeldzaam. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `57:21`
 
 ## Verwant
-[[Comfort zone]], [[Forgiveness]], [[Crisis leadership]], [[Cancer]], [[People pleasing]], [[Public speaking]], [[Optimism bias]], [[Relationships]], [[Innovation]], [[Purpose]], [[Grief]], [[Customer feedback]], [[Consent education]], [[Self-belief]], [[Entrepreneurial mindset]]
+[[Shyness]], [[Betrayal]], [[Customer feedback]], [[IVF]], [[People pleasing]], [[Sexual abuse]], [[Relationships]], [[Forgiveness]], [[Legacy]], [[Product-market fit]], [[Public speaking]], [[Female empowerment]], [[Child protection]], [[Courage]], [[Communication]]

@@ -22,4 +22,4 @@ afleveringen: 1
 - Lauren koos na 7 jaar voor amputatie van het tweede been omdat ze haar vrijheid wilde terug: bewegen, rennen, moeder worden. Ze had het eerder moeten doen; het eerste redde haar leven, het tweede gaf haar vrijheid. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]] `1:10:07`
 
 ## Verwant
-[[Forgiveness]], [[Family trauma]], [[Hyperbaric oxygen therapy]], [[Vulnerability]], [[Suicidal ideation]], [[Peer support]], [[Purpose]], [[Women's health advocacy]], [[Healthcare inequality]], [[Toxic shock syndrome]], [[Tampon safety]], [[Resilience]], [[Depression]], [[Acceptance]], [[Prosthetics]]
+[[Women's health advocacy]], [[Disability stigma]], [[Prosthetics]], [[Healthcare inequality]], [[Purpose]], [[Acceptance]], [[Forgiveness]], [[Vulnerability]], [[Peer support]], [[Toxic shock syndrome]], [[Suicidal ideation]], [[Sepsis]], [[Family trauma]], [[Depression]], [[Hyperbaric oxygen therapy]]

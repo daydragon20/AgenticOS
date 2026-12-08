@@ -18,4 +18,4 @@ afleveringen: 3
 - Steven noemt een studie waarin mensen minder motivatie en geluk kregen voor een taak die ze graag deden zodra ze ervoor betaald werden; passie schuift naar geld en verantwoordelijkheid. ⚠️ — [[0178 - Lewis Capaldi The Untold Story Of Becoming A Global Superstar At 22]] `1:15:39`
 
 ## Verwant
-[[Alcohol]], [[Boundaries]], [[Authenticity]], [[Purpose]], [[Anger]], [[Sleep]], [[Anxiety]], [[Money]], [[Freedom]], [[Health anxiety]], [[Therapy]], [[Panic attack]], [[Social media]], [[Creator economy]], [[Forgiveness]]
+[[Authenticity]], [[Alcohol]], [[Boundaries]], [[Sleep]], [[Freedom]], [[Anxiety]], [[Purpose]], [[Anger]], [[Money]], [[Health anxiety]], [[Therapy]], [[Social media]], [[Panic attack]], [[Peace]], [[Mental health]]

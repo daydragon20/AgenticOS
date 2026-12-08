@@ -21,4 +21,4 @@ afleveringen: 1
 - **Decompressie zonder prikkels**: Plan één tot drie wandelingen van 10 minuten zonder muziek of podcast (ochtend, lunch, avond). → Als je wilt: 10 minuten ademwerk of meditatie. → Gebruik een vast fysiek signaal aan het einde van de werkdag (wandeling met hond, buiten spelen). — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:22:08`
 
 ## Verwant
-[[Body recomposition]], [[Conditioning]], [[Precision nutrition]], [[First night effect]], [[Circadian rhythm]], [[Sleep restriction]], [[Endurance training]], [[Performance anchor]], [[Adherence]], [[Creatine]], [[Carbohydrate]], [[Heart rate variability]], [[Digital twin]], [[Fall prevention]], [[Ketogenic diet]]
+[[Carbohydrate]], [[Strength training]], [[Allostatic load]], [[Heart rate variability]], [[VO2 max]], [[Sympathetic nervous system]], [[Vitamin D]], [[First night effect]], [[Sleep]], [[Hidden stressors]], [[Nervous system]], [[Fall prevention]], [[Longevity]], [[Respiratory rate]], [[Circadian rhythm]]

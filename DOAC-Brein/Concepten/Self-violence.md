@@ -13,4 +13,4 @@ afleveringen: 1
 - Hij noemt alles wat zijn verouderingstempo verhoogt 'geweld tegen jezelf' en wil dat tot nul terugbrengen als n=1-model voor cooperatie tussen cellen, mensen en AI. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]] `34:07`
 
 ## Verwant
-[[Hair loss]], [[Alcohol]], [[Biological age]], [[Relationships]], [[Caloric restriction]], [[Heart rate variability]], [[Blueprint]], [[Sleep]], [[Wearable]], [[Posture]], [[Sugar]], [[Creativity]], [[Testosterone]], [[Habit]], [[Mortality]]
+[[Sugar]], [[Heart rate variability]], [[Sleep]], [[Voeding]], [[NAD]], [[Longevity]], [[Habit]], [[Relationships]], [[Plasma exchange]], [[Time-restricted eating]], [[Mortality]], [[Wearable]], [[Alcohol]], [[Blueprint]], [[Social norms]]

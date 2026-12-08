@@ -19,4 +19,4 @@ afleveringen: 1
 - **Sprint-interval (SIT)**: 10-20 seconden alles geven (100%). → Herstel volledig. → Herhaal 4-6 keer. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `59:55`
 
 ## Verwant
-[[Cortisol]], [[Sauna]], [[Tendon and ligament strength]], [[Creatine]], [[Deceleration training]], [[PCOS]], [[Fall prevention]], [[Ketones]], [[Progressive overload]], [[Sprint training]], [[Sleep]], [[VO2 max]], [[Collagen]], [[Electrolytes]], [[Magnesium]]
+[[Strength training]], [[Zone 2 training]], [[VO2 max]], [[Vitamin D]], [[ACL injury]], [[Sleep]], [[Omega-3]], [[Carbohydrates]], [[Muscle protein synthesis]], [[Fall prevention]], [[Muscle mass]], [[Collagen]], [[Deceleration training]], [[Low-carb diet]], [[Bone density]]

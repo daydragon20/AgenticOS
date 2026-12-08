@@ -23,4 +23,4 @@ afleveringen: 1
 - **Ondernemers beoordelen na tegenslag**: Wacht 3-4 maanden na de deal → Kijk hoe de ondernemer reageert op tegenslag → Zegt hij 'hij beloofde het me': foto op de kop, geen tijd meer investeren → Zegt hij 'ik heb een fout gemaakt, wat nu': blijf helpen — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `1:01:05`
 
 ## Verwant
-[[Competitive advantage]], [[Dyslexia]], [[Firing]], [[Negativity]], [[Publicity]], [[Parental influence]], [[Motivation]], [[Gender bias]], [[Conflict resolution]], [[Career]], [[Self-talk]], [[Underdog advantage]], [[Imposter syndrome]], [[Resilience]], [[Work-life balance]]
+[[Servant leadership]], [[Dyslexia]], [[Ambition]], [[Addiction]], [[Individualized management]], [[Underdog advantage]], [[Conflict resolution]], [[Firing]], [[Team building]], [[Entrepreneurship]], [[Praise]], [[Incumbent disruption]], [[Negativity]], [[Imposter syndrome]], [[Parental influence]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - De sterkste voorspeller van mannelijke suïcide is thwarted belongingness: je probeert bij een groep te horen en wordt afgewezen, en dat correleert veel sterker dan depressie. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `20:07`
 
 ## Verwant
-[[Emotional regulation]], [[Mental health]], [[Non-judgmental listening]], [[Motivational interviewing]], [[Suicide]], [[Ego]], [[Loneliness]], [[Anger]], [[Introspection]], [[25% rule]], [[Acceptance]], [[Trataka]], [[Motivation]], [[Cognitive distortion]], [[Body dysmorphia]]
+[[Pornography addiction]], [[Introspection]], [[25% rule]], [[Mental health]], [[Frontal lobe]], [[Impulse control]], [[Addiction]], [[Cognitive distortion]], [[Motivational interviewing]], [[Ambivalence]], [[ADHD]], [[Social media]], [[Goal setting]], [[Enabling]], [[Trataka]]

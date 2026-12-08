@@ -15,4 +15,4 @@ afleveringen: 1
 - Coenzym A is nodig voor cortisol, melatonine en acetylcholine. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:39:04`
 
 ## Verwant
-[[Sleep apnea]], [[Circadian rhythm]], [[Supplements]], [[Narcolepsy]], [[Pantothenic acid]], [[Sleep]], [[Fermented food]], [[Headache]], [[Acetylcholine]], [[Vitamin D]], [[Sunlight exposure]], [[Deep sleep]], [[Gut microbiome]], [[Probiotic]], [[Gestational diabetes]]
+[[Vitamin D]], [[Acetylcholine]], [[Deep sleep]], [[Sleep]], [[Choline acetyltransferase]], [[Probiotic]], [[Gestational diabetes]], [[Circadian rhythm]], [[Gut microbiome]], [[Headache]], [[Autonomic nervous system]], [[Infrared light]], [[Sunlight exposure]], [[Supplements]], [[Vitamin B12]]

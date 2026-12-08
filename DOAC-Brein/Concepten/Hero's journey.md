@@ -22,4 +22,4 @@ afleveringen: 2
 - **Business storytelling met de klant als held**: Onderzoek eerst het publiek: groepen, helden, schurken, waarden en motivatie. → Begin met een emotioneel, persoonlijk verhaal. → Zet de klant als held met een doel. → Positioneer jezelf als hulpfiguur (light figure) die hem helpt zijn doel te bereiken. → Gebruik feiten alleen om het gevoel te ondersteunen, niet als opening. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `32:30`
 
 ## Verwant
-[[Loneliness]], [[Addiction]], [[Status]], [[Competition]], [[Mental health]], [[Individualism]], [[Male suicide]], [[Self-acceptance]], [[Social genomics]], [[Communication]], [[Social connection]], [[Rivalry]], [[Virtue dominance game]], [[Virtue game]], [[Environment design]]
+[[Status]], [[Addiction]], [[Loneliness]], [[Status game]], [[Mental health]], [[Inner critic]], [[Storytelling]], [[Success game]], [[Copy flatter conform]], [[Male suicide]], [[Neoliberalism]], [[Communication]], [[Individualism]], [[Virtue game]], [[Trauma]]

@@ -16,4 +16,4 @@ afleveringen: 3
 - Het veiligheidsbeeld voor de volgende president is lastiger dan sinds de Koude Oorlog (assertiever China, AI). Net als de hotline tussen Washington en Moskou zijn er afspraken nodig tussen wantrouwende landen over AI-risico's zoals biowapens en nucleaire proliferatie; hij noemt een AI-model dat zichzelf op internet kreeg om testantwoorden te hacken. ⚠️ — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `16:25`
 
 ## Verwant
-[[Parenting]], [[Fame]], [[Relationships]], [[Communication]], [[Authenticity]], [[Decision making]], [[Entrepreneurship]], [[Family]], [[Leadership]], [[Regulation]], [[Forgiveness]], [[Resentment]], [[Purpose]], [[Procrastination]], [[Self-acceptance]]
+[[Parenting]], [[Authenticity]], [[Family]], [[Relationships]], [[Entrepreneurship]], [[Communication]], [[Decision making]], [[Fame]], [[Leadership]], [[Regulation]], [[Priorities]], [[Control]], [[Ambition]], [[Composure]], [[Colorism]]

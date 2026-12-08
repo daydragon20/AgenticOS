@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 29
+afleveringen: 35
 ---
 # Focus
 
-*Komt voor in 29 aflevering(en).*
+*Komt voor in 35 aflevering(en).*
 
 ## Hoe gasten het zien
 - Minder projecten goed uitvoeren in plaats van steeds nieuwe starten: meer is niet altijd meer. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]]
@@ -18,6 +18,11 @@ afleveringen: 29
 - Een scherp gekozen missie bepaalt ook wat je niet bouwt; focus is volgens Ahmed een van de meest onderschatte vaardigheden voor leiders. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]]
 - Hij geeft toe te veel tegelijk te doen, maar claimt dat hij kan uitvoeren door team, structuur en periodes van afzondering. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]]
 - Hij gaat bewust in tegen de businessschoolregel van focus op één activiteit. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]]
+- Gemeten aan de kwantiteit en kwaliteit van wat je nee tegen zegt; commitment is de eliminatie van alternatieven. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
+- Je aandacht op één innerlijk gekozen ding richten en nee zeggen tegen briljante andere ideeën. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]]
+- Leer nee zeggen; een vroege investeerder adviseerde dat bij vier mensen en weinig middelen. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
+- Het in het hier en nu verenigen van geest en lichaam, zoals bij het breken van een steen. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]]
+- Een krachtvermenigvuldiger: dubbel inzetten op een klein aantal dingen en de ruis van anderen en van binnen negeren. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
 - Samen met geduld de blijvende concurrentievoordelen omdat ze anti-menselijk zijn. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - Maak één ding twee keer zo goed in plaats van tien dingen 10% beter; spreiding verdunt. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]]
 - Neumann zegt dat focus zijn zwakte is; hij is een creator en heeft mensen nodig die nee zeggen. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
@@ -54,6 +59,15 @@ afleveringen: 29
 - **Stel grenzen aan wat je doet: een vast maximum.** — Je waarde stijgt en je levert beter werk; de wereld stelt de grens nooit voor je. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:11:52`
 - **Beperk je meetings en overlegvormen.** — Een CEO die Mo ontmoette bij Google X was daardoor rustig; focus levert 110% target. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:30:42`
 - **Zet iets beters in plaats van continu meer: kies kwaliteit boven aantal.** — Op lange termijn kom je op dezelfde plek, zonder je gezondheid te verkopen. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:36:29`
+- **Kies één ding en blijf er jaren bij: 'niche slap' jezelf.** — De concurrent die één ding doet verslaat je. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:42:08`
+- **Werk in blokken per onderwerp om minder te schakelen.** — Constant schakelen maakt hoofdpijn en kost plezier. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `50:21`
+- **Focus op één ding en verbind andere activiteiten met een innerlijke rode draad.** — Een door de buitenwereld gedreven set zijprojecten werkt niet; de focus moet vanuit jezelf komen. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `31:52`
+- **Zeg nee tegen ideeën die je geweldig vindt als ze je afleiden van je hoofdproject.** — Focus betekent schrappen wat je met elke vezel wilt (Jony Ive over Steve Jobs). — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `37:33`
+- **Verfijn je focus tot het fijnste detail van wat je wilt zeggen of bereiken.** — Afdwalen kost weken; terugkeren geeft veel plezier. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `39:07`
+- **Houd vol als anderen leuker lijken te leven; je brein beloont je jaren later.** — Samengestelde groei is eerst traag en dan snel. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `40:09`
+- **Zeg nee en blijf gefocust op je klanten.** — Focus was een kernles van een vroege investeerder. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:49:00`
+- **Raak niet aan wat je aantrekt of afstoot terwijl je naar je doel gaat.** — Elke golf trekt energie van je doel. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:09:29`
+- **Doe weinig dingen heel goed en huur experts in voor de rest.** — Niemand is overal goed in. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:29:05`
 - **Wees uitzonderlijk in één gebied en blijf in je baan.** — Iedereen heeft de beste ter wereld direct beschikbaar; middelmatig verliest. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:07:11`
 - **Concentreer je energie en bewaak je tijd.** — Verspreiding is de hoofdoorzaak van het mislukken van succesvolle bedrijven; onderhoud wordt altijd onderschat. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:09:17`
 - **Kill wat een matig succes is en ga door.** — Voorkomt verspreiding en afleiding. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:10:51`
@@ -116,6 +130,30 @@ afleveringen: 29
 - Een interessant leven vraagt trade-offs: je kunt niet alle andere levens ook leven. 'Er zijn geen oplossingen, alleen afwegingen' (Thomas Sowell). Wie zich laat afleiden door vijf zijprojecten verliest tempo. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `56:17`
 - Zweet niet over kleine dingen maar over de belangrijke dingen: voor Carr is dat grappen schrijven en optreden; weten wat belangrijk is, is de eerste stap. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:39:13`
 - Beperken maakt je beter: zijn salesteam presenteerde 12 kansen per week; Mo liet ze zich op twee richten en dan haal je 110% van je target; wie op alle twaalf blijft, verliest er tien. Wie zich beperkt tot 20 reizen, twee deals of vijf vrienden doet het beter: de klant wordt beter bediend en vrienden worden echte vrienden. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:31:45`
+- Volgens een bevriende voedingsdeskundige van olympische teams hebben kampioenen geen 'uit-knop': ze stoppen nooit en alles in hun leven richt zich op één doel. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `31:27`
+- De entrepreneur life cycle heeft zes stadia: uninformed optimism, informed pessimism, valley of despair (crisis of meaning), en dan splitst het pad: terug naar nieuwe optimism (loop van 'dezelfde zes maanden 20 jaar') of doorzetten naar informed optimism en prestatie. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:33:17`
+- Het gras is altijd groener, je weet alleen niet dat het is bemest met mest; elk bedrijf heeft mest, je kent alleen die van jouw bedrijf (CFO-advies; Matrix-metafoor van de vrouw in de rode jurk). — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:37:25`
+- Focus meet je aan wat je nee tegen zegt; commitment is eliminatie van alternatieven (zoals een huwelijk). Veel ondernemers zouden 5-10x groeien met 'burning the boats'. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:39:33`
+- Drie dingen tegelijk doen is arrogantie: de concurrent die één ding doet verslaat je. Eigenaar zijn van een portfolio is niet hetzelfde als CEO zijn; je volgt de volgorde niet door het eindresultaat te imiteren. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:42:08`
+- Vergelijk jaar 0 van iets nieuws met jaar 4 van wat je nu doet, niet jaar 0 met jaar 0; de grootste fouten van Hormozi kwamen uit gesplitste aandacht (e-commerce naast licensing, Gym Launch naast andere bedrijven). — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:45:15`
+- Constant schakelen tussen bedrijven (vroeger ± 30 keer per dag) maakt hem ellendig; hij plant nu in blokken zodat hij één onderwerp tegelijk kan afmaken. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `50:21`
+- Wie door roem, geld of reputatie wordt aangedreven krijgt een 'demon' die hem 18 uur per dag laat werken en uitbrandt; bij American Apparel stortte de oprichter Dov Charney door eindeloos uitbreiden en schulden in. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `28:13`
+- Succesvolle mensen raken vaak 'bezeten': hun geest wordt eenrichtingsverkeer, ze stoppen met leren en worden niet meer creatief. Beter om vijf winkels beter te maken dan eindeloos uit te breiden. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `29:17`
+- Focus moet van binnenuit komen: een verzameling zijprojecten (crypto, haar, fitness) zonder rode draad uit je hart levert jarenlang gedoe op. Zoek wat deze projecten verbindt in wat je echt graag doet. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `31:21`
+- Als je in iets investeert wat je niet raakt (bijvoorbeeld rechten studeren terwijl je schrijver bent) valt je focus na een jaar of twee uit elkaar; wat je liefhebt kan je 7-12 jaar boeien. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `32:54`
+- De verleiding om op een ander pad te gaan komt doordat het gras bij de buurman groener lijkt; daardoor lijden beide pogingen. In de resource-opbouwfase is focus op één ding essentieel. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `33:27`
+- Focus is niet een voornemen voor maandag maar elke minuut een keuze; echt nee zeggen is nee zeggen tegen iets dat je met je hele wezen briljant vindt (Jony Ive over Steve Jobs). — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `37:03`
+- Focus moet tot de fijnste korrel gaan: waarover je precies schrijft of bouwt. Je merkt afwijking aan een innerlijke radar; terugkeren is pijnlijk maar daarna zeer bevredigend. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `39:07`
+- Leer nee zeggen en focus op je gemeenschap en klanten; een vroege investeerder gaf dat advies toen er maar vier mensen waren. Een voorbeeld van een pijnlijke stop: het realtime-multiplayer-gamesplatform in Snapchat, dat niet groot genoeg zou worden. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:49:00`
+- Het advies voor de vijf hindernissen: raak niet aan wat je aantrekt en wat je afstoot ('don't touch the water'); elke golf die je maakt kost energie van je doel. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:09:29`
+- Een steen breken is geen kracht maar focus: je voelt de structuur en dichtheid van de steen, weet hoe de energie zal vallen en combineert die twee in één beweging. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:19:22`
+- De eigenschappen achter het breken van een steen (consistentie, geduld, uithoudingsvermogen) vormen ook de basis om andere levensdoelen te realiseren. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:20:56`
+- Visualiseren werkt niet zonder enorm veel werk en planning eronder; Emma noemt het 'toxische positiviteit' in de vrouwelijke mindset-ruimte om alleen te manifesteren. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `10:36`
+- Drie dingen doet ze uniek goed: focussen op wat ze doet, steeds beter worden in precies dat, en de ruis van anderen en haar eigen angst negeren. Focus werkt als krachtvermenigvuldiger bij een plan en een klein aantal dingen. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `11:08`
+- Emma wist dat ze geen creatief talent had als ontwerper, maar wel talent kon ondersteunen en visie omzetten in werkelijkheid; ken wat jij uniek goed kunt en zet daarop in. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `11:40`
+- Ideeën blijven waardeloos als ze alleen in je hoofd bestaan; Emma belde honderden keren, stuurde brieven en bracht ze persoonlijk rond bij PR-bureaus in de West End. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `12:12`
+- Crises komen door duizend sneetjes; het probleem is dat je zo diep in het werk zit dat je niet kunt uitzoomen. Wees je bewust en zorg voor mensen en een gewoonte die perspectief geven. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `47:04`
+- Emma zegt dat ze maar weinig dingen doet: ze is geobsedeerd door de klant en een set producten en brengt ze snel bij hen. Doe weinig dingen heel goed en zoek experts voor de rest door veel vragen te stellen. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:29:05`
 - Hij laat zijn agent pas contact opnemen wanneer een club 95% zeker wil tekenen, om zijn focus niet te verliezen aan iets dat hij niet kan beheersen. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `15:00`
 - Focus en geduld zijn blijvende concurrentievoordelen precies omdat ze anti-menselijk en anti-Instagram zijn. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `12:51`
 - Consistentie en geduld zijn onzichtbaar voor anderen: je moet ze zelf meemaken; mensen zien alleen de gemaakte keuzes, niet de opties die je had. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:01:26`
@@ -138,4 +176,4 @@ afleveringen: 29
 - **Beslissen met beperkte focus**: Lijst wat je afweegt. → Bepaal hoeveel belangrijker elk criterium is en weeg ze niet gelijk. → Kies weinig prioriteiten (twee lijnen, geen vijf). → Verwijder overbodige informatie en trivialiteiten. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `1:27:32`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Parenting]], [[Entrepreneurship]], [[Mental health]], [[Self-awareness]], [[Motivation]], [[Happiness]], [[Hiring]], [[Relationships]], [[Innovation]], [[Delegation]], [[Product-market fit]], [[Purpose]], [[Communication]]
+[[Parenting]], [[Resilience]], [[Leadership]], [[Entrepreneurship]], [[Mental health]], [[Hiring]], [[Self-awareness]], [[Happiness]], [[Motivation]], [[Career]], [[Product-market fit]], [[Relationships]], [[Purpose]], [[Creativity]], [[Innovation]]

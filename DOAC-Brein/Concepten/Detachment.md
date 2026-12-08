@@ -22,4 +22,4 @@ afleveringen: 3
 - De taak van een leider is een stap terug doen, loskomen van chaos, emoties en ego, en het geheel overzien: wie in het probleem zit, ziet de oplossing zelden. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `29:08`
 
 ## Verwant
-[[Motivation]], [[Parenting]], [[Resilience]], [[Rumination]], [[Empathy]], [[Social media]], [[Relationship priority]], [[Forgiveness]], [[Neuroplasticity]], [[Mental health]], [[Diet]], [[Comparison]], [[Self-belief]], [[Insecurity]], [[Self-respect]]
+[[Empathy]], [[Social media]], [[Rumination]], [[Parenting]], [[Motivation]], [[Resilience]], [[Striving]], [[Personal responsibility]], [[Skill acquisition]], [[Mental health]], [[Focus]], [[Web3]], [[Forgiveness]], [[Storytelling]], [[Hedonic adaptation]]

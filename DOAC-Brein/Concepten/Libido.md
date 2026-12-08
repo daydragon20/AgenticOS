@@ -1,20 +1,38 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 3
 ---
 # Libido
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
+- Seksuele lust, die bij pilgebruik vaak lager en vlakker over de cyclus is door laag estrogeen en laag vrij testosteron. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]]
+- Het verlangen om seks te hebben, multifactorieel bepaald door hormonen, neurotransmitters, leefstijl, medicatie en de relatie. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]]
 - Seksueel verlangen, beinvloed door hormonen, stress, slaap, medicatie, relatie en lichaamsbeeld. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 
 ## Advies
+- **Geef niet op als je libido of die van je partner is weggezakt op de pil.** — Het effect is bij volwassenen meestal omkeerbaar. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:45:17`
+- **Verlaag stress en vermoeidheid bij je partner als je wilt dat ze zin krijgt.** — Vrouwen moeten vaak eerst ontspannen om verlangen te voelen; bij mannen werkt seks juist ontspannend. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `13:06`
+- **Loop medicatie na als je libido verdwijnt.** — Serotoninestijging en bepaalde middelen verlagen libido. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `11:32`
 - **Overweeg testosteron als je libido, opwinding en orgasme zijn gedaald.** — Testosteron daalt al in de dertig en helpt bij libido, opwinding, orgasme, tevredenheid en lichaamsbeeld. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `19:07`
 - **Plan seks of tijd voor elkaar.** — Spontaniteit in langdurige relaties is een mythe; zonder ruimte verdwijnt erotiek. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `1:29:26`
 - **Bespreek seksuele bijwerkingen van medicatie met je arts.** — Weten dat een medicijn de libido verlaagt voorkomt de conclusie dat je partner niet meer van je houdt. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `17:17`
 
 ## Inzichten
+- De pil verlaagt de lust op twee manieren: de estrogeenpiek ontbreekt en het eiwit SHBG stijgt, dat vrij testosteron bindt. Vrouwen op de pil hebben ongeveer 60% minder vrij testosteron dan natuurlijk cyclerende vrouwen. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `57:16`
+- Vrouwen op de pil hebben minder piek en dal in lust, maar over het geheel gemiddeld minder lust. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `57:16`
+- Als je de pil als volwassene gebruikt en stopt, kun je terug naar de persoon die je was, inclusief herstel van je libido; angst dat het permanent is, wordt niet door het onderzoek gedragen. Bij tieners is de langetermijngevolg onbekend. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:45:50`
+- Seksuele disfunctie is een koppelziekte: behandel je alleen de man, dan kan het paar uit balans raken. Een man bij wie erectie en libido hersteld werden, kreeg een vrouw aan de lijn die zei dat haar huwelijk erger was geworden, omdat hij nu steeds wilde en zij niet; verhoog of verlaag daarom beide libidos samen. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `05:42`
+- Libido kent veel oorzaken. Hormonale controle volgens het ezelsbruggetje PET: prolactine, oestrogeen, schildklier, testosteron. Neurotransmitters: meer dopamine geeft meer zin, meer serotonine minder. Daarom zijn antidepressiva een grote oorzaak van laag libido. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `11:32`
+- Ook medicijnen kunnen libido uitschakelen, bijvoorbeeld finasteride voor urinewegklachten, en antidepressiva door hun serotonineverhogend effect. Bij laag libido eerst de medicatie nalopen. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `12:04`
+- Stress werkt verschillend per sekse: mannen willen na een stressvolle dag vaak seks om te ontspannen, vrouwen moeten eerst ontspannen om zin te krijgen. Mannen die meer zin van hun partner willen, kunnen haar stress verlagen door af te wassen, afval buiten te zetten en de kinderen vroeg naar bed te brengen. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `13:06`
+- Een laag libido bij mannen is vaak eigenlijk vermijding: bij beginnende ED kiest hij op een laat uur voor slapen in plaats van het risico op falen en schaamte, wat de cirkel versterkt, terwijl zijn partner denkt dat ze onaantrekkelijk is. Betere erecties verhogen daardoor het libido. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `14:09`
+- Voor vrouwen zijn er weinig medicijnen: tot 2015 was er geen enkel FDA-goedgekeurd middel voor vrouwelijke seksuele disfunctie terwijl er ongeveer 30 voor mannen waren. Daarna kwamen flibanserine (dagelijks, verhoogt verlangen) en bremelanotide (injectie 45 minuten voor seks). Dit komt door veel lagere onderzoeksfinanciering. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `23:28`
+- Libido en orgasme werken als een weegschaal van plussen en minnen (Michael Perelman, kantelpuntmodel): meer pluskrachten dan minkrachten geeft verlangen en orgasme. Hoge dopamine, oxytocine en noradrenaline en lage serotonine zijn gunstig; te veel serotonine maakt orgasme moeilijk. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `26:05`
+- Vrouwen maken meer testosteron dan enig ander hormoon. Terugbrengen van testosteron bij vrouwen verbetert libido, spiermassa, botdichtheid, welzijn en soms cognitie. In de VS is er geen goedgekeurd testosteronproduct voor vrouwen, dus wordt een tiende van de mannendosis off-label gebruikt. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `44:24`
+- Vermoeidheid, stress en late thuiskomst blokkeren seks vooral door context; weekendjes weg of een hotelkamer in je eigen stad verandert de context en helpt vaak, wat Bartlett uit eigen ervaring en vrienden noemt. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:04:35`
+- Kinderen vergroten stress en vlakken seks uit. Een Britse studie vond dat meer dan 80 procent van de vrouwen drie maanden na de bevalling seksuele problemen had en bijna tweederde nog na zes maanden; het kan jaren duren voor seks terugkeert. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:06:07`
 - Testosteron is geen mannelijk hormoon: vrouwen maken het en het daalt al in de dertig, niet pas bij de menopauze. Dat verklaart waarom libido, opwinding en zwelling van de clitoris rond 35 al kunnen afnemen. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `12:22`
 - De anticonceptiepil bevat zoveel kunsthormonen dat de eierstokken stilvallen en geen eigen estrogeen, progesteron en testosteron maken; daardoor kan testosteron dalen en libido of seksuele pijn ontstaan bij een deel van de gebruiksters. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `15:27`
 - Over seksuele bijwerkingen van GLP-1's bij vrouwen is geen gepubliceerd onderzoek; in een eigen enquete (1.000 vrouwen, nog niet gepubliceerd) meldde ongeveer 25% seksuele effecten, waarvan de helft negatief en een kwart positief. ⚠️ — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `17:34`
@@ -29,4 +47,4 @@ afleveringen: 1
 - **Kwartaaldag voor het stel**: Blokkeer een vrijdag per kwartaal in beide agenda's → Plan iets samen (wandeling, hike, bad, massage) → Praat over iets anders dan de kinderen → Seks hoeft niet het doel te zijn — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `1:31:00`
 
 ## Verwant
-[[Hormonal contraception]], [[Progesterone]], [[Informed consent]], [[Communication]], [[Sex recession]], [[Pornography]], [[Vaginal estrogen]], [[Pelvic floor]], [[Estrogen]], [[Shared decision-making]], [[Testosterone]], [[Hormone therapy]], [[Genitourinary syndrome of menopause]], [[Sex therapy]], [[Menopause]]
+[[Testosterone]], [[Estrogen]], [[Hormonal contraception]], [[Communication]], [[Sex therapy]], [[Pornography]], [[Menopause]], [[Parental investment]], [[Sex hormone binding globulin]], [[Intrasexual competition]], [[Muscle growth]], [[Sexual desire]], [[Immunocompetence]], [[Father absence]], [[Anxiety]]

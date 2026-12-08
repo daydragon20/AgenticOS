@@ -31,4 +31,4 @@ afleveringen: 4
 - Internet maakt je eenzaam en we gaan geloven wat daar staat; wat online wordt gezegd is niet de werkelijkheid die in het park aan de overkant is. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `1:04:36`
 
 ## Verwant
-[[Imposter syndrome]], [[Happiness]], [[Sleep]], [[Anxiety]], [[Resilience]], [[Risk taking]], [[Work-life balance]], [[Depression]], [[Goal setting]], [[Authenticity]], [[Influencer marketing]], [[Loneliness]], [[Trauma]], [[Men's mental health]], [[Gold medal depression]]
+[[Imposter syndrome]], [[Happiness]], [[Sleep]], [[Risk taking]], [[Goal setting]], [[Anxiety]], [[Work-life balance]], [[Resilience]], [[Depression]], [[Authenticity]], [[Influencer marketing]], [[Trauma]], [[Loneliness]], [[Fear of missing out]], [[Entrepreneurship]]

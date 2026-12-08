@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 18
 ---
 # Luck
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een deel van succes; lucky mensen merken kansen op omdat hun ogen open staan, en dat kun je trainen. — [[0079 - Russell Kane How To Build Confidence & Stay Young]]
@@ -17,6 +17,8 @@ afleveringen: 16
 - Succes in Hollywood hangt sterk af van geluk en connecties; de beste mensen halen het niet altijd. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]]
 - Geluk is voorbereiding die kans ontmoet; kansen vliegen langs wie niet klaar is. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
 - Mensen zien geluk te vast; talent en werkethiek zijn deels erfelijk en wie succesvol is, heeft vaak beide. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Timing lijkt geluk maar is het resultaat van bereid zijn iets te proberen. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
+- Karma of geluk speelt een grote rol bij ondernemerssucces, naast risicotolerantie en focus. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
 - Of iemand zich lucky voelt zegt veel over dankbaarheid, controle en vertrouwen; Richard Wiseman deed onderzoek hierover. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 - Wat je zelf kunt beïnvloeden: de uitkomst van een reeks kleine gewoontes, ook al lijkt succes 'schijnbaar' door toeval. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
 
@@ -53,6 +55,8 @@ afleveringen: 16
 - Alter kreeg in 20 jaar vier e-mails die zijn leven veranderden (bijvoorbeeld een uitgever voor zijn eerste boek) tussen duizenden zonder gevolg; zonder ja-houding vind je zulke kansen niet. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `1:19:06`
 - Het was 'geluk' in de zin van voorbereiding die kans ontmoet: vijftien jaar voorbereiding kwam samen met YouTube dat net volwassen werd en weinig productiekwaliteit had. De meeste mensen zijn niet klaar als de kans langskomt. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:02:07`
 - Geluk wordt te star bekeken: Margot Robbie's 'geluk' wordt gezien als schoonheid maar niet haar acteerwerk; Oppenheimer's IQ en erfelijke werkethiek heet geen geluk. Werkethiek is deels erfelijk, dus wees milder voor jezelf en anderen. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `58:52`
+- Het succes viel samen met het begin van de pandemie en TikTok-groei; hij erkent timing maar benadrukt dat bereid zijn te proberen de voorwaarde is om van timing te profiteren. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:06:13`
+- Slechts een derde van de mensen kan volgens zijn ervaring succesvol ondernemer worden; nodig zijn risicotolerantie, focus en geluk. De rest kan een uitstekend leven als werknemer hebben, maar het is niet de weg naar vrijheid. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `05:10`
 - 'Ben je lucky?' is een sneakervraag voor niveau 3. Snel ja wijst op dankbaarheid, controle en vertrouwen; nee vraagt om begrip, niet om bijsturing (dat is toxic positivity); 'ja, een beetje' wijst op weinig introspectie of nog geen veiligheid. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `1:26:37`
 - Richard Wiseman vond dat mensen die zich lucky noemen hun eigen geluk creëren: minder angst, meer extraversie, meer sociale contacten, hogere openheid en onverwoestbaar optimisme (zoals Steven citeert). — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `1:30:49`
 - Geluk noemt hij timing: door op de bruiloft van een oud-klasgenoot te gaan ontmoette hij Lorenzo Fertitta, met wie hij de UFC kocht. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:07:24`
@@ -72,4 +76,4 @@ afleveringen: 16
 - **Het zeilboot-model: bouw schip, werf bemanning, hijs zeil**: Bouw je schip: ken je kernwaarden (ballast), het verhaal over wie je bent, je risicoprofiel, je vaardigheden/kennis en je doel → Werf je bemanning: vraag om wat je wilt, help anderen, toon waardering, bouw vertrouwen, los conflicten op → Hijs het zeil: probeer nieuwe dingen en experimenteer, ontmoet nieuwe mensen, wees nieuwsgierig, leer terugveren van falen, prioriteer, ga om met impostor syndrome en angst om te falen — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `17:39`
 
 ## Verwant
-[[Parenting]], [[Imposter syndrome]], [[Anxiety]], [[Resilience]], [[Happiness]], [[Creativity]], [[Entrepreneurship]], [[Work-life balance]], [[Grief]], [[Career]], [[Loneliness]], [[Mental health]], [[Risk taking]], [[Failure]], [[Depression]]
+[[Resilience]], [[Parenting]], [[Imposter syndrome]], [[Happiness]], [[Creativity]], [[Entrepreneurship]], [[Anxiety]], [[Goal setting]], [[Work-life balance]], [[Failure]], [[Grief]], [[Authenticity]], [[Career]], [[Purpose]], [[Regret]]

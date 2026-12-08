@@ -18,4 +18,4 @@ afleveringen: 1
 - Kleine details zoals geur bij een brandende versus niet-brandende kaars (cold throw) bepalen aankopen voor bepaalde kopers; wie daarop let, vindt onvervulde behoeften. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `26:37`
 
 ## Verwant
-[[Competition]], [[Runway]], [[Gall's law]], [[Procrastination]], [[Sales]], [[Counter-signaling]], [[Friction]], [[Pre-order validation]], [[Market research]], [[Features vs benefits]], [[Customer lifetime value]], [[Idea generation]], [[Storytelling]], [[Human drives]], [[Creativity]]
+[[Precommitment]], [[Market research]], [[Skill acquisition]], [[Finance]], [[Scenario planning]], [[Repeat customer]], [[Procrastination]], [[Budgeting]], [[Habit]], [[Storytelling]], [[Gall's law]], [[Counter-signaling]], [[Goal setting]], [[Management]], [[Deconstruction]]

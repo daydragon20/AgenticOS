@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 18
 ---
 # Humility
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Open staan voor dat je het mis hebt tijdens het evalueren en reviewen, zodat je blijft verbeteren. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]]
@@ -17,6 +17,8 @@ afleveringen: 16
 - Echte nederigheid: ik heb dit door hard werken bereikt maar ben net zo feilbaar als anderen. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
 - De tien jaar afwijzing gaf hem nederigheid en waardering voor succes toen het kwam. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - Erkennen dat je niet alles weet en hulp durven vragen; volgens Jocko de hoofdreden van zijn succes. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
+- Beginnen waar je bent, ook met een beschamend kleine eerste stap. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]]
+- Leren van wie het oneens is, success leaves clues. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - Zijn grootmoeder waarschuwde hem niet 'te groot voor zijn broek' te worden; macht of titel maakt je niet beter dan anderen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 
 ## Advies
@@ -33,6 +35,13 @@ afleveringen: 16
 - **Bouw een cultuur van samenwerking en nederigheid.** — Dit verklaart volgens hem het succes van Brentford. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `29:39`
 - **Zorg voor een tegenstem en echte nederigheid na succes.** — Succes verhoogt vertrouwen meer dan vaardigheid en niemand corrigeert je meer. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:28:33`
 - **Zeg het hardop als je nieuw bent in een rol, en vraag om hulp.** — Dat haalt de druk van imposter syndrome en toont nederigheid. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `25:59`
+- **Zit op de rand van je bed en kies een klein ding in je leven om te verbeteren.** — Nederigheid is beginnen waar je bent, en winst groeit exponentieel (Matteusprincipe). — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:27:46`
+- **Zet taken die je rekken maar haalbaar zijn.** — Zelfvertrouwen komt uit competentie, door jezelf je grenzen te zien overschrijden. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:30:26`
+- **Oordeel wel, veroordeel niet.** — Niet-oordelen is geen deugd; moraliseren is valse superioriteit. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:21:31`
+- **Leer van mensen met wie je het oneens bent door ze uit te nodigen en niet te debatteren.** — Success leaves clues; je ziet wat jij mist. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `57:31`
+- **Herstel eigen fouten door ze te erkennen en relaties actief te repareren.** — Zo ontdek je wie je bent. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `46:36`
+- **Gebruik mentors die je eerlijk zeggen wat je moet veranderen.** — Zij zagen wat hij zelf niet zag. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `43:57`
+- **Luister naar iemand die je eerlijk confronteert als je je rol niet waarmaakt.** — Zij zag wat hij zelf niet zag. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `43:57`
 - **Wees dankbaar en blijf nederig, ook als je succes of een titel hebt.** — Dankbaarheid scheidt volgens hem goede mensen van worstelende mensen; hoogmoed maakt besturen onmogelijk. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:40:56`
 - **Wees coachbaar als je in een nieuw vak begint.** — Zo leer je sneller en verdien je vertrouwen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:00:14`
 
@@ -70,12 +79,21 @@ afleveringen: 16
 - Zelfs na de deal bleef de doorbraak uit: debuut op 198 in Billboard. Zijn manager stuurde hem naar Zuidoost-Azië en Afrika, waar zijn eerste echte hit kwam; hij deed showcases in Duitsland in een hotellobby voor acht journalisten. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `36:19`
 - Imposter syndrome is echt, maar volgens Jocko niet slecht: het toont nederigheid en een open geest. Iemand die zegt 'ik weet nog niet alles' is veiliger dan iemand die te overmoedig begint. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `24:56`
 - Zijn eigen succesfactor: hard werken en nederigheid. Hij durfde te zeggen 'ik weet niet wat te doen, wat denken jullie?', ook toen hij jong en arrogant was. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `32:17`
+- Een goed gesprek is een queeste: mensen willen zien dat je een waarheid najaagt. Wees niet gewoon niet-oordelend: je moet oordelen (wheat van chaff scheiden) zonder te veroordelen; moraliseren is een valse superioriteit. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:21:31`
+- Wie ver van discipline staat, begint klein: zit op de rand van je bed, bepaal wat in je leven niet klopt en kies een klein ding dat je kunt en wilt fixen. Nederigheid is beginnen waar je bent, ook als de eerste stap beschamend klein is. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:27:16`
+- Het Matteusprincipe: voortgang en achteruitgang stapelen exponentieel; begin je omhoog, dan ga je steeds sneller omhoog. Kies een stap die haalbaar is en toch rekt, zoals bij een driejarige: niet te makkelijk en niet onmogelijk. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:29:22`
+- Zijn politieke carrière begon toevallig: burgemeester Willie Brown stuurde hem naar de parkeercommissie in plaats van de filmcommissie, en negen maanden later naar het stadsbestuur. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `24:40`
+- Door te luisteren en te leren van iedereen, success leaves clues, groeide hij van parkeercommissie tot burgemeester op 33-35 jaar. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `26:13`
+- Als jonge burgemeester ontbrak emotionele volwassenheid: scheiding, verlies van zijn moeder, drinken en een buitenechtelijke relatie. Een vriendin dwong hem de rol van burgemeester ook echt te spelen. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `43:25`
+- Fouten toegeven en herstellen is waar je ontdekt wie je bent; hij schrijft er een memoir over, 'Young Man in a Hurry'. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `46:05`
+- Democraten raakten volgens hem uit contact; hij zocht daarom gesprekken met tegenstanders (Charlie Kirk, Bannon, Gingrich) om te leren hoe zij succesvol zijn. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `56:58`
 - Zijn omslag naar Trump ging uit van wat hij van buiten zag: hij had Trump als falende president voorspeld, vond dat instituten (leger, wetenschappers in de pandemie) niet meer deugden en zag dat hij ongelijk had. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:06:58`
 - Het verschil tussen goede mensen en mensen die worstelen is volgens hem een goed gevoel van dankbaarheid; zijn grootmoeder zei hem ook niet te groot voor zijn broek te worden, omdat een titel je niet beter maakt en je dan niet meer democratisch kunt besturen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:40:25`
 - Hij benaderde Paramount proactief voor analistenwerk en liet weten coachbaar te zijn, anders dan veel mensen met een ego uit een andere carrière. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:00:14`
 
 ## Protocollen
 - **Zelfonderzoek op de rand van je bed**: Ga 's avonds op je bed zitten en meen het echt, alsof je wanhopig bent → Erken dat je leven niet is wat het moet zijn en welk lijden daaruit kan volgen → Vraag: welke ene fout doe ik waarvan ik weet dat ik hem zou herstellen als ik kon? → Mediteer op het antwoord, ook als het onwelkom is → Begin met een kleine, echte verbetering, bijvoorbeeld je kamer opruimen — [[0113 - Jordan Peterson How To Become The Person You’ve Always Wanted To Be]] `15:01`
+- **Klein beginnen als je leven een puinhoop is**: Zit op de rand van je bed en bepaal wat niet klopt → Kies een klein ding dat je kunt en wilt fixen → Zorg dat de taak rekt maar haalbaar is → Herhaal; voortgang stapelt exponentieel — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:27:46`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Entrepreneurship]], [[Leadership]], [[Work-life balance]], [[Focus]], [[Mental health]], [[Motivation]], [[Career]], [[Self-awareness]], [[Imposter syndrome]], [[Mentorship]], [[Gratitude]], [[Public speaking]], [[Ego]]
+[[Entrepreneurship]], [[Resilience]], [[Parenting]], [[Leadership]], [[Focus]], [[Work-life balance]], [[Mental health]], [[Communication]], [[Motivation]], [[Career]], [[Imposter syndrome]], [[Self-awareness]], [[Mentorship]], [[Gratitude]], [[Grief]]

@@ -46,4 +46,4 @@ afleveringen: 9
 - **Tijd vertragen (Galloways twee tricks)**: Duik volledig in wat je kind leuk vindt, ook als het cheesy voelt, juich luid en doe over the top mee → Leun in je emoties: registreer en absorbeer echte emoties, ook de rommelige kant → Oefen huilen en lachen; het vertoont wat belangrijk is voor je — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `1:03:51`
 
 ## Verwant
-[[Social media]], [[Mental health]], [[Work-life balance]], [[Entrepreneurship]], [[Relationships]], [[Communication]], [[Parenting]], [[Leadership]], [[Creativity]], [[Loneliness]], [[Resilience]], [[Authenticity]], [[Community]], [[Self-worth]], [[Regret]]
+[[Social media]], [[Mental health]], [[Entrepreneurship]], [[Work-life balance]], [[Relationships]], [[Communication]], [[Parenting]], [[Leadership]], [[Creativity]], [[Loneliness]], [[Resilience]], [[Authenticity]], [[Self-worth]], [[Regret]], [[Community]]

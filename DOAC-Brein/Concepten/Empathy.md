@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 41
+afleveringen: 52
 ---
 # Empathy
 
-*Komt voor in 41 aflevering(en).*
+*Komt voor in 52 aflevering(en).*
 
 ## Hoe gasten het zien
 - Joe's empathie groeide met zijn kinderen en het besef dat we allemaal verbonden zijn. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
@@ -36,6 +36,15 @@ afleveringen: 41
 - Het vermogen om de ervaring van een ander echt te voelen; laag bij narcisten, ook al lijken ze sociaal slim. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]]
 - Het krachtigste instrument voor verbinding: doorvragen en de gevoelens van de partner erkennen. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
 - Het zien van een 'vijand' als mens met dezelfde zorgen kan conflict ontmijnen. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]]
+- Marketeers voelen intuïtief hoe iemand reageert, wat slecht nieuws geven pijnlijk maakt. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
+- Een adaptieve emotie die kan 'misfiren' (te sterk, verkeerd doelwit); in zijn komende boek 'suicidal empathy'. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]]
+- Echte interesse en empathie in mensen kun je niet faken en mensen merken verschil. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
+- Een charisma-type dat anderen zich gezien laat voelen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
+- Eerst het gevoel van het kind erkennen en spiegelen, dan pas grenzen stellen. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
+- Michelle en Craig leerden van hun moeder zich in de schoenen van de ander te verplaatsen; zo benaderen ze negativiteit nieuwsgierig in plaats van boos en blijven ze niet verbitterd. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]]
+- Empathie maakt vrouwen sterke leiders maar maakt moeilijke beslissingen als ontslag lastiger; houd beide zijden in balans. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
+- Emotionele en cognitieve empathie als basis van relaties; neurodiverse mensen empathiseren anders. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
+- Gebrek aan empathie voor jongens en mannen kostte de Democraten volgens Newsom steun. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - Vance zegt vooral de mens achter de politieke tegenstander te willen begrijpen en liever te mild dan te cynisch te zijn. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 
 ## Advies
@@ -73,6 +82,11 @@ afleveringen: 41
 - **Zie een tegenstander als mogelijke teamgenoot, niet als vijand.** — Als je iemand als vijand ziet, behandel je hem zo; vaak delen we dezelfde zorgen. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `1:45:48`
 - **Interview of benader ook mensen die je als de 'slechterik' ziet en blijf open voor hun verhaal.** — Ze ontdekte dat een generaal die haar negeerde zorgen had over zijn zieke vrouw. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `2:07:14`
 - **Gebruik een klankbord om je emoties te verwerken bij zwaar werk.** — Zo kun je hart en hoofd allebei in je werk brengen. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `2:04:39`
+- **Zoek niet naar een pijnloze manier om slecht nieuws of ontslag te brengen; breng het.** — Paralyse door het zoeken van een optimale oplossing helpt niemand. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `51:13`
+- **Fake geen interesse of empathie in een verkoopsituatie.** — Echte interesse kun je niet faken. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `02:02:26`
+- **Erken eerst het gevoel van je kind en stel dan pas de grens (empathie, structuur, empathie, structuur).** — Het kind voelt zich gezien; direct 'nee' zonder erkenning is onbevredigend, ook voor volwassenen. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `23:07`
+- **Lees fictie, vooral van vrouwelijke auteurs.** — Het bouwt empathie en een ander perspectief. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:15:29`
+- **Verplaats je in de ander als iemand negatief tegen je doet.** — Het voorkomt dat haat je verbitterd maakt. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `17:45`
 - **Bekritiseer de politiek of het systeem, niet de mensen die erin zitten, en ga uit van het beste in individuen.** — Cynisme over andermans motieven is een slechte basis voor zowel politiek als gesprekken. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `16:55`
 
 ## Inzichten
@@ -147,6 +161,22 @@ afleveringen: 41
 - Een generaal die haar negeerde bleek geen slechterik maar zijn vrouw had kanker; ze herschreef haar hoofdstuk. Als je mensen als vijand ziet, behandel je ze zo; een brug bouwen toont vaak dat we dezelfde zorgen delen. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `2:07:14`
 - Een journalist moet hart en hoofd allebei meenemen; de gast bespreekt emoties met haar man als klankbord, en zegt dat militairen en CIA-operators hun hart niet mogen meebrengen. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `2:04:08`
 - Medisch personeel dat lacht na een overlijden maakte hem kwaad, maar hij herinnerde zich dat zij dagelijks verlies zien en het anders niet volhouden; hij corrigeert collega's niet maar deelt zijn verhaal. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:42:32`
+- Goede marketeers voelen aan hoe iemand reageert en hebben daardoor veel empathie, waardoor slecht nieuws brengen pijnlijker voor hen is. Randolph huilt met elke ontslagen medewerker mee en heeft geleerd het toch te doen. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `50:11`
+- Empathie kan 'misfiren': te sterk of op het verkeerde doelwit gericht, met beleidsfouten als gevolg (zijn volgende boek 'Suicidal Empathy'). Hij noemt migratiebeleid, onvoorwaardelijke tolerantie voor recidivisten en zorg voor biologische vrouwen in sport als voorbeelden; dit zijn politieke standpunten van de gast. ⚠️ — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `2:28:48`
+- Verkoopvaardigheden kun je niet faken: echte interesse, empathie en plezier in mensen merk je; mensen zijn goed in het herkennen van onoprechtheid. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `02:02:26`
+- Vijf charisma-types: hoge overtuiging (McGregor, Jobs, Trump), authentiek (Rogan), grappig, empathisch (Oprah) en energiek (Will Smith, Jack Black). Je kunt er meerdere zijn; overtuiging en empathie gaan zelden samen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:26:13`
+- Wie hogerop komt heeft minder empathie (Harvard Business Review volgens haar); een baas jongleert veel en is instrumenteel, niet per se een jerk. ⚠️ — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:58:55`
+- Gevoelens van het kind erkennen is de eerste regel: spiegel verdriet en boosheid, deel blijdschap. Zo voelt het kind zich een apart, waardevol persoon. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `23:07`
+- Ouders maken de fout direct 'nee' te zeggen zonder eerst empathie; ook volwassenen voelen zich dan onbevredigd. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `24:08`
+- Als de vader thuisblijft moet hij leren zijn baby's emoties te spiegelen, huid-op-huid contact te geven en te troosten, en niet af te leiden of 'weerbaarheid' te forceren met 'het komt goed'. ⚠️ — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `31:24`
+- Fictie lezen bouwt empathie en maakt je minder eenzaam of vreemd; Ury raadt mannen aan om boeken van vrouwen te lezen, gratis via de bibliotheek. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:15:29`
+- Hun moeder leerde empathie bijna tot op het extreme (stel je in andermans schoenen, je weet niet wat er thuis speelt). Daardoor reageert Michelle op negativiteit met 'wat is jou overkomen' in plaats van met woede. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `17:14`
+- Woede en haat van anderen heeft meestal niets met jou te maken maar met de staat van de wereld: angst, gebrek aan kansen, 'otherizing' voor stabiliteit. Als je dit begrijpt, neem je de haat niet in je op. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:10:59`
+- Barack helpt haar perspectief te houden: het land koos hem twee keer, en er is veel goodwill naast de haat. Ook machtigen zonder doel ('hun why') kunnen ons donkere tunnels in leiden. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:12:05`
+- Emma's drijfveer is gevormd door een jeugd met een alleenstaande moeder, rekeningen op de deurmat en een vroege rol als tweede moeder voor haar zussen: ze wist al jong hoe ze niet wilde leven en werd verantwoordelijk en empathisch. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `04:11`
+- Empathie heeft twee kanten: ze maakt vrouwen goede leiders, maar maakt moeilijke beslissingen zoals ontslag extra pijnlijk. Houd beide in balans. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `42:28`
+- Autistische mensen empathiseren niet minder maar anders (soms hyperempathisch tot shutdown). Twee neurodiverse mensen empathiseren uitstekend met elkaar; neurotypisch met neurodivers is lastiger, wat een 'myth' is die in de diagnosecriteria nog staat. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:56:08`
+- Jongeren zoeken zin en gemeenschap; Republikeinen en de manosphere speelden daarop in en gebruikten het als wapen, terwijl de Democraten empathie misten. ⚠️ — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `51:16`
 - Zijn donkere kant volgens zijn vrouw: groot wantrouwen en het gevoel dat alles uit elkaar kan vallen, ook in een goed huwelijk. Zijn lichte kant: een zeer hoog empathisch vermogen en de neiging het beste in mensen te zien. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `12:18`
 - Hij probeert politieke tegenstanders niet te haten en neemt aan dat de meeste mensen goed zijn; liever te mild dan te cynisch, want cynisme over andermans motieven is een slechte uitgangspositie. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `16:55`
 - Van binnen ziet hij Trump als warm, genereus en gastvrij, en als intelligent; de media zouden een eendimensionaal beeld geven van een persoon die hij alleen kende uit ruzies met journalisten. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:07:58`
@@ -160,6 +190,7 @@ afleveringen: 41
 - **Luisteren dat iemand helpt (4 A's)**: Aandacht: luister diep met empathie → Acceptatie: probeer de ander niet te veranderen → Appreciatie: zie de uniekheid van de ander → Affectie: laat merken dat je om hem geeft → Geef geen advies — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:00:24`
 - **Zes vragen voor gridlock**: Wat zijn je overtuigingen, waarden en ethiek bij dit standpunt? → Heb je achtergrond of kindertijd die hierbij past? → Waarom is dit zo belangrijk voor je? → Wat voel je bij je standpunt? → Wat is je ideale droom hierover? → Welk levensdoel of doel zit hierin? → Wissel om en vraag dezelfde dingen aan de ander, daarna compromis. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `49:26`
 - **Vijfstappen herstel na een ruzie**: Noem elk de gevoelens die je had. → Vertel je kant vanuit 'ik', terwijl de ander meeschrijft, samenvat en valideert. → Deel triggers uit je verleden ('enduring vulnerabilities'). → Neem verantwoordelijkheid voor je aandeel en verontschuldig je. → Noem één ding dat jij en één ding dat je partner kan doen om herhaling te voorkomen. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:14:39`
+- **Empathie-en-structuur bij een driftbui**: Benoem wat je kind voelt ('ik zie dat je dat echt wilt') → Erken hoe moeilijk het is → Stel de grens kalm ('maar dat kan niet voor het eten') → Herhaal zonder toe te geven als het kind weer schreeuwt (broken record) → Blijf bij het kind en wissel empathie en structuur af — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `23:38`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Self-awareness]], [[Leadership]], [[Communication]], [[Trauma]], [[Purpose]], [[Authenticity]], [[Social media]], [[Anxiety]], [[Therapy]], [[Mental health]], [[Grief]], [[Loneliness]], [[Happiness]]
+[[Resilience]], [[Parenting]], [[Self-awareness]], [[Communication]], [[Leadership]], [[Trauma]], [[Authenticity]], [[Social media]], [[Purpose]], [[Anxiety]], [[Mental health]], [[Happiness]], [[Therapy]], [[Grief]], [[Loneliness]]

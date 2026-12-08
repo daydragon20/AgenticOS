@@ -17,4 +17,4 @@ afleveringen: 1
 - De 'street triage'-teams (politie plus verpleegkundige) in Nottinghamshire krijgen volgens Kemp circa 90% van hun crisisoproepen van vrouwen. Mannen sterven vaker omdat ze definitievere methodes kiezen, niet omdat ze vaker in crisis zijn. ⚠️ — [[0123 - Roman Kemp Why Communication Is More Important Than Ever]] `51:41`
 
 ## Verwant
-[[Fame]], [[Mental health education]], [[Grief]], [[Career growth]], [[Preparation]], [[Communication]], [[Creativity]], [[Friendship]], [[Anxiety]], [[Trauma]], [[Romantic relationships]], [[Imposter syndrome]], [[Mental health language]], [[Work-life balance]], [[Happiness]]
+[[Toxic masculinity]], [[Mental health education]], [[Suicide prevention]], [[Communication]], [[Imposter syndrome]], [[Trauma]], [[Friendship]], [[Anxiety]], [[Career growth]], [[Work-life balance]], [[Happiness]], [[Creativity]], [[Grief]], [[Grounding]], [[Luck]]

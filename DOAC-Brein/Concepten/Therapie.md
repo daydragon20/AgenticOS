@@ -25,4 +25,4 @@ afleveringen: 3
 - Een kleine overreactie (zijn stereo werd verplaatst) werd voor hem een signaal dat het psychisch niet goed ging; daarop zocht hij binnen twee dagen studententherapie. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `25:21`
 
 ## Verwant
-[[Mental health]], [[Imposter syndrome]], [[Inner critic]], [[Zelfkennis]], [[Relatie]], [[Geld]], [[Klasse]], [[Ego]], [[Roem]], [[Identiteit]], [[Trigger]], [[Leiderschap]], [[Zelfliefde]], [[Shadow work]], [[Familie en cultuur]]
+[[Mental health]], [[Inner critic]], [[Imposter syndrome]], [[Familie en cultuur]], [[Zelfkennis]], [[Ouderlijke invloed]], [[Veiligheid]], [[Vooroordeel]], [[Intrinsieke motivatie]], [[Mentorschap]], [[Intentie versus impact]], [[Klasse]], [[Trigger]], [[Cancel culture]], [[Teambuilding]]

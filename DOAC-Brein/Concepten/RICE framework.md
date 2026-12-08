@@ -19,4 +19,4 @@ afleveringen: 1
 - Coercion (schaamte, schuld) werkt als een kooi: als je hem gebruikt schendt je vertrouwen en je moet blijven forceren; anders vlucht de ander. Het hoort spaarzaam gebruikt te worden. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:26:19`
 
 ## Verwant
-[[Social capital]], [[Excellence through execution]], [[Information-knowledge-experience flywheel]], [[Geopolitics]], [[Sales]], [[Transactional relationships]], [[Four Cs of influence]], [[Courage]], [[Polarization]], [[Sense making]], [[Leadership]], [[Trauma]], [[Proxy war]], [[Mortality]], [[Conspiracy theory]]
+[[Transactional relationships]], [[Labeling theory]], [[Information-knowledge-experience flywheel]], [[Negotiation]], [[Geopolitics]], [[Know-like-trust]], [[Windows and doors]], [[Perception vs perspective]], [[Polarization]], [[Social capital]], [[Sales]], [[Entrepreneurship]], [[Reciprocity]], [[Courage]], [[Sense making]]

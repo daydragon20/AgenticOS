@@ -19,4 +19,4 @@ afleveringen: 2
 - Keto verbrandt meer vet omdat insuline laag blijft en er meer vet beschikbaar is, maar vetverbranding is niet gelijk aan vetverlies. Je slaat ook meer vet op; een isotooptracerstudie liet zien dat minder dan 2 procent van het opgeslagen vet uit koolhydraten kwam en meer dan 98 procent uit voedingsvet. Wat telt is de energiebalans. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:40:36`
 
 ## Verwant
-[[Ketogenic diet]], [[Visceral fat]], [[Intermittent fasting]], [[Cortisol]], [[Sleep apnea]], [[Mismatch disease]], [[Cancer]], [[Dis-evolution]], [[Heart disease]], [[Diet]], [[Nasal breathing]], [[Thermoregulation]], [[Puberty]], [[Chronic inflammation]], [[Microbiome]]
+[[Visceral fat]], [[Intermittent fasting]], [[Ketogenic diet]], [[Consumerism]], [[Prevention]], [[Mismatch disease]], [[Microbiome]], [[Myopia]], [[Diet]], [[Back pain]], [[Sedentary behaviour]], [[Bone density]], [[Paleo fantasy]], [[Chronic stress]], [[Starvation response]]

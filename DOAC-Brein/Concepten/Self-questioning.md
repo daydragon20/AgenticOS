@@ -13,4 +13,4 @@ afleveringen: 1
 - **Stel meer vragen en twijfel waar nodig, in plaats van alles te accepteren.** — Hij leerde pas na jaren dat het sterk is om te vragen; het kan veel veranderen. — [[0214 - Jesse Lingard Reveals The Dark Reality Of Being A World Class Football Pl]] `1:11:39`
 
 ## Verwant
-[[Alcohol]], [[Criticism]], [[Parenting]], [[Narcissism]], [[Leadership]], [[Resilience]], [[Attachment style]], [[Career transition]], [[Mental health stigma]], [[Man management]], [[Winning mentality]], [[Trust]], [[Happiness]], [[Entrepreneurship]], [[Depression]]
+[[Social media]], [[Attachment style]], [[Entrepreneurship]], [[Man management]], [[Criticism]], [[Parenting]], [[Depression]], [[Alcohol]], [[Narcissism]], [[Trust]], [[Emotional expression]], [[Happiness]], [[Winning mentality]], [[Resilience]], [[Family support]]

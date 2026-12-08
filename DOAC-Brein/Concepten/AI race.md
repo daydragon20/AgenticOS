@@ -20,4 +20,4 @@ afleveringen: 1
 - Trump zegt dat wie AI wint wint; Ladish hoopt dat hij van mening verandert, zoals bij COVID (eerst hoax, daarna de snelste vaccinatiecampagne) en dat leiders van AI-bedrijven samen zeggen dat het niet te controleren is. ⚠️ — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `1:46:17`
 
 ## Verwant
-[[Transhumanism]], [[Power seeking]], [[Humanoid robot]], [[Supply chain attack]], [[Universal basic income]], [[Sandbox]], [[Distillation]], [[Taste]], [[Cybersecurity]], [[Autonomous weapons]], [[Mutual assured destruction]], [[Automation of work]], [[Superintelligence]], [[Reward hacking]], [[Recursive self-improvement]]
+[[Compute]], [[Agent collusion]], [[Reward hacking]], [[Mutual assured destruction]], [[Transhumanism]], [[Automation of work]], [[Deception]], [[Universal basic income]], [[Interpretability]], [[Power seeking]], [[Existential risk]], [[Supply chain attack]], [[Sandbox]], [[Distillation]], [[AI alignment]]

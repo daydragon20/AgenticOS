@@ -16,4 +16,4 @@ afleveringen: 3
 - Geloof is vaak een dekmantel voor onzekerheid; Chopra onderscheidt dat van geloof/vertrouwen als het weten van het onzichtbare, de bron van alles zichtbaars. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `42:41`
 
 ## Verwant
-[[Mindfulness]], [[Acceptance]], [[Boundaries]], [[Self-awareness]], [[Parenting]], [[Empathy]], [[People pleasing]], [[Father absence]], [[Authenticity]], [[Fear]], [[Imposter syndrome]], [[Work-life balance]], [[ADHD]], [[Fulfilment]], [[Validation seeking]]
+[[Parenting]], [[Self-awareness]], [[Boundaries]], [[Mindfulness]], [[Acceptance]], [[Empathy]], [[Authenticity]], [[People pleasing]], [[Difficult second album]], [[Validation seeking]], [[ADHD]], [[Suppressed anger]], [[Imposter syndrome]], [[Father absence]], [[Relationship]]

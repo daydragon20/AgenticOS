@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Responsive desire
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Verlangen dat pas komt als je al wordt aangeraakt of geprikkeld; ongeveer 30% van de vrouwen heeft dit, de rest een mix. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]]
 - Verlangen dat ontstaat nadat je seksueel actief wordt of een seksuele prikkel krijgt; werkt bij vrouwen uitstekend. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]]
 - Verlangen dat pas ontstaat na intimiteit of aanraking, typischer bij vrouwen in langere relaties; normaal en niet minder waard. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]]
+- Verlangen dat pas ontstaat na emotionele verbinding, vaker bij vrouwen en met het ouder worden, tegenover spontaan verlangen. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]]
 - Verlangen dat pas ontstaat nadat seks of aanraking begint, vaker bij vrouwen dan spontaan verlangen. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 
 ## Advies
@@ -17,6 +18,7 @@ afleveringen: 4
 - **Maak tijd voor fysieke intimiteit zodat verlangen een trigger krijgt.** — Zonder prikkels wacht je alleen op zin. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `44:00`
 - **Begrijp hoe verlangen werkt en wees niet bang als je niet altijd in de stemming bent.** — Wachten tot je zin voelt leidt tot lang wachten. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `44:29`
 - **Plan intimiteit (geen seks) in de agenda.** — Verlaagt prestatiedruk en bouwt responsief verlangen en verbinding op. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `28:02`
+- **Stort dagelijks emotionele munt voor je om seks vraagt.** — Vooral bij responsief verlangen is de 'bankrekening' nodig voor verbinding. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:50:22`
 
 ## Inzichten
 - Zonder genoeg opbouw ligt een vrouw bij penetratie nog niet eens op 5% van haar verlangen, waardoor mannelijk getimede seks vaak voorbij is voordat zij is begonnen. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `27:59`
@@ -26,10 +28,13 @@ afleveringen: 4
 - Mannen houden spontane lust in langdurige relaties gemiddeld beter vast dan vrouwen, deels door androgenen zoals testosteron maar ook door sociale factoren. Vrouwen hebben vaak een sterker responsief verlangen; het probleem is dat ze op spontaan verlangen wachten. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:07:03`
 - Verlangen is spontaan of responsief; mannen hebben vaker spontaan, vrouwen in langdurige relaties vaker responsief verlangen. Dat is normaal, niet kapot. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `26:26`
 - Mindfulness verbetert seksuele functie, vooral verlangen; focus op sensaties in plaats van prestatiezorgen leidt tot meer plezier en verlangen. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:23:49`
+- Meer seks maakt een relatie niet gelukkiger: hoge tevredenheid leidt tot veel seks, niet andersom; je kunt ook gelukkig zijn in een seksloze relatie, zeker op latere leeftijd. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:47:13`
+- Spontaan verlangen (vaak bij mannen, ook op oudere leeftijd) versus responsief verlangen (vaak bij vrouwen) dat emotionele verbinding, veiligheid en gesprek vereist. Emotional currency (Karen Gurney) werkt als stortingen op een rekening vóór je opneemt. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:49:17`
 - Mannen zijn volgens de aangehaalde data vaker spontaan opgewonden (~70%) en vrouwen vaker responsief (40-50%) of gemengd; wacht dus niet op spontaan verlangen, het kan ontstaan zodra aanraking begint. ⚠️ — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `1:17:32`
 
 ## Protocollen
 - **Intimiteit inplannen**: Zet intimiteit (geen seks) in de agenda. → Laat telefoons weg. → Wees samen, raak aan of kleed uit, zonder verwachting van seks. → Bouw langzaam op en herhaal om verbinding terug te krijgen. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `28:02`
+- **Emotionele munt opbouwen**: Stuur liefdevolle berichtjes zonder verwachting → Geef een knuffel van 30 seconden → Geef een kus van 6 seconden → Plan een date night → Pas daarna eventueel om intimiteit vragen — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:50:54`
 
 ## Verwant
-[[Communication]], [[Spontaneous desire]], [[Orgasm gap]], [[Clitoris]], [[Foreplay]], [[Initiation]], [[Menopause]], [[Dopamine]], [[Monogamy]], [[Mindfulness]], [[Sleep]], [[Stress]], [[Pornography]], [[Pelvic floor]], [[Testosterone]]
+[[Communication]], [[Orgasm gap]], [[Spontaneous desire]], [[Clitoris]], [[Sleep]], [[Infidelity]], [[Monogamy]], [[Initiation]], [[Dopamine]], [[Menopause]], [[Foreplay]], [[Mindfulness]], [[Stress]], [[Sexual communication]], [[Sex therapy]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - **Weekritme voor beweging (Candow zelf)**: Maandag, woensdag en vrijdag: krachttraining → Dinsdag en donderdag: 20-30 minuten matige cardio of spinning → Weekend: wandelen of hiken → Gebalanceerd eten en cafeïne na de middag beperken voor slaap — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `1:07:01`
 
 ## Verwant
-[[Sarcopenia]], [[Vegetarian diet]], [[Circadian rhythm]], [[Rehabilitation]], [[Creatine]], [[Aging]], [[Concussion]], [[Alzheimer's disease]], [[Sleep deprivation]], [[Lean mass]], [[Bone density]], [[Protein]], [[Kidney function]], [[Inflammation]], [[Creatine monohydrate]]
+[[Creatine monohydrate]], [[Loading phase]], [[Sleep deprivation]], [[Habit formation]], [[Concussion]], [[Circadian rhythm]], [[Bone density]], [[Microdosing]], [[Creatinine]], [[Vegetarian diet]], [[Brain bioenergetics]], [[Kidney function]], [[Cognition]], [[Creatine]], [[ATP]]

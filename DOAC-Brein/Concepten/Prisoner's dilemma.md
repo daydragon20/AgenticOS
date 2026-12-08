@@ -17,4 +17,4 @@ afleveringen: 2
 - Een vriendelijk toekomstscenario waarin AI niet veel slimmer wordt is volgens Gawdat wiskundig onaannemelijk door de wapenwedloop: wie een betere beslisser voor oorlogsspellen heeft, zet hem in (prisoner's dilemma). — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `34:47`
 
 ## Verwant
-[[Human connection]], [[Job displacement]], [[Universal basic income]], [[Artificial intelligence]], [[Loneliness]], [[Alignment]], [[Detachment]], [[Parenting]], [[Hope]], [[Creativity]], [[Abundance mindset]], [[Singularity]], [[Emergent properties]], [[Emergency]], [[Cybersecurity]]
+[[Human connection]], [[Universal basic income]], [[Job displacement]], [[Hope]], [[AGI]], [[Social media]], [[Abundance mindset]], [[Ethics]], [[Detachment]], [[Control problem]], [[Parenting]], [[Singularity]], [[Artificial intelligence]], [[Emergency]], [[Creativity]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Een bedrijf met een missie die jou raakt is de plek voor je beste werk. Hij zou bij een bedrijf als Pepsi niet zijn levenswerk kunnen doen. Je hoeft er niet voor altijd te blijven: mensen stappen op verschillende momenten in en uit. — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `58:28`
 
 ## Verwant
-[[Creator economy]], [[Cost of failure]], [[Competition]], [[T-shaped skills]], [[Life's work]], [[Loneliness]], [[Hobby]], [[Communication]], [[Spiky profile]], [[Alpha]], [[Ikigai]], [[Carrière]], [[Self-awareness]], [[Parenting]], [[Customer empathy]]
+[[Spiky profile]], [[Prioritization]], [[Skill stacking]], [[AI]], [[Vulnerability]], [[Rituals]], [[Empathy]], [[Life's work]], [[Therapy]], [[T-shaped skills]], [[Product-market fit]], [[Accountability]], [[Remote work]], [[Entrepreneurship]], [[Communication]]

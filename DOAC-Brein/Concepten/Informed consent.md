@@ -26,4 +26,4 @@ afleveringen: 2
 - In sommige studies meldt tot 27% van de pilgebruiksters minder libido (door de host aangehaald); alles heeft risico's, dus het gaat om weten wat voor jou niet onderhandelbaar is. ⚠️ — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `16:31`
 
 ## Verwant
-[[Heart disease]], [[Added sugar]], [[Exercise]], [[Loneliness]], [[Conflict of interest]], [[Chronic inflammation]], [[Social connection]], [[Sleep]], [[Saturated fat]], [[Absolute risk reduction]], [[Insulin resistance]], [[Statin]], [[Mediterranean diet]], [[Myocardial infarction]], [[Relative risk reduction]]
+[[Cholesterol]], [[Mediterranean diet]], [[Cardiac arrest]], [[LDL cholesterol]], [[Sleep]], [[Fasting]], [[Myocardial infarction]], [[Meditation]], [[Added sugar]], [[Relative risk reduction]], [[Exercise]], [[Pharmaceutical industry]], [[COVID-19 vaccine]], [[Statin]], [[Metabolic syndrome]]

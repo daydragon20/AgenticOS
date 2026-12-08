@@ -23,4 +23,4 @@ afleveringen: 2
 - Als hij alles kon stoppen zou hij dat waarschijnlijk doen, ook ten koste van zichzelf, omdat overleving boven alles gaat; maar stoppen van een leider betekent dat een andere (Musk, Zuckerberg, China) wint. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:14:56`
 
 ## Verwant
-[[Superintelligence]], [[Recursive self-improvement]], [[AI alignment]], [[Existential risk]], [[Pre-training]], [[AI 2040 Plan A]], [[Transparency]], [[Technological unemployment]], [[AI 2027]], [[Loss of control]], [[Rationalization]], [[Concentration of power]], [[Intelligence explosion]], [[Inference]], [[Safety case]]
+[[Existential risk]], [[AI alignment]], [[Recursive self-improvement]], [[Superintelligence]], [[Rationalization]], [[Transparency]], [[AGI]], [[Safety case]], [[Lie detection]], [[AI 2040 Plan A]], [[Reinforcement learning]], [[Loss of control]], [[Interpretability]], [[AI 2027]], [[Pre-training]]

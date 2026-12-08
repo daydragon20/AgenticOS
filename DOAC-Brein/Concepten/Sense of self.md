@@ -17,4 +17,4 @@ afleveringen: 1
 - Of het symptoom nu gewichtstoename, relatieproblemen of een gevoel van tekortkomen is, het komt volgens Aria terug op een sterker gevoel van zelf. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `40:32`
 
 ## Verwant
-[[Emotional regulation]], [[Forgiveness]], [[Social script]], [[Mindfulness]], [[Ego]], [[Attachment to outcomes]], [[Grief]], [[Acceptance]], [[Emotional awareness]], [[Cognitive defusion]], [[Authenticity]], [[Infidelity]], [[Resilience]], [[Love]], [[Intimacy]]
+[[Social script]], [[Authenticity]], [[Forgiveness]], [[Infidelity]], [[Desire]], [[Monogamy]], [[Emotional regulation]], [[Emotional awareness]], [[Ego]], [[Attachment to outcomes]], [[Marriage]], [[First principles thinking]], [[Evolutionary mismatch]], [[Enmeshment]], [[Grief]]

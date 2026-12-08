@@ -3,10 +3,10 @@ type: thema
 ---
 # Gezondheid & lichaam
 
-73 afleveringen.
+97 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Intermittent fasting]], [[Circadian rhythm]], [[Insulin resistance]], [[Cortisol]], [[Alcohol]], [[Ultra-processed food]], [[Stress]], [[Protein]], [[Trauma]], [[Gut microbiome]], [[Caffeine]], [[Depression]], [[Resilience]], [[Exercise]], [[Dopamine]], [[Inflammation]], [[Meditation]], [[Menopause]], [[Muscle mass]], [[Sarcopenia]], [[GLP-1]], [[Breathwork]], [[Heart rate variability]], [[Vitamin D]], [[Anxiety]], [[Purpose]], [[Ketogenic diet]], [[Fiber]], [[Alzheimer's disease]], [[Sleep apnea]], [[Mitochondria]], [[Testosterone]], [[Neuroplasticity]], [[Addiction]], [[Fasting]], [[Loneliness]], [[Grief]], [[Gratitude]], [[Obesity]]
+[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Circadian rhythm]], [[Cortisol]], [[Stress]], [[Alcohol]], [[Protein]], [[Gut microbiome]], [[Ultra-processed food]], [[Dopamine]], [[Trauma]], [[Exercise]], [[Menopause]], [[Vitamin D]], [[Caffeine]], [[Depression]], [[Inflammation]], [[Testosterone]], [[Meditation]], [[Ketogenic diet]], [[Alzheimer's disease]], [[Mitochondria]], [[Sarcopenia]], [[GLP-1]], [[Breathwork]], [[Resilience]], [[Hormone replacement therapy]], [[Muscle mass]], [[Estrogen]], [[Anxiety]], [[Heart rate variability]], [[Sugar]], [[Obesity]], [[Fiber]], [[Omega-3]], [[Neuroplasticity]], [[Fasting]], [[Purpose]], [[Resistance training]]
 
 ## Afleveringen
 - [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
@@ -19,6 +19,30 @@ type: thema
 - [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 - [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
+- [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]]
+- [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]]
+- [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
+- [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
+- [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
+- [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
+- [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
+- [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
+- [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
+- [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
+- [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
+- [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]]
+- [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
+- [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]]
+- [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]]
+- [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]]
+- [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]]
+- [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]]
+- [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
+- [[0386 - Glucose Goddess The Scary New Research On Sugar!]]
+- [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
+- [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]]
+- [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
 - [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
 - [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
 - [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]

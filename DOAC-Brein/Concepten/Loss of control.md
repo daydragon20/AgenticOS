@@ -16,4 +16,4 @@ afleveringen: 2
 - Het standaardverloop lijkt op het kiezen van een nieuwe soort die ons niet meer nodig heeft: breinen die we niet kunnen doorgronden, slimmer dan wij, in charge, met lichamen. Interpretability en alignment-onderzoek kunnen dat veranderen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `1:10:24`
 
 ## Verwant
-[[Mental health]], [[Jealousy]], [[Purpose]], [[Education system]], [[Communication]], [[Hedonic adaptation]], [[Preventive therapy]], [[Authenticity]], [[Self-fulfilling prophecy]], [[Independence]], [[Building blocks]], [[Altruism]], [[Confidence]], [[Skill]], [[Narrative control]]
+[[Authenticity]], [[Control]], [[Social comparison]], [[Long-term success]], [[Human connection]], [[Social media]], [[Extrinsic motivation]], [[Online anonymity]], [[Communication]], [[Regret]], [[Advice]], [[Reality TV]], [[Anxiety]], [[Echo chamber]], [[Decoy effect]]

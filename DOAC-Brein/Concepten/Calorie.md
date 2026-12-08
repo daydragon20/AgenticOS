@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Calorie
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een grove maat voor hoeveel je eet, maar zegt niets over kwaliteit en is onnauwkeurig door verschillen in opneembaarheid. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
 - Warmte-eenheid uit een bomcalorimeter; volgens Lustig niet relevant omdat het lichaam geen calorimeter is. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
+- Maat voor de hitte die vrijkomt bij het verbranden van voedsel; zegt volgens de gast niets over wat het eten met je lichaam doet. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]]
 
 ## Advies
 - **Gebruik calorieen alleen als grove maat van hoeveel je eet, niet als maat voor kwaliteit.** — Calorielabels zijn onnauwkeurig en negeren voedingskwaliteit. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `51:54`
@@ -20,6 +21,7 @@ afleveringen: 2
 - Calorieen tellen werkt wel als je dezelfde voeding eet in kleinere porties; het faalt als je kwaliteit negeert en bijvoorbeeld calorieen van suiker voor die van kip inruilt. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `51:54`
 - Glucose stimuleert twee mitochondriale enzymen; fructose remt er drie (onder meer AMP-kinase en CPT1) en remt zo de ATP-productie. Het levert wel warmte (calorieen) maar geen bruikbare cellulaire energie. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `37:59`
 - Lustig wil de calorie als eenheid afschaffen: het meet warmte in een bomcalorimeter, terwijl het lichaam werkt via mitochondrien en hormonen. Wie het over calorieen heeft, begrijpt volgens hem het probleem niet. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `35:52`
+- Calorieën zijn gemeten door voedsel te verbranden in een doos in water en de temperatuurstijging te meten. Twee heel verschillende voedingsmiddelen kunnen dezelfde calorieën hebben en toch heel andere effecten op je lichaam, zoals twee boeken met evenveel pagina's. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `10:20`
 
 ## Verwant
-[[Added sugar]], [[Fiber]], [[Leptin]], [[Weight stigma]], [[Obesity]], [[Ketogenic diet]], [[Body positivity]], [[Orthorexia]], [[BMI]], [[Gluten intolerance]], [[MC4R]], [[Genetics]], [[Veganism]], [[Alkaline diet]], [[Lactose intolerance]]
+[[Fiber]], [[Fruit juice]], [[Added sugar]], [[Leptin]], [[Mitochondria]], [[Glucose]], [[Insulin]], [[BMI]], [[Alkaline diet]], [[Gluten intolerance]], [[MC4R]], [[Safe fat carrying capacity]], [[Muscle mass]], [[Food environment]], [[Veganism]]

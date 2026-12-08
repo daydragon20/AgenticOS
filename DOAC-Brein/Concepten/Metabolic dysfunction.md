@@ -21,4 +21,4 @@ afleveringen: 2
 - Het voedingsaanbod is in enkele generaties sterk vervuild met ultrabewerkt voedsel dat op de 'bliss point' is ontworpen, en de calorie-inname is niet hoger dan 30 jaar terug; het is dus geen kwestie van luiheid maar van een toxisch voedselsysteem, chemicaliën en een 'toxic bucket' die overloopt. ⚠️ — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:03:17`
 
 ## Verwant
-[[Sarcopenia]], [[Protein]], [[Insulin resistance]], [[Epigenetics]], [[GLP-1]], [[Strength training]], [[Anabolic resistance]], [[AMPK]], [[Neuroplasticity]], [[Phytochemicals]], [[Psychedelics]], [[Biological age]], [[Purpose]], [[mTOR]], [[Heart rate variability]]
+[[Strength training]], [[GLP-1]], [[Sarcopenia]], [[Protein]], [[Insulin resistance]], [[Epigenetics]], [[Preventive health]], [[Anabolic resistance]], [[Dairy]], [[Phytochemicals]], [[Heart rate variability]], [[BDNF]], [[Microbiome]], [[Adverse childhood experiences]], [[Cholesterol]]

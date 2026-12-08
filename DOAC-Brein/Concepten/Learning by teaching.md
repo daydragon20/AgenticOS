@@ -18,4 +18,4 @@ afleveringen: 1
 - Wittgenstein: de grenzen van mijn taal zijn de grenzen van mijn wereld. Een idee is vaag als een geur totdat je het in woorden, tekst of tekening vormt; een rijkere woordenschat laat je het preciezer uitdrukken en gaten ontdekken. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `40:51`
 
 ## Verwant
-[[Relationships]], [[Fertility window]], [[Mating market]], [[Loneliness]], [[Communication]], [[Motivation]], [[Hypergamy]], [[Authenticity]], [[Pornography]], [[Gender differences]], [[Self-trust]], [[Morning routine]], [[Imposter syndrome]], [[Embodiment]], [[Dating apps]]
+[[Authenticity]], [[Status]], [[Male sedation hypothesis]], [[Habit formation]], [[Dating apps]], [[Mating market]], [[Relationships]], [[Social skills]], [[Trade-offs]], [[Young male syndrome]], [[Communication]], [[Regret]], [[Imposter syndrome]], [[Anxiety cost]], [[Hypergamy]]

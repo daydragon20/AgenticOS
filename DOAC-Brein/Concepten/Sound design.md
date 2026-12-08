@@ -19,4 +19,4 @@ afleveringen: 1
 - Een supermarktstudie: op dagen met Franse muziek werd Franse wijn vijf keer vaker verkocht dan Duitse, op Duitse muziekdagen werd Duitse wijn drie keer vaker verkocht, zonder dat klanten de muziek opmerkten. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `1:28:35`
 
 ## Verwant
-[[Public speaking]], [[Validation]], [[Communication]], [[Acceptance]], [[Prosody]], [[Audio branding]], [[Open-plan office]], [[Authenticity]], [[Parenting]], [[Storytelling]], [[Values]], [[Echo chamber]], [[Resilience]], [[Conflict avoidance]], [[Confidence]]
+[[Authenticity]], [[Gratitude]], [[Empathy]], [[Storytelling]], [[Validation]], [[Public speaking]], [[Vocal toolbox]], [[Judgment]], [[Communication]], [[Active listening]], [[Parenting]], [[Open-plan office]], [[Echo chamber]], [[Values]], [[Audio branding]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 8
 ---
 # Management
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Doelen stellen en mensen aansturen om ze te halen; belangrijk maar niet hetzelfde als leiderschap. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]]
@@ -23,6 +23,8 @@ afleveringen: 6
 - Na de verkoop was hij een maand later 'peak hubris', 11 maanden later werden hij en zijn partner ontslagen. Hij verwijt het mislukken bij CNN geheel zichzelf: hij herkende niet dat CNN van hem leiding verwachtte, en door ego en naïviteit zag hij de kans niet. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:19:13`
 - Nu heeft hij geen werknemers of assistent meer, uit een soort posttraumatische stress van het ervaren falen als manager; hij dweilt zijn eigen vloeren. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:17:41`
 - Goed management haalt belemmeringen weg voor mensen die vakwerk doen en houdt bureaucratie minimaal; organisatiegrootte en hiring moeten passen bij wat het spel vraagt, niet meer. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:11:27`
+- Neem mensen aan die beter zijn dan jij; als je ze alleen los hoeft te laten is dat de beste managementstijl, en jonge oprichters laten dit liggen uit onzekerheid. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `50:33`
+- Leiderschap draait om respect en uitvoering, niet om aardig gevonden worden. Het team is geen vriendengroep; interpersoonlijke relaties belemmeren het ontslaan van mensen wanneer dat nodig is. Klanten gaan voor werknemers. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `43:19`
 
 ## Verwant
-[[Creativity]], [[Hiring]], [[Relationships]], [[Sales]], [[Work-life balance]], [[Happiness]], [[Entrepreneurship]], [[Innovation]], [[Delegation]], [[Grief]], [[Leadership]], [[Imposter syndrome]], [[Resilience]], [[Product-market fit]], [[Trust]]
+[[Hiring]], [[Work-life balance]], [[Happiness]], [[Creativity]], [[Entrepreneurship]], [[Resilience]], [[Leadership]], [[Relationships]], [[Product-market fit]], [[Sales]], [[Failure]], [[Communication]], [[Parenting]], [[Decision making]], [[Gratitude]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Als creatief directeur werkt ze nu serieuzer en trager: collecties worden ongeveer een jaar voorbereid, de volgende zeven maanden, en er wordt aan een London Fashion Week-show gewerkt (zes maanden). — [[0110 - Molly Mae How She Became Creative Director Of PLT At 22]] `1:05:06`
 
 ## Verwant
-[[Long-distance relationship]], [[Fame]], [[Cosmetic filler]], [[Generosity]], [[Social comparison]], [[Investing]], [[Safety]], [[Hedonic adaptation]], [[Authenticity]], [[Cyberbullying]], [[Friendship]], [[Imposter syndrome]], [[Influencer marketing]], [[Mentorship]], [[Happiness]]
+[[Authenticity]], [[Influencer marketing]], [[Gratitude]], [[Generosity]], [[Ambition]], [[Privacy]], [[Trust in relationships]], [[Safety]], [[Social comparison]], [[Investing]], [[Home]], [[Audience trust]], [[Hedonic adaptation]], [[Cosmetic filler]], [[Goal setting]]

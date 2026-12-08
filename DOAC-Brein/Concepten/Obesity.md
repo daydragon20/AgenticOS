@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 15
 ---
 # Obesity
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Russell veroorzaakt obesitas overeten, niet andersom; schaamte helpt dus niet. — [[0079 - Russell Kane How To Build Confidence & Stay Young]]
@@ -15,6 +15,9 @@ afleveringen: 10
 - Volgens Fung een hormonale en omgevingsstoornis, niet het gevolg van gebrek aan wilskracht. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
 - Geassocieerd met meer dan 200 aandoeningen, waaronder diabetes, kanker en dementie. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
 - Hoger BMI geeft lagere zaadkwaliteit en lager effectief testosteron, deels via omzetting van testosteron naar oestrogeen in vetweefsel. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]]
+- Volgens Lyon niet het kernprobleem; spiergezondheid is dat. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
+- Zien als evolutie in actie: efficiënte energieopslag in een omgeving vol voedsel; verhoogt kankerrisico. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]]
+- Overgewicht verlaagt testosteron (vetcellen zetten het om in oestrogeen) en verhoogt de kans op erectiestoornis, diabetes en onvruchtbaarheid. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]]
 
 ## Advies
 - **Tel je calorieën en eet niet meer dan nodig.** — Overgewicht krimpt en veroudert het brein. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:38:30`
@@ -22,6 +25,8 @@ afleveringen: 10
 - **Als je afvalt, verwacht niet dat je leven daardoor vanzelf beter wordt.** — Teleurstelling na afvallen kan psychische crisis veroorzaken. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:21:01`
 - **Eet gezond en vermijd bewerkt voedsel en fastfood.** — Westers dieet is de slechte controlegroep in studies; wat goed is voor het hart is goed voor vruchtbaarheid. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:16:14`
 - **Val af en houd het gewicht eraf als je overgewicht hebt.** — Zaadkwaliteit verbeterde alleen bij mannen die het gewicht eraf hielden. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:21:27`
+- **Beperk calorieën en bewerkt eten om overgewicht te vermijden.** — Obesitas verhoogt kankerrisico en calorierestrictie verlaagde tumoren in muizen. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `32:13`
+- **Val af als je overgewicht hebt.** — 10 procent gewichtsverlies geeft ongeveer 85 ng/dl meer testosteron, 15 procent ongeveer 250. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `39:10`
 
 ## Inzichten
 - Niet overeten maakt je zwaarlijvig: zodra je het metabolisch toestand van obesitas hebt, drijft je lichaam je om meer te eten. Schaamte voor te veel eten is dus zinloos, mensen met drukke levens en weinig geld, slaap of aandacht zitten er vaak in vast. ⚠️ — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `29:35`
@@ -69,6 +74,17 @@ afleveringen: 10
 - Voor prostaatkanker zijn er bijna geen aanpasbare risicofactoren behalve gewicht en algehele gezondheid. Genoemd als uitzondering: Agent Orange. Familiegeschiedenis is een sterke voorspeller. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:12:35`
 - Afvallen via een zeer laagcalorisch programma (800 kcal/dag, enkele weken) verbeterde zaadkwaliteit, maar alleen bij mannen die het gewicht eraf hielden. Een arm met GLP-1 hield het gewicht en daarmee de zaadkwaliteit vast; dat is nog maar één studie. ⚠️ — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:21:27`
 - Maagomleidingsoperaties (bariatrisch) verlagen paradoxaal soms de zaadtelling, zelfs tot nul, mogelijk door trauma en vitamine- en mineraaltekorten. GLP-1 middelen lijken dit niet te doen. ⚠️ — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:22:31`
+- GLP-1-medicijnen (Ozempic, Mounjaro) hebben aangetoond dat obesitas vooral komt door te veel calorieen in verhouding tot activiteit; Amerikanen eten gemiddeld ongeveer 3.500 calorieen per dag. ⚠️ — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `2:02:41`
+- Het echte probleem is volgens Lyon niet obesitas maar te weinig skeletspier. Wie in het onderste derde van de kracht valt, heeft ongeveer 50% hoger risico om aan bijna alles te overlijden. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `00:00`
+- We worden als maatschappij zwakker: de meerderheid neigt naar obesitas en kinderen worden steeds dikker en minder sterk. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `42:33`
+- Voor afvallen eerst spiermassa en gedrag bekijken (emotioneel eten, slaap, alcohol) en dan recompositie met voeding en training; obsessie met lichaamsvet moet verschuiven naar gezonde skeletspier. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `59:17`
+- Obesitas is volgens de gast 'evolutie in actie': mensen met efficiënte energieopslag in een omgeving met overvloed. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `1:15:06`
+- De obesitascijfers in de VS dalen voor het eerst in 50 jaar, waarschijnlijk door GLP-1-middelen; Pal verwacht kansen in gezond eten. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `37:12`
+- De daling van seksuele activiteit is multifactorieel: de epidemie van obesitas, diabetes en metabool syndroom zwakt testosteron en erectie af, porno en virtuele socialisatie dragen bij, en echte seks met een ander geeft meer angst als je het weinig doet. Gezondheidsverval weegt volgens Khera zwaarder dan porno. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `31:23`
+- Vetcellen bevatten aromatase dat testosteron omzet in oestrogeen en scheiden cortisol en leptine uit die de eigen testosteronproductie remmen. Daarom daalt testosteron bij meer vet, en lage testosteron betekent lager libido en slechtere erectie. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `37:07`
+- Diabetici hebben vier keer zoveel kans op ED als andere groepen. Adolescenten hebben de grootste stijging in obesitas, dus een jongere generatie begint met lagere testosteron, wat ook vruchtbaarheid raakt omdat zaadproductie testosteron nodig heeft. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `38:08`
+- Afvallen en testosteron werken beide kanten op (European Male Aging Study): 10 procent gewichtsverlies geeft ongeveer 85 ng/dl meer testosteron, 15 procent ongeveer 250 ng/dl. Het probleem is het gewicht eraf houden; bij bariatrische chirurgie stijgt testosteron sterk. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `39:10`
+- De belangrijkste leefstijloorzaak is volgens Khera ongezondere voeding (bewerkt, veel fructose en koolhydraten): het verklaart obesitas en diabetes. Gezondere mensen zijn vruchtbaarder, volgens een darwinistische logica. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `49:35`
 
 ## Verwant
-[[Longevity]], [[Sleep]], [[Satiety]], [[Trauma]], [[Insulin resistance]], [[Exercise]], [[Ultra-processed food]], [[Cortisol]], [[GLP-1]], [[Genetics]], [[Intermittent fasting]], [[Addiction]], [[Alcohol]], [[Caffeine]], [[Anxiety]]
+[[Sleep]], [[Exercise]], [[Longevity]], [[Dopamine]], [[Insulin resistance]], [[Cortisol]], [[Addiction]], [[Satiety]], [[Trauma]], [[Ultra-processed food]], [[Loneliness]], [[GLP-1]], [[Testosterone]], [[Stress]], [[Intermittent fasting]]

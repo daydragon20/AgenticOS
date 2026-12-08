@@ -14,4 +14,4 @@ afleveringen: 1
 - Zonder een zichtbare ceo bepalen anderen het verhaal over jou; openheid is een verdediging tegen aanvallen. — [[0112 - Gymshark CEO How I Built A $1.5 Billion Business At 19 Ben Francis]] `49:26`
 
 ## Verwant
-[[Remote work]], [[Company culture]], [[Self-awareness]], [[Bootstrapping]], [[Public speaking]], [[Delegation]], [[360 feedback]], [[Failure]], [[Strengths]], [[Founder-led company]], [[Resilience]], [[Brand]], [[Hiring]], [[Cancel culture]], [[Work-life balance]]
+[[Cancel culture]], [[Direct-to-consumer]], [[Remote work]], [[Brand]], [[Founder-led company]], [[Work-life balance]], [[Hiring]], [[Bootstrapping]], [[360 feedback]], [[Failure]], [[Masculinity]], [[Strengths]], [[Company culture]], [[Self-awareness]], [[Resilience]]

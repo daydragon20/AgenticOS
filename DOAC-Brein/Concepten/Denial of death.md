@@ -15,4 +15,4 @@ afleveringen: 1
 - Ook in een wereld van overvloed jagen mensen op status omdat we sterfelijk zijn en symbolisch willen voortbestaan; als we dat inzien kunnen we misschien verschuiven, maar hij is er niet optimistisch over. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:48:45`
 
 ## Verwant
-[[Entropy]], [[Wormhole]], [[Artificial intelligence]], [[Time travel]], [[Large language model]], [[Animal consciousness]], [[Meaning of life]], [[Creativity]], [[World model]], [[Veganism]], [[Multiverse]], [[String theory]], [[Extraterrestrial life]], [[Time perspective]], [[Simulation hypothesis]]
+[[String theory]], [[Time travel]], [[World model]], [[Meaning of life]], [[Wormhole]], [[Longevity]], [[Multiverse]], [[Religion]], [[Big Bang]], [[Time perspective]], [[Free will]], [[Veganism]], [[Cosmic microwave background]], [[Entropy]], [[Simulation hypothesis]]

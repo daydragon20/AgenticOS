@@ -13,4 +13,4 @@ afleveringen: 1
 - Technologie heeft onbedoelde gevolgen. Conservatief denken is erop gericht die vooraf te voorspellen. Technologie vervreemdt ons door haar kunstmatigheid, maar fabrieken hebben mensen ook snel uit armoede getild. — [[0113 - Jordan Peterson How To Become The Person You’ve Always Wanted To Be]] `34:39`
 
 ## Verwant
-[[Purpose]], [[Conscientiousness]], [[Free speech]], [[Self-awareness]], [[Authenticity]], [[Openness to experience]], [[Conflict resolution]], [[Career]], [[Suffering]], [[Habit]], [[Anxiety]], [[Humility]], [[Envy]], [[Persona]], [[Remote work]]
+[[Authenticity]], [[Negotiation]], [[Habit]], [[Responsibility]], [[Humility]], [[Goal setting]], [[Conflict resolution]], [[Remote work]], [[Conscientiousness]], [[Active listening]], [[Anxiety]], [[Honesty]], [[Meaning]], [[Happiness]], [[Career]]

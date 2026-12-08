@@ -29,4 +29,4 @@ afleveringen: 5
 - Naïviteit is een superkracht: zonder marketinghandboek werk je vanuit instinct en eerste principes en bouw je oplossingen die passen bij een probleem dat niemand eerder had. — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `29:08`
 
 ## Verwant
-[[Authenticity]], [[Work-life balance]], [[Happiness]], [[Purpose]], [[Leadership]], [[Hiring]], [[Customer service]], [[Sleep]], [[Resilience]], [[Risk taking]], [[Product-market fit]], [[Vulnerability]], [[Marketing]], [[Entrepreneurship]], [[First principles thinking]]
+[[Authenticity]], [[Work-life balance]], [[Happiness]], [[Hiring]], [[Purpose]], [[Leadership]], [[Sleep]], [[Vulnerability]], [[Risk taking]], [[Product-market fit]], [[Customer service]], [[Entrepreneurship]], [[First principles thinking]], [[Burnout]], [[Resilience]]

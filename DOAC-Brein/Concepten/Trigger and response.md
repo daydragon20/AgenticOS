@@ -17,4 +17,4 @@ afleveringen: 1
 - Voor de algemene bevolking pleit Izadi niet voor volledige onthouding. Ze wil dat je chocola in huis kunt hebben en ervan kunt genieten zonder machteloosheid; jij beslist wat je met je handen doet en elke innerlijke onderhandeling is slechts een startpunt. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `34:42`
 
 ## Verwant
-[[Motivation]], [[Boundaries]], [[Habit change]], [[Self-compassion]], [[Shame]], [[Binge eating]], [[Dieting]], [[Trauma response]], [[Self-talk]], [[All-or-nothing thinking]], [[Anxiety]], [[Imposter syndrome]], [[Self-efficacy]], [[Friction]], [[Addiction]]
+[[Trauma response]], [[Anxiety]], [[Addiction]], [[All-or-nothing thinking]], [[Shame]], [[Friction]], [[Binge eating]], [[Self-worth]], [[Self-efficacy]], [[Motivation]], [[Imposter syndrome]], [[Habit change]], [[Self-talk]], [[Boundaries]], [[Dieting]]

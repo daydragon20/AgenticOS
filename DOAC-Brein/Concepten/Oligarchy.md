@@ -20,4 +20,4 @@ afleveringen: 1
 - Hij wil dat de overheid 50% van grote AI-bedrijven bezit zodat de publieke zijde in de besturen zit en miljardairs geen eenzijdige beslissingen nemen die tientallen miljoenen levens raken. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `44:21`
 
 ## Verwant
-[[Campaign finance]], [[Scandinavian model]], [[Lobbying]], [[Artificial intelligence]], [[Billionaire]], [[Minimum wage]], [[Healthcare]], [[Leadership]], [[Automation]], [[Income inequality]], [[Medicare for All]], [[Corporate media]], [[Presidential veto]], [[Superintelligence]], [[Democracy]]
+[[Lobbying]], [[Campaign finance]], [[Privacy]], [[Wealth tax]], [[Income inequality]], [[Minimum wage]], [[Democracy]], [[Billionaire]], [[Healthcare]], [[Artificial intelligence]], [[Automation]], [[Medicare for All]], [[Scandinavian model]], [[Populism]], [[Corporate media]]

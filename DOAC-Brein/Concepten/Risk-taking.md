@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Risk-taking
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 
@@ -14,6 +14,8 @@ afleveringen: 1
 
 ## Inzichten
 - Wie nooit gefaald heeft, neemt zijn uitdagingen te voorzichtig; falen is een teken dat je hard genoeg probeert. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:04:38`
+- Galloway: er is te weinig drinken; alcohol was een sociaal smeermiddel dat de eerste drempels voor een romantische relatie verlaagt; Gen Z geeft ongeveer 2 miljard uit tegen 30 miljard door millennials, en neemt minder risico's. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:17:43`
+- Een surveillancecultuur (overal camera's) remt het nemen van sociale risico's en het maken van fouten die bij jong zijn horen; dating en mate-selectie vragen om fouten maken. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:19:16`
 
 ## Verwant
-[[Mental health]], [[Jealousy]], [[Purpose]], [[Education system]], [[Communication]], [[Hedonic adaptation]], [[Preventive therapy]], [[Authenticity]], [[Self-fulfilling prophecy]], [[Independence]], [[Building blocks]], [[Altruism]], [[Confidence]], [[Skill]], [[Narrative control]]
+[[Social media]], [[Communication]], [[Conflict resolution]], [[Exercise]], [[Growth mindset]], [[Depression]], [[Confidence]], [[Mental health]], [[Happiness]], [[Authenticity]], [[Control]], [[Social comparison]], [[Long-term success]], [[Human connection]], [[Extrinsic motivation]]

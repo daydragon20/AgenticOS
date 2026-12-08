@@ -16,4 +16,4 @@ afleveringen: 2
 - Er is veel economische groei maar bijna niets daarvan komt in de zakken van mensen; beleid van 30-40 jaar belast werk meer dan vermogen en maakt vooruitkomen moeilijker voor wie niet al welgesteld begint. Statistisch is Denemarken nu de plek waar je de Amerikaanse droom het meest waarschijnlijk beleeft. ⚠️ — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `03:34`
 
 ## Verwant
-[[Artificial intelligence]], [[Forgiveness]], [[Mental health]], [[Comedy]], [[Relationships]], [[Quiet quitting]], [[Feedback]], [[Grief]], [[Loneliness]], [[Rock bottom]], [[Hope]], [[Creativity]], [[Resilience]], [[Attachment style]], [[Generational differences]]
+[[Artificial intelligence]], [[Mental health]], [[Addiction]], [[Schizophrenia]], [[Hope]], [[Therapy]], [[Relationships]], [[Forgiveness]], [[Social media]], [[Cancel culture]], [[Sobriety]], [[Attachment style]], [[Remote work]], [[Unprocessed trauma]], [[Community]]

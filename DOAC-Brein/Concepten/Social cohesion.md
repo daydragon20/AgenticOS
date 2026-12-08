@@ -14,4 +14,4 @@ afleveringen: 1
 - Religie fungeerde volgens Vance als mechanisme dat machtige mensen dwong rekening te houden met anderen (zoals Hollywood in de jaren 50-60 overleg had met religieuze leiders); dat mechanisme ontbreekt nu. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:36:46`
 
 ## Verwant
-[[Christianity]], [[Surveillance]], [[Geopolitics]], [[Grief]], [[Artificial intelligence]], [[Nuclear deal]], [[Patriotism]], [[Iraq War]], [[Self-awareness]], [[Parenting]], [[Fatherhood]], [[Leadership]], [[Childhood trauma]], [[Automation]], [[Resilience]]
+[[Gratitude]], [[Ambition]], [[Addiction]], [[Iraq War]], [[Atheism]], [[Nuclear deal]], [[Geopolitics]], [[Empathy]], [[Therapy]], [[Christianity]], [[Humility]], [[Attachment style]], [[Agency]], [[Surveillance]], [[Childhood trauma]]

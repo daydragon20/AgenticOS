@@ -25,4 +25,4 @@ afleveringen: 3
 - **Bottom-up motivatie via emoties**: Roep dankbaarheid, compassie of gezonde trots op voor iets dat er niet mee te maken heeft → Doe dan de taak of kies tussen nu en later → Verwacht langer doorzetten en meer waarde voor je toekomstige zelf — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]] `1:16:38`
 
 ## Verwant
-[[Mental health]], [[Delegation]], [[Relationships]], [[Anxiety]], [[Trauma]], [[Marketing]], [[Crisis management]], [[Risk management]], [[Focus]], [[Restitution]], [[Powerlessness]], [[Transparency]], [[Misinformation]], [[Insecurity]], [[Uncertainty]]
+[[Mental health]], [[Focus]], [[Relationships]], [[Crisis management]], [[Trauma]], [[Anxiety]], [[Delegation]], [[Risk management]], [[Marketing]], [[Shortcut]], [[Influencer marketing]], [[Status]], [[Fraud]], [[Remorse]], [[Investor relations]]

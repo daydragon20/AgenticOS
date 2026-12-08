@@ -15,4 +15,4 @@ afleveringen: 1
 - Haar ouders meten mensen niet af aan geld; vriendelijkheid was het gezinsmantra. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `14:04`
 
 ## Verwant
-[[Competitive advantage]], [[Dyslexia]], [[Firing]], [[Negativity]], [[Publicity]], [[Motivation]], [[Gender bias]], [[Conflict resolution]], [[Career]], [[Self-talk]], [[Underdog advantage]], [[Imposter syndrome]], [[Resilience]], [[Work-life balance]], [[Company culture]]
+[[Investing in founders]], [[Servant leadership]], [[Dyslexia]], [[Ambition]], [[Addiction]], [[Individualized management]], [[Underdog advantage]], [[Conflict resolution]], [[Firing]], [[Team building]], [[Entrepreneurship]], [[Praise]], [[Incumbent disruption]], [[Negativity]], [[Imposter syndrome]]

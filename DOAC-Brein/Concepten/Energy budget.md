@@ -21,4 +21,4 @@ afleveringen: 1
 - Veel mensen doen het simpele wat we weten (verbinding, niet te veel eten) niet omdat we onszelf als molecuulmachine zien: 'meer brandstof erin' werkt dan niet, wat ontmoedigend is. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:54:39`
 
 ## Verwant
-[[Cortisol]], [[Gray hair]], [[Stress response]], [[Alcohol]], [[Purpose]], [[GDF15]], [[Exercise]], [[Ketogenic diet]], [[Diabetes]], [[Ketones]], [[Visceral fat]], [[NAD+]], [[Sickness behavior]], [[Alzheimer's disease]], [[Cancer metabolism]]
+[[Chronic fatigue syndrome]], [[Diabetes]], [[Amyloid hypothesis]], [[Urolithin A]], [[Nature exposure]], [[Warburg effect]], [[Coherence]], [[GDF15]], [[Cancer metabolism]], [[Visceral fat]], [[Intermittent fasting]], [[Exercise]], [[Energy resistance]], [[Red light therapy]], [[Depression]]

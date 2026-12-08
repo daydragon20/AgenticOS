@@ -15,4 +15,4 @@ afleveringen: 1
 - Hij gebruikt beroemdheid bewust als zakelijk middel, net als Dana White bij de UFC en Vince McMahon bij WWE. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `49:14`
 
 ## Verwant
-[[Mental health]], [[Short-term focus]], [[Self-acceptance]], [[Celebrity]], [[Relentlessness]], [[Self-awareness]], [[Parenting]], [[Repetition]], [[Anxiety]], [[Competitiveness]], [[Work-life balance]], [[Fear of failure]], [[Chaos as stability]], [[Family business]], [[Success]]
+[[Mental health]], [[Post-achievement emptiness]], [[Legacy]], [[Social media]], [[Deathbed regret]], [[Celebrity]], [[Relentlessness]], [[Family business]], [[Short-term focus]], [[Success]], [[Parenting]], [[Anxiety]], [[Work-life balance]], [[Competitiveness]], [[Chaos as stability]]

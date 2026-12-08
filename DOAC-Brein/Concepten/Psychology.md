@@ -1,13 +1,16 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 9
 ---
 # Psychology
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Menselijk gedrag volgt voorspelbare patronen, zoals verliesaversie, in crisis en in zaken. — [[0147 - FBI’s Top Hostage Negotiator The Art Of Negotiating To Get Whatever You W]]
+
+## Advies
+- **Leer je levensdoel kennen door actie, niet door piekeren.** — Je ontdekt wie je bent door je gedrag achteraf te onderzoeken. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:57:23`
 
 ## Inzichten
 - Zijn agressie is deels genetisch, geërfd van zijn gewelddadige vader; die is bij hem verdund door de vriendelijkheid van zijn moeder. Hij kanaliseert het nu in focus en drive. ⚠️ — [[0087 - The Rise, The Fall & The Rebuild Of True Geordie]] `06:47`
@@ -20,6 +23,10 @@ afleveringen: 5
 - Een gedachtenstem rechtvaardigt meestal de emotie die al aanwezig is. Emotie stuurt, 'reden' legitimeert achteraf. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `06:40`
 - Gedrag en 'persoonlijkheid' schommelen met stemming en omgeving: op maandag waardeer je discipline, vrijdagavond plezier; ook voor en na ejaculatie verschillen antwoorden op seksuele vragen sterk. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `23:46`
 - Eetgewoonten zijn emotioneel en komen uit de jeugd (voedsel als beloning); een therapeut kan duurzamer helpen dan een dieet. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `1:16:35`
+- Je ontdekt je levensdoel door te handelen en je gedrag achteraf te onderzoeken (revealed preferences), niet door alleen in je kamer na te denken. Antwoorden komen uit actie, vaak niet uit therapie; therapie is goed voor sommige problemen en nutteloos voor andere. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `16:39`
+- De mentaliteit die jackpots najaagt is dezelfde die ze weer verliest; voorbeelden uit Dubai van mensen die Luna verloren en een man die tientallen miljoenen won en nu blut is; Steven noemt Morgan Housels contrarian die het miljard weer verliest. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:35:20`
+- Kisin: Britten zien welvarende mensen vaak als parasieten (erfenis van de landed gentry), terwijl de meeste rijken waarde voor anderen hebben gecreëerd. Een attitudewissel naar het Amerikaanse 'bouwen en proberen' zou helpen. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `26:31`
+- De host citeert The Courage to Be Disliked: je trauma bepaalt niet je leven, maar je gebruikt wat gebeurde om een doel van nu te bereiken, zoals aandacht of sympathie van je moeder; slachtofferschap kan zo verslavend worden. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:51:34`
 
 ## Verwant
-[[Communication]], [[Parenting]], [[Marketing]], [[Mental health]], [[Validation]], [[Authenticity]], [[Creativity]], [[Trauma]], [[Resilience]], [[Happiness]], [[Empathy]], [[Sleep]], [[Boundaries]], [[Leadership]], [[Anxiety]]
+[[Communication]], [[Parenting]], [[Marketing]], [[Loneliness]], [[Authenticity]], [[Empathy]], [[Trauma]], [[Happiness]], [[Masculinity]], [[Resilience]], [[Mental health]], [[Negotiation]], [[Validation]], [[Anxiety]], [[Creativity]]

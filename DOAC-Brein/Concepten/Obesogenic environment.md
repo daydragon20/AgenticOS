@@ -18,4 +18,4 @@ afleveringen: 1
 - In Japanse scholen werkt wettelijk een gekwalificeerde voedingsdeskundige, is verwerkt eten verboden, wordt alles dagelijks vers gekookt, is meebrengen van lunch niet toegestaan, leren kinderen tot 80% vol te eten (hara hachi bu) en eten ze in kleine hapjes afwisselend van verschillende gerechten, wat de eetsnelheid vertraagt. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:00:23`
 
 ## Verwant
-[[Suicide risk]], [[Sarcopenia]], [[Unknown unknowns]], [[Obesity]], [[Addiction transfer]], [[Set point theory]], [[Exercise]], [[Comfort eating]], [[Diet culture]], [[Pancreatitis]], [[Semaglutide]], [[Gut health]], [[Bariatric surgery]], [[Trauma]], [[Satiety]]
+[[Gut health]], [[Comfort eating]], [[Addiction]], [[Adverse childhood experiences]], [[Yo-yo dieting]], [[Diet culture]], [[Longevity]], [[Pancreatitis]], [[Muscle mass]], [[Unknown unknowns]], [[Addiction transfer]], [[Stigma]], [[Trauma]], [[Exercise]], [[Public health policy]]

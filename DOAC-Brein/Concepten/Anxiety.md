@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 71
+afleveringen: 81
 ---
 # Anxiety
 
-*Komt voor in 71 aflevering(en).*
+*Komt voor in 81 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens het aangehaalde gezegde leven in de toekomst. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -68,6 +68,13 @@ afleveringen: 71
 - Volledig lichamelijke stressreactie die ook een waarschuwingssysteem is en iets zegt over wat je belangrijk vindt. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
 - Paniekaanvallen met hartkloppingen, droge mond, zweterige handen en duizeligheid die hij al zijn hele leven had. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 - Constant controleren en piekeren houdt je in fight-or-flight en schaadt slaap en herstel. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
+- Een van de emotionele risicos van de pil, naast depressie. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]]
+- Geen normale angst die na gevaar wegzakt, maar een spiraal waarin een schrikreactie wordt omgezet in verbale verhalen en controledrang en daardoor steeds erger wordt. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
+- Meest voorspelbare snelle winst van ketogeen eten volgens Ede, vaak binnen 3 dagen tot 3 weken. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
+- Gevolg van het vermogen de toekomst te simuleren; in het moment leven haalt de toekomstgerichte angst weg. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
+- Volgens Komisar preoccupatie met toekomstig verlies dat misschien nooit komt; depressie is preoccupatie met verlies in het verleden. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
+- Dezelfde lichamelijke opwinding kan als angst, onzekerheid of vastberadenheid worden ervaren; de betekenis bepaalt je actie. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
+- Een sport vol angst; hij had altijd angst en OCD die terugkomt bij stress. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 
 ## Advies
 - **Maak een lijstje van de taken van vandaag, ook kleine, en vink ze af als je uit evenwicht bent.** — Het herstelt momentum en geeft voldoening; je richt je op wat je kunt beheersen. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `40:00`
@@ -136,6 +143,19 @@ afleveringen: 71
 - **Zoek hulp bij paniekaanvallen en gebruik ademhalingsoefeningen.** — Het bleek angst en niet zijn hart. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `44:01`
 - **Zet je telefoon op bepaalde tijden uit en kijk niet naar social media vlak voor het slapen.** — Voortdurend reacties checken veroorzaakt angst en verstoort herstel en slaap. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `54:42`
 - **Daag gedachtevervormingen uit met cognitieve gedragstherapie.** — Voorkomt ruminatie en angst. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:27:03`
+- **Kalmeer acute angst met zintuiglijke verbeelding.** — Zintuiglijke verbeelding is een rechterhelft-activiteit en schakelt de verbale angstverhalen uit; cortisol en adrenaline zakken. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `29:01`
+- **Benader het angstige deel van jezelf als een bang dier.** — Bevechten verergert angst; vriendelijkheid laat het volume dalen. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `43:14`
+- **Gebruik het CAT-model: eerst kalmeren, dan maken, dan flow.** — Kalmeren stopt de spiraal; creëren schakelt angst uit en leidt naar transcendentie. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `40:34`
+- **Neem nieuwsgierigheid als je partner gespannen is, in plaats van te eisen dat die vertelt wat er is.** — Een bang dier wordt niet rustiger door op het af te rennen. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `32:43`
+- **Als je jezelf aanvalt vanwege angst, stop daarmee en vraag niet om 'weg' of 'omlaag' met chemie of dwang.** — Angst is geen kapotte machine maar een bang dier. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `40:34`
+- **Probeer bij stemmingsproblemen saffraan en bij angst theanine, ashwagandha, magnesium, GABA, middenrifademhaling of hypnose, voor je naar benzo's grijpt.** — Benzo's zijn verslavend, laten het brein ouder lijken en verhogen dementierisico. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `44:41`
+- **Leid je aandacht af van slaapzorgen, bijvoorbeeld door te lezen.** — Zorgen verergeren zelf slechte slaap. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:50:17`
+- **Zoek bij angst of depressie naar de relationele oorzaken, ook als er 'niets groots' gebeurde.** — Kleine-t-trauma's worden niet erkend maar zijn de oorzaak van veel angst en depressie. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `18:25`
+- **Oefen om hoge opwinding te herduiden als vastberadenheid in plaats van angst.** — Dezelfde lichamelijke staat kan als angst of als determinatie worden ervaren; de betekenis verandert je actie. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `55:13`
+- **Vervang het idee dat je niet mag ontspannen: ontvang je opwinding als bruikbare energie.** — Arousal heeft een functie en vraagt een andere betekenis, niet het weghalen ervan. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `56:47`
+- **Probeer hypnotherapie voor angst, slaap en rust.** — Het brengt zijn angst omlaag, helpt slapen en zorgt voor een rustiger staat; het onderbewuste luistert door. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:31:09`
+- **Haal social media weg voordat je aan een grote opgave werkt.** — Hij wil niet de hele dag aan zijn tegenstander denken en reacties lezen. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:36:53`
+- **Gebruik Google niet om een diagnose te stellen.** — Het maakt angstiger en geeft geen richting. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:42:33`
 
 ## Inzichten
 - Het aangehaalde gezegde: depressie is leven in het verleden, angst is leven in de toekomst, rust is leven in het heden. Steven ervoer dit zelf tijdens de meditatie. — [[0002 - E2 Happiness, Meditation & Weird Wins]] `35:08`
@@ -343,6 +363,26 @@ afleveringen: 71
 - Elke negatieve reactie lezen gaf hem angst en dwangmatig controleren: constant fight-or-flight, geen rust, herstel of goede slaap. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `51:34`
 - Terugspelen en piekeren veroorzaakt angst; cognitieve gedragstherapie daagt vervormingen (catastroferen, zwart-wit denken) uit door terug te praten: hoe waar is dit? Ook artsen zijn niet immuun. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:27:03`
 - Gevoelens van angst, somberheid en onrust zijn normaal en bijna onvermijdelijk; de gast wil het narratief veranderen en slecht voelen normaliseren in plaats van snel een pil voorschrijven. Ze meet haar leven niet aan geluk maar aan voldoening. ⚠️ — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:12:45`
+- Beck beschrijft angst als de meest voorkomende mentale gezondheidsuitdaging: ongeveer 284 miljoen klinisch diagnosticeerbare mensen, en in pandemiejaar 2020 steeg angst wereldwijd met 25%. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `16:19`
+- Mensen zijn de enige dieren die vaak zelfmoord plegen omdat taal ons een abstract toekomstbeeld laat maken dat erger is dan de dood zelf. ⚠️ — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `19:30`
+- Creativiteit kan angst uitschakelen, net zoals angst creativiteit uitschakelt; de twee werken als een schakelaar. Ze testte dit met cliënten en online groepen. ⚠️ — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `24:45`
+- Zintuiglijke verbeelding (een sinaasappel eten) haalt de aandacht uit verbale horrorverhalen, ontspant het lichaam, verlaagt cortisol, glucocorticoïden en adrenaline en geeft meer serotonine, dopamine en 'tend-and-befriend'-hormonen. ⚠️ — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `30:38`
+- Wie gekalmeerd is kan nieuwsgierig worden naar een gespannen partner in plaats van te eisen 'zeg wat er is'; een angstig dier wordt niet rustiger als je erop af rent. Zij noemt FBI-onderhandelaar Chris Voss, die zacht, nieuwsgierig en empathisch onderhandelt. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `32:13`
+- Angst bestrijden maakt het erger, omdat je het deel van jezelf aanvalt dat bang is; angst is geen kapotte machine maar een bang dier dat je kunt kalmeren zoals je een bange puppy zou benaderen. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `40:34`
+- In plaats van de situatie te controleren (bloemen kopen, ruzie maken) kun je het angstige deel in je lichaam opmerken en tegen het zeggen 'ik ben hier, ik hoor je'; het volume gaat dan merkbaar omlaag. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `43:14`
+- Het model CAT: Calm, Art, Transcendence. Eerst kalmeren, dan maken (kunst, een bedrijf, een podcast), dan flow en bevrijding. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `40:34`
+- Angstvermindering en mentale helderheid zijn de meest voorspelbare voordelen van ketogeen eten; de meeste mensen merken verbetering in angst binnen 3 dagen tot 3 weken. Stress van binnen (voeding) en van buiten (leven) moet beide aangepakt worden omdat hoge cortisol de hippocampus kan schaden. ⚠️ — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:40:44`
+- Kendall Jenner had post-COVID-angst door ontsteking in het brein; behandeling was een ontstekingsremmende combinatie, geen psychedelicum. Infecties zoals COVID kunnen de hersenen ontsteken. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `31:30`
+- Angst komt voort uit het vermogen de toekomst te simuleren, evolutie's grootste geschenk met een prijs; dieren voelen alleen angst in het moment. Een beetje van bepaalde genen is nuttig, te veel kost nageslacht. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:02:51`
+- Wie in het moment kan leven (mindful) en de toekomst loslaat, verliest zijn angst, want angst is volledig toekomstgericht. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:03:52`
+- Zorgen over slaap veroorzaken zelf slechte slaap, los van de eerdere slechte nacht; afleiding van die zorgen helpt. ⚠️ — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:50:17`
+- Te zelfgericht zijn (veel analyseren) hangt volgens Evy samen met meer angst en depressie; ze bedoelt niet arrogantie maar dat de buitenwereld vervaagt. ⚠️ — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:49:30`
+- Twijfel en neurotische energie kunnen nuttig zijn: had Greene als 20- of 34-jarige geweten dat het goed zou komen, dan was hij misschien lui geworden. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `2:39:16`
+- Stimulantia kunnen iemand functioneler en zelfs levensreddend maken, maar kunnen angst, paniek, depressie en groeiproblemen veroorzaken; de lange-termijngevolgen zijn volgens Komisar nog onzeker. ⚠️ — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `16:19`
+- ADHD is volgens Komisar 'een emmer' waarin mensen worden gegooid die onbehandelde angst hebben; echte behandeling is geen snelle oplossing maar diep werk aan wat iemand als kind meemaakte (verliezen, traumata). ⚠️ — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `17:54`
+- Depressie is preoccupatie met verlies in het verleden; angst is preoccupatie met toekomstig verlies dat misschien nooit komt. Beide gaan over verlies. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `18:56`
+- Dezelfde fysieke opwinding (meer norepinefrine, hogere hartslag) kan als angst, onzekerheid of vastberadenheid worden betekend; wat je erbij doet verandert met die betekenis. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `54:12`
+- Bij studenten met ernstige examenangst werden proeven gedaan waarin ze hoge opwinding leerden te duiden als vastberadenheid; ze oefenden dat als een vaardigheid tot het automatisch werd en konden daarna examens afleggen en cursussen vervolgen. Afstuderen betekent op de lange termijn honderdduizenden dollars hogere verdiensten. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `55:13`
 
 ## Protocollen
 - **Dagelijkse takenlijst als momentum-reset**: Schrijf op wat je vandaag gaat doen, ook menselijk kleine taken (hond uitlaten, eten halen) → Neem ook een werktaak en sport op (bv. contract afronden, naar de sportschool) → Vink elk item af tijdens de dag → Kijk aan het einde terug en zeg 'klaar' → Herhaal morgen hetzelfde — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `40:00`
@@ -365,6 +405,9 @@ afleveringen: 71
 - **Metacognitief schrijven tegen angst**: Pak papier en schrijf op wat je op dit moment het meest vreest. → Schrijf waarom het gebeurt. → Schrijf wat het ergste is dat kan gebeuren. → Schrijf wat je dan zou doen. → Herhaal dagelijks 10 minuten; houd een lopende lijst van angsten en een faallijst. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:23:26`
 - **Mentale stress: de nachtelijke gedachte parkeren**: Schrijf de gedachte die je wakker houdt op papier → Beloof je brein dat je er 's ochtends over nadenkt → Houd die belofte: denk de volgende ochtend echt na over de gedachte — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `58:18`
 - **Acuut angst verlagen**: Neem drie diepe, langzame ademhalingen → Loop 10 minuten → Vraag wat de angst zegt over wat je belangrijk vindt — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:06:35`
+- **Sinaasappel-oefening (zintuiglijke verbeelding)**: Merk eerst op wat angst met je lichaam en emoties doet → Sluit je ogen en stel je voor dat je een rijpe, zware sinaasappel vasthoudt → Ruik de citrus en bijt door de schil: voel het spuiten van citroenzuur en de bitterheid van het wit → Proef het sap, voel de draadjes en de textuur → Knijp een stuk uit en proef het volledig, slik en geniet van het zintuiglijke ervaren → Merk op hoe angst en spanning zakken — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `29:01`
+- **Angstig deel opmerken en geruststellen**: Merk op waar de angst in je lichaam zit → Zeg tegen dat deel dat je er bent en het ruimte geeft → Zeg dat het alles mag voelen en vertellen, dat je niet tegen het vecht en het niet wegstuurt → Ga eventueel naar een andere kamer om erbij te zitten → Schrijf op wat je voelt — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `43:14`
+- **CAT: Calm, Art, Transcendence**: Calm: kalmeer je angstige brein (benader het als een bang dier) → Art: maak iets, zoals kunst, een bedrijf of een podcast; ga erin op → Transcendence: flow waarin het zelfbesef wegvalt en creatie door je heen beweegt — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `40:34`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Happiness]], [[Authenticity]], [[Depression]], [[Social media]], [[Imposter syndrome]], [[Trauma]], [[Therapy]], [[Purpose]], [[Mental health]], [[Gratitude]], [[Sleep]], [[Grief]], [[Relationships]]
+[[Resilience]], [[Parenting]], [[Happiness]], [[Social media]], [[Depression]], [[Trauma]], [[Authenticity]], [[Sleep]], [[Purpose]], [[Imposter syndrome]], [[Mental health]], [[Communication]], [[Therapy]], [[Grief]], [[Gratitude]]

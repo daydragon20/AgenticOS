@@ -20,4 +20,4 @@ afleveringen: 2
 - Hormoontherapie is geen kwestie van leeftijd maar van symptomen en doelen; ook na bevalling en tijdens borstvoeding zit je hormonaal in menopauzale range (genitourinair syndroom van lactatie), met droogte, pijn en libidoverlies. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `39:18`
 
 ## Verwant
-[[Estrogen]], [[Testosterone]], [[Menopause]], [[Perimenopause]], [[Women's Health Initiative]], [[Sarcopenia]], [[Creatine]], [[Visceral fat]], [[Sleep]], [[Fiber]], [[Protein]], [[Insulin resistance]], [[Inflammation]], [[Vitamin D]], [[Intermittent fasting]]
+[[Women's Health Initiative]], [[Estrogen]], [[Menopause]], [[Perimenopause]], [[Testosterone]], [[Strength training]], [[Vitamin D]], [[Sleep]], [[Menopause toolkit]], [[Muscle mass]], [[Gut microbiome]], [[Fiber]], [[Visceral fat]], [[Intermittent fasting]], [[Meditation]]

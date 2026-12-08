@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 12
 ---
 # Productivity
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Je tijd goed gebruiken voor betekenisvolle dingen en voor geluk, niet puur economische output. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]]
 - Output en efficiëntie als levensdoel; volgens Burkeman raak je daarmee juist betekenis kwijt en word je drukker. — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]]
 - Minder slaap geeft niet meer productiviteit; slaap is het beste 'geïnjecteerde risicokapitaal'. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]]
 - Op eigen tempo en met gelijkwaardige afspraken werken in plaats van meebewegen met de snelheid van de maatschappij. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]]
+- Door krimpende beroepsbevolking is productiviteitswinst via robots en AI nodig om economische groei te behouden. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]]
 - Je inkomen volgt grotendeels je productiviteit; onderwijs en civiliteit zijn de basis. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 
 ## Advies
@@ -21,6 +22,9 @@ afleveringen: 9
 - **Als bedrijf: prioriteer slaap van medewerkers.** — Het levert productiviteit en minder ziekteverzuim op. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `35:40`
 - **Spreek bij een nieuw project of partnerschap af wat je levert, en wees duidelijk over verwachtingen.** — Verwachtingen zijn de wortel van onvrede in zaken en relaties. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `1:24:31`
 - **Stel jezelf een expliciet welzijnsdoel naast je resultaatdoel.** — Zo kun je het langer en effectiever volhouden. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `30:15`
+- **Ken je eigen werklimiet en blijf ongeveer binnen 15 tot 20 procent daarvan.** — Wie veel verder gaat, loopt vast. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:39:10`
+- **Vraag jezelf elke ochtend wat je kunt doen om je dag en die van anderen beter te maken.** — Een haalbare dagschaal die protocollen een echt perspectief geeft. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:30:24`
+- **Werk in blokken per onderwerp om minder te schakelen.** — Constant schakelen maakt hoofdpijn en kost plezier. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `50:21`
 - **Wees je eigen belangrijkste bezit: verkoop jezelf beter.** — De top verdient een veelvoud van het gemiddelde. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `24:05`
 - **Maak je werk en je passie dezelfde zaak, maar vergeet het geld niet.** — Voorbij het basisniveau is er weinig verband tussen inkomen en geluk. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `49:34`
 - **Zet AI-agents in voor saaie taken en nieuwe mogelijkheden.** — Je doet dingen die je anders nooit deed en houdt tijd voor werk op hoger niveau. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `41:36`
@@ -41,6 +45,10 @@ afleveringen: 9
 - Echte productiviteit zit in bijvoorbeeld één rustig uur in de ochtend (het perfecte e-mailtje, de perfecte call, een concept voor je boek, of koffie met je partner) en niet in de uren waarin je gewoon verbruikt wordt. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `23:28`
 - Mo beweert dat 80% van wat je op werk doet, bedoeld is om te laten zien dat je er bent; slechts 20% haalt echt de cijfers. Je kunt 100-110% van je target halen met minimale inspanning, eerlijk naar je werkgever. ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `29:12`
 - Bij Google stuurde Mo in 12 jaar maar vier e-mails zelf: wie een mail start krijgt er een berg terug. Zaken regelde hij met telefoon, wandelgesprekken, wekelijkse reviews en menselijk contact; bijna niets hoeft de flow in het weekend te onderbreken en kan wachten tot het maandagoverleg. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `24:31`
+- Mensen hebben een 'groef' van energie die je ongeveer 4 tot 5 jaar in kaart kunt brengen; je kunt er 15 tot 20 procent van afwijken, extremer leidt tot problemen. Huberman kan 12 uur per dag werken, vijf of zes dagen per week, met een vrije zondag. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:39:10`
+- Constant schakelen tussen bedrijven (vroeger ± 30 keer per dag) maakt hem ellendig; hij plant nu in blokken zodat hij één onderwerp tegelijk kan afmaken. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `50:21`
+- Ontwikkelde landen krimpen demografisch: te weinig kinderen, een omgekeerde piramide met meer ouderen. Robots en AI moeten het productiviteitsgat vullen dat daardoor ontstaat. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `21:53`
+- Het AlphaGo-voorbeeld: de kampioen verloor van de machine, speelt nu tegen machines en is daardoor beter tegen mensen. Mensen kijken liever naar mensen, maar in werk telt productiviteit. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `1:17:49`
 - Als je weinig hebt, is jezelf je enige bezit; inkomen volgt productiviteit en een kleine extra investering in vaardigheid kan grote meerwaarde geven, omdat de top premies krijgt die een veelvoud van het gemiddelde zijn. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `23:34`
 - Vaardigheden worden in verschillende industrieen heel verschillend gewaardeerd; dezelfde vaardigheid (rijden) levert als Uber-chauffeur en als chauffeur van Dalio iets anders op (Steven's voorbeeld). — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `26:10`
 - Geluk heeft weinig verband met geld voorbij het basisniveau; je 'pull' en natuur tellen, maar geld mag je niet vergeten. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `49:03`
@@ -48,4 +56,4 @@ afleveringen: 9
 - AI-agents nemen vervelend werk over; Cuban las voor het eerst in 25 jaar weer non-fictie. Agents maken meer mogelijk, wat nieuwe business en nieuwe banen oplevert. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `41:04`
 
 ## Verwant
-[[Parenting]], [[Gratitude]], [[Meditation]], [[Sleep]], [[Focus]], [[Entrepreneurship]], [[Emotional regulation]], [[Creativity]], [[Resilience]], [[Company culture]], [[Burnout]], [[Stress]], [[Identity]], [[Self-awareness]], [[Happiness]]
+[[Gratitude]], [[Sleep]], [[Meditation]], [[Parenting]], [[Burnout]], [[Focus]], [[Entrepreneurship]], [[Relationships]], [[Emotional regulation]], [[Creativity]], [[Company culture]], [[Resilience]], [[Stress]], [[Happiness]], [[Longevity]]

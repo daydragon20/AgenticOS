@@ -16,4 +16,4 @@ afleveringen: 1
 - **Eén stap tegelijk bij paniek voor een zware taak**: Doe alleen de eerstvolgende kleine stap, zoals klaarmaken. → Ga naar beneden en kijk hoe het voelt. → Stap in de auto en reis naar de locatie, kijk opnieuw hoe het voelt. → Pas op de plek zelf beslissen over de volgende stap; hoef je niet het geheel te overzien. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]] `47:06`
 
 ## Verwant
-[[Comfort zone]], [[Emotional suppression]], [[Exercise]], [[Avoidance]], [[Distraction]], [[PTSD]], [[Anxiety]], [[Trauma]], [[Resilience]], [[Algorithm]], [[Shame]], [[Fight or flight]], [[Social support]], [[Therapy]], [[Entrepreneurship]]
+[[Addiction]], [[Emotional suppression]], [[Therapy]], [[Social media]], [[Cancel culture]], [[Entrepreneurship]], [[Algorithm]], [[Exercise]], [[Relationship]], [[Anxiety]], [[Trauma]], [[Distraction]], [[Fight or flight]], [[Shame]], [[Social support]]

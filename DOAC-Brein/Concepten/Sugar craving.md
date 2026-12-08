@@ -24,4 +24,4 @@ afleveringen: 1
 - **Zinnen voor verboden eten**: Zeg: 'ik kan elke dag chocola hebben, voor de rest van mijn leven'. → Zeg: 'ik kies ervoor nee te zeggen en ik kies ervan te houden'. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `1:02:15`
 
 ## Verwant
-[[Subconscious mind]], [[Belief]], [[Childhood conditioning]], [[Learned helplessness]], [[Self-labeling]], [[Pornography]], [[Repetition]], [[Infidelity]], [[Hypnosis]], [[Emotion versus logic]], [[Parent-child dynamic in relationships]], [[Intimacy]], [[Eroticism]], [[Affirmation]], [[Self-sabotage]]
+[[Fantasy]], [[Parent-child dynamic in relationships]], [[Self-worth]], [[Affirmation]], [[Infidelity]], [[Familiarity bias]], [[Self-labeling]], [[Childhood conditioning]], [[Eroticism]], [[Erectile dysfunction]], [[Needs in relationships]], [[Pornography]], [[Learned helplessness]], [[Self-esteem]], [[Repetition]]

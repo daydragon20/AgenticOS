@@ -15,4 +15,4 @@ afleveringen: 1
 - Trump zegt dat een verkeerde afslag in de modder Kyiv redde; Zelenskyy zegt dat dit onjuist is: Rusland bereikte Kyiv, verloor honderden voertuigen en had volgens hem 300-400.000 man nodig, het dubbele, omdat bezette steden bewaakt moeten worden. ⚠️ — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:07:27`
 
 ## Verwant
-[[Forgiveness]], [[Information warfare]], [[Ceasefire]], [[Grief]], [[Energy ceasefire]], [[Air defense]], [[Leadership under pressure]], [[Nuclear deterrence]], [[Disinformation]], [[Resilience]], [[Crisis management]], [[Family]], [[Security guarantees]], [[Empire]], [[Justice]]
+[[Family]], [[Disinformation]], [[Security guarantees]], [[Forgiveness]], [[Leadership under pressure]], [[Ceasefire]], [[Identity]], [[Sanctions]], [[Justice]], [[Nuclear deterrence]], [[Grief]], [[Resilience]], [[Deterrence]], [[Energy ceasefire]], [[Empire]]

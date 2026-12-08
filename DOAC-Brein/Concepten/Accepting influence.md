@@ -16,4 +16,4 @@ afleveringen: 1
 - De enige manier om invloed te hebben in een relatie is zelf invloed van je partner toe te laten: wees flexibel en luister. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:53:21`
 
 ## Verwant
-[[Cortisol]], [[Oxytocin]], [[Conflict management]], [[Compromise]], [[Loneliness]], [[Slaap]], [[Gridlock]], [[Communication]], [[Stonewalling]], [[Turning toward]], [[Attunement]], [[Perpetual problem]], [[Sexual intimacy]], [[Shared meaning]], [[Physical touch]]
+[[Bid for connection]], [[Repair attempt]], [[Flooding]], [[Commitment]], [[Social epidemiology]], [[Compromise]], [[Attunement]], [[Empathy]], [[Slaap]], [[Gridlock]], [[Attachment style]], [[Oxytocin]], [[Gender roles]], [[Communication]], [[Active listening]]

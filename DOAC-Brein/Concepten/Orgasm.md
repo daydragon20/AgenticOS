@@ -23,4 +23,4 @@ afleveringen: 1
 - Een orgasme is een klim naar de top met stimulerend en remmend pad, vergelijkbaar met een ballon met een gaatje: ritme moet constant blijven. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:21:44`
 
 ## Verwant
-[[Cortisol]], [[Penile health]], [[Mindfulness]], [[Foreplay]], [[Relationships]], [[Ouderschap & opvoeding]], [[Masturbation]], [[Post-nut clarity]], [[Sleep]], [[Pornography]], [[Lubricant]], [[Squirting]], [[Pelvic floor]], [[Endocrine disruptors]], [[Testosterone]]
+[[Sleep]], [[Lubricant]], [[Sex education]], [[Voeding]], [[Relationships]], [[Sexual communication]], [[Refractory period]], [[Masturbation]], [[Post-nut clarity]], [[Trauma]], [[Spontaneous desire]], [[Sex therapy]], [[Erectile dysfunction]], [[Sperm count]], [[Clitoris]]

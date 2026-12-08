@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 26
+afleveringen: 29
 ---
 # Self-worth
 
-*Komt voor in 26 aflevering(en).*
+*Komt voor in 29 aflevering(en).*
 
 ## Hoe gasten het zien
 - Wie zichzelf niet waardig vindt, zoekt geluk bij anderen en blijft ontevreden in relaties. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -27,6 +27,8 @@ afleveringen: 26
 - Steven en Ashley herkennen dat eigenwaarde via werk en succes wordt gevoed, wat volgens Steven een illusie is die stabiliteit geeft. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]]
 - Een innerlijk gevoel van waarde dat anderen aanvoelen; je kunt het niet faken en niet buiten jezelf vinden. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]]
 - Zelfwaarde moet uit meerdere emmers komen, niet alleen uit werk. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
+- Volgens Lyon is het gevoel dat je het waard bent de kern van of mensen een plan uitvoeren; zonder dat saboteren ze zichzelf. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
+- Emma geeft weinig om meningen van anderen omdat ze haar eigen oordeel hoog waardeert. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
 - Je zelfwaarde is iets wat je zelf bepaalt en mag opkrikken, desnoods door tegen jezelf te liegen; er bestaan geen waardeloze mensen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -150,6 +152,14 @@ afleveringen: 26
 - Wie steeds eenmalige contacten met wisselende partners zoekt, is vaak bang voor intimiteit en voelt zich niet lief te hebben: 'je kunt me niet ontslaan, ik ga zelf'. Werk aan zelfwaarde en word kiezer in plaats van gekozen. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `34:43`
 - Een defensiemechanisme stopt iets ongezonds in iets dat gezond oogt: zelfwaarde in succes, woede in boksen of chirurgie. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:07:15`
 - Een gezonde relatie heeft ongeveer 20 positieve interacties per negatieve (in slechte tijden 5 op 1); zelfwaarde werkt als bank met deposito's die je ook voor jezelf moet maken. ⚠️ — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:10:21`
+- Of mensen een plan uitvoeren hangt volgens Lyon af van het gevoel waardig te zijn; wie zichzelf niet de moeite waard vindt, saboteert zichzelf. Dat gevoel moet eerst worden aangepakt voor verandering plaatsvindt. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `09:24`
+- Drukke CEO's stellen testen uit (3 tot 6 maanden) maar doen ze uiteindelijk, omdat hun gezondheid de gemeenschappelijke noemer is; Lyon onderscheidt archetypes: de CEO, de teleurgestelde met 13 artsen achter de rug en wie worstelt met waardigheid door oud trauma. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `16:33`
+- Een echte therapeutische relatie is geen transactie; sommige mensen hebben pijn of angst nodig om te veranderen, maar je kunt de afbraak voor zijn. Ze zoekt zwakke plekken en vermogen van de patiënt. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `24:20`
+- Richard Reeves noemt zelfmoord de belangrijkste doodsoorzaak onder jonge mannen en dat mannen in afscheidsbrieven vaak 'waardeloos' en 'nutteloos' gebruiken; wie zijn waarde aan geld koppelt loopt dus groot risico bij verlies van inkomen. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:37:57`
+- Prejudice is echt maar je weet zelden of het jou overkomt; Emma voelde haar achtergrond als voordeel omdat ze de enige met een ander perspectief was en altijd om haar mening werd gevraagd. Het hoeft jouw probleem niet te zijn. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:37:56`
+- Race beleef je in de VS anders dan in Londen; Emma is dankbaar dat ze in Londen opgroeide met een ander gevoel over zichzelf. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:39:28`
+- Minder geven om wat anderen denken komt bij Emma uit hoge eigenwaarde: wat zij van zichzelf vindt weegt zwaarder dan andermans mening. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:41:02`
+- Zich zeer geliefd voelen door familie en partner geeft Emma een enorme capaciteit om te geven en te leren; ze voelt zich veilig om risico's te nemen. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `02:03:20`
 - Hij noemt zichzelf niet geweldig; hij gelooft dat iedereen hetzelfde potentieel heeft en dat sommigen er door omstandigheden van beroofd worden. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:11:45`
 - Zelfwaarde: ken je marktwaarde in je peer-groep, zoals een running back weet welke contracten bij zijn positie horen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:18:30`
 - Als je geen hoge zelfwaarde voelt, mag je desnoods tegen jezelf liegen; je brein is niet zo slim als je denkt en jij bepaalt je zelfwaarde. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:19:34`
@@ -161,4 +171,4 @@ afleveringen: 26
 - **Lijst voor zelfwaarde buiten werk**: Maak twee kolommen → Kolom 1: wat anderen het meest waarderen aan je, los van werk → Kolom 2: wat jij aan jezelf waardeert dat anderen niet zien → Zoek kleine dingen (humor, kalm blijven, opletten op je partner) → Let vaker op deze gebieden — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:08:50`
 
 ## Verwant
-[[Resilience]], [[Addiction]], [[Authenticity]], [[Relationships]], [[Grief]], [[Creativity]], [[Leadership]], [[Work-life balance]], [[Entrepreneurship]], [[Social media]], [[Exercise]], [[Communication]], [[Vulnerability]], [[Therapy]], [[Forgiveness]]
+[[Resilience]], [[Parenting]], [[Addiction]], [[Relationships]], [[Leadership]], [[Authenticity]], [[Social media]], [[Work-life balance]], [[Therapy]], [[Communication]], [[Exercise]], [[Creativity]], [[Grief]], [[Trauma]], [[Entrepreneurship]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - **Eigen stressinventarisatie (Limit)**: Maak een eerlijke lijst van alle stressoren van de vorige week → Vraag bij elke: heb ik dit nodig? → Beperk wat kan (reisroute, vrienden, junkfood, zelfopgelegde regels) → Schrap of delegeer en fase de rest uit — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `33:20`
 
 ## Verwant
-[[Meetings]], [[Comfort zone]], [[Scarcity vs abundance]], [[Purpose]], [[Relationships]], [[Grief]], [[Artificial intelligence]], [[Intuition]], [[Communication]], [[Social connection]], [[Boundaries]], [[Sleep]], [[Time]], [[Parenting]], [[Creativity]]
+[[Noise]], [[Priorities]], [[Gratitude]], [[Status]], [[Focus]], [[Limit, learn, lesson]], [[Body scan]], [[Panic]], [[Sleep]], [[Meetings]], [[Parasympathetic nervous system]], [[Pareto principle]], [[Longevity]], [[Relationships]], [[Anticipation of threat]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Reserve bouw je op met beweging, cognitieve betrokkenheid en door roken en overmatig alcoholgebruik te vermijden. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `45:25`
 
 ## Verwant
-[[Myokines]], [[Alcohol]], [[Green exercise]], [[Sedentary behavior]], [[Social connection]], [[Sleep]], [[Alzheimer's disease]], [[Exercise snacks]], [[Hippocampus]], [[Habit formation]], [[Mediterranean diet]], [[Endocannabinoid system]], [[Depression]], [[Neurogenesis]], [[Cognitively challenging exercise]]
+[[BDNF]], [[Mediterranean diet]], [[Sleep]], [[Habit formation]], [[Green exercise]], [[Myokines]], [[Neurogenesis]], [[Hunter-gatherer lifestyle]], [[Cognitively challenging exercise]], [[Air pollution]], [[Physical activity]], [[Alcohol]], [[Sedentary behavior]], [[Exercise snacks]], [[Alzheimer's disease]]

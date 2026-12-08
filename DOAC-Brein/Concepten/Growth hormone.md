@@ -18,4 +18,4 @@ afleveringen: 3
 - Autophagy, waarvoor in 2016 een Nobelprijs werd gegeven, breekt oud, kapot eiwit in cellen af tijdens vasten. Groeihormoon stijgt (na 2-3 dagen vasten ongeveer vijfvoudig) en bouwt daarna nieuw eiwit op: vernieuwing. Het lijkt gelinkt aan alzheimer, kanker en veroudering, maar dat is volgens Fung nog data in ontwikkeling. ⚠️ — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `58:24`
 
 ## Verwant
-[[Dopamine]], [[Longevity]], [[Alcohol]], [[Heart rate variability]], [[Exercise]], [[Sleep]], [[Motivation]], [[Gratitude]], [[Blue light]], [[Cortisol]], [[Insulin resistance]], [[Intermittent fasting]], [[Sauna]], [[Emotional regulation]], [[Competition]]
+[[Longevity]], [[Dopamine]], [[Gratitude]], [[Heart rate variability]], [[Blue light]], [[Sleep]], [[Exercise]], [[Alcohol]], [[Motivation]], [[Intermittent fasting]], [[Cortisol]], [[Insulin resistance]], [[Behavior change]], [[Board of directors]], [[Focus]]

@@ -24,4 +24,4 @@ afleveringen: 1
 - Een rijk leven overkomt je niet: je moet het ontwerpen. Door geld in te zetten kun je taken die je niet wilt (zoals wassen of bagage) oplossen en je ideale week intentioneel inrichten. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `1:34:12`
 
 ## Verwant
-[[Emergency fund]], [[Impulsiviteit]], [[Conscious spending plan]], [[Income growth]], [[Fees]], [[Index fund]], [[Compound interest]], [[Target date fund]], [[Carrière & werk]], [[Prenup]], [[Opportunity cost]], [[Cryptocurrency]], [[Diversificatie]], [[Trader vs investor]], [[Scarcity of skills]]
+[[Cryptocurrency]], [[Emergency fund]], [[Status]], [[Automatisering]], [[Prenup]], [[Fees]], [[Conscious spending plan]], [[Compound interest]], [[Scarcity of skills]], [[Buy vs rent]], [[Trader vs investor]], [[Opportunity cost]], [[Index fund]], [[Income growth]], [[Carrière & werk]]

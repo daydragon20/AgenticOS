@@ -13,4 +13,4 @@ afleveringen: 1
 - Vrienden en kennissen die de documentaires zagen, adviseerden hem een gewone baan te nemen en niets groots meer te proberen; hij kiest bewust voor het andere pad, omdat hij daar trots op kan zijn, ook als het mislukt. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `39:54`
 
 ## Verwant
-[[Restitution]], [[Powerlessness]], [[Mental health]], [[Transparency]], [[Delegation]], [[Relationships]], [[Misinformation]], [[Insecurity]], [[Uncertainty]], [[Cash flow]], [[Sunk cost fallacy]], [[Self-awareness]], [[Defensiveness]], [[PTSD]], [[Need for validation]]
+[[Shortcut]], [[Influencer marketing]], [[Status]], [[Mental health]], [[Fraud]], [[Remorse]], [[Focus]], [[Investor relations]], [[Pride]], [[Transparency]], [[Relationships]], [[Crisis management]], [[Humility]], [[Product-market fit]], [[Accountability]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Aura gaat ook over lichaam en stem: ruimte innemen (meer ruimte tussen oren en schouders, torso en armen), micro-bewegingen, en je 'maximum resonance point': spreken op de uitademing, op de laagste natuurlijke toon, klinkt kalm en trots. Angstig praten gaat hoger en sneller. ⚠️ — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `2:09:47`
 
 ## Verwant
-[[Contamination narrative]], [[Loneliness]], [[Artificial intelligence]], [[Dream killing]], [[Boundaries]], [[Behavioral interviewing]], [[Archetype]], [[Psychological safety]], [[Growth mindset]], [[Peak-end effect]], [[Redemption narrative]], [[Self-narrative]], [[Charisma]], [[Vulnerability]], [[Locus of control]]
+[[Conversation]], [[Archetype]], [[Psychological safety]], [[Vulnerability]], [[Curiosity]], [[Conversation levels]], [[Eye contact]], [[Small talk]], [[Contamination narrative]], [[Behavioral interviewing]], [[Active listening]], [[Self-narrative]], [[Peak-end effect]], [[Redemption narrative]], [[Artificial intelligence]]

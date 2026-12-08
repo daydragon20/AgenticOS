@@ -25,4 +25,4 @@ afleveringen: 1
 - **Weerstand klein maken (podcast-voorbeeld)**: Schrijf alle redenen op waarom het niet kan. → Noem je droomgast en zoek wie daaraan voorafgaat tot je bij je buurman uitkomt. → Interview de buurman 20 minuten en speel het voor 20 mensen. → Of start 100 dagen een blog onder een pseudoniem. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `27:32`
 
 ## Verwant
-[[Cul-de-sac]], [[Sunk cost]], [[Purpose]], [[Stuck]], [[Artificial intelligence]], [[Consistency]], [[Smallest viable audience]], [[Authenticity]], [[Perfectionism]], [[Tension]], [[Entanglement]], [[Pick yourself]], [[Traction]], [[Imposter syndrome]], [[Problem versus situation]]
+[[The Dip]], [[Pick yourself]], [[Authenticity]], [[Status]], [[Traction]], [[Consistency]], [[Cul-de-sac]], [[Entanglement]], [[Buridan's donkey]], [[Smallest viable audience]], [[Affiliation]], [[Regret]], [[Imposter syndrome]], [[Stuck]], [[Tension]]

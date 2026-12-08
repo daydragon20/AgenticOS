@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 4
 ---
 # Brain development
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - De hersenen ontwikkelen zich vanaf voor de geboorte tot in volwassenheid onder invloed van de emotionele omgeving. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]]
@@ -18,6 +18,9 @@ afleveringen: 2
 - Het brein ontwikkelt zich tot ongeveer 30; de rationele delen rijpen rond 25 tot 30, bij sommige mannen tot 32. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `43:39`
 - Rond 17 jaar individualiseren ongeveer een op vier mensen (leiders), drie op vier blijven semi-afhankelijk van sterke figuren. ⚠️ — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `53:56`
 - Tussen ongeveer 19 en 25 jaar jaagt het brein op status om een partner te vinden; daarna volwassen worden betekent beseffen dat dat leeg is. In de dertiger jaren rijpen we en kijken we meer naar waarden, vriendschap en kwaliteit van leven. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:05:20`
+- Meisjes rijpen sneller: hun prefrontale cortex zou 18 maanden voorlopen op die van jongens; Richard Reeves stelt voor om jongens een jaar later te laten starten (red-shirting). In het VK zou 70% van de meisjes klaar zijn voor school op vijfjarige leeftijd, minder jongens. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `13:00`
+- Vaders zijn vanaf de geboorte cruciaal: menselijke baby's worden maanden te vroeg geboren (smalle bekkenopening door tweevoeterigheid en grote hersenen), en in de eerste maanden groeit de prefrontale cortex het snelst; die hangt af van sensorische input zoals aanraking en geur. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:16:17`
+- Mensen die veel daten zonder binden zijn vaak avoidant (dismissing of fearful). Een vroeg onveilige omgeving beïnvloedt de prefrontale cortex: minder grijze/witte massa, minder neuronen en lagere baseline-neurochemie voor sociale beloning. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:45:14`
 
 ## Verwant
-[[Acceptance]], [[Trauma]], [[Healthy anger]], [[Awareness]], [[Big T trauma]], [[Small t trauma]], [[Limiting belief]], [[Psychoneuroimmunology]], [[Attachment]], [[Authenticity]], [[Trauma-triggering]], [[Creativity]], [[Compassion]], [[ADHD]], [[Workaholism]]
+[[Trauma]], [[Social media]], [[Parenting]], [[Addiction]], [[Self-worth]], [[ADHD]], [[Acceptance]], [[Attachment]], [[Dopamine]], [[Habit formation]], [[Motivation]], [[Self-esteem]], [[Depression]], [[Self-compassion]], [[Mental health]]

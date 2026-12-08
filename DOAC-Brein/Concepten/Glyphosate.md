@@ -13,4 +13,4 @@ afleveringen: 1
 - In de VS wordt glyfosaat op tarwe gespoten om te drogen; hij meent dat het de darmflora en de bacterieachtige mitochondria kan schaden (mitochondriaal toxine). ⚠️ — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `52:10`
 
 ## Verwant
-[[Metformin]], [[Oxytocin]], [[Myokines]], [[Alcohol]], [[Homocysteine]], [[Exercise]], [[Ketogenic diet]], [[Visceral fat]], [[Continuous glucose monitor]], [[Gamma oscillation]], [[Social connection]], [[APOE4]], [[Sleep]], [[Microglia]], [[Gluten]]
+[[Beta amyloid]], [[BDNF]], [[Continuous glucose monitor]], [[Glymphatic system]], [[Sleep]], [[Omega-3]], [[Blood sugar]], [[Gluten]], [[Gamma oscillation]], [[Myokines]], [[Metformin]], [[Gut microbiome]], [[Synaptic pruning]], [[Oxytocin]], [[Visceral fat]]

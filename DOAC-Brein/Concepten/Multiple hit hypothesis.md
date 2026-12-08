@@ -13,4 +13,4 @@ afleveringen: 1
 - Multiple hit hypothesis: 'wat je niet doodt maakt je sterker' is volgens Conti in elk opzicht fout. Wat niet doodt maakt vaak zwakker; elk trauma verhoogt de kans dat een volgende, zelfs mildere gebeurtenis alsnog hersenveranderingen veroorzaakt. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `24:02`
 
 ## Verwant
-[[Opioid]], [[Neuroplasticity]], [[Biological age]], [[Post-trauma syndrome]], [[Self-soothing]], [[Otherness]], [[Chronic trauma]], [[Sleep]], [[Victimhood]], [[Cognitive blind spot]], [[Self-talk]], [[Life narrative]], [[Amygdala]], [[Acute trauma]], [[Trauma]]
+[[Addiction]], [[Vicarious trauma]], [[Inflammation]], [[Sleep]], [[Curiosity]], [[Intergenerational trauma]], [[Limbic system]], [[Amygdala]], [[Acute trauma]], [[Trauma]], [[Chronic trauma]], [[Shame]], [[Repetition compulsion]], [[Self-talk]], [[Biological age]]

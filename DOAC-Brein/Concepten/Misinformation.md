@@ -1,15 +1,17 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Misinformation
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - In een crisis ontstaan geruchten en complottheorieen; je moet ze tegelijk weerleggen en goede besluiten nemen. — [[0121 - Matt Hancock Opens Up About His Affair, Mistakes & The Pandemic]]
 - Door AI wordt het maken van nepartikelen, nepvideo's en nepdocumentaires nagenoeg gratis. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]]
 - Zekerheid verkopen in een onzeker gebied; sluipende desinformatie is gevaarlijker dan openlijke leugens. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
+- Overvloed aan junkinformatie vol angst en woede; meer informatie betekent niet meer waarheid. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
+- AI maakt perfecte desinformatie mogelijk; algoritmes die op aandacht optimaliseren vergroten uitersten. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]]
 - AI maakt feiten vager; mensen moeten leren wat ze horen te controleren, ook met behulp van AI. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - Shawn heeft afleveringen niet uitgezonden omdat hij twijfelde aan de feiten, om geen medische beslissingen op onwaarheid te laten baseren. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 
@@ -17,6 +19,10 @@ afleveringen: 8
 - **Check eerst of een verhaal over een crisis klopt voordat je er een les uit trekt.** — Het risico is dat je de verkeerde lessen trekt als een verhaal in het publieke narratief zit maar niet waar is. — [[0121 - Matt Hancock Opens Up About His Affair, Mistakes & The Pandemic]] `57:29`
 - **Weerleg valse geruchten direct en steeds opnieuw, feitelijk.** — In een crisis ontstaan complottheorieen; je moet ze neerslaan en toch goede besluiten blijven nemen. — [[0121 - Matt Hancock Opens Up About His Affair, Mistakes & The Pandemic]] `1:12:35`
 - **Toets een gezondheidsclaim aan bestaande kennis en wees wantrouwig bij zekerheid.** — Echte wetenschap is genuanceerd. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:09:14`
+- **Ga op informatiedieet: neem minder informatie in, let op de kwaliteit en geef jezelf tijd om te verwerken.** — Meer informatie betekent niet meer waarheid; veel is junk vol woede en angst. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `26:20`
+- **Vertrouw op instituties die informatie verifieren, niet op losse video's of berichten.** — Video's zijn niet langer technisch betrouwbaar; instituties zijn de basis van vertrouwen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `52:30`
+- **Verspreid niets als je niet zeker weet dat het waar is, zeker als het tot geweld kan aanzetten.** — Wie veel bereik heeft draagt verantwoordelijkheid, zoals een hoofdredacteur. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:32:24`
+- **Controleer beweringen voordat je ze herhaalt.** — Een samenleving heeft gedeelde feiten nodig; AI maakt perfecte desinformatie mogelijk. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `08:17`
 - **Gebruik AI om slimmer te worden, niet om je denkwerk uit te besteden.** — Wie AI lui gebruikt wordt niet beter; AI moet je intelligentie vergroten. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:54:30`
 - **Verbeter je vermogen om informatie te controleren.** — AI zal feiten vervagen en de waarheid vertroebelen. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:54:30`
 - **Vraag een nieuwe gast waarom een opvallende uitspraak zomaar opkomt als die niet bij het gesprek past.** — Een uitspraak uit het niets kan een ingevoegd narratief zijn. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `31:43`
@@ -43,9 +49,17 @@ afleveringen: 8
 - Een claim hoef je niet te hebben weerlegd om hem te wantrouwen: wie ingaat tegen vastgestelde volksgezondheidsstandaarden moet goede redenen hebben. Stellig beweren dat hoofdpijn komt door gebrek aan roze Himalayazout (Gary Brecka) negeert de vele andere oorzaken. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:08:44`
 - De zekerheid zelf is de desinformatie: een goede arts zegt vaak 'ik weet het niet' of 'het hangt ervan af', en dat kost vertrouwen. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:10:17`
 - Zijn missie kwam uit frustratie over steeds dezelfde gesprekken met patiënten die hun beperkte geld aan smoothies of supplementen uitgeven; via social media bereikt hij beleid en volksgezondheid. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:30:38`
+- Informatie is niet gelijk aan waarheid: de meeste informatie is junk, vergelijkbaar met voedsel; overvloed aan informatie vol woede en angst, door de strijd om aandacht, is niet goed voor ons. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `25:18`
+- Informatie dient vooral om te verbinden, niet om waarheid te vertellen; waarheid is duur, ingewikkeld en pijnlijk, daarom verbindt fictie, fantasie en angst mensen makkelijker dan waarheid. Een politicus die de hele waarheid over zijn natie zegt, wint zelden verkiezingen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `27:24`
+- Vervalste video's: we vertrouwden video's omdat ze niet te vervalsen waren; nu moeten we net als bij geschreven tekst op instituties vertrouwen (de Guardian, CNN, Wall Street Journal) en niet op de technologie. Een samenleving zonder betrouwbare instituties is ideaal voor dictators, want een dictatuur draait op angst, niet op vertrouwen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `51:27`
+- Als iets ons uiteindelijk vernietigt, zijn het onze eigen waanideeen en niet de AI's; de AI krijgt zijn kans door onze zwaktes en waanideeen. De meeste mensen zijn goed; bij slechte informatie nemen ze slechte beslissingen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:47:01`
+- AI maakt perfecte desinformatie mogelijk; platforms als TikTok gebruiken een 'bandit'-algoritme dat je geeft wat je wilt met af en toe iets aangrenzends, waardoor mensen in confirmatiebias-rabbit holes belanden, met zelfbeschadiging en zelfmoord bij onrustige gebruikers als gevolg. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `10:21`
 - Gawdat vindt dat democratie al lang is geëindigd en mensen weten dat ze worden voorgelogen; hij roept politici op te beseffen dat de grens wordt overschreden. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `24:59`
 - AI hoeft de server niet te verlaten om beslissingen te beïnvloeden: de grootste macht zit in het manipuleren van onze informatie en dus ons brein. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `59:05`
 - Hij zond sommige interviews niet uit omdat hij twijfelde aan de feiten, bijvoorbeeld een gast die wisselde tussen COVID-19- en SARS-vaccinpatent, een nepexpert over het World Economic Forum en een gast die alleen over de polygraaf sprak. Hij wil niet bewust onjuiste informatie verspreiden. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `32:44`
 
+## Protocollen
+- **Verifieer vertrouwen bij vervalste media**: Ga er niet van uit dat een video of bericht echt is omdat het echt lijkt → Controleer of een betrouwbare instelling het verifieert (officiele site van een gerenommeerd medium) → Behandel anonieme bronnen op sociale media als niet-geverifieerd — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `52:30`
+
 ## Verwant
-[[Accountability]], [[Stress]], [[Relationships]], [[Anxiety]], [[Exercise]], [[Resilience]], [[Happiness]], [[Entrepreneurship]], [[Social media]], [[Universal basic income]], [[Addiction]], [[Leadership]], [[Empathy]], [[Mental health]], [[Uncertainty]]
+[[Social media]], [[Accountability]], [[Universal basic income]], [[Leadership]], [[Stress]], [[Relationships]], [[Anxiety]], [[Entrepreneurship]], [[Attention]], [[Exercise]], [[Happiness]], [[Resilience]], [[Addiction]], [[Artificial intelligence]], [[Empathy]]

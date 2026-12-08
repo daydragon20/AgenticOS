@@ -22,4 +22,4 @@ afleveringen: 3
 - Niet-voedende zoetstoffen veranderen het microbioom; zonder voeding eten bacterien de slijmlaag van de darm op, waardoor de darm lek wordt en endotoxinen in het bloed komen. Dat geeft systemische ontsteking, mentale problemen, cognitieve achteruitgang en vroegtijdig overlijden. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `33:14`
 
 ## Verwant
-[[Ultra-processed food]], [[Cortisol]], [[Added sugar]], [[Sleep]], [[Fiber]], [[Protein]], [[Autophagy]], [[Intermittent fasting]], [[Dopamine]], [[Muscle mass]], [[Stress]], [[Omega-3]], [[Microbiome]], [[Insulin resistance]], [[Mitochondria]]
+[[Ultra-processed food]], [[Sleep]], [[Omega-3]], [[Muscle mass]], [[Fiber]], [[Intermittent fasting]], [[Added sugar]], [[Autophagy]], [[Cortisol]], [[Protein]], [[Stress]], [[Dopamine]], [[Microbiome]], [[Mitochondria]], [[Insulin resistance]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Zelfstandig werken wordt verheerlijkt maar is vaak ellendig: alleen, zonder team, voor het project en doel van een ander, voor geld, zonder grens tussen werk en privé. Steven noemt dit 'freelancer depression'; de pandemie maakte ons allemaal een beetje freelancer. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]] `33:58`
 
 ## Verwant
-[[Value of time]], [[Purpose]], [[Intrinsic motivation]], [[Loneliness]], [[Simplicity]], [[Conformity]], [[Insecurity]], [[Social connection]], [[Motivation]], [[Consistency]], [[Sedentary lifestyle]], [[Self-awareness]], [[Long-term values]], [[Extrinsic motivation]], [[Anxiety]]
+[[Nature]], [[Long-term values]], [[Consistency]], [[Validation seeking]], [[Extrinsic motivation]], [[Monogamy]], [[Anxiety]], [[Intrinsic motivation]], [[Marriage]], [[Evolutionary mismatch]], [[Opportunity cost]], [[Burnout]], [[Motivation]], [[Loneliness]], [[Self-awareness]]

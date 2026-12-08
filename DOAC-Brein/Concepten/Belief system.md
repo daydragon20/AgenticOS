@@ -25,4 +25,4 @@ afleveringen: 2
 - Tyson weigert het label atheïst: een label geeft anderen vrijheid om niet meer na te denken over wie je bent, en leidt in zijn ogen tot oorlog en bloedvergieten. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `19:21`
 
 ## Verwant
-[[Laughter]], [[People pleasing]], [[Peer pressure]], [[Chimp model]], [[Grief]], [[Gremlin and goblin]], [[Emotion regulation]], [[Criticism]], [[Acceptance]], [[Assertiveness]], [[Motivation]], [[Parenting]], [[Self-compassion]], [[Cognitive dissonance]], [[Values]]
+[[Assertiveness]], [[Commitment]], [[Habit formation]], [[People pleasing]], [[Exercising the chimp]], [[Social media]], [[Emotion regulation]], [[Relationship with self]], [[Chimp model]], [[Brain development]], [[Cognitive dissonance]], [[Criticism]], [[Trauma]], [[Parenting]], [[Laughter]]

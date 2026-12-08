@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 37
+afleveringen: 49
 ---
 # Career
 
-*Komt voor in 37 aflevering(en).*
+*Komt voor in 49 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het idee van een carrière als stijgend pad is volgens Bruce een recente constructie. — [[0067 - The Secret To Loving Your Work with Bruce Daisley]]
@@ -15,6 +15,7 @@ afleveringen: 37
 - Overstap van lesgeven naar fulltime stand-up en de rol van mentoren en geluk daarin. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]]
 - Overstap van radio via Renault naar tv en de rol van durf en geluk. — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]]
 - Er bestaat geen vast pad; wie een carrière wil als zij, moet zichzelf kennen en doen waar hij goed in is. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]]
+- Loopbaan opbouwen door de baas te laten stralen, te leren en kansen te grijpen. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]]
 
 ## Advies
 - **Check bij twijfel over stoppen met je baan of je trots bent op je organisatie en of je meaningful voortgang boekt.** — Een goede werkdag hangt af van trots en voortgang. — [[0067 - The Secret To Loving Your Work with Bruce Daisley]] `42:56`
@@ -49,6 +50,21 @@ afleveringen: 37
 - **Probeer binnen een groot bedrijf van team te wisselen of zoek ander werk.** — Je kunt een narcistische manager meestal niet uitzitten. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:17:07`
 - **Weet dat je niet nu al hoeft te weten wie je bent; probeer dingen uit.** — In de juiste stroom voelt het makkelijk. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `53:11`
 - **Zet het team en de missie boven jezelf als je wilt doorgroeien.** — Wie credit eist verliest het; wie anderen helpt wordt gewaardeerd en gepromoveerd. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:04:34`
+- **Bouw in je twintigers vooral inkomen en kennis op.** — Zonder inkomen heb je niets om te investeren of risico mee te nemen; werk-leven-balans komt later. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `12:56`
+- **Word expert in één vak en generalist in de rest.** — Experts worden betaald; generalisten concurreren met gemiddelde mensen en AI. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `13:58`
+- **Bouw eerst een platform (vermogen, netwerk, reputatie) en neem vroeg de grote risico's; volg daarna je passie.** — 'Volg je passie' als eerste stap is volgens hem slecht advies; platform geeft veerkracht later. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:10:03`
+- **Kies banen op groei van soft assets (kennis, vaardigheden, netwerk), niet op het hoogste salaris.** — Soft assets compounden; 5% of 30% meer salaris voorspelt geen 300% later. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:13:42`
+- **Neem als werknemer een 'tour of duty'.** — Een werknemer hoeft niet tot het eind te blijven, een oprichter wel. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:33:19`
+- **Vraag je baas wat nodig is voor een raise.** — Zonder vooraf gesprek komt de raise meestal niet. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:40:07`
+- **Stop met je baan pas als je 3-6 maanden spaargeld hebt en je bijbedrijf 3-6 maanden je inkomen evenaart.** — Dit is de rekenkundige test; maar de echte blokkade is meestal angst. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `12:21`
+- **Kies in je 20s voor echte vaardigheden boven geld, reputatie of roem.** — Met combinaties van unieke vaardigheden kun je op je 30e iets creëren dat niemand heeft bedacht. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `20:24`
+- **Ga na of je houdt van wat je doet en geef niet op die plek te zoeken.** — Liefde voor je werk is de brandstof die je op lange termijn draagt. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `2:26:43`
+- **Zeg 'ik doe dat' en steek je hand op voor taken.** — Zo word je gezien als iemand die dingen oplost, zonder bijzondere vaardigheid. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `22:03`
+- **Wees excellent in je huidige rol voordat je naar een nieuwe rol vraagt.** — Dat is de zekerste route naar meer verantwoordelijkheid. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `26:45`
+- **Maak je baas briljant.** — Het levert groeikansen op; geeft je baas die niet, ga dan naar de volgende baas die je briljant kunt maken. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `1:25:43`
+- **Richt je op menselijke, sociale vaardigheden en relaties.** — Wood verwacht dat het sociale aspect belangrijker wordt naarmate AI vaardigheden overneemt. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `26:04`
+- **Kies voor jezelf of je kinderen iets moeilijks en technisch en blijf flexibel.** — Niemand weet welke beroepen overblijven; harde, overdraagbare vaardigheid is robuust. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `44:04`
+- **Word flexibel, goed in meerdere dingen en leer over vakgebieden heen denken.** — Elke genoemde plek of beroep 'is over'; er komt een tsunami waar niets uit het verleden op voorbereidt. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `45:37`
 - **Wees je eigen belangrijkste bezit: verkoop jezelf beter.** — De top verdient een veelvoud van het gemiddelde. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `24:05`
 - **Neem gewoon een baan en word er echt goed in in plaats van op de perfecte baan te wachten.** — Wie uitblinkt opent deuren, ook vanuit een eenvoudige baan. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `18:55`
 
@@ -102,6 +118,26 @@ afleveringen: 37
 - Het hoeft niet meteen duidelijk te zijn wie je bent; probeer dingen uit, want in de juiste stroom voelt alles makkelijk. Wat je de hele tijd denkt, is waarschijnlijk je roeping; niet elke hobby hoeft een business te worden. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `53:11`
 - Promotie krijg je niet door erom te vragen: concentreer je op team, missie en goed werk; zodra je zelf credit eist, daalt je credit, want iedereen ruikt eigenbelang. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:04:34`
 - Een stage bij de radio in 1998 gaf hem richting; daarvoor had hij geen idee wat hij met zijn leven wilde en dacht hij aan UPS, het leger of rappen. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `35:14`
+- Stap een is inkomen: in je twintigers moet je hard werken, veel dingen proberen en vaak falen; daarna ga je tot ongeveer het midden van je dertigers 'je hoofd naar beneden'. Reizen na je studie is volgens Pal de meest verruimende ervaring. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `12:56`
+- Word een expert in één ding en een generalist in veel; experts worden betaald, en wie alleen generalist is concurreert met gemiddelde mensen en met AI. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `13:58`
+- Pal stapte uit de rat race naar Spanje, maar raakte intellectueel geïsoleerd en verhuisde naar de Cayman Islands om Real Vision te starten: elk levenshoofdstuk heeft een eigen ritme. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `2:06:28`
+- Sympathieke mensen verdienen meer, krijgen meer promoties en hebben meer vrienden op werk; minder gelegenheden om je sympathie te tonen kost dus carriere. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `2:21:27`
+- 'Volg je passie' is onvolledig advies: passie is nodig om wereldklasse te worden, maar je moet ook kijken naar marktrealiteit, concurrentie en je strategische voordeel. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `11:29`
+- Voor een jong persoon: bouw eerst een platform (economisch of via netwerk en reputatie) en neem vroeg grote risico's; pas daarna je passie volgen. Beter nog: ga bij een startup werken om netwerk en vaardigheden op te bouwen, met enige reserve. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:10:03`
+- Soft assets (kennis, vaardigheden, netwerk) compounden en voorspellen het grotere inkomen later; een 5% of zelfs 30% hoger salaar is niet het criterium voor een baankeuze. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:13:42`
+- Risico neem je makkelijker in je twintigers; later veranderen de omstandigheden (partner, kinderen). Kinderen krijgen vergelijkt hij met een tweede startup. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:14:44`
+- Een oprichter kan niet gemakkelijk stoppen (eer en verantwoordelijkheid) tot het bedrijf op volle sterkte is; een werknemer neemt een 'tour of duty' en kan verder als het volgende beter is. Hoffman adviseerde zelf een vriend die naar Facebook ging om dat te doen. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:33:19`
+- Stoppen met wat je niet wilt en niet hoeft te doen is een snelle manier om te ontdekken wat je wel wilt; Steven's gewoonte om te stoppen noemt ze 'van de klif rennen': hoge kosten en hoge baten. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:24:22`
+- Charisma is volgens Houpert het meest onderschatte stuk van succes: hij haalde als analist een extra promotie omdat hij betere banden had met het management, niet omdat hij de beste analist was. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `05:07`
+- Verkiezingen zijn vaak een populariteitswedstrijd: mensen kiezen wie hen een goed gevoel geeft, bijvoorbeeld Obama; Houpert zag in consultancy dat relaties wegen zwaarder dan beste analyse, wat hij 'nepotisme zonder familie' noemt. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:31:23`
+- Zelfde principe voor een raise: vraag wat je over 6-8 maanden moet hebben gedaan om het een no-brainer te maken en voer dat uit; het kan ook voor klanten of trainers gebruikt worden. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:40:07`
+- Rekenregel om te stoppen met je baan: 3-6 maanden spaargeld en een bijbedrijf dat 3-6 maanden je inkomen evenaart. Maar dat is bijna nooit de echte reden dat mensen niet stoppen. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `12:21`
+- Als je een carrièrekeuze maakt en iedereen vraagt wat te doen, is het absurd: jij moet er elke ochtend uit. Je vertrouwt jezelf meer door vaker naar jezelf te luisteren en minder anderen te vragen. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `31:00`
+- Kies je gevechten: ze werd door een collega aangezien voor stagiaire; ze corrigeerde rustig. Later koos haar baas haar voor een felbegeerde polygraafpositie omdat ze het interieurproject zonder klagen uitvoerde. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `43:55`
+- Denk niet in functietitels maar in verzamelde vaardigheden; titels geven vooral status. Hoe meer een organisatie draait om hierarchie, hoe minder om ervoor te zorgen dat goede ideeen van overal boven komen. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `39:45`
+- Vraag jezelf of je houdt van wat je doet; dat is de brandstof die je de hele weg draagt, en veel mensen zitten vast in werk waarvan ze niet houden en hebben hun gaven niet gevonden. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `2:26:43`
+- De drie belangrijkste woorden voor carrière: 'ik doe dat'. Door altijd haar hand op te steken werd ze gezien als iemand die dingen oplost, zonder bijzondere vaardigheid. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `22:03`
+- Specifiek loopbaanadvies is volgens hem onmogelijk: elke stad en elk beroep 'is over'. Het enige robuuste is flexibel worden, in meerdere vakken goed worden en over disciplines heen leren denken. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `45:06`
 - Vaardigheden worden in verschillende industrieen heel verschillend gewaardeerd; dezelfde vaardigheid (rijden) levert als Uber-chauffeur en als chauffeur van Dalio iets anders op (Steven's voorbeeld). — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `26:10`
 - Neem gewoon een baan en word er echt goed in, niet de perfecte baan; ook in een McDonald's of Dairy Queen is er een pad omhoog en een goede referentie opent deuren. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `18:55`
 
@@ -111,4 +147,4 @@ afleveringen: 37
 - **Plaatverzamelaar-hack**: Zoek platen in plaatsen waar ze goedkoop zijn (India, flea markets, Philadelphia, New Jersey). → Herken waardevolle platen via kennis van catalogus (soundtracks met breakbeats). → Verkoop aan verzamelaars of in Londen, bijvoorbeeld Poland Street, of via eBay. — [[0128 - Diplo College Dropout To World's Most Iconic DJ]] `11:21`
 
 ## Verwant
-[[Parenting]], [[Leadership]], [[Resilience]], [[Grief]], [[Work-life balance]], [[Happiness]], [[Relationships]], [[Communication]], [[Entrepreneurship]], [[Purpose]], [[Trauma]], [[Creativity]], [[Social media]], [[Loneliness]], [[Mental health]]
+[[Parenting]], [[Leadership]], [[Resilience]], [[Communication]], [[Happiness]], [[Entrepreneurship]], [[Work-life balance]], [[Social media]], [[Purpose]], [[Trauma]], [[Creativity]], [[Grief]], [[Self-awareness]], [[Loneliness]], [[Relationships]]

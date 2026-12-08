@@ -28,4 +28,4 @@ afleveringen: 5
 - **Technologie-sjabbat (24 uur zonder telefoon)**: Kies een vaste dag, bijvoorbeeld in het weekend → Plan van tevoren een dinner met vrienden en activiteiten in de natuur → Zet telefoon, computer, tablet en horloge uit en leg ze weg (geef aan een vriend als je jezelf niet vertrouwt) → Houd 24 tot 25 uur aan; voer wel gesprekken en brainstorm op whiteboard of papier → Noteer na afloop hoe moeilijk het was en of het positief was — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:29:09`
 
 ## Verwant
-[[Resilience]], [[Work-life balance]], [[Happiness]], [[Authenticity]], [[Social media]], [[Fame]], [[Grief]], [[Preparation]], [[Communication]], [[Creativity]], [[Imposter syndrome]], [[Depression]], [[Mental health]], [[Exercise]], [[Sleep]]
+[[Resilience]], [[Work-life balance]], [[Happiness]], [[Authenticity]], [[Social media]], [[Communication]], [[Imposter syndrome]], [[Creativity]], [[Grief]], [[Fame]], [[Preparation]], [[Depression]], [[Mental health]], [[Sleep]], [[Curiosity]]

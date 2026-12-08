@@ -1,14 +1,16 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 7
 ---
 # Gaslighting
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het gezin sprak over liefde en vrede terwijl thuis woede en een liefdeloos huwelijk heersten, wat verwarrend was voor een kind. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]]
 - Emotioneel misbruik waarbij iemand in een vertrouwensrelatie jouw waarneming, geheugen en realiteit ontkent tot je jezelf niet meer vertrouwt. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]]
+- Opzettelijk iemand laten twijfelen aan de eigen realiteit, vooral in gewelddadige relaties; niet elk verschil in herinnering. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
+- Beroemdheden die publiekelijk een perfecte relatie voorwenden terwijl die ten einde is, doen het publiek alsof. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]]
 - Patroon waarbij iemands ervaring of werkelijkheid wordt ontkend, zodat die persoon afhankelijk wordt van de ander. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 - Het doelwit laten twijfelen aan zichzelf door herhaald half-ware of gedraaide beweringen, zodat hij makkelijker stuurbaar wordt. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
 
@@ -25,6 +27,9 @@ afleveringen: 5
 - Gaslighting gaat in stappen: de waarheid ontkennen, bewijs dat je toont wordt tegen je gebruikt ('wat petty van je'), herhaling, en tot slot zijn de slachtoffers zo onzeker dat ze afhankelijk worden van de gaslighter om de werkelijkheid te bepalen. Het vergt vertrouwen, dus vreemden kunnen het niet; ook een arts of advocaat kan het. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:06:22`
 - DARVO: ontkennen, aanvallen, en slachtoffer en dader omdraaien. Voorbeeld: partner komt om 1 uur thuis en keert het gesprek om naar 'ik werk zo hard voor ons en ik ben de slechterik?' — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:09:25`
 - Ook gewone mensen in bedrijfssystemen kunnen gaslighten om het narcisme van de organisatie te beschermen; de gast zelf is dat overkomen. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:12:29`
+- Gaslighting is opzettelijk iemand laten geloven dat hij of zij gek is of dat de realiteit anders is (bijv. spullen verstoppen, vooral in gewelddadige relaties); gewoon verschillende herinneringen na een conflict is geen gaslighting. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:33:44`
+- Cultuur wordt steeds meer voor een publiek ingericht; mensen verkopen een droom en zijn privé ongelukkig (ook beroemdheden die publiek verliefd zijn maar al gescheiden leven). De werkelijkheid is mooier dan de droom. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:43:41`
+- Beroemdheden voeren soms nepmoeilijkheden of financiële schijnrelaties op; het publiek wil geloven in sprookjes omdat het de pijn van scheidingsstatistieken verzacht. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:45:14`
 - Gaslighting is het ontkennen van iemands subjectieve werkelijkheid (gevoelens, herinnering, perceptie), niet het ontkennen van feiten; het maakt afhankelijk en wordt versterkt door isolatie, en mensen met hoge trekken keuren het goed. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:22:03`
 - Onderhandelen met iemand met hoge trekken in persoon leverde die persoon een veel beter deal op voor concertkaartjes, maar niet over tekst; tekst verwijdert charisma, geeft bedenktijd, een schriftelijk bewijs tegen gaslighting en fysieke afstand bij gevaar. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:35:32`
 - Gaslighting laat het doelwit aan zichzelf twijfelen door herhaald een deels onware versie te brengen, bijvoorbeeld een uitspraak net iets anders te herformuleren zodat de ander zijn eigen standpunt niet meer vertrouwt. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:08:06`
@@ -34,4 +39,4 @@ afleveringen: 5
 - **De vijf fasen van een honeypot-operatie**: Verzamel informatie over het doelwit: wat doet hij, waar komt hij, met wie praat hij. → Love bombing: oprechte complimenten over prestaties, delen van overeenkomsten, kleine gunst vragen. → Information control: zijn kring en agenda in kaart brengen en op dezelfde plekken verschijnen. → Emotionele afhankelijkheid: hem laten voelen dat hij met jou zijn beste versie is. → Isolatie: indirect de mensen met invloed op hem weghalen, en gaslighting: hem laten twijfelen aan zichzelf. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `22:54`
 
 ## Verwant
-[[Parenting]], [[Surrender]], [[Twelve-step program]], [[Ego]], [[Authenticity]], [[Trauma]], [[Shame]], [[Gratitude]], [[Addiction]], [[Social media]], [[Meaning]], [[Therapy]], [[Grandiose narcissism]], [[Boundaries]], [[Narcissism]]
+[[Parenting]], [[Communication]], [[Gratitude]], [[Narcissism]], [[Authenticity]], [[Addiction]], [[Social media]], [[Trauma]], [[Ego]], [[Meaning]], [[Shame]], [[Twelve-step program]], [[Surrender]], [[Therapy]], [[Identity]]

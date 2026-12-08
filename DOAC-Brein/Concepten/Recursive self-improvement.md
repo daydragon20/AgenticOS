@@ -35,4 +35,4 @@ afleveringen: 6
 - Verdubbelen in 1 jaar, dan 6 maanden, 3 maanden, 6 weken: het is een hyperbolische trend die in theorie naar oneindig gaat; in werkelijkheid begrensd door natuurkunde, maar zo kan AI binnen een jaar het maximum van de huidige hardware halen. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `39:02`
 
 ## Verwant
-[[Superintelligence]], [[AI alignment]], [[Existential risk]], [[Reward hacking]], [[Technological unemployment]], [[AI regulation]], [[Interpretability]], [[Reinforcement learning]], [[Race dynamics]], [[Artificial intelligence]], [[Large language model]], [[Agentic AI]], [[Deception]], [[AI agent]], [[Transhumanism]]
+[[AI alignment]], [[Superintelligence]], [[Existential risk]], [[Reward hacking]], [[Race dynamics]], [[Reinforcement learning]], [[Interpretability]], [[Technological unemployment]], [[AI regulation]], [[Artificial intelligence]], [[Large language model]], [[Deception]], [[Agentic AI]], [[AI agent]], [[Compute]]

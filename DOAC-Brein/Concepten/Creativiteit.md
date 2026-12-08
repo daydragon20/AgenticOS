@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 8
 ---
 # Creativiteit
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ideeen ontstaan volgens Bay in ruimte zonder klok of consequenties, niet onder druk. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]]
@@ -17,6 +17,7 @@ afleveringen: 6
 - **Laat los en schrijf wat je hoort, zonder te lang na te denken.** — Overdenken laat de people pleaser terugkomen. — [[0197 - Labrinth The Musical Genius Behind Euphoria]] `1:04:01`
 - **Observeer alledaagse dingen en personifieer ze om liedjes of ideeën te vinden.** — Zo komt elk detail tot leven als verhaal. — [[0197 - Labrinth The Musical Genius Behind Euphoria]] `1:06:38`
 - **Wees zo anders en luid als mogelijk is om op te vallen.** — Disruptief zijn is zijn principe sinds jonge leeftijd. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `24:30`
+- **Leer een instrument en probeer iets nieuws uit te proberen: speel gitaar in open stemming met een slide.** — Plezier en betekenis hoeven niet duur of moeilijk te zijn. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `02:25:01`
 
 ## Inzichten
 - Hij ziet zichzelf als conceptueel kunstenaar die muziek als een wiskundeprobleem benadert, niet als technisch virtuoos; zijn debuutalbum maakte hij met slechte tools (Cool Edit Pro, een sampler) en dat gaf een eigen smaak. — [[0128 - Diplo College Dropout To World's Most Iconic DJ]] `19:02`
@@ -40,6 +41,7 @@ afleveringen: 6
 - Bijna niemand die hij sprak over bipolariteit wilde de 'knop' indrukken die zowel depressie als manie wegneemt; ze vrezen hun creatieve energie te verliezen (Auden: 'take my devils away and my angels fly too'). — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]] `52:12`
 - Zijn werk komt voort uit schrijven; wie zelf creëert (zoals de grote muzikanten die hun eigen liedjes schrijven) bouwt aan iets blijvends. Schrijven is voor hem 'echt werk', acteren is 'gravy'. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]] `1:15:06`
 - Zijn drijfveer na succes is plezier en afwisseling: nieuwe projecten zoals een dinosaurusprogramma of een Apple TV-serie, en wisselen tussen documentaire, boek en film. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]] `1:31:46`
+- Veel zwaar getraumatiseerde mensen worden creatief en succesvol omdat ze nieuwe opties moeten ontdekken, maar dit is selectiebias: wie geen oplossing vindt komt niet in therapie terecht. ⚠️ — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `37:49`
 
 ## Verwant
-[[Imposter syndrome]], [[Work-life balance]], [[Relationship]], [[Mental health]], [[Work ethic]], [[Exercise]], [[Gold medal depression]], [[Resilience]], [[Mentorship]], [[Social media]], [[People pleasing]], [[Self-awareness]], [[Authenticity]], [[Parenting]], [[Fulfilment]]
+[[Imposter syndrome]], [[Relationship]], [[Work-life balance]], [[Mental health]], [[Work ethic]], [[Parenting]], [[Social media]], [[Gold medal depression]], [[Exercise]], [[Career]], [[Resilience]], [[Mentorship]], [[Trauma]], [[Authenticity]], [[People pleasing]]

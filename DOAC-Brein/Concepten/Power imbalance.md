@@ -14,4 +14,4 @@ afleveringen: 1
 - Het probleem is het systeem, niet één coach: er is geen toezicht op coaches zoals op leraren, waardoor ze vrij spel hebben over atleten die geen alternatief hebben. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `40:42`
 
 ## Verwant
-[[Suicide]], [[Fertility]], [[Relationships]], [[Professional wrestling]], [[Grief]], [[Childhood apraxia of speech]], [[Concussion]], [[Boundaries]], [[Hedonic adaptation]], [[Regenerative agriculture]], [[Miscarriage]], [[Creativity]], [[Childhood trauma]], [[Chronic traumatic encephalopathy]], [[Resilience]]
+[[Abusive coaching]], [[IVF]], [[Fertility]], [[Validation seeking]], [[Relationships]], [[Concussion]], [[Therapy]], [[Chronic traumatic encephalopathy]], [[Hedonic adaptation]], [[Social media]], [[Rumination]], [[Weight cutting]], [[Flow state]], [[Mastery]], [[Dark side]]

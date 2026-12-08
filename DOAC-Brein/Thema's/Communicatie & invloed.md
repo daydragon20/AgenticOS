@@ -3,16 +3,33 @@ type: thema
 ---
 # Communicatie & invloed
 
-30 afleveringen.
+47 afleveringen.
 
 ## Kernconcepten
-[[Active listening]], [[Resilience]], [[Empathy]], [[Leadership]], [[Communication]], [[Imposter syndrome]], [[Authenticity]], [[Loneliness]], [[Body language]], [[Marriage]], [[Public speaking]], [[Motivation]], [[Negotiation]], [[Trauma]], [[Storytelling]], [[Vulnerability]], [[Gratitude]], [[Confidence]], [[Attachment style]], [[Conflict resolution]], [[Mortality]], [[Trust]], [[Pornography]], [[Work-life balance]], [[Entrepreneurship]], [[Persuasion]], [[Sales]], [[Identity]], [[Ego]], [[Self-awareness]], [[Validation]], [[Purpose]], [[Accountability]], [[Mirroring]], [[Relationship]], [[Reciprocity]], [[Fear]], [[Boundaries]], [[Anxiety]], [[Curiosity]]
+[[Active listening]], [[Resilience]], [[Loneliness]], [[Body language]], [[Empathy]], [[Communication]], [[Authenticity]], [[Negotiation]], [[Confidence]], [[Narcissism]], [[Leadership]], [[Trust]], [[Marriage]], [[Public speaking]], [[Identity]], [[Mirroring]], [[Trauma]], [[Vulnerability]], [[Attachment style]], [[Boundaries]], [[Eye contact]], [[Pornography]], [[Persuasion]], [[Imposter syndrome]], [[Storytelling]], [[Gratitude]], [[Conflict resolution]], [[Parenting]], [[Warmth and competence]], [[Work-life balance]], [[Entrepreneurship]], [[Decision making]], [[Self-awareness]], [[Motivation]], [[Oxytocin]], [[Mortality]], [[Charisma]], [[Manipulation]], [[Self-esteem]], [[Infidelity]]
 
 ## Afleveringen
 - [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
 - [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 - [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 - [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
+- [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
+- [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]
+- [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]]
+- [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]]
+- [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
+- [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]]
+- [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]]
+- [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
+- [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
+- [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]]
+- [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
+- [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]]
+- [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]]
+- [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
+- [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]]
+- [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
+- [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
 - [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 - [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]

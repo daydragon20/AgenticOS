@@ -25,4 +25,4 @@ afleveringen: 2
 - **Schoenen-aan-regel tegen vastzitten**: Zet je sportschoenen naast je bed → Doe ze aan → Ga naar buiten, desnoods naar een hondenpark of wandel → Herhaal; de volgende keer is het makkelijker — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `48:25`
 
 ## Verwant
-[[Anxiety]], [[Trauma]], [[Resilience]], [[Cortisol]], [[Emotional regulation]], [[Visualization]], [[Purpose]], [[Stuck]], [[Procrastination]], [[Reappraisal]], [[Self-compassion]], [[Psychological safety]], [[Habit]], [[5 Second Rule]], [[Dissociation]]
+[[Trauma]], [[Anxiety]], [[Resilience]], [[Gratitude]], [[Psychological safety]], [[High Five Habit]], [[Procrastination]], [[Nervous system]], [[Habit]], [[Affirmation]], [[Self-forgiveness]], [[Emotional regulation]], [[Stuck]], [[Self-compassion]], [[Reappraisal]]

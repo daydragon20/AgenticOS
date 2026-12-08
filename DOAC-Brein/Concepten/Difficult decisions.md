@@ -22,4 +22,4 @@ afleveringen: 1
 - **Beslissing over vervanging van personeel**: Erken dat de vaardigheden voor de groeifase anders kunnen zijn dan voor de volgende → Haal zoveel mogelijk emotie weg → Denk aan de verantwoordelijkheid voor alle medewerkers en aandeelhouders → Doe het juiste om de juiste reden — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `31:44`
 
 ## Verwant
-[[Candor]], [[Kindness]], [[Sales]], [[Love language]], [[Intuition]], [[Communication]], [[Leadership]], [[Independence]], [[Resilience]], [[Management]], [[Work-life balance]], [[Core values]], [[Company culture]], [[Rejection]], [[Entrepreneurship]]
+[[Ambition]], [[Feminism]], [[Candor]], [[Independence]], [[Management]], [[Core values]], [[Sales]], [[Entrepreneurship]], [[Love language]], [[Kindness]], [[Communication]], [[Regret]], [[Relationship]], [[Gender pay gap]], [[Work-life balance]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Verkoop benefits, niet features; gebruik features alleen als reden om de benefit te geloven. Een iPod met 1 GB schijf is de feature, duizend liedjes in je zak de benefit. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:06:13`
 
 ## Verwant
-[[Competition]], [[Runway]], [[Gall's law]], [[Procrastination]], [[Sales]], [[Counter-signaling]], [[Friction]], [[Pre-order validation]], [[Market research]], [[Customer lifetime value]], [[Idea generation]], [[Storytelling]], [[Human drives]], [[Creativity]], [[Habit]]
+[[Precommitment]], [[Market research]], [[Skill acquisition]], [[Finance]], [[Scenario planning]], [[Repeat customer]], [[Procrastination]], [[Budgeting]], [[Habit]], [[Storytelling]], [[Gall's law]], [[Counter-signaling]], [[Goal setting]], [[Management]], [[Customer research]]

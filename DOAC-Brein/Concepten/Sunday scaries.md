@@ -17,4 +17,4 @@ afleveringen: 1
 - Het geldt ook voor relaties: een consistente ickiness in de aanwezigheid van iemand is een Sunday scary; het gaat niet om schommelingen in dagelijkse gevoelens maar om de stemming die je bij die persoon steeds hebt. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `27:27`
 
 ## Verwant
-[[Forgiveness]], [[Interracial relationship]], [[Mental health]], [[Suicide]], [[Grief]], [[Selfishness]], [[Intuition]], [[Parenting]], [[Storytelling]], [[Survivor's guilt]], [[Leadership]], [[Psychological safety]], [[Career]], [[Reputation]], [[Resilience]]
+[[Psychological safety]], [[Mental health]], [[Self-worth]], [[Curiosity]], [[Selfishness]], [[Forgiveness]], [[Storytelling]], [[Interracial relationship]], [[Reputation]], [[Suicide]], [[Preeclampsia]], [[Success]], [[Parenting]], [[Marriage]], [[Trust]]

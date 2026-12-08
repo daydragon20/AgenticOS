@@ -20,4 +20,4 @@ afleveringen: 2
 - Gefragmenteerde of korte slaap verhoogt risico op hart- en vaatziekten en dementie (kankerverband minder duidelijk), plus insulineresistentie en gewichtstoename. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:51:39`
 
 ## Verwant
-[[Sarcopenia]], [[Alcohol]], [[Eulogy virtues]], [[Lipoprotein(a)]], [[Stability]], [[Lifespan]], [[Fast death vs slow death]], [[VO2 max]], [[Rucking]], [[ApoB]], [[Eiwit]], [[Hazard ratio]], [[Trauma]], [[Compound interest]], [[Insulin resistance]]
+[[Lipoprotein(a)]], [[VO2 max]], [[Zone 2 training]], [[Voeding]], [[All-cause mortality]], [[Fast death vs slow death]], [[Muscle mass]], [[Hormoonvervangende therapie]], [[Compound interest]], [[Intermittent fasting]], [[Comfort crisis]], [[Trauma]], [[Maladaptive behavior]], [[Stability]], [[Alcohol]]

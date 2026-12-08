@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Sexual communication
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Seks bespreken in niet-kritische, speelse taal; vertalen van 'Spaans naar Frans' om de seksuele taal van de ander te leren. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]]
@@ -37,10 +37,11 @@ afleveringen: 3
 - Het geheim van goede seks is weten wat je wilt en dat communiceren; het is geen eenmalig gesprek maar meerdere gesprekken, het eerste kan een ramp zijn. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `19:46`
 - Een seksloze relatie ontstaat geleidelijk (kikker in de pan); terugkomen kost werk en inzet van beide kanten, en vraagt een open vraag aan de partner om oorzaken (pijn, hormonen, schaamte) te achterhalen. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `24:23`
 - Seks tijdens de zwangerschap is veilig: veroorzaakt geen vroeggeboorte en schaadt de foetus niet. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:12:56`
+- Kloof in het orgasme: mannen ~95% en vrouwen ~65% in vaste relaties. Veel mannen weten het niet omdat het nooit besproken wordt; vrouwen zwijgen uit bescherming of schaamte, waardoor seks een script van twee of drie bewegingen wordt. ⚠️ — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `44:28`
 
 ## Protocollen
 - **Seksgesprek openen**: Vermijd smalle vragen als 'waarom wil je nooit seks'. → Vraag wat plezier voor de ander is en wat verbinding betekent. → Bespreek verschil tussen verlangen en opwinding. → Vraag naar piekervaringen, soort aanraking en wat de ander zoekt (communie, overgave, ondeugend zijn). → Gebruik spel (kaarten) voor fantasieën. → Als de ander niet wil praten, spreek eerst apart. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:25:47`
 - **Gesprek over seks voeren**: Kies een plek buiten de slaapkamer en niet vlak voor/na seks. → Neem een setting zonder oogcontact (autorit, wandeling). → Gebruik ik-boodschappen: wat voel ik, wat vind ik opwindend, wat wil ik. → Accepteer dat de ander kan schrikken en herhaal het gesprek over tijd. → Haal eventueel een seksuoloog erbij. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `20:47`
 
 ## Verwant
-[[Pornography]], [[Relationships]], [[Loneliness]], [[Sleep]], [[Trauma]], [[Lagging metrics]], [[Self-improvement]], [[Stress response]], [[Paradox of choice]], [[Alcohol]], [[Chemistry]], [[Social comparison]], [[Communication]], [[Social connection]], [[Planning]]
+[[Sleep]], [[Loneliness]], [[Pornography]], [[Longevity]], [[Relationships]], [[Attachment style]], [[Paradox of choice]], [[Communication]], [[Marriage]], [[Resilience]], [[Boundaries]], [[Infidelity]], [[Trauma]], [[Responsive desire]], [[Emotional intimacy]]

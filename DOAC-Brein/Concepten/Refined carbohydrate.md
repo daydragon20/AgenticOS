@@ -19,4 +19,4 @@ afleveringen: 1
 - Vezels vertragen de opname van koolhydraten, dus een lagere insulinepiek; een scherpe glucosepiek geeft een dopaminepiek en verslavende craving, vezel werkt als tegengif. Vezel zit vooral in onbewerkt voedsel zoals bonen en volkoren. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `53:12`
 
 ## Verwant
-[[Cortisol]], [[Weight stigma]], [[Obesity]], [[Exercise]], [[Breakfast]], [[Genetics]], [[Calories in calories out]], [[Satiety]], [[Autophagy]], [[Insulin resistance]], [[Metabolism]], [[Insulin]], [[Intermittent fasting]], [[Type 2 diabetes]], [[Leptin resistance]]
+[[Low-carbohydrate diet]], [[Longevity]], [[Fasting]], [[Intermittent fasting]], [[Community]], [[Exercise]], [[Genetics]], [[Type 2 diabetes]], [[Breakfast]], [[Leptin resistance]], [[Body set weight]], [[Leptin]], [[Dietary fiber]], [[Calories in calories out]], [[GLP-1]]

@@ -27,4 +27,4 @@ afleveringen: 4
 - Vier à vijf baantjes, een duur flatje en een sales-baan leidden tot gokken en drinken in het weekend als enige houvast; de combinatie van geldverlies, een baan die hij haatte en weinig verbinding maakte hem zo ellendig dat hij huilend wakker werd. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `24:14`
 
 ## Verwant
-[[Entrepreneurship]], [[Self-worth]], [[Discipline]], [[Regret]], [[Purpose]], [[Relationships]], [[Parenting]], [[Growth mindset]], [[Reputation]], [[Risk taking]], [[Accountability]], [[Mental health]], [[Emotional suppression]], [[Leadership]], [[Fear]]
+[[Self-worth]], [[Entrepreneurship]], [[Regret]], [[Discipline]], [[Risk taking]], [[Relationships]], [[Accountability]], [[Reputation]], [[Parenting]], [[Growth mindset]], [[Purpose]], [[Mental health]], [[Emotional suppression]], [[Resilience]], [[Fear]]

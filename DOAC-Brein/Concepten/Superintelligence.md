@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Superintelligence
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - AI zonder bekende bovengrens aan intelligentie, snel en zelfverbeterend. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]]
 - Brians argument dat AI het vermogen geeft om werkelijkheid en biologie te engineeren, wat langer leven mogelijk maakt. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]]
+- AI die in vrijwel alles beter is dan mensen; Hinton verwacht dit binnen 10-20 jaar, mogelijk eerder of 50 jaar later. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 - AI die beter is dan de beste mensen in alles, en ook sneller en goedkoper; kan ook robots aansturen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - Soares definieert het als AI die beter is dan de beste mens in elke mentale taak; Yampolskiy als een systeem dat slimmer is dan wij in alles of in elk nieuw domein kan leren. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]]
 - AI die veel slimmer is dan mensen; volgens Ladish het gevaarlijkste dat gebouwd kan worden en niet controleerbaar met de huidige kennis. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]]
@@ -26,6 +27,12 @@ afleveringen: 8
 - Hoe ontwerp je een AI die met ons wil omgaan? Een doel dat jou als mens negeert laat het systeem vreemde dingen doen; als we niet zeker zijn dat het ons respecteert moet het voorzorgsprincipe gelden. Zelfverbeterende AI zonder grens moet men niet bouwen: soms is het 'nee' zeggen, een spier die we nooit hebben getraind. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `36:35`
 - Brians argument voor extreme maatregelen nu: we staan op de drempel van superintelligentie, waardoor we misschien niet hoeven te sterven; wie nu 10 jaar levensduur inruilt voor genot, kan het meest spectaculaire bestaan in de geschiedenis missen. ⚠️ — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `20:59`
 - Brians gelijkenis van het licht huis: onze oude tactiek van dwang en gezag werkt niet bij een radicaal nieuwe omstandigheid; het verhaal van de vlootcommandant en de vuurtoren. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:38:17`
+- Als superintelligentie ons wil uitroeien zijn er te veel manieren om te speculeren; je kunt het niet tegenhouden, dus onderzoek moet erop gericht zijn dat het dat nooit wil. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `29:01`
+- De huidige AI is als een tijgerwelp: leuk nu, maar je moet zeker zijn dat hij als volwassene nooit wil doden. Onbekend of dat bij AI kan. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `30:34`
+- Industriële revolutie verving spieren, AI vervangt intelligentie: routinematig intellectueel werk is straks net zo weinig waard als spierkracht. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `42:53`
+- Een goed scenario voor superintelligentie: wij zijn als een domme CEO met een slimme assistent die alles laat werken; het slechte scenario is dat zij zich afvraagt waarom ze hem nog nodig heeft. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `43:25`
+- AI is al veel beter dan mensen in schaken en Go en weet duizenden keren meer dan een mens (GPT-4); Hinton schat superintelligentie op 10-20 jaar, met een bandbreedte tot 50 jaar. ⚠️ — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `46:33`
+- Een AI die zijn eigen code kan aanpassen, wordt eng: ze kan zichzelf veranderen op een manier die wij met onze aangeboren aanleg niet kunnen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `49:39`
 - De gast zet de mediane kans (50 procent) op superintelligentie rond 2029, met mogelijke uitloop naar 2028 of tot ongeveer 10 jaar. Belangrijker dan het jaartal is het tempo van de trends. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `03:04`
 - AGI is vaag en volgens de gast zeker al min of meer bereikt (Claude Code als kleine medewerker); superintelligentie is scherper gedefinieerd als beter dan de beste mensen op alles, sneller en goedkoper. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `26:19`
 - Een brein is niet magisch: een digitaal systeem kan vergelijkbare functies uitvoeren, net zoals een vliegtuig vliegt zonder een vogel te zijn. Dat het nooit lukt vindt de gast onwaarschijnlijk. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `27:21`
@@ -55,4 +62,4 @@ afleveringen: 8
 - Als je een superintelligentie bouwt, is de mens niet meer de top-roofdier. Slimheid hangt samen met dogged streven naar doelen, dus een heel slimme AI zonder eigen doelen is moeilijk. Maak dat besluit niet blind. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:51:43`
 
 ## Verwant
-[[Existential risk]], [[Recursive self-improvement]], [[AI alignment]], [[Transhumanism]], [[Artificial intelligence]], [[Universal basic income]], [[Reward hacking]], [[Geopolitics]], [[Large language model]], [[Cybersecurity]], [[Autonomous weapons]], [[Parenting]], [[Technological unemployment]], [[AI regulation]], [[Interpretability]]
+[[Existential risk]], [[AI alignment]], [[Recursive self-improvement]], [[Universal basic income]], [[Artificial intelligence]], [[Transhumanism]], [[AI safety]], [[AI regulation]], [[Reward hacking]], [[Geopolitics]], [[Autonomous weapons]], [[Cybersecurity]], [[Large language model]], [[Parenting]], [[Capitalism]]

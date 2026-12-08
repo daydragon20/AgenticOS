@@ -15,4 +15,4 @@ afleveringen: 1
 - Infliximab (via een infuus van ongeveer 8 uur) gaf hem een nieuw leven, maar COVID verstoorde de werking; pas begin 2021 vond hij een middel dat goed werkte, al heeft hij nog altijd ongeveer drie slechte dagen per week. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `34:15`
 
 ## Verwant
-[[Twelve-step program]], [[Resentment]], [[Purpose]], [[Grief]], [[Sleep]], [[Imposter syndrome]], [[Trauma]], [[Attachment style]], [[Shame]], [[Suicidality]], [[Self-harm]], [[Therapy]], [[Crohn's disease]], [[Identity]], [[Asking for help]]
+[[Sleep]], [[Sound therapy]], [[Therapy]], [[Resentment]], [[Attachment style]], [[Identity]], [[Suicidality]], [[Imposter syndrome]], [[Trauma]], [[Crohn's disease]], [[Asking for help]], [[Shame]], [[Twelve-step program]], [[Grief]], [[Self-harm]]

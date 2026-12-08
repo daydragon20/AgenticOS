@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 67
+afleveringen: 75
 ---
 # Mental health
 
-*Komt voor in 67 aflevering(en).*
+*Komt voor in 75 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij erkent dat depressie echt is en vindt overdenken een grote oorzaak; zijn generatie en vader hebben dat moeten leren. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]]
@@ -46,6 +46,10 @@ afleveringen: 67
 - Een gezond brein houdt je 'aan je eigen kant' en kan gedachten ordenen; bij ziekte valt dat weg. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
 - Geestelijke gezondheid is kwetsbaar; wie dat vroeg ziet, begrijpt dat iedereen kan instorten. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
 - Gokken, drinken, isolatie en gebrek aan betekenis leidden tot wanhoop; hij erkent dat zonder inzicht het gevoel van hulpeloosheid zwaar weegt. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
+- Hij worstelt zichtbaar met twijfel, uitputting en de zin van alles na het verlies; hij beschrijft hoe emoties je vast kunnen zetten. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]]
+- Hij zegt dat zijn mentale gezondheid geen feest is en dat zijn succes samenhangt met langdurig kunnen lijden. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
+- Mannen plegen veel vaker zelfmoord en praten er weinig over. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]]
+- Zijn dieptepunt in LA: instorten, geen sociaal leven en een brief aan zijn beste vriend; hij overwoog therapie. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
 - Rubin kreeg op zijn 33e paniekaanvallen en depressie na zakelijk verlies van zekerheid; therapie, medicatie en jaren herstel. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -93,6 +97,12 @@ afleveringen: 67
 - **Besteed minder tijd online en zoek echte mensen en echte plekken op.** — Online zijn en piekeren over dingen die je niet kunt beheersen is een recept voor ongeluk; echte menselijke interactie verbetert je mentale gezondheid sterk. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:05:21`
 - **Gebruik lange wandelingen, gesprekken en mensen helpen als mentale gezondheidsmechanismen.** — Dit zijn de dingen die Tim zelf doet om mentaal gezond te blijven. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:05:21`
 - **Overweeg therapie en probeer het minstens een keer.** — Het geeft je andere prioriteiten en lucht opgekropte dingen op; het is geen schande. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:37:16`
+- **Doe iets op dagen dat je nergens zin in hebt, in plaats van te blijven zitten.** — Emoties houden je vast als in een bad; zodra je de deur uitgaat verandert je denken. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `01:57:19`
+- **Blijf trainen en bewegen, ook wanneer het hart niets voelt.** — Het geeft houvast en brengt je uit de vastzittende toestand. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `01:57:19`
+- **Herkader beperkende gedachten als bewuste keuze.** — Voorkomt dat het gevoel je depressief maakt. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `53:30`
+- **Bereid je mentaal en financieel voor op een zwaardere tijd.** — Stevenson verwacht dat de armoede snel toeneemt. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `2:12:45`
+- **Zoek hulp en vergeef jezelf in de zware jaren (18-45).** — Iedereen worstelt; online beeld van succes is niet echt. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:14:26`
+- **Praat met een vertrouwd persoon als je het moeilijk hebt, ook al voelt het ontmannend.** — Wie zwijgt wordt eenzaam; emotie leren voelen helpt je zelf. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:59:25`
 - **Zoek een praktijk die je in jezelf grondt en doe daarbij therapie als dat past.** — Je moet eerst weten wat jij voelt voordat je kunt weten wat bij jou past. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:13:59`
 
 ## Inzichten
@@ -263,6 +273,25 @@ afleveringen: 67
 - Na een jaar vaste routine (opstaan, rennen, eten) viel alles weg en miste hij beweging en structuur; hij wil weer gaan trainen, al niet 60 à 70 km per dag. Veel onzekerheden (woonplek, loopbaan) geven mentale uitdagingen. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:53:24`
 - Gevoelens van angst, somberheid en onrust zijn normaal en bijna onvermijdelijk; de gast wil het narratief veranderen en slecht voelen normaliseren in plaats van snel een pil voorschrijven. Ze meet haar leven niet aan geluk maar aan voldoening. ⚠️ — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:12:45`
 - De meeste mensen kroppen dingen op in hun lichaam; therapie is een uitlaatklep, geen zwakte maar een teken van sterkte. Hij gelooft dat niemand uit een goede therapeut stapt met de gedachte dat hij het niet nodig had. ⚠️ — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:39:24`
+- Rouw heeft geen leerbaar proces: je voelt het, sommige dagen meer en sommige minder. Je ontdekt jezelf: je dacht sterk te zijn, maar blijkt veel emotioneler dan gedacht. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `01:47:20`
+- Altijd de stoere man zijn is vermoeiend: mensen zien je als onverwoestbaar, 'the Predator', terwijl niemand je echt kent en jij je eigen grenzen pas leert kennen als je ze test. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `01:49:55`
+- Emoties kunnen je vastzetten, zoals in een bad waar je de deur niet meer vindt; als je niets wilt doen is juist dat het moment om iets te doen, want in beweging komen verandert je gedachten. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `01:57:19`
+- Zijn stemming hing af van het hebben van positieve projecten: constant het land sluiten was zwaar, het vooruitzicht van een vaccin eind 2020 veranderde zijn gemoed. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:31:26`
+- Hij besloot zelf te bepalen wat moreel en ethisch is en dat niet door het internet te laten bepalen; wie dat wel doet heeft geen ruggengraat en wordt mentaal kapotgemaakt. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `35:19`
+- Mensen zijn niet gemaakt voor feedback van de hele wereld, elke dag, jarenlang. Hij schat dat hij meer dan 5.000 berichten las waarin werd gezegd dat hij zichzelf moest doden. ⚠️ — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `36:20`
+- Rond zijn twintigste huilde hij weleens na een slecht presterende video omdat mensen van hem afhingen, hij elke dollar herinvesteerde en kritiek zijn twijfel voedde. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `37:23`
+- Zijn mentale gezondheid is geen feest. Langdurig ongemak verdragen (7 dagen begraven, 7 dagen op een onbewoond eiland) is volgens hem een van de diepste voordelen, juist omdat bijna niemand zo wil leven. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `48:47`
+- Hij geeft toe dat zijn basislijn dit jaar eerder ongelukkig dan gelukkig is; hij geniet het meest van Feastables bouwen maar is de enige die voor de camera kan staan, dus opportunity cost is groot. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `54:02`
+- Als hij zich een dier zonder vrije wil voelt, herkadert hij het als bewuste keuze: dit is de prijs voor succes en precies wat anderen niet willen doen. Zo voorkomt hij dat het gevoel hem depressief maakt. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `52:59`
+- Een doel kan iemand uit duisternis halen: Greene was rond zijn 35e suïcidaal en laag toen een boekenverpakker in Italië vroeg naar een boekidee; dat werd The 48 Laws of Power en gaf al zijn rotervaringen met bazen een doel. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:04:14`
+- Een jongen die seksueel misbruikt is, zou 6-10 keer vaker later zelfmoord plegen; Galloway zegt dat stigma het lang onbespreekbaar maakte. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `15:38`
+- Mannen blijven emotioneel dicht tegenover andere mannen: ze reageren empathisch maar delen zelf zelden depressie, eenzaamheid of impotentie, uit angst voor zwakte. Gamen is geen vervanging voor face-to-face contact. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `58:39`
+- Ongeveer 30% van het internetverkeer is porn; 80% daarvan komt van mannen en 20% van vrouwen. Hogere pornoconsumptie wordt gekoppeld aan meer depressie. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:07:59`
+- Richard Reeves noemt zelfmoord de belangrijkste doodsoorzaak onder jonge mannen en dat mannen in afscheidsbrieven vaak 'waardeloos' en 'nutteloos' gebruiken; wie zijn waarde aan geld koppelt loopt dus groot risico bij verlies van inkomen. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:37:57`
+- Mannen hebben vaak alleen een romantische partner om op terug te vallen en voelen zich bij het delen van worsteling ontmanteld; meer dan driekwart van de zelfmoorden komt van mannen (75% in het VK; in de VS 77% richting 80%, vier op vijf). ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:00:29`
+- Galloway pleit voor beleid: beroepsonderwijs, nationale dienst (de laagste depressie onder jonge volwassenen in Israël), meer derde plekken en studieplekken; hij schat dat 'alle welvaart' decennialang naar witte mannen ging en jonge mannen nu daarvoor betalen. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:05:37`
+- Dit was zijn laagste punt: geen vrienden, geen sociaal leven, geen geld voor gas of eten, mentaal ingestort en een brief aan zijn beste vriend ('ik verlies het'); hij overwoog therapie. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `37:56`
+- Vaders ondersteunen mentale veerkracht en de sociale vaardigheden die nodig zijn tegen sociale angst, eetstoornissen, zelfbeschadiging, depressie en eenzaamheid; een veilige gehechtheid aan vader beschermt. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `58:13`
 - Het gevoel opgesloten te zitten in een keuze (carrière, relatie) is volgens Rubin een gevoel dat iets moet sterven, maar niet je lichaam. Je kunt altijd de tafel verlaten, naar een goedkope mooie plek verhuizen en een ander spel spelen. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `55:28`
 - Bezoek aan een vriend na een zelfmoordpoging: Rubin zei dat hij in de 'sweet spot' zat omdat hij op de resetknop had gedrukt en niets meer hoefde. Dat was het eerste waar de vriend op reageerde. (Dit was zijn verhaal; het is geen klinisch advies.) ⚠️ — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:01:40`
 - Op zijn 33e kreeg hij paniekaanvallen, slapeloosheid en misselijkheid toen een mentor werd weggestuurd en de opvolger zijn contract in twijfel trok. Hij had nooit instabiliteit gekend en 'miste de spieren' ervoor; het duurde jaren, ook nadat het zakelijke probleem was opgelost. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:08:27`
@@ -273,4 +302,4 @@ afleveringen: 67
 - **Vier fundamenten van een gezond leven**: Voeding: wat je in je lichaam stopt → Beweging: hoe je je lichaam beweegt → Geest: een praktijk ontwikkelen die bij je past → Slaap: ervoor zorgen dat het klopt — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `01:14:45`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Social media]], [[Happiness]], [[Work-life balance]], [[Relationships]], [[Trauma]], [[Anxiety]], [[Purpose]], [[Authenticity]], [[Imposter syndrome]], [[Sleep]], [[Grief]], [[Communication]]
+[[Resilience]], [[Parenting]], [[Leadership]], [[Social media]], [[Relationships]], [[Happiness]], [[Purpose]], [[Trauma]], [[Anxiety]], [[Work-life balance]], [[Authenticity]], [[Communication]], [[Grief]], [[Entrepreneurship]], [[Imposter syndrome]]

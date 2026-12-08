@@ -16,4 +16,4 @@ afleveringen: 1
 - China kocht minder olie (5 miljoen vaten per dag minder) na de top; dat vergrootte de druk van een mogelijke economische crisis. ⚠️ — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `49:29`
 
 ## Verwant
-[[Asymmetric warfare]], [[Regional hegemon]], [[War powers]], [[Strait of Hormuz]], [[Balance of power]], [[Air power]], [[Geopolitics]], [[Refining capacity]], [[Suicide terrorism]], [[Domestic political violence]], [[Escalation trap]], [[Midterm elections]], [[Strategic Petroleum Reserve]], [[Military occupation]]
+[[Suicide terrorism]], [[Escalation trap]], [[Asymmetric warfare]], [[War powers]], [[Military occupation]], [[Refining capacity]], [[Air power]], [[Geopolitics]], [[Strategic Petroleum Reserve]], [[Domestic political violence]], [[Strait of Hormuz]], [[Midterm elections]], [[Regional hegemon]], [[Balance of power]]

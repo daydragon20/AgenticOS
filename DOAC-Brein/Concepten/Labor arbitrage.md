@@ -13,4 +13,4 @@ afleveringen: 1
 - Als arbeid arbitrage verdwijnt, tuimelt het kapitalisme: lagere loonkosten, minder leenbehoefte en werknemers zonder koopkracht verlagen het bbp. Al bij 10 tot 20% banenverlies zit je in een andere, neerwaartse economie. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `14:05`
 
 ## Verwant
-[[Artificial superintelligence]], [[Alignment problem]], [[Minimum energy principle]], [[Misinformation]], [[Mutually assured destruction]], [[Geopolitics]], [[Prisoner's dilemma]], [[Kin selection]], [[Artificial general intelligence]], [[Ethical AI]], [[Autonomous weapons]], [[Happiness]], [[Entrepreneurship]], [[Sycophancy]], [[Human connection]]
+[[Sycophancy]], [[Geopolitics]], [[Human connection]], [[Stoicism]], [[Ethical AI]], [[Kin selection]], [[Entrepreneurship]], [[Universal basic income]], [[Mutually assured destruction]], [[Artificial general intelligence]], [[Job displacement]], [[Artificial superintelligence]], [[Misinformation]], [[Autonomous weapons]], [[Happiness]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - **Assessment voor een oorlog (of conflict)**: Bekijk je eigen sterktes en de zwaktes van de tegenstander. → Bekijk ook de sterktes van de tegenstander en je eigen zwaktes. → Betrek wat derden (bondgenoten, buren, anderen) zullen doen. → Controleer of je doel haalbaar is: probleem (oplosbaar) of situatie (beheersbaar). → Leg kosten zoveel mogelijk bij de tegenstander en minimaliseer die van jezelf. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `07:45`
 
 ## Verwant
-[[American hubris]], [[Death ground]], [[Norms]], [[Problem vs situation]], [[Democratic core]], [[Nuclear proliferation]], [[Compounding wealth]], [[Monopsony]], [[Institution building]], [[Economic growth]], [[Levels of war]], [[Disinformation]], [[Continentalism]], [[Alliance system]], [[Maritime order]]
+[[Rules-based order]], [[Disinformation]], [[American hubris]], [[Problem vs situation]], [[Alliance system]], [[Death ground]], [[Democratic core]], [[Limited vs unlimited objectives]], [[Norms]], [[Monopsony]], [[Economic growth]], [[Sanctions]], [[Levels of war]], [[Pivotal error]], [[Institution building]]

@@ -22,4 +22,4 @@ afleveringen: 1
 - **Een goed verzoek om hulp**: Weet precies wat je wilt → Doe je huiswerk → Vraag om iets kleins (5 min, liever 1 min) → Maak het de ander makkelijk, bijvoorbeeld een kant-en-klare doorstuurmail → Bied waarde aan → Bedank na afloop — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `20:16`
 
 ## Verwant
-[[Fortune]], [[Flaring and focusing]], [[Experience design]], [[Values]], [[Positive labeling]], [[Conflict resolution]], [[Reputation]], [[Resilience]], [[Framing]], [[Networking]], [[AI]], [[Incentives]], [[Constraints]], [[Narrative identity]], [[Failure resume]]
+[[Mindset]], [[Gratitude]], [[Experience design]], [[Narrative identity]], [[AI]], [[Goal setting]], [[Framing]], [[Conflict resolution]], [[Agency]], [[Reputation]], [[Reciprocity]], [[Networking]], [[Experimentation]], [[Flaring and focusing]], [[Risk profile]]

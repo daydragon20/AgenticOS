@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 7
 ---
 # Venture capital
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kapitaal van VC's brengt een vaste bestemming en uitkomst en neemt controle; Holly wil dat voor Holly & Co niet. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]]
 - Volgens Boden investeren VC's vaak in kopieën van eerdere succesvolle bedrijven, waardoor oprichters die niet in het patroon passen minder kans maken. — [[0107 - Starling Bank Building a $1.5 Billion Business Against The Odds Anne Bode]]
 - Risicokapitaal dwingt tot groeiverwachtingen en houdt investeerders met eigen belangen in de bestuurskamer; Amoruso adviseert eerst zo ver mogelijk te komen zonder. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]]
+- Vroeg veel geld inzetten, snel opschalen en pas daarna de zaak uitbouwen; VC's willen 10x tot 100x rendement. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
 - Risicokapitaal; volgens Zitron levert het sinds 2018 gemiddeld 0,8 tot 1,21 terug per ingelegde dollar. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]]
 - Een deel van het oude VC-model zet oprichters onder druk; kies investeerders die 'dimensional chess' spelen, niet kijkers. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
 
@@ -18,6 +19,7 @@ afleveringen: 5
 - **Optimaliseer niet puur op de hoogste waardering; kies een marktconforme waardering.** — Een redelijke waardering maakt je aantrekkelijk voor overname; een te hoge waardering maakt een volgende ronde of verkoop onmogelijk. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `1:21:20`
 - **Onderhandel actief en vraag meerdere term sheets.** — Zij had er maar één en negeerde dat de investeerder andere belangen kan hebben dan zij. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `1:15:05`
 - **Leer een P&L en operationele marge lezen.** — Zij wist het niet en dat werd een nadeel toen het bedrijf complexer en minder winstgevend werd. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `54:26`
+- **Ga voor groei in plaats van verkopen, maar overweeg een deel van je aandelen te verkopen.** — Dat gaf de oprichters rust om het Facebook-bod af te slaan. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:10:14`
 
 ## Inzichten
 - Bij Holly & Co kiest ze bewust voor een anker in de toekomst in plaats van een definitieve bestemming: ze kent de richting en coordinaten maar geen elevator pitch, omdat VC-geld je naar een vaste bestemming duwt. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]] `20:41`
@@ -32,6 +34,16 @@ afleveringen: 5
 - Investeringsgeld haalde de dwang weg om binnen je middelen te leven; de verwachting werd groei van 28 naar 128 miljoen omzet in één jaar, en daar werd in aangenomen. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `54:56`
 - Het bod van 400 miljoen werd niet aanvaard omdat haar investeerder zei dat ze meer moest vragen; zijn belang (een hogere papieren waardering voor zijn eigen investeerders) strookte niet met het hare. Zij weet nu dat zelfs aangeboden deals in 99% van de gevallen mislukken. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `1:18:12`
 - Gebruik van een 'data room' kan een truc zijn: partijen doen een bod om cijfers te mogen bekijken en trekken het later in. ⚠️ — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `1:19:43`
+- Het Stanford-ondernemerschap stuurt op de vraag hoe groot de kans is, niet op hoe snel er winst is. Als iets geen miljarden mensen kan bereiken, is het niet interessant; samen met VC-denken (veel investeren, snel opschalen, later verdienen). — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `10:46`
+- Tech schaalt anders dan een koffietent: je bouwt Snapchat een keer en het kan 850 miljoen mensen bereiken, terwijl een koffiezaak op elke straathoek opnieuw moet worden gebouwd. Dat verandert welke kansen je ziet. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `12:20`
+- Europese oprichters richten zich te lang op hun thuismarkt; de markten zijn klein, taal en cultuur verschillen. Spiegel wijst naar Australische bedrijven die direct op de VS of China mikken en daarna pas Europa doen. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `13:24`
+- Bij het ophalen van geld hielp een jaar aan data die liet zien dat mensen blijven communiceren met foto's. De pitch bestond uit drie tot vijf dia's met alleen data, omdat investeerders bang waren voor een korte hype. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `28:55`
+- De grootste investeerdersbezwaren waren dat grote techbedrijven het zouden kopieren en dat netwerkeffecten nieuwkomers uitsluiten. Een deel van de investeerders begreep de dienst gewoon niet; Lightseed deed mee omdat de dochter van een partner Snapchat gebruikte. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `29:56`
+- Het slechtste vroege advies was verkopen: een telefonische vergadering met advocaten waarin gezegd werd dat het 'naar nul' zou gaan; ze misten de visie van het team over de toekomst. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:04:31`
+- Het Facebook-bod (publiek gemeld rond 3 miljard dollar) werd afgeslagen omdat de oprichters hielden van wat ze deden, de visie en waarden verschilden van die van Facebook, en de investeerders het steunden. Spiegel twijfelde geen moment. ⚠️ — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:07:07`
+- Dankzij een eerdere financieringsronde kon elke oprichter voor 10 miljoen aandelen verkopen; zo hadden ze genoeg om voor groei te gaan in plaats van binnen te halen. Zakelijk: niet zwart-wit denken, er zijn creatieve constructies om wat geld veilig te stellen en toch voor de hoofdprijs te gaan. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:10:14`
+- Bij startupinvesteringen faalt 6 tot 8 van de 10; pas na 5 tot 7 jaar weet je wat werkt, dus je hebt diversificatie nodig. Wie zegt te weten welke werkt, zit er volgens hem naast. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `16:31`
+- Over tientallen jaren en alle sectoren zijn de meeste succesvolle vroege investeringen na 5-7 jaar bedrijven onder leiding van vrouwen. Verklaring: zij stellen haalbare groeidoelen (15-16% tegenover vaak 30% bij mannen) en halen die in 90%+ van de gevallen tegenover 65%, waardoor het team stabiel blijft. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `18:03`
 - Financiering is oneerlijk: gewone mensen en winstgevende kleine bedrijven krijgen geen lening, terwijl GPU-neoclouds zoals CoreWeave miljarden krijgen en Nvidia zelfs hun GPU's terughuurt. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `01:58:26`
 - Een val van OpenAI raakt SoftBank (ca. $100 miljard aan OpenAI-aandelen op papier), Oracle (7,1 GW datacenters, $400 miljard, volledig afhankelijk) en leidt tot lagere groeiverwachtingen bij Amazon, Google en Microsoft: een tech-depressie. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `02:11:50`
 - Als Nvidia (7-8% van de S&P 500) instort, kunnen pensioenen met 20-40% dalen; Zitron denkt dat Nvidia's omzet 50-70% kan dalen en dat meeste AI-venture-investeringen naar nul gaan. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `02:13:22`
@@ -44,4 +56,4 @@ afleveringen: 5
 - **Advies voor oprichters die risicokapitaal willen ophalen**: Kom zo ver als kan zonder geld op te halen. → Valideer met het lelijkste, snelste product en zet het voor klanten. → Praat met elke potentiële klant. → Bootstrap zo lang mogelijk. → Haal pas dan geld op tegen een marktconforme waardering. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `1:20:47`
 
 ## Verwant
-[[Leadership]], [[Imposter syndrome]], [[Hiring]], [[Resilience]], [[Purpose]], [[Work-life balance]], [[Entrepreneurship]], [[Gratitude]], [[Valuation]], [[Good life business]], [[Dyslexia]], [[Naivety]], [[Grief]], [[Optimism]], [[Service]]
+[[Leadership]], [[Hiring]], [[Imposter syndrome]], [[Resilience]], [[Entrepreneurship]], [[Work-life balance]], [[Creativity]], [[Gratitude]], [[Authenticity]], [[Dyslexia]], [[Happiness]], [[Purpose]], [[Valuation]], [[Product-market fit]], [[Brand]]

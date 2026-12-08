@@ -24,4 +24,4 @@ afleveringen: 3
 - In een muizenstudie van Gerd Kempermann verdubbelde de combinatie van loopwiel en verrijkte omgeving de groei en overleving van nieuwe neuronen vergeleken met elk van beide apart. Het effect is additief. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `19:14`
 
 ## Verwant
-[[Neuroplasticity]], [[Purpose]], [[Depression]], [[Sleep]], [[BDNF]], [[Communication]], [[Pornography]], [[Sexual shame]], [[Anxiety]], [[Trauma]], [[Resilience]], [[Love languages]], [[Self-narrative]], [[Happiness]], [[Gratitude]]
+[[Purpose]], [[Neuroplasticity]], [[Depression]], [[BDNF]], [[Sleep]], [[Personal growth]], [[Gratitude]], [[Maslow's hierarchy of needs]], [[Communication]], [[Self-narrative]], [[Meditation]], [[Love languages]], [[Trauma]], [[Anxiety]], [[Negativity bias]]

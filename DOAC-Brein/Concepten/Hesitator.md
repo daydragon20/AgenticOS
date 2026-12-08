@@ -16,4 +16,4 @@ afleveringen: 1
 - Drie datingneigingen met elk onrealistische verwachtingen: romanticizer (van de relatie: meet-cute, soulmate, alles moet moeiteloos), maximizer (van de partner: Frankenstein-combinatie van ex-en) en hesitator (van zichzelf: ik date als ik 10 pond kwijt ben). Hesitators leren daten alleen door te daten. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `51:07`
 
 ## Verwant
-[[Anxious-avoidant loop]], [[Partial reward schedule]], [[Alcohol]], [[Secure attachment]], [[Ick]], [[Deactivating strategies]], [[Distraction]], [[Communication]], [[Hedonic adaptation]], [[Authenticity]], [[Storytelling]], [[Conflict resolution]], [[Digital body language]], [[Pet peeve vs deal breaker]], [[Attachment style]]
+[[Mindset]], [[Slow burn]], [[Optimal stopping]], [[Authenticity]], [[Gratitude]], [[Post-date eight]], [[Flooding]], [[Digital body language]], [[Deactivating strategies]], [[Vulnerability]], [[Dating apps]], [[Storytelling]], [[Hedonic adaptation]], [[Conflict resolution]], [[Decide, don't slide]]

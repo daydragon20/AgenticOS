@@ -16,4 +16,4 @@ afleveringen: 1
 - Technologie hoort de klant te volgen: een deel wil zonder praten bestellen (QR, app, curbside), een ander deel wil menselijk contact. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]] `1:13:08`
 
 ## Verwant
-[[Freshness]], [[Mental health]], [[Operational leadership]], [[Relationships]], [[Mystery shopping]], [[Firing]], [[Emotional connection]], [[Self-awareness]], [[Incentive compensation]], [[Leadership]], [[Negative selling]], [[Career]], [[Internal promotion]], [[Trauma]], [[Word of mouth]]
+[[Incentive compensation]], [[Mental health]], [[Focus]], [[Negative selling]], [[Emotional connection]], [[Vulnerability]], [[Feedback culture]], [[Therapy]], [[Relationships]], [[Internal promotion]], [[Firing]], [[Divorce]], [[Shadow self]], [[Trauma]], [[Delivery]]

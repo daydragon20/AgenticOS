@@ -16,4 +16,4 @@ afleveringen: 1
 - Wanneer er kinderen komen kiest de moeder tussen zorgen voor het kind of voor de 35-jarige 'baby' (de man); veel vrouwen kiezen het kind, en relaties komen in de problemen omdat de man het niet verdraagt. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:27:08`
 
 ## Verwant
-[[Inner peace]], [[Childhood development]], [[Healthy anger]], [[People pleasing]], [[Mindfulness]], [[Trauma response]], [[Relationships]], [[Attachment]], [[Psychoneuroimmunology]], [[Authenticity]], [[Self-compassion]], [[Trauma]], [[Emotional repression]], [[Gut feeling]], [[Vulnerability]]
+[[Authenticity]], [[Vulnerability]], [[People pleasing]], [[Relationships]], [[Healthy anger]], [[Breathing]], [[Inner peace]], [[Triggers]], [[Trauma]], [[Psychoneuroimmunology]], [[Trauma response]], [[Healing]], [[Childhood development]], [[Autoimmune disease]], [[Gut feeling]]

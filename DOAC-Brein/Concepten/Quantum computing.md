@@ -10,4 +10,4 @@ afleveringen: 1
 - Andere computerarchitectuur waarmee gigantische aantallen berekeningen in één keer kunnen worden gedaan. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]]
 
 ## Verwant
-[[Transhumanism]], [[Race condition]], [[Mutually assured destruction]], [[Geopolitics]], [[Artificial intelligence]], [[Pessimism aversion trap]], [[Large language model]], [[Nation state]], [[Energy]], [[Short-termism]], [[Unemployment]], [[Scaling laws]], [[Omni-use technology]], [[Cybersecurity]], [[Synthetic pathogens]]
+[[Omni-use technology]], [[Unemployment]], [[Open source]], [[Energy]], [[Radical abundance]], [[Scaling laws]], [[Geopolitics]], [[Containment]], [[Transhumanism]], [[Universal basic income]], [[Short-termism]], [[Synthetic pathogens]], [[Precautionary principle]], [[Synthetic biology]], [[Public benefit corporation]]

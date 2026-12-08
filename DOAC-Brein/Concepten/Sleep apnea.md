@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Sleep apnea
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Nauw verbonden met metabole ziekte; verdwijnt vaak bij herstel van metabole gezondheid, ook zonder gewichtsverlies. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]]
@@ -13,6 +13,7 @@ afleveringen: 9
 - Slaapapneu en een gezwollen keel die 90% van zijn luchtweg blokkeerde. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
 - Ademstops in de slaap; volgens Lieberman door oorzaken als afwijkend neustussenschot of obesitas, dus oorzaak behandelen. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]]
 - Obstructie van de keel tijdens de slaap met korte onbewuste ontwakingen; 10-12% van mannen en 6% van vrouwen, ongeveer 80% in het VK ongediagnosticeerd. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
+- Gedeeltelijke of volledige instorting van de luchtweg tijdens de slaap, wat gefragmenteerde slaap geeft; behandelbaar met CPAP. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
 - Ademstops in de slaap, vaak alleen in REM; CPAP hielp een deel, maar de meeste van haar patienten hadden het niet. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 - Ademstops in de nacht die niet altijd wakker maken maar wel samenhangen met kortere levensduur, slechtere cognitie, stemming, herstel en stofwisseling; enorm onderdiagnosticeerd, vooral bij vrouwen. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - White werd bijna elke nacht wakker en braakte; na zes weken in het programma was het weg. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
@@ -26,6 +27,7 @@ afleveringen: 9
 - **Laat je onderzoeken op slaapapneu als je snurkt, moe bent of veel overgewicht hebt.** — 80% in het VK weet het niet en behandeling kan afvallen en slapen verbeteren. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `14:39`
 - **Beperk operaties aan een scheef neustussenschot tot duidelijke afwijkingen.** — Apneu zit in de keel, niet in de neus. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:14:58`
 - **Bespreek weinig slaap en gelijktijdige moeheid met een arts, omdat het ook aan slaapstoornissen kan liggen.** — We zijn slechte getuigen van onze eigen slaap. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `48:04`
+- **Laat snurken, stoppen met ademen of gesnak onderzoeken door je huisarts, met mogelijk een slaaponderzoek.** — Slaapapneu komt veel voor (ongeveer 26% bij 30-70 jaar), is goed te behandelen en wordt vaak laat ontdekt. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:19:37`
 - **Zoek professionele hulp bij narcolepsie of apneu in plaats van alleen buiten zijn en kimchi.** — Zware slaapschakelaar-stoornissen zitten in het eindstadium. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:50:27`
 - **Doe eerst een gratis gevalideerde vragenlijst voor slaapproblemen.** — Apneu is enorm onderdiagnosticeerd en een slaaponderzoek is de echte test. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `17:07`
 
@@ -41,6 +43,8 @@ afleveringen: 9
 - Slaapapneu raakt naar schatting 10-12% van de mannen en 6% van de vrouwen; ongeveer 80% in het VK weet het niet. Restless legs ongeveer 5%, slaapwandelen 1-2%. ⚠️ — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `14:07`
 - Behandeling van slaapapneu met een masker kan zwaarlijvige patienten eindelijk laten afvallen. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `29:47`
 - Een scheef neustussenschot veroorzaakt zelf geen slaapapneu (die zit in de keel); operatie is alleen zinvol bij duidelijke afwijking of neusverstopping die mondademhaling uitlokt, en veel operaties zijn volgens hem onnodig. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:14:58`
+- Ryan Jensen werd bij de Ravens geschrapt en op de practice squad gezet; zijn vader merkte dat hij 'niet zichzelf' was. Hij bleek slaapapneu te hebben en kreeg CPAP; vier jaar later tekende hij een contract van $42 miljoen en won in 2021 de Super Bowl met Tom Brady bij de Buccaneers. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `38:02`
+- Snurken is niet per se onschuldig: ga naar je huisarts voor een slaaponderzoek. Slaapapneu komt voor bij ongeveer 26% van de mensen van 30 tot 70 jaar, vaak jaren niet gediagnosticeerd. Signalen: niet uitgerust wakker worden, veel cafeïne nodig, vroege ontwakingen om 3-5 uur, stoppen met ademen of snakken (zoals gezien door een bedpartner). Overgewicht verhoogt het risico, maar ook jonge fitte atleten kunnen het hebben door anatomie. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:19:37`
 - Dagelijkse hoofdpijn bij jonge gezonde vrouwen ging bij haar samen met slaapstoornissen; een patient met apneu werd na CPAP na 2 maanden na 5 jaar dagelijkse hoofdpijn pijnvrij. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `05:12`
 - De meeste vrouwen met hoofdpijn in haar slaaponderzoeken hadden geen apneu, maar uitgestelde of ontbrekende REM-slaap, of apneu alleen in REM. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `07:48`
 - Slaapapneu is een enorm onopgemerkte ziekte: 70-80% van de mensen met klinische apneu blijft ongediagnosticeerd, en zowel bij vrouwen (90-95%) als bij sporters speelt het; de gevolgen reiken van stemming en herstel tot sterfterisico. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `08:48`
@@ -49,4 +53,4 @@ afleveringen: 9
 - Het programma van Gary Brecka veranderde zijn leven: na zes weken voelde hij zich beter, kreeg hij helderheid en verdween zijn slaapapneu waarvoor hij bijna elke nacht moest braken. ⚠️ — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `37:21`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Longevity]], [[Alcohol]], [[Vitamin D]], [[Circadian rhythm]], [[Supplements]], [[Heart disease]], [[Visceral fat]], [[Sugar]], [[Cholesterol]], [[Heart rate variability]], [[Nasal breathing]], [[ADHD]], [[Stress]]
+[[Sleep]], [[Alcohol]], [[Circadian rhythm]], [[Longevity]], [[Insulin resistance]], [[Vitamin D]], [[Caffeine]], [[REM sleep]], [[Melatonin]], [[Chronotype]], [[Sugar]], [[Cholesterol]], [[Visceral fat]], [[Supplements]], [[Heart disease]]

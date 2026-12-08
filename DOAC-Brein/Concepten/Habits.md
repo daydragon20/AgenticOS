@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 13
 ---
 # Habits
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kleine veranderingen in micro-doses, tien jaar volgehouden, veranderen een leven. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]]
@@ -26,6 +26,7 @@ afleveringen: 12
 - **Maak elke dag nieuw materiaal of werk 'weinig en vaak'.** — Kleine, regelmatige stappen stapelen op. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:38:40`
 - **Kom kleine beloften aan jezelf na en maak geen nieuwjaarsvoornemens die je niet haalt.** — Zelfvertrouwen is het bewijs van gehouden commitments; falen schaadt meer. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:42:17`
 - **Werk geduldig aan jezelf met kleine stappen in plaats van trucs.** — Echt zelfvertrouwen en soevereiniteit komen uit opgebouwde lagen; trucs werken niet. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `56:20`
+- **Kies één kleine gewoonte om te veranderen.** — Je hoeft niet eerst alles te begrijpen; kleine stappen veranderen hoe anderen je zien. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:29:18`
 
 ## Inzichten
 - Gezonde gewoonten (bewegen, geen alcohol, vroeg naar bed, telefoon uit de slaapkamer, computer uit in het weekend) werken als een versterkende cyclus omhoog of omlaag: als er één wegvalt wordt de volgende moeilijker. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `1:01:15`
@@ -46,6 +47,7 @@ afleveringen: 12
 - Zelfvertrouwen is de optelsom van de beloften die je aan jezelf nakwam; als je kleine beloften nakomt, kun je jezelf vertrouwen. Maak geen grote nieuwjaarsbeloften omdat falen meer schade doet. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:42:17`
 - Zijn omslagpunt kwam uit herkenning: wat zijn vader zei klopte, en hij zag leeftijdsgenoten in gevangenis, dood of nietsdoend onder de boom. Hij besloot dat wat je over vijf jaar wilt doen, je nu moet beginnen. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `34:12`
 - Er is geen magische oplossing: verandering is het resultaat van veel kleine dingen, zoals samengestelde rente of vellen papier die samen gewicht krijgen. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `56:20`
+- Eén kleine gewoonte veranderen (schouders naar achter bij het lopen) helpt al; je hoeft niet eerst alle psychologie op te lossen. Evy houdt niet van 'fake it till you make it' en noemt het 'een bewustere versie van jezelf zijn'. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:29:18`
 
 ## Protocollen
 - **Slaaphygiene voor een gestresste ondernemer**: Laad je telefoon op buiten de slaapkamer en gebruik hem niet als eerste en laatste handeling van de dag. → Ga vroeg naar bed en beweeg overdag. → Vermijd alcohol. → Zet je computer uit in het weekend. → Schrijf nachtelijke zorgen op en bekijk ze de volgende dag. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `1:01:15`
@@ -54,4 +56,4 @@ afleveringen: 12
 - **Dagelijkse test van grappen**: Schrijf overdag nieuwe grappen → Test ze 's avonds op het podium → Laat het publiek de feedback geven (A/B-testen) → Herhaal elke avond — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:38:40`
 
 ## Verwant
-[[Relationships]], [[Leadership]], [[Anxiety]], [[Resilience]], [[Parenting]], [[Mental health]], [[Emotional regulation]], [[Communication]], [[Entrepreneurship]], [[Burnout]], [[Discipline]], [[Identity]], [[Gratitude]], [[Competition]], [[Purpose]]
+[[Relationships]], [[Anxiety]], [[Resilience]], [[Leadership]], [[Parenting]], [[Mental health]], [[Communication]], [[Authenticity]], [[Identity]], [[Entrepreneurship]], [[Emotional regulation]], [[Burnout]], [[Self-awareness]], [[Discipline]], [[Trauma]]

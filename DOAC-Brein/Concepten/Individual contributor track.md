@@ -13,4 +13,4 @@ afleveringen: 1
 - Een carrière-expert hoeft niet te managen om meer te verdienen. Shopify betaalt senior individuele bijdragers hetzelfde als een senior manager, zodat goede ambachtslieden niet gedwongen worden om te stoppen met wat ze goed kunnen. — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `20:12`
 
 ## Verwant
-[[Creator economy]], [[Cost of failure]], [[Competition]], [[T-shaped skills]], [[Life's work]], [[Mission-driven work]], [[Loneliness]], [[Hobby]], [[Communication]], [[Spiky profile]], [[Alpha]], [[Ikigai]], [[Carrière]], [[Self-awareness]], [[Parenting]]
+[[Spiky profile]], [[Prioritization]], [[Skill stacking]], [[AI]], [[Vulnerability]], [[Rituals]], [[Empathy]], [[Life's work]], [[Therapy]], [[T-shaped skills]], [[Product-market fit]], [[Accountability]], [[Remote work]], [[Entrepreneurship]], [[Communication]]

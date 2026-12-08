@@ -23,4 +23,4 @@ afleveringen: 3
 - Experimenteren werkt alleen als je de feedback verzamelt en gebruikt; geurtjes testen kan met kleine batches, blinde labels, tientallen of honderd vreemden en beoordelingen van brandende en koude kaarsen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:31:57`
 
 ## Verwant
-[[Relationships]], [[Sales]], [[Creativity]], [[Resilience]], [[Management]], [[Gratitude]], [[Hiring]], [[Entrepreneurship]], [[Idea filtering]], [[Deathbed test]], [[Retail]], [[Exit strategy]], [[Mindfulness]], [[Purpose]], [[Innovation]]
+[[Gratitude]], [[Relationships]], [[Management]], [[Sales]], [[Hiring]], [[Creativity]], [[Resilience]], [[Entrepreneurship]], [[Pattern recognition]], [[Retail]], [[Behavioral economics]], [[Employee retention]], [[Risk taking]], [[Curiosity]], [[Deathbed test]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 16
 ---
 # Oxytocin
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het bindingshormoon dat bij een inzicht (epiphany) vrijkomt en volgens Voss mensen eerlijker en meer verbonden maakt. — [[0147 - FBI’s Top Hostage Negotiator The Art Of Negotiating To Get Whatever You W]]
@@ -15,6 +15,11 @@ afleveringen: 11
 - Hormoon dat vrijkomt bij een zes-seconden kus of 20 seconden knuffelen en veiligheid en binding creëert. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
 - Hormoon dat volgens Perry vrouwen sterker emotioneel aan een seksuele partner bindt. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
 - Verbindingshormoon dat cortisol verlaagt; te verhogen met knuffelen, dieren aaien, lachen, dankbaarheid en natuur. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
+- Vasthouden en vastgehouden worden geeft oxytocine, het tegengif tegen cortisol uit stress. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]]
+- Hormoon dat vrijkomt bij liefde en het vasthouden van wrok moeilijker maakt. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
+- Hormoon van verbinding en vertrouwen, gestimuleerd door oogcontact (zelfs via een scherm), me-too-momenten en echte warmte. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]]
+- Hormoon dat moeders sensitieve verzorgers maakt en stress verlaagt; bij vaders komt het uit een ander hersengebied en maakt ze speelser. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]]
+- Bindingshormoon dat de amygdala dempt, angst verlaagt en sociaal gedrag bevordert; bij vaders piekt het tijdens spel, bij moeders tijdens knuffelen. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
 - Bindingshormoon; vaders met meer vigoureuze fysieke aanraking hadden hogere oxytocinewaarden. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 - Verbindingshormoon dat ontstaat bij vertrouwen en dat microglia in hun ondersteunende rol houdt. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -27,6 +32,13 @@ afleveringen: 11
 - **Wacht met seks in een nieuwe relatie, het liefst tot verloving, minimaal enkele maanden.** — Vrouwen binden emotioneel sterker door seks (oxytocine); wachten houdt je helder om rode vlaggen te zien en is een test van de commitment van de man. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `51:16`
 - **Gebruik oxytocine om 's avonds tot rust te komen: aai je hond, knuffel iemand of wrijf over je armen (havening).** — Oxytocine verlaagt cortisol, wat slaap en eetkeuzes helpt. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:44:25`
 - **Bouw een persoonlijke gereedschapskist voor gezondheid en kies per dag het gereedschap dat past.** — Niets is altijd het beste; context bepaalt het gereedschap. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:50:07`
+- **Begin met vasthouden en vastgehouden worden voor je iets seksueels doet.** — Het geeft oxytocine als tegengif tegen cortisol uit stress en brengt haar uit haar hoofd. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `44:29`
+- **Neem het Sexual Soulmate Pact aan.** — Het maakt dat verlangens bespreekbaar zijn en bouwt verbinding op. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `43:25`
+- **Overstijg de emotie in plaats van te dwingen te vergeven.** — Vergeving volgt als bijwerking; houdt je energie bij jezelf. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `52:39`
+- **Mik op circa 60-70% oogcontact en zorg dat je oogcontact maakt aan het einde van je punt.** — Dit maximaliseert oxytocine zonder gescript te lijken. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `19:00`
+- **Proost bij een drankje.** — Het warmt iemand direct op. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `42:11`
+- **Probeer een social-media-blackout.** — Dwingt je in persoon verbinding te zoeken. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `56:07`
+- **Kies voor een eerste date een activiteit die endorfine, dopamine en oxytocine vrijmaakt.** — Aanraking, beweging, lachen en pittig eten geven bèta-endorfine en dopamine; de ander krijgt dezelfde chemie en voelt zich meer aangetrokken. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `22:09`
 - **Onderhoud sociale verbinding en gemeenschap.** — Oxytocine houdt microglia ondersteunend. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `22:16`
 
 ## Inzichten
@@ -47,9 +59,27 @@ afleveringen: 11
 - Af en toe een glas schone wijn kan tijdelijk cortisol verlagen en ontspanning plus verbinding (oxytocine) mogelijk maken, maar niet als dagelijkse gewoonte, omdat dat tot verslaving leidt. ⚠️ — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:39:11`
 - Oxytocine verlaagt cortisol, dus verbinding, dieren aaien of jezelf knuffelen helpt. Cortisol verhoogt eetlust, waardoor eenzame of gestreste mensen slechter eten. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:43:53`
 - Menselijke verbinding beschermt tegen ziekte: een studie die Pelz aanhaalt liet zien dat eenzame rokers vaker longkanker kregen dan rokers met positieve relaties; bron en details onbekend. ⚠️ — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:48:34`
+- Oestrogeen beschermt vrouwen en maakt ze oordelend, ook over hun eigen lichaam; testosteron geeft mannen een roze bril op hun lichaam. Daardoor oordelen vrouwen hun lichaam strenger dan hun partner. ⚠️ — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `40:17`
+- Seks is een mindfulnessoefening: je brengt jezelf steeds terug naar je hart en je partner. Als je gestrest bent (cortisol, adrenaline), heb je juist orgasmes en vasthouden nodig. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `41:19`
+- Vasthouden en vastgehouden worden maakt oxytocine aan, het tegengif tegen cortisol. Begin daarom met knuffelen voor je meer doet. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `44:29`
+- Vergeving is het overstijgen van de emotie en geen beslissing: het hart opent, oxytocine komt vrij, dat signaleert stikstofmonoxide en verwijdt de kransslagaders. Bij verhoogde oxytocine is het volgens hem moeilijk wrok te houden. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `51:36`
+- Zonnebrillen op foto's blokkeren de ogen en daarmee oxytocine-verbinding; Vanessa raadt ze af in foto's (voor echt leven kent ze geen onderzoek). — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `15:25`
+- Oxytocine ontstaat ook via een scherm; mik op ongeveer 50% oogcontact met de persoon op scherm en 50% met de camera, en houd camera en gezicht dicht bij elkaar. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `36:30`
+- Minachting herstel je niet door meer praten maar door gedeelde ervaringen die oxytocine of adrenaline opwekken (nieuwe, een beetje spannende dingen samen), zoals een koppelsreis. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:34:42`
+- Komisar: moeders produceren oxytocine die sensitief en empathisch maakt; vaders produceren oxytocine uit een ander hersengebied (speelser, risico, exploratie) en vasopressine (beschermend); verschillen in nurturing zijn overlappende bellcurves. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `1:23:48`
+- Bij aantrekking vuren de nucleus accumbens en oxytocine en dopamine: oxytocine dempt de amygdala (minder angst, meer vertrouwen), dopamine motiveert om actie te ondernemen; samen maken ze het brein plastisch. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `20:38`
+- Rough-and-tumble play vanaf zes maanden bindt snel via touch, gegiechel en dopamine, endorfine en oxytocine, en leert reciprocity, empathie, risico-inschatting en omgaan met uitdaging. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `48:58`
+- Onderzoek van Ruth Feldman (Israël) toont dat vaders en kinderen co-geëvolueerd zijn om samen te spelen: vaders krijgen een oxytocinepiek van spelen, moeders van knuffelen; kinderen idem. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `50:29`
+- Ook oxytocine, vasopressine (bescherming) en prolactine (zorgmotivatie, alleen bij soorten met investerende vaders) stijgen bij vaders. Krachttraining of atletisch presteren lijdt er niet onder; wel ervaren vaders meer emotionele kwetsbaarheid en empathie. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `55:39`
+- Liefdesdrugs: synthetische oxytocine (neusspray, 'Oxy Love') werkt bij de meeste mensen sociaal maar bij een minderheid met een afwijkend oxytocinereceptor-gen verhoogt het ethnocentrisme. MDMA wordt getest in huwelijkstherapie in de VS; vragen over lange termijn, stoppen en consent zijn onbeantwoord. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:31:14`
+- De neurowetenschap en genetica van liefde en neurodiversiteit overlappen (oxytocinereceptor-gen met 26 puntmutaties, dopamine, serotonine), daarom komen autisme en ADHD zo tot uiting in het sociale domein. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:51:27`
 - Dads met meer proprioceptieve aanraking (oppakken, rondzwaaien) hadden later hogere oxytocine in bloed; oxytocine is een bindingsneuropeptide. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `44:45`
 - Sociale verbinding beschermt het brein: oxytocine (vrijgekomen bij vertrouwen en connectie) houdt microglia in hun ondersteunende modus. Het idee komt uit de blue zones, waar mensen in een gemeenschap leven. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `22:47`
 - Reconnect is zijn slotboodschap: verbinding met anderen is goed voor oxytocine, hersengezondheid en maatschappij; hij noemt 'disconnection syndrome' in zijn boek Brain Wash. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:52:21`
 
+## Protocollen
+- **Sexual Soulmate Pact**: Spreek af dat je alles tegen elkaar mag zeggen zonder dat het als kritiek geldt. → Vertel hoe je je voelt en waar je behoefte aan hebt: vasthouden of genomen worden. → Begin met vasthouden en vastgehouden worden om oxytocine te laten stromen. → Vervolg pas daarna met meer verleiding of intensiteit. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `43:25`
+- **Ideale eerste date (neurochemisch)**: Kies een activiteit met aanraking en beweging, bijvoorbeeld dansen in een stel → Zorg dat er gelachen wordt, bijvoorbeeld een comedyshow → Ga daarna iets pittigs eten (curry) voor extra endorfine → Laat beide partijen dezelfde chemie ervaren — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `22:09`
+
 ## Verwant
-[[Cortisol]], [[Loneliness]], [[Sleep]], [[Empathy]], [[Gratitude]], [[Monogamy]], [[Purpose]], [[Intermittent fasting]], [[Alcohol]], [[Insulin resistance]], [[Dopamine]], [[Active listening]], [[Social connection]], [[Inflammation]], [[Altruism]]
+[[Cortisol]], [[Loneliness]], [[Dopamine]], [[Empathy]], [[Monogamy]], [[Social connection]], [[Communication]], [[Sleep]], [[Neuroplasticity]], [[Active listening]], [[Gratitude]], [[Purpose]], [[Contempt]], [[Metacognition]], [[Intermittent fasting]]

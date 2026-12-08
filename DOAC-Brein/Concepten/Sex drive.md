@@ -25,4 +25,4 @@ afleveringen: 1
 - Cox ziet de jonge generatie vrouwen als hoopgevend: ze hebben minder seksuele schaamte, zijn avontuurlijker, meer biseksueel nieuwsgierig en hebben meer interesse in clubs en polyamorie dan jonge mannen. ⚠️ — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `46:03`
 
 ## Verwant
-[[Sexless relationship]], [[Foreplay]], [[Sensate focus]], [[Artificial intelligence]], [[Otherness]], [[Sexual confidence]], [[Communication]], [[Compliment sandwich]], [[Initiation]], [[Porn]], [[Parenting]], [[Infidelity]], [[Spontaneous desire]], [[Honeymoon phase]], [[Technology]]
+[[Honeymoon phase]], [[Dating]], [[Sexual confidence]], [[Orgasm gap]], [[Childhood experiences]], [[Infidelity]], [[Communication]], [[Monogamy]], [[Initiation]], [[Dopamine]], [[Parenting]], [[Relationship]], [[Spontaneous desire]], [[Performance anxiety]], [[Artificial intelligence]]

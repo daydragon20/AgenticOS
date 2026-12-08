@@ -12,4 +12,4 @@ afleveringen: 1
 - Jada ziet haar depressie als psychologisch, niet chemisch: 'iets wil sterven, maar niet jij'. Ze zat in een onbewuste cyclus van zelfhaat, en de geest is niet zo betrouwbaar als we denken. ⚠️ — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:29:21`
 
 ## Verwant
-[[Surrender]], [[Psychedelics]], [[Resentment]], [[Suicide]], [[Relationships]], [[Grief]], [[Validation]], [[Authenticity]], [[Perfectionism]], [[Creativity]], [[Conflict resolution]], [[Friendship]], [[Childhood trauma]], [[Martyrdom]], [[Mental health stigma]]
+[[Authenticity]], [[Addiction]], [[Vulnerability]], [[Therapy]], [[Relationships]], [[Validation]], [[Conflict resolution]], [[Resentment]], [[Suicide]], [[Childhood trauma]], [[Martyrdom]], [[Love languages]], [[Friendship]], [[Defense mechanisms]], [[Healing]]

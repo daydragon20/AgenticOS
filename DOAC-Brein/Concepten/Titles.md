@@ -17,4 +17,4 @@ afleveringen: 1
 - Kind van immigranten die zijn ontheemd: haar vader had hoge normen en zag succes als geld en grote titels; ze achtervolgde titels maar leerde dat ze niet de enige weg zijn. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `09:53`
 
 ## Verwant
-[[Forgiveness]], [[Interracial relationship]], [[Mental health]], [[Suicide]], [[Grief]], [[Selfishness]], [[Intuition]], [[Parenting]], [[Storytelling]], [[Survivor's guilt]], [[Leadership]], [[Psychological safety]], [[Career]], [[Reputation]], [[Resilience]]
+[[Psychological safety]], [[Mental health]], [[Self-worth]], [[Curiosity]], [[Selfishness]], [[Forgiveness]], [[Storytelling]], [[Interracial relationship]], [[Reputation]], [[Suicide]], [[Preeclampsia]], [[Success]], [[Parenting]], [[Marriage]], [[Trust]]

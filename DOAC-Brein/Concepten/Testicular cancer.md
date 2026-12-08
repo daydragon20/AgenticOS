@@ -16,4 +16,4 @@ afleveringen: 1
 - Teelbalkanker is zeldzaam (ongeveer 1 op 100.000), meestal bij mannen van 20 tot 40, vaak symptoomloos behalve een stevige pijnloze knobbel. Risicofactor: niet-ingedaalde teelbal. Screening wordt niet aanbevolen omdat angst vaker voorkomt dan vroege diagnose. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:06:20`
 
 ## Verwant
-[[Alcohol]], [[Prostate cancer]], [[Obesity]], [[Varicocele]], [[Exercise]], [[Endocrine disruptor]], [[Paternal age]], [[Male fertility]], [[Sleep]], [[Replacement rate]], [[Pelvic floor]], [[Testosterone]], [[Microplastics]], [[Testosterone replacement therapy]], [[Heat exposure]]
+[[Heat exposure]], [[Antioxidants]], [[Endocrine disruptor]], [[Varicocele]], [[Sleep]], [[Male fertility]], [[Exercise]], [[Peyronie's disease]], [[Replacement rate]], [[Erectile dysfunction]], [[Alcohol]], [[Sperm count]], [[GLP-1]], [[Microplastics]], [[Prostate cancer]]

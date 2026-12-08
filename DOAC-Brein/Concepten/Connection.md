@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 9
 ---
 # Connection
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - De tegenhanger van verslaving en depressie: echt contact en tijd samen, niet cadeaus. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
@@ -13,6 +13,8 @@ afleveringen: 7
 - Het gevoel dat je binnen het moment staat en verbonden bent met waarom je iets doet, in plaats van buiten je eigen leven te kijken. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]]
 - Mensen zijn gebouwd voor verbinding; telefoons, thuiswerken en zelfscan-kassa's verhogen isolatie. — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]]
 - Het diepste verlangen van mensen is echte verbinding, en een diep gesprek levert daarom meer op dan een snelle selfie. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]]
+- Banden met andere mensen maken het leven en verdriet de moeite waard. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]]
+- Mensen leven langer door verbinding, niet door biohacks; het is vitaal. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
 
 ## Advies
 - **Benader een verslaafde ouder met verbinding, niet met afwijzing.** — De tegenhanger van verslaving is verbinding. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `28:30`
@@ -24,6 +26,11 @@ afleveringen: 7
 - **Begin de ochtend met je emotionele knoppen in plaats van direct in e-mail en werk te duiken.** — Direct naar werk rennen laat je de rest van de dag meegesleurd worden en kost je altijd iets. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `21:21`
 - **Zoek een therapeut of vertrouwenspersoon bij wie je je echt gehoord voelt, en praat over wat je niet zelf kunt oplossen.** — Je brein kan zichzelf niet uit sommige knoop denken; verbinding is de kern van therapie. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `1:04:21`
 - **Stel een vraag in plaats van een foto te vragen aan iemand die je bewondert.** — Het levert een verbinding op die je blijft herinneren, terwijl een selfie oppervlakkig is. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `40:00`
+- **Geef een vast percentage van je inkomen aan goede doelen.** — Het geeft hem verbinding met gemeenschap; hij zou het zonder voorschrift mogelijk niet doen. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `48:37`
+- **Investeer in wat je zou verwoesten als het wegviel: kinderen, partner, banden.** — De zin van het leven zit in verbindingen waarvan je hoopt dat mensen je missen. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:30:46`
+- **Geef om anderen en wees betrokken bij iets buiten jezelf.** — Doen voor anderen verhoogt je oxytocine en geeft meer welzijn dan zelfgerichtheid. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `49:13`
+- **Zing of lach samen met anderen.** — Zingen creëert collectieve resonantie en is empathisch, speels en zorgzaam. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:15:12`
+- **Stuur regelmatig een klein lief berichtje.** — Kleine, authentieke gebaren brengen energie in een relatie; leven zit in de details. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:25:39`
 
 ## Inzichten
 - Joe herstelde door te herverbinden met zijn publiek: DMs, voicenotes, YouTube-reacties en duizenden brieven. YouTube-workouts gingen van 2 miljoen naar 6 tot 7 miljoen views per maand, een teken dat mensen hun gewoontes hebben veranderd. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `07:46`
@@ -51,10 +58,20 @@ afleveringen: 7
 - Een goede therapeut werkt als menselijke verbinding: je wilt gehoord worden. Therapie is dus meer mens zijn, en natuur ingaan werkt voor Cole ook als therapie. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `1:04:21`
 - Een therapeut die afstandelijk is of na een uur klokkend afbreekt voelt als een geldtransactie en maakt het gevoel van afstand groter; Cole heeft een hands-on therapeut nodig. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `1:07:28`
 - Cole en zijn tweelingbroer redden het omdat ze elkaar hadden als referentiekader en zich nooit eenzaam voelden. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `1:19:50`
+- De zin van het leven is wat je zou vernietigen als het wegviel: voor Keating zijn kinderen en nauwe banden. Pijn en vreugde horen bij elkaar; hij zou geen verdriet willen missen als dat betekent de mensen niet te hebben gehad. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:30:46`
+- Een tegenslag (ontslag bij Stanford) bleek de beste gebeurtenis: het leidde tot BICEP, de Zuidpool en San Diego waar hij zijn vrouw ontmoette en kinderen kreeg. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:44:41`
+- Podcasts en boeken blijven generaties bestaan; Keating maakt ze als passieproject om terug te geven aan jongeren zoals hij zelf van Sagan en Asimov leerde. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:39:33`
+- Perels grootste zorg is sociale atrofie: we verliezen sociale vaardigheden omdat we minder oefenen en verbinding zoeken buiten de menselijke wereld. Vooral omdat we sociale wezens zijn, leven we langer door verbinding en niet door biohacks. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `02:33`
+- Duizend virtuele vrienden betekent niet dat iemand je kat voert. Echte vriendschap is: wie haalt mijn medicijnen, wie haalt me op, wie is er voor me? Dat is de basis van vertrouwen. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `20:22`
+- De cultuur van zelfzorg en zelfliefde is doorgeschoten en voedt consumentisme. Welzijn, geluk, levensduur en betekenis zitten in relaties met anderen en met jezelf. ⚠️ — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `48:10`
+- Goed doen voor anderen en complimenten geven verhoogt ook je eigen oxytocine; vrijwillige verbinding maakt je gelukkiger dan constante zelfgerichtheid, zoals in de sportschool waar iedereen met zichzelf bezig is. ⚠️ — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `49:13`
+- Perels motto: de kwaliteit van je relaties bepaalt de kwaliteit van je leven. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `58:06`
+- Retraites met vissenkom-gesprekken, waarbij mannen praten en vrouwen zonder oordeel luisteren, maken zichtbaar hoeveel projecties tussen mannen en vrouwen staan en dat menselijkheid groter is dan gender. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `55:58`
+- Leven zit in de details: kleine, authentieke berichtjes die laten weten dat je aan iemand denkt, brengen energie in een relatie. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:25:07`
 
 ## Protocollen
 - **Psychedelisch kompas met integratie**: Gebruik psilocybine alleen in een medisch begeleide of goed voorbereide context (in het onderzoek ongeveer drie doses). → Laat de ervaring van verbondenheid je richting aanwijzen. → Bouw na afloop gewoontes en relaties die die verbondenheid in je dagelijks leven brengen (diepe meditatie, openstellen, wegnemen van muren). — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `1:12:28`
 - **Emotional buttons maken**: Merk wanneer je een positieve emotie voelt (vrede, liefde, verbinding) en pauzeer. → Vraag wat er gebeurt: welke gedachten, mensen en handelingen leidden hierheen. → Schrijf de formule op in je telefoon of computer. → Koppel er een prikkel aan (video, zin, muziek, persoon). → Lees de lijst elke ochtend, schrijf hem soms opnieuw uit en speel instrumentale muziek. → Gebruik de knop bij weerstand (bijvoorbeeld om naar training te gaan). — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `14:37`
 
 ## Verwant
-[[Emotional regulation]], [[Communication]], [[Authenticity]], [[Therapy]], [[Depression]], [[Social media]], [[Relationships]], [[Ego]], [[Parenting]], [[Trauma]], [[Addiction]], [[Empathy]], [[Meaning]], [[Personal responsibility]], [[Identity]]
+[[Authenticity]], [[Therapy]], [[Social media]], [[Communication]], [[Emotional regulation]], [[Parenting]], [[Trauma]], [[Depression]], [[Identity]], [[Addiction]], [[Empathy]], [[Relationships]], [[Ego]], [[Meaning]], [[Trust]]

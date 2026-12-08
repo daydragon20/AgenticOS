@@ -13,4 +13,4 @@ afleveringen: 1
 - Reizen door de Melkweg met brute snelheid is onmogelijk (4 jaar naar Alpha Centauri, 100.000 jaar over de Melkweg); wormgaten zijn speculatief zonder bewijs, maar volgen uit de wiskunde van Einstein. ⚠️ — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:16:30`
 
 ## Verwant
-[[Entropy]], [[Artificial intelligence]], [[Time travel]], [[Large language model]], [[Denial of death]], [[Animal consciousness]], [[Meaning of life]], [[Creativity]], [[World model]], [[Veganism]], [[Multiverse]], [[String theory]], [[Extraterrestrial life]], [[Time perspective]], [[Simulation hypothesis]]
+[[String theory]], [[Time travel]], [[World model]], [[Meaning of life]], [[Longevity]], [[Multiverse]], [[Religion]], [[Big Bang]], [[Time perspective]], [[Free will]], [[Veganism]], [[Cosmic microwave background]], [[Entropy]], [[Simulation hypothesis]], [[Consciousness]]

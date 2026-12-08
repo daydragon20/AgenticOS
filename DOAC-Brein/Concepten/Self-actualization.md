@@ -14,4 +14,4 @@ afleveringen: 1
 - Volgens Eli Finkel zijn 80% van de huidige huwelijken minder tevreden dan ooit en 20% meer tevreden dan ooit, omdat we nu zoveel van één partner verwachten (beste vriend, minnaar, co-CEO, therapeut, spiritueel leider). ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `15:35`
 
 ## Verwant
-[[Michelangelo effect]], [[Limerence]], [[Arranged marriage]], [[Self-acceptance]], [[Hypergamy]], [[Assortative mating]], [[Narcissism]], [[Authenticity]], [[Cognitive dissonance]], [[Values]], [[Mate value]], [[Conflict resolution]], [[Premium effect]], [[Attachment style]], [[Dating apps]]
+[[Authenticity]], [[Premium effect]], [[Limerence]], [[Metacognition]], [[Habit formation]], [[Dating apps]], [[Intergenerational trauma]], [[Dark tetrad]], [[Therapy]], [[Conflict resolution]], [[Attachment style]], [[Mate value]], [[Active listening]], [[Cognitive dissonance]], [[Chronic stress]]

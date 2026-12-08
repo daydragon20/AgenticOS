@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 11
 ---
 # Victimhood
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Slachtofferschap als identiteit levert sympathie op en wordt door sociale media beloond, maar houdt je vast. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]]
@@ -16,6 +16,8 @@ afleveringen: 9
 - Mentale houding van 'ze deden mij dit' die vergiftigt; hij herkadert tegenslag als kans en medicijn. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]]
 - Slachtofferschap kan innerlijk worden; dan is er geen dader meer nodig om ons klein te houden. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
 - Slachtofferschap geeft vrijstelling van verantwoordelijkheid en een gevoel van gelijk, maar houdt je vast. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
+- Een levensverhaal waarin je altijd slachtoffer bent; het is volgens Lembke ook je draaiboek voor de toekomst. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]]
+- Gedrags- en denkpatroon waarin je vastzit in de rol van slachtoffer; Evy ziet het als gewoonte die ook gevoed kan worden door aandacht en sympathie. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
 
 ## Advies
 - **Laat je verhaal van slachtofferschap los als identiteit.** — Vasthouden maakt veranderen onmogelijk, hoe angstig loslaten ook voelt. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `1:06:09`
@@ -23,6 +25,8 @@ afleveringen: 9
 - **Beslis dat je jezelf niet als slachtoffer labelt maar focus op wat je kunt controleren.** — Een label beïnvloedt gedrag en zelfvertrouwen. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `1:29:46`
 - **Herkader tegenslag als kans en medicijn, niet als slachtofferschap.** — Dit geeft betekenis en vervulling; slachtoffergedachten vergiftigen. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `1:04:14`
 - **Kies bewust of je mensen die in slachtofferschap zitten in je omgeving wilt.** — Je kunt iemand niet repareren die dat niet wil. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:33:19`
+- **Neem je eigen aandeel in een conflict of verlies serieus nadat je je kwetsuur hebt erkend.** — Therapie die alleen bij victimhood blijft, houdt mensen ziek; het levensverhaal is ook je toekomstkaart. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:25:35`
+- **Kijk welke mensen jou op je plek houden en pas je omgeving aan.** — Omgeving bepaalt gedrag en kans om slachtoffer te worden. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `07:46`
 
 ## Inzichten
 - Mensen die veel hebben meegemaakt kunnen moeilijk verantwoordelijkheid nemen omdat het betekent dat je iets moet veranderen, en omdat hun verhaal hun identiteit en sympathiebron is geworden. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `1:06:09`
@@ -41,6 +45,14 @@ afleveringen: 9
 - Slachtofferschap kan innerlijk worden: dan is er geen dader meer nodig om ons klein te houden. Wie juridisch slachtoffer is, hoeft geen schuld en schaamte naar binnen te nemen. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:05:06`
 - Veel mensen willen niet horen dat ze hun leven kunnen veranderen omdat slachtofferschap hun ongeluk rechtvaardigt; Mo Gawdat zag dat ongeveer 10% afhaakte bij het hoofdstuk over persoonlijke verantwoordelijkheid. ⚠️ — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:26:37`
 - Wie mensen die in slachtofferschap blijven wil helpen, moet beseffen dat ze dat soms niet willen: laat ze zijn waar ze zijn, en kies zelf of je ze aanneemt, met ze gaat daten of omgaat. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:33:19`
+- Hoe mensen hun verhaal vertellen toont hun wereldbeeld. Wie zich altijd als slachtoffer van anderen en omstandigheden beschrijft, doet het niet goed en gaat het zonder verandering niet beter doen, omdat het levensverhaal ook het draaiboek voor de toekomst is. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:21:58`
+- In herstel gaan mensen van 'alles is andermans schuld' naar het erkennen van hun eigen aandeel. Verantwoordelijkheid nemen doet pijn door schaamte (angst om door de stam verstoten te worden), waarvoor we liever woede en wrok gebruiken. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:23:00`
+- Sommige problemen komen door mensen om je heen: wie jou vasthoudt in een slachtofferrol is meestal een persoon of kleine groep, en jij helpt dat systeem ongemerkt in stand te houden. Kijk dus welk deel van je omgeving je daar houdt. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `07:46`
+- Slachtofferschap wordt volgens Evy een gewoonte uit angst voor wat er verandert, niet per se een beloning. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `40:47`
+- De host citeert The Courage to Be Disliked: je trauma bepaalt niet je leven, maar je gebruikt wat gebeurde om een doel van nu te bereiken, zoals aandacht of sympathie van je moeder; slachtofferschap kan zo verslavend worden. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:51:34`
+
+## Protocollen
+- **Verantwoordelijkheid nemen na kwetsuur (stap 4 AA)**: Valideer dat je onrecht is aangedaan → Schrijf de wrok op: wie deed wat precies → Vraag of er iets is wat je zelf bijdroeg of kon doen → Kijk of voortdurend ruminatie zelf een probleem is → Verander wat je wel kunt veranderen — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:25:35`
 
 ## Verwant
-[[Trauma]], [[Identity]], [[Anxiety]], [[Personal responsibility]], [[Communication]], [[Boundaries]], [[Vulnerability]], [[Self-awareness]], [[Mental health]], [[Parenting]], [[Resilience]], [[Social media]], [[Emotional regulation]], [[Accountability]], [[Hedonic adaptation]]
+[[Trauma]], [[Personal responsibility]], [[Anxiety]], [[Communication]], [[Identity]], [[Boundaries]], [[Self-awareness]], [[Parenting]], [[Resilience]], [[Vulnerability]], [[Empathy]], [[Stress]], [[Mental health]], [[Social media]], [[Neuroplasticity]]

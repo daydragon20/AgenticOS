@@ -14,4 +14,4 @@ afleveringen: 1
 - Mannen nemen gemiddeld iets meer risico: dat heeft nadelen (gokverslaving, tienerjongens sterven twee keer zo vaak door risicovol gedrag) en voordelen (bijvoorbeeld beroepen als smoke jumper, die vrijwel alleen mannen doen). — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `22:54`
 
 ## Verwant
-[[Male friendship]], [[Male therapists]], [[Need to be needed]], [[Men's sheds]], [[Loneliness]], [[Male suicide]], [[Evolutionary psychology]], [[Provider role]], [[Fatherhood]], [[Gender equality]], [[Algorithm]], [[Dating apps]], [[Shoulder-to-shoulder communication]], [[Exit power]], [[Mature masculinity]]
+[[Need to be needed]], [[Toxic masculinity]], [[Dating apps]], [[Shoulder-to-shoulder communication]], [[Role models]], [[Evolutionary psychology]], [[Male suicide]], [[Exit power]], [[Fatherhood]], [[Algorithm]], [[Men's sheds]], [[Mature masculinity]], [[Education]], [[Marriage]], [[Male therapists]]

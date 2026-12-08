@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Beliefs
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Overtuigingen in de computer sturen de chimp; ze zijn aanpasbaar door ze te onderzoeken en te vervangen door feiten die voor jou resoneren. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
@@ -33,6 +33,7 @@ afleveringen: 2
 - Het verlies van zijn religieus geloof was geen droge intellectuele stap maar een rush: dit is het ene leven dat je hebt en er is geen seconde te verspillen. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `31:38`
 - NLP-uitgangspunt: de kaart is niet het gebied. Je beleving van de wereld is niet de wereld; het is moeilijk, maar gemakkelijker om hoe je denkt te veranderen dan de wereld. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `1:26:31`
 - Wat je gelooft, bepaalt je leven en jij bent de barriere; mensen die zich zorgen maken om anderen zijn zelf de rem. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `1:28:06`
+- Angst om fout te zitten komt van een keten van gedachten: wat anderen zeggen, afwijzing, eenzaamheid, sterven. Een kleine overtuiging kan zo aan een reeks vervolgovertuigingen vastzitten. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `20:42`
 
 ## Protocollen
 - **Chimp laten praten en feiten tegenover zetten**: Stop de strijd met je emotie. → Vraag je chimp: wat probeer je me te vertellen, waar ben je bang voor? → Spreek het hardop uit zonder te oordelen en luister. → Toets: is dit feit of indruk? → Vervang valse gedachten door feiten die voor jou resoneren (niet door lege geruststelling). — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `49:42`
@@ -40,4 +41,4 @@ afleveringen: 2
 - **Gewoonte aanpassen**: Bepaal of de gewoonte bewust of onbewust is. → Check of ze aan een drijfveer of een slechte ervaring gekoppeld is. → Vraag: is dit hoe ik wil zijn? → Zet een nieuwe overtuiging in je computer. → Plan hoe je een drijfveer (bv. eten) vervult zonder de gewoonte. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `1:04:36`
 
 ## Verwant
-[[Loneliness]], [[Anxiety]], [[Gratitude]], [[Cortisol]], [[Emotional regulation]], [[Alcohol]], [[Chimp model]], [[Grief]], [[Uncertainty]], [[Sport psychology]], [[Self-talk]], [[Habit]], [[Resilience]], [[Drives]], [[Trust]]
+[[Anxiety]], [[Gratitude]], [[Loneliness]], [[Self-talk]], [[Resilience]], [[Uncertainty]], [[Mindset]], [[Addiction]], [[Habit]], [[Social media]], [[Sport psychology]], [[Chimp model]], [[Emotional regulation]], [[Belonging]], [[Alcohol]]

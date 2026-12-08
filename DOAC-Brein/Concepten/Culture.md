@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Culture
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een sterke cultuur maakt dat nieuwkomers zich aanpassen aan de groep; een zwakke cultuur laat de groep veranderen naar de nieuwkomers. Ze ontstaat uit dagelijkse gewoonten als stiptheid, werkethos, aandacht voor detail en respect. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]]
@@ -50,6 +50,8 @@ afleveringen: 8
 - Een granaat in de cultuur gooien levert doorbraken op maar ook puin en persoonlijke schade; Isaacson zelf zou die prijs niet willen betalen. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `43:26`
 - Elke sector (verzekering, juridisch, bank, zorg) moet zichzelf sneller disrupten, maar dat vraagt niet per se een all-in hackathon-cultuur; meerdere cultuurmodellen mogen naast elkaar bestaan. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `46:01`
 - Doudna's collegiale model (het hele team spreekt kandidaten en beslist samen over de fit) is het tegenovergestelde van Musk en werkt voor haar type leiderschap. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `51:42`
+- Een trend voelt in het moment cultureel: films, boeken en mythologie rondom Wall Street, Silicon Valley, crypto en AI duiden erop dat het persistent wordt. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `54:27`
+- Missionaire culturen zijn doorgaans sterker dan huurlingencultuur, al bestaan beide; een missie moet echt zijn, anders is het een verhaaltje. Mensen willen deel zijn van iets dat de wereld verandert. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:04:34`
 
 ## Verwant
-[[Leadership]], [[Mental health]], [[Relationships]], [[Resilience]], [[Parenting]], [[Purpose]], [[Networking]], [[Social media]], [[Trust]], [[Competition]], [[Ego]], [[Communication]], [[Motivation]], [[Self-awareness]], [[Anxiety]]
+[[Leadership]], [[Resilience]], [[Parenting]], [[Mental health]], [[Relationships]], [[Social media]], [[Entrepreneurship]], [[Communication]], [[Networking]], [[Trust]], [[Happiness]], [[Self-awareness]], [[Purpose]], [[Career]], [[Anxiety]]

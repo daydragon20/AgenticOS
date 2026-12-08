@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 12
 ---
 # Prefrontal cortex
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bij sterke emotie gaat het deel voor oordeel, besluitvorming en impulsbeheersing offline. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -14,11 +14,15 @@ afleveringen: 9
 - Het deel achter het voorhoofd voor plannen, organiseren en vooruitdenken; wordt onder stress onderdrukt. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]]
 - Deel achter het voorhoofd waar emoties worden geduid en logisch beantwoord. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]
 - Het gebied achter het voorhoofd voor aandacht verschuiven en richten, besluitvorming, persoonlijkheid en werkgeheugen; reageert sterk op beweging en meditatie. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
+- Het voorste derde deel van het brein (frontale kwab) voor remming, oordeel en zelfbeheersing; pas rond 25 jaar volgroeid en kalmeert de emotionele hersenen. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
+- Sociale, bewuste hersenregio die gesprek, vertrouwen en empathie verwerkt en onbewuste aantrekking kan overrulen. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
 - Gebied voor impulsbeheersing en strategie; wordt onderdrukt door vermoeidheid, stress en eerste seconden van acute stress. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - De 'volwassene in de kamer' die de impulsieve amygdala remt; wordt verzwakt door ontsteking. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
 ## Advies
 - **Schrijf een 'one page miracle': wat wil je in relaties, werk, geld en fysieke, emotionele en spirituele gezondheid.** — Het activeert de prefrontale cortex en helpt impulsieve typen. — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `01:43:21`
+- **Bescherm je brein tot je 25e en laat tieners niet vrij drinken, blowen of gamen.** — De prefrontal cortex is pas rond 25 klaar. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `07:51`
+- **Begin gewoontes met brein-voorbereiding: slaap, regelmatig eten en bescherm je frontale kwab.** — Terugval komt door slaaptekort, lage bloedsuiker, cyclus, stress, alcohol. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `49:23`
 
 ## Inzichten
 - Bij emotie schakelt de prefrontale cortex (oordeel, beslissingen, impulsbeheersing, planning) uit volgens neuroimagingstudies, waardoor je geen toegang meer hebt tot creativiteit en wijsheid. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `39:29`
@@ -40,6 +44,15 @@ afleveringen: 9
 - In Suzuki's lab verbeterden slecht-getrainde mensen die 2-3 keer per week 45 minuten spinden in stemming, geheugen en aandachtsverschuiving. In een tweede studie gold voor mensen die al twee keer per week sportten: hoe meer ze deden (tot zeven keer), hoe meer hersenverandering. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `38:29`
 - Zelfs een enkele training heeft direct effect op drie dingen: stemming (dopamine, serotonine), focus en aandacht (de prefrontale cortex gebruikt dopamine) en reactietijd. Dat is relevant voor wie moet presenteren of spreken. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `42:38`
 - Meditatie traint de prefrontale cortex in gerichte aandacht (op adem of liefdevolle vriendelijkheid); langdurige meditators laten gunstige hersenveranderingen zien. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `51:30`
+- Herhaalde dopamineprikkels zoals pornografie verdoven de nucleus accumbens, waardoor je steeds meer nodig hebt om iets te voelen. Bij jonge jongens waarvan de prefrontal cortex niet kan beoordelen wat gezond is, is dit extra schadelijk. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `06:16`
+- De prefrontal cortex is pas rond 25 jaar volgroeid; tot dan moeten ouders toezicht houden en het brein beschermen, daarna beschermt het brein jou. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `07:51`
+- Alcohol haalt de rem van het brein: delen die zeggen 'zeg of doe dat niet' gaan offline. Eén drankje verslechtert besluitvorming licht, chronisch gebruik laat het leven ontsporen. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `13:07`
+- In een Stanford-studie vanaf 1921 onder 1.548 tienjarigen stierven de 'maak je geen zorgen'-types het vroegst door ongelukken en vermijdbare ziekte; de langst levenden waren de plichtsgetrouwen, wat wijst op goede frontale kwab-functie. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `47:20`
+- Terugval in slechte gewoonten komt bij slaaptekort, te lang niet eten (lage bloedsuiker), bij veel vrouwen in de laatste week van de cyclus (minder bloedtoevoer naar frontale kwab), bij chronische stress en bij alcohol of drugs, omdat de ANTs dan de overhand nemen. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `49:23`
+- Rouw activeert de emotionele circuits van het brein (insulaire cortex en thalamus, ook overactief bij depressie); de overledene is op veel plekken opgeslagen en het brein blijft zoeken. Hoe gezonder de prefrontal cortex bij het verlies, hoe beter je ermee omgaat; alcohol zet die uit. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:17:17`
+- Een tweede keer iets kwetsends herhalen is veel moeilijker dan de eerste keer, want de eerste was emotie (amygdala), de tweede dwingt tot logisch nadenken (prefrontale cortex). Vandaar dat 'zeg dat nog eens' vaak werkt. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:12:01`
+- Aantrekking heeft twee fasen: een onbewuste (limbisch systeem, miljoenen jaren oud) met geur, stem en lichaam, en een bewuste fase in de prefrontale cortex. De bewuste fase kan de onbewuste biologie overrulen zodra iemand iets onaardigs zegt. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `13:50`
+- Bij menselijke liefde werken het onbewuste striatum en de bewuste prefrontale cortex samen, plus empathie- en mentalizing-gebieden achteraan het brein (inschatten van intenties, ook om bedriegers te spotten). — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `24:14`
 - In de eerste 20 tot 30 seconden van acute stress is de prefrontale cortex sterk onderdrukt; je bent als het ware hersenbeschadigd, dus niets zeggen of sturen is vaak het beste, en 's avonds laat is de prefrontale cortex al verzwakt. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `33:06`
 - Mensen die moe, gestrest of dronken zijn hebben een onderdrukte prefrontale cortex en slechtere impulscontrole: niet doen of zeggen als je moe bent. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `35:40`
 - Besluitvorming hangt af van de prefrontale cortex (de volwassene in de kamer) die de impulsieve amygdala remt; ontsteking verzwakt die controle. Het wereldwijde ultrabewerkte dieet verhoogt ontsteking en dus mogelijk impulsief, eigenbelang-gedreven gedrag. ⚠️ — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `38:15`
@@ -48,4 +61,4 @@ afleveringen: 9
 - **One page miracle**: Schrijf wat je wilt in relaties, werk, geld en fysieke, emotionele en spirituele gezondheid → Leer het uit je hoofd → Toets elke beslissing: past dit bij mijn doelen? — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `01:43:21`
 
 ## Verwant
-[[Exercise]], [[Sleep]], [[Loneliness]], [[Cortisol]], [[Dopamine]], [[Mindfulness]], [[Alcohol]], [[Amygdala]], [[Meditation]], [[Neuroplasticity]], [[Vitamin D]], [[Gratitude]], [[Glymphatic system]], [[Omega-3]], [[Dementia]]
+[[Sleep]], [[Exercise]], [[Dopamine]], [[Amygdala]], [[Loneliness]], [[Cortisol]], [[Relationships]], [[Meditation]], [[Alcohol]], [[Vitamin D]], [[Neuroplasticity]], [[Gratitude]], [[Omega-3]], [[Parenting]], [[Emotional regulation]]

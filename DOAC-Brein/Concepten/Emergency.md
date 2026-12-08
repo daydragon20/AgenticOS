@@ -20,4 +20,4 @@ afleveringen: 1
 - Mensen reageren op zulke informatie met actie, verlamming of paniek; dat is niet te vermijden, zoals in bedrijven. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `1:24:41`
 
 ## Verwant
-[[Artificial intelligence]], [[Loneliness]], [[Alignment]], [[Prisoner's dilemma]], [[Detachment]], [[Parenting]], [[Hope]], [[Creativity]], [[Abundance mindset]], [[Singularity]], [[Emergent properties]], [[Cybersecurity]], [[Control problem]], [[Ethics]], [[Human connection]]
+[[Human connection]], [[Hope]], [[AGI]], [[Social media]], [[Universal basic income]], [[Abundance mindset]], [[Ethics]], [[Detachment]], [[Control problem]], [[Parenting]], [[Singularity]], [[Job displacement]], [[Artificial intelligence]], [[Creativity]], [[Cybersecurity]]

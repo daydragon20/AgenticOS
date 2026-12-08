@@ -14,4 +14,4 @@ afleveringen: 1
 - Hij zegt dat wij minder dan 1 procent van de werkelijkheid waarnemen (zichtbaar licht is een kleine slice van het elektromagnetische spectrum) en dat de kans dat we de waarheid zien nul is. ⚠️ — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `1:51:28`
 
 ## Verwant
-[[Stress response]], [[Neuroplasticity]], [[Heart coherence]], [[Brain coherence]], [[Memory]], [[Brain waves]], [[Subconscious mind]], [[Belief]], [[Mind-body connection]], [[Morning routine]], [[Habit]], [[Trauma]], [[Wisdom]], [[Mental rehearsal]], [[Fight or flight]]
+[[Mind-body connection]], [[Addiction]], [[Metacognition]], [[Habit]], [[Free will]], [[Meditation]], [[Wisdom]], [[Trauma]], [[Placebo and mind-body]], [[Brain coherence]], [[Fight or flight]], [[Emotion]], [[Memory]], [[Morning routine]], [[Mental rehearsal]]

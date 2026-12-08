@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Startup
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zelf opbouwen in plaats van overnemen zodat je cultuur kunt vormen; maar startups zijn pijnlijk. — [[0170 - Gary Neville From Football Legend To Building A Business Empire]]
@@ -18,6 +18,7 @@ afleveringen: 3
 - **Zeg nee tegen een partner of retailer als de deal tegen je kernvisie ingaat, als je het kunt dragen.** — Dan kun je je intuïtie volgen en een product maken dat echt anders is. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `40:07`
 - **Zoek zowel oude vrienden als nieuwe vrienden met dezelfde ervaring.** — Alleen mensen met gedeelde ervaring begrijpen je situatie echt. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `21:31`
 - **Bouw iets voor jezelf en je beste vriend.** — Bijna alle grote bedrijven begonnen zo. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `34:59`
+- **Neem de baan bij de startup voor 30.000 in plaats van de bankbaan voor 150.000 als je moet kiezen.** — Je leert veel meer en hebt later meer opties. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `21:28`
 
 ## Inzichten
 - Hij noemt zichzelf liever geen 'ondernemer' of 'omroeper'. Al zijn bedrijven zijn startups in Greater Manchester; hij wil teams bouwen en zijn cultuur kunnen meegeven, maar startups zijn pijnlijk. — [[0170 - Gary Neville From Football Legend To Building A Business Empire]] `1:01:25`
@@ -45,4 +46,4 @@ afleveringen: 3
 - **Groeien in ordes van grootte**: Zorg eerst voor 100 mensen die dol zijn op je product. → Groei naar 1.000, dan 10.000, dan 100.000. → Pas je rol aan op elke stap. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `38:34`
 
 ## Verwant
-[[Leadership]], [[Mental health]], [[Grief]], [[Resilience]], [[Company culture]], [[Belonging]], [[Culture]], [[Rules]], [[Exercise]], [[Insecurity]], [[Sleep]], [[Ownership]], [[Habit]], [[Mortality]], [[Trust]]
+[[Mental health]], [[Resilience]], [[Leadership]], [[Social media]], [[Grief]], [[Addiction]], [[Belonging]], [[Happiness]], [[Company culture]], [[Creativity]], [[Loneliness]], [[Purpose]], [[Sleep]], [[Habit]], [[Boundaries with technology]]

@@ -24,4 +24,4 @@ afleveringen: 2
 - **Opslag vragen als pad**: Benoem hoe lang je er zit en dat je hoogte- en laagtepunten kent → Zeg dat je wilt blijven en groeien → Vraag: kun je me helpen een pad te vinden naar dit salaris? → Accepteer doelen als dat het pad is; geen percentage als eis — [[0176 - Simon Sinek The Advice Young People NEED To Hear]] `53:20`
 
 ## Verwant
-[[Feedback]], [[Communication]], [[Leadership]], [[Resilience]], [[Vulnerability]], [[Expectation management]], [[Cancer]], [[Mental health]], [[Peer support]], [[Relationships]], [[Exercise]], [[Catastrophizing]], [[Chronic illness]], [[Intentionality]], [[Preparation]]
+[[Vulnerability]], [[Communication]], [[Feedback]], [[Resilience]], [[Expectation management]], [[Leadership]], [[Catastrophizing]], [[Authenticity]], [[Psychological safety]], [[Mental health]], [[Privacy]], [[Workplace culture]], [[Sleep]], [[Chronic illness]], [[Empathy]]

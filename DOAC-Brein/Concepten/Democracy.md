@@ -1,20 +1,35 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 5
 ---
 # Democracy
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
+- Een gesprek tussen veel mensen, mogelijk gemaakt door informatietechnologie en afhankelijk van vertrouwen, zelfcorrectie en het idee dat de tegenstander een rivaal is en geen vijand. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
+- Zorgen om verkiezingen, herindeling van kiesdistricten en machtsconcentratie in de VS. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - Sanders noemt zich een fanatieke gelover in democratie; het vertrouwen erin herstelt als de overheid echt iets levert. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]]
 
 ## Advies
+- **Zie politieke tegenstanders als rivalen en niet als vijanden, en blijf het gesprek voeren over moeilijke onderwerpen.** — Zodra je de ander als vijand ziet, wordt een verkiezing een oorlog en stort de democratie in. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `42:01`
 - **Beoordeel politieke kandidaten op hun standpunten, niet op uitstraling.** — Media maken van verkiezingen beauty contests en laten het inhoudelijke debat achterwege. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `47:59`
 - **Steun een kandidaat die tegen de oligarchen in durft te gaan en een agenda voor werkende gezinnen heeft.** — Dit is het moment voor bold, decisive actie omdat mensen het geloof in de overheid verliezen. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `1:18:29`
 - **Kijk kritisch naar militaire uitgaven en verschuif geld naar sociale behoeften.** — Meer dan een biljoen dollar per jaar gaat naar het leger. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `34:06`
 
 ## Inzichten
+- Democratie is een gesprek tussen veel mensen en werd pas op grote schaal mogelijk door informatietechnologie (krant, telegraaf, radio, tv). Voor de moderne tijd bestonden alleen stadstaten; een 'aardbeving' in de informatietechnologie, zoals sociale media en AI, schudt dus de democratie. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `11:31`
+- Het democratisch gesprek stort tegelijk in landen als de VS, Brazilie, Frankrijk en de Filipijnen, wat wijst op een onderliggende technologische oorzaak in plaats van lokale omstandigheden. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `13:39`
+- Democratie stort in zodra je politieke tegenstanders als vijanden ziet: verkiezingen worden dan een oorlog, je hebt geen reden een nederlaag te accepteren en bij een zege zorg je alleen voor je eigen stam. Democratie heeft als bloem drie voorwaarden: een informatietechnologie die gesprek mogelijk maakt, vertrouwen in instituties (zoals verkiezingen) en het idee dat de ander rivaal is, geen vijand. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `42:32`
+- Harari wil een gesprek over immigratie, gender en klimaat niet als links of rechts framen; het probleem begint wanneer een kant de ander demoniseert en complotten verspreidt, wat bij beide kanten gebeurt. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `41:29`
+- Het voordeel van een democratie is zelfcorrectie, in een dictatuur is er geen mechanisme om een fout van de leider te corrigeren (zoals Poetin). Het gevaar is dat een gekozen leider het zelfcorrectiemechanisme neutraliseert en niet meer weg te krijgen is, zoals Venezuela onder Chavez en Maduro (waar volgens Harari de oppositie de laatste verkiezingen duidelijk won en een kwart van de bevolking vluchtte). ⚠️ — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `45:37`
+- Harari ziet een reeel risico (zelfs bij 20% kans) dat een Trump-regering de spelregels van de Amerikaanse democratie verandert, zoals wie stemt of hoe stemmen geteld worden. Hij wijst op 6 januari 2021 en op Trumps weigering om een nederlaag toe te zeggen, en denkt dat Trump leerde dat hij ermee wegkomt bij zijn achterban. ⚠️ — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `48:18`
+- Vervalste video's: we vertrouwden video's omdat ze niet te vervalsen waren; nu moeten we net als bij geschreven tekst op instituties vertrouwen (de Guardian, CNN, Wall Street Journal) en niet op de technologie. Een samenleving zonder betrouwbare instituties is ideaal voor dictators, want een dictatuur draait op angst, niet op vertrouwen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `51:27`
+- Zijn kernargument tegen de EU: een politicus moet kunnen antwoorden wie jou het gezag over mij gaf en hoe ik je kan wegsturen; de EU kan dat volgens hem niet beantwoorden. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `48:37`
+- Newsom meent dat Trump in zijn tweede termijn geen grenzen meer kent, zonder oversight, en dat checks and balances 'op levenssteun' staan. ⚠️ — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `1:05:47`
+- Op de vraag of Trump in 2028 probeert aan te blijven, zegt Newsom: waarschijnlijk niet, vooral door zijn leeftijd, maar hij ziet scenario's. ⚠️ — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `1:14:03`
+- Newsom bepleit een abundance-mindset en een gedeeld verhaal ('Californian dream', Bobby Kennedy, maanreis) om het land weer samen te voegen; scheiden is geen optie. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `1:39:35`
+- Newsom beweert dat Trump belde met de Texaanse wetgever over herindeling van districten om de tussentijdse verkiezingen te winnen; hij ziet dat als een poging het spel te manipuleren. ⚠️ — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `1:09:53`
 - Buttigieg zegt dat de VS op de rand staat van het verlies van de democratie; het hele idee van het land was dat het dagelijks leven beter wordt als het volk de overheid bestuurt. Hij gelooft dat het goed komt als het systeem wordt hervormd. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `03:03`
 - Het probleem van het Amerikaanse systeem is zichtbaar in 60-70% instemming voor onderwerpen als zorg voor iedereen, hoger minimumloon, hogere belasting op rijken en bedrijven, achtergrondchecks en het homohuwelijk, terwijl die beleid niet haalt; 9 van 10 zetels in het Huis zijn vooraf rood of blauw, in een 50/50 land. ⚠️ — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:05:06`
 - Sanders ziet de verkiezingen als strijd over of de VS een democratie blijft of een autoritair regime wordt, naast een interne strijd in de Democratische partij tussen aanpassen aan de randen en de grote geldbelangen echt aanpakken. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `02:33`
@@ -25,4 +40,4 @@ afleveringen: 2
 - Over de oorlog in Iran claimt hij dat Netanyahu decennia geprobeerd heeft Amerikaanse presidenten tot oorlog tegen Iran te bewegen en dat Israël de oorlog bij Trump heeft aangedrongen; de claim dat Iran de VS zou aanvallen noemt hij een leugen. ⚠️ — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `1:23:05`
 
 ## Verwant
-[[Campaign finance]], [[Artificial intelligence]], [[Healthcare]], [[Leadership]], [[Wealth tax]], [[Populism]], [[Checks and balances]], [[Dialogue across divides]], [[Identity and work]], [[Founder mindset]], [[National debt]], [[Public dividend]], [[Competition]], [[Billionaire power]], [[Alliances]]
+[[Leadership]], [[Bureaucracy]], [[Artificial intelligence]], [[Populism]], [[Social media]], [[Accountability]], [[Automation]], [[Decision making]], [[Grief]], [[Campaign finance]], [[Wealth tax]], [[Healthcare]], [[Strength]], [[Human connection]], [[Polarization]]

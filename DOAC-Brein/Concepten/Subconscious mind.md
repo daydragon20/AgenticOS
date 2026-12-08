@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Subconscious mind
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - De geest weet niet of een gedachte waar of onwaar is en werkt toe naar wat je denkt; gedachten zijn blauwdrukken. — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]]
 - Ongeveer 95 procent van wie we zijn is hier geprogrammeerd; de bewuste geest is 5 procent. — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]]
 - Het onderbewuste denkt niet maar voelt en maakt wat je zegt en denkt werkelijkheid; het is altijd aan en onthoudt alles. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]]
+- Onbewuste programma's: volgens Dispenza is 95 procent van wie we zijn hardwired op middelbare leeftijd. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
 
 ## Advies
 - **Vraag welke positieve aandacht of behoefte onder een klacht ligt.** — De geest doet wat hij denkt dat jij wilt. — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]] `1:05:42`
@@ -32,10 +33,13 @@ afleveringen: 3
 - De citroen-oefening laat zien dat een gedachte een lichamelijke reactie veroorzaakt: je produceert speeksel terwijl er geen citroen is. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `11:25`
 - Bij een visualisatie waarbij je arm 'soepel als pasta' wordt, reikt de arm verder; Peer ziet dit als bewijs dat geloof het lichaam verandert. ⚠️ — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `12:27`
 - Hypnose werkt omdat de kritische factor wegvalt: het onderbewuste neemt dan op wat het bewust niet accepteert; je verliest tijdsbesef en de herinnering wordt gevoeld in plaats van alleen besproken. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `1:10:09`
+- Verandering vraagt bewustwording van onbewuste overtuigingen, gewoonten en emoties. Volgens Dispenza is rond het midden van het leven 95 procent van wie we zijn geprogrammeerd (houdingen, overtuigingen, gewoonten, emotionele reacties). ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `19:14`
+- Als kind staan de hersengolven in alfa en theta, waardoor de deur naar het onderbewuste openstaat; je wordt dan geprogrammeerd door observatie (spiegelneuronen). Dat programma is niet wie je bent. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `19:45`
+- In theta (hypnotisch, suggestibel) staat de deur naar het onderbewuste open en kun je een nieuw script repeteren; theta wordt de draaggolf waarop alfa, beta en gamma opbouwen. Gamma noemt hij superbewustzijn. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:10:50`
 
 ## Protocollen
 - **Citroen-oefening (gedachte wordt lichaamsreactie)**: Houd je hand voor je mond en sluit je ogen. → Stel je voor dat je een grote sappige halve citroen vasthoudt en ruik eraan. → Knijp hem uit, lik het sap en stop de hele citroen in je mond. → Bijt, zuig en kauw erop tot het sap zich verspreidt. → Open je ogen en merk dat je speeksel aanmaakt. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `11:25`
 - **Arm-oefening (geloof maakt flexibeler)**: Strek je rechterarm en draai hem achter je zo ver als kan; let op waar hij komt. → Sluit je ogen en zeg tegen je geest dat de arm een derde verder gaat; stel je spieren soepel voor, als gekookte pasta. → Open je ogen en draai opnieuw; merk dat je verder komt. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `12:27`
 
 ## Verwant
-[[Habit]], [[Addiction]], [[Self-esteem]], [[Belief]], [[Emotional regulation]], [[Visualization]], [[Limiting belief]], [[Parenting]], [[Perfectionism]], [[Self-talk]], [[Cognitive reframing]], [[Connection]], [[Attachment style]], [[Responsibility]], [[Depression]]
+[[Belief]], [[Addiction]], [[Habit]], [[Identity]], [[Self-esteem]], [[Metacognition]], [[Meditation]], [[Trauma]], [[Mental rehearsal]], [[Heart coherence]], [[Neuroplasticity]], [[Brain waves]], [[Epigenetics]], [[Stress response]], [[Curiosity]]

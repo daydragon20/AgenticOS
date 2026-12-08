@@ -15,4 +15,4 @@ afleveringen: 1
 - Haar carrière maakt haar soms bang: miljoenen mensen luisteren, volgen haar adviezen en het openbare leven was niet precies wat ze wilde; het is intoxicerend en onophoudelijk, met constante druk op de volgende aflevering. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]] `1:25:55`
 
 ## Verwant
-[[Compartmentalization]], [[Business partnership]], [[People pleasing]], [[Fame]], [[Relationships]], [[Boundaries]], [[Authenticity]], [[Think big]], [[Leadership]], [[Confidence]], [[Vulnerability]], [[Therapy]], [[Intellectual property]], [[Content creation]], [[Burnout]]
+[[Authenticity]], [[Content creation]], [[Co-dependency]], [[Vulnerability]], [[People pleasing]], [[Therapy]], [[Relationships]], [[Intellectual property]], [[Business partnership]], [[Imposter feelings]], [[Asking for help]], [[Audience connection]], [[Burnout]], [[Think big]], [[Boundaries]]

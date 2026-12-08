@@ -20,4 +20,4 @@ afleveringen: 2
 - Richt je niet op gewicht maar op samenstelling (recompositie): calorierestrictie alleen kost 25-50% van het verlies aan spier, en bij terugkeer is de gewichtstoename 80% vet; spier is een glucose-opslag. ⚠️ — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:00:45`
 
 ## Verwant
-[[Progressive overload]], [[VO2 max]], [[Protein]], [[Vitamin D]], [[Blood glucose]], [[Recovery]], [[Conditioning]], [[Precision nutrition]], [[First night effect]], [[Circadian rhythm]], [[Sleep restriction]], [[Endurance training]], [[Performance anchor]], [[Adherence]], [[Creatine]]
+[[VO2 max]], [[Vitamin D]], [[Recovery]], [[Blood glucose]], [[Protein]], [[Progressive overload]], [[Carbohydrate]], [[Strength training]], [[Allostatic load]], [[Heart rate variability]], [[Sympathetic nervous system]], [[First night effect]], [[Sleep]], [[Hidden stressors]], [[Nervous system]]

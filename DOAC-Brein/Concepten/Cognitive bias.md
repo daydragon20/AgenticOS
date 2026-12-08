@@ -1,17 +1,19 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 8
 ---
 # Cognitive bias
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een wetenschapper zoekt alle manieren waarop hij zichzelf kan misleiden en haalt ze weg. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]]
+- AI bevestigt wat je al denkt, waardoor je minder dicht bij de waarheid komt. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
 - Wij kiezen maatstaven (zoals verhouding brein/lichaam) die ons bovenaan zetten; ego stookt onze zelfbeeld. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]]
 - Mentale shortcuts van het brein om energie te besparen; denken is voor mensen als zwemmen voor katten (Kahneman). — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]]
 
 ## Advies
+- **Stel AI betere vragen en wees alert op bevestigingsbias.** — AI spiegelt wat je erin stopt en valideert je vooroordeel. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:50:32`
 - **Neem je eigen aannames niet mee bij een eerste contact met onbekenden of een alien.** — Wat vanzelfsprekend is, is niet universeel. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:45:44`
 
 ## Inzichten
@@ -20,6 +22,8 @@ afleveringen: 6
 - Een peiling: in 27 van de 30 jaar zeiden Amerikanen dat het onveiliger was dan het jaar ervoor, terwijl de criminaliteit al 30 jaar daalde; er is een waanbeeld van gevaar mede door lokaal nieuws en meer video. ⚠️ — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `37:26`
 - Lees boeken over onderwerpen die je niet kent of waar je het niet mee eens bent: een boek is een poort naar hoe anderen denken. Wie alleen leest wat hij al vindt, groeit niet. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `50:28`
 - Onder stress let je meer op negatieve informatie en leer je minder van goed nieuws; in crises worden mensen onterecht pessimistisch, zoals paniekverkoop op de beurs. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `1:17:11`
+- Johnson zegt dat hij door eerdere paniekgolven (salmonella-in-eieren, gekkekoeienziekte, vogelgriep, SARS, Ebola) dacht dat nieuwe zoönotische ziekten zichzelf oplossen en dat de preventie erger zou zijn dan de ziekte; hij erkent dit als een misrekening in zijn mindset. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:16:15`
+- AI spiegelt je vooroordeel: bij een klinisch geval van een narcistisch persoon zag de AI geen probleem terwijl twee therapeuten het wel zagen; de kunst is de juiste vraag stellen. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:48:59`
 - Het gevoel klein te zijn komt voort uit een te groot ego; de elementen in ons lichaam (zuurstof, koolstof, stikstof, ijzer) zijn gesmeed in exploderende sterren, dus het universum leeft in ons. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `13:33`
 - Aannames over het heelal blijken vaak filosofische voorkeur: Copernicus maakte cirkelbanen omdat God perfect is; pas later bleken banen ellipsen. Daarom sluit Tyson een oneindig universum niet uit. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `36:05`
 - Mensen staan qua hersenomvang ongeveer vierde (na walvis, dolfijn en olifant); de verhouding hersenen/lichaam zet ons enkel bij zoogdieren bovenaan, vogels zoals ekster en papegaai scoren hoger. ⚠️ — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `49:10`
@@ -27,4 +31,4 @@ afleveringen: 6
 - Het brein is bedraad voor shortcuts om energie te besparen (cognitieve biases); denken is voor mensen als zwemmen voor katten (Kahneman). Daarom is het verleidelijk denken aan AI over te laten, en past schaamte over scrollverslaving niet: honderden experts ontwierpen de tools om verslavend te zijn. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:57:00`
 
 ## Verwant
-[[Resilience]], [[Neuroplasticity]], [[Innovation]], [[Optimism]], [[Motivation]], [[Expectations]], [[Confidence]], [[Therapy]], [[Rumination]], [[Relationships]], [[Social connection]], [[Sleep]], [[Mortality]], [[Entrepreneurship]], [[Gratitude]]
+[[Resilience]], [[Neuroplasticity]], [[Relationships]], [[Optimism]], [[Expectations]], [[Therapy]], [[Rumination]], [[Motivation]], [[Self-awareness]], [[Grief]], [[Self-esteem]], [[Innovation]], [[Confidence]], [[Gratitude]], [[Sleep]]

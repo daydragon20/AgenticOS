@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 53
+afleveringen: 58
 ---
 # Imposter syndrome
 
-*Komt voor in 53 aflevering(en).*
+*Komt voor in 58 aflevering(en).*
 
 ## Hoe gasten het zien
 - Interne stem dat je niet goed genoeg bent; blijft bestaan en kan worden gecompenseerd met concrete structuren zoals een wekelijkse nieuwsbrief. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -58,6 +58,11 @@ afleveringen: 53
 - Een gezond teken dat je jezelf uitdaagt; je zou het ongeveer elke 18 maanden moeten voelen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
 - Volgens Jocko echt, maar niet slecht: het wijst op nederigheid en openheid om te leren. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
 - De gast verwerpt het label en laat het gevoel geen ruimte innemen: je hebt het verdiend. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
+- Je geld niet verdienen voelen; Codie stelt dat lichaamshouding en grote bewegingen de relatie met geld veranderen. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]
+- Zelfs Nobelprijswinnaars, Einstein en Newton voelden zich onwaardig tegenover hun helden. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]]
+- Spiegel herkadert het als een signaal dat je nog meer kunt leren, en dus iets goeds. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
+- Michelle leerde op Princeton dat het gevoel er niet bij te horen een 'scam' is; ze presteerde even goed of beter dan kinderen met voordelen. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]]
+- Aspinall zegt openlijk dat hij zichzelf bijzonder vindt maar dat iedereen dat kan worden. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 - Het gevoel een fraude te zijn bij iets nieuws; vergelijk met een lifeguard die niet aarzelt omdat iemand verdrinkt. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
 ## Advies
@@ -80,6 +85,9 @@ afleveringen: 53
 - **Leer wat je niet weet als je je onzeker voelt op werk.** — Kennis geeft het gevoel meer bij te dragen en vermindert het gevoel een bedrieger te zijn. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `10:53`
 - **Zie imposter syndrome als teken van groei en blijf jezelf uitdagen.** — Comfort betekent stagnatie. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `15:32`
 - **Zeg het hardop als je nieuw bent in een rol, en vraag om hulp.** — Dat haalt de druk van imposter syndrome en toont nederigheid. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `25:59`
+- **Maak bij het woord geld een grote, expressieve beweging.** — Je lichaam stuurt je overtuiging. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `20:43`
+- **Idealiseer niemand en onthoud dat imposter syndrome normaal is.** — Het neemt de last weg dat jij het enige bent dat twijfelt. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:36:29`
+- **Zie twijfel aan jezelf op elite-plekken als een truc en kijk wie er echt voordelen heeft.** — De 'je hoort er niet'-boodschap is een scam om concurrentie te dempen. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `25:34`
 
 ## Inzichten
 - Een angst om op internet te komen komt vaak van een angst voor het oordeel van oude schoolvrienden; Dan schat dat 90% van zijn angst voor wat mensen denken daarop gebaseerd is. Je identiteit verandert en je moet wie je weg wilt laten uit je leven afwegen. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `35:43`
@@ -165,7 +173,14 @@ afleveringen: 53
 - Imposter syndrome heeft een slechte naam: het hoort bij groei en je zou het elke 18 maanden moeten voelen. Als je het een jaar niet voelde, duw jezelf verder. Zelfs Lou Reed voelde het. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `15:01`
 - Imposter syndrome is echt, maar volgens Jocko niet slecht: het toont nederigheid en een open geest. Iemand die zegt 'ik weet nog niet alles' is veiliger dan iemand die te overmoedig begint. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `24:56`
 - De gast verwerpt imposter syndrome: ze heeft haar plaats verdiend en laat het gevoel niet in haar hoofd wonen; naiviteit hielp omdat ze het verhaal dat ze er niet thuishoorde niet had. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:17:55`
+- Wie geld als slecht ziet, zal er weinig van aantrekken: negatieve emotie rond geld is een groter probleem dan teveel positieve emotie. Je trekt aan door zelf te worden wie het zou aantrekken en te handelen als een rijk iemand. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `16:32`
+- Je lichaam stuurt je geloof: bij een oefening kropen succesvolle vrouwen in foetushouding bij het woord geld. Codie raadt een grote, open beweging aan zodra je aan geld denkt, in plaats van een kleine, beschermende. ⚠️ — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `19:39`
+- Imposter syndrome is normaal: Nobelwinnaar Barry Barish voelde zich onwaardig naast Einstein, Einstein tegenover Newton en Newton tegenover Jezus. Idealiseer niemand, ze zijn ook mensen. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:34:26`
+- Imposter syndrome is een slechte naam: het betekent dat je nog meer kunt leren, wat goed is. Blijf open voor andere ideeen en benader elke situatie met de vraag wat je kunt leren. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `2:14:18`
+- Opgroeien in een bevestigende zwarte omgeving gaf Michelle genoeg interne bewijzen dat ze slim was, zodat ze later ondermijning kon herkennen als projectie van anderen. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `21:59`
+- Op Princeton zag Michelle dat er allerlei vormen van 'affirmative action' bestaan (rijkdom, legacy, sport) waar niemand over praat. Haar eerste semester met alleen A's maakte duidelijk dat 'je hoort er niet' een scam is waarmee anderen jouw concurrentie willen dempen. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `23:30`
+- Mensen die kinderen vertellen dat ze niet slim genoeg zijn of er niet horen, werken met een truc; wie dit doorziet wordt vrij. Michelle noemt het 'een racket' en wil jongeren hiertegen wapenen. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `25:34`
 - Imposter syndrome verdwijnt als de behoefte voor je ogen staat: een lifeguard springt en verontschuldigt zich niet voor zijn slag; een nieuwsbrief aan wie erom vroeg is hetzelfde. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `31:08`
 
 ## Verwant
-[[Resilience]], [[Work-life balance]], [[Anxiety]], [[Mental health]], [[Authenticity]], [[Happiness]], [[Leadership]], [[Entrepreneurship]], [[Grief]], [[Therapy]], [[Parenting]], [[Purpose]], [[Failure]], [[Gratitude]], [[Social media]]
+[[Resilience]], [[Anxiety]], [[Work-life balance]], [[Mental health]], [[Parenting]], [[Authenticity]], [[Leadership]], [[Happiness]], [[Grief]], [[Entrepreneurship]], [[Social media]], [[Communication]], [[Purpose]], [[Gratitude]], [[Therapy]]

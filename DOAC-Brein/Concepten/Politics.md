@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 12
 ---
 # Politics
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Korte termijn en het ontbreken van een verbindend verhaal maken politiek en bedrijven slecht. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
@@ -26,6 +26,13 @@ afleveringen: 9
 - Politieke partijen missen een verbindend verhaal; mensen hebben geen wortels meer. Een visie die mensen emotioneel raakt, zoals Trump doet, moet wat je vindt en niet wat je haat zijn. ⚠️ — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:50:21`
 - Carr's mening over milieu veranderde: kernenergie is de oplossing; politici hebben kortetermijnprikkels (5-jarige cyclus) terwijl kernenergie 20 jaar duurt. Hij stelt voor politici te belonen voor wat ze 20 jaar eerder deden. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:12:17`
 - Censuur is nooit door de 'goeden' gedaan; ideeën gaan niet weg maar worden onderdrukt. Praat met iedereen, ook met wie je afkeurt, anders raken we vastgelopen in kampen (het 'deplorables'-voorbeeld van Hillary Clinton). ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:26:17`
+- Hoffman verwacht meer dan 50% kans op vergelding van de overheid (IRS-audits, contracten) omdat hij Harris steunde; hij blijft in de VS en vindt dat je juist moet opstaan als je angst voelt, omdat je machtig bent. ⚠️ — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `1:15:39`
+- Onder Trump verwacht hij minder regulering (goed voor ondernemers, mogelijk slecht voor klimaat) en strengere migratie (slecht voor talent); toch is het altijd een goed moment om te ondernemen, en kapitaalschaarste geeft een voordeel aan wie het wel haalt. ⚠️ — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `1:18:46`
+- Wees wantrouwig tegenover mensen met eenvoudige oplossingen ('als we maar tarieven invoeren'); beide kanten verkopen sprookjes. Houd je eigen oordeel en wees niet emotioneel. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:52:51`
+- Trump is volgens Greene sterk in communicatie en boodschap en toont dat hij vecht en wil dat sommigen hem haten; de Democraten zijn daar slecht in. Woke is volgens hem een zuiverheidstest die zwart-wit denkt en niet bij de praktijk aansluit. ⚠️ — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:58:02`
+- Vrouwen zijn gemiddeld 30% liberaler dan mannen en voor het eerst gaan meer mannen dan vrouwen naar de kerk; mannen en vrouwen denken allebei dat de ander meer macht heeft (46% elk). ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `41:02`
+- Galloway vindt dat de 'toxic masculinity'-framing van links onbruikbaar is (criminaliteit en onvriendelijkheid zijn niet 'masculien') en dat rechts mannelijkheid verwart met ruwheid; jonge mannen zijn naar rechts opgeschoven. Hij beschouwt het als gevolg dat jonge mannen als groep niet vertegenwoordigd werden. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:49:31`
+- Volgens Galloway verschoven de groepen die van blauw naar rood gingen in 2020-2024: Latino's, onder-30-jarigen (vooral mannen) en vrouwen van 45-64, die volgens hem de moeders van die jongens zijn. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:52:38`
 
 ## Verwant
-[[Parenting]], [[Loneliness]], [[Leadership]], [[Entrepreneurship]], [[Relationships]], [[Gratitude]], [[Communication]], [[Self-awareness]], [[Anxiety]], [[Therapy]], [[Community]], [[Mortality]], [[Purpose]], [[Imposter syndrome]], [[Accountability]]
+[[Parenting]], [[Entrepreneurship]], [[Communication]], [[Loneliness]], [[Self-awareness]], [[Happiness]], [[Leadership]], [[Gratitude]], [[Relationships]], [[Resilience]], [[Therapy]], [[Anxiety]], [[Social media]], [[Addiction]], [[Purpose]]

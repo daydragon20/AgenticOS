@@ -13,4 +13,4 @@ afleveringen: 1
 - Donkere energie en donkere materie vormen samen 95% van het universum; alles wat wij kennen (biologie, chemie, sterren) is 5%. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `22:59`
 
 ## Verwant
-[[Psychedelics]], [[Exponential growth]], [[Meaning of life]], [[Tidal force]], [[Space law]], [[Multiverse]], [[Time dilation]], [[Extraterrestrial life]], [[Exoplanet]], [[Event horizon]], [[Escape velocity]], [[Scaling laws]], [[Simulation hypothesis]], [[Surface tension]], [[Photosynthesis]]
+[[Scientific method]], [[Belief system]], [[Time dilation]], [[Pay it forward]], [[Meaning of life]], [[Scaling laws]], [[Curiosity]], [[Space debris]], [[Multiverse]], [[Agnosticism]], [[Big Bang]], [[Black hole]], [[Cognitive bias]], [[Simulation hypothesis]], [[Exponential growth]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Een zwart gat ontstaat als de ontsnappingssnelheid de lichtsnelheid bereikt; het vervangt het gezegde dat wat omhoog gaat terugvalt (aarde ± 7 mijl per seconde). — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `38:10`
 
 ## Verwant
-[[Psychedelics]], [[Exponential growth]], [[Meaning of life]], [[Tidal force]], [[Space law]], [[Multiverse]], [[Time dilation]], [[Extraterrestrial life]], [[Exoplanet]], [[Event horizon]], [[Scaling laws]], [[Simulation hypothesis]], [[Surface tension]], [[Photosynthesis]], [[Space debris]]
+[[Scientific method]], [[Belief system]], [[Time dilation]], [[Pay it forward]], [[Meaning of life]], [[Scaling laws]], [[Dark matter]], [[Curiosity]], [[Space debris]], [[Multiverse]], [[Agnosticism]], [[Big Bang]], [[Black hole]], [[Cognitive bias]], [[Simulation hypothesis]]

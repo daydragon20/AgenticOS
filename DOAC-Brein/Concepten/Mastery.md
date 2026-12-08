@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Mastery
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - De aangeboren drang om beter te worden in iets dat ertoe doet, zoals hobbymuzikanten en amateurvoetballers laten zien. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]]
@@ -13,6 +13,7 @@ afleveringen: 6
 - Je kunt decennia goed zijn in iets en wakker worden met de vraag of het je gelukkig maakt. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - Bereikbaar voor iedereen op eigen niveau, bijvoorbeeld een vakman of ouder; het draait om verbinding met je roeping, niet om roem. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
 - Haar drijfveer is niet perfectionisme maar iets volledig willen begrijpen en beheersen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
+- Diepe beheersing van een vak, bereikt via jarenlange oefening, focus en leren door te doen. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]]
 
 ## Advies
 - **Betaal mensen eerlijk en goed en bied daarbovenop autonomie, mastery en purpose in plaats van if-then beloningen voor complex werk.** — If-then beloningen vernauwen de focus; complex werk heeft een brede focus nodig. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]] `13:17`
@@ -21,6 +22,7 @@ afleveringen: 6
 - **Identificeer waar je van houdt en blijf erin tot je het beheerst.** — Dit is de basis van elk succes, ongeacht het vak, en het gaat niet om geld maar om een gevoel in je ziel. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `48:46`
 - **Probeer in je twintiger jaren avontuurlijke dingen maar met enige richting.** — Zonder samenhang levert alleen novelty niets op. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `37:08`
 - **Vind iets waarin je volledig opgaat en leer vakmanschap.** — Flow en meesterschap geven blijvend plezier, onafhankelijk van publiek of roem. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:29:06`
+- **Verfijn je focus tot het fijnste detail van wat je wilt zeggen of bereiken.** — Afdwalen kost weken; terugkeren geeft veel plezier. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `39:07`
 
 ## Inzichten
 - Uit ongeveer 50 tot 60 jaar onderzoek: if-then beloningen werken voor simpele taken met korte horizon, maar vernauwen de focus bij complex werk dat oordeel, creativiteit en conceptueel denken vraagt. Betaal eerlijk en goed, en geef daarbovenop autonomie, mastery en purpose. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]] `12:46`
@@ -43,6 +45,10 @@ afleveringen: 6
 - Op haar zestiende zag ze dat het einde van de ene grondtechniek het begin van een andere is, en ging ze van losse technieken uit het hoofd leren naar het combineren in een web. Zo bouwde ze haar eigen vechtstijl en filosofie. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `17:15`
 - Ze beschrijft 'omgekeerde ADHD': ze fixeert uren op iets (een worp, een tekening) en merkt niet dat ze moe is; dezelfde eigenschap laat haar ook jaren vastzitten op een dom ding dat ze lang geleden deed. Het drijft haar niet zozeer perfectionisme als de wil iets volledig te begrijpen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `18:18`
 - Wat haar dreef was niet roem of publiek maar het proces om van niets weten tot meesterschap te komen; ze zou in een kast of arena vechten. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:28:02`
+- Beperkingen en weerstand maken je sterker: net zoals weerstand van water je spieren laat groeien, laat de weerstand van beperkingen je brein groeien. Een pianist begint ook beperkt. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `17:47`
+- In de eerste levensfase moet je niet zoeken naar geld of reputatie, maar naar echte, diepe vaardigheden; twee of drie daarvan laten je op je 30e iets unieks combineren. Vaardigheden zijn het goud van de 21e eeuw. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `20:24`
+- Focus moet tot de fijnste korrel gaan: waarover je precies schrijft of bouwt. Je merkt afwijking aan een innerlijke radar; terugkeren is pijnlijk maar daarna zeer bevredigend. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `39:07`
+- Succes bij zichtbare mensen kost jaren van onzichtbare grind: 50 Cent werkte onwaarschijnlijk hard, werd neergeschoten en door zijn label gedropt voor Eminem hem opmerkte. Groei is eerst traag en dan snel (Stevens podcast was drie jaar vlak). — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `41:43`
 
 ## Verwant
-[[Creativity]], [[Resilience]], [[Purpose]], [[Regret]], [[Narcissism]], [[Body language]], [[Confidence]], [[Depression]], [[Grief]], [[Fatherhood]], [[Mentorship]], [[Therapy]], [[Social media]], [[Pitching]], [[Circadian rhythm]]
+[[Creativity]], [[Resilience]], [[Purpose]], [[Narcissism]], [[Body language]], [[Confidence]], [[Social media]], [[Communication]], [[Regret]], [[Gratitude]], [[Vulnerability]], [[Power]], [[Self-control]], [[Human nature]], [[Depression]]

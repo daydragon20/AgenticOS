@@ -26,4 +26,4 @@ afleveringen: 4
 - **Reactie bij een poging tot beroving (gedrag van Russ)**: Weeg de situatie: zijn ze nog aan het aftasten of is er al een wapen? → Bij aftasten en geen wapen: gedraag je gek (borst slaan, schreeuwen) zodat ze denken dat het de moeite niet waard is. → Bij een wapen: doe dit niet, om geen kogel te riskeren. → Praat daarna met de dader en bied eventueel eten aan. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:05:44`
 
 ## Verwant
-[[Relationships]], [[Happiness]], [[Gratitude]], [[Mental health]], [[Purpose]], [[Authenticity]], [[Leadership]], [[Resilience]], [[Risk taking]], [[Work-life balance]], [[Fame]], [[Compartmentalization]], [[Naivety]], [[Customer service]], [[Feedback]]
+[[Relationships]], [[Happiness]], [[Gratitude]], [[Authenticity]], [[Mental health]], [[Risk taking]], [[Work-life balance]], [[Resilience]], [[Purpose]], [[Leadership]], [[Fame]], [[Cryptocurrency]], [[Organizational politics]], [[Press]], [[Investor relations]]

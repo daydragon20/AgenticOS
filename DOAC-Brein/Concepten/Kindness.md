@@ -1,16 +1,18 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 7
 ---
 # Kindness
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - In een mensenbedrijf is vriendelijkheid en respect een kracht die je nooit mag onderschatten. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]]
 - Zijn grootste spijt is dat hij niet eerder vriendelijker was; vriendelijkheid is het kenmerk van een goed leven en leiderschap. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]]
 - Maak vriendelijkheid je standaardinstelling; het voedt de goede zaadjes. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]]
 - Vriendelijk zijn is iets anders dan aardig zijn: ook een moeilijk gesprek of ontslag kan vriendelijk zijn als de bedoeling is de ander te helpen. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]]
+- Vriendelijkheid wint uiteindelijk: aardige mensen worden gekozen als partner en jachtmaat. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
+- Volgens Galloway het 'geheime wapen' voor mannen: goede manieren, vriendelijk voor personeel en ouders. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]]
 
 ## Advies
 - **Wees vriendelijk en respectvol tegen mensen.** — Kindness is een kracht die je in een mensenbedrijf niet mag onderschatten. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `30:42`
@@ -19,6 +21,8 @@ afleveringen: 4
 - **Maak vriendelijkheid je standaardinstelling.** — Het voedt gezonde zaadjes die dan groeien. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:27:22`
 - **Bepaal je eigen balans per levensfase en steun elkaar als team.** — Een universele werk-privébalans bestaat niet; balans verandert met je situatie. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `26:29`
 - **Wees vriendelijk in plaats van alleen aardig tegen collega's die slecht presteren.** — Aardig zijn is oppervlakkig; vriendelijk zijn betekent dat je de ander echt probeert te helpen, ook als het pijn doet. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `28:38`
+- **Toon vriendelijkheid en manieren als man.** — Vrouwen zien vriendelijkheid als teken dat je hen zult steunen als zij kwetsbaar is. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `49:19`
+- **Zeg nooit iets onaardigs of kritisch over anderen of over wat belangrijk is voor je date.** — Vriendelijkheid is wat mensen in een langetermijnpartner zoeken; het ontkrachtbaar de onbewuste aantrekking. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `26:19`
 
 ## Inzichten
 - Mensen managen betekent mensen begrijpen, respecteren, waarderen en tijd geven, maar vooral aan hun zijde staan wanneer het misgaat, meer dan wanneer het goed gaat. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `30:42`
@@ -29,6 +33,12 @@ afleveringen: 4
 - Zijn slotboodschap: maak vriendelijkheid je standaardinstelling. In de woorden van Thich Nhat Hanh kun je 'gezonde zaadjes' voeden; wat je voedt (kracht of woede), groeit. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:27:22`
 - 'Family' in bedrijfscultuur betekent voor haar belonging en veiligheid, niet het ontbreken van prestatieverwachtingen. Vriendelijk zijn is niet hetzelfde als aardig zijn: een eerlijk gesprek over slecht presteren of een andere rol is de vriendelijke keuze. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `28:06`
 - Na een dip door covid besefte ze dat een bedrijf geld moet verdienen en dat je anders mensen moet laten gaan. Om vriendelijk te kunnen zijn voor iedereen moet je dus een presterend team zijn. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `29:39`
+- Vriendelijkheid wint zodra er minimale competentie is: bij jager-verzamelaars kiezen mensen de aardigste mannen boven de beste jagers als jachtmaat, ook al worden aardige mensen uitgebuit. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `24:41`
+- Wie niet bovenaan scoort op de apps moet zijn kansen elders zoeken: vriendelijk, betrouwbaar, een goede vader. Vrouwen waarderen zulke mannen vaak als ze ouder worden en genoeg 'gewilde' mannen hebben gehad; apps laten die kwaliteiten niet zien. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `36:34`
+- De gast vindt het leven zonder inherente betekenis en maakt er het beste van door te verbinden en vriendelijk te zijn. Mensen die naar betekenis zoeken worden gelukkiger, maar of dat door het vinden of het zoeken komt is onduidelijk. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:08:00`
+- Evolutie koos bij ons voor samenwerking in moeilijke tijden (anders dan de vogel waarvan oudere kuikens het derde kuiken doodpikken), maar dezelfde samenwerking maakte ons de dodelijkste soort en tribaal richting andere groepen. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:10:05`
+- Vrouwen willen vooral: bronnen signaleren (plan, discipline, werk), intellect (humor communiceert dat snel) en vriendelijkheid. Het 'geheime wapen' van mannen is volgens Galloway vriendelijkheid: manieren, goed zijn voor personeel en ouders. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `47:45`
+- Wat telt voor langdurige compatibiliteit zijn persoonlijkheid en waarden; vriendelijkheid is wat mensen in een langetermijnpartner willen. Het brein is volgens Machin het sexyste orgaan. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `25:47`
 
 ## Verwant
-[[Company culture]], [[Leadership]], [[Work-life balance]], [[Resilience]], [[Entrepreneurship]], [[Regret]], [[Hiring]], [[Mental health]], [[Innovation]], [[Relationships]], [[Loneliness]], [[Imposter syndrome]], [[Depression]], [[Gratitude]], [[Stress]]
+[[Company culture]], [[Mental health]], [[Relationships]], [[Social media]], [[Loneliness]], [[Marriage]], [[Work-life balance]], [[Resilience]], [[Leadership]], [[Parenting]], [[Attraction]], [[Depression]], [[Happiness]], [[Entrepreneurship]], [[Communication]]

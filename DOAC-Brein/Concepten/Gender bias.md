@@ -44,4 +44,4 @@ afleveringen: 8
 - Mensen durven niet hard genoeg te drukken uit angst voor schade, wat tot slechtere uitkomsten leidt; bij vrouwen krijgen omstanders minder vaak CPR uit schroom bij de borsten. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:38:24`
 
 ## Verwant
-[[Work-life balance]], [[Resilience]], [[Authenticity]], [[Imposter syndrome]], [[Social media]], [[Leadership]], [[Hiring]], [[Entrepreneurship]], [[Anxiety]], [[Mental health]], [[Self-compassion]], [[Perfectionism]], [[Privilege]], [[Trauma]], [[Therapy]]
+[[Work-life balance]], [[Resilience]], [[Authenticity]], [[Social media]], [[Imposter syndrome]], [[Hiring]], [[Leadership]], [[Entrepreneurship]], [[Anxiety]], [[Mental health]], [[Therapy]], [[Privilege]], [[Trauma]], [[Relationship]], [[Perfectionism]]

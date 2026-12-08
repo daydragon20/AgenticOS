@@ -84,4 +84,4 @@ afleveringen: 21
 - Het overlijden van zijn ouders confronteerde Cuban met zijn sterfelijkheid en bracht de broers dichter bij elkaar; het speelde mee bij het verlaten van Shark Tank en het verkopen van de Mavs. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:10:26`
 
 ## Verwant
-[[Relationships]], [[Parenting]], [[Resilience]], [[Anxiety]], [[Trauma]], [[Grief]], [[Entrepreneurship]], [[Gratitude]], [[Authenticity]], [[Work-life balance]], [[Identity]], [[Sleep]], [[Habit]], [[Confidence]], [[Meaning]]
+[[Relationships]], [[Parenting]], [[Resilience]], [[Anxiety]], [[Trauma]], [[Grief]], [[Gratitude]], [[Entrepreneurship]], [[Authenticity]], [[Identity]], [[Work-life balance]], [[Sleep]], [[Habit]], [[Confidence]], [[Meaning]]

@@ -81,4 +81,4 @@ afleveringen: 15
 - **Doe elke stap zo goed mogelijk zonder naar het eindpunt te kijken**: Kies iets waar je echt van houdt. → Denk niet aan de beloning of het carrierepad erna. → Doe deze taak of dit optreden zo goed als je kunt. → Laat de rest over aan wat je niet kunt beinvloeden. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `1:15:28`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Social media]], [[Grief]], [[Creativity]], [[Mental health]], [[Relationships]], [[Happiness]], [[Anxiety]], [[Work-life balance]], [[Purpose]], [[Self-awareness]], [[Communication]], [[Leadership]], [[Identity]]
+[[Resilience]], [[Social media]], [[Parenting]], [[Creativity]], [[Grief]], [[Mental health]], [[Relationships]], [[Happiness]], [[Anxiety]], [[Work-life balance]], [[Purpose]], [[Self-awareness]], [[Identity]], [[Communication]], [[Leadership]]

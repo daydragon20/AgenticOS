@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 43
+afleveringen: 48
 ---
 # Burnout
 
-*Komt voor in 43 aflevering(en).*
+*Komt voor in 48 aflevering(en).*
 
 ## Hoe gasten het zien
 - Treedt vooral op bij extrinsieke motivatie of een bedrijf dat niet bij je doel past; bij Dan een maand niet uit bed komen. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -42,6 +42,10 @@ afleveringen: 43
 - Volgens Heaton kom je er door, de rest van de energie komt terug als iets begint te werken. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
 - Na jaren pushen was ze zo uitgeput dat ze een jaar nodig had om te herstellen; ze noemt het depressie. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
 - Het gevolg van een grote som kleine stressoren: aantal x intensiteit x duur x frequentie; één kleinigheid is vaak de laatste druppel. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]]
+- Ontstaat volgens Lyon door de constante drive naar meer zonder neutrale mindset. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
+- Tempo van 5 video's per week met weinig slaap en eigen gezondheid op de tweede plaats. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
+- Veel creators stoppen na het bereiken van een doel; hij overweegt vaak te stoppen maar doet het niet. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
+- Zijn eigen burnout op 21 was een gecombineerde fysieke en mentale ontploffing na jaren feesten en ontkennen. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 - Chronische vermoeidheid en verlies van enthousiasme als teken van energetische uitputting. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Wie alleen buitenwaarts dient raakt uitgeput; innerlijk leven en actie moeten samengaan. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]]
 
@@ -81,6 +85,9 @@ afleveringen: 43
 - **Laat taken los en delegeer aan getalenteerde mensen.** — Perfectionisme en alles zelf doen leidt tot burn-out. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `1:30:17`
 - **Ontwerp je systemen en projecten zodat je ze tientallen jaren kunt volhouden.** — Als je aan het eind van de week uitgeput bent, is het niet houdbaar en raak je de liefde voor het proces kwijt. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `1:35:27`
 - **Gun jezelf rust en rouw wanneer je uitgeput bent in plaats van jezelf door te drijven.** — Na jaren op reserve is dit geen vermoeidheid die je met een nacht slaap oplost; herstel kan een jaar duren. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:02:02`
+- **Ken je eigen werklimiet en blijf ongeveer binnen 15 tot 20 procent daarvan.** — Wie veel verder gaat, loopt vast. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:39:10`
+- **Blijf neutraal na grote successen en celebreer niet elke winst.** — Voorkomt de dip die je gezondheidsplan ontspoort. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `09:54`
+- **Maak minder content voor meer tijd met je gezin als de balans omslaat.** — Het tempo van vijf video's per week kostte slaap, gezondheid en gezin. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:17:05`
 - **Maak er een gewoonte van om innerlijk leven en dienstbaarheid in balans te houden.** — Alleen buitenwaarts dienen leidt tot burn-out, alleen naar binnen kijken tot zelfgerichtheid. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `1:26:24`
 
 ## Inzichten
@@ -200,6 +207,12 @@ afleveringen: 43
 - Stress breekt je op slechts drie manieren: trauma (buiten je macht, maar 93% herstelt binnen 3 maanden en 96% binnen 6 maanden; de meesten groeien zelfs), burn-out en anticipatie van stress. De laatste twee liggen volledig binnen je eigen controle. ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `52:06`
 - De burn-outvergelijking: aantal stressoren x intensiteit x duur x frequentie, bij elkaar opgeteld; als de som je draagkracht overschrijdt, val je om. Meestal door een klein ding (een grap van een vriend) als laatste van honderden opgestapelde stressoren. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `52:38`
 - Je betaalt de tijd altijd: of je werkt vooraf aan je stress, of je ligt later uitgeput in bed. Mo zelf is na elke boeklancering zo'n anderhalve week niet in staat iets te doen na drie weken hard rennen. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:06:37`
+- Burn-out is te lang 'forward center of mass' zijn en je dopamine-circuits misbruiken; het reservoir is niet oneindig. Mensen in tech en finance die jarenlang stimulantia en werk stapelen, hebben tijd nodig om terug te komen naar de basislijn. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:12:42`
+- Mensen hebben een 'groef' van energie die je ongeveer 4 tot 5 jaar in kaart kunt brengen; je kunt er 15 tot 20 procent van afwijken, extremer leidt tot problemen. Huberman kan 12 uur per dag werken, vijf of zes dagen per week, met een vrije zondag. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:39:10`
+- Na een grote piek (boeklancering, groot evenement) volgt vaak een dip: hoe hoger je gaat, hoe lager je valt. Lyon ziet dit als fysiologische dopamine-drive en niet alleen psychologie; zulke dips zijn het snelst een reden om een gezondheidsplan te verlaten. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `06:15`
+- Burnout komt voort uit de drive naar steeds meer; een neutrale mindset (niet te hoog, niet te laag) helpt je fysiologie te managen. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `08:21`
+- Hij maakte vijf video's per week van 25 minuten, ongeveer 26 uur per video, alles zelf; hij sliep niet, werd een 'raging alcoholic', veel te zwaar en zijn gezin leed eronder. Daarom ging hij minder content maken voor meer gezinstijd. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:17:05`
+- Stoppen als creator overweegt hij vaak, maar hij zegt dat hij nooit echt zou stoppen; hij vergelijkt YouTube met kolen in een trein gooien op een loopband die nooit vertraagt. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `55:34`
 - Hoge stress met cashflowproblemen kan leiden tot tijdelijk verlies van motivatie; Steven herkent dat als een chronisch energietekort in plaats van falen. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:27:22`
 - Mitochondriale inefficiëntie voelt als vermoeidheid, burnout, verlies van enthousiasme en pessimisme; Picard denkt dat veel depressie een verlies van coherentie is. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:45:24`
 - Wie zich alleen op de naaste richt brandt op, wie zich alleen op God richt wordt egocentrisch; innerlijk leven en handelen (gebed en actie) moeten samengaan. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `1:26:24`
@@ -210,4 +223,4 @@ afleveringen: 43
 - **Terugkomen uit een burn-out in competitie (Hawk)**: Erken dat je in een richting vastloopt die je niet vol kunt houden → Stap uit de competitieve rol, ook als sponsors zeggen dat het einde betekent → Waardeer het proces van leren en creatief zijn weer → Kom op eigen voorwaarden terug en laat het idee van perfectie los → Neem meer risico's en voer uit op een niveau waar je trots op bent — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `32:16`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Entrepreneurship]], [[Loneliness]], [[Mental health]], [[Authenticity]], [[Social media]], [[Creativity]], [[Sleep]], [[Happiness]], [[Leadership]], [[Purpose]], [[Anxiety]], [[Work-life balance]], [[Therapy]]
+[[Resilience]], [[Relationships]], [[Sleep]], [[Entrepreneurship]], [[Loneliness]], [[Purpose]], [[Mental health]], [[Social media]], [[Creativity]], [[Happiness]], [[Authenticity]], [[Leadership]], [[Therapy]], [[Anxiety]], [[Parenting]]

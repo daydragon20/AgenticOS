@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 12
 ---
 # Persuasion
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen overtuigen met woorden, schrijven en cijfers is volgens Nick en Steven de kernvaardigheid in werk en leven. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]]
@@ -12,6 +12,8 @@ afleveringen: 10
 - Van Oprah leerde ze een boodschap drie keer en op drie manieren te herhalen zodat die blijft hangen. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]]
 - Overtuigen begint bij het begrijpen van de ander en het geven van autonomie, niet bij zelf veel zeggen. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
 - Actief energie steken in het veranderen van iemands gedrag, via een emotionele boodschap waaromheen de ander zelf een rationele redenering bouwt. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
+- Uitnodigen in plaats van overtuigen; filter in plaats van dwingen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
+- Overtuigen werkt via vragen, nieuwsgierigheid en vertrouwen, niet via drukken; mensen veranderen niet van mening in één gesprek. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
 - Plus-plus, plus-min, min-plus, min-min: meer goeds en minder slechts als je het doet, minder goeds en meer slechts als je het niet doet. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 
 ## Advies
@@ -28,6 +30,8 @@ afleveringen: 10
 - **Geef bij een regel autonomie en leg de reden uit.** — Autonomie vergroot acceptatie; de gast had hiermee geen problemen in haar college. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `25:19`
 - **Overtuig met een emotionele boodschap gericht op een specifieke doelgroep, niet met productkenmerken.** — Rationele voordelen zijn niet overtuigend; emotie triggert de beslissing. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:57:16`
 - **Systematiseer en meet je boodschappen voordat je je advertentiebudget opschaalt.** — Veel bureaus gooien 'spaghetti tegen de muur' zonder systeem. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:00:22`
+- **Nodig mensen uit in plaats van ze te overtuigen.** — Overtuigen toont een tekort; filteren maakt relaties en verkoop duurzaam. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:17:53`
+- **Stel nieuwsgierige vragen over hoe iemand tot zijn overtuiging kwam voordat je je eigen mening deelt.** — Je maakt ruimte in het 'glas' van de ander; pas dan kan nieuwe informatie erbij. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `46:05`
 - **Gebruik plus-plus, plus-min, min-plus, min-min bij het schrijven van overtuigende tekst.** — Meer goeds en minder slechts maakt actie aantrekkelijker. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:19:25`
 
 ## Inzichten
@@ -55,6 +59,13 @@ afleveringen: 10
 - Invloed en overtuigen zijn niet hetzelfde: persuasion kost actieve energie; influence is wat je hebt wanneer je niet praat en mensen aan jou denken. Frameworks passen in elkaar als Russische poppen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:38:34`
 - Persuasion is een emotionele boodschap activeren en rond die emotie rationele gedachten laten ontstaan. Het geldt voor reclame en voor kinderen die moeten tandenpoetsen. Het 'deep state'-verhaal ontstond ook uit herhaalde emotionele boodschappen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:54:41`
 - Voorbeeld Whoop: niet op features verkopen (hartslag, slaap) maar via emotionele boodschappen voor een doelgroep, zoals mannen in een relatie die hun partner willen begrijpen en bedtijdruzie willen voorkomen. Resultaten kun je meten via klikken en kijktijd. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:57:16`
+- Hoogste-overtuiging-geloof wint in interacties: als twee 'stormen van overtuiging' botsen, bepaalt de sterkste de toon; vóór een belangrijk moment 'ik hou van mezelf' zeggen bouwt dat op (zoals Tony Robbins' incantations). — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `35:09`
+- Charisma als 'kracht van persoonlijkheid': Trump en Alexandria Ocasio-Cortez slagen niet om technische kennis maar om spreken; Trump is persoonlijk innemend en lijkt 'teflon' voor schande. ⚠️ — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:09:31`
+- Trump wint debatten door altijd in de aanval te gaan, nooit te kraken en tegenstanders klein te laten lijken; in het gesprek maak je je zin af voordat je iemand laat onderbreken, anders klink je fragiel. ⚠️ — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:11:05`
+- Mindset 4: 'ik hoef niemand te overtuigen'. Overtuigen laat een gemis zien en vervreemdt; nodig uit en filter: wie kiest wil, blijft, en relaties en verkoop worden duurzamer. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:17:53`
+- Iemand overtuigen werkt niet door je kennis in hun glas te gieten: dat loopt over. Door nieuwsgierige vragen (hoe kwam je hierbij, waar leerde je dat) maak je ruimte; pas dan staat de ander open. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `46:05`
+- Meningen veranderen niet in één gesprek maar na honderden gesprekken; jouw boodschap botst met iemands hele opvoeding en identiteit. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `47:40`
+- Je bereikt meer door voor te stellen dat je cliënt fouten heeft gemaakt dan door 100% perfectie te claimen: de jury gelooft de pleiter die imperfectie erkent. Eenmaal waarheidsvertellende wordt je moeilijk te negeren, bijvoorbeeld rechters die weten dat je ook ongunstige jurisprudentie aanlevert. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:33:40`
 - Overtuiging: laat zien dat doen meer goeds en minder slechts oplevert, en dat niet doen minder goeds en meer slechts betekent ('playing the don't'). — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:19:25`
 - We willen alleen wat we niet hebben: straf vervaagt, beloning blijft (kater, ex-vriendin, zwangerschap). — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:49:54`
 - Ronda Rousey overtuigde hem in 15 minuten om vrouwen toe te laten in de UFC terwijl hij dat eerst niet wilde omdat hij mannen aan netwerken en sponsors probeerde te verkopen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `47:10`
@@ -65,4 +76,4 @@ afleveringen: 10
 - **Persuasion in vier stappen**: Kies een doelgroep → Schrijf drie tot vijf emotionele boodschappen die bij hen passen → Laat hen daaromheen zelf een rationele conclusie trekken → Meet de respons (klikken, open rates, kijktijd) en systematiseer → Schaal pas daarna je budget op — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:57:16`
 
 ## Verwant
-[[Entrepreneurship]], [[Leadership]], [[Work-life balance]], [[Resilience]], [[Parenting]], [[Communication]], [[Creativity]], [[Happiness]], [[Marketing]], [[Customer retention]], [[Delegation]], [[Sales]], [[Success]], [[Learning]], [[Hiring]]
+[[Entrepreneurship]], [[Leadership]], [[Communication]], [[Resilience]], [[Parenting]], [[Sales]], [[Work-life balance]], [[Trauma]], [[Creativity]], [[Relationships]], [[Happiness]], [[Marketing]], [[Self-awareness]], [[Negotiation]], [[Focus]]

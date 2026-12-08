@@ -1,17 +1,27 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 8
 ---
 # Leverage
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het verschil tussen wat je erin stopt en wat eruit komt; vormen zijn arbeid, media, kapitaal en technologie. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]]
+- Wat je (zoals social media of netwerk) inbrengt om een deal te sluiten waar je geen kapitaal voor hebt. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]
+- Lenen om meer te kopen; versterkt winst en verlies en is de oorzaak van veel verliezen. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]]
+- Het profiel van wat iemand motiveert, ergert of nodig heeft, waarmee je invloed kunt uitoefenen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
+- Het verschil tussen wat je erin stopt en wat eruit komt: arbeid, media, kapitaal en technologie. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
+- Hoe meer output per tijdseenheid; het logo van Acquisition.com is een hefboom met supply en demand. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
 - Lenen tegen gestegen vermogen als onderpand; stuwt de opgang en versnelt de val. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 
 ## Advies
 - **Stapel meerdere vormen van hefboom en vergroot elke vorm.** — Hij verdiende ordes van grootte meer door hefboom, niet door harder werken. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `01:44:26`
+- **Maak een vendiagram van je vaardigheden, je netwerk en wat je enthousiast maakt, en zoek het snijpunt.** — De meeste mensen weten niet wat ze moeten doen omdat ze zichzelf niet kennen. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `48:58`
+- **Houd ongeveer 80-90% van je cryptoportefeuille in de kwalitatieve munten (Bitcoin, Ethereum, Solana), gebruik geen hefboom en geef jezelf maximaal 10% om te speculeren.** — Je belangrijkste taak is je tokens niet te verliezen; speculatie met meme coins is een casino. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:34:48`
+- **Gebruik geen leverage in crypto.** — Hefboom is hoe mensen alles verliezen; alleen houden en bijkopen levert al een goed resultaat op. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:32:12`
+- **Bouw een profiel van de ander: wat drijft hem, wat zijn zijn problemen en grieven.** — Zonder motivatie en zwaktes kun je niemand overtuigen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `17:27`
+- **Maak een lijst van je vaardigheden en koppel die aan de meest winstgevende sectoren.** — Dezelfde vaardigheid levert veel meer op bij een klant met hoge marges. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `26:06`
 - **Vermijd risicovolle gehefelde producten als onervaren belegger.** — Zwakke handen met schuld zijn teken van een zeepbel. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `14:39`
 
 ## Inzichten
@@ -19,12 +29,27 @@ afleveringen: 3
 - Zijn inkomen steeg met ordes van grootte via hefboom: van werknemer naar zelfstandig (vier naar vijf cijfers per maand), mensen inhuren (zes cijfers), licenties/media (zeven), kapitaal (acht); hij verwacht negen cijfers via technologie of media. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `01:43:25`
 - Hefboom is het verschil tussen wat je erin stopt en wat eruit komt. Mensen die weinig verdienen zetten veel input in met weinig hefboom. De vier typen (arbeid, media, kapitaal, technologie) kun je stapelen, en de mate telt mee, zoals bij Rogan versus een kleine podcaster; hij verwijst naar Naval. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `01:44:26`
 - Kapitaal heeft graden: vrienden en familie, institutionele geldschieters, publieke markten. Mensen die sneller vooruitkomen zetten niet meer stappen maar krijgen meer per stap. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `01:45:58`
+- Gebruik een 'unfair advantage'-vendiagram: je vaardigheden, je netwerk en wat je enthousiast maakt (geen sector maar bijvoorbeeld verkoop). Het snelste pad naar rijkdom is een vorm van eigendom, en de meeste mensen worstelen omdat ze zichzelf niet kennen. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `48:58`
+- Om aandelen te vragen, bepaal eerst wat het bedrijf waard is: een gemiddelde wasserette in Charleston haalt ± 200.000 dollar omzet bij 15% marge, dus ± 30.000 winst. Bied aan de winst te verdubbelen voor 15-20% van het bedrijf; als je niet verdubbelt, krijg je niets. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `01:21:33`
+- Huizen voelen veilig omdat ze niet dagelijks noteren, maar ze zijn illiquide; in 2008 verloor men zowel baan als huiswaarde tegelijk. Een piramide van verhuurhypotheken stort in als één inkomen wegvalt. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `28:27`
+- In 2008 was een Amerikaanse staatsobligatie tot 30 keer 'geleverd': 30 mensen dachten dat het hunne was; hefboom in het systeem maakt dat niemand echt bezit. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:04:13`
+- De klassieke fout: in een bull market ga je steeds verder het risico in (meme coins) en gebruik je hefboom; als de muziek stopt is dat waardeloos. Je hebt één taak: niet je tokens verliezen. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:31:12`
+- Verraders handelen zelden uit ideologie. Meestal zijn het geld, een ziek kind zonder behandeling of het gevoel niet gewaardeerd of gerespecteerd te worden; je moet die zwaktes herkennen en erop spelen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `11:42`
+- In de praktijk bouw je een profiel van de persoon: wat is belangrijk, wat drijft hem, waar zijn problemen en grieven. Je wilt na de eerste ontmoeting een reden voor een tweede. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `17:27`
+- Verdeeldheid in het Westen wordt aangewakkerd door desinformatie uit China, Rusland en Iran die op zwakke plekken zoals ras- en woke-thema's drukt; het gaat hen vooral om het ondermijnen van vertrouwen in democratie, niet om wie wint. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:40:32`
+- De stappen in inkomen kwamen door hefboom: eerst loon, dan zelfstandig, dan mensen voor je laten werken, dan licenties op media, en uiteindelijk kapitaal en technologie. Hoe meer hefboom, hoe minder input per euro output. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `23:30`
+- Vier soorten hefboom (arbeid, media, kapitaal, technologie) kun je stapelen; de grote bedrijven maxen ze allemaal. Het gaat ook om hoeveel van elk. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `24:32`
+- Kapitaal heeft zelf ook niveaus: eerst familie en vrienden, dan institutionele geldschieters, dan publiek geld (beurs). Hetzelfde werk, meer nullen. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `25:04`
+- Een lening tegen aandelen wordt niet belast; als de koers daalt verkoopt de bank een deel. Slimme mensen gaan failliet door te veel te lenen, dus het is risicovol. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `41:34`
+- Iedereen ruilt tijd voor geld; het gaat erom de hoogste return op tijd te halen. Een bedrijf heeft drie niveaus: aandacht trekken, aandacht converteren, leveren, en op elk niveau wil je zoveel mogelijk leverage. Supply en demand plus leverage zijn de basis van Acquisition.com. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `20:34`
 - Een zeepbel ontstaat als een revolutionaire technologie investeerders aantrekt die de prijs vergeten en lenen om mee te doen; bij het springen werkt de collateral in omgekeerde richting. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `04:06`
 - Een teken van een zeepbel is dat aandelen in zwakke handen zijn: onervaren beleggers met schuld of gehefelde ETF's. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `14:39`
 - Zoals een professor vroeger 200 studenten per jaar bereikte (4.000 in 20 jaar) en nu 4.000 per seconde, versterkt technologie intellect en creativiteit; 'niet harder werken tegen de robots maar de technologie gebruiken'. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `58:52`
 
 ## Protocollen
 - **Gym Launch licentie-verkoop (hoe het ontstond)**: Neem je interne trainings- en sales-materiaal → Maak een white-label landingspagina voor de gym → Licentieer geteste advertenties (video's en teksten) en leer ze die te draaien → Verkoop het pakket (6.000 tot 12.000 dollar in het begin) → Laat de gym zelf de verkoper en consulten doen, zodat hun marge hoog is — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `28:39`
+- **Crypto beginnen en veilig houden (Pal's route)**: Open een account bij een grote aanbieder (Coinbase, Kraken, Gemini, crypto.com) of via je digitale bank/PayPal. → Begin met Bitcoin, met een bedrag waarvan je een daling van 60-70% kunt verdragen. → Stort elke maand een vast bedrag ongeacht de prijs. → Verplaats later naar een hardwarewallet; bewaar de seed phrase van 24 woorden op meerdere plaatsen, ook in verschillende landen. → Houd 80-90% in Bitcoin/Ethereum/Solana, geen hefboom, hooguit 10% speculatie. → Haal om de ~4 jaar (bij pieken) een deel eruit voor je lifestyle bank. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:22:50`
+- **De werving van een bron (recruitment cycle)**: Bepaal welke informatie nodig is en waar die zit → Spot en richt je op iemand met toegang → Ontwikkel de relatie door te luisteren en mee te bewegen met zijn interesses → Zoek zijn motivatie en zwaktes (geld, erkenning, noodsituatie) → Werf hem en run de relatie, besef dat er een klok tikt — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `06:21`
 
 ## Verwant
-[[Artificial intelligence]], [[Inflation]], [[Diversification]], [[Entrepreneurship]], [[Bitcoin]], [[Education]], [[Expectation]], [[Negative motivation]], [[Sales]], [[Hedonic adaptation]], [[Scarcity and urgency]], [[Impulse control]], [[Resilience]], [[Autonomy]], [[Skill stacking]]
+[[Skill stacking]], [[Product-market fit]], [[Bitcoin]], [[Compound interest]], [[Entrepreneurship]], [[Artificial intelligence]], [[Career]], [[Inflation]], [[Diversification]], [[Empathy]], [[Deal structuring]], [[Communication]], [[First principles]], [[Ownership]], [[Hiring]]

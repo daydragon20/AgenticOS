@@ -14,4 +14,4 @@ afleveringen: 1
 - Ze gelooft dat Starling over een paar jaar naar de beurs gaat. Ze wil niet verkopen, want ze wil dat Starling de financiële dienstverlening voorgoed verandert. — [[0107 - Starling Bank Building a $1.5 Billion Business Against The Odds Anne Bode]] `1:25:12`
 
 ## Verwant
-[[Valuation]], [[Fundraising]], [[Gender bias]], [[Responsibility]], [[Purpose]], [[Leadership]], [[Co-founder conflict]], [[Entrepreneurship]], [[Resilience]], [[Gratitude]], [[Hiring]], [[Mentorship]], [[Imposter syndrome]], [[Ethics]], [[Work-life balance]]
+[[Venture capital]], [[Valuation]], [[Fundraising]], [[Gratitude]], [[Work-life balance]], [[Entrepreneurship]], [[Purpose]], [[Perspective]], [[Hiring]], [[Leadership]], [[Co-founder conflict]], [[Mentorship]], [[Gender bias]], [[Ethics]], [[Responsibility]]

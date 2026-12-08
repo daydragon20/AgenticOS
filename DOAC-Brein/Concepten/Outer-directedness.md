@@ -17,4 +17,4 @@ afleveringen: 1
 - Diepe observatie in een nieuwe baan: niet proberen te imponeren (inwaarts gericht, dodelijk), maar als een spons de codes, vaardigheden, waardevolle mensen en te mijden mensen leren kennen. — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]] `1:22:52`
 
 ## Verwant
-[[Shadow]], [[Human nature]], [[Neuroplasticity]], [[Life's task]], [[Acceptance]], [[Power]], [[Narcissism]], [[Body language]], [[Impression management]], [[Creativity]], [[Self-control]], [[Resilience]], [[Mastery]], [[Attachment style]], [[Confidence]]
+[[Strategic thinking]], [[Deep observation]], [[Gratitude]], [[Dating]], [[Vulnerability]], [[Empathy]], [[Power]], [[Self-control]], [[Attachment style]], [[Mastery]], [[Deception]], [[Seduction]], [[Meditation]], [[Human nature]], [[Shadow]]

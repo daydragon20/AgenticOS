@@ -16,4 +16,4 @@ afleveringen: 1
 - Oorlog is negatief-som en vernietigt rijkdom razendsnel; het enige oneindige positieve-som-systeem is de maritieme orde (ongeveer 90% van de wereldhandel gaat over zee en één containerschip draagt 21.000 containers tegen 600 voor een trein). — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `1:35:47`
 
 ## Verwant
-[[American hubris]], [[Death ground]], [[Norms]], [[Problem vs situation]], [[Democratic core]], [[Nuclear proliferation]], [[Compounding wealth]], [[Half-court tennis]], [[Monopsony]], [[Institution building]], [[Economic growth]], [[Levels of war]], [[Disinformation]], [[Continentalism]], [[Alliance system]]
+[[Rules-based order]], [[Half-court tennis]], [[Disinformation]], [[American hubris]], [[Problem vs situation]], [[Alliance system]], [[Death ground]], [[Democratic core]], [[Limited vs unlimited objectives]], [[Norms]], [[Monopsony]], [[Economic growth]], [[Sanctions]], [[Levels of war]], [[Pivotal error]]

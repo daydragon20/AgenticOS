@@ -13,4 +13,4 @@ afleveringen: 1
 - Klotho (longevity-eiwit) was het hoogst bij 35-50-jarige masters-atleten en bij atleten boven 75, het laagst bij zittende 30-jarigen; spiercontractie stimuleert aanmaak (collega Ambrosio). — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:29:17`
 
 ## Verwant
-[[Body recomposition]], [[Sarcopenia]], [[Sedentary death syndrome]], [[Temporal disconnect]], [[Sprint interval training]], [[Leucine]], [[Progressive overload]], [[Sarcobesity]], [[Motivation]], [[VO2 max]], [[Sugar]], [[Fiber]], [[Estrogen]], [[Habit]], [[Protein]]
+[[Sugar]], [[Zone 2 training]], [[VO2 max]], [[Vitamin D]], [[Habit]], [[Mobility]], [[Muscle mass]], [[Fiber]], [[Frozen shoulder]], [[Estrogen]], [[Cognitive function]], [[Hip fracture]], [[Sprint interval training]], [[Bone density]], [[Body recomposition]]

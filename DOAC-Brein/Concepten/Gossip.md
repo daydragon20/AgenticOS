@@ -13,4 +13,4 @@ afleveringen: 1
 - Karma bestaat in de zin dat vriendelijkheid en onvriendelijkheid zich door netwerken verspreiden; slechte behandeling wordt gemiddeld aan 2,5 mensen doorverteld. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]] `1:30:40`
 
 ## Verwant
-[[Vagus nerve]], [[Oxytocin]], [[Evolution]], [[Grief]], [[Loneliness]], [[Social class]], [[Social connection]], [[Power]], [[Creativity]], [[Compassion]], [[Allo-parenting]], [[Gender stereotypes]], [[Awe]], [[Touch]], [[Inflammation]]
+[[Nature]], [[Gratitude]], [[Empathy]], [[Power]], [[Breathing]], [[Oxytocin]], [[Social class]], [[Monogamy]], [[Vagus nerve]], [[Inequality]], [[Evolution]], [[Altruism]], [[Meaning]], [[Gender stereotypes]], [[Allo-parenting]]

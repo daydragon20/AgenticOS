@@ -20,4 +20,4 @@ afleveringen: 1
 - **Zes vragen voor gridlock**: Wat zijn je overtuigingen, waarden en ethiek bij dit standpunt? → Heb je achtergrond of kindertijd die hierbij past? → Waarom is dit zo belangrijk voor je? → Wat voel je bij je standpunt? → Wat is je ideale droom hierover? → Welk levensdoel of doel zit hierin? → Wissel om en vraag dezelfde dingen aan de ander, daarna compromis. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `49:26`
 
 ## Verwant
-[[Cortisol]], [[Oxytocin]], [[Conflict management]], [[Compromise]], [[Loneliness]], [[Slaap]], [[Communication]], [[Stonewalling]], [[Turning toward]], [[Attunement]], [[Perpetual problem]], [[Sexual intimacy]], [[Shared meaning]], [[Physical touch]], [[Attachment style]]
+[[Bid for connection]], [[Repair attempt]], [[Flooding]], [[Commitment]], [[Social epidemiology]], [[Compromise]], [[Attunement]], [[Empathy]], [[Slaap]], [[Attachment style]], [[Oxytocin]], [[Gender roles]], [[Communication]], [[Active listening]], [[Stonewalling]]

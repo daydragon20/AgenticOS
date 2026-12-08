@@ -15,4 +15,4 @@ afleveringen: 1
 - Bondgenoten bouw je niet uit vriendelijkheid maar omdat je ze ooit nodig hebt, net als vrienden in persoonlijke nood; de volgende president begint met verbrande relaties. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `19:32`
 
 ## Verwant
-[[Campaign finance]], [[Checks and balances]], [[Dialogue across divides]], [[Identity and work]], [[Founder mindset]], [[National debt]], [[Public dividend]], [[Competition]], [[Billionaire power]], [[Artificial intelligence]], [[Credibility]], [[Foreign policy]], [[Conflict of interest]], [[American dream]], [[Proportional representation]]
+[[Identity and work]], [[Campaign finance]], [[Family]], [[Bureaucracy]], [[Time stewardship]], [[Wealth tax]], [[National debt]], [[Credibility]], [[Responsibility]], [[Foreign policy]], [[Israel-Palestine]], [[Democracy]], [[Paid family leave]], [[Stein's law]], [[National service]]

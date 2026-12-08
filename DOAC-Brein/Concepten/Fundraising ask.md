@@ -17,4 +17,4 @@ afleveringen: 1
 - Afwijzingen laat hij los door zich te richten op generositeit die er wel is; ze zijn zeldzaam omdat hij omringd is door goede mensen. — [[0153 - How I Raised $700 Million Charity Water Founder]] `1:14:35`
 
 ## Verwant
-[[Radical transparency]], [[Early adopters]], [[Clean water]], [[Brand building]], [[Generosity]], [[Service]], [[Nonprofit business model]], [[Fundraising]], [[Environment design]], [[Storytelling]], [[Integrity]], [[Marketing & sales]], [[Resilience]], [[Mentorship]], [[Work-life balance]]
+[[Generosity]], [[Addiction]], [[Nonprofit business model]], [[Storytelling]], [[Identity]], [[Dark side]], [[Environment design]], [[Radical transparency]], [[Work-life balance]], [[Overhead]], [[Integrity]], [[Brand building]], [[Early adopters]], [[Fear of failure]], [[Resilience]]

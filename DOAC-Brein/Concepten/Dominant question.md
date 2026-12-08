@@ -17,4 +17,4 @@ afleveringen: 1
 - Veel mensen die zich niet genoeg voelden, bewijzen zichzelf jaren door succes en komen pas daarna uit hun onzekerheid; de onderliggende vraag verandert van bewijzen naar wat is mijn potentieel. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `34:40`
 
 ## Verwant
-[[Gut-brain axis]], [[Neuroplasticity]], [[Circadian rhythm]], [[Memory]], [[Explanation effect]], [[Mindfulness]], [[Purpose]], [[Reticular activating system]], [[Exercise]], [[Procrastination]], [[Six thinking hats]], [[Motivation]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]]
+[[Mindset]], [[Sugar]], [[Limiting beliefs]], [[BDNF]], [[Microbiome]], [[Vitamin D]], [[Subvocalization]], [[Sleep]], [[Self-worth]], [[Omega-3]], [[Environment]], [[Procrastination]], [[Longevity]], [[Zeigarnik effect]], [[Habit]]

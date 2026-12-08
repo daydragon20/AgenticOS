@@ -1,22 +1,28 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 9
 ---
 # Cognitive dissonance
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Iets denken en toch anders doen; sociale media laat daar geen ruimte voor. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]]
 - Ongemak als je gedrag niet past bij je ideale zelfbeeld; dat maakt een ja op de vraag waarschijnlijker. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]]
 - Mentale wrijving als gedrag niet past bij zelfbeeld; gebruik dat voor je gewoonten. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]]
 - We zijn niet wie we denken te zijn; waarden zie je aan hoe we tijd en geld besteden. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
+- Wie moeite voor iemand doet, gaat die persoon leuker vinden; daarom werkt het om een kleine gunst te vragen. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]]
+- Het ongemak als je zicht op de wereld niet past bij wat je doet; makkelijkst oplost je door je gedrag te veranderen. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
+- Dowd was een goede agent voor burgers en tegelijk eigenaar van drugsdealers; hij noemt dat een dichotomie. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]]
+- Het ongemak van informatie die je overtuiging tegenspreekt; machtige mannen verdubbelen vaak in plaats van bij te stellen. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]
 - Mensen reageren op AI door hun kop in het zand te steken in plaats van de verandering te benutten. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
 ## Advies
 - **Stel jezelf of een ander een ja/nee-vraag over het gewenste gedrag.** — Nee zeggen botst met je ideale zelf, dus je zegt ja; de vraag werkt als herinnering en intentie, zonder ruimte voor excuses. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]] `48:51`
 - **Herdefinieer je zelfbeeld om een gewoonte te veranderen.** — De computer wordt geprogrammeerd; afwijking geeft dissonantie die je chimp aanzet. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:40:35`
 - **Formuleer een voornemen als ja-of-nee-vraag op papier.** — Dan werkt cognitieve dissonantie voor je; vage antwoorden laten ruimte voor excuses. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:51:54`
+- **Vraag om kleine gunsten om aantrekking te vergroten.** — Wie een gunst doet, gaat de ander leuker vinden (cognitieve dissonantie) en stemt eerder in met grotere verzoeken. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:21:20`
+- **Toon bij een zeer aantrekkelijke vrouw geen overdreven interesse en geef ook anderen aandacht.** — Het wekt nieuwsgierigheid en maakt haar de achtervolger, wat de aantrekking verhoogt. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:19:14`
 
 ## Inzichten
 - Sociale media laat geen cognitieve dissonantie toe: je moet een kamp kiezen en je standpunt verdedigen. Grace trok zich deels terug omdat ze zichzelf voortdurend moest rechtvaardigen terwijl ze meerdere gedachten tegelijk heeft. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `1:07:31`
@@ -24,7 +30,15 @@ afleveringen: 5
 - Waarschijnlijke verklaring is cognitieve dissonantie: nee zeggen botst met je ideale zelf en geeft ongemak, dus zeg je ja en wordt je voorspelling een self-fulfilling prophecy. ⚠️ — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]] `49:54`
 - Ja-of-nee op papier invullen en dan niet doen geeft cognitieve dissonantie, wat gedrag stuurt; vage voornemens geven ruimte voor excuses. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:51:23`
 - We zijn slecht in weten wie we zijn door cognitieve dissonantie: wat je zegt te waarderen verschilt van waar je tijd en geld naartoe gaat. Je echte waarden zie je aan je agenda en uitgaven. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `12:27`
+- Een man die zich minder opdringt tegenover een zeer aantrekkelijke vrouw (haar even laten wachten, ook anderen aandacht geven) wekt nieuwsgierigheid. Mensen die moeite doen voor iemand zijn onbewust geneigd te denken dat ze die persoon echt leuk vinden (cognitieve dissonantie): je kunt iemand niet meer laten houden van je door meer van hen te houden. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:19:14`
+- PCP-model: verander eerst waarneming, daardoor verschuift de context en daardoor geef je jezelf permissie; cultwerving begint met een anoniem 'enquête'-kader en tientallen kleine bevestigingen. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `59:23`
+- Cognitieve dissonantie is het belangrijkste wapen van overreding: als je beeld van jezelf niet klopt met je gedrag, past je gedrag zich het snelst aan. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:03:34`
+- Cialdini-studie: wie eerst instemde met een klein 'veilig rijden'-sticker, plaatste twee weken later veel vaker een groot bord (89% versus 6% zonder voorafgaande vraag); publieke kleine toezeggingen vangen identiteit. ⚠️ — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:04:06`
+- Hij was een betrouwbare agent voor gewone burgers maar eigende zich drugsmensen toe: 'die waren van mij'. Daarmee rechtvaardigde hij zichzelf (nog steeds een goede agent), een vorm van innerlijke splitsing. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `28:16`
+- Inlichtingendiensten van de negen nucleaire landen zoeken bevestiging voor een oordeel, maar het probleem ontstaat als een president de eigen inlichtingenschatting verwerpt, zoals bij DNI Gabbard over Iran en de DIA over de bombardementen. ⚠️ — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `43:10`
+- Iedereen werkt vanuit vooroordelen ('priors'); noteren waar je fout zat en dat toegeven geeft een breder perspectief. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `45:47`
+- Mannelijke leiders lijden aan cognitieve dissonantie: bij tegenspraak passen ze niet aan maar verharden ze en handelen agressiever om hun gelijk te rechtvaardigen. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `1:00:16`
 - Bij AI-verandering reageren mensen met cognitieve dissonantie: hoofd in het zand. Cuban ziet kansen waar verandering is, omdat de meeste mensen het werk niet doen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `26:37`
 
 ## Verwant
-[[Self-compassion]], [[Trauma]], [[Work-life balance]], [[Therapy]], [[Social media]], [[Hiring]], [[Focus]], [[Delayed gratification]], [[Motivation]], [[Parenting]], [[Values]], [[Habit formation]], [[Self-esteem]], [[Mental health]], [[Delegation]]
+[[Social media]], [[Motivation]], [[Focus]], [[Therapy]], [[Trauma]], [[Work-life balance]], [[Hiring]], [[Self-compassion]], [[Delayed gratification]], [[Dopamine]], [[Habit formation]], [[Parenting]], [[Values]], [[Self-esteem]], [[Acceptance]]

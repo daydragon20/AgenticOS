@@ -99,4 +99,4 @@ afleveringen: 21
 - **Nieuwsgierigheid trainen**: Laat iemand één ding noemen dat niet klopt of beter kan → Vraag een tweede en een derde → Coach als het niet lukt → Herhaal met tien voorbeelden (bijvoorbeeld advertenties) — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `38:41`
 
 ## Verwant
-[[Parenting]], [[Mental health]], [[Relationships]], [[Creativity]], [[Leadership]], [[Resilience]], [[Work-life balance]], [[Grief]], [[Career]], [[Habit]], [[Authenticity]], [[Happiness]], [[Empathy]], [[Storytelling]], [[Exercise]]
+[[Parenting]], [[Mental health]], [[Relationships]], [[Creativity]], [[Leadership]], [[Resilience]], [[Work-life balance]], [[Habit]], [[Career]], [[Grief]], [[Authenticity]], [[Empathy]], [[Happiness]], [[Storytelling]], [[Social media]]

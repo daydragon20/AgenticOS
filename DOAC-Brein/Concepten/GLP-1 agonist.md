@@ -22,4 +22,4 @@ afleveringen: 2
 - Over schildklierkanker met GLP-1: de zorg komt uit een knaagdierstudie met hogere dosis, en minder dan 50 procent van dierstudies vertaalt naar mensen. Langetermijndata over 10-20 jaar ontbreken. ⚠️ — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:59:05`
 
 ## Verwant
-[[Artificial sweetener]], [[Sleep]], [[Gut microbiome]], [[Snacking]], [[Lang leven]], [[Circadian rhythm]], [[Alcohol]], [[Mouthwash]], [[Glycemic response]], [[Fermented food]], [[Fiber]], [[Coffee]], [[Health halo]], [[Protein]], [[8020 rule]]
+[[Sleep]], [[Gut microbiome]], [[Artificial sweetener]], [[8020 rule]], [[Coffee]], [[Probiotic]], [[Hydration]], [[Circadian rhythm]], [[Fiber]], [[Emulsifier]], [[Mouthwash]], [[Snacking]], [[Supplement]], [[Glycemic response]], [[Weight loss]]

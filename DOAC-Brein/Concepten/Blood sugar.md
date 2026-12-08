@@ -36,4 +36,4 @@ afleveringen: 4
 - **Glucosemeting met CGM**: Draag een CGM (sensor op de arm met telefoonkoppeling). → Eet en beweeg normaal en kijk naar de pieken. → Pas voeding aan op wat je persoonlijke pieken veroorzaakt (bij hem cashewnoten). — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `44:56`
 
 ## Verwant
-[[Exercise]], [[Sleep]], [[Alzheimer's disease]], [[Insulin resistance]], [[Inflammation]], [[Dopamine]], [[Insulin]], [[Sugar addiction]], [[Mitochondria]], [[Continuous glucose monitor]], [[Muscle mass]], [[Mental health]], [[Fertility]], [[Carbohydrate]], [[Fat loss]]
+[[Sleep]], [[Exercise]], [[Alzheimer's disease]], [[Insulin resistance]], [[Inflammation]], [[Dopamine]], [[Mitochondria]], [[Sugar addiction]], [[Insulin]], [[Continuous glucose monitor]], [[Muscle mass]], [[Carbohydrate]], [[Mental health]], [[Fertility]], [[Depersonalization]]

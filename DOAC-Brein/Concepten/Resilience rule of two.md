@@ -20,4 +20,4 @@ afleveringen: 1
 - **Resilience rule of two**: Kies twee kleine veranderingen → Bouw ze ongeveer acht weken in tot gewoonte → Voeg daarna twee nieuwe toe → Herhaal tot je lijst afgewerkt is — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `46:59`
 
 ## Verwant
-[[HPA axis]], [[Cortisol]], [[Gut-brain axis]], [[Yerkes-Dodson (Goldilocks principle)]], [[MOST goal]], [[Doomscrolling]], [[Exercise]], [[Toxic resilience]], [[Popcorn brain]], [[Loneliness]], [[Self-efficacy]], [[Sleep]], [[Microbiome]], [[Expressive writing]], [[Amygdala]]
+[[Doomscrolling]], [[Toxic resilience]], [[Popcorn brain]], [[Multitasking]], [[Microbiome]], [[Delayed stress reaction]], [[Sleep]], [[Parasympathetic nervous system]], [[Media diet]], [[Brain drain]], [[Amygdala]], [[Atypical burnout]], [[HPA axis]], [[Therapeutic presence]], [[Gut-brain axis]]

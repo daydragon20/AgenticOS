@@ -20,4 +20,4 @@ afleveringen: 1
 - Het probleem zijn niet de personen maar het systeem dat ook goedwillende mensen verandert; daarom stelt hij zichzelf een limiet van twee termijnen en vraagt hij niet hoe hij anders is, maar hoe het systeem anders wordt. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `1:32:04`
 
 ## Verwant
-[[Checks and balances]], [[Campaign finance reform]], [[Term limits]], [[Wealth inequality]], [[Gerrymandering]], [[AI dividend]], [[Labor union]], [[Artificial intelligence regulation]], [[Child tax credit]], [[Carried interest loophole]], [[Crony capitalism]], [[Powell Memo]], [[Wealth tax]], [[Job displacement]], [[Trickle-down economics]]
+[[Health care monopoly]], [[Tax policy]], [[Wealth tax]], [[Labor union]], [[AI dividend]], [[Term limits]], [[Crony capitalism]], [[Campaign finance reform]], [[Wealth inequality]], [[Faith]], [[Job displacement]], [[Loving your neighbor]], [[Artificial intelligence regulation]], [[Powell Memo]], [[Checks and balances]]

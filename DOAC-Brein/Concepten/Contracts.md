@@ -22,4 +22,4 @@ afleveringen: 2
 - Het bedrijf dreigde met het gebruik van haar naam; zij zegt dat ze er geen eigendom op hebben. ⚠️ — [[0248 - Mia Khalifa's Heart Breaking Reality Of Being Controlled By The Adult Ind]] `54:07`
 
 ## Verwant
-[[Boundaries]], [[Entrepreneurship]], [[Forgiveness]], [[Competition]], [[CTO]], [[Agile]], [[Rules]], [[Advisors]], [[Challenge]], [[Equity]], [[Immigrant entrepreneurship]], [[Parenting]], [[Alcoholism]], [[Work-life balance]], [[Remote work]]
+[[Entrepreneurship]], [[Boundaries]], [[Agile]], [[Forgiveness]], [[Money and happiness]], [[Co-founder alignment]], [[Challenge]], [[Remote work]], [[Positive spiral]], [[Advisors]], [[Parenting]], [[Technical hiring]], [[Rules]], [[Immigrant entrepreneurship]], [[Work-life balance]]

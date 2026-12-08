@@ -20,4 +20,4 @@ afleveringen: 1
 - Elk positief ding in een relatie is voorspel; paren die stoppen met seks sluiten ook andere zintuiglijke en leukere activiteiten af (80% van 40.000 paren zei dat plezier doodging). — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:25:03`
 
 ## Verwant
-[[Cortisol]], [[Oxytocin]], [[Conflict management]], [[Compromise]], [[Loneliness]], [[Slaap]], [[Gridlock]], [[Communication]], [[Stonewalling]], [[Turning toward]], [[Attunement]], [[Perpetual problem]], [[Sexual intimacy]], [[Shared meaning]], [[Attachment style]]
+[[Bid for connection]], [[Repair attempt]], [[Flooding]], [[Commitment]], [[Social epidemiology]], [[Compromise]], [[Attunement]], [[Empathy]], [[Slaap]], [[Gridlock]], [[Attachment style]], [[Oxytocin]], [[Gender roles]], [[Communication]], [[Active listening]]

@@ -3,10 +3,10 @@ type: thema
 ---
 # Trauma & rouw
 
-96 afleveringen.
+115 afleveringen.
 
 ## Kernconcepten
-[[Grief]], [[Resilience]], [[Therapy]], [[Trauma]], [[Parenting]], [[Authenticity]], [[Childhood trauma]], [[Anxiety]], [[Depression]], [[Addiction]], [[Forgiveness]], [[Social media]], [[Identity]], [[Vulnerability]], [[Purpose]], [[Loneliness]], [[Imposter syndrome]], [[Boundaries]], [[Gratitude]], [[Happiness]], [[Work-life balance]], [[Shame]], [[People pleasing]], [[Emotional regulation]], [[Mental health]], [[Self-awareness]], [[Self-worth]], [[Empathy]], [[Masculinity]], [[Entrepreneurship]], [[Trust]], [[Alcohol]], [[Fatherhood]], [[Attachment style]], [[Acceptance]], [[Curiosity]], [[Workaholism]], [[Meditation]], [[Sleep]], [[Relationships]]
+[[Grief]], [[Resilience]], [[Trauma]], [[Therapy]], [[Parenting]], [[Authenticity]], [[Forgiveness]], [[Anxiety]], [[Depression]], [[Identity]], [[Purpose]], [[Childhood trauma]], [[Addiction]], [[Social media]], [[Loneliness]], [[Vulnerability]], [[Gratitude]], [[Boundaries]], [[Work-life balance]], [[Mental health]], [[People pleasing]], [[Imposter syndrome]], [[Happiness]], [[Emotional regulation]], [[Shame]], [[Self-awareness]], [[Empathy]], [[Masculinity]], [[Trust]], [[Fatherhood]], [[Acceptance]], [[Entrepreneurship]], [[Self-worth]], [[Meditation]], [[Alcohol]], [[Attachment style]], [[Marriage]], [[Mindfulness]], [[Sleep]], [[Creativity]]
 
 ## Afleveringen
 - [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]]
@@ -19,6 +19,25 @@ type: thema
 - [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
+- [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
+- [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
+- [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
+- [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]]
+- [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
+- [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
+- [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
+- [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
+- [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
+- [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]]
+- [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
+- [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
+- [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]]
+- [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]]
+- [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]]
+- [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]]
+- [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
+- [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
+- [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]]
 - [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
 - [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]

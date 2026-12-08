@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Sleep hygiene
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Lijst van adviezen (warm bad, geen cafeine) die goede slapers vaak niet volgen; slecht slapen komt meestal door brein-training en patronen. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]]
@@ -12,6 +12,7 @@ afleveringen: 6
 - Vijf basisgewoonten: regelmaat, donker, koel, uit bed na 30 minuten wakker, en weinig cafeïne en alcohol. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]]
 - Regelmaat, donkerte, koele kamer, 30-minutenregel en geen alcohol. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]]
 - Gedragsregels rond slaap; Leschziner haat de term maar gebruikt hem. Slechte hygiene kan insomnie veroorzaken maar slecht genezen. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
+- Omgeving en gewoonten rond slaap: donker, stil, koel, afbouwroutine, geen scherm of werk in bed. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
 - Goede slaapgewoonten vóór de geboorte beschermen slaap als de baby er is. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 
 ## Advies
@@ -32,6 +33,10 @@ afleveringen: 6
 - **Houd je slaapkamer donker, stil en niet te warm of koud; draag een slaapmasker als je geen goede verduistering hebt.** — Licht tijdens de slaap verlaagt slaapkwaliteit en kan het diabetesrisico verhogen. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `43:53`
 - **Gebruik je bed alleen om te slapen en niet om te werken of spannende dingen te kijken.** — Voorkomt dat je bed associeert met wakker en actief zijn en dus insomnie krijgt. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `38:41`
 - **Drink geen alcohol of veel koffie laat op de avond en vermijd een zware koolhydraatmaaltijd vlak voor bed.** — Betere slaapkwaliteit. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `40:46`
+- **Gebruik geen tv of fel licht in het uur voor bed; radio of podcast is prima als je eraan gewend bent en het ontspant.** — Tv en felle lichten stimuleren psychologisch. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `23:29`
+- **Neem je hete douche of bad 1 tot 2 uur voor bedtijd, niet vlak ervoor.** — Kerntemperatuur stijgt door heet water en moet dalen bij inslapen; eerder douchen versterkt die daling en kan de inslaaptijd verkorten en diepe slaap verbeteren (kleine studies). — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `25:33`
+- **Houd bed voor slapen en seks, en haal werk, telefoon en computer eruit.** — Wakker zijn in bed versterkt de associatie tussen bed en wakker zijn. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:15:59`
+- **Bouw een afbouwroutine van minimaal 5 minuten.** — Tijdgebrek is geen geldig excuus; kleine aanpassingen hebben grote impact. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:22:47`
 - **Bescherm je slaap als nieuwe ouder en leg al vóór de geboorte een goede slaaproutine vast.** — Slaap is het eerste dat sneuvelt; goede gewoonten vooraf helpen daarna. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:12:17`
 - **Bereid je voor als op een marathon: wees gezond en fit voordat de baby komt.** — Stress en slaaptekort drijven naar ongezonde, dopamine-rijke voedselkeuzes; voorbereiding doorbreekt de vicieuze cirkel. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:12:48`
 - **Bescherm slaap, beweging en sociaal contact in plaats van testosteron te willen optimaliseren.** — Dat verlaagt het risico op problemen veel beter dan jagen op een hormoonwaarde. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `15:03`
@@ -45,6 +50,13 @@ afleveringen: 6
 - Activiteiten in bed (werken, tv, spannend kijken) verzwakken de associatie tussen bed en slaap en kunnen bij aanleg insomnie veroorzaken. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `38:41`
 - Alcohol sedeert kort maar verslechtert slaapkwaliteit door chemisch effect, volle blaas en meer snurken; een zware koolhydraatmaaltijd voor bed geeft bloedsuikerschommelingen en reflux. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `40:46`
 - Licht tijdens de slaap verslechtert de kwaliteit en een recente studie koppelt nachtlicht aan een hoger diabetesrisico; een donkere, stille, niet te warme of koude kamer hoort bij goede slaaphygiene. ⚠️ — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `43:21`
+- Een hete douche of bad verhoogt de kerntemperatuur, terwijl die bij inslapen juist daalt; een warme douche 1 tot 2 uur voor bed kan de val versterken. Kleinere studies tonen dat het de inslaaptijd verkort en diepe slaap (belangrijk voor herstel) verbetert. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `25:33`
+- Voor Iguodala hielp een tweedelig systeem: eerst buiten bed gedachten verwerken en stretchen, daarna lezen om te ontspannen. Een racend hoofd is heel gewoon bij atleten, creatievelingen en uitvoerende mensen. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `33:22`
+- Ouders kunnen vroeg een slaapritme en -vaardigheden aanleren, zodat het later als prioriteit blijft; culturele verandering begint bij de volgende generatie. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:04:31`
+- Mah, moeder van een 11 maanden oude zoon, past zelf de drie pijlers toe: duur, kwaliteit (omgeving, afbouwroutine) en timing; bij beperkte duur maximaliseer je kwaliteit en gebruik je dutjes. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:06:06`
+- Houd bed voor slaap en seks: werken of scrollen in bed versterkt de associatie dat je in bed wakker bent. Afbouwen en verwerken gebeurt buiten bed. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:15:59`
+- Over seks en slaap bestaat weinig goede literatuur; anekdotisch zeggen mensen beter te slapen. Een bedpartner kan de slaap verstoren door beweging of snurken. ⚠️ — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:17:01`
+- Het excuus 'ik heb geen tijd' klopt volgens Mah niet: iedereen heeft 5 minuten voor een afbouwroutine en kan de omgeving optimaliseren. 'Ik slaap wel in het laagseizoen' is achterstevoren: wie in het seizoen een schuld meesleept begint op achterstand, wie in het laagseizoen schuld inloste begint op nul. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:22:16`
 - Er is geen bekende ideale dosis ouderlijke betrokkenheid om testosteron optimaal te krijgen; het is beter te focussen op slaap, beweging en sociale contacten dan op een hormoonwaarde. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `15:03`
 
 ## Protocollen
@@ -53,7 +65,8 @@ afleveringen: 6
 - **Telefoonregel bij bed (Michael Grandner)**: Als je de telefoon mee naar de slaapkamer neemt, gebruik hem alleen staand → Na 6-7 minuten wil je zitten → Zodra je op bed zit leg je de telefoon weg — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:46:28`
 - **Slaaphygiëne volgens Walker**: Vaste bed- en opstaantijd, ook weekends → Laatste uur: dim de lichten tot 25-50% → Slaapkamer 18-18,5 °C → Na 30 minuten wakker: opstaan en iets anders doen → Geen alcohol als slaapmiddel, minder cafeïne — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `27:43`
 - **Slechtste slaaphygiene (wat je moet vermijden)**: Werkplek en tv in de slaapkamer. → Veel apparaten rond het bed. → Veel koffie en alcohol laat op de avond. → Geen afbouwperiode: tot laat werken of handelen op de beurs en dan direct slapen. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `40:46`
+- **Afbouwroutine voor het slapen (Iguodala-model)**: Verwerk gedachten buiten bed in gedimd licht: 10 minuten stretchen, diepe ademhaling, dagboek of to-do-lijst. → Lees een boek in plaats van scherm of tv om te ontspannen. → Houd de slaapkamer donker, stil en rond 67 graden Fahrenheit (circa 19 graden Celsius), zonder technologie. → Eet eventueel een licht snackje met koolhydraat en eiwit. → Gebruik dutjes van maximaal 20 tot 30 minuten, later op de dag richting avondwedstrijden. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `33:22`
 - **Voorbereiding op vaderschap**: Voor de geboorte: bespreek wie welke babytaken doet, en praat over familie, religie en onderwijs → Bouw een steunnetwerk op met vrienden, familie, buren en andere aanstaande ouders; zoek vaderspecifieke groepen → Leg goede slaapgewoonten vast: schermen uit, licht dimmen, kamertemperatuur regelen → Wees gezond en fit voordat de baby komt → Na de geboorte: pak alle bindingsmomenten, ook luiers → Geef jezelf en je partner genade; het is hard maar tijdelijk → Houd de relatie warm: valideer elkaar en ga uit zolang de baby draagbaar is — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:08:42`
 
 ## Verwant
-[[Circadian rhythm]], [[Sleep]], [[Insomnia]], [[REM sleep]], [[Blue light]], [[Caffeine]], [[Sleep debt]], [[Anxiety]], [[Longevity]], [[Parenting]], [[Monogamy]], [[Stress]], [[Cold exposure]], [[Grounding]], [[Alcohol]]
+[[Circadian rhythm]], [[Sleep]], [[REM sleep]], [[Insomnia]], [[Sleep debt]], [[Caffeine]], [[Blue light]], [[Alcohol]], [[Melatonin]], [[Chronotype]], [[Longevity]], [[Anxiety]], [[Monogamy]], [[Parenting]], [[Cold exposure]]

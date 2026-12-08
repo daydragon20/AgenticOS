@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 22
+afleveringen: 26
 ---
 # Goal setting
 
-*Komt voor in 22 aflevering(en).*
+*Komt voor in 26 aflevering(en).*
 
 ## Hoe gasten het zien
 - Maandelijkse doelen en tests als motor naast het grote droomdoel. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -23,6 +23,9 @@ afleveringen: 22
 - Zet een datum in je agenda, werk achteruit en geloof vooral in korte termijn doelen. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]]
 - Begin met een audit van waar je nu staat, daarna kleine stappen om je score te verhogen. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]
 - Grote doelen tanken motivatie; focus op de taak van vandaag. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
+- Een doel kiezen dat je echt belangrijk vindt organiseert je hele leven. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
+- Fallon koos als kind één exact doel (SNL-castlid) en stuurde alle keuzes daarop aan; zelfs bij falen zag hij geen alternatief pad. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
+- Geluk ontstaat door consequent je doelen te halen, geen eindbestemming maar een reis. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
 - Goede doelen vragen eerst waarom je nu niet bent waar je wilt zijn; succes breder definiëren dan één getal. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - Weten waar je heen wilt richt je gedrag en je ontmoetingen. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
 
@@ -53,6 +56,13 @@ afleveringen: 22
 - **Doe een levensaudit voordat je doelen stelt.** — Je kunt geen route geven zonder startpunt. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `58:34`
 - **Pas de 25%-regel toe op elk doel.** — Grote doelen tanken motivatie omdat je brein de afstand ziet. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:19:19`
 - **Kies voor een nieuwe vaardigheid een klein, concreet doel.** — Een vaag, groot doel geeft niets om mee te werken. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:44:30`
+- **Reverse engineer een vijfjarenbeeld van jezelf.** — Vijf jaar is overzichtelijk; dertig of veertig jaar is te ver. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `15:00`
+- **Kies een doel dat je echt belangrijk vindt en werk er hard naar toe.** — Een doel organiseert je hele leven. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `09:51`
+- **Kies een heel specifiek doel en bouw alle stappen daaromheen.** — Het geeft focus en richting; hij zag geen ander pad. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `23:51`
+- **Zorg voor tijd op het podium en ervaring boven geld.** — Podiumtijd was onbetaalbaar voor zijn groei. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `16:02`
+- **Onderhandel bij een kans naar je ultieme doel een uitstapclausule.** — Het gaf inkomen zonder het doel te verraden. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `47:56`
+- **Leer je kinderen: wees aardig, geef waar je kunt en doe wat je wilt doen.** — Als je doet wat je wilt, word je succesvol. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:33:03`
+- **Stel doelen en haal ze consequent, want zo ontstaat geluk.** — Geluk is een reis, geen bestemming. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:47:40`
 - **Definieer succes breder dan één getal en vraag je af waarom je nu niet bent waar je wilt zijn.** — Een te smal doel (elke dag naar de sportschool) maakt één gemiste dag catastrofaal. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `2:08:03`
 - **Stel een duidelijk doel en intentie voor wat je wilt bereiken, en handel erop.** — Intentie richt aandacht en gedrag. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `10:51`
 - **Maak je eigen 'professional happiness design' of Everest-vragenlijst.** — Weten waar je heen wilt richt je acties. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:00:29`
@@ -112,6 +122,18 @@ afleveringen: 22
 - Een groot doel tankt de motivatie: als je een miljoenendoel hebt en vandaag 10 dollar verdient, interpreteert je brein dat als ver van het doel. Zelfs 50% voelt als falen als je het grote doel niet haalt. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:18:48`
 - Een tienjarenplan geeft ruimte om vandaag te verspillen; focus op wat je vandaag doet en doe elke dag je best. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:21:22`
 - Een goed doel voor het leren is klein en concreet, niet 'een hele set draaien op een festival' maar 'één nummer in een ander mixen'. De meeste mensen kiezen een te groot, vaag doel. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:44:30`
+- Reverse engineer een beeld van jezelf over vijf jaar: bedenk wat je moet kunnen (management, boekhouden, marketing, sales, technologie) en leer van bestaande spelers om een oneerlijk voordeel te krijgen. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `15:00`
+- Een doel dat je bewust belangrijk vindt en waar je hard voor werkt organiseert je hele leven; het voelde verslavend om aan een doel te werken en het te bereiken. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `07:16`
+- Hij koos Navy SEAL omdat het een extreem moeilijk doel was dat herinnering als 'de mislukkeling' kon vervangen en waarvoor iedereen kan proberen; alleen wie de training overleeft wordt SEAL. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `08:48`
+- Allen is impulsief en had weinig last van paralysis by analysis; na het dieptepunt kwam snel een Noordster (eerst college, dan SEAL). — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `31:03`
+- Vraag je af wat je echt belangrijk vindt tijdens 'shower thoughts', ongefilterd en zonder wat de maatschappij of familie vindt; ook roem of rijkdom zijn echte motivaties en vakjes die je moet afvinken. ⚠️ — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `34:39`
+- Als dertienjarige keek hij naar SNL en wilde hij daar bij horen; elke verjaardagswens ging over SNL, wat zijn druk en richting gaf. Zijn klasgenoten kozen hem als meest waarschijnlijke opvolger van Letterman. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `23:19`
+- Hij koos bewust stand-up en impressies omdat SNL altijd impressionisten kon gebruiken, volgde Groundlings-lessen en zocht een manager met SNL-contacten: elke stap diende het doel. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `24:22`
+- Hij kon zich geen alternatief voorstellen zonder SNL; hij had het op een andere manier (extra, achtergrond) geforceerd. Bartlett merkt op dat het ontbreken van een plan B opvalt. ⚠️ — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `44:47`
+- Hij verwerkte een SNL-uitstapclausule in zijn Warner Bros-contract en overbrugde zo financieel de tijd tot een tweede audition; zijn manager stuurde bovendien herhaaldelijk tapes. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `47:56`
+- Hij werd op 23-jarige leeftijd gecast; vervolgens kreeg hij Late Night en daarna de Tonight Show. De piek viel niet tegen: alles klopte met zijn droom. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:00:59`
+- Over tientallen jaren en alle sectoren zijn de meeste succesvolle vroege investeringen na 5-7 jaar bedrijven onder leiding van vrouwen. Verklaring: zij stellen haalbare groeidoelen (15-16% tegenover vaak 30% bij mannen) en halen die in 90%+ van de gevallen tegenover 65%, waardoor het team stabiel blijft. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `18:03`
+- Geluk is geen bestemming maar een reis; het ontstaat door consequent je doelen te halen en het gemis ervan maakt ongelukkig. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:47:40`
 - Een slecht doel is afvallen om gezond te worden; eerst gezonder worden maakt afvallen makkelijker. Definieer succes breder: 12 pond kwijt, schouderpijn weg, normale stoelgang en meer energie is ook succes. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `2:08:34`
 - Weten waar je heen wilt richt je gedrag; Seelig laat studenten een 'professional happiness design' maken: waar ben je, waar wil je heen, hoe kom je er, wie heb je nodig. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:00:29`
 - Elk decennium kan een thema hebben (bijvoorbeeld 20: kennis, 30: vaardigheden, 40: platform, 50: financiële zekerheid, 60: teruggeven), maar dat verschilt per persoon, dus herhaal je doelstelling regelmatig. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:01:30`
@@ -121,7 +143,9 @@ afleveringen: 22
 - **Doelen stellen op een post-it**: Schrijf op wat je wilt in werk, gezondheid, relaties en dromen → Laat je prioriteiten weerspiegelen wie je wilt zijn → Bewaar de lijst en kijk er na enige tijd naar terug (zij zes maanden) → Vink af wat je bereikt hebt — [[0141 - Classpass Founder Quitting My 9-5 Led To A $1 Billion Business Payal Kada]] `52:52`
 - **Vision writing (jaarlijkse visie opschrijven)**: Schrijf alsof het een jaar vanaf nu is en je terugkijkt op wat je bereikt hebt. → Doe het apart voor je persoonlijke leven, je werk en je gemeenschap. → Betrek mensen, zoals je gezin, in het proces en vraag wat zij dit jaar willen doen. → Deel het met anderen zodat je het eerder doet. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `56:23`
 - **Levensaudit en doelen**: Schrijf categorieën op (bijv. relaties, geld, gezondheid, geluk) → Geef elk een score 1-10 en schrijf waarom → Kies hoe je een score 2-3 punten omhoog krijgt → Kijk daarna naar dromen via jaloezie en inspiratie — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `59:05`
+- **Reverse engineer je vijfjarenbeeld**: Stel je voor waar je over 5 jaar wilt staan (niet 30-40 jaar). → Kijk wat je dan moet kunnen of bezitten. → Deconstrueer terug: welke vaardigheden (management, boekhouden, marketing, sales, technologie) en welke werkervaring. → Leer van een groot bedrijf of leverancier in die sector om een voordeel te vinden. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `15:00`
+- **Doel kiezen bij onzekerheid**: Neem eigenaarschap: erken dat jouw gedrag je situatie heeft veroorzaakt. → Stel jezelf de 'shower thought'-vraag: wat wil ik echt, zonder wat anderen vinden? → Kies iets dat genoeg vakjes afvinkt, geen perfect idee. → Begin meteen; een 80%-oplossing nu is beter dan 100% morgen. → Leer van wat mislukt en pas aan. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `32:05`
 - **Het zeilboot-model: bouw schip, werf bemanning, hijs zeil**: Bouw je schip: ken je kernwaarden (ballast), het verhaal over wie je bent, je risicoprofiel, je vaardigheden/kennis en je doel → Werf je bemanning: vraag om wat je wilt, help anderen, toon waardering, bouw vertrouwen, los conflicten op → Hijs het zeil: probeer nieuwe dingen en experimenteer, ontmoet nieuwe mensen, wees nieuwsgierig, leer terugveren van falen, prioriteer, ga om met impostor syndrome en angst om te falen — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `17:39`
 
 ## Verwant
-[[Happiness]], [[Resilience]], [[Imposter syndrome]], [[Social media]], [[Sleep]], [[Leadership]], [[Relationships]], [[Self-awareness]], [[Gratitude]], [[Authenticity]], [[Anxiety]], [[Habit]], [[Purpose]], [[Loneliness]], [[Communication]]
+[[Resilience]], [[Happiness]], [[Authenticity]], [[Communication]], [[Leadership]], [[Imposter syndrome]], [[Self-awareness]], [[Social media]], [[Sleep]], [[Gratitude]], [[Relationships]], [[Loneliness]], [[Purpose]], [[Entrepreneurship]], [[Anxiety]]

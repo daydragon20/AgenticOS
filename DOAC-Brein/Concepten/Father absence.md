@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Father absence
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het ontbreken van een vader; Labrinth merkte pas na diens dood hoeveel een ouder meegeeft aan veerkracht en herinneringen. — [[0197 - Labrinth The Musical Genius Behind Euphoria]]
 - Ashley's vader was het grootste deel van zijn jeugd in de gevangenis; het ontbreken van een vaderfiguur maakte hem boos, zoekend naar rolmodellen en onzeker over wat een man is. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]]
+- Meisjes zonder investerende vader komen eerder in de puberteit, beginnen eerder met seks en hebben gemiddeld meer partners. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]]
 
 ## Advies
 - **Geef je kind de keuze om contact te hebben en praat niet slecht over de afwezige ouder.** — Ashley's moeder deed dat en hij waardeert dat hij zelf zijn vader mocht ontmoeten. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `05:45`
@@ -22,4 +23,4 @@ afleveringen: 2
 - Weten waar je vandaan komt (van je vader) geeft een referentiepunt; zonder dat ben je 'lost'. Vaders moeten hun kinderen hun waarden en achtergrond laten kennen. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `32:22`
 
 ## Verwant
-[[Imposter syndrome]], [[People pleasing]], [[Mindfulness]], [[Acceptance]], [[Boundaries]], [[Self-awareness]], [[Authenticity]], [[Parenting]], [[Fear]], [[Spiritualiteit]], [[Work-life balance]], [[ADHD]], [[Fulfilment]], [[Validation seeking]], [[Suppressed anger]]
+[[Imposter syndrome]], [[Authenticity]], [[People pleasing]], [[Difficult second album]], [[Validation seeking]], [[ADHD]], [[Suppressed anger]], [[Spiritualiteit]], [[Parenting]], [[Relationship]], [[Work-life balance]], [[Self-awareness]], [[Boundaries]], [[Fear]], [[Creativiteit]]

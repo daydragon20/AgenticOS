@@ -47,4 +47,4 @@ afleveringen: 7
 - **Fasting mimicking diet (Longo)**: Vijf dagen per maand, drie maanden achter elkaar. → Minder dan ongeveer 800 kcal per dag. → Minder dan 20 g eiwit per dag om autofagie in stand te houden. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:18:41`
 
 ## Verwant
-[[Intermittent fasting]], [[Cortisol]], [[Insulin resistance]], [[Dopamine]], [[Sleep]], [[Longevity]], [[Muscle mass]], [[Resistance training]], [[Protein]], [[Ultra-processed food]], [[Obesity]], [[Genetics]], [[Cholesterol]], [[Circadian rhythm]], [[mTOR]]
+[[Intermittent fasting]], [[Cortisol]], [[Insulin resistance]], [[Dopamine]], [[Sleep]], [[Longevity]], [[Muscle mass]], [[Resistance training]], [[Protein]], [[Ultra-processed food]], [[Cholesterol]], [[Genetics]], [[Obesity]], [[Microbiome]], [[Continuous glucose monitor]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - We breken de geluksvergelijking door zes grote illusies (gedachte, zelf, kennis, tijd, controle en angst) en zeven blinde vlekken. Controle is een illusie: het universum draait op entropie en chaos, dus controle over alles leidt tot teleurstelling; wees selectief. ⚠️ — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] `47:30`
 
 ## Verwant
-[[Neuroplasticity]], [[Radical acceptance]], [[Visualization]], [[Perception]], [[Chimp model]], [[Innovation]], [[Grief]], [[Comparison]], [[Performance]], [[Fixed mindset]], [[Isolation]], [[One degree of change]], [[Optimism]], [[Consistency]], [[Motivation]]
+[[Fixed mindset]], [[One degree of change]], [[Personal responsibility]], [[Consistency]], [[Optimism]], [[Expectations]], [[Vulnerability]], [[Strengths]], [[Therapy]], [[Rumination]], [[Praise]], [[Perspective]], [[Chimp model]], [[Performance]], [[Cognitive bias]]

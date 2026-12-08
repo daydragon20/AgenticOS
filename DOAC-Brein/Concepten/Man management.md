@@ -20,4 +20,4 @@ afleveringen: 1
 - Van Gaal gaf het meeste structuur: iedereen begreep wat hij wilde en kocht in; Mourinho combineerde winnen met man management en vertrouwen. — [[0214 - Jesse Lingard Reveals The Dark Reality Of Being A World Class Football Pl]] `51:56`
 
 ## Verwant
-[[Alcohol]], [[Self-questioning]], [[Criticism]], [[Parenting]], [[Narcissism]], [[Leadership]], [[Resilience]], [[Attachment style]], [[Career transition]], [[Mental health stigma]], [[Winning mentality]], [[Trust]], [[Happiness]], [[Entrepreneurship]], [[Depression]]
+[[Social media]], [[Attachment style]], [[Entrepreneurship]], [[Criticism]], [[Parenting]], [[Depression]], [[Alcohol]], [[Narcissism]], [[Trust]], [[Emotional expression]], [[Happiness]], [[Winning mentality]], [[Resilience]], [[Family support]], [[Mental health stigma]]

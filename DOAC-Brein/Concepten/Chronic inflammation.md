@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Chronic inflammation
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ontsteking is normaal en nodig bij acute verwonding, maar chronisch geworden is het een brandend bosbrand dat samenhangt met autoimmuunziekten, diabetes type 2, kanker, hartziekte en angst/depressie. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]]
 - Aanhoudende immuunactivatie door een lekkende darmbarrière; kernprobleem van de 21e eeuw. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]]
 - Systemische ontsteking door o.a. overvolle vetcellen, die bijdraagt aan hartziekten, diabetes, Alzheimer en andere ziekten. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]]
 - Laaggradige ontsteking en stollingsfactoren die volgens hem hartziekte aandrijven, onder meer bij chronische stress. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
+- Laaggradige, vaak onopgemerkte ontsteking in de mond die ontstekingsstoffen naar de rest van het lichaam stuurt. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]]
 - Aanhoudende ontsteking die het vermogen van mitochondrien om energie te maken aantast en kankerrisico verhoogt. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 
 ## Advies
@@ -34,7 +35,12 @@ afleveringen: 5
 - Zijn vaders ernstige kransslagaderziekte bij een fit leven vond hij verdacht snel versneld; hij vermoedt een rol van de COVID-vaccinatie. Dat is een eigen hypothese op basis van één anekdote en een abstract. ⚠️ — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `18:41`
 - Voor de statines kwamen, lieten cholesterolverlagende middelen geen baat zien; pas bij statines verscheen baat. Statines hebben volgens hem ook ontstekingsremmende en antistollende werking, die vermoedelijk meer van het voordeel verklaren dan LDL-daling alleen. ⚠️ — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:23:27`
 - Chronische stress van meer dan matige mate geeft volgens hem hetzelfde hartrisico als roken, hoge bloeddruk of diabetes type 2. Mechanisme: stolfactoren en ontstekingsmarkers stijgen; hij verwijst naar een Lancet-studie waarin amygdala-activiteit, ontstekingsmarkers en infarcten correleerden met subjectieve stress. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:42:11`
+- Bij COVID-19 telt tandvleesziekte op bij de cytokinestorm (extra ontstekingsstoffen) en zorgt orale bacterien in de longen voor bacteriele superinfecties; de meeste sterfgevallen kwamen door complicaties zoals longontsteking, niet door het virus zelf. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `11:57`
+- Een onevenwichtig orale microbioom werkt via drie routes: reizende bacterien, laaggradige chronische ontsteking en schade aan bloedvaten door toxische enzymen waardoor ze minder goed kunnen verwijden en vernauwen. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `26:30`
+- Bloedend tandvlees is geen normaal verschijnsel maar een ontstekingssignaal; je zou ook niet accepteren dat je oog of voet dagelijks bloedt. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `27:02`
+- Een studie (parodontitis en bloeddruk) vond dat mensen met tandvleesziekte twee keer zoveel kans op een hartaanval en drie keer zoveel op een beroerte hadden. Bovendien daalt CRP (ontstekingsmarker) na behandeling van tandvleesziekte. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `31:41`
+- Stress verhoogt ontstekingsmarkers en droogt de mond uit. Samson meet het enzym MMP8 (afbraak van tandvleescollageen); een vrouw die net haar baby verloor had extreem hoge waarden terwijl haar tandvlees er gezond uitzag, en na zes maanden was dat weer normaal. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `52:22`
 - Chronische stress verhoogt corticosteroiden, bloedsuiker en ontsteking; kortdurende woede is niet erg, maar chronische stress gecombineerd met slecht eten en weinig bewegen belast de mitochondrien. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `40:46`
 
 ## Verwant
-[[Insulin resistance]], [[Chronic stress]], [[Ultra-processed food]], [[Gut-brain axis]], [[Alcohol]], [[Microbiome]], [[Intermittent fasting]], [[Meditation]], [[Evolutionary mismatch]], [[Breathwork]], [[Social connection]], [[GLP-1]], [[Cancer]], [[Heart disease]], [[Exercise]]
+[[Chronic stress]], [[Insulin resistance]], [[Ultra-processed food]], [[Sleep]], [[Sugar]], [[Microbiome]], [[Intermittent fasting]], [[Meditation]], [[Gut-brain axis]], [[Evolutionary mismatch]], [[Alcohol]], [[Breathwork]], [[GLP-1]], [[Social connection]], [[Cancer]]

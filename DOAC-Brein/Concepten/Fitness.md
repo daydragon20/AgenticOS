@@ -17,4 +17,4 @@ afleveringen: 2
 - Hij hield door fitness (sportschool, hardlopen, fysio, massage, naalden, cupping, detoxdagen) uithoudingsvermogen, mede doordat hij pas laat met drugs begon. Hij wijst erop dat dit niet hetzelfde is als gezond zijn. — [[0152 - Example The Dark Side Of Money & Fame]] `32:33`
 
 ## Verwant
-[[Creativity]], [[Meditation]], [[Relationship]], [[Burnout]], [[Exercise]], [[Challenge]], [[Acceptance]], [[Perfectionism]], [[Fear]], [[Vulnerability]], [[Health]], [[Gut microbiome]], [[Gratitude]], [[Humiliation]], [[Self-worth]]
+[[Meditation]], [[Relationship]], [[Burnout]], [[Creativity]], [[Gratitude]], [[Vulnerability]], [[Self-worth]], [[Gut microbiome]], [[Flow state]], [[Identity]], [[Challenge]], [[Health]], [[Regret]], [[Humiliation]], [[Present moment]]

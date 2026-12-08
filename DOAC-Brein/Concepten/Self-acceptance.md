@@ -25,4 +25,4 @@ afleveringen: 6
 - Therapie is waardevol maar vaak ontoegankelijk en de tevredenheid is wisselend; veel werk kun je zelf doen met boeken, podcasts, journalen en meditatie. Lees het boek van de gast en doe de oefeningen. ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:05:46`
 
 ## Verwant
-[[Parenting]], [[Social media]], [[Authenticity]], [[Mental health]], [[Anxiety]], [[Work-life balance]], [[Purpose]], [[Communication]], [[Happiness]], [[Career]], [[Celebrity]], [[Fear of failure]], [[Success]], [[Passion]], [[Regret]]
+[[Social media]], [[Parenting]], [[Authenticity]], [[Mental health]], [[Anxiety]], [[Work-life balance]], [[Communication]], [[Purpose]], [[Happiness]], [[Career]], [[Celebrity]], [[Success]], [[Fear of failure]], [[Passion]], [[Control]]

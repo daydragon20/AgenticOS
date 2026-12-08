@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 16
 ---
 # Caffeine
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gevoeligheid is genetisch; een hoge halfwaardetijd, maar niet per se problematisch in de ochtend. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]]
@@ -18,6 +18,8 @@ afleveringen: 14
 - Blokkeert adenosinereceptor en stimuleert metabolisme; matig gebruik is prima, te veel kan oxidatieve stress veroorzaken. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
 - Verbetert cognitie en prestaties; voorzichtig timen omdat het slaap kan verstoren. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]]
 - Blijft lang in lichaam en brein hangen (halfwaardetijd ± 6 uur) en verstoort daardoor de slaap van veel vrouwen. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
+- Werkt na ongeveer 15 minuten; gebruik strategisch met een dutje, en vermijd het in het vliegtuig. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
+- Pre-workout en cafeine zijn optioneel; bovengrens waar problemen beginnen is ongeveer 1000 mg per dag. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
 - Ergogeen hulpmiddel dat slaaptekort deels compenseert maar niet de volle prestatie terugbrengt; goed uitgerust plus cafeïne is het best. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 
 ## Advies
@@ -41,6 +43,10 @@ afleveringen: 14
 - **Stop met melatonine en overmatig laat cafeïne als je in een cyclus van slecht slapen zit.** — Hoge melatonine de ochtend erna zorgt voor sedatie. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `39:13`
 - **Gebruik cafeine als prestatie- of denkhulp en stop ongeveer negen uur voor het slapen.** — Verbetert cognitie en prestatie; de meeste cafeine is na negen uur uit je systeem, al kan een ochtenddosis slaap nog beinvloeden. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:18:36`
 - **Drink geen koffie na de vroege middag en overweeg decaf.** — Cafeïne verstoort slaap en daarmee de hersenreiniging. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:14:28`
+- **Vermijd alcohol, cafeïne, vette gefrituurde maaltijden, tomaatsaus bij reflux en suikerrijke koolhydraten vlak voor bed.** — Slechte slaapkwaliteit en meer ontwakingen. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `29:12`
+- **Gebruik een nappuccino voor een alertheidsboost in de late ochtend of vroege middag.** — Cafeïne en dutje werken tegelijk en geven een paar uur meer alertheid dan elk apart. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `54:36`
+- **Hydrateer in het vliegtuig en pas alvast je slaap- en eetmomenten aan de nieuwe tijdzone aan.** — Uitdroging, cafeïne en alcohol verergeren jetlag en maken slapen lastiger. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:11:18`
+- **Begin met zo weinig cafeine als je nodig hebt en gebruik pre-workout alleen als je echt te weinig energie hebt.** — Niet iedereen heeft stimulantia nodig; bij veel energie is er geen reden. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `49:34`
 - **Wees uitgerust én gecafeïneerd als je beste prestatie wilt, en vertrouw niet op cafeïne om slaaptekort goed te maken.** — Cafeïne brengt je terug naar normaal, niet naar het niveau van uitgerust plus cafeïne. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `35:41`
 
 ## Inzichten
@@ -86,6 +92,10 @@ afleveringen: 14
 - Cafeïne blokkeert de adenosinereceptor en stimuleert hersenmetabolisme, wat bij sloomheid kan helpen; te veel kan oxidatieve stress en mitochondriale disfunctie geven. Palmer vergelijkt het met gas en rem: cafeïne, glucose, alcohol en marihuana zijn gas of rem voor cellen en je kunt overschieten. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:25:15`
 - Cafeine zou cortisol verhogen en buikvet geven, maar de uitkomstdata laten een neutraal tot positief effect op lichaams-, visceraal en leververvet zien. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:44:50`
 - Cafeïne verlaat het lichaam langzaam (halfwaardetijd 6 uur, volledig weg na ± 12 uur); koffie om 14:00 zit om 22:00 nog voor een kwart in het systeem en verstoort slaap. ⚠️ — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:14:28`
+- Wat de slaap verpest: alcohol als slaapmutsje, cafeïne, zware gefrituurde en vette maaltijden, tomaatgebaseerd eten (kan zure reflux geven) en suikerrijke koolhydraten. Het onderzoeksveld naar voeding en slaap is nog jong; kleine studies suggereren meer ontwakingen na bepaalde voeding. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `29:12`
+- Een nappuccino: drink cafeïne en doe direct een dutje van 20 tot 30 minuten; de cafeïne werkt na circa 15 minuten dus je moet binnen 5 tot 10 minuten inslapen. Onderzoek laat zien dat het combineren een paar uur meer alertheid en prestatie geeft dan cafeïne of dutje alleen. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `54:36`
+- In het vliegtuig: hydrateren (uitdroging verergert jetlag), slaap- en maaltijdtijden alvast op de nieuwe tijdzone zetten, een reisslaapkit (oogmasker, oordoppen, noise cancelling koptelefoon, eigen kussen), cafeïne en alcohol minimaal houden. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:11:18`
+- Pre-workout en cafeine zijn optioneel; bovengrens waar gezondheidsproblemen kunnen beginnen is ongeveer 1000 mg cafeine per dag; sommige pre-workouts bevatten 250-550 mg per portie. Begin met zo weinig mogelijk dat je op gang helpt. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `49:34`
 - Cafeïne herstelt prestatie bij slaaptekort naar normaal, maar niet naar het hogere niveau van uitgerust plus cafeïne; je voelt je even goed, maar presteert slechter (meta-analyse onder leiding van collega Ben House). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `35:41`
 - Kafeïne van 200 tot 400 mg per dag hangt correlatief samen met minder dementie, niet causaal bewezen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `2:03:11`
 
@@ -94,6 +104,7 @@ afleveringen: 14
 - **Cafeinepauze van drie maanden (ervaring Pollan)**: Stop volledig met cafeine (koffie, thee). → Verwacht enkele dagen onttrekking met een muzzig gevoel en geen focus; ongeveer een week lang geen schrijfkracht. → Na circa een week keert werkvermogen terug maar je voelt je nog niet jezelf. → Houd het drie maanden vol en observeer je slaap en je relatie met het middel. — [[0158 - Michael Pollan How To Change Your Mind]] `20:08`
 - **Lugavere's ochtendroutine**: Wakker worden en direct de blinds open voor fel omgevingslicht → Bij het raam zitten, ook voor telefoon en e-mail → Ongeveer een uur wachten en dan koffie → Een gemengde maaltijd met eiwit en koolhydraten rond 10:30-11:00 → Kort daarna naar de sportschool — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `1:15:01`
 - **Cafeïne-reset**: Neem af en toe een week vrij van cafeïnehoudende koffie en drink decaf → Zie hoe het afhankelijkheid doorbreekt en gevoeligheid herstelt → Introduceer cafeïne daarna weer — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `1:20:11`
+- **Nappuccino**: Drink een cafeïnehoudende drank (bijvoorbeeld espresso) in de late ochtend of vroege middag. → Ga direct een dutje doen van 20 tot 30 minuten, met een wekker. → Zorg dat je binnen 5 tot 10 minuten inslaapt, voordat de cafeïne gaat werken (na ongeveer 15 minuten). → Word wakker: cafeïne en dutje werken samen en geven een paar uur extra alertheid. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `54:36`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Melatonin]], [[Anxiety]], [[Longevity]], [[Trauma]], [[Vitamin D]], [[Depression]], [[Cortisol]], [[Mental health]], [[Sleep debt]], [[Adenosine]], [[Gratitude]], [[Exercise]], [[Ketogenic diet]]
+[[Sleep]], [[Circadian rhythm]], [[Melatonin]], [[Longevity]], [[Trauma]], [[Sleep debt]], [[Anxiety]], [[Vitamin D]], [[Gratitude]], [[Depression]], [[Cortisol]], [[Protein]], [[Alcohol]], [[Creatine]], [[Mental health]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Natuurwetten werken anders per schaal: insecten kunnen niet menselijk groot zijn omdat hun poten zouden breken, en oppervlaktespanning is voor een mug dominant en voor ons niet. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `10:57`
 
 ## Verwant
-[[Psychedelics]], [[Exponential growth]], [[Meaning of life]], [[Tidal force]], [[Space law]], [[Multiverse]], [[Time dilation]], [[Extraterrestrial life]], [[Exoplanet]], [[Event horizon]], [[Escape velocity]], [[Scaling laws]], [[Simulation hypothesis]], [[Photosynthesis]], [[Space debris]]
+[[Scientific method]], [[Belief system]], [[Time dilation]], [[Pay it forward]], [[Meaning of life]], [[Scaling laws]], [[Dark matter]], [[Curiosity]], [[Space debris]], [[Multiverse]], [[Agnosticism]], [[Big Bang]], [[Black hole]], [[Cognitive bias]], [[Simulation hypothesis]]

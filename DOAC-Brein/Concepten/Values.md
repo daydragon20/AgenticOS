@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 13
 ---
 # Values
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Waarden herken je vooral aan hoe iets je voelt; Ali vond de zijne via herinneringen uit zijn kindertijd. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]]
@@ -35,6 +35,8 @@ afleveringen: 11
 - **Definieer je waarden en meet wekelijks of je ze leeft.** — Leven naar je waarden geeft vrede van geest en zelfbeeld; de meeste mensen weten hun waarden niet. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:28:07`
 - **Maak een tijdkalender (timebox) op basis van je waarden.** — Een kalender heeft grenzen, een to-dolijst niet; je plant input (tijd en aandacht) in plaats van output. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `42:49`
 - **Kijk naar je prioriteiten via agenda en uitgaven, en benoem ze zonder excuses.** — Waarden zijn een prioriteitenlijst, en eigenaarschap geeft meer tevredenheid. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `14:34`
+- **Bepaal je eigen morele kompas en laat het internet niet bepalen wat acceptabel is.** — Je kunt niet iedereen tevreden houden; zonder eigen standaard slaat kritiek je mentaal neer. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `35:19`
+- **Verkoop niet als de koper je kernwaarde zou schrappen.** — Dan verlies je het punt van het bedrijf. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:08:25`
 
 ## Inzichten
 - Een goede indicator voor je waarden is hoe iets je voelt, het meest fundamentele menselijke signaal. Steven wijst erop dat veel waarden door de samenleving worden gevormd, daarom kijkt hij naar gevoel wanneer niemand meekijkt. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `37:41`
@@ -68,6 +70,8 @@ afleveringen: 11
 - Waarden zijn eigenschappen van de persoon die je wilt worden. Plan eerst tijd voor jezelf, dan voor relaties, en pas daarna voor werk; mensen beginnen vaak bij werk maar dat zou het laatste moeten zijn. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `42:49`
 - We zijn slecht in weten wie we zijn door cognitieve dissonantie: wat je zegt te waarderen verschilt van waar je tijd en geld naartoe gaat. Je echte waarden zie je aan je agenda en uitgaven. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `12:27`
 - Waarden zijn een prioriteitenlijst: je kunt er twintig hebben, maar tijd is eindig. Eigen je prioriteiten toe en zeg 'ik had andere prioriteiten' in plaats van 'ik kon niet'. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `14:03`
+- Aanvallen dwingen je je principes te scherpen. Je moet weten waar je lijn ligt; zolang je aan de juiste kant staat is negeren wat op internet staat de enige manier om op deze schaal niet gek te worden. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `43:06`
+- Jongere generaties zijn volgens Komisar bezig met onbelangrijke dingen (geld, carrière, roem) in plaats van relaties, liefde en gezondheid. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `19:29`
 - Weten waar je heen wilt richt je gedrag; Seelig laat studenten een 'professional happiness design' maken: waar ben je, waar wil je heen, hoe kom je er, wie heb je nodig. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:00:29`
 
 ## Protocollen
@@ -81,4 +85,4 @@ afleveringen: 11
 - **Het zeilboot-model: bouw schip, werf bemanning, hijs zeil**: Bouw je schip: ken je kernwaarden (ballast), het verhaal over wie je bent, je risicoprofiel, je vaardigheden/kennis en je doel → Werf je bemanning: vraag om wat je wilt, help anderen, toon waardering, bouw vertrouwen, los conflicten op → Hijs het zeil: probeer nieuwe dingen en experimenteer, ontmoet nieuwe mensen, wees nieuwsgierig, leer terugveren van falen, prioriteer, ga om met impostor syndrome en angst om te falen — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `17:39`
 
 ## Verwant
-[[Sleep]], [[Gratitude]], [[Relationships]], [[Trauma]], [[Communication]], [[Parenting]], [[Resilience]], [[Conflict resolution]], [[Attachment style]], [[Authenticity]], [[Self-compassion]], [[Confidence]], [[Self-esteem]], [[Loneliness]], [[Networking]]
+[[Gratitude]], [[Sleep]], [[Parenting]], [[Relationships]], [[Trauma]], [[Communication]], [[Resilience]], [[Conflict resolution]], [[Attachment style]], [[Networking]], [[Authenticity]], [[Anxiety]], [[Self-esteem]], [[Confidence]], [[Self-compassion]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Wanneer haar grootvader haar in India begroette en zei dat hij ongelijk had, bewees dat dat disruptie voortgang brengt, maar het haalde de chip niet weg omdat de chip elders in de wereld wordt bevestigd (bijvoorbeeld de enige vrouw aan een tafel vol mannen). — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]] `21:46`
 
 ## Verwant
-[[Forgiveness]], [[Compromise]], [[Purpose]], [[Energy management]], [[Criticism]], [[Intuition]], [[Disruption]], [[Authenticity]], [[Friendship]], [[Proving yourself]], [[Anxiety]], [[Nervous system]], [[Cancel culture]], [[Enoughness]], [[Meditation]]
+[[Relevance]], [[Labels]], [[Authenticity]], [[Commitment]], [[Compromise]], [[Enoughness]], [[Nervous system]], [[Empathy]], [[Forgiveness]], [[Cancel culture]], [[Identity]], [[Meditation]], [[Foundation]], [[Self-love]], [[Disruption]]

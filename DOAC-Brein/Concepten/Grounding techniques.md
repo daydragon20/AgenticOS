@@ -16,4 +16,4 @@ afleveringen: 1
 - **Vijf-zintuigen grounding**: Merk op dat sociale angst opkomt → Vraag: wat zie ik? → Vraag: wat ruik ik en wat hoor ik? → Vraag: kan ik iets proeven? → Vraag: wat voel ik op mijn huid? → Je bent weer in het heden — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `41:33`
 
 ## Verwant
-[[Emotional regulation]], [[People pleasing]], [[Mental health]], [[Mindfulness]], [[Communication]], [[Boundaries]], [[Narcissism]], [[Authenticity]], [[Victimhood]], [[Parenting]], [[Creativity]], [[Child stardom]], [[Anxiety]], [[Trauma]], [[Connection]]
+[[Labels]], [[Authenticity]], [[Personal responsibility]], [[Mental health]], [[People pleasing]], [[Validation seeking]], [[Therapy]], [[Social media]], [[Sobriety]], [[Communication]], [[Emotional regulation]], [[Trauma]], [[Parenting]], [[Anxiety]], [[Art vs commerce]]

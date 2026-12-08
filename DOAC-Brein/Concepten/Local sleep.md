@@ -15,4 +15,4 @@ afleveringen: 2
 - Bij slaaptekort vallen er steeds meer en langer kleine plekken van de hersenschors stil ('local sleep'), wat cognitieve achteruitgang verklaart. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:18:34`
 
 ## Verwant
-[[Sleep]], [[Pre-commitment]], [[Collective action]], [[Mindfulness]], [[Exercise]], [[Anger]], [[Creativity]], [[Four-day work week]], [[Reading]], [[Algorithm]], [[Screen inferiority]], [[Nutrition]], [[Attention crisis]], [[Business model]], [[Surveillance capitalism]]
+[[Sleep]], [[Attention crisis]], [[Reading]], [[Social media]], [[Flow state]], [[Screen inferiority]], [[Algorithm]], [[Collective action]], [[Exercise]], [[Negativity bias]], [[Task switching]], [[Pre-commitment]], [[Four-day work week]], [[Creativity]], [[Attention economy]]

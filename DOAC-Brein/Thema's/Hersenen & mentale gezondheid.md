@@ -3,10 +3,10 @@ type: thema
 ---
 # Hersenen & mentale gezondheid
 
-158 afleveringen.
+185 afleveringen.
 
 ## Kernconcepten
-[[Anxiety]], [[Resilience]], [[Sleep]], [[Therapy]], [[Depression]], [[Trauma]], [[Social media]], [[Grief]], [[Authenticity]], [[Addiction]], [[Mental health]], [[Meditation]], [[Gratitude]], [[Work-life balance]], [[Purpose]], [[Vulnerability]], [[Imposter syndrome]], [[Parenting]], [[Alcohol]], [[Loneliness]], [[Burnout]], [[Happiness]], [[Stress]], [[Circadian rhythm]], [[Boundaries]], [[Childhood trauma]], [[Identity]], [[Exercise]], [[Shame]], [[People pleasing]], [[Cortisol]], [[Neuroplasticity]], [[Dopamine]], [[Entrepreneurship]], [[Self-awareness]], [[Perfectionism]], [[Creativity]], [[ADHD]], [[Gut microbiome]], [[Self-compassion]]
+[[Anxiety]], [[Sleep]], [[Resilience]], [[Depression]], [[Trauma]], [[Therapy]], [[Grief]], [[Social media]], [[Authenticity]], [[Addiction]], [[Meditation]], [[Purpose]], [[Parenting]], [[Gratitude]], [[Mental health]], [[Loneliness]], [[Stress]], [[Dopamine]], [[Work-life balance]], [[Alcohol]], [[Imposter syndrome]], [[Vulnerability]], [[Burnout]], [[Cortisol]], [[Neuroplasticity]], [[ADHD]], [[Circadian rhythm]], [[Identity]], [[Exercise]], [[Happiness]], [[Boundaries]], [[Childhood trauma]], [[Shame]], [[Gut microbiome]], [[Creativity]], [[Self-awareness]], [[Intermittent fasting]], [[Mindfulness]], [[People pleasing]], [[Self-compassion]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -18,6 +18,33 @@ type: thema
 - [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 - [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
+- [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
+- [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
+- [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
+- [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]]
+- [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]]
+- [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
+- [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]]
+- [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
+- [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
+- [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
+- [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
+- [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
+- [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
+- [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
+- [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
+- [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]]
+- [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]]
+- [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]]
+- [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
+- [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]]
+- [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]]
+- [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]]
+- [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]]
+- [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]]
+- [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
+- [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]]
 - [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
 - [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
 - [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Niet conflict maar verwaarlozing drijft mensen weg. Een manager die kritiek geeft (hier is hoe het beter kan) bevestigt dat iemand bij het team hoort; schouderophalend 'whatever' maakt iemand overbodig. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `1:14:07`
 
 ## Verwant
-[[Alcohol]], [[Public speaking]], [[Contribution]], [[Relationships]], [[Innovation]], [[Grief]], [[Writing]], [[Benign neglect]], [[Anger]], [[Cannabis]], [[Communication]], [[Serendipity]], [[Podcasting]], [[Parenting]], [[Storytelling]]
+[[Gratitude]], [[Focus]], [[Curiosity]], [[Outsider]], [[Role models]], [[Relationships]], [[Storytelling]], [[Migration for opportunity]], [[Humility]], [[Podcasting]], [[Public speaking]], [[Management]], [[Timing]], [[Remote work]], [[Communication]]

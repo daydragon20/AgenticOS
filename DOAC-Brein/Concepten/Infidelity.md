@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 14
 ---
 # Infidelity
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een affaire gaat volgens Aria vaker over het zoeken van een verloren deel van jezelf dan over het verlaten van de partner. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -14,10 +14,21 @@ afleveringen: 8
 - Volgens Peer gaan veel mensen vreemd niet omdat ze hun partner niet liefhebben, maar omdat ze iets (nieuwheid) missen. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]]
 - Affaires gaan vaak over eenzaamheid, frustratie, wrok of de zoektocht naar levendigheid, soms ook in gelukkige relaties; het zijn erotische plots over wie je kunt zijn. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]]
 - Ontrouw is volgens Sexton vaak een symptoom en geen enkelvoudige oorzaak; emotionele affaires zijn voor veel mensen pijnlijker dan een eenmalig seksueel incident. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
+- Ontrouw, emotioneel of fysiek, vrijwel altijd met bedrog en vertrouwensbreuk. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
+- Bij minstens 80% van de mensen die bij hem komen speelde ontrouw mee; technologie maakt vreemdgaan makkelijker en laat meer bewijs achter. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]]
+- Geen automatisch einde; gewoonlijk voorafgegaan door lage tevredenheid, en herstel is mogelijk met professionele hulp en vergeving. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]]
+- Overspel ziet de gast als meer dan seks: het gaat vaak om verlangen om zich levend te voelen, naast verraad en leugens. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]]
+- Ontrouw waarbij de vraag is of eerlijk vertellen de ander of jezelf dient; schuld hoort door te werken met verantwoordelijkheid. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
+- Ontrouw komt volgens Machin bij ongeveer 50% van sociaal monogame huishoudens voor. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
 
 ## Advies
 - **Bespreek seksuele verlangens eerlijk met je partner voordat je ze uitleeft.** — Anders verbreek je de relatie of ga je vreemd, en dat beschadigt de ander. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:13:39`
 - **Ga in plaats van vreemdgaan het gesprek aan met je partner over je verlangens.** — Vreemdgaan is manipulatie en veroorzaakt meer problemen. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `53:39`
+- **Zoek bij een affaire therapie en doe het niet alleen thuis.** — Het is te intens om alleen te doen. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:49:25`
+- **Als je bent bedrogen: vraag niet naar de seksuele details.** — Details versterken de flashbacks en beelden van PTSD. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:49:57`
+- **Zoek professionele hulp na vreemdgaan als je de relatie wilt redden.** — ~70% van de Gottman-koppels bereikt hogere tevredenheid. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `2:22:29`
+- **Bespreek porno- of OnlyFans-gebruik openlijk met je partner.** — Verbergen wordt door de meeste mensen als vreemdgaan gezien. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `2:24:38`
+- **Los schuldgevoel over ontrouw op zonder de ander te vernietigen.** — Eerlijkheid kan wreed zijn en ontneemt de partner het eigen verhaal van de relatie. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `28:41`
 
 ## Inzichten
 - Een affaire gaat volgens Aria vaak minder over de partner en meer over het zoeken van een verloren deel van jezelf waarin je je levend voelt. Het verbodene is erotisch en de structuur van een affaire (geheim, kort, met ruimte) creëert verlangen. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `01:03:33`
@@ -43,6 +54,30 @@ afleveringen: 8
 - Bij affaires met de nanny ziet Sexton dat zij de eigenschappen van de vrouw heeft zonder de autonomie en met een buitenleven. Zijn advies aan vrouwen: laat je kinderen en partner je eigen identiteit en interesses niet overschaduwen. ⚠️ — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:14:24`
 - Over open relaties kan Sexton niet oordelen omdat hij alleen de mislukte ziet; hij heeft het nooit zien werken in zijn persoonlijke omgeving. Veel stellen hebben een 'don't ask, don't tell'-afspraak. ⚠️ — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:59:34`
 - Je kunt vreemdgaan en toch van je partner houden: Sexton ziet mensen die uitwendig toegewijd lijken en toch affaires hebben. Hij vergelijkt het met een cheat meal. ⚠️ — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `2:02:38`
+- Volgens de Gottmans heeft ± 30% van de koppels een affaire (de gast vermoedt dat dat conservatief is; Steven noemde 15%); het cijfer voor vrouwen is bijgetrokken sinds ze buitenshuis werken en financieel onafhankelijk zijn. ⚠️ — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:47:53`
+- Een affaire verwoest het wereldbeeld van de gekwetste: wat ze dachten te weten over de partner en gedeelde waarden blijkt fout; de relatie is het fundament van ons leven. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:46:18`
+- Affaires gaan vaak niet om seks maar om eenzaamheid: na conflictvermijding raakt het paar emotioneel op afstand en praat de ontrouwe partner met iemand anders over zijn of haar ongeluk. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:53:05`
+- Vrijwel elke gekwetste partner na een affaire krijgt PTSD met flashbacks; die verdwijnt volgens Julie nooit helemaal en kan jaren later weer worden getriggerd (bijv. als de partner te laat is zonder te bellen). — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:49:57`
+- Affaires zijn in ± 75% van de gevallen te behandelen volgens hun onderzoek. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:45:15`
+- Een affaire kan een relatie versterken als er hulp is: patronen veranderen, partners leren elkaars behoeften kennen en dat geeft meer intimiteit en een ander soort vertrouwen. Zonder hulp wordt het erger. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `2:00:36`
+- De reden voor ontrouw kan diep en onbewust zijn: een man met 57 affaires bleek als kind misbruikt en bewees zichzelf steeds dat hij heteroseksueel was; toen dat boven kwam, stopten de affaires. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:56:51`
+- In minstens 80% van de zaken op zijn kantoor speelde ontrouw mee, wat volgens hem aantoont hoe belangrijk seks in het huwelijk is; wie tevreden is, zoekt zelden elders. ⚠️ — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:32:16`
+- Technologie maakt vreemdgaan eenvoudiger (neutrale ingangen als sociale groepen, privéberichten) én laat meer bewijs achter, bv. berichten die op de iPad van een kind verschijnen. Het gaat nog steeds om dezelfde heartbreak als 50 jaar geleden. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:35:24`
+- Een kanker-onderzoek bij heteroseksuele koppels: wordt de man terminaal ziek en zorgt de vrouw, dan verlaat 2,9% de partner; wordt de vrouw ziek, dan vertrekt 21% van de mannen. Brunson: liefde is niet onvoorwaardelijk tussen partners en wie vertrekt noemt gemis van emotionele of fysieke intimiteit. ⚠️ — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `33:58`
+- Zulke vertrekken passen bij al bestaande lage tevredenheid (te weinig seks, respect, gelijkwaardigheid); dezelfde lage tevredenheid ligt vaak achter vreemdgaan. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `36:33`
+- Vreemdgaan hoeft niet het einde te zijn: de Gottmans zien dat ~70% van de koppels die hun proces doorlopen na een affaire hogere tevredenheid bereikt, mits oprecht vergeven; ga eerst naar een professional. ⚠️ — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `2:22:29`
+- Porno of OnlyFans verbergen voor je partner is volgens de meeste mensen vreemdgaan; openheid erover verandert dat. ~80% van de mannen en ~35% van de vrouwen kijkt alleen; normaliseer gesprekken over aantrekking buiten de relatie. ⚠️ — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `2:24:08`
+- Mensen gaan vreemd om uiteenlopende redenen: eenzaamheid (waarschijnlijk de grootste), jarenlange seksuele frustratie, wrok, wraak, en de behoefte om steeds bevestigd te worden door anderen. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `00:30`
+- Affaires komen ook voor bij gelukkige stellen. Vaak wil iemand niet de partner verlaten, maar de persoon die hij of zij zelf is geworden, en niet een nieuw iemand ontmoeten maar andere, verdwenen delen van zichzelf. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `02:35`
+- In het hart van affaires zit naast verraad en liegen ook verlangen, verlies en hunkering. Het woord dat mensen in 22 landen het vaakst gebruiken is dat ze zich levend voelden; een affaire is een erotisch verhaal over opnieuw contact met jezelf, niet alleen over seks. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `03:05`
+- Eeuwenlang had de man een bijna vrijbrief om vreemd te gaan, met verklaringen als nomadisch, jager en gemakkelijk verveeld. Vrouwen deden niet minder uit verlangen, maar het gevolg voor haar was veel zwaarder (tot de jaren 70 had ze geen eigen bankrekening), dus koos ze voor veiligheid boven wat goed voelde. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `04:09`
+- Een affaire wordt vaak ervaren als tegengif tegen 'deadheid' in de relatie. Als mensen 10% van de creatieve fantasie die ze in hun affaire steken in hun hoofdrelatie zouden steken, zou die er veel beter voor staan. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `05:44`
+- Zeg niet zomaar alles uit schuldgevoel: eerlijkheid kan zorgzaam of wreed zijn. Het zuivert jou en vernietigt de ander; je ontneemt de partner het verhaal van de relatie. ⚠️ — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `28:41`
+- Monogamie is vooral een sociale constructie; sociaal monogaam samenleven komt vaak voor maar seksueel monogaam zijn is zeldzaam. De ontrouwcijfers liggen rond 50% van de sociaal monogame huishoudens. Gibbons bleken bij nader onderzoek niet monogaam. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `35:05`
+- Een studie uit 2015 suggereerde dat volwassenen met ADHD vaker ontrouw rapporteren, maar het effect is niet groot en Machin wil replicatie en waarschuwt voor stigma. ADHD geeft wel vaker korte relaties en risicovol seksueel gedrag. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:58:11`
+
+## Protocollen
+- **Atone-Attune-Attach (herstel na affaire)**: Atonement: de ontrouwe partner beantwoordt elke vraag transparant, zegt oprecht sorry (ook duizend keer) en luistert zonder defensiviteit; de therapeut helpt de gekwetste gevoelens te uiten in plaats van kritiek → Attunement: kijk naar de relatie zelf en wat er mis was (conflictvermijding, afstand, eenzaamheid) → Attachment: opnieuw binden en recommitten; seks hervat vaak pas in deze fase → Altijd in therapie → Houd rekening met PTSD-triggers en herhaal excuses — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:49:25`
 
 ## Verwant
-[[Communication]], [[Intimacy]], [[Addiction]], [[Parenting]], [[Relationship]], [[Emotional regulation]], [[Forgiveness]], [[Mindfulness]], [[Ego]], [[Grief]], [[Authenticity]], [[Resilience]], [[Love]], [[Monogamy]], [[Desire]]
+[[Communication]], [[Loneliness]], [[Marriage]], [[Resilience]], [[Parenting]], [[Monogamy]], [[Intimacy]], [[Longevity]], [[Relationship]], [[Attachment style]], [[Self-esteem]], [[Desire]], [[Emotional regulation]], [[Grief]], [[Love]]

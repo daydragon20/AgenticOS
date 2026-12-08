@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Time horizon
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - De tijd tussen nu en je doel; verschilt per doel en persoon. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
@@ -12,6 +12,7 @@ afleveringen: 3
 
 ## Advies
 - **Bepaal je time horizons per levensdoel.** — Doelen verschillen per persoon en periode. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:34:45`
+- **Wees niet snel rijk willen worden; neem een horizon van vijf tot tien jaar.** — Wie snel rijk wil worden neemt te veel risico en verliest alles. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:41:03`
 - **Overweeg Bitcoin alleen met geld dat je 4 tot 10 jaar niet nodig hebt.** — Volatiliteit; Saylor verwacht 1,5-2x de S&P-prestatie maar dat is een mening. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:31:37`
 - **Laat uitbundige noodgevallen twee weken rusten.** — Het meeste lost zichzelf op (Napoleon-verhaal). — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:20:29`
 
@@ -24,4 +25,4 @@ afleveringen: 3
 - Napoleon zou noodgevallen laten wachten: 'breng het over twee weken terug'. 99% van de dringende problemen is dan vanzelf opgelost. ⚠️ — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:20:29`
 
 ## Verwant
-[[Index fund]], [[Compound interest]], [[Artificial intelligence]], [[Creativity]], [[Dollar cost averaging]], [[Optionality]], [[Home ownership]], [[Overconfidence]], [[Risk]], [[Social comparison]], [[Hedonic adaptation]], [[Storytelling]], [[Independence]], [[Cash buffer]], [[Humility]]
+[[Compound interest]], [[Artificial intelligence]], [[Risk]], [[Dollar cost averaging]], [[Wealth]], [[Index fund]], [[Bitcoin]], [[Entrepreneurship]], [[Leverage]], [[Inflation]], [[Scarcity]], [[Creativity]], [[Cash buffer]], [[Complacency]], [[Independence]]

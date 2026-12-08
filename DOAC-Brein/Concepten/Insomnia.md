@@ -75,4 +75,4 @@ afleveringen: 6
 - **Intensive sleep retraining (Australisch)**: Kom na een nacht wakker blijven (circa 36 uur wakker) naar het slaaplab. → Elke 30 minuten mag je proberen te slapen met EEG-registratie. → Na 3 minuten slaap word je gewekt. → Herhaal over 25 uur, ongeveer 50 pogingen; inslapen gaat steeds sneller. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:10:51`
 
 ## Verwant
-[[Sleep]], [[Anxiety]], [[Circadian rhythm]], [[Sleep hygiene]], [[REM sleep]], [[Trauma]], [[Nutrition]], [[Entrepreneurship]], [[Depression]], [[Mental health]], [[Caffeine]], [[Sleep debt]], [[Longevity]], [[Self-awareness]], [[Parenting]]
+[[Sleep]], [[Anxiety]], [[Circadian rhythm]], [[REM sleep]], [[Sleep hygiene]], [[Trauma]], [[Entrepreneurship]], [[Depression]], [[Nutrition]], [[Mental health]], [[Longevity]], [[Sleep debt]], [[Caffeine]], [[Conflict resolution]], [[Attachment style]]

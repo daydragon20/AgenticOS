@@ -1,21 +1,26 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 16
 ---
 # Risk
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - De grootste kosten zitten in geen sprong nemen; risico is vaak verkeerd begrepen. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]]
 - Risico is wat overblijft als je denkt aan alles gedacht te hebben; het onvoorziene. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
 - Overmatige schulden via aandelen en leningen leidden tot bijna een faillissement. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
+- Veel mannen kunnen niet zeggen 'dit is genoeg' en nemen te veel risico. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
 - Risico zit in wedden op iets waar je geen invloed op hebt; wedden op jezelf is volgens hem geen risico. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
 - **Neem de sprong in plaats van op zekerheid te wachten.** — Zonder sprong is er geen vlucht en geen landing; het grootste risico is helemaal geen risico nemen. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `1:32:22`
 - **Investeer in voorbereiding, niet in voorspelling: houd meer cash aan dan comfortabel voelt.** — Je mist anders elke verrassing; alleen buffers helpen bij 9/11, Covid, Pearl Harbor. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `44:20`
 - **Test grote beslissingen klein en snel.** — De meeste beslissingen zijn omkeerbaar; trage besluitvorming kost meer dan een foute beslissing. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `55:44`
+- **Leg alleen in wat je kunt zien dalen met 60-70% zonder dat het je raakt, en koop elke maand een vast bedrag.** — De 150% rendementen per jaar bevatten die dalingen; vaste inleg bouwt op in een exponentieel activum. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:27:30`
+- **Wees niet snel rijk willen worden; neem een horizon van vijf tot tien jaar.** — Wie snel rijk wil worden neemt te veel risico en verliest alles. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:41:03`
+- **Beschouw risico als kans.** — Dat risicovenster geeft je een voorsprong voor de concurrentie komt. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:29:41`
+- **Wees voorzichtig met risico en leer 'genoeg' zeggen.** — Jesse Livermore en hedgefondsen blies het zo op. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:03:26`
 
 ## Inzichten
 - Het product werd vijf keer juridisch onmogelijk genoemd; de zesde jurist wilde het doen voor 150.000 pond, terwijl ze 50.000 pond op de bank hadden. Ze zetten de hele toekomst van het bedrijf in op deze onbeproefde constructie. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]] `21:51`
@@ -36,8 +41,21 @@ afleveringen: 11
 - Beveiligingsprotocollen rond een president zijn gelaagd (scherpschutters, luchtbeperkingen, stralingsdetectie); het moeilijkst was het beschermen van mensen met minder middelen, zoals Barbara Bush op Coachella. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:14:50`
 - Hij koos de zekerheid van een vast contract in de postkamer boven los werk als runner bij een filmstudio waar iedereen elke keer in de rij stond. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `17:12`
 - Hij kocht een huis, een Porsche en gebruikte een gouden creditcard, terwijl hij door een bankmanager werd aangespoord geld te lenen om aandelen te kopen; het eindigde met bijna 500.000 pond schuld. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `37:38`
+- Huizen voelen veilig omdat ze niet dagelijks noteren, maar ze zijn illiquide; in 2008 verloor men zowel baan als huiswaarde tegelijk. Een piramide van verhuurhypotheken stort in als één inkomen wegvalt. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `28:27`
+- De klassieke fout: in een bull market ga je steeds verder het risico in (meme coins) en gebruik je hefboom; als de muziek stopt is dat waardeloos. Je hebt één taak: niet je tokens verliezen. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:31:12`
+- De mentaliteit die jackpots najaagt is dezelfde die ze weer verliest; voorbeelden uit Dubai van mensen die Luna verloren en een man die tientallen miljoenen won en nu blut is; Steven noemt Morgan Housels contrarian die het miljard weer verliest. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:35:20`
+- Risico's van crypto: overheden proberen het te verbieden, een blockchain kan waarde verliezen, de markt daalt 70-80% elke drie à vier jaar, en je kunt je coins kwijtraken. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:47:20`
+- Hoffman schatte bij de start van LinkedIn de slagingskans op maximaal 20-25%; wie 100% belooft, liegt tegen zichzelf of tegen jou. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `26:40`
+- Risico is een kans: als anderen de kans op slagen op 0% schatten en jij op 20-25% omdat je een idee hebt waarom het risico overkoombaar is, dan is dat risicovenster je voorsprong (LinkedIn's netwerkeffect-probleem). — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:29:41`
+- De 'swamp' van 1-3 miljoen: bij 20% marge is 200.000 winst, en een A-speler kost ongeveer 100% daarvan; je moet kiezen tussen die winst opofferen of zes uur extra werken. Ondernemers verdienen buitensporig omdat ze buitensporig risico nemen en onmogelijke keuzes maken. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:03:17`
+- Musk: ondernemen is 'in de afgrond staren en glas kauwen'. Je krijgt de ergste problemen die niemand anders wil of kan oplossen; moeilijkheid verdwijnt nooit, maar de 'valuta' (risico, gesprekken, juridisch) verandert. De meeste ondernemers stoppen niet, ze sudderen uit. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:04:48`
+- Het boek vertelt niet wat je moet doen; psychologie (hebzucht, angst, jaloezie, ongeduld) is belangrijker dan formules en data, en die emoties zijn tijdloos. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `02:35`
+- Als alle opties slecht lijken, worden mensen risicozoekend (Kahneman), wat verklaart waarom sommigen op get-rich-quick, crypto of meme coins stappen; vaak ligt een gebrek aan vertrouwen in een stabiel loon eronder. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:01:53`
+- Veel mannen kunnen niet zeggen 'dit is genoeg' en nemen steeds meer risico; hedgefondsen springen daardoor vaak. Vrouwen halen soms lagere rendementen maar springen niet uit elkaar. ⚠️ — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:03:26`
+- Jesse Livermore werd viermaal (omgerekend) miljardair en ging evenzoveel keer failliet; hij kon niet 'genoeg' zeggen en pleegde uiteindelijk zelfmoord. Winst behouden is het doel. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:04:26`
+- Zorg dat geen enkele slechte uitkomst definieert wie je bent. Je krijgt slechte uitkomsten bij risico; een investering die failliet gaat kan dezelfde dag worden opgevolgd door een beursgang met 400 keer rendement. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `35:31`
 - Risico en grootsheid horen bij elkaar; zonder balanceren op het koord is er geen echte grootheid. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:27:28`
 - Het enige echte risico is wedden op iets waar je geen invloed op hebt; wedden op jezelf is nul risico omdat je zelf kunt doen wat nodig is (harder werken, excuses maken, scherp zijn). — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:27:59`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Motivation]], [[Anxiety]], [[Happiness]], [[Relationships]], [[Parenting]], [[Communication]], [[Imposter syndrome]], [[Therapy]], [[Entrepreneurship]], [[Empathy]], [[Mental health]], [[Grief]], [[Confidence]]
+[[Happiness]], [[Resilience]], [[Leadership]], [[Entrepreneurship]], [[Parenting]], [[Communication]], [[Motivation]], [[Work-life balance]], [[Compound interest]], [[Anxiety]], [[Relationships]], [[Storytelling]], [[Career]], [[Artificial intelligence]], [[Empathy]]

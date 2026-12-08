@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Metrics
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 
@@ -13,6 +13,7 @@ afleveringen: 1
 
 ## Inzichten
 - Het hoogste doel kan nummer één zijn en prima samengaan met een cause, zolang de cause voorgaat. Sinek past het toe op Stevens podcast: doen om waarheid te vertellen zodat anderen eerlijk kunnen zijn; als je op plek 4 of 10 staat, doe je het nog steeds. Kijk naar de trend van metrics, niet naar de absolute waarde. — [[0145 - Simon Sinek The Number One Reason Why You’re Not Succeeding]] `1:12:46`
+- Experts denken in metrieken en gedrag, beginners binair ('werkte niet'). Een kandidaat valt te beoordelen aan kwaliteit en kwantiteit van metrieken die hij bijhoudt, gedragingen die ze beïnvloeden en hun effect op omzet; doorvragen tot concrete acties. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:20:20`
 
 ## Verwant
-[[Service to others]], [[Mindfulness]], [[Purpose]], [[360 feedback]], [[Ethical fading]], [[Feedback]], [[Loneliness]], [[Strengths and weaknesses]], [[Communication]], [[Just cause]], [[Self-awareness]], [[Parenting]], [[Leadership]], [[Psychological safety]], [[Career]]
+[[Feedback]], [[Company culture]], [[Career]], [[Learning]], [[Just cause]], [[Psychological safety]], [[Vulnerability]], [[Habit formation]], [[Empathy]], [[ADHD]], [[Social media]], [[Goal setting]], [[Remote work]], [[Communication]], [[Why]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Vrijwel alle calorieën die we eten zijn herleidbaar naar de zon via fotosynthese; we zijn zonne-energiegedreven. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `15:08`
 
 ## Verwant
-[[Psychedelics]], [[Exponential growth]], [[Meaning of life]], [[Tidal force]], [[Space law]], [[Multiverse]], [[Time dilation]], [[Extraterrestrial life]], [[Exoplanet]], [[Event horizon]], [[Escape velocity]], [[Scaling laws]], [[Simulation hypothesis]], [[Surface tension]], [[Space debris]]
+[[Scientific method]], [[Belief system]], [[Time dilation]], [[Pay it forward]], [[Meaning of life]], [[Scaling laws]], [[Dark matter]], [[Curiosity]], [[Space debris]], [[Multiverse]], [[Agnosticism]], [[Big Bang]], [[Black hole]], [[Cognitive bias]], [[Simulation hypothesis]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Als je een klant geen twee of drie keer terugkrijgt kun je beter naar huis gaan: bepaal vooraf hoe je veel beter wordt en hoe je dat consequent levert. Ze ziet LTV/CAC als koud maar bedoelt hetzelfde: komt iemand zes keer per jaar terug of eenmalig. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `36:21`
 
 ## Verwant
-[[Idea filtering]], [[Deathbed test]], [[Retail]], [[Exit strategy]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Innovation]], [[Delegation]], [[Grief]], [[Exercise]], [[Sales]], [[Self-belief]], [[Employee retention]], [[Entrepreneurial mindset]]
+[[Pattern recognition]], [[Gratitude]], [[Retail]], [[Behavioral economics]], [[Employee retention]], [[Risk taking]], [[Curiosity]], [[Relationships]], [[Deathbed test]], [[Product-market fit]], [[Management]], [[Customer experience]], [[Agency]], [[Identity]], [[Democratization of luxury]]

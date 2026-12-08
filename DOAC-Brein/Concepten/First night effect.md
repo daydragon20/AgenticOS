@@ -15,4 +15,4 @@ afleveringen: 1
 - Het first-night-effect in een nieuwe slaapplek kun je verkleinen door de slaapomgeving na te bootsen: dezelfde geur (lavendelspray), geluid, temperatuur en dezelfde routine in de 90 minuten voor het slapen. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:10:20`
 
 ## Verwant
-[[Body recomposition]], [[Conditioning]], [[Precision nutrition]], [[Circadian rhythm]], [[Sleep restriction]], [[Endurance training]], [[Performance anchor]], [[Adherence]], [[Creatine]], [[Carbohydrate]], [[Heart rate variability]], [[Digital twin]], [[Fall prevention]], [[Ketogenic diet]], [[Sleep extension]]
+[[Carbohydrate]], [[Strength training]], [[Allostatic load]], [[Heart rate variability]], [[VO2 max]], [[Sympathetic nervous system]], [[Vitamin D]], [[Sleep]], [[Hidden stressors]], [[Nervous system]], [[Fall prevention]], [[Longevity]], [[Respiratory rate]], [[Circadian rhythm]], [[Carbon dioxide]]

@@ -1,13 +1,14 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Career transition
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij bereidt een tweede carrière voor als acteur en wil investeren voor zijn familie. — [[0214 - Jesse Lingard Reveals The Dark Reality Of Being A World Class Football Pl]]
+- Hij maakt zich zorgen over wat hij doet na zijn carrière, omdat training zijn hele leven vult. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 
 ## Advies
 - **Maak een Excel-projectie voordat je je baan opzegt.** — Zo komt je vertrouwen uit cijfers in plaats van uit een gok; Patricia noemt zichzelf geen risiconemer. — [[0091 - Patricia Bright How She Made Her Millions]] `31:33`
@@ -15,6 +16,7 @@ afleveringen: 2
 - **Kies een werkgever of club waar je gewaardeerd en gelukkig bent boven de grootste naam.** — Geluk is belangrijker dan prestige. — [[0214 - Jesse Lingard Reveals The Dark Reality Of Being A World Class Football Pl]] `1:00:07`
 - **Neem de tijd bij een boze afscheidsmail en herschrijf hem.** — Het laat een betere indruk na en helpt je zelf. — [[0214 - Jesse Lingard Reveals The Dark Reality Of Being A World Class Football Pl]] `1:00:38`
 - **Bouw naast je hoofdloopbaan alvast iets op voor de tijd daarna.** — Voetbalcarrieres zijn kort en hij wil zijn familie en dochter zekerheid geven. — [[0214 - Jesse Lingard Reveals The Dark Reality Of Being A World Class Football Pl]] `1:04:15`
+- **Heb een plan B als je een kind of jezelf in MMA wilt stoppen.** — Van 40 vechters kan er volgens hem hooguit één een huis kopen van MMA. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `41:24`
 
 ## Inzichten
 - Ze stapte over naar accounting en finance omdat er in fashion geen financiele toekomst was; die keuze zette haar op een heel ander spoor, met werk bij o.a. Merrill Lynch en Deloitte. — [[0091 - Patricia Bright How She Made Her Millions]] `20:08`
@@ -31,4 +33,4 @@ afleveringen: 2
 - **Overstap van baan naar creator volgens Patricia**: Maak een Excel-projectie van je inkomen en levensstijl in de huidige baan. → Maak dezelfde projectie voor de nieuwe route en vergelijk. → Kies pas bij gezonde cijfers, ook als het maar voor twee jaar is. → Zeg je baan op maar neem een parttimebaan om te blijven verdienen. → Maak ondertussen content en bouw door. — [[0091 - Patricia Bright How She Made Her Millions]] `31:33`
 
 ## Verwant
-[[Attachment style]], [[Social media]], [[Creator economy]], [[Fame]], [[Intrinsic motivation]], [[Real estate]], [[Social responsibility]], [[Immigrant mindset]], [[Double standard]], [[Consistency]], [[Boundaries]], [[Gender bias]], [[Authenticity]], [[Scaling]], [[Personal branding]]
+[[Social media]], [[Consistency]], [[Attachment style]], [[Parenting]], [[Resilience]], [[Authenticity]], [[Privacy]], [[Scaling]], [[Fear of loss]], [[Habit]], [[Therapy]], [[Privilege]], [[Role models]], [[Product-market fit]], [[Goal setting]]

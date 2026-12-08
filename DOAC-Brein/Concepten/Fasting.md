@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Fasting
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - De gast doet elk kwartaal een vijfdaagse watervast om energie en geest te resetten. — [[0171 - Making $100 Million A Year Eating Raw Liver Liver King]]
@@ -14,6 +14,8 @@ afleveringen: 8
 - Vasten laat het lichaam lichaamsvet als energie gebruiken; 2000 jaar religieuze praktijk en medisch gebruikelijk vóór operaties en bloedtesten. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]]
 - Vasten werkt ongeveer als een ketogeen dieet maar is niet geschikt voor ondergewicht. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
 - Gemengd bewijs; kan bij actieve mensen met slechte slaap het stresshormoon cortisol verhogen. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
+- Water-only vasten brengt je snel in ketose, maar is volgens de gast moeilijk vol te houden. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]]
+- Vasten en nuchter trainen werken bij mannen vaak goed maar bij vrouwen niet; overnachtvasten rond een vroege maaltijd is wel passend. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
 - Vasten (inclusief fasting-mimicking diet) brengt de GKI omlaag; gast beschrijft hoe een zero-carbweek de overgang naar water-vasten verlicht. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 
 ## Advies
@@ -33,6 +35,9 @@ afleveringen: 8
 - **Neem bij sapvasten alleen groentesap met weinig suiker.** — Veel sap geeft duizenden calorieen en suiker en is minder effectief dan echt vasten. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `57:52`
 - **Vast niet als je ondergewicht hebt of eetstoornis, ernstige depressie met gewichtsverlies of kanker.** — Vasten kan hen schaden terwijl het voor anderen metabole voordelen heeft. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:22:11`
 - **Pas vasten toe naar je eigen reactie, niet automatisch.** — Het bewijs is gemengd; sommige patiënten voelen baat, anderen meer stress. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:48:58`
+- **Probeer periodiek te vasten of maaltijden over te slaan.** — Brengt je in ketose en houdt mitochondriën gezond. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `50:17`
+- **Eet voor je traint als vrouw: neem 15 g eiwit, of 15 g eiwit met 30 g koolhydraten, voor kracht- of cardiotraining.** — Genoeg om bloedsuiker op te laten komen en de hypothalamus te laten weten dat er brandstof is; voorkomt spierafbraak. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `37:04`
+- **Vast als vrouw alleen overnacht: stop met eten 2-3 uur voor bed en eet binnen een half uur na het wakker worden.** — Dempt de cortisolpiek, beschermt schildklier, slaap en bloedsuiker. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `43:19`
 - **Streef naar de preventie- of groene zone van de GKI en bezoek de rode zone alleen af en toe.** — In de zone met lage glucose en hogere ketonen blijven de mitochondrien gezond en is het volgens de gast moeilijk om chronische ziekte of kanker te krijgen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `52:42`
 - **Begin een vastenperiode met een week zonder koolhydraten (alleen vlees of eiwit/vet) voordat je naar water-vasten gaat.** — Glucose werkt op de hersenen als een verslavende stof; zonder carbs vooraf is overschakelen minder traumatisch. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:22:52`
 - **Overleg bij fasting-mimicking diets met je arts als je kanker behandelt.** — Het neemt het metabole schild van kankercellen weg. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:24:26`
@@ -59,13 +64,23 @@ afleveringen: 8
 - Vasten past in onze evolutie: bij een tekort schakelt het lichaam over op lichaamsvet en maakt je alerter om te kunnen jagen; bij ziekte stop je met eten om glucose te beperken, want bacterien houden van glucose. ⚠️ — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `01:03:36`
 - Bijna elke grote religie kent vasten; Fung ziet dat als ervaringskennis dat periodiek niet eten goed is, en dat samen vasten ook gemeenschap en lagere cortisol opleverde. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `01:00:28`
 - Vasten imiteert het ketogeen dieet en verbetert mitochondriale functie, neurotransmitters, microbioom en insulinegevoeligheid; vasten kan aanvallen stoppen. Het ketogeen dieet werd ontwikkeld om dit effect zonder verhongering te krijgen. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]] `1:20:03`
+- Mitochondriën zijn taai; wie ze gezond houdt kan schade door blootstellingen vertragen of voorkomen. De gast zegt dat kanker daarom 'zeer voorkombaar' is. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `31:42`
+- Vasten brengt je in ketose maar is moeilijk (dag 2-3 is lastig); alternatief is 10-14 dagen zonder koolhydraten (alleen vlees, vis, kip enz.). ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `1:13:01`
+- Vasten komt in elke grote religie voor; George Cahill (Joslin Diabetes Center) onderzocht lange vasten; Angus Barbieri vastte 377 dagen. Ketonen verhogen de efficiëntie van de mitochondriën, wat focus geeft. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `1:17:11`
+- Een casus van prostaatkanker (Gaetano): enkele 18-daagse watervasten, diabetes en hypertensie verdwenen, kanker niet meer te vinden; volgens de gast beheerst, niet bewezen genezen. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `1:30:07`
+- Nuchter trainen werkt bij vrouwen vaak averechts: de hypothalamus ziet te weinig bloedsuiker, schakelt systemen terug en je verbrandt vooral spiermassa. Mannen kunnen glycogeen aanspreken en hebben een langer herstelvenster. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `36:01`
+- Vasten kwam uit klinisch onderzoek bij obese, sedentaire mensen die snel moesten vermageren voor chirurgie, en is zonder toetsing doorgetrokken naar fitness en naar vrouwen, op basis van mannelijke data. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `42:47`
+- Een warrior fast (20 uur vasten, 4 uur eten) geeft mannen meer parasympathische sturing, betere bloedsuikercontrole en vetverlies, maar geeft vrouwen slechtere bloedsuikercontrole, meer vetopslag, meer sympathische stress en schildklierdaling binnen 4 dagen. ⚠️ — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `44:23`
+- Voor autofagie is inspanning een sterkere prikkel dan vasten; alles wat men van vasten voor lang leven verwacht doet sport sterker, maar mensen vinden sport te zwaar. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `45:56`
 - Het hoeft niet constant: de mens evolueerde als aaseter die zich af en toe volpropte, maar de moderne mens leeft elke dag in het feestmaal. De rode zone mag je bezoeken, niet bewonen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `52:42`
 
 ## Protocollen
 - **Reisprotocol tegen jetlag**: Behoud je oorspronkelijke slaapvenster (bijv. 22:00-06:00 thuistijd) in de nieuwe tijdzone. → Eet niet in dat venster; koffie en water mogen. → Houd dit de hele reis vol bij verblijf van minder dan een week; bij langer dan 7-10 dagen pas je je aan. → Vast op binnenlandse vluchten; eet vet en eiwit op lange vluchten. → Sta elk uur op, doe 25 luchtsquats en 25 diepe ademhalingen. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `1:24:44`
 - **Zes vastensoorten**: Intermittent fasting: 12-16 uur → Autofagie-vasten: 17-72 uur → Gut reset: 24 uur (eens per week of per paar weken) → Fat burner: 36 uur vasten gevolgd door 12 uur eten → Dopamine reset: 48 uur → Immune reset: 3+ dagen (waterfast) — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `19:12`
 - **Opbouw van vastenvensters volgens Fung**: Begin met basislijn van 12-14 uur zonder eten (niet na het avondeten eten) → Verleng naar 16 uur door later te ontbijten of eerder te dineren → Of eet twee maaltijden in een venster van 6 uur (bijvoorbeeld 12:00-18:00) → Of eet eenmaal per dag (24 uur vasten) → Of vast meerdere dagen; het lichaam gebruikt dan lichaamsvet — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `45:56`
+- **Eiwit voor en na training voor vrouwen**: Voor kracht: 15 g eiwit; voor cardio plus kracht: 15 g eiwit met 30 g koolhydraten → Na training: ongeveer 35 g eiwit binnen 45 minuten (vruchtbare leeftijd) → Na hoogintensieve training na ovulatie extra koolhydraten voor en na → Minimaal 15 kcal/kg vetvrije massa voor mannen; 30 kcal/kg voor vrouwen als basis — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `37:04`
+- **Overnachtvasten voor vrouwen**: Avondeten rond 18-19 uur → 2 tot 3 uur niets voor bed → Binnen een half uur na wakker worden eten om de cortisolpiek te dempen — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `43:51`
 - **Vasten met een zero-carb aanloop**: Eet ongeveer een week lang zonder koolhydraten (vlees e.d.). → Ga daarna naar water-only vasten. → Bij de muur rond dag 3: eventueel kleine slokjes druivensap (aanpak van Valter Longo). — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:22:52`
 
 ## Verwant
-[[Insulin resistance]], [[Cortisol]], [[Sleep]], [[Exercise]], [[Ultra-processed food]], [[Circadian rhythm]], [[Loneliness]], [[Resilience]], [[Stress]], [[Cold exposure]], [[Grounding]], [[Ketogenic diet]], [[ADHD]], [[Breathwork]], [[Autophagy]]
+[[Insulin resistance]], [[Sleep]], [[Cortisol]], [[Exercise]], [[Circadian rhythm]], [[Ketogenic diet]], [[Ultra-processed food]], [[Stress]], [[GLP-1]], [[Obesity]], [[Mitochondria]], [[Cold exposure]], [[Loneliness]], [[Grounding]], [[Resilience]]

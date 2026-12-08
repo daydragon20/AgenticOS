@@ -24,4 +24,4 @@ afleveringen: 2
 - **Leren van zenuwen door herhaling**: Doe de spannende activiteit (bv. persconferentie) → Verberg zenuwen (handen onder je benen) → Blijf het herhalen → Na vijf of zes keer: geen notities nodig, je praat uren — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]] `01:05:45`
 
 ## Verwant
-[[Mental health]], [[Boxing business]], [[Short-term focus]], [[Self-acceptance]], [[Celebrity]], [[Relentlessness]], [[Self-awareness]], [[Parenting]], [[Anxiety]], [[Competitiveness]], [[Work-life balance]], [[Fear of failure]], [[Chaos as stability]], [[Family business]], [[Success]]
+[[Mental health]], [[Post-achievement emptiness]], [[Boxing business]], [[Legacy]], [[Social media]], [[Deathbed regret]], [[Celebrity]], [[Relentlessness]], [[Family business]], [[Short-term focus]], [[Success]], [[Parenting]], [[Anxiety]], [[Work-life balance]], [[Competitiveness]]

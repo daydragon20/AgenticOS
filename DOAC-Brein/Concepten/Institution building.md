@@ -19,4 +19,4 @@ afleveringen: 1
 - Europa lijkt zwak maar de generatie na WO II bouwde binnen tien jaar de instituties die drie generaties vrede brachten; nu is er een kans voordat het beton weer uithardt, onder meer door deregulering voor meer groei. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `46:38`
 
 ## Verwant
-[[American hubris]], [[Death ground]], [[Norms]], [[Problem vs situation]], [[Democratic core]], [[Nuclear proliferation]], [[Compounding wealth]], [[Half-court tennis]], [[Monopsony]], [[Economic growth]], [[Levels of war]], [[Disinformation]], [[Continentalism]], [[Alliance system]], [[Maritime order]]
+[[Rules-based order]], [[Half-court tennis]], [[Disinformation]], [[American hubris]], [[Problem vs situation]], [[Alliance system]], [[Death ground]], [[Democratic core]], [[Limited vs unlimited objectives]], [[Norms]], [[Monopsony]], [[Economic growth]], [[Sanctions]], [[Levels of war]], [[Pivotal error]]

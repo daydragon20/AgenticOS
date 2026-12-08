@@ -16,4 +16,4 @@ afleveringen: 1
 - Compassie is niet hetzelfde als empathie. Empathie (andermans pijn voelen) verlamt en de samenleving overschat het; de beste ouder, partner of vriend is compassievol: hard als staal en doen wat de ander nodig heeft. De slechtste ouders van tieners zijn zeer empathisch. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:16:40`
 
 ## Verwant
-[[Cortisol]], [[Enjoyment]], [[Oxytocin]], [[Arrival fallacy]], [[Jealousy]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Exercise]], [[Loneliness]], [[Learned helplessness]], [[Satisfaction]], [[Hedonic treadmill]], [[Parenting]], [[Serotonin]]
+[[Homeostasis]], [[Delayed gratification]], [[Social network]], [[Gratitude]], [[Dating]], [[Addiction]], [[Metacognition]], [[Satisfaction]], [[Habit]], [[Relationships]], [[Jealousy]], [[Introversion and extroversion]], [[Agency]], [[Limbic system]], [[Enjoyment]]

@@ -16,4 +16,4 @@ afleveringen: 2
 - Kerr is sceptisch over de longevity-beweging: 55% van de levensduur is volgens een artikel in Science genetisch bepaald, er is weinig bewijs voor veel interventies. In de blauwe zones leven mensen gewoon goed: bewegen, plantaardig eten, sociaal zijn en tot rust komen via gebed of muziek. ⚠️ — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `42:54`
 
 ## Verwant
-[[Loneliness]], [[Sleep]], [[Longevity]], [[Cortisol]], [[Glycemic profile]], [[Mineral deficiency]], [[Circadian rhythm]], [[Mental health]], [[Hypertension]], [[Water filtration]], [[Vitamin D3]], [[Homocysteine]], [[Purpose]], [[Obesity]], [[Insurance]]
+[[Sleep]], [[Longevity]], [[Loneliness]], [[Photobiomodulation]], [[Strength training]], [[Cholesterol]], [[Mental health]], [[Life expectancy]], [[Routine]], [[Neurotransmitter]], [[Inflammation]], [[Mineral deficiency]], [[Immune system]], [[Omega-3]], [[Amino acids]]

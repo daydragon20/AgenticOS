@@ -1,0 +1,16 @@
+---
+type: concept
+afleveringen: 1
+---
+# Austerity
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- 14 jaar bezuinigingen in het VK; Stevenson zegt dat dit diensten uitholde, Priestley dat de staat in feite groeide. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]]
+
+## Inzichten
+- Stevenson zegt dat de VS onder Biden een enorm tekort draaide en beter presteerde dan het VK met 14 jaar bezuiniging; Priestley zegt dat die bezuiniging alleen in naam was, omdat de staat van 30% naar 45% van het BBP groeide. ⚠️ — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `32:07`
+
+## Verwant
+[[Mental health]], [[Baby boomers]], [[Wealth tax]], [[Housing affordability]], [[Wealth creation]], [[Remote work]], [[Entrepreneurship]], [[Monetary policy]], [[Wealth inequality]], [[Inheritance tax]], [[Social mobility]], [[Monopoly]], [[Capital flight]], [[Middle class]], [[Personal agency]]

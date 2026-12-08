@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 26
+afleveringen: 28
 ---
 # Accountability
 
-*Komt voor in 26 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - In zijn bedrijf wil hij eigenaarschap zonder paniek of straf, en mensen die problemen oplossen voordat ze ze melden. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -23,6 +23,7 @@ afleveringen: 26
 - Hij neemt verantwoordelijkheid voor wat hij deed (gokken op zichzelf om te scoren) en accepteert de straf. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]]
 - Externe verantwoording (vriend, coach, actiebord) voorkomt dat je opgeeft als het moeilijk wordt. — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]]
 - Iemand die je volgt (bijvoorbeeld een trainer die foto's van je maaltijden wil) helpt je gedrag vol te houden. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
+- Bedrijven zijn aansprakelijk voor wat hun algoritmes spreiden, niet voor wat gebruikers plaatsen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
 - Hij neemt eigen verantwoordelijkheid en weigert hersentrauma, depressie of zijn vader als excuus te gebruiken. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 
 ## Advies
@@ -54,6 +55,7 @@ afleveringen: 26
 - **Geef mensen eigenaarschap met naam.** — Duidelijke eigenaar maakt versnellen en verbeteren mogelijk. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:22:18`
 - **Combineer verantwoording met empathie als je jezelf of anderen coacht.** — Alleen verantwoording leidt tot een drilsergeant en onwaarheid; alleen empathie leidt tot geen verandering. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `13:42`
 - **Beweeg regelmatig en zoek iemand die je verantwoordelijk houdt.** — Lichaam en geest zijn verbonden; externe accountability houdt je op koers. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:04:58`
+- **Verspreid niets als je niet zeker weet dat het waar is, zeker als het tot geweld kan aanzetten.** — Wie veel bereik heeft draagt verantwoordelijkheid, zoals een hoofdredacteur. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:32:24`
 - **Neem verantwoordelijkheid zonder je achter excuses te verschuilen.** — Het is zijn eigen keuze geweest. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `47:54`
 
 ## Inzichten
@@ -112,6 +114,15 @@ afleveringen: 26
 - Eigenaarschap: mensen schrijven hun naam op raketonderdelen waarvoor ze verantwoordelijk zijn en worden aangesproken op kostenreductie; wie het niet kan, stapt opzij. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:22:18`
 - Het verschil met een slechte dag: wie niet narcistisch is, neemt verantwoordelijkheid, maakt het goed en verandert gedrag. Bij narcisten zijn veel dagen gekenmerkt door manipulatie en invalidatie, en de partner leeft constant op zijn hoede. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `13:01`
 - Lichaam en geest horen bij elkaar: wie depressief is en niet van de bank komt, heeft lichamelijke hulp nodig. Accountability (iemand die je maaltijden controleert) helpt. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:04:27`
+- Het probleem van sociale media is niet de menselijke sprekers maar de algoritmes: die zijn de 'editors' en 'koningmakers' die kiezen wat wordt aanbevolen of automatisch afgespeeld. Bedrijven verschuilen zich achter 'wij maken de content niet', maar dat zou gelijk zijn aan een hoofdredacteur van de New York Times die een haatcomplot op de voorpagina zet en zegt dat hij het niet schreef. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `34:10`
+- Doelen als 'maak geld' of 'meer engagement' zijn wiskundig makkelijk te meten en daarom gekozen; doelen als 'verhoog engagement zonder democratie te schaden' zijn niet te definieren, en een concurrent die dat deel weglaat wint. Daarom zijn regulering en aansprakelijkheid nodig. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:21:19`
+- Maak bedrijven aansprakelijk voor de acties van hun algoritmes, niet voor de berichten van individuele gebruikers. Een algoritme dat opzettelijk een racistische complottheorie verspreidt is geen vrije meningsuiting; de managers van het bedrijf horen aansprakelijk te zijn, niet de persoon die iets zei in privesfeer. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:24:58`
+- Onderscheid privaat en publiek: in prive heb je het recht op domheid, publiek niet. Het onderscheid vervaagt (WhatsApp kan viraal gaan). Wie veel volgers heeft moet aan een andere standaard worden gehouden, minstens te laten verifieren dat het een mens is, zonder dat iedereen gecertificeerd moet worden. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:26:02`
+- Een social-mediabedrijf is als een van de machtigste kranten; de owner moet net als de hoofdredacteur van de Guardian dezelfde verantwoordelijkheid hebben. 'Wij zijn alleen een platform' wordt bij traditionele media niet geaccepteerd en zou ook hier niet moeten worden. Het precautionaire principe: verspreid het niet actief als je het niet zeker weet. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:30:48`
+- Techbedrijven doen alsof eeuwen aan geschiedenis niet voor hen gelden (autos en medicijnen hebben veiligheidstests; 'niet stelen' zou niet gelden voor data). Harari zegt dat de lessen van millennia wel degelijk gelden. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:36:34`
+- Over het ontbreken van een brexitplan: Johnson stelt dat Leave nooit een regering zou vormen, dat uitvoering van het referendum aan de zittende regering was en dat het daarom niet hun taak was een plan te maken. Hij wijst erop dat andere Europese leiders referenda verloren zonder te verdwijnen. ⚠️ — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `54:56`
+- De host stelt dat leiders van een campagne vooruit moeten denken over de uitkomst; Johnson verwijst dat naar de tijd dat Cameron meteen vertrok en er chaos ontstond waarin iemand moest overnemen. ⚠️ — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `58:06`
+- Johnson erkent dat hij zijn staf expliciet had moeten vragen niet alleen de regels te volgen maar ook gezien te worden dat ze die volgen, en dat hij het onderzoek naar partygate aan Sue Gray opdroeg die niet zo onpartijdig bleek als verteld. ⚠️ — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:41:21`
 - Hij wil de video van het incident niet zien omdat het hem alleen naar beneden haalt; hij weet genoeg uit verhalen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `31:19`
 - De agent die hem arresteerde bleef professioneel; hij wil hem bedanken en erkent dat het veel erger had kunnen aflopen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `30:18`
 - Het publiek reageerde met begrip, omdat Poirier zijn worstelingen eerder openlijk besprak en bekend staat om zijn karakter; hij beschouwt het toch als zijn eigen schuld. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `41:08`
@@ -124,4 +135,4 @@ afleveringen: 26
 - **Vier stappen om een patroon te veranderen**: Raak je bewust van het patroon en de overtuiging onder de gedachte (50 procent van de strijd) → Gerichte aandacht: noteer elke keer wat de beslissing was en wat het gevolg → Bewuste oefening: oefen het nieuwe gedrag in echte situaties, ook als het eerst maar half lukt → Verantwoording: vriend, coach, actiebord of professional — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:04:54`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Parenting]], [[Trauma]], [[Communication]], [[Self-awareness]], [[Purpose]], [[Happiness]], [[Sleep]], [[Therapy]], [[Motivation]], [[Vulnerability]], [[Loneliness]], [[Relationships]], [[Anxiety]]
+[[Leadership]], [[Resilience]], [[Communication]], [[Trauma]], [[Parenting]], [[Self-awareness]], [[Purpose]], [[Happiness]], [[Relationships]], [[Therapy]], [[Motivation]], [[Sleep]], [[Vulnerability]], [[Loneliness]], [[Mental health]]

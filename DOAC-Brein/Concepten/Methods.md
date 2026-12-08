@@ -15,4 +15,4 @@ afleveringen: 1
 - **Limitless-model**: Kies een gebied waar je vastzit en noteer het doel → Mindset: wat geloof je mogelijk, wat kun jij, wat verdien je → Motivatie: purpose x energy x small simple steps → Methoden: kies of upgrade de aanpak die nu werkt — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:24:22`
 
 ## Verwant
-[[Gut-brain axis]], [[Neuroplasticity]], [[Circadian rhythm]], [[Memory]], [[Explanation effect]], [[Mindfulness]], [[Purpose]], [[Reticular activating system]], [[Exercise]], [[Procrastination]], [[Six thinking hats]], [[Motivation]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]]
+[[Mindset]], [[Sugar]], [[Limiting beliefs]], [[BDNF]], [[Microbiome]], [[Vitamin D]], [[Subvocalization]], [[Sleep]], [[Self-worth]], [[Dominant question]], [[Omega-3]], [[Environment]], [[Procrastination]], [[Longevity]], [[Zeigarnik effect]]

@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Social support
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Praten met vrienden en broer maakte dat Jack zich onverklaarbaar beter voelde en zijn klachten als normaal kon zien. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]]
 - Mensen om je heen laten weten hoe je je echt voelt, zodat ze je kunnen vasthouden. — [[0139 - Jessie J I Quit Music, Deleted An Album, Then Changed My Mind]]
 - De sociale kant, zoals lopen met vrienden, maakt beweging belonend en vol te houden. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]]
 - Familie, vooral zijn moeder en kinderen, houden hem overeind. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]]
+- Mensen regelen elkaars zenuwstelsel en energiehuishouding; vertrouwde relaties verbeteren gezondheid en levensduur. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
 - Een sterk sociaal netwerk is een van de beste buffers tegen depressie na de geboorte. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 
 ## Advies
@@ -29,6 +30,9 @@ afleveringen: 10
 - **Maak beweging sociaal.** — De sociale kant maakt beweging belonend en houdt je aan je afspraak. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `1:21:31`
 - **Beheer je geld en kies je omgeving zorgvuldig.** — Het advies dat hij zijn jongere zelf zou geven. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:04:23`
 - **Bouw sociale steun op bij gezonde, empathische en respectvolle mensen.** — Dat is het grootste hulpmiddel om te overleven als je blijft; je hebt ruimtes nodig waar je niet wordt gegaslight. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:20:42`
+- **Lees een uur voor bed samen voor, of praat, met je kind of partner.** — Het voelt het kind gehoord en begrepen; sociale steun is van grote invloed op het zenuwstelsel. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:29:16`
+- **Empathiseer in plaats van meteen op te lossen als iemand je een probleem vertelt.** — Anders voelt de ander zich niet gehoord; mensen zijn de verzorgers van elkaars zenuwstelsel. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:29:46`
+- **Vraag toestemming voordat je een betweterig advies geeft.** — Het geeft de ander controle en maakt luisteren waarschijnlijker. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:33:27`
 - **Bouw een sociaal steunnetwerk op voordat de baby er is.** — Sociale steun is een van de beste buffers tegen depressie, en de partner is na de geboorte vaak druk. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:09:14`
 - **Bouw sterke relaties op in plaats van alleen te optimaliseren op geld en lichaamsvet.** — Relatiekwaliteit is de beste voorspeller van goed ouder worden. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `18:48`
 
@@ -52,13 +56,16 @@ afleveringen: 10
 - Hij blijft fit met een eigen personal trainer en zet door ook op ochtenden dat hij geen zin heeft; zijn familie, vooral zijn kinderen, houdt hem gaande. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:11:04`
 - De steun van zijn clubmanager Thomas Frank en bondscoach Gareth Southgate gaf hem extra hongerkracht. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:14:11`
 - Zijn moeder vroeg hem niets meer te tweeten; zij en zijn familie maken hem blij. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:15:15`
+- Mensen reguleren elkaars zenuwstelsel en metabolisme: moeders en baby's die goed gehecht zijn, hebben efficiënter glucosemetabolisme, mogelijk ook datingparen, en met een vriend een heuvel op lopen met rugzak kost minder energie. Meta-analyses tonen dat mensen met een sociaal leven vol wederzijds vertrouwen jaren langer leven. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:30:50`
+- Woorden regelen elkaars lichaam: met een paar woorden in een berichtje kun je hartslag, ademhaling en chemische stoffen van iemand veranderen, en een emotiewoord nodigt de ander uit er die betekenis aan te geven. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:50:37`
 - Longevity-onderzoek laat zien dat de kwaliteit van relaties (huwelijk, band met kinderen) de beste voorspeller is van welzijn op hoge leeftijd, beter dan rijkdom of een perfect lichaamsvet. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `18:48`
 - Ouders van jonge kinderen zijn moment tot moment minder gelukkig en vermoeider, maar rapporteren later in het leven meer vervulling; de gast ziet kosten op korte en winst op lange termijn. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `39:04`
 - Moeders hebben veel meer organische gemeenschapsstructuren (borstvoedingsgroepen, moedersclubs) dan vaders; vaders moeten zelf bewust netwerk opbouwen, bijvoorbeeld via een stroller-sociale club. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:11:17`
 
 ## Protocollen
 - **Blijven in een relatie met een narcist: radicale acceptatie**: Beslis bewust dat je blijft (veiligheid uitgezonderd). → Accepteer dat het gedrag niet wezenlijk verandert; laat 'ooit wordt het beter' los. → Verwerk de rouw om wat je hoopte dat het zou zijn. → Pas verwachtingen aan zodat je niet meer verrast wordt. → Bouw een netwerk van gezonde, empathische mensen (vrienden, therapie, steungroep). → Zoek kleine gedeelde dingen die werken en bouw een eigen rijk leven. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:19:10`
+- **Aanpak depressie bij een tiener (wat Barrett voor haar dochter deed, geen medisch advies)**: Alle routes inzetten om het body budget en metabolisme te beïnvloeden, samen met het kind een dagroutine opstellen → Geen schermen na 19:00-20:00, en van sociale media af → Om 5:30 opstaan en samen voedzaam ontbijten (geen pseudovoeding) → Opnieuw gaan bewegen: lange wandelingen en Pilates met reformer als interval → Veel omega-3, weinig omega-6 en met toestemming van de arts een kinderaspirine per dag op een volle maag → Een uur voor bed samen voorlezen of praten, ouder luistert en empathiseert zonder op te lossen → Stoppen met de pil na het lezen van de studie — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:25:07`
 - **Voorbereiding op vaderschap**: Voor de geboorte: bespreek wie welke babytaken doet, en praat over familie, religie en onderwijs → Bouw een steunnetwerk op met vrienden, familie, buren en andere aanstaande ouders; zoek vaderspecifieke groepen → Leg goede slaapgewoonten vast: schermen uit, licht dimmen, kamertemperatuur regelen → Wees gezond en fit voordat de baby komt → Na de geboorte: pak alle bindingsmomenten, ook luiers → Geef jezelf en je partner genade; het is hard maar tijdelijk → Houd de relatie warm: valideer elkaar en ga uit zolang de baby draagbaar is — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:08:42`
 
 ## Verwant
-[[Authenticity]], [[Shame]], [[Therapy]], [[Social media]], [[Work-life balance]], [[Grief]], [[Creativity]], [[Leadership]], [[Exercise]], [[Avoidance]], [[Anxiety]], [[Trauma]], [[Entrepreneurship]], [[Burnout]], [[Mental health]]
+[[Authenticity]], [[Therapy]], [[Social media]], [[Anxiety]], [[Trauma]], [[Shame]], [[Work-life balance]], [[Identity]], [[Creativity]], [[Grief]], [[Leadership]], [[Addiction]], [[Entrepreneurship]], [[Exercise]], [[Burnout]]

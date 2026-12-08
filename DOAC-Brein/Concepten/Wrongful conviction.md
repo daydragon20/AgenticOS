@@ -16,4 +16,4 @@ afleveringen: 1
 - Bij de vernietiging in het Hof van Beroep (2000) voelde hij eerst niets; pas toen hij voor het eerst in 12 jaar zelf een deur kon openen en in de armen van zijn zus huilde, viel de woede van hem af. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]] `1:22:38`
 
 ## Verwant
-[[Forgiveness]], [[Peer pressure]], [[Rehabilitation]], [[Mental health]], [[Institutionalisation]], [[Racism]], [[Prison reform]], [[Miscarriage of justice]], [[Hope]], [[Fatherhood]], [[Childhood trauma]], [[Resilience]], [[Love]], [[Media]], [[Judgment]]
+[[Mental health]], [[Hope]], [[Role models]], [[Forgiveness]], [[Judgment]], [[Agency]], [[Identity]], [[Childhood trauma]], [[Media]], [[Fatherhood]], [[Prison reform]], [[Education]], [[Peer pressure]], [[Resilience]], [[Miscarriage of justice]]

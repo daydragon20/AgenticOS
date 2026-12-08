@@ -27,4 +27,4 @@ afleveringen: 3
 - **Haarbehoud-protocol van Brian**: PRP elke 30 tot 60 dagen: bloed uit een ader, centrifugeren, plasma scheiden → Plasma plus extra toevoeging en dutasteride (13-15 ml) injecteren in de kaalwordende gebieden → Dagelijks 6 minuten lichttherapie met een cap → 's Nachts minoxidil en nog enkele andere middelen — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `1:00:05`
 
 ## Verwant
-[[Longevity]], [[NAD]], [[Biological age]], [[Heart rate variability]], [[Blueprint]], [[Sleep]], [[Social norms]], [[Objectivity]], [[Comfort zone]], [[Relative age effect]], [[Mental health]], [[Obesity]], [[Social connection]], [[Self-awareness]], [[Genetics]]
+[[NAD]], [[Longevity]], [[Heart rate variability]], [[Sleep]], [[Blueprint]], [[Social norms]], [[Biological age]], [[Black box thinking]], [[Personal responsibility]], [[Cholesterol]], [[Mental health]], [[Addiction]], [[Relative age effect]], [[Age discrimination]], [[Cancel culture]]

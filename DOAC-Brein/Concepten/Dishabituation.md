@@ -24,4 +24,4 @@ afleveringen: 1
 - **Dishabituatie van je leven**: Neem een pauze van partner of iets leuks → Probeer nieuwe dingen samen (activiteiten, film, seks) → Verander van omgeving of beweeg → Leer iets nieuws en rouleer rollen op werk → Voer experimenten in leven uit, zoals een pauze van sociale media — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `1:25:45`
 
 ## Verwant
-[[Progress]], [[Comfort zone]], [[Commitment device]], [[Anticipation]], [[Explore-exploit]], [[Relationships]], [[Expectation]], [[Hedonic treadmill]], [[Novelty]], [[Creativity]], [[Processing fluency]], [[Autonomy]], [[Present bias]], [[Dopamine]], [[Depression]]
+[[Novelty]], [[Habituation]], [[Expectation]], [[Relationships]], [[Social media]], [[Risk habituation]], [[Anticipation]], [[Present bias]], [[Autonomy]], [[Attention]], [[Illusory truth effect]], [[Choice overload]], [[Processing fluency]], [[Meaning]], [[Progress]]

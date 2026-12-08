@@ -42,4 +42,4 @@ afleveringen: 7
 - Geluk is perceptie van gebeurtenissen minus je verwachtingen; het is voorspelbaar en afhankelijk van hoe je het event interpreteert. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `1:08:20`
 
 ## Verwant
-[[Vulnerability]], [[Dopamine]], [[Emotional regulation]], [[Relationships]], [[Comparison]], [[Creativity]], [[Resilience]], [[Cancel culture]], [[Personal responsibility]], [[Identity]], [[Social media]], [[Imposter syndrome]], [[Happiness]], [[Perfectionism]], [[Trauma]]
+[[Vulnerability]], [[Dopamine]], [[Personal responsibility]], [[Relationships]], [[Social media]], [[Cancel culture]], [[Identity]], [[Emotional regulation]], [[Creativity]], [[Resilience]], [[Comparison]], [[Imposter syndrome]], [[Happiness]], [[Trauma]], [[Relationship]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Financial independence
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ze zocht vanaf 15 financiële onafhankelijkheid als ontsnapping. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]]
@@ -19,6 +19,7 @@ afleveringen: 2
 - Haar moeder werd op 38 weduwe met vier kinderen zonder werkervaring, financiële kennis of rijbewijs; ze herstelde door een nachtdienst als verpleegkundige. Haar les aan alle dochters was: leer iets met je handen waarmee je altijd meteen werk kunt vinden, en leg je toekomst nooit in andermans inkomen of succes. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `03:44`
 - Een jeugdtrauma maakte dat ze snel zelfstandig wilde worden: ze koos een vak waarmee ze kon reizen en direct kon verdienen (huidtherapie) in plaats van een lange studie. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `08:56`
 - Na een gewelddadige echtscheiding in Zuid-Afrika (haar spullen uit het raam gegooid, rekening leeggehaald) beloofde ze zichzelf nooit meer zo kwetsbaar te zijn. Die belofte dreef haar naar harde, gerichte carrièreopbouw. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `14:38`
+- Veel mensen leven in defensief geldbewustzijn (is er genoeg voor boodschappen); als je automatisch spaart en belegt, kom je op een punt dat je je daar niet meer druk over hoeft te maken. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:41:11`
 
 ## Verwant
-[[Purpose]], [[Grief]], [[Courage]], [[Parenting]], [[Leadership]], [[Trauma]], [[Resilience]], [[Community]], [[Comfort zone]], [[Forgiveness]], [[Crisis leadership]], [[Cancer]], [[People pleasing]], [[Public speaking]], [[Optimism bias]]
+[[Relationships]], [[Courage]], [[Community]], [[Parenting]], [[Trauma]], [[Grief]], [[Resilience]], [[Purpose]], [[Leadership]], [[Shyness]], [[Betrayal]], [[Customer feedback]], [[IVF]], [[People pleasing]], [[Sexual abuse]]

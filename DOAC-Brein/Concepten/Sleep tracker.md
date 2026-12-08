@@ -18,4 +18,4 @@ afleveringen: 1
 - Je 'slaapidentiteit' (ik ben een slechte slaper) wordt versterkt door trackers en beinvloedt bewuste en onbewuste slaapfactoren; gewone goede slapers hoeven zich niets aan te trekken van slaaphygiene. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:12:24`
 
 ## Verwant
-[[Sleep apnea]], [[Circadian rhythm]], [[Sleep restriction]], [[Alcohol]], [[Narcolepsy]], [[Restless legs syndrome]], [[Predictive brain]], [[Sleep]], [[Melatonin]], [[Alzheimer's disease]], [[Sleep deprivation]], [[Cognitive decline]], [[Genetics]], [[Magnesium]], [[Sleep hygiene]]
+[[Glymphatic system]], [[Sleepwalking]], [[Blue light]], [[Sleep]], [[Sleep deprivation]], [[Cognitive decline]], [[Synesthesia]], [[Insomnia]], [[Smell]], [[Circadian rhythm]], [[Predictive brain]], [[Sleep reactivity]], [[Parasomnia]], [[Free will]], [[Trauma]]

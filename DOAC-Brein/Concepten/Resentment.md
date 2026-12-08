@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Resentment
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vastgehouden woede wordt wrok en dan bitterheid; hij kiest ervoor dat niet te worden. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -13,6 +13,7 @@ afleveringen: 7
 - Langzaam opgebouwde wrok, zoals bij zijn vader en de man op de lopende band, die zich tegen het gezin keert. — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]]
 - Wrok ontstond doordat ze gaf in de hoop te krijgen wat ze wilde en zich opgaf. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]]
 - Wrok naar zijn vader en later naar zijn moeder; gesprekken met haar verzachtten dat. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]]
+- Wrok en wraakzucht kunnen aanzetten tot overspel. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]]
 
 ## Advies
 - **Los conflicten in een relatie op in plaats van ze weg te stoppen.** — Onopgeloste conflicten worden wrok en minachting en laten partners uit elkaar drijven. — [[0182 - Alex Scott I’ve Never Told The FULL Truth About My Past]] `43:13`
@@ -32,6 +33,7 @@ afleveringen: 7
 - Wrok ontstond doordat ze steeds gaf en zichzelf liet verdwijnen in de hoop dat ze uiteindelijk zou krijgen wat ze wilde; dat is een misvatting, want Will kon haar niet geven wat ze zelf niet gaf. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:19:59`
 - Jada vink-de-vakjes-aan-logica ('ik deed alles wat ik moest doen') leidde niet tot eigen droom; Will maakte zichzelf gelukkig terwijl zij haar eigen droom miste. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:22:06`
 - Wrok naar zijn moeder (die door haar toenemende partners hem afwees) verzachtte nadat hij gesprekken met haar durfde te voeren en haar verhaal van mishandeling leerde kennen; vergeving was niet nodig omdat ze niets bewust fout deed. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `1:13:06`
+- Mensen gaan vreemd om uiteenlopende redenen: eenzaamheid (waarschijnlijk de grootste), jarenlange seksuele frustratie, wrok, wraak, en de behoefte om steeds bevestigd te worden door anderen. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `00:30`
 
 ## Verwant
-[[Therapy]], [[Authenticity]], [[Trauma]], [[Grief]], [[Purpose]], [[Alcohol]], [[Anxiety]], [[Vulnerability]], [[Relationships]], [[Communication]], [[Hedonic adaptation]], [[Sleep]], [[Parenting]], [[Friendship]], [[Depression]]
+[[Therapy]], [[Authenticity]], [[Trauma]], [[Grief]], [[Anxiety]], [[Alcohol]], [[Purpose]], [[Vulnerability]], [[Relationships]], [[Control]], [[Emotional suppression]], [[Communication]], [[Self-awareness]], [[Motivation]], [[Resilience]]

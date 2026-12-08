@@ -13,4 +13,4 @@ afleveringen: 1
 - In de Engels' pause (ongeveer 1790-1840) gingen vrijwel alle mensen behalve eigenaren van kapitaal 50-75 jaar achteruit door technologie (stoommachine, weefgetouw, tractor). Pas na vakbonden en arbeidsnormen kregen werkenden iets terug. Hanauer en Priestley zien daar een parallel met de huidige K-shaped economie. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `45:10`
 
 ## Verwant
-[[Competition]], [[Optionality]], [[Innovation]], [[Artificial intelligence]], [[Baby bond]], [[Sovereign wealth fund]], [[Minimum wage]], [[Bargaining power]], [[Ownership]], [[Automation]], [[Regulation trade-offs]], [[Marginal productivity theory]], [[Compound interest]], [[Privilege]], [[Neoliberalism]]
+[[Engels' pause]], [[Tax avoidance]], [[Privilege]], [[Baby bond]], [[Minimum wage]], [[Shareholder value]], [[Compound interest]], [[Neoliberalism]], [[Financialization]], [[Universal basic income]], [[Ownership]], [[Inequality]], [[Marginal productivity theory]], [[Monopoly]], [[Bargaining power]]

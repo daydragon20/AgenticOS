@@ -17,4 +17,4 @@ afleveringen: 2
 - Koolhydraatinname hangt samen met serotonine, en meta-analyses laten een correlatie zien tussen koolhydraten en inslaaptijd en slaapkwaliteit. Keto werkt voor sommige mensen prima, maar bij Steven kan het geholpen hebben HRV en slaap omlaag te halen. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:16:30`
 
 ## Verwant
-[[Sleep]], [[Protein]], [[Inflammation]], [[Insulin]], [[Mental health]], [[Fertility]], [[Fat loss]], [[PCOS]], [[Exercise]], [[Breakfast]], [[Glucose spike]], [[Acetic acid]], [[Alzheimer's disease]], [[Fiber]], [[Insulin resistance]]
+[[Sleep]], [[Protein]], [[Inflammation]], [[Insulin]], [[Mental health]], [[Fertility]], [[Blood sugar]], [[Depersonalization]], [[Fiber]], [[Soleus muscle]], [[Fat loss]], [[Exercise]], [[Glucose spike]], [[Type 2 diabetes]], [[Breakfast]]

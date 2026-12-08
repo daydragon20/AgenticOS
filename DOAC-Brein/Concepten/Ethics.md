@@ -28,4 +28,4 @@ afleveringen: 3
 - Zijn enige antwoord tot nu toe: wees een goede ouder voor AI en leef; de grote vraag hoe te voorkomen dat mensen de technologie misbruiken blijft open. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `1:53:15`
 
 ## Verwant
-[[Gender bias]], [[Leadership]], [[Entrepreneurship]], [[Resilience]], [[Mentorship]], [[Imposter syndrome]], [[Work-life balance]], [[Parenting]], [[Social media]], [[Valuation]], [[Fundraising]], [[Responsibility]], [[Purpose]], [[Fintech]], [[Co-founder conflict]]
+[[Work-life balance]], [[Entrepreneurship]], [[Leadership]], [[Mentorship]], [[Gender bias]], [[Imposter syndrome]], [[Resilience]], [[Social media]], [[Parenting]], [[Venture capital]], [[Valuation]], [[Fundraising]], [[Gratitude]], [[Purpose]], [[Perspective]]

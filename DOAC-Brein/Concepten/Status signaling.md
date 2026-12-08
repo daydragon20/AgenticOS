@@ -13,4 +13,4 @@ afleveringen: 1
 - Dure statussymbolen werken als signaal van waarde als partner en als nabijheid tot het goddelijke (schoonheid, kunst), maar discipline en een plan maken meer indruk dan spullen. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `56:13`
 
 ## Verwant
-[[Self-improvement]], [[Culture]], [[Alcohol]], [[Mental health]], [[Online dating]], [[Suicide]], [[Vocational training]], [[Relationships]], [[Purpose]], [[Misinformation]], [[Exercise]], [[Loneliness]], [[Artificial intelligence]], [[Frugality]], [[Gender]]
+[[Grit]], [[Frugality]], [[Dating]], [[Mental health]], [[Workplace relationships]], [[Deaths of despair]], [[Addiction]], [[Vocational training]], [[Investing]], [[Intergenerational inequality]], [[Third places]], [[Relationships]], [[Online dating]], [[Gender]], [[Social media]]

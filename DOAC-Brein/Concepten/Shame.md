@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 23
+afleveringen: 25
 ---
 # Shame
 
-*Komt voor in 23 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Schaamte over zijn tweets en het publieke oordeel, die hij eerst wegstopte. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]]
@@ -25,6 +25,8 @@ afleveringen: 23
 - Schaamte niet over zijn gevoelens, maar over het feit dat zijn vrouw hem vond; hij blijft dat dragen. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]]
 - Ontstaat doordat we anderen alleen kennen van wat ze vertellen en onszelf van binnenuit; zeker rond psychische problemen. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
 - Een oerreactie die gedrag bijstuurt; bij trauma ontstaat reflexmatige schaamte die doet verbergen en isoleert. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
+- Schaamte over geldzaken houdt stellen weg van openheid; het niet bespreken maakt het erger. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]]
+- Onderliggende schaamte komt zijwaarts uit als perfectionisme, goedkeuring zoeken of redden. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
 - Schaamte moet je ontvangen om te werken; je kunt besluiten hem niet te accepteren. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
 ## Advies
@@ -44,6 +46,8 @@ afleveringen: 23
 - **Bouw je ambities vanuit gevoel van genoeg zijn in plaats van schaamte en bewijsdrang.** — Materiële prestaties repareren schaamte niet en leveren een anticlimax op. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `46:42`
 - **Praat over je trauma met een veilig persoon of therapeut.** — Schaamte laat je verbergen en isoleert; uitspreken doorbreekt dat en de ander deinst meestal niet terug. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:18:05`
 - **Zoek hulp, ook als dat ongemakkelijk of beschamend voelt.** — Zonder begrip en hulp blijven mensen alleen en verslechteren ze. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `09:26`
+- **Bespreek geld vroeg en regelmatig met je partner en breng het zelf ter sprake.** — Wie niet over geld praat kan niet op één lijn komen; schaamte verdwijnt door erover te praten. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `21:17`
+- **Als je schulden hebt, deel ze met je partner samen met je plan.** — Erkennen en een plan hebben is aantrekkelijk. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `35:15`
 
 ## Inzichten
 - Jack werd uit de show gehaald voor tweets uit zijn tienertijd, hoewel hij ze al een jaar eerder op advies van zijn management had verwijderd. Hij meent dat het verhaal erger werd doordat er niets vooraf was aangepakt. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]] `22:14`
@@ -103,6 +107,9 @@ afleveringen: 23
 - Slachtofferschap kan innerlijk worden: dan is er geen dader meer nodig om ons klein te houden. Wie juridisch slachtoffer is, hoeft geen schuld en schaamte naar binnen te nemen. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:05:06`
 - Schaamte, woede, angst en liefde zijn oerreacties met een overlevingsfunctie. Schaamte wordt in ons opgewekt en wij bouwen daarna een verhaal eromheen; omdat het gevoel eerst komt, kun je een ander verhaal kiezen waarin schaamte op de juiste plek terechtkomt. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:10:49`
 - De reflex op trauma is schaamte en de reflex op schaamte is verbergen, waardoor we ons afsnijden van het menselijk contact dat we nodig hebben om te verwerken. Wie het voor het eerst uitspreekt is vaak verbaasd dat de ander niet terugdeinst. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:18:05`
+- Schaamte over weinig geld of schuld is wijdverspreid; je bent niet minder waard door minder geld. Wees zelf degene die geld ter sprake brengt, en als je schulden hebt, is een plan om ze af te betalen aantrekkelijk. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `32:38`
+- Verlegen en 'onzichtbaar' zijn was zijn manier om veilig te zijn; het resultaat was dat er niets gebeurde: geen nieuwe vrienden, geen connectie. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `12:52`
+- Houpert doet sinds enkele jaren ongeveer elk kwartaal psychedelische reizen; daarmee verwerkte hij seksueel misbruik op zijn 10e en de schaamte die zich uitte als perfectionisme, goedkeuring zoeken en anderen redden. ⚠️ — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:59:45`
 - Schaamte moet je ontvangen om hem te voelen; je mag besluiten hem niet te accepteren en zeggen 'dit is niet voor jou'. Neem het serieus, niet persoonlijk. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `32:11`
 
 ## Protocollen
@@ -111,4 +118,4 @@ afleveringen: 23
 - **Een verborgen trauma openleggen en verwerken**: Herken dat er symptomen zijn (stemming, slaap, gedrag, verslaving) en vraag waarom. → Bouw het levensnarratief op: vorige generaties, ouders, broers en zussen, vroege ervaringen. → Spreek het trauma uit tegenover een veilig persoon of therapeut en voel schaamte en schuld zonder ze als waarheid te nemen. → Geef de gebeurtenis een nieuwe betekenis zodat schaamte naar de juiste plek gaat. → Herzie oude lessen en spreek negatieve zelfpraat tegen; herhaal tot de gedachte afneemt. → Verwacht triggers en reageer met nieuwsgierigheid, niet met zelfverwijt. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:22:11`
 
 ## Verwant
-[[Trauma]], [[Addiction]], [[Therapy]], [[Authenticity]], [[Anxiety]], [[Boundaries]], [[Resilience]], [[Social media]], [[Relationships]], [[Mental health]], [[Communication]], [[Self-awareness]], [[Purpose]], [[Grief]], [[Happiness]]
+[[Trauma]], [[Addiction]], [[Authenticity]], [[Therapy]], [[Boundaries]], [[Anxiety]], [[Resilience]], [[Relationships]], [[Social media]], [[Communication]], [[Self-awareness]], [[Happiness]], [[Purpose]], [[Mental health]], [[Grief]]

@@ -3,14 +3,18 @@ type: thema
 ---
 # Sport & topprestatie
 
-30 afleveringen.
+34 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Social media]], [[Leadership]], [[Mental health]], [[Parenting]], [[Grief]], [[Vulnerability]], [[Work-life balance]], [[Happiness]], [[Perfectionism]], [[Therapy]], [[Team culture]], [[Depression]], [[Fear of failure]], [[Anxiety]], [[Self-awareness]], [[Burnout]], [[Failure]], [[Purpose]], [[Identity]], [[Emotional suppression]], [[Fatherhood]], [[Accountability]], [[Legacy]], [[Passion]], [[Authenticity]], [[Childhood trauma]], [[Intrinsic motivation]], [[Comfort zone]], [[Decision making]], [[Creativity]], [[Growth mindset]], [[Trauma]], [[People pleasing]], [[Fame]], [[Masculinity]], [[Gratitude]], [[Regret]], [[Work ethic]], [[Success]]
+[[Resilience]], [[Social media]], [[Mental health]], [[Leadership]], [[Grief]], [[Parenting]], [[Vulnerability]], [[Work-life balance]], [[Anxiety]], [[Happiness]], [[Failure]], [[Purpose]], [[Perfectionism]], [[Therapy]], [[Fatherhood]], [[Team culture]], [[Depression]], [[Gratitude]], [[Fear of failure]], [[Self-awareness]], [[Burnout]], [[Decision making]], [[Growth mindset]], [[Identity]], [[Emotional suppression]], [[Masculinity]], [[Accountability]], [[Legacy]], [[Passion]], [[Consistency]], [[Authenticity]], [[Childhood trauma]], [[Intrinsic motivation]], [[Comfort zone]], [[Creativity]], [[Visualization]], [[Trauma]], [[People pleasing]], [[Fame]], [[Regret]]
 
 ## Afleveringen
 - [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
+- [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
+- [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]]
+- [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
 - [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
 - [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
 - [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]

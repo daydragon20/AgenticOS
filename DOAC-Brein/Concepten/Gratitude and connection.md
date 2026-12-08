@@ -17,4 +17,4 @@ afleveringen: 1
 - Het boek gaat om geloven in iets groters dan jezelf; hij ontdekte dat hij magie altijd in zichzelf had gezocht, terwijl het herstel kwam door de magie in andere mensen. — [[0307 - “Dynamo Is Dead!” - The Heartbreaking True Story Of Why Dynamo The Magici]] `1:16:11`
 
 ## Verwant
-[[Twelve-step program]], [[Resentment]], [[Purpose]], [[Grief]], [[Sleep]], [[Imposter syndrome]], [[Trauma]], [[Attachment style]], [[Shame]], [[Reactive arthritis]], [[Suicidality]], [[Self-harm]], [[Therapy]], [[Crohn's disease]], [[Identity]]
+[[Sleep]], [[Sound therapy]], [[Therapy]], [[Resentment]], [[Attachment style]], [[Identity]], [[Suicidality]], [[Imposter syndrome]], [[Trauma]], [[Crohn's disease]], [[Asking for help]], [[Shame]], [[Twelve-step program]], [[Grief]], [[Self-harm]]

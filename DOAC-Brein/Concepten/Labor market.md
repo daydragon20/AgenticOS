@@ -16,4 +16,4 @@ afleveringen: 1
 - AI verandert het kapitaal-arbeid model: is AI kapitaal of arbeid? Het lijkt arbeid maar is geen mens, waardoor kapitalisme, markten en vrijheid breken. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `29:34`
 
 ## Verwant
-[[Transhumanism]], [[Prompt engineering]], [[Geopolitics]], [[Artificial intelligence]], [[AI safety]], [[Hypocrisy budget]], [[Geometric Unity]], [[Parenting]], [[Self-compassion]], [[Special access program]], [[Agentic AI]], [[Leadership]], [[Peer review]], [[Maatschappij]], [[Artificial life]]
+[[Air gap]], [[Special access program]], [[Nuclear weapons]], [[Maatschappij]], [[Geopolitics]], [[Managed reality]], [[Transhumanism]], [[Wetenschap]], [[Race dynamics]], [[Capitalism]], [[Universal basic income]], [[AI safety]], [[Prompt engineering]], [[Parenting]], [[Geometric Unity]]

@@ -25,4 +25,4 @@ afleveringen: 3
 - Wie emotioneel flink op en neer gaat bij successen en mislukkingen, heeft het moeilijk; stabiliteit en een nuchtere kijk helpen. Jocko vat zijn boeken samen: neem verantwoordelijkheid, wees gebalanceerd, en discipline is vrijheid. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:32:05`
 
 ## Verwant
-[[Purpose]], [[Communication]], [[Feedback]], [[Masculinity]], [[Conflict]], [[Trauma]], [[Accountability]], [[Emotional suppression]], [[Grief]], [[Exercise]], [[Motivation]], [[Leadership]], [[Resilience]], [[Vulnerability]], [[Empathy]]
+[[Communication]], [[Purpose]], [[Emotional suppression]], [[Conflict]], [[Empathy]], [[Accountability]], [[Trauma]], [[Exercise]], [[Motivation]], [[Resilience]], [[Grief]], [[Leadership]], [[Masculinity]], [[Vulnerability]], [[Feedback]]

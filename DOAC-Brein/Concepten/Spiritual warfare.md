@@ -22,4 +22,4 @@ afleveringen: 1
 - **Libera Me-gebedsregime**: Bid om 06:00 uur → Bid om 12:00 uur → Bid om 18:00 uur → Voeg het Sint-Michaëlsgebed toe — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:04:15`
 
 ## Verwant
-[[Adrenaline addiction]], [[Christianity]], [[Psychedelics]], [[Mindfulness]], [[Purpose]], [[Intelligence operations]], [[Misinformation]], [[Geopolitics]], [[Alignment]], [[Exorcism]], [[Courage]], [[Fatherhood]], [[Integrity]], [[Network]], [[Work-life balance]]
+[[Persistence]], [[Family]], [[Privacy]], [[Addiction]], [[Geopolitics]], [[Therapy]], [[Christianity]], [[Adrenaline addiction]], [[Ibogaine]], [[Psilocybin]], [[Network]], [[Entrepreneurship]], [[Courage]], [[Fatherhood]], [[Decision making]]

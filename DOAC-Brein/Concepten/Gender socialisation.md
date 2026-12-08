@@ -12,4 +12,4 @@ afleveringen: 1
 - Meisjes worden opgevoed om behulpzaam te zijn en mensen te plezieren, wat het moeilijk maakt om je uit te spreken. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `14:07`
 
 ## Verwant
-[[Comfort zone]], [[Forgiveness]], [[Crisis leadership]], [[Cancer]], [[People pleasing]], [[Public speaking]], [[Optimism bias]], [[Relationships]], [[Innovation]], [[Purpose]], [[Grief]], [[Customer feedback]], [[Consent education]], [[Self-belief]], [[Entrepreneurial mindset]]
+[[Shyness]], [[Betrayal]], [[Customer feedback]], [[IVF]], [[People pleasing]], [[Sexual abuse]], [[Relationships]], [[Forgiveness]], [[Legacy]], [[Product-market fit]], [[Public speaking]], [[Female empowerment]], [[Child protection]], [[Courage]], [[Communication]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 18
 ---
 # Spirituality
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Faith als noodzakelijke bron van rust over de dood; hij gelooft in een eeuwige ziel en een cyclus van ervaringen. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -16,6 +16,7 @@ afleveringen: 17
 - Een focus op de niet-materiële aspecten van het leven: hart, ziel, verbondenheid en deugden als liefde, compassie, eerlijkheid en nederigheid. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]]
 - Hij ziet zichzelf als God-achtig in lijn met de 5% Nation en gelooft dat de Allerhoogste je niet meer geeft dan je aankunt. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
 - Zijn groeiende geloof dat mensen meer zijn dan hun lichaam, en dat een spirituele dimensie waardevol is. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
+- Geloof dat het goddelijke in ieder mens leeft. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
 - Rubin ziet maken als een geschenk aan God en zingeving als zelfexpressie; hij noemt dat zijn overtuiging, niet een eis. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 - Zijn praktijk (kabbala, sjabbat, meditatie) geeft hem kader, zin en een manier om tegenslag te herinterpreteren. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
 - Stervenden zoeken vrede met iets groters, meestal los van een specifiek geloof; religieus zijn verandert hun ervaringen niet. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
@@ -55,6 +56,7 @@ afleveringen: 17
 - Wie zijn geloof verliet hoeft de oefening niet te verliezen: gebed als dankbaarheid kan blijven. Volgens de data keren mensen met de leeftijd vaak terug naar interesse in hun geloof, maar niet in dezelfde kindvorm. ⚠️ — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `55:25`
 - Rouw om zijn moeder bestond uit verdriet én opluchting: als iemand in pijn overlijdt, voelt het ook als verlossing. Hij gelooft dat mensen meer zijn dan hun lichaam en ziet de dood van zijn moeder als bevrijding van een geest die vastzat in een lichaam en brein dat tegen haar werkte. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `52:26`
 - Een spirituele dimensie in je leven is volgens hem waardevol, ook als religie als instituut fouten kent. Hij raakt meer geïnteresseerd in het idee dat het fysieke niet alles is. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `51:23`
+- Dispenza gelooft in een God die in ieder mens leeft; verbinding daarmee kan door emoties, gewoonten en blinde vlekken te verwijderen. Het goddelijke blijkt in meer bewust, liefdevol en gevend zijn. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:46:07`
 - Menselijke biologie is gecompartimenteerde chemie en mechanica; toch ervaart Huberman dat geloof en gebed iets bieden wat psychologie en biologie niet kunnen: minder drang tot controle en meer betekenis. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:15:01`
 - Lessen uit de Tao Te Ching: 'het zachte overwint het harde' en niet handelen is vaak de beste actie. Het boek leest elke keer als een ander boek. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:19:27`
 - Wat er daarna gebeurt met het werk is 'niet jouw zaak': nadenken over singles of verkoop tijdens het maken ondermijnt het proces. Hij maakt 'het beste dat we kunnen' en ziet het als een offer aan God. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:47:31`
@@ -65,4 +67,4 @@ afleveringen: 17
 - Kerr gelooft niet dat we fysiek doorgaan, maar ziet aanwijzingen voor een soort collectief bewustzijn: wie ons onvoorwaardelijk liefhad, wordt aanwezig als we ons lichaam verlaten. ⚠️ — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `48:03`
 
 ## Verwant
-[[Addiction]], [[Mental health]], [[Creativity]], [[Resilience]], [[Relationships]], [[Grief]], [[Loneliness]], [[Parenting]], [[Meditation]], [[Sleep]], [[Leadership]], [[Happiness]], [[Gratitude]], [[Purpose]], [[Anxiety]]
+[[Addiction]], [[Mental health]], [[Meditation]], [[Creativity]], [[Resilience]], [[Relationships]], [[Parenting]], [[Loneliness]], [[Grief]], [[Sleep]], [[Happiness]], [[Leadership]], [[Gratitude]], [[Psychedelics]], [[Purpose]]

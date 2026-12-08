@@ -19,4 +19,4 @@ afleveringen: 1
 - Zodra je weet dat je in de toekomst denkt, hoef je er geen emotie bij te hebben; emoties tijdens het toekomstdenken betekenen dat je het verkeerd doet. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]] `54:47`
 
 ## Verwant
-[[Competition]], [[Data ownership]], [[Artificial intelligence]], [[Parenting]], [[Creativity]], [[Fatherhood]], [[Anxiety]], [[Humility]], [[Mentorship]], [[Mental health stigma]], [[ADHD]], [[Distortion]], [[Likeness rights]], [[Shame and guilt]], [[Entrepreneurship]]
+[[Fear of judgment]], [[Data ownership]], [[Likeness rights]], [[Generative AI]], [[Legacy]], [[ADHD]], [[Humility]], [[Entrepreneurship]], [[Fatherhood]], [[Distortion]], [[Shame and guilt]], [[Parenting]], [[Relationship]], [[Anxiety]], [[Artificial intelligence]]

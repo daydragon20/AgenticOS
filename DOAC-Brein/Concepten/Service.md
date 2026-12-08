@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Service
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Holly voelt zich er om anderen te dienen, wat haar motivatie voedt; ze moet zichzelf ook dienen. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]]
@@ -31,6 +31,7 @@ afleveringen: 8
 - **Verdien het recht om te klagen door iets te verbeteren, voor anderen.** — Verandert klagen in service. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `42:17`
 - **Stuur minder e-mail en haal mensen van de cc-lijst.** — Jij veroorzaakt de inbox van anderen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `43:19`
 - **Valideer andere mensen in plaats van bevestiging te zoeken.** — Niemand denkt aan jou; valideren maakt je rijker. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:30:51`
+- **Vraag niet om aardig gevonden te worden maar wees van dienst.** — Charme is manipulatie; genuine mensen worden langdurig gemogen. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `2:05:37`
 
 ## Inzichten
 - Ze ziet dat ze een dienende rol heeft en dat ze ook zichzelf moet dienen; ze ervaart haar optimisme als iets dat anderen helpt. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]] `38:13`
@@ -56,9 +57,10 @@ afleveringen: 8
 - Je krijgt zoveel e-mail omdat je er zoveel stuurt; stuur minder, haal mensen van de cc-lijst en bel waar kan als daad van service. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `43:19`
 - In de Tweede Wereldoorlog stuurden ouders kinderen weg en bleven achter om te dienen; in de VS pleegden meer mensen zelfmoord omdat ze niet opgeroepen werden dan door de oproep zelf (volgens Sinek). ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `48:35`
 - Doelen die uit onzekerheid komen (zes-pack, rijk voor 25) zijn geen purpose; purpose is wie ik kan dienen. De mensen in je leven zijn belangrijker dan prestaties. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:29:48`
+- Je hebt het respect van iedereen niet nodig; wie geliefd wil zijn maakt het over zichzelf. Wees een dienaar: wat kan ik voor de ander doen? — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `2:04:36`
 
 ## Protocollen
 - **Spirituele praktijk bij dreigende terugval**: Merk op dat je spiritueel ziek voelt → Bel iemand of neem contact op met wie je vermeed → Doe iets ongemakkelijks voor een ander → Meditatie, yoga of een meeting — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `49:03`
 
 ## Verwant
-[[Addiction]], [[Grief]], [[Authenticity]], [[Therapy]], [[Creativity]], [[Leadership]], [[Work-life balance]], [[Happiness]], [[Gratitude]], [[Storytelling]], [[Resilience]], [[Career]], [[Social media]], [[Purpose]], [[Social support]]
+[[Authenticity]], [[Addiction]], [[Therapy]], [[Grief]], [[Leadership]], [[Resilience]], [[Career]], [[Gratitude]], [[Work-life balance]], [[Happiness]], [[Creativity]], [[Storytelling]], [[Trauma]], [[Fear]], [[Relationships]]

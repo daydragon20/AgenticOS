@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Geluk
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Manson geen kick maar vaak onaangenaam en saai: de voldoening van het werk zelf en rustig tevreden op de bank kunnen zitten. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]]
@@ -19,6 +19,7 @@ afleveringen: 4
 - Wie highs najaagt geeft onopvallende zaken op: een stabiele relatie, een gemeenschap van buren en vrienden. Je merkt dat pas na jaren. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `37:22`
 - Geluk is in zekere zin een keuze: in elk moment kies je waarop je focust en hoe je iets ziet. Dat is niet makkelijk, maar de capaciteit voor geluk is bij niemand uit het brein verwijderd. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `1:07:42`
 - Je kunt gelukkig zijn in je leven maar bijna niet met de relatie zelf; mensen vinden één of twee dingen die werken (periodedrama's, schrijfpennen, Scrabble) en bouwen een rijk leven eromheen. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:21:44`
+- Mensen reageren op hun traject (voelen dat ze verbeteren) minstens zoveel als op hun absolute niveau; dat gevoel van vooruitgang geeft voldoening. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `05:10`
 
 ## Verwant
-[[Hedonic adaptation]], [[Carrière]], [[Self-awareness]], [[Identity]], [[Boundaries]], [[Hobbies]], [[Comfort zone]], [[Earning potential]], [[Relationships]], [[Sales]], [[Optimism]], [[Social comparison]], [[Acceptance]], [[Meaning of life]], [[Impatience]]
+[[Prioritization]], [[Hedonic adaptation]], [[Identity]], [[Self-awareness]], [[Carrière]], [[Boundaries]], [[Gratitude]], [[Ambition]], [[Addiction]], [[Meaning of life]], [[Optimism]], [[Social comparison]], [[Hobbies]], [[Relationships]], [[Goal setting]]

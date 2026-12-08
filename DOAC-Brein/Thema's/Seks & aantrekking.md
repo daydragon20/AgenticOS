@@ -3,14 +3,32 @@ type: thema
 ---
 # Seks & aantrekking
 
-25 afleveringen.
+43 afleveringen.
 
 ## Kernconcepten
-[[Pornography]], [[Communication]], [[Attachment style]], [[Resilience]], [[Marriage]], [[Intimacy]], [[Infidelity]], [[Vulnerability]], [[Loneliness]], [[Testosterone]], [[Monogamy]], [[Mindfulness]], [[Conflict resolution]], [[Dating apps]], [[Responsive desire]], [[Menopause]], [[Sleep]], [[Grief]], [[Love]], [[Novelty]], [[Self-esteem]], [[Trauma]], [[Love languages]], [[Gratitude]], [[Paradox of choice]], [[Self-worth]], [[Empathy]], [[Dopamine]], [[Spontaneous desire]], [[Clitoris]], [[Orgasm gap]], [[Cortisol]], [[Progesterone]], [[Estrogen]], [[Endocrine disruptors]], [[Erectile dysfunction]], [[Hypergamy]], [[Alcohol]], [[Active listening]], [[Stress]]
+[[Pornography]], [[Communication]], [[Loneliness]], [[Infidelity]], [[Attachment style]], [[Resilience]], [[Marriage]], [[Testosterone]], [[Monogamy]], [[Dating apps]], [[Dopamine]], [[Sleep]], [[Intimacy]], [[Vulnerability]], [[Narcissism]], [[Hypergamy]], [[Oxytocin]], [[Grief]], [[Novelty]], [[Self-esteem]], [[Gratitude]], [[Social connection]], [[Paradox of choice]], [[Empathy]], [[Responsive desire]], [[Menopause]], [[Cortisol]], [[Erectile dysfunction]], [[Alcohol]], [[Gender roles]], [[Acceptance]], [[Mindfulness]], [[Sex education]], [[Identity]], [[Trauma]], [[Conflict resolution]], [[Orgasm gap]], [[Artificial intelligence]], [[Estrogen]], [[Masculinity]]
 
 ## Afleveringen
 - [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
 - [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
+- [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
+- [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]]
+- [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
+- [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]]
+- [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]]
+- [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
+- [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]]
+- [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]]
+- [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]]
+- [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]]
+- [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]]
+- [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]]
+- [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]]
+- [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]]
+- [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]]
+- [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
+- [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]]
+- [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]]
 - [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
 - [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]]
 - [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]

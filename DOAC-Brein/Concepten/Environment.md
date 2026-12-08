@@ -1,14 +1,16 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 6
 ---
 # Environment
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Omgeving, mensen en teamstructuur bepalen hoe je presteert en hoe je je voelt; vaak onderschat. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
 - Wie en wat je volgt en omringt bepaalt je mentaliteit; ruim de ruis op en volg inspirerende mensen. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
+- Je omgeving bepaalt wat je denkt en waarover je praat; kies bewust met wie je optrekt. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
+- Wie om je heen staat houdt je omhoog of omlaag; je moet kijken welke mensen je op je plek houden. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
 
 ## Advies
 - **Zoek een omgeving met mensen die hoge ambities hebben.** — Het maakt je droom realistisch: als gewone mensen het kunnen, kun jij het ook. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `05:11`
@@ -16,6 +18,10 @@ afleveringen: 4
 - **Zorg naast een goed trainingsprogramma voor menselijk contact en emotionele steun.** — Een goed programma alleen is niet genoeg; mensen zijn geen robots. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `1:11:40`
 - **Ruim je omgeving en lucht op.** — Je externe wereld weerspiegelt je interne wereld; toxines uit nieuwe materialen kunnen schaden. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `58:05`
 - **Ruim je omgeving en sociale media op.** — Zelfs 20 seconden per dag aan zinloze verhalen kost je focus en mentaliteit. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:10:10`
+- **Zoek een omgeving met gelijkgestemden als je niet past.** — Zijn school paste niet, later vond hij 'andere gekken' en dat veranderde zijn leven. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `05:09`
+- **Wees beschermend over met wie je omgaat, want je gaat denken en praten zoals zij.** — Dit bracht hem binnen 18 maanden op een niveau waar hij anders 8-9 jaar voor nodig had. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `19:15`
+- **Kijk welke mensen jou op je plek houden en pas je omgeving aan.** — Omgeving bepaalt gedrag en kans om slachtoffer te worden. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `07:46`
+- **Bouw langzaam een kleine kring van vertrouwde mensen.** — Dit zijn mensen die je kunt raadplegen zonder dat ze elke dag meepraten. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `32:33`
 
 ## Inzichten
 - Anna werd al vroeg omringd door clubgenoten die naar de Olympische Spelen gingen. Doordat dit gewone mensen waren die hard werkten, werd haar droom realistisch: als zij het kunnen, waarom ik niet. Je omgeving bepaalt wat je voor mogelijk houdt. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `05:11`
@@ -26,6 +32,12 @@ afleveringen: 4
 - Een schone omgeving telt: luchtkwaliteit, water, nieuwe meubels en tapijt die uitgassen. Bartlett noemt luchtvervuiling een onderschat risico dat tot 30 procent van de beroertes zou veroorzaken; Kwik bevestigt dat er veel onderzoek naar is. ⚠️ — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `58:05`
 - Je buitenwereld weerspiegelt je binnenwereld: een opgeruimd bureau of opgemaakt bed helpt het brein. Hoe je iets doet is hoe je alles doet. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `59:37`
 - Je omgeving is alles: afstand tot de sportschool, de mensen die je volgt. Ontvolg wie je tijd verspilt en volg mensen die doen wat jij wilt; dat kost soms boze berichten. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:09:39`
+- Als kind paste hij niet in zijn omgeving omdat hij alleen over YouTube praatte; zijn les is dat niet jij het probleem bent maar je omgeving, en dat je beter een omgeving met gelijkgestemden zoekt. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `05:09`
+- Sommige problemen komen door mensen om je heen: wie jou vasthoudt in een slachtofferrol is meestal een persoon of kleine groep, en jij helpt dat systeem ongemerkt in stand te houden. Kijk dus welk deel van je omgeving je daar houdt. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `07:46`
+- Een partner is de belangrijkste invloed omdat je je thuis met die persoon deelt; die is of omhoog trekkend of omlaag. Evy raadt aan zorgvuldig te kijken of diens gedrag je leven besmet, ook als je van de persoon houdt. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `10:22`
+- Je omgeving beïnvloedt gedrag sterk: de host noemt studies (genoemd als Michael Housman en Harvard) waarin naast een toxische collega zitten de kans op slecht gedrag met 25% tot 100% verhoogt. ⚠️ — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `16:02`
+- Bouw langzaam een kleine kring van vertrouwde mensen met wie je specifieke dingen kunt bespreken; haal geen publiek binnen maar enkele edelstenen. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `32:33`
+- Wie omgeving heeft die bij tegenslag in paniek raakt, destabiliseert jou; kies mensen die stabiel zijn, zoals haar man. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:35:00`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Identity]], [[Mindfulness]], [[Purpose]], [[Loneliness]], [[Creativity]], [[Work-life balance]], [[Company culture]], [[Decision making]], [[Community]], [[Burnout]], [[Stress]], [[Motivation]], [[Visualization]]
+[[Leadership]], [[Decision making]], [[Resilience]], [[Family]], [[Relationships]], [[Parenting]], [[Burnout]], [[Company culture]], [[Purpose]], [[Motivation]], [[Identity]], [[Authenticity]], [[Gratitude]], [[Mental health]], [[Productivity]]

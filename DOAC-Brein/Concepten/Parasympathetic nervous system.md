@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Parasympathetic nervous system
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - De rust-en-herstelstand; trager ademen met een lange uitademing activeert die. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]]
 - Rust-en-verteringstak van het autonome zenuwstelsel; nodig tijdens slaap en geactiveerd door ademwerk. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
 - Rust-en-verteringssysteem dat de stressrespons dempt. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]]
 - Rust-en-verteringssysteem dat hartslag en ademhaling vertraagt; bewust te activeren met diepe ademhaling. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
+- Het ontspannings- en afbouwsysteem dat in balans staat met het sympathische 'vecht-of-vlucht'-systeem; activeren helpt om fysiologisch te kunnen slapen. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
 
 ## Advies
 - **Beoefen een mind-body activiteit naast gewone training.** — Activeert het parasympathisch zenuwstelsel en zelfregulatie. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `36:30`
@@ -21,6 +22,7 @@ afleveringen: 6
 - **Doe Stop-Breathe-Be, vooral voor en na vergaderingen.** — Schakelt direct naar het parasympathische systeem, geeft aarding en bereidt je voor op wat komt. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:34:17`
 - **Zoek verbinding met anderen en help anderen.** — Menselijke verbinding is de ultieme manier om stress te verlagen. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:35:28`
 - **Haal drie diepe, langzame ademhalingen om je stressreactie te dempen.** — Het enige wat je bewust kunt sturen om het parasympathische systeem en daarmee je hartslag te vertragen. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:07:05`
+- **Verwerk gedachten buiten bed in gedimd licht, 10 minuten per avond, als je een racend hoofd hebt.** — Activeert het parasympathische systeem en laat je geleidelijk afbouwen in plaats van abrupt te remmen. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `34:26`
 
 ## Inzichten
 - Geest-lichaampraktijken (yoga, tai chi, qigong, vechtsporten, ademhaling) activeren het parasympathisch zenuwstelsel en bevorderen zelfregulatie op een andere manier dan gewone training. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `36:30`
@@ -30,6 +32,7 @@ afleveringen: 6
 - Stressdrempel verhogen kan met korte ademwerkmomenten ('mini moments of deactivation') die de parasympathische tak activeren; vooral nuttig voor mensen met hoge stress en nachtwerk. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:05:43`
 - Buikademhaling werkt omdat ademhaling het enige lichaamsmechanisme is dat zowel vrijwillig als onvrijwillig is; langzame diepe buikademhaling schakelt over van het sympathische (vecht of vlucht) naar het parasympathische (rust en vertering) systeem. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:32:12`
 - Het parasympathische systeem vertraagt hartslag en ademhaling; diepe ademhaling is het enige wat je bewust kunt doen om het te activeren, en is daarom de oudste vorm van meditatie. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:07:05`
+- Het parasympathische systeem helpt je te ontspannen en staat in balans met het sympathische vecht-of-vluchtsysteem. Afbouwen werkt beter dan met 100 km/u op de snelweg plotseling op de rem gaan staan. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `35:28`
 
 ## Protocollen
 - **Noodrem bij stress**: Adem kort in, adem nog een keer in, laat dan lang uit. → Herhaal een paar keer, subtiel zodat niemand het ziet. → Ga over op 5 seconden in en 5 uit, of 4 in en 6 uit. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:05:49`
@@ -38,4 +41,4 @@ afleveringen: 6
 - **Acuut angst verlagen**: Neem drie diepe, langzame ademhalingen → Loop 10 minuten → Vraag wat de angst zegt over wat je belangrijk vindt — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:06:35`
 
 ## Verwant
-[[Sleep]], [[Stress]], [[Amygdala]], [[Longevity]], [[Relationships]], [[Artificial intelligence]], [[Communication]], [[Alzheimer's disease]], [[Parenting]], [[Creativity]], [[Trauma]], [[Insulin resistance]], [[Attachment style]], [[Hustle culture]], [[Meditation]]
+[[Sleep]], [[Stress]], [[Amygdala]], [[Longevity]], [[Relationships]], [[Social media]], [[Attachment style]], [[Communication]], [[Meditation]], [[Trauma]], [[Parenting]], [[Artificial intelligence]], [[Creativity]], [[Alzheimer's disease]], [[Hustle culture]]

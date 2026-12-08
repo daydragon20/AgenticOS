@@ -15,4 +15,4 @@ afleveringen: 1
 - Bij investeerders gaat het om alignment over het doel van het bedrijf en het kapitaal. Je leert wie ze echt zijn als een gelovige twijfelaar wordt. Reference checks en leren je bestuur te managen als het slecht gaat zijn belangrijk. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `1:25:55`
 
 ## Verwant
-[[Sauna]], [[Emotional regulation]], [[Competition]], [[Alcohol]], [[Supplements]], [[Behavior change]], [[Feedback]], [[Heart rate variability]], [[Customer feedback]], [[Exercise]], [[Overtraining]], [[Sleep]], [[Fundraising]], [[Athlete endorsement]], [[Conviction]]
+[[Behavior change]], [[Gratitude]], [[Heart rate variability]], [[Focus]], [[Customer feedback]], [[Blue light]], [[Brand identity]], [[Sleep]], [[Strain]], [[Subscription model]], [[Longevity]], [[Overtraining]], [[Humility]], [[Respiratory rate]], [[Product-market fit]]

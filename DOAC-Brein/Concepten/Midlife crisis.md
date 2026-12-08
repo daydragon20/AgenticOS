@@ -20,4 +20,4 @@ afleveringen: 3
 - Stress piekt en geluk daalt in de midlife (40-50), en zelfmoord piekt vooral onder mannen. Mogelijke oorzaken: stressoren (kinderen, ouders, werk) en minder vooruitgang en variatie; na pensionering stijgt geluk misschien door nieuw leren. ⚠️ — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `31:10`
 
 ## Verwant
-[[Purpose]], [[Communication]], [[Parenting]], [[Depression]], [[Self-esteem]], [[Masculinity]], [[Trauma]], [[Alcohol]], [[Therapy]], [[Learning]], [[Grief]], [[Leadership]], [[Resilience]], [[Empathy]], [[Resentment]]
+[[Communication]], [[Alcohol]], [[Self-esteem]], [[Empathy]], [[Therapy]], [[Trauma]], [[Resilience]], [[Grief]], [[Purpose]], [[Leadership]], [[Depression]], [[Learning]], [[Parenting]], [[Masculinity]], [[Catastrophizing]]

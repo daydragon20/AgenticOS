@@ -13,4 +13,4 @@ afleveringen: 1
 - De risico's zijn niet alleen zakelijk (reverse engineering van één chip), maar vooral pillow talk: wat de president, het Pentagon, DARPA en de NSA doen kan via intieme gesprekken weglekken. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `14:37`
 
 ## Verwant
-[[Honeypot]], [[Social engineering]], [[Isolation]], [[Due diligence]], [[Reverse engineering]], [[Mirroring]], [[Communication]], [[Motivation]], [[Body language]], [[Backstopping]], [[Gaslighting]], [[Archetype]], [[Deep cover]], [[Manipulation]], [[Dissociation]]
+[[Archetype]], [[Social engineering]], [[Information control]], [[Mirroring]], [[Gaslighting]], [[Espionage]], [[Reciprocity]], [[Communication]], [[Sleeper agent]], [[Honeypot]], [[Emotional dependency]], [[Sociopathy]], [[Love bombing]], [[Isolation]], [[Manipulation]]

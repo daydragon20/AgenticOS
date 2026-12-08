@@ -16,4 +16,4 @@ afleveringen: 1
 - Lupus is een auto-immuunziekte die volgens hem door stress en wat je binnenkrijgt kan worden getriggerd, vaak niet erfelijk. Bij hem viel het immuunsysteem de nieren aan, met bloedstolsels in longen en hart tot gevolg. ⚠️ — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `1:18:47`
 
 ## Verwant
-[[Mortality]], [[Mentorship]], [[Flow]], [[Narcissism]], [[Parenting]], [[Business model]], [[Stress]], [[Legacy]], [[Grief]], [[Talent incubation]], [[Intellectual property]], [[Gratitude]], [[Networking]], [[Hard work]], [[Resilience]]
+[[Flow]], [[Gratitude]], [[Hard work]], [[Frequency]], [[Perspective]], [[Stress]], [[Narcissism]], [[Talent incubation]], [[Mentorship]], [[Business model]], [[Networking]], [[Legacy]], [[Grief]], [[Intellectual property]], [[Parenting]]

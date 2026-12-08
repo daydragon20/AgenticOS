@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 19
 ---
 # Habit formation
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 19 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een gewoonte opbouwen via ritualisering, zichtbaarheid (de fles op het nachtkastje), tijdstip kiezen en terugkoppeling. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -15,6 +15,9 @@ afleveringen: 13
 - Gewoonten gevormd op jonge leeftijd houden vaker je hele leven stand. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]]
 - Kleine beloften aan jezelf nakomen bouwt zelfwaardering en grotere gewoonten. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
 - Klein beginnen en de beloning van beweging ervaren houdt je erbij. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]]
+- Gewoonten doorbreek je met nieuwe, afwijkende prikkels en door het verhaal over jezelf uit te dagen; vaste herinneringen verliezen hun effect. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]]
+- Zet een vaste regel in zodat je niet telkens hoeft te beslissen, zoals tandenpoetsen na het ontbijt. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
+- Stop het onderhandelen met jezelf en zet de eerste stap (een opwarmset); het pad van de minste weerstand is anders aantrekkelijker. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
 - Consistentie hangt af van praktische hulpmiddelen: supplementen zichtbaar neerzetten, in koffie of yoghurt, of als gummy. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 
 ## Advies
@@ -47,6 +50,14 @@ afleveringen: 13
 - **Volg je zittijd een paar weken.** — Besef van hoeveel je zit motiveert tot verandering. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:01:29`
 - **Doe op drukke dagen toch een klein beetje stevige beweging.** — Geen alles-of-niets: elke kleine hoeveelheid geeft voordeel en bouwt de basis voor meer. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:05:04`
 - **Beweeg 's ochtends als dat bij je past.** — De gast voelt zich de hele dag beter en gebruikt dat gevoel als motivatie; het is persoonlijk, geen onderzoeksbewijs. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `25:25`
+- **Doorbreek een gewoonte door het verhaal erachter uit te dagen.** — Het zenuwstelsel verandert alleen voor iets nieuws of anders. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `57:03`
+- **Zet notificaties uit en verwacht dat je jezelf een tijd blijft onderbreken.** — Je interne cadans van onderbrekingen blijft bestaan (distractometer). — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:01:30`
+- **Doe leefstijldoelen met iemand anders.** — Je haalt je doelen vaker en het maakt je gelukkiger; mensen haken zonder maatje af bij de sportschool. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:40:01`
+- **Maak een vaste regel voor sociale gewoonten zodat je niet telkens hoeft te beslissen.** — Elke keer opnieuw beslissen werkt niet; een gewoonte kost geen extra tijd. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:52:21`
+- **Verbeter één ding tegelijk in je communicatie.** — Een lineair stappenplan bestaat niet; focus werkt. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:50:11`
+- **Investeer 8 tot 12 uur per week uit je schermtijd in drie dingen.** — Galloway ziet tijd als kapitaal van jonge mannen en wil het herinvesteren in hoger rendement. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:09:30`
+- **Stop het onderhandelen en zet de eerste stap naar de training.** — Het pad van de minste weerstand is anders te aantrekkelijk. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `09:19`
+- **Begin klein en bouw uit; probeer niet alles tegelijk.** — Te veel tegelijk verlamt. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `2:09:40`
 - **Maak creatine onderdeel van je routine door het zichtbaar en op je route te leggen.** — Consistentie is de grootste drempel; het effect is niet direct voelbaar. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `1:03:24`
 
 ## Inzichten
@@ -84,6 +95,14 @@ afleveringen: 13
 - De beloningen van beweging komen niet meteen. Wie onfit begint, schiet vaak door in intensiteit en mist het goede gevoel; houd het lang genoeg vol om wat fitheid op te bouwen. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `57:20`
 - De gevaarlijkste misvatting is hoeveel beweging nodig is voor voordeel: het stelt een onhaalbare lat (12.000 stappen) en wordt een drempel. Kleine hoeveelheden geven al grote winst. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:03:01`
 - Voor creatief werk stelt Grant bij elk project een doelcijfer: een boek een 9, een Instagrampost een 6,5. De investering volgt de impact die het werk kan hebben; duurzaam werk (boek, TED-talk) levert meer op dan een snelle hit. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `30:05`
+- Verhalen organiseren onze kennis, en een gewoonte verandert door het bestaande verhaal te ontmantelen met vragen en tegenverhalen (Byron Katie-achtig). Je gaat jezelf niet voorliegen; je onderbreekt de vlotheid van het verhaal en daarmee het gedrag. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `54:58`
+- Plakbriefjes en herinneringen werken ongeveer een dag, omdat het zenuwstelsel alleen verandert door iets nieuws of anders; aandacht is duur en het brein wil zuinig zijn. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `58:07`
+- Doe dingen buiten je platform en breng die naar je platform, niet andersom: wie zijn telefoon pakt, is consument, wie zijn dagboek pakt, is maker. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `59:40`
+- Onderzoek van Emily Balcetis (NYU): fear setting, vijf minuten nadenken over alles wat misgaat als je een doel niet haalt, is een van de effectiefste hulpmiddelen voor doelen en gewoonten, hoewel niemand het leuk vindt. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:01:14`
+- Verbinding laten groeien lukt niet 'willy-nilly': je moet jezelf kennen en wat je volhoudt. Koppel iets wat je alleen graag doet aan anderen en maak het automatisch, zodat je het niet elke keer hoeft te beslissen. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:51:49`
+- Wat starten tegenhoudt is niet het obstakel maar dat het pad van de minste weerstand uitnodigender is. Als je het onderhandelen stopt en de eerste actie doet, trekt dat je meestal door de deur. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `08:48`
+- Starten in je 40-50 is moeilijker dan in je tienerjaren/20, maar nog altijd veel beter dan niet beginnen. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `08:16`
+- Het grootste misverstand: te veel willen doen en daardoor verlamd raken. Begin met de overduidelijke voedingsfouten, ga naar de sportschool, bouw een gewoonte van maanden en intensiveer later. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `2:09:08`
 - Creatine voel je niet meteen zoals cafeïne: spiereffecten merk je na een tot twee weken training, 3-5 g duurt ongeveer een maand; bij cognitie merk je het pas bij stress of slaaptekort. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `1:04:25`
 
 ## Protocollen
@@ -95,6 +114,9 @@ afleveringen: 13
 - **Vertrouwen opbouwen met beloftes aan jezelf**: Kies een belofte die zo klein is dat je niet nee kunt zeggen (bijvoorbeeld niet op snooze drukken) → Houd deze een maand vol → Mis je een dag, doe de volgende dag perfect en mis nooit twee dagen op rij → Bouw geleidelijk uit naar een volgende belofte — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `29:23`
 - **Zelfwaardering opbouwen**: Oefen zelfcompassie: journalen, mediteren of bewegen → Zet haalbare doelen en haal ze → Leer iets kleins tot meesterschap (bijvoorbeeld piano) → Omring je met mensen met hoge zelfwaardering → Houd dagelijks kleine beloften aan jezelf — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `55:52`
 - **Stap voor stap van nul naar meer beweging**: Begin met ongeveer 1000 stappen en ga naar 2-4 duizend per dag. → Loop bijvoorbeeld naar de lunch in plaats van te bestellen. → Bouw rustig op naar 4-5 duizend stappen; vermijd te snel te intens beginnen. → Hou het vol tot de fitheid de beloning (goed gevoel) laat komen. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `26:27`
+- **Gewoonte doorbreken via het verhaal**: Benoem het verhaal (bijvoorbeeld 'ik ben een rommelig persoon') → Schrijf een pagina met het tegenovergestelde verhaal → Stel vragen die het verhaal doorbreken en daag de vlotheid uit → Gebruik nieuwe, afwijkende signalen in plaats van herhaalde herinneringen — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `57:03`
+- **Vaste sociale gewoonte**: Kies iets wat je al alleen doet en graag doet (puzzel, hardlopen). → Zoek iemand die hetzelfde wil doen. → Koppel het aan een vast moment, zoals na het ontbijt. → Doe het zonder telkens te beslissen. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:52:21`
+- **Galloways drie investeringen van schermtijd**: Open je schermtijd en vind 8 tot 12 uur per week → Train drie keer per week met gewichten → Begin klein met geld verdienen (klusjes, bijbaan, certificaat) → Zoek twee keer per week een groep onder vreemden (kerk, softbalclub, vrijwilligerswerk) → Oefen afwijzing: vraag iemand om koffie of een wedstrijd met 'nee' als doel — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:09:30`
 
 ## Verwant
-[[Depression]], [[Sleep]], [[Regret]], [[Intrinsic motivation]], [[Authenticity]], [[Social media]], [[Self-awareness]], [[Empathy]], [[Communication]], [[Parenting]], [[Leadership]], [[Psychological safety]], [[Motivation]], [[Sedentary behavior]], [[Alzheimer's disease]]
+[[Depression]], [[Sleep]], [[Relationships]], [[Social media]], [[Communication]], [[Parenting]], [[Loneliness]], [[Motivation]], [[Gratitude]], [[Intrinsic motivation]], [[Happiness]], [[Regret]], [[Discipline]], [[Empathy]], [[Self-awareness]]

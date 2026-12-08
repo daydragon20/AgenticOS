@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 7
 ---
 # PTSD
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Na Afghanistan raakte Ben terug in alcohol, geweld en een militaire rechtszaak voor hij het verwerkte. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
@@ -12,10 +12,13 @@ afleveringen: 5
 - Ant ontkent zelf PTSD te hebben en weigerde het te claimen om een straf te ontlopen. — [[0075 - Ant Middleton Opens Up About His Personal Demons, Being Cancelled & His S]]
 - Een soort paranoia: iemand kan met een vingerknip beslissen dat hij terug naar een isoleercel gaat. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]]
 - Een therapeut stelde dat zijn constante angst om blind te worden PTSD was. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]]
+- Volgens Julie krijgt bijna elke gekwetste partner na een affaire posttraumatische stress met flashbacks. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
+- Onverwerkte gevechts- en nabije-doodervaring die woede, prikkelbaarheid en terugtrekking veroorzaakte. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
 
 ## Advies
 - **Verwerk de emotie later in plaats van haar voorgoed weg te stoppen.** — Wegstoppen werkt niet; verwerken is deel van ARA. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `1:41:47`
 - **Ga naar therapie voor praktische hulpmiddelen.** — Het hielp hem bij PTSD, spanningsklachten en na het overlijden van zijn moeder. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]] `1:05:07`
+- **Als je bent bedrogen: vraag niet naar de seksuele details.** — Details versterken de flashbacks en beelden van PTSD. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:49:57`
 
 ## Inzichten
 - Het terugkeren uit gevecht is traumatisch en de overgang is abrupt: binnen 36 uur lag hij in een ziekenhuisbed in Birmingham en wilde niemand spreken. Hij raakte terug in drank en geweld en werd uiteindelijk voor de krijgsraad gebracht. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `1:27:25`
@@ -24,6 +27,13 @@ afleveringen: 5
 - Ant weigerde PTSD te claimen om een gevangenisstraf te ontlopen, ook al zou zijn advocaat dat aanraden, omdat hij het niet echt had; een eerste onware stap leidt tot een pad van leugens. ⚠️ — [[0075 - Ant Middleton Opens Up About His Personal Demons, Being Cancelled & His S]] `1:06:02`
 - Zijn ervaring in eenzame opsluiting gaf hem een soort PTSD-achtige paranoia: hij weet dat iemand kan beslissen hem terug te sturen en hij niets kan doen. Daardoor is hij nu 'trigger shy', ook voor goede beslissingen. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `1:16:41`
 - De angst blind te worden werd een constante gedachte en een therapeut diagnosticeerde PTSD; cognitieve therapie hielp de loop in zijn hoofd te doorbreken. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]] `58:53`
+- Vrijwel elke gekwetste partner na een affaire krijgt PTSD met flashbacks; die verdwijnt volgens Julie nooit helemaal en kan jaren later weer worden getriggerd (bijv. als de partner te laat is zonder te bellen). — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:49:57`
+- Zijn PTSD was stereotiep: onverwerkte nabije-doodervaring, irritatie en afstand tot vrienden en gezin; na een bezoek aan een psycholoog en een medische pensionering moest hij afwegen of hij verder wilde. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `40:51`
+- Tijdens een uitzending naar Peru (training van het Peruaanse leger) kreeg hij een instorting: slechte voorbereiding op taal en cultuur, heimwee, een terugkerende gijzelingsdroom en heropening van zijn oorlogstrauma. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:28:30`
+- Na zijn pensioen was hij steeds boos en gespannen en wilden zijn vrouw en kinderen niet bij hem zijn; zij zeiden dat hij hulp nodig had. In therapie (rond 2018) begon hij zichzelf te vergeven door hardop over zijn ervaringen te praten. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:32:37`
+
+## Protocollen
+- **Atone-Attune-Attach (herstel na affaire)**: Atonement: de ontrouwe partner beantwoordt elke vraag transparant, zegt oprecht sorry (ook duizend keer) en luistert zonder defensiviteit; de therapeut helpt de gekwetste gevoelens te uiten in plaats van kritiek → Attunement: kijk naar de relatie zelf en wat er mis was (conflictvermijding, afstand, eenzaamheid) → Attachment: opnieuw binden en recommitten; seks hervat vaak pas in deze fase → Altijd in therapie → Houd rekening met PTSD-triggers en herhaal excuses — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:49:25`
 
 ## Verwant
-[[Resilience]], [[Addiction]], [[Trauma]], [[Burnout]], [[Courage]], [[Masculinity]], [[Comfort zone]], [[Anxiety]], [[Therapy]], [[Cancel culture]], [[Mental health]], [[Leadership]], [[Spirituality]], [[Imposter syndrome]], [[Emotional regulation]]
+[[Addiction]], [[Resilience]], [[Trauma]], [[Burnout]], [[Therapy]], [[Communication]], [[Trust]], [[Identity]], [[Courage]], [[Masculinity]], [[Cancel culture]], [[Anxiety]], [[Comfort zone]], [[Mental health]], [[Longevity]]

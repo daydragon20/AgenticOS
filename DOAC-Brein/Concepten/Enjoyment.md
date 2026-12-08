@@ -19,4 +19,4 @@ afleveringen: 1
 - Porno en masturbatie, alleen gedaan, kappen de voortplantingservaring af op plezierniveau en leiden volgens Brooks gemiddeld niet tot gelukkiger levens; redelijke mensen zijn het hierover oneens en Brooks geeft aan dat hij dit niet als specialist onderzocht. ⚠️ — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `22:10`
 
 ## Verwant
-[[Cortisol]], [[Oxytocin]], [[Arrival fallacy]], [[Jealousy]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Exercise]], [[Empathy versus compassion]], [[Loneliness]], [[Learned helplessness]], [[Satisfaction]], [[Hedonic treadmill]], [[Parenting]], [[Serotonin]]
+[[Homeostasis]], [[Delayed gratification]], [[Social network]], [[Gratitude]], [[Dating]], [[Addiction]], [[Empathy versus compassion]], [[Metacognition]], [[Satisfaction]], [[Habit]], [[Relationships]], [[Jealousy]], [[Introversion and extroversion]], [[Agency]], [[Limbic system]]

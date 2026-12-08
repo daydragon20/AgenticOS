@@ -13,4 +13,4 @@ afleveringen: 1
 - Dis-evolutie: we behandelen symptomen (bril, metformine, bloeddrukpillen) zonder oorzaak te verhelpen, waardoor ziekten prevalent blijven en soms erger worden doordat we ermee kunnen leven. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `49:05`
 
 ## Verwant
-[[Cortisol]], [[Sleep apnea]], [[Mismatch disease]], [[Cancer]], [[Heart disease]], [[Diet]], [[Ketogenic diet]], [[Visceral fat]], [[Nasal breathing]], [[Thermoregulation]], [[Puberty]], [[Chronic inflammation]], [[Microbiome]], [[Myopia]], [[Paleo fantasy]]
+[[Consumerism]], [[Prevention]], [[Mismatch disease]], [[Microbiome]], [[Myopia]], [[Diet]], [[Back pain]], [[Sedentary behaviour]], [[Visceral fat]], [[Bone density]], [[Intermittent fasting]], [[Paleo fantasy]], [[Chronic stress]], [[Starvation response]], [[Cancer]]

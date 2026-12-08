@@ -13,4 +13,4 @@ afleveringen: 1
 - **Kies een afvalgroep als Weight Watchers alleen als gemeenschap en publieke weeg-ins je motiveren.** — Sociale verplichting helpt sommigen, kan anderen in een eetstoornis duwen. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `1:22:39`
 
 ## Verwant
-[[Weight stigma]], [[Obesity]], [[Added sugar]], [[Ketogenic diet]], [[Body positivity]], [[BMI]], [[Gluten intolerance]], [[MC4R]], [[Fiber]], [[Genetics]], [[Veganism]], [[Alkaline diet]], [[Lactose intolerance]], [[Set point]], [[Protein]]
+[[BMI]], [[Alkaline diet]], [[Gluten intolerance]], [[MC4R]], [[Safe fat carrying capacity]], [[Muscle mass]], [[Fiber]], [[Calorie]], [[Food environment]], [[Fruit juice]], [[Veganism]], [[Intermittent fasting]], [[Added sugar]], [[Genetics]], [[Body positivity]]

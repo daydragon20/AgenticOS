@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 4
 ---
 # Sexual desire
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Verlangen is geen vast gegeven maar context-afhankelijk en responsief; het verandert over de tijd en je kunt het beinvloeden door hoe je het begrijpt. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]]
 - Verlangen naar seks; volgens Gurney bestaat het niet alleen als spontane lust maar ook als responsief verlangen dat uit seksuele prikkels ontstaat. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]]
+- Neemt bij natuurlijk cyclerende vrouwen toe met estrogeen en is bij pilgebruik lager en constanter. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]]
 
 ## Advies
 - **Neem bewust tijd en moeite voor seks in een langdurige relatie.** — In lange relaties verdwijnen de spontane prikkelende momenten, dus moet je ze bewust opzoeken. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `18:29`
@@ -24,6 +25,10 @@ afleveringen: 2
 - Verlangen kan ook responsief zijn: het ontstaat door seksuele prikkels (kus, flirt, naakt samen zijn, suggestieve sms). Het meest gehoorde zinnetje in therapie is 'ik had er niet echt zin in, maar het was geweldig'. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `33:35`
 - Veelvoorkomende klachten: (1) 'we hebben een goede relatie maar seks gebeurt niet' (initiatie/verlangen), (2) lichaamsproblemen (pijn, erecties, orgasmes), (3) navigeren van verandering waarbij één partner groeit en de ander niet kan volgen. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:19:22`
 - Hormonen en menopauze (opvliegers, pijn, stemming) verstoren seksuele interesse, maar psychosociale en relatiefactoren spelen mee, dus het is te ontrafelen wat bij menopauze hoort. Ook de menstruatiecyclus verandert ontvankelijkheid en type seks. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:25:04`
+- Seks neemt af: mensen hebben minder en later seks en meer mensen zijn nog maagd bij het einde van school, ondanks anticonceptie. Een factor is de scheve verhouding op campussen (ongeveer 60% vrouw). — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `08:52`
+- Estrogeen stijgt rond dag 9 van de cyclus en piekt rond dag 14; het vruchtbare venster loopt van ongeveer dag 9 tot 15, waarin vrouwen meer zin in seks hebben, meer seks hebben en vaker masturberen. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `26:37`
+- Hill merkte pas drie maanden nadat ze met de pil stopte dat ze dieper voelde, meer zin in seks had, weer sportte, muziek ontdekte, kookte en meer energie had; ze had als pilgebruiker nooit last gemeld. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `47:51`
+- Polariteit (het spelen met macht en verschil) kan seksueel bevredigend zijn; Szal ziet bij professionele vrouwen vaak een voorkeur voor een vleugje dominantie of overgave. Het is persoonlijk en moet je bespreken. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:41:34`
 
 ## Verwant
-[[Mindfulness]], [[Communication]], [[Novelty]], [[Adaptation]], [[Vaginismus]], [[Mental health]], [[Compromise]], [[Asexuality]], [[Feedback]], [[Fight-or-flight response]], [[Technology distraction]], [[Sexual self-confidence]], [[Avoidance]], [[Attachment]], [[Self-awareness]]
+[[Novelty]], [[Communication]], [[Trauma]], [[Mindfulness]], [[Sleep]], [[Stress]], [[Estrogen]], [[Cortisol]], [[Testosterone]], [[Compatibility]], [[Technology distraction]], [[Authenticity]], [[Mental health]], [[Routine]], [[Compromise]]

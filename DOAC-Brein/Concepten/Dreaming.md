@@ -18,4 +18,4 @@ afleveringen: 1
 - Dromen werkt als nachttherapie: de emotionele lading van pijnlijke herinneringen wordt eraf gestript, waardoor je de volgende dag minder emotie bij dezelfde herinnering voelt. Niet de tijd, maar slaap helpt wonden helen. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:57:23`
 
 ## Verwant
-[[Circadian rhythm]], [[Alcohol]], [[Obesity]], [[Sleep inertia]], [[Sleep]], [[Melatonin]], [[Sleep divorce]], [[Alzheimer's disease]], [[Parenting]], [[Sleep deprivation]], [[Adenosine]], [[Creativity]], [[Sleep hygiene]], [[Napping]], [[Caffeine]]
+[[Glymphatic system]], [[Blue light]], [[Deep sleep]], [[Sleep]], [[Sleep deprivation]], [[Longevity]], [[Insomnia]], [[Circadian rhythm]], [[Productivity]], [[Sleep inertia]], [[Sleep debt]], [[Meditation]], [[Parenting]], [[Trauma]], [[Anxiety]]

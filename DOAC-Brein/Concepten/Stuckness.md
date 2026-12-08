@@ -22,4 +22,4 @@ afleveringen: 1
 - Als je het emotionele deel van vastzitten hebt geaccepteerd, kun je strategieën en acties inzetten; in bijna elk geval is er een manier om los te komen. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `25:13`
 
 ## Verwant
-[[Anticipation]], [[Weather]], [[Relationships]], [[Well-being]], [[Artificial intelligence]], [[Loneliness]], [[Symbols]], [[Action]], [[Acceptance]], [[Hedonic adaptation]], [[Perfectionism]], [[Brainstorming]], [[Creativity]], [[Career]], [[Leadership]]
+[[Color psychology]], [[Action]], [[Grit]], [[Mindset]], [[Nature]], [[Gratitude]], [[Recombination]], [[Nine-ending crisis]], [[Availability heuristic]], [[Addiction]], [[Brainstorming]], [[Expectations]], [[Curiosity]], [[Pareto principle]], [[Habit]]

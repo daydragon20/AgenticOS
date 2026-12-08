@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 15
 ---
 # Fear of failure
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij gebruikt pessimisme bewust om zichzelf scherp te houden en tegenslagen voor te zijn. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]]
@@ -18,6 +18,7 @@ afleveringen: 14
 - Angst voor tekortschieten drijft sterker dan verlangen naar succes (rat-met-kat-voorbeeld) maar is giftige brandstof. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]]
 - Lampard noemt faalangst een sterke drijfveer voor zijn werkethiek, maar ook iets dat hem dingen laat vermijden waar hij kans heeft te falen. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]]
 - Veel mensen zijn bangerder voor falen dan voor succes en praten zich daardoor van beginnen af. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
+- Dromen groter dan je vaardigheden zijn nodig voor creativiteit; falen op 80% is beter dan slagen op 30%. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
 - Zijn zelfvertrouwen kwam deels uit angst om te falen; hij had geen plan B en wist dat kansen beperkt zijn. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -55,7 +56,10 @@ afleveringen: 14
 - Je spijt van 10 jaar geleden is waarschijnlijk dezelfde als nu, omdat jij de gemeenschappelijke noemer bent in al je ervaringen. Voor Williamson is de ambient spijt: te weinig risico durven nemen vanwege angst en schaarsteverstand. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:57:03`
 - Faalangst kan een krachtige motor zijn voor prestatie, mits gecombineerd met nederigheid. De keerzijde: je doet dingen niet omdat je bang bent te falen (zijn voorbeeld: paddleboarden op vakantie). — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `13:55`
 - Hoger mikken kost ongeveer evenveel inspanning als net iets hoger mikken dan nu, dus je kunt net zo goed groter proberen. Veel mensen houden zich in uit angst voor falen, niet uit angst voor succes. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `10:29`
+- Ervaring neemt angst weg: dingen die je vroeger bang maakten ken je na doorlopen, dus wie alles uitbesteedt aan AI blijft bang. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `34:41`
+- Falen op 80% van een ambitieus doel is beter dan slagen op 30% van een laag doel; dromen groter dan je vaardigheden zijn de bron van creativiteit en vindingrijkheid. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `48:11`
+- Ongeveer meer dan 90% van nieuwe bedrijven faalt in de eerste drie jaar; open zijn voor risico geldt ook voor liefde en vriendschap en zonder risico geen beloning. ⚠️ — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:27:58`
 - Zelfvertrouwen is niet hetzelfde als afwezigheid van angst: hij had een overweldigende angst om te falen, geen plan B en wist dat kansen beperkt zijn. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:31:37`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Social media]], [[Communication]], [[Identity]], [[Self-awareness]], [[Parenting]], [[Anxiety]], [[Work-life balance]], [[Success]], [[Alcohol]], [[Relationships]], [[Grief]], [[Motivation]], [[Delegation]]
+[[Leadership]], [[Resilience]], [[Social media]], [[Work-life balance]], [[Identity]], [[Communication]], [[Success]], [[Parenting]], [[Anxiety]], [[Self-awareness]], [[Relationships]], [[Alcohol]], [[Motivation]], [[Grief]], [[Authenticity]]

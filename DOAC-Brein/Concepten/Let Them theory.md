@@ -31,4 +31,4 @@ afleveringen: 1
 - **Let Them**: Merk op dat je geagiteerd raakt door wat iemand doet of niet doet → Zeg 'let them' en erken de situatie en je emotie → Laat de ander zijn gang gaan → Vraag wat jij zelf moet doen of waar je verantwoordelijk voor bent — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `47:35`
 
 ## Verwant
-[[Inner compass]], [[Jealousy]], [[Motivation]], [[Rock bottom]], [[Boundaries]], [[Courage]], [[Narcissism]], [[Self-awareness]], [[Gender differences]], [[Hope]], [[Women's health]], [[Estrogen]], [[Career]], [[Behavior first approach]], [[Self-talk]]
+[[Control]], [[Family]], [[Addiction]], [[Behavior first approach]], [[Expectations]], [[Nervous system]], [[Hope]], [[Habit]], [[ADHD]], [[Therapy]], [[Responsibility]], [[Longevity]], [[Jealousy]], [[Goal setting]], [[Relationship patterns]]

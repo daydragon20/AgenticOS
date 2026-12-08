@@ -20,4 +20,4 @@ afleveringen: 5
 - Moeilijke dingen zijn zelf de waarde: zoek een uitdaging, win of verlies, je wordt er beter van en bent beter voorbereid op de volgende. Zonder uitdagingen heb je alleen een bestaan. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:39:17`
 
 ## Verwant
-[[Communication]], [[Grief]], [[Exercise]], [[Purpose]], [[Mental health]], [[Ego]], [[Parenting]], [[Leadership]], [[Career]], [[Identity]], [[Confidence]], [[Anxiety]], [[Imposter syndrome]], [[Failure]], [[Delegation]]
+[[Communication]], [[Exercise]], [[Grief]], [[Purpose]], [[Mental health]], [[Identity]], [[Parenting]], [[Ego]], [[Career]], [[Leadership]], [[Anxiety]], [[Confidence]], [[Failure]], [[Imposter syndrome]], [[Gratitude]]

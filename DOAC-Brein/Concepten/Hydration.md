@@ -1,19 +1,21 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Hydration
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Er is geen hard bewijs voor acht glazen water per dag; het lichaam stuurt dorst aan en overhydratatie is gevaarlijker bij marathons. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]]
 - Het brein bestaat grotendeels uit water; 2-4 procent watertekort kan hoofdpijn, duizeligheid en hersenmist geven. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
+- 16 tot 32 oz water 's ochtends beinvloedt energieniveau sterk. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]]
 
 ## Advies
 - **Drink water als je dorst hebt in plaats van een vast aantal glazen.** — Er is geen bewijs voor acht glazen; overhydratatie kan schadelijk zijn. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `1:00:18`
 - **Beperk alcohol tijdens de overgang.** — Het is een trigger en droogt het brein uit. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:18:09`
 - **Drink genoeg water met elektrolyten; filter het kraanwater in plaats van gedistilleerd water.** — Het brein is 80 procent water en reageert op 2-4 procent tekort. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:20:15`
+- **Drink 's ochtends 16 tot 32 oz water.** — Hydratatie heeft een groot effect op energie. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:44:26`
 - **Drink direct na het opstaan water.** — Scherpt de geest en verhoogt ochtendcortisol; vroege dagrituelen zorgen voor meer energie overdag en minder 's avonds. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `07:11`
 
 ## Inzichten
@@ -26,6 +28,7 @@ afleveringen: 4
 
 ## Protocollen
 - **Ochtendroutine van Mosconi**: Drink direct water → Neem noni-sap (bitter, rijk aan vitamines en fytonutriënten) → Meng met bosbessensap — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:27:35`
+- **Ochtendroutine voor energie en dopamine**: Slaap genoeg voor jou (6 tot 8 uur); word je niet uitgerust wakker, doe 10 tot 20 minuten NSDR of yoga nidra → Drink 16 tot 32 oz water → Ga naar buiten voor helder zonlicht (ook bij bewolking, bril of lenzen mogen; zonnebril af) → Beweeg: 5 minuten touwtjespringen of wandelen tot een volledige workout, zo mogelijk voor 9 uur → Cafeine pas daarna, of eerst als je dat prettiger vindt — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:41:17`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Mitochondria]], [[Alcohol]], [[Fermented food]], [[Protein]], [[Cortisol]], [[Purpose]], [[GLP-1]], [[Omega-3]], [[Caffeine]], [[Glymphatic system]], [[Snacking]], [[Lang leven]], [[Artificial sweetener]]
+[[Sleep]], [[Circadian rhythm]], [[Mitochondria]], [[Cortisol]], [[Alcohol]], [[Protein]], [[Fermented food]], [[Omega-3]], [[GLP-1]], [[Loneliness]], [[Obesity]], [[Purpose]], [[Glymphatic system]], [[Caffeine]], [[Gratitude]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Het moderne leven, met overvloed aan hyperpalatabel voedsel en weinig lichamelijk werk, vraagt zelfbeheersing en bewust ongemak; de 'comfort crisis' (Michael Easter) legt uit dat we te ver van hoe we gebouwd zijn zijn afgedreven. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `1:21:25`
 
 ## Verwant
-[[Sarcopenia]], [[Alcohol]], [[Eulogy virtues]], [[Lipoprotein(a)]], [[Slaap]], [[Stability]], [[Lifespan]], [[Fast death vs slow death]], [[VO2 max]], [[Rucking]], [[ApoB]], [[Eiwit]], [[Hazard ratio]], [[Trauma]], [[Compound interest]]
+[[Lipoprotein(a)]], [[VO2 max]], [[Zone 2 training]], [[Voeding]], [[All-cause mortality]], [[Fast death vs slow death]], [[Slaap]], [[Muscle mass]], [[Hormoonvervangende therapie]], [[Compound interest]], [[Intermittent fasting]], [[Trauma]], [[Maladaptive behavior]], [[Stability]], [[Alcohol]]

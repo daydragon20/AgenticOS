@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 19
 ---
 # Ultra-processed food
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 19 aflevering(en).*
 
 ## Hoe gasten het zien
 - Sterk bewerkt eten dat volgens Hari de aandacht schaadt door pieken en dalen in glucose en additieven. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]]
@@ -21,6 +21,8 @@ afleveringen: 17
 - Industrieel voedsel dat verzadigingssignalen ondermijnt; volgens Hari op zeven manieren, en mensen eten er gemiddeld 500 calorieën per dag meer door. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
 - Volgens Lustig geen voedsel omdat het noch groei noch verbranding stimuleert; vaak met toegevoegde suiker. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
 - Industrieel voedsel uit een pakje met meer dan vijf ingrediënten, additieven en conserveermiddelen; volgens hem 'het nieuwe tobacco'. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
+- Door voedseltechnologen ontworpen voedsel dat hormonale verzadigingssignalen omzeilt en dus makkelijk te veel gegeten wordt. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
+- Sterk bewerkt voedsel: Berry vindt bewerking dubbelzijdig, het is slecht als het vet, zout en snelheid van eten verhoogt en vezels en bioactieve stoffen verlaagt. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
 - Sterk bewerkte koolhydraten en suikers die de glucose omhoog jagen en de GKI in de risicozone brengen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 - Bewerkt voedsel zonder polyfenolen maar met toegevoegde suikers; levert in de VS 60% van de calorieën van volwassenen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -122,6 +124,11 @@ afleveringen: 17
 - Belastingen op sigaretten verlaagden het rokersaandeel in het VK van 50% (1970) naar ongeveer 17%; hij ziet daarin een model voor suiker- en ultrabewerkt-voedselbeleid. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:37:02`
 - Ultrabewerkt voedsel levert meer dan 50% van de calorieën in het VK en meer dan 60% in de VS; hij noemt minstens 32 aandoeningen die ermee samenhangen. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:38:05`
 - Hij schat dat het wegnemen van ultrabewerkt voedsel en meer noten, zaden, vette vis, fruit en groenten de jaarlijkse hartziektesterfte wereldwijd binnen een jaar zou kunnen halveren (20 naar 10 miljoen). De cijfers zijn een schatting zonder bron. ⚠️ — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:40:39`
+- Omgevingsstoffen (plastic, pesticiden, antibiotica, additieven, ultrabewerkt voedsel) kunnen darmbarrière, bloed-hersenbarrière en immuunsysteem verzwakken, waardoor mensen veel voedingsmiddelen minder goed verdragen. ⚠️ — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `23:59`
+- Ultrabewerkte voedingsmiddelen zijn zo ontworpen dat je ze te veel eet: ze omzeilen hormonale stopsignalen. Ongeraffineerde voeding zoals vlees, vis, eieren en fruit heeft verzadiging ingebouwd (vezel, water), dus je stopt vanzelf. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:12:09`
+- Bewerking is dubbelzijdig: het maakt voedsel veilig, houdbaar, lekker en handig, maar slaat door als het meer verzadigd vet en zout, minder vezels en bioactieve stoffen geeft en voedsel zo energiedicht maakt dat je het te snel eet. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `07:13`
+- Volledige verzadiging duurt ongeveer 10 tot 20 minuten; sterk bewerkte snacks worden hoger in de darm opgenomen, terwijl volkoren en noten lager komen waar meer verzadigingssignalen zitten. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `11:25`
+- Zacht bewerkt voedsel kan 50% sneller worden gegeten dan hard, onbewerkt voedsel. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `16:35`
 - Moderne leefomgeving (veel bewerkte koolhydraten, inactiviteit, stress, slechte slaap, blootstelling aan carcinogenen) beschadigt chronisch de mitochondrien bij mensen die genetisch nog paleolithisch zijn; dat verklaart hogere kankerpercentages in rijke landen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `30:27`
 - Besluitvorming hangt af van de prefrontale cortex (de volwassene in de kamer) die de impulsieve amygdala remt; ontsteking verzwakt die controle. Het wereldwijde ultrabewerkte dieet verhoogt ontsteking en dus mogelijk impulsief, eigenbelang-gedreven gedrag. ⚠️ — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `38:15`
 - Verborgen suiker: barbecuesaus en balsamicoglazuur 40 tot 50% suiker, een vetvrije Franse dressing 35%; 'vetvrij' of 'glutenvrij' op het etiket zegt niets over gezondheid. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `47:31`
@@ -133,4 +140,4 @@ afleveringen: 17
 - **Driestappenplan voor de lezer**: Weet wat UPF is. → Doe een audit van wat je regelmatig eet. → Maak bewuste keuzes en breng meer onbewerkt voedsel in. → Draag bij aan systeemverandering. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:13:41`
 
 ## Verwant
-[[Exercise]], [[Sleep]], [[Gut microbiome]], [[Insulin resistance]], [[Nutrition]], [[Intermittent fasting]], [[Depression]], [[Cortisol]], [[Satiety]], [[Fiber]], [[Addiction]], [[GLP-1]], [[Mitochondria]], [[Circadian rhythm]], [[Ketogenic diet]]
+[[Sleep]], [[Exercise]], [[Gut microbiome]], [[Insulin resistance]], [[Intermittent fasting]], [[Satiety]], [[Cortisol]], [[Nutrition]], [[Depression]], [[Ketogenic diet]], [[Fiber]], [[Addiction]], [[GLP-1]], [[Mitochondria]], [[Circadian rhythm]]

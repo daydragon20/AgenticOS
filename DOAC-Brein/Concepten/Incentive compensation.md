@@ -16,4 +16,4 @@ afleveringen: 1
 - Meten kan eerlijk en spelend: mystery shops twee keer per week met 120 punten en incentives die het advertentiebudget vervangen maken kwaliteit competitief. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]] `48:46`
 
 ## Verwant
-[[Freshness]], [[Mental health]], [[Operational leadership]], [[Relationships]], [[Mystery shopping]], [[Firing]], [[Technology in service]], [[Emotional connection]], [[Self-awareness]], [[Leadership]], [[Negative selling]], [[Career]], [[Internal promotion]], [[Trauma]], [[Word of mouth]]
+[[Mental health]], [[Focus]], [[Negative selling]], [[Emotional connection]], [[Vulnerability]], [[Feedback culture]], [[Therapy]], [[Relationships]], [[Internal promotion]], [[Firing]], [[Divorce]], [[Technology in service]], [[Shadow self]], [[Trauma]], [[Delivery]]

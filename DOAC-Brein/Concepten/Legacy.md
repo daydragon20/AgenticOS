@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 15
 ---
 # Legacy
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij hecht waarde aan wat vader en zoon samen hebben opgebouwd, als verhaal. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]]
@@ -18,6 +18,7 @@ afleveringen: 14
 - Hij wil dat zijn Kerstmuziek mensen nog generaties verbindt; 'rijk' zijn is geloof, familie en vrienden. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - Wat je doorgeeft aan mensen telt voor Henry zwaarder dan trofeeën. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
 - Hij wil dat zijn zoon zich herinnert dat hij mensen goed behandelde en zonder voorsprong succes had. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
+- Zorgen om hoe je over meerdere generaties herinnerd wordt, motiveert om een toekomst te bouwen. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
 - De wereld beter achterlaten dan je hem aantrof. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 
 ## Advies
@@ -26,6 +27,7 @@ afleveringen: 14
 - **Maak muziek of werk dat je zelf goed vindt en waar je over jaren trots op bent, zonder je te laten sturen door of het scoort.** — Een hit die je zelf niet mooi vindt moet je eindeloos uitvoeren en blijft in je nalatenschap; legacy is langer dan je leven. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]] `51:07`
 - **Heel de trauma's van je ouders zodat je ze niet doorgeeft.** — Anders worden ze doorgegeven in een dominoeffect. — [[0134 - The Single Biggest Killer Of Relationships Lewis Howes]] `1:30:27`
 - **Laat mensen weten wat je ervaren hebt en wees eerlijk over je strijd.** — Het normaliseert strijd en maakt een groter verschil dan titels. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:49:27`
+- **Denk groot over je nalatenschap en schaam je niet voor ambitie.** — Wie een toekomst ziet gaat om nalatenschap geven. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `02:25:33`
 
 ## Inzichten
 - Joe's 'moonshot': The Body Coach opbouwen zodat het zonder hem door kan groeien en iemand het koopt, zodat hij niet de 'Mr Motivator' van deze tijd blijft. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `1:13:20`
@@ -50,4 +52,4 @@ afleveringen: 14
 - Poirier wil de wereld beter achterlaten; zijn stichting begon spontaan toen hij vechtspullen verkocht voor het gezin van een gedode agent en groeide uit tot de Good Fight Foundation. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:29:09`
 
 ## Verwant
-[[Parenting]], [[Therapy]], [[Resilience]], [[Work-life balance]], [[Depression]], [[Social media]], [[Purpose]], [[Communication]], [[Authenticity]], [[Childhood trauma]], [[Entrepreneurship]], [[People pleasing]], [[Mentorship]], [[Mental health]], [[Relationships]]
+[[Parenting]], [[Therapy]], [[Resilience]], [[Work-life balance]], [[Depression]], [[Social media]], [[Authenticity]], [[Entrepreneurship]], [[Communication]], [[Childhood trauma]], [[Purpose]], [[People pleasing]], [[Mentorship]], [[Mental health]], [[Relationships]]

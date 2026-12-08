@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 12
 ---
 # Fiber
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vezels vertragen opname, verhogen verzadiging en zijn een van de drie getallen die Yeo adviseert. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -14,6 +14,8 @@ afleveringen: 10
 - Streef naar 30 gram per dag; gemiddeld wordt nu ongeveer 15 gram gegeten. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]]
 - Plantaardige vezel die we zelf niet kunnen verteren; microben breken ze af. Elke plant heeft unieke vezels en voedt andere microbenfamilies. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]]
 - Voedsel voor darmbacterien, dat korteketenvetzuren oplevert; wordt bij bewerking (sap, vriezen) uit voedsel gehaald. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
+- Vezel uit groenten en hele vruchten die in de dunne darm een beschermend viskeus netwerk vormt en zo de opname van glucose vertraagt. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]]
+- Voedsel voor het microbioom; de meeste mensen halen te weinig. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
 - Bindt cholesterol en verlaagt het mee; ook handig onderweg als groente schaars is. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 
 ## Advies
@@ -40,6 +42,8 @@ afleveringen: 10
 - **Eet meer vezels, richting 25 gram per dag of meer.** — Vezels voeden diverse darmbacterien, versterken de darmbarriere en leveren butyraat dat ontsteking remt. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:24:20`
 - **Eet vezelrijk en plantaardig en leef gezond voor een goed microbioom.** — Dit is wat werkt; consumententests zijn te voorlopig. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:05:38`
 - **Verwijder simpele suikers uit je voeding.** — Voorkomt glucosepieken, ontsteking en insulineresistentie. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:08:36`
+- **Begin elke maaltijd met een groentestarter en eet de rest daarna gewoon.** — Dat is het belangrijkste onderdeel van de volgorde-hack en al genoeg voor een groot effect. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `03:36`
+- **Eet veel vezels en wissel plantaardig voedsel af.** — Het microbioom leeft van vezels en bepaalt mede de estrogeenspiegels en bloedsuikerstabiliteit. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `59:07`
 - **Probeer meer vezels en minder stress als eerste stap bij verhoogd cholesterol, onder begeleiding van je arts.** — Vezels binden cholesterol; stress en CRP drukken markers omhoog. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 - **Splits correctie van tekorten van prestatieverbeteraars in je supplementenbeleid.** — Verschillende doelen, verschillende rol. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:41:43`
 
@@ -78,6 +82,9 @@ afleveringen: 10
 - Vezels worden door bacterien omgezet in korteketenvetzuren zoals butyraat, die het immuunsysteem dempen; gebrek hieraan hielp verklaren waarom covid erger was bij mensen met metabool syndroom. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:25:22`
 - De industrie perst en vriest fruit tot sap omdat de vezels kapotgaan bij bevriezen; zo wordt een bederfelijk voedingsmiddel een opslagbare handelswaar. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:26:27`
 - Microbioom: er is verband tussen bacteriesoorten, aandoeningen en voeding, maar manipuleren met pre- en probiotica is nauwelijks bewezen; vezels correleren met betere gezondheid, maar of een prebiotisch supplement hetzelfde doet is onbekend. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:04:04`
+- Vezels uit groenten vormen, als ze eerst aankomen, een viskeus netwerk op de darmwand. Glucose uit later gegeten pasta komt daardoor veel langzamer in het bloed, dus een lagere piek bij dezelfde maaltijd. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `05:40`
+- Fruit is door mensen eeuwenlang zoeter, sappiger en makkelijker eetbaar gekweekt (vroegere bananen waren klein, zaadrijk en zuur), maar blijft de beste keuze als je iets zoets wilt door de vezels. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `16:10`
+- Als je fruit sapt, blendt, droogt of puree maakt, verlies je de beschermende vezels en krijg je de suiker razendsnel binnen. Een glas appelsap bevat de suiker van ongeveer twee appels en is in seconden gedronken. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `17:43`
 - Een cliënt met totaal cholesterol 347 ging naar 223 met meer vezels en forse stressreductie, en CRP van 2 naar 0,2; van 223 naar 163 kwam er een statine van zijn medisch team bij. Leefstijl én geneeskunde samen werkten beter dan één van beide. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
 ## Protocollen
@@ -93,4 +100,4 @@ afleveringen: 10
 - **Cholesterol-aanpak van een cliënt (voorbeeld)**: Meer vezels eten. → Forse stressreductie. → Controleer CRP en cholesterol (347 naar 223; CRP 2 naar 0,2). → Daarna via zijn medisch team een statine (naar 163). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
 ## Verwant
-[[Protein]], [[Sleep]], [[Ultra-processed food]], [[Muscle mass]], [[Insulin resistance]], [[Inflammation]], [[Mitochondria]], [[Gut microbiome]], [[Added sugar]], [[Intermittent fasting]], [[Exercise]], [[Calorie counting]], [[Dopamine]], [[Circadian rhythm]], [[Sarcopenia]]
+[[Sleep]], [[Protein]], [[Mitochondria]], [[Insulin resistance]], [[Inflammation]], [[Gut microbiome]], [[Ultra-processed food]], [[Muscle mass]], [[Intermittent fasting]], [[Calorie counting]], [[Insulin]], [[Circadian rhythm]], [[Vitamin D]], [[Calorie]], [[Added sugar]]

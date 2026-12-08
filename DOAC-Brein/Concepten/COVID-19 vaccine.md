@@ -25,4 +25,4 @@ afleveringen: 1
 - Traditionele vaccins hebben volgens hem een ernstige-schadepercentage van 1 tot 2 per miljoen, na jaren veiligheidstests. ⚠️ — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:00:05`
 
 ## Verwant
-[[Heart disease]], [[Added sugar]], [[Exercise]], [[Loneliness]], [[Informed consent]], [[Conflict of interest]], [[Chronic inflammation]], [[Social connection]], [[Sleep]], [[Saturated fat]], [[Absolute risk reduction]], [[Insulin resistance]], [[Statin]], [[Mediterranean diet]], [[Myocardial infarction]]
+[[Cholesterol]], [[Mediterranean diet]], [[Cardiac arrest]], [[LDL cholesterol]], [[Sleep]], [[Fasting]], [[Myocardial infarction]], [[Meditation]], [[Added sugar]], [[Relative risk reduction]], [[Exercise]], [[Pharmaceutical industry]], [[Statin]], [[Metabolic syndrome]], [[Informed consent]]

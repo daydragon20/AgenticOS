@@ -21,4 +21,4 @@ afleveringen: 1
 - **Chimp in de hand houden voor werk**: Zeg voor je naar je werk gaat: nu geen mening → Beloof hem tijd om uit te praten bij thuiskomst → Laat hem thuis uitpraten tot hij moe is — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:34:22`
 
 ## Verwant
-[[Laughter]], [[People pleasing]], [[Peer pressure]], [[Chimp model]], [[Grief]], [[Gremlin and goblin]], [[Emotion regulation]], [[Criticism]], [[Acceptance]], [[Assertiveness]], [[Motivation]], [[Parenting]], [[Self-compassion]], [[Cognitive dissonance]], [[Values]]
+[[Assertiveness]], [[Belief system]], [[Commitment]], [[Habit formation]], [[People pleasing]], [[Social media]], [[Emotion regulation]], [[Relationship with self]], [[Chimp model]], [[Brain development]], [[Cognitive dissonance]], [[Criticism]], [[Trauma]], [[Parenting]], [[Laughter]]

@@ -22,4 +22,4 @@ afleveringen: 2
 - Een langzame COMT-variant ('worrier') geeft: 's nachts lichaam moe maar geest wakker, neiging tot worst-case denken, baseline-stressniveau 6 in plaats van 2, overreactie op kleine prikkels. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `18:10`
 
 ## Verwant
-[[Cortisol]], [[Circadian rhythm]], [[Vitamin D3]], [[Homocysteine]], [[Sleep]], [[Catecholamine]], [[Insulin resistance]], [[ADHD]], [[Methylation]], [[MTHFR]], [[Breathwork]], [[Grounding]], [[Vitamin B12]], [[Folic acid]], [[Emotional regulation]]
+[[Sleep]], [[ADHD]], [[Vitamin D3]], [[Circadian rhythm]], [[Vitamin B12]], [[MTHFR]], [[Grounding]], [[Cortisol]], [[Catecholamine]], [[Homocysteine]], [[Insulin resistance]], [[Methylation]], [[Breathwork]], [[Folic acid]], [[Methylfolate]]

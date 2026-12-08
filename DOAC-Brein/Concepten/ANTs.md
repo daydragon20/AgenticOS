@@ -19,4 +19,4 @@ afleveringen: 1
 - Geef je geest een naam om psychologische afstand te nemen en ruis niet te geloven; gedachten zijn neuronale creaties en niet automatisch waar of nuttig. Gedachten komen van ouders, cultuur en trauma. — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `01:39:37`
 
 ## Verwant
-[[Cortisol]], [[Cerebellum]], [[Forgiveness]], [[Neuroplasticity]], [[Four circles]], [[ACE score]], [[Brain health]], [[Conscientiousness]], [[Progesterone]], [[Adenosine]], [[Brain envy]], [[Myelination]], [[Delayed gratification]], [[Brain types]], [[BRIGHT MINDS]]
+[[Delayed gratification]], [[Vitamin D]], [[Cerebellum]], [[Tiny habits]], [[ACE score]], [[Forgiveness]], [[Progesterone]], [[Myelination]], [[Conscientiousness]], [[Hormone disruptors]], [[Intermittent fasting]], [[Brain health]], [[Brain types]], [[Four circles]], [[Adenosine]]

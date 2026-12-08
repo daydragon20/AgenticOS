@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 16
 ---
 # Status
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Handelingen voor prestige of signalering geven kortdurende externe goedkeuring, geen blijvende vreugde. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]]
@@ -16,6 +16,9 @@ afleveringen: 12
 - Drijfveer van primaire pesters; ze winnen status door die van de ander af te breken. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]]
 - Ek zegt dat hij eigenlijk nooit voor status werkte maar voor erbij horen, en wel in een groep die hem om wie hij is waardeert. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
 - Rang in de groep gaf vroeger overlevingsvoordeel en beïnvloedt nu nog gezondheid en gedrag, ook als mensen het ontkennen. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]]
+- Mensen zijn gevoelig voor status; lagere gevoelde status toont zich in snelle, schichtige bewegingen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
+- Een nulsomspel waarin we nog altijd strijden, bijvoorbeeld via geld. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
+- Het verlangen om gezien te worden; drijft veel uitgaven en werken. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
 - Wie boven of onder staat; samen met angst en affiliatie (erbij horen) drijft het veel keuzes. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
 ## Advies
@@ -24,6 +27,8 @@ afleveringen: 12
 - **Geef status weg aan mensen om je heen.** — Status is waardevoller dan geld voor de meesten en kost niets; een hogere titel kan ook hun carrière helpen. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `1:21:06`
 - **Voorkom dat je suïcidale gedachten alleen draagt na een statusverlies.** — Plotseling statusverlies maakt kwetsbaar; Storr maakte dat zelf mee na terugkeer uit Australië. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `1:35:30`
 - **Neem bij succes de titel, niet alleen het geld.** — Titel signaleert status naar buiten en helpt toekomstige carrièrestappen. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `1:13:53`
+- **Vertrouw niet op geld om aantrekkelijk te zijn; bouw faam of zichtbaarheid op in een kleine groep.** — Geld is een proxy; faam trekt aandacht op elk niveau. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `42:09`
+- **Beweeg rustiger en neem een open houding aan.** — Het stuurt je gevoel via de lichaam-brein-loop en signaleert veiligheid. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `32:35`
 
 ## Inzichten
 - Ali koos geneeskunde deels voor prestige, een verhaal dat hij uit zijn omgeving had opgenomen (arts, advocaat of ingenieur waren de enige zichtbare opties). Hij merkt dat een deel van hem nog steeds optimaliseert voor 'oud-wereld prestige' in plaats van geluk, en zijn moeder gebruikt prestige als argument om hem terug te halen. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `06:11`
@@ -69,10 +74,25 @@ afleveringen: 12
 - Mensen met lagere status hebben slechtere gezondheid, ook in landen met universele zorg; hogere status leeft langer. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `39:29`
 - Vluchten met een eersteklascabine hebben vier keer meer 'air rage', en negen keer meer als economypassagiers door de eerste klas moeten lopen. Statussignalen veroorzaken agressie. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]] `40:31`
 - De drijfveer achter technologie is volgens Mo geld, niet het verbeteren van het menselijk leven, en dat geld komt uit onzekerheid of ego. Ook status zoeken is menselijk (de vraag is welke plek in de stam je wilt: rijkste of vriendelijkste). — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:57:05`
+- Geld is een aantrekkingsproxy: je hebt het niet nodig om aandacht of seks te krijgen. Het meest werkt faam (renown) op elk niveau; als hoofdrolspeler op een klein podium was Orion de 'contextual alpha', maar dat leverde alleen kortstondige aantrekking op, geen langdurige relaties. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `41:39`
+- Een knappe partner geeft een man automatisch status, omdat anderen aannemen dat zij elke man kon krijgen. Bij vrouwen is waarde zichtbaarder (uiterlijk); de waarde van een man is onzichtbaar tenzij hij die laat zien, dus 'onzichtbare' mannen worden niet benaderd. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:02:04`
+- Het gangbare advies 'wees geïnteresseerd in de ander' negeert status: oprechte interesse zonder uitstraling levert nog geen goede eerste indruk op. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `17:33`
+- Prey vs. predator: schichtige oogbewegingen en handen die in en uit zakken tonen angst; rustiger bewegen signaleert veiligheid en status, zonder energie te verlagen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `27:53`
+- Wie zich laag in de status voelt, kijkt alleen met de ogen; wie comfortabel is draait hoofd en lichaam mee en kan betrapt worden zonder angst. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `32:04`
+- Met macht en succes schijnen mensen minder helder; je moet leren onderscheiden wie je mag om wie je bent en wie om je status of geld, en minder 'schijnen' om grenzen te vermijden werkt averechts. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `46:06`
+- Rijkere en hoger opgeleide mensen zien hun buren minder omdat ze alles kunnen uitbesteden. Armere mensen leven in netwerken van wederzijdse afhankelijkheid (gereedschap lenen, op kinderen en huisdieren letten) en zijn daarom tevredener over hun vriendschappen, al zijn rijken over het geheel gelukkiger. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `16:27`
+- Mensen zijn een uniek samenwerkend dier doordat informatie delen niets kost, maar we blijven nulsomdieren bij status. Geld is de makkelijkste zichtbare route naar status, waardoor wie rijker is dan jij gelukkiger is, maar iedereen samen niet. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `18:59`
+- Seksuele selectie is een nulsom statusspel: mannen concurreren met mannen om gekozen te worden, vrouwen met vrouwen. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `21:03`
+- Vrouwen hebben 'sexual plasticity': ze kunnen in heel verschillende mannen verliefd worden. Partners van rijke, beroemde mannen komen uit alle sociale lagen (een serveerster kan een rockster krijgen), maar andersom zelden. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `28:48`
+- Macht komt bij mensen niet alleen door stoer en eng zijn, maar ook door vriendelijk zijn voor je netwerk, want iedereen is kwetsbaar als hij slaapt. Regels voor machtsvertoon verschillen per cultuur: in collectivistische culturen is bescheidenheid een machtssignaal. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:13:41`
+- Mensen met veel status dragen minder merkkleding: ze hebben de statuswedstrijd al gewonnen en een designertas zou zelfs een tegensignaal zijn. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:15:45`
+- Geld uitgeven aan ervaringen maakt gelukkiger dan aan spullen: spullen zijn een onwinbare statusrace, ervaringen worden deel van wie je bent, zeker met vrienden. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:31:14`
+- Adam Smith: mensen werken harder dan nodig voor eten en onderdak, om gezien te worden; ook Harvey Firestone beschreef het kopen van te grote huizen als statusdrang. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `34:26`
+- Concurrentie zit in ons DNA, het gaat om beter zijn dan de ander; mensen kunnen zich daaruit terugtrekken maar het verdwijnt niet. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `2:07:42`
 - Een groter bedrijf (250 in plaats van 75 mensen) levert vooral een andere status op; je moet beslissen of die de prijs waard is. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `22:21`
 - Shake Shack stapte over van frisse kriebelfrietjes naar vers gesneden frietjes om critici te behagen; resultaat was slecht en ze keerden terug. Les: luister naar het publiek waarvoor je het doet, niet de critici die je status geven. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `34:45`
 - Drie krachten sturen ons: angst (vrijheid van angst), affiliatie en status. Wie ze benoemt, kan het stille 'maar' ontcijferen, bijvoorbeeld een auto kopen om niet meer die jongen aan de schooltafel te zijn. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `39:54`
 - Je authentieke zelf verandert door de beloftes die je maakt en de mensen om je heen; Godin accepteerde jaren lagere status om te worden wie hij wilde zijn; maak van een hobby geen werk, wel van je werk een hobby. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:34:11`
 
 ## Verwant
-[[Hedonic adaptation]], [[Authenticity]], [[Gratitude]], [[Regret]], [[Anxiety]], [[Communication]], [[Parenting]], [[Relationships]], [[Imposter syndrome]], [[Resilience]], [[Insecurity]], [[Accountability]], [[Self-esteem]], [[Loneliness]], [[Leadership]]
+[[Communication]], [[Authenticity]], [[Regret]], [[Anxiety]], [[Parenting]], [[Loneliness]], [[Resilience]], [[Gratitude]], [[Hedonic adaptation]], [[Self-esteem]], [[Trauma]], [[Leadership]], [[Marketing]], [[Relationships]], [[Imposter syndrome]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Amazon moet de beste plek ter wereld zijn om te falen: 9 van de 10 pogingen mislukken (Fire phone, a9.com) maar die ene betaalt voor alles. Netflix zei dat het te goed gaat als elke film een hit is; een hotel met alles uitverkocht prijst te laag; Spotify meet bewust zijn foutenpercentage. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:11:34`
 
 ## Verwant
-[[Dollar cost averaging]], [[Optionality]], [[Home ownership]], [[Overconfidence]], [[Risk]], [[Social comparison]], [[Time horizon]], [[Hedonic adaptation]], [[Storytelling]], [[Index fund]], [[Independence]], [[Compound interest]], [[Cash buffer]], [[Humility]], [[Expectations]]
+[[Cash buffer]], [[Complacency]], [[Independence]], [[Expectations]], [[Social comparison]], [[Risk]], [[Storytelling]], [[Humility]], [[Hedonic adaptation]], [[Compound interest]], [[Autonomy]], [[Dollar cost averaging]], [[Optionality]], [[Overconfidence]], [[Wealth]]

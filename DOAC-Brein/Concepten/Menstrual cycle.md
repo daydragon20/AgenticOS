@@ -1,16 +1,18 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 7
 ---
 # Menstrual cycle
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - 28-32 dagen, met een eerste helft (estrogeen) en tweede helft (progesteron); afstemmen van werk, eten en relaties op de cyclus. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
 - Aantal cycli in iemands leven bepaalt blootstelling aan oestrogeen en progesteron en dus borstkankerrisico. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]]
 - Regelmatig en voorspelbaar, meestal 24-35 dagen; de ovulatie volgt ~14 dagen voor de volgende menstruatie. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]]
 - Cyclus als ritme waar je leefstijl, vasten en werk op moet afstemmen; menstrueren ziet Pelz als ontgiften. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
+- De cyclus van ongeveer 28 dagen met een vruchtbaar venster van dag 9 tot 15, waarin lust, partnervoorkeur en gedrag van vrouwen meebewegen. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]]
+- 28-daagse cyclus (21-40 dagen is normaal) met een laagwaardige hormoonfase tot ovulatie en een hoogwaardige fase daarna, die brandstof, temperatuur, slaap en training beinvloedt. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
 - Het vrouwelijke lichaam scant voeding als veiligheidssignaal; te weinig eten kan de cyclus stilleggen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
 ## Advies
@@ -21,6 +23,10 @@ afleveringen: 5
 - **Laat je cyclus checken als die onregelmatig is of afwezig.** — Onregelmatige cyclus duidt op hormonale of ovulatieproblemen. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:34:17`
 - **Vrouwen: vast niet de week voor je menstruatie en eet dan meer glucose-vriendelijk.** — Progesteron heeft hogere glucose nodig en cortisol laag; vasten verhoogt cortisol en kan de cyclus laten wegblijven. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `51:32`
 - **Neem rust in de week voor je menstruatie bij brain fog, krampen of extreme prikkelbaarheid.** — Doorduwen in die week beschadigt het hormonale systeem; werkgevers krijgen er een beter functionerende werknemer voor terug. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `55:42`
+- **Leer als man hoe vrouwelijke hormonen werken, zodat je vrouwen niet als defecte mannen ziet.** — Het geeft empathie en voorkomt misverstanden over je partner. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:47:25`
+- **Eet na ovulatie meer koolhydraten voor zware training.** — Progesteron trekt glucose weg naar baarmoederslijmvlies en breekt spiermassa af. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:16:43`
+- **Pas training aan op hoe je je voelt (fysiek en mentaal 1-10) en plan je cyclus mee.** — Voorkomt zelfkritiek en overbelasting. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:18:17`
+- **Volg lengte en patroon van je bloeding en pauzeer bij veranderingen.** — Vroege indicator van lage energiebeschikbaarheid of perimenopauze, voor amenorroe en botverlies. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:21:57`
 - **Vast niet lang; sluit de eetdag 2-3 uur voor het slapen en eet 's ochtends.** — Lange vasten kunnen de cyclus uitschakelen en maken genoeg eten moeilijk. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `28:10`
 
 ## Inzichten
@@ -45,6 +51,19 @@ afleveringen: 5
 - Menstrueren is volgens Pelz ook ontgiften: menstruatiebloed bevat ftalaten, parabenen, forever chemicals en plastics; wie niet bloedt, ontgift dat niet. ⚠️ — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `52:34`
 - Een vrouwenlichaam is ritmisch; doorduwen in de week voor de menstruatie, wanneer energie laag is en je geprikkeld bent, beschadigt het hormonale systeem. Een beleid van drie vrije dagen per maand zonder uitleg ondersteunt dat. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `55:12`
 - Eén maaltijd per dag is volgens Pelz niet ideaal omdat het alleen een deel van het feast-famine-patroon nabootst; vrouwen die dit 90 dagen deden verloren hun cyclus en haar. Variatie in aantal maaltijden is beter. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:00:54`
+- Estrogeen stijgt rond dag 9 van de cyclus en piekt rond dag 14; het vruchtbare venster loopt van ongeveer dag 9 tot 15, waarin vrouwen meer zin in seks hebben, meer seks hebben en vaker masturberen. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `26:37`
+- Sims' eigen resultaten in een metabolisme-lab werden weggegooid omdat ze afweken van die van mannen, omdat ze in een andere cyclusfase zat. Mannen werden bestudeerd omdat hormoonschommelingen anders storen. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `05:14`
+- Warmteacclimatisatie verschilt: mannen kunnen 7 dagen achter elkaar sauna. Voor vrouwen hangt het af van de cyclus: in de hoge hormoonfase kan het 9 dagen achter elkaar; in de lage fase heb je een primer nodig (5 minuten erin, uit, weer erin). — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `08:18`
+- Oestrogeen maakt gewrichtsbanden slapper, daarom wordt rond ovulatie meer ACL-letsel vermoed; progesteron werkt anders op pezen. Dit is niet verwerkt in protocollen. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `31:51`
+- Geslachtshormonen gaan via de lever en gal in de darm, waar bepaalde bacterien ze heractiveren (second pass), zodat een diverse darmflora nodig is voor hormoonwerking. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `55:46`
+- Na ovulatie neemt insulineresistentie toe doordat progesteron glucose en aminozuren naar het baarmoederslijmvlies stuurt (rond dag 19-23 meest gevoelig). In perimenopauze neemt insulineresistentie toe door verwarring tussen systemen. Steeds meer cycli zijn anovulatoir, ook al is er een bloeding. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:11:58`
+- In de lage hormoonfase (dag 1 tot ovulatie ongeveer dag 12-13) zijn immuunsysteem en stressbestendigheid sterk en kun je koolhydraten en eiwit goed verwerken. Na ovulatie is er een brandstofverschuiving, 0,5 graden hogere kerntemperatuur en ongeveer 12 procent hogere eiwitbehoefte. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:15:41`
+- Gebruik subjectieve beoordeling van inspanning in plaats van te rekenen op de cyclus: scoreer fysiek en mentaal 1-10. Hoog fysiek en laag mentaal: goed opwarmen en kijken; allebei laag: techniek en herstel. Zo ontdek je eigen patronen. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:18:17`
+- Het sterkst ben je ongeveer dag 6 tot 13 (oestrogeen stijgt), het zwakst ongeveer dag 23 tot 28. De menstruatie zelf wordt door een ontstekingsreactie in gang gezet. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:20:51`
+- Een normale cyclus ligt tussen 21 en 40 dagen; het bloedpatroon is een eigen stressmeter. Veranderingen in lengte of bloedpatroon wijzen op te veel stress, te weinig eten of de perimenopauze. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:21:48`
+- Voor de menstruatie slapen vrouwen slechter door een hogere kerntemperatuur (progesteron) en veranderde melatonine door oestrogeen. Mannen hebben die schommeling niet; hun melatoninepiek ligt later. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:26:19`
+- Vrouwen kregen eerder een SSRI toegeschreven aan stress; nu herkennen artsen vaker perimenopauze. Tienermeisjes met onregelmatige cycli krijgen de pil 'als snoepjes'; onregelmatigheid is tot ongeveer 3 jaar na de eerste menstruatie normaal. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:38:07`
+- Het gesprek is voor iedereen: mannen die de cyclus en menopauze begrijpen hebben betere relaties met vrouwen in hun leven; gezondheidslessen over cyclus en overgang zijn uit scholen geschrapt. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:56:44`
 - Een gezond vetpercentage bij vrouwen is volgens de gast ongeveer 18-25%; essentieel vet is 10-13%. Zij stond op 11% bij een figure-wedstrijd, verloor haar menstruatie en kreeg hormonale problemen; ondertussen kreeg ze complimenten terwijl ze ongezond was. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `07:19`
 - Het vrouwelijk lichaam is gevoeliger voor voedselbeschikbaarheid: de eierstokken (ongeveer 100.000 mitochondriën per eicel) scannen of het veilig is zwanger te worden. Te vaak of te lang vasten kan een hongersignaal geven en de eisprong uitschakelen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `27:40`
 
@@ -52,6 +71,8 @@ afleveringen: 5
 - **Cyclus-plan voor partners**: Dag 1-2: geef haar ruimte → Dag 2-12: bespreek conflicten, ga uit, ze is verbaal en open → Dag 10-15: ovulatie, hoogste libido en creativiteit → Na dag 15: hormoondaling, wees vriendelijk → Dag 17-28: progesteron; wees extra zorgzaam, vermijd grote conflicten — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:10:26`
 - **Vruchtbaar venster berekenen**: Bepaal je gemiddelde cycluslengte (dag 1 = eerste bloedingsdag) → Trek 14 af voor de verwachte ovulatiedag → Het venster is de 5 dagen ervoor plus de ovulatiedag → Of: elke dag/om de dag seks zonder tracken bij regelmatige cyclus — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:16:02`
 - **Cyclussynchroon vasten voor vrouwen**: Eerste cyclushelft (estrogeen): vasten werkt goed en maakt insulinegevoelig. → Tijdens de ovulatie en daarna: eet meer maaltijden en geen langdurig vasten. → Week voor de menstruatie: niet vasten, glucose hoger houden, cortisol laag houden, extra rust. → Eén maaltijd per dag hooguit in de eerste ongeveer 10 dagen van de cyclus. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `50:29`
+- **Training op basis van gevoel (fysiek/mentaal)**: Scoreer fysiek en mentaal 1-10 voordat je traint → Fysiek hoog en mentaal laag: goed opwarmen en kijken of het terugkomt; anders niet zwaar of techniek → Beide laag: techniek- en herstelsessie, rustig onder de stang → Herken patronen over je cyclus en plan hard werk naar de lage hormoonfase (dag 6-13) en rust rond dag 21 en vlak voor de menstruatie — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:18:17`
+- **Warmte-acclimatisatie voor vrouwen**: Hoge hormoonfase: 9 dagen achter elkaar sauna, geen primer nodig → Lage hormoonfase: 5 minuten erin, eruit, weer erin; 9 dagen achter elkaar → Mannen kunnen 7 dagen achter elkaar — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `08:51`
 
 ## Verwant
-[[Insulin resistance]], [[Cortisol]], [[Intermittent fasting]], [[Progesterone]], [[Estrogen]], [[Menopause]], [[Sleep]], [[Continuous glucose monitor]], [[Ketone]], [[Microbiome]], [[Endocrine disruptors]], [[Magnesium]], [[Autophagy]], [[Vitamin D]], [[Feast-famine cycling]]
+[[Cortisol]], [[Insulin resistance]], [[Estrogen]], [[Intermittent fasting]], [[Menopause]], [[Sleep]], [[Vitamin D]], [[Progesterone]], [[Ketogenic diet]], [[PCOS]], [[Protein]], [[Microbiome]], [[Continuous glucose monitor]], [[Fasting]], [[Feast-famine cycling]]

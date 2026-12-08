@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Criticism
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Neem geen advies van mensen die het vanuit hun comfortzone geven; weeg kritiek op wie het zelf gedaan heeft. — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]]
@@ -12,6 +12,7 @@ afleveringen: 9
 - Kritiek raakt spelers altijd, zeker van pundits; veel spelers maskeren dat. Lingard leest niets online. — [[0214 - Jesse Lingard Reveals The Dark Reality Of Being A World Class Football Pl]]
 - Kritiek op creatief werk voelt als persoonlijke afwijzing en kan jarenlang pijn blijven doen. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]]
 - Constructieve kritiek houdt het ego in toom; trollen vindt hij ongezond. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]]
+- Een probleem toeschrijven aan een karakterfout van de partner. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
 - Kritiek doet hem niet pijn en verandert zijn gedrag niet, maar hij gebruikt het om te zien wat nog te verbeteren is. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
 
 ## Advies
@@ -21,6 +22,7 @@ afleveringen: 9
 - **Gebruik afleiding of rust na een negatieve recensie en weet dat het slijt.** — Het is een persoonlijke afwijzing; hij kijkt er met de jaren minder zwaar tegenaan. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]] `33:51`
 - **Ga na een dip door kritiek of afwijzing niet dagen blijven malen; merk het op en stop ermee.** — Het haalt je een paar dagen uit je leven en maakt je afwezig voor je naasten. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]] `36:25`
 - **Bouw veerkracht op en leer van fouten en kritiek.** — Dit is volgens Whitehall een kerncomponent van succes in comedy. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]] `1:03:28`
+- **Praat over wat je voelt ('ik voel me vernietigd, leeg, verlaten') in plaats van de partner te beschuldigen.** — Vermijdt kritiek en minachting. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:02:51`
 
 ## Inzichten
 - Externe kritiek is voor Jake moeilijker te dragen dan eigen falen, omdat hij oprecht wil dat mensen er beter van worden; dat hij zich om één negatieve reactie bekommert, hangt volgens Steven samen met dat hij een goed mens is. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `17:04`
@@ -41,6 +43,7 @@ afleveringen: 9
 - Creatief werk uitbrengen is inherent pijnlijk én mooi, vergelijkbaar met geboorte. Hoe persoonlijker het werk, hoe hoger de hoogtepunten en hoe lager de dalen. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]] `34:22`
 - Een trol, slechte recensie of afwijzing kan hem een paar dagen uit balans brengen; hij is gevoeliger dan hij laat zien en is dan mentaal afwezig bij zijn partner en vrienden. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]] `36:25`
 - Wie om applaus geeft, geeft ook om boegeroep; je kunt niet alleen het ene voelen. Constructieve kritiek houdt het ego in toom. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]] `39:02`
+- Criticism richt zich op een persoonlijkheidsfout ('je bent lui, onattent'); contempt is superioriteit met walging, sarcasme en spot, vooral in het openbaar. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:22:43`
 - Zijn vader wees na een wedstrijd met twee of drie doelpunten juist op wat slechter ging. Daardoor leerde Fernandes jong met kritiek omgaan: het doet geen pijn, verandert zijn gedrag niet, maar laat hem zien wat te verbeteren valt. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `03:38`
 - Roy Keane zou een quote van hem hebben omgedraaid; Fernandes zegt dat hij alleen kritiek accepteert, maar niet dat iemand beweert dat hij iets zei wat hij niet zei. Hij benadrukt dat zijn spelstijl (kansen creëren) al zes jaar hetzelfde is. ⚠️ — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `1:07:07`
 - Hoe je ook speelt, je wordt altijd bekritiseerd: schiet je, dan pas je te weinig; geef je assists, dan schiet je te weinig. Je moet dus niet om de balans van anderen draaien. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `1:08:09`
@@ -51,4 +54,4 @@ afleveringen: 9
 - **Perspectiefoefening bij kritiek**: Merk dat een negatief verhaal of kritiek in je hoofd blijft hangen. → Stel je voor dat alle acht miljard mensen publiek zeggen dat je waardeloos bent. → Vergelijk dat met je ouders verliezen bij een ongeluk. → Concludeer dat het kleiner is en laat het los; doe dit voor het slapengaan en direct na het wakker worden. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]] `26:22`
 
 ## Verwant
-[[Resilience]], [[Social media]], [[Parenting]], [[Leadership]], [[Anxiety]], [[Happiness]], [[Entrepreneurship]], [[Communication]], [[Motivation]], [[Self-awareness]], [[Authenticity]], [[Regret]], [[Focus]], [[Competition]], [[Purpose]]
+[[Resilience]], [[Social media]], [[Parenting]], [[Entrepreneurship]], [[Communication]], [[Anxiety]], [[Happiness]], [[Leadership]], [[Authenticity]], [[Focus]], [[Regret]], [[Motivation]], [[Self-awareness]], [[Self-esteem]], [[Assertiveness]]

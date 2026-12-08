@@ -13,4 +13,4 @@ afleveringen: 1
 - Als enige zwarte kind op set voelde hij zich anders; dat gaf hem niet een chip op de schouder maar de honger om voor anderen een omgeving te scheppen waarin ze zich op hun gemak voelen. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `18:12`
 
 ## Verwant
-[[Zelfkennis]], [[Relatie]], [[Geld]], [[Klasse]], [[Ego]], [[Roem]], [[Identiteit]], [[Trigger]], [[Leiderschap]], [[Zelfliefde]], [[Shadow work]], [[Therapie]], [[Familie en cultuur]], [[Carrière]], [[Manifesteren]]
+[[Familie en cultuur]], [[Zelfkennis]], [[Ouderlijke invloed]], [[Veiligheid]], [[Vooroordeel]], [[Intrinsieke motivatie]], [[Mentorschap]], [[Intentie versus impact]], [[Klasse]], [[Trigger]], [[Cancel culture]], [[Teambuilding]], [[Controle]], [[Immigrantenouders]], [[Leiderschap]]

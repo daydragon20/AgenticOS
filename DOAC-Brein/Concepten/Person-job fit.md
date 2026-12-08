@@ -20,4 +20,4 @@ afleveringen: 1
 - Competentie kan een duivelse valstrik zijn: je krijgt een A en haat het werk. Het 'wat' (je dagelijkse activiteiten) wint het van het 'wie' en het 'waarom'. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:01:50`
 
 ## Verwant
-[[Manager]], [[Red threads]], [[Check-in]], [[Communicatie & invloed]], [[Love at work]], [[Ouderschap & opvoeding]], [[Feedback]], [[Peter principle]], [[Growth mindset]], [[Marketing & sales]], [[Carrière & werk]], [[Employee engagement]], [[Meditation]], [[Open-ended questions]], [[Relationship]]
+[[Weakness]], [[Strengths]], [[Teams]], [[Red threads]], [[Peter principle]], [[Employee engagement]], [[Active listening]], [[Meditation]], [[Theory X and Y]], [[Check-in]], [[Relationship]], [[Feedback]], [[Flow]], [[Burnout]], [[Love at work]]

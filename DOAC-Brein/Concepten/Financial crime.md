@@ -16,4 +16,4 @@ afleveringen: 1
 - Professionele criminelen zagen het sluiten van een rekening als bedrijfskosten; de amateurs reageerden woedend. Machine learning en samenwerking met politie ontmaskerden een brandstofhandel-ring en mensenhandelaars aan de hand van uitgavenpatronen. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `1:29:18`
 
 ## Verwant
-[[Compartmentalization]], [[Naivety]], [[Mental health]], [[Purpose]], [[Relationships]], [[Customer service]], [[Feedback]], [[Press]], [[Safety]], [[Sleep]], [[Fundraising]], [[Authenticity]], [[Parenting]], [[Leadership]], [[Co-founder]]
+[[Cryptocurrency]], [[Authenticity]], [[Mental health]], [[Organizational politics]], [[Press]], [[Investor relations]], [[Sleep]], [[Emotional detachment]], [[Vulnerability]], [[Risk taking]], [[Safety]], [[Relationships]], [[Naivety]], [[Product-market fit]], [[Customer service]]

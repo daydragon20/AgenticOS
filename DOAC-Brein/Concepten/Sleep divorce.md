@@ -22,4 +22,4 @@ afleveringen: 1
 - **Slaapscheiding als experiment**: Bespreek eerlijk dat het geen blijvende keuze is → Probeer een week tot 10 dagen → Zeg welterusten, kus en knuffel in bed, ga daarna apart slapen → Of probeer de Scandinavische methode met twee bedden naast elkaar — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `23:15`
 
 ## Verwant
-[[Circadian rhythm]], [[Alcohol]], [[Obesity]], [[Sleep inertia]], [[Sleep]], [[Melatonin]], [[Alzheimer's disease]], [[Parenting]], [[Sleep deprivation]], [[Adenosine]], [[Creativity]], [[Sleep hygiene]], [[Napping]], [[Caffeine]], [[Sleep debt]]
+[[Glymphatic system]], [[Blue light]], [[Deep sleep]], [[Sleep]], [[Sleep deprivation]], [[Longevity]], [[Insomnia]], [[Circadian rhythm]], [[Productivity]], [[Sleep inertia]], [[Sleep debt]], [[Meditation]], [[Parenting]], [[Trauma]], [[Anxiety]]

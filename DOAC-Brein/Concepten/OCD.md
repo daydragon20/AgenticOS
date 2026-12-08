@@ -1,13 +1,14 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # OCD
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - Rituelen (13 keer een foto kussen, een vast gebed, de telefoon pas op een kwartier uitzetten) en een obsessie met zonsopgang en tijd, naast de kankergedachten. — [[0127 - Jaackmaate The Untold Story Of My Battle With Health Anxiety & OCD]]
+- Als kind moest alles in de kamer perfect staan om zich veilig te voelen; het komt terug bij stress. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 
 ## Advies
 - **Zoek hulp (therapie, een arts of een werkboek) als je gezondheidsangst of OCD hebt, ook al durft Jack dat zelf niet.** — Hij weet dat het goed is, maar kan het zelf niet. — [[0127 - Jaackmaate The Untold Story Of My Battle With Health Anxiety & OCD]] `1:13:19`
@@ -21,4 +22,4 @@ afleveringen: 1
 - De nachten zijn het ergst: hij ziet zonsopgang als een eierwekker en zit vast in een cirkel van angst en tijdsrituelen (de telefoon pas uit op het kwartier). — [[0127 - Jaackmaate The Untold Story Of My Battle With Health Anxiety & OCD]] `1:16:26`
 
 ## Verwant
-[[Arrival fallacy]], [[Alcohol]], [[Purpose]], [[Comedy]], [[Parental relationship]], [[Anger]], [[Boundaries]], [[Sleep]], [[Podcasting]], [[Authenticity]], [[Fatherhood]], [[Career]], [[Imposter syndrome]], [[Self-deprecating humor]], [[Health anxiety]]
+[[Sleep]], [[Social media]], [[Imposter syndrome]], [[Authenticity]], [[Health anxiety]], [[Content creation]], [[Self-deprecating humor]], [[Therapy]], [[Podcasting]], [[Overjustification effect]], [[Freedom]], [[Fatherhood]], [[Comedy]], [[Parental relationship]], [[Alcohol]]

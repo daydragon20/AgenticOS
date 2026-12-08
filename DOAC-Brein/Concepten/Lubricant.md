@@ -17,4 +17,4 @@ afleveringen: 1
 - Smering verschilt per persoon door genetica, leeftijd, hormonen en medicatie; andere oorzaken van pijn zijn hormonale veranderingen in de vestibule, bekkenbodemdisfunctie en endometriose. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `15:35`
 
 ## Verwant
-[[Cortisol]], [[Penile health]], [[Mindfulness]], [[Foreplay]], [[Relationships]], [[Ouderschap & opvoeding]], [[Masturbation]], [[Post-nut clarity]], [[Sleep]], [[Pornography]], [[Squirting]], [[Pelvic floor]], [[Endocrine disruptors]], [[Testosterone]], [[Spontaneous desire]]
+[[Sleep]], [[Sex education]], [[Voeding]], [[Orgasm]], [[Relationships]], [[Sexual communication]], [[Refractory period]], [[Masturbation]], [[Post-nut clarity]], [[Trauma]], [[Spontaneous desire]], [[Sex therapy]], [[Erectile dysfunction]], [[Sperm count]], [[Clitoris]]

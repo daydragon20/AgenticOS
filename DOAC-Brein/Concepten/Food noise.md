@@ -13,4 +13,4 @@ afleveringen: 1
 - Dopamine werkt het best tijdens het zoeken en de uitdaging, niet bij de winst; honger is breder dan eten en heeft met beloning te maken. GLP-1 dempt volgens Moore die 'ruis' (food noise) zodat mensen voor het eerst controle over eten ervaren. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:24:39`
 
 ## Verwant
-[[Sarcopenia]], [[Circadian rhythm]], [[Risk-reward ratio]], [[Fertility]], [[PCOS]], [[Metabolic dysfunction]], [[Psoriatic arthritis]], [[Semaglutide]], [[Compounding pharmacy]], [[Protein]], [[Insulin resistance]], [[Epigenetics]], [[Bioidentical hormone replacement]], [[Gut microbiome]], [[Leptin resistance]]
+[[Strength training]], [[Addiction]], [[Fertility]], [[Neuroinflammation]], [[Circadian rhythm]], [[Compounding pharmacy]], [[Gut microbiome]], [[Peptide]], [[Heat shock proteins]], [[Microdosing]], [[Metabolic dysfunction]], [[Leptin resistance]], [[Risk-reward ratio]], [[GLP-1]], [[Semaglutide]]

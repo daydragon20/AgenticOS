@@ -41,4 +41,4 @@ afleveringen: 5
 - **Stoïsche vraag bij tegenslag**: Bepaal of wat er gebeurde binnen je controle ligt (eigen gedachten en daden) of daarbuiten → Is het daarbuiten, vraag dan hoe dit ding toch oké kan zijn → Laat die gedachte echt doordringen en zeg het niet alleen — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]] `1:14:28`
 
 ## Verwant
-[[Relationships]], [[Happiness]], [[Gratitude]], [[Mindfulness]], [[Grief]], [[Artificial intelligence]], [[Acceptance]], [[Leadership]], [[Resilience]], [[Unconditional love]], [[Social media]], [[Goal setting]], [[Meaning]], [[Emotional regulation]], [[Self-awareness]]
+[[Gratitude]], [[Relationships]], [[Happiness]], [[Social media]], [[Artificial intelligence]], [[Grief]], [[Resilience]], [[Mindfulness]], [[Acceptance]], [[Leadership]], [[Unconditional love]], [[Goal setting]], [[Meaning]], [[Emotional regulation]], [[Self-awareness]]

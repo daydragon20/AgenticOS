@@ -13,4 +13,4 @@ afleveringen: 1
 - AI is net als lezen, schrijven en rekenen een basisvaardigheid voor ondernemers; daarbovenop heb je domeinkennis nodig. Mikpunt: een nieuw product of dienst maken, of een bestaande radicaal goedkoper en beter, bijvoorbeeld iets dat het werk van een miljoen accountants doet voor $10 per maand. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `38:26`
 
 ## Verwant
-[[Preferred stock]], [[Purpose]], [[Engineering]], [[Real estate]], [[Exercise]], [[Artificial intelligence]], [[First-mover advantage]], [[Credibility]], [[Social environment]], [[Digital transformation]], [[S-curve]], [[Time horizon]], [[Attitude]], [[Free market]], [[Capital asset]]
+[[Preferred stock]], [[Long-termism]], [[Focus]], [[Digital channels]], [[S-curve]], [[Virality]], [[Applied statistics]], [[Bitcoin]], [[Moat]], [[Credibility]], [[Convertible bond]], [[Product-market fit]], [[Keeping promises]], [[Compound interest]], [[Entrepreneurship]]

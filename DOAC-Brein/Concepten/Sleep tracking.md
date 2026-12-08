@@ -14,4 +14,4 @@ afleveringen: 1
 - De statistieken over slaapproblemen zijn volgens haar minder exact dan ze lijken; we registreren meer, en de angst en tracking van slaap heeft de laatste jaren een toename van hulpvragen veroorzaakt. ⚠️ — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]] `33:06`
 
 ## Verwant
-[[Circadian rhythm]], [[Mental health]], [[Sleep drive]], [[Lucid dreaming]], [[Sleep opportunity]], [[Sleep restriction therapy]], [[Sleep]], [[Sleep hygiene]], [[CBT for insomnia]], [[Caffeine]], [[Sleep debt]], [[Anxiety]], [[Sleeping pills]], [[Melatonin and cortisol]], [[Longevity]]
+[[Mindset]], [[Melatonin and cortisol]], [[Mental health]], [[Sleep opportunity]], [[Routine]], [[Sleep]], [[Sleeping pills]], [[Longevity]], [[Insomnia]], [[Circadian rhythm]], [[Sleep restriction therapy]], [[Sleep drive]], [[Wake time]], [[Sleep debt]], [[Anxiety]]

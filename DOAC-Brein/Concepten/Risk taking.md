@@ -127,4 +127,4 @@ afleveringen: 19
 - **De 900 leren: voortgang in kleine, geïsoleerde stappen**: Ontdek eerst waar je in de lucht bent (jaren van pogingen) → Controleer snelheid en afzet (snap) en je zicht op de landingszone → Test aanpassingen aan je gewicht: eerst te ver naar voren, dan te ver naar achteren, dan het verschil splitsen → Herhaal tot het regelmatig lukt — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `51:41`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Purpose]], [[Parenting]], [[Leadership]], [[Failure]], [[Happiness]], [[Entrepreneurship]], [[Work-life balance]], [[Relationships]], [[Hiring]], [[Delegation]], [[Creativity]], [[Imposter syndrome]], [[Sleep]]
+[[Resilience]], [[Mental health]], [[Parenting]], [[Purpose]], [[Leadership]], [[Failure]], [[Entrepreneurship]], [[Happiness]], [[Work-life balance]], [[Relationships]], [[Hiring]], [[Imposter syndrome]], [[Creativity]], [[Delegation]], [[Sleep]]

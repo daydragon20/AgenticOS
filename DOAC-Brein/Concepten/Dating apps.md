@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 11
 ---
 # Dating apps
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Leveren oneindig veel opties maar weinig duurzame relaties; vrouwen krijgen er meer keuzecontrole. — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]]
@@ -14,6 +14,9 @@ afleveringen: 8
 - Geven de illusie van onbeperkte keuze en leiden tot oppervlakkige afwijzing. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
 - Platforms waar een kleine groep aantrekkelijke mannen veel aandacht krijgt en veel mannen niets, zonder pheromonen of vibe. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
 - Platformen waarop vooral de top van aantrekkelijke, welvarende mannen succes heeft, wat de gevoelens van onbehagen versterkt. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
+- Een gereedschap dat een strategie en massale actie vraagt; casual gebruik leidt tot frustratie. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]]
+- Ongeveer 20% van de mannen krijgt 80% van de swipes; vrouwen krijgen veel swipes, maar niet van wie ze willen. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
+- Een hulpmiddel dat je cirkel verbreedt, maar geen vervanging mag zijn voor echte ontmoetingen; semi-anonimiteit leidt tot ghosting en onbeleefdheid. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
 
 ## Advies
 - **Beperk je keuzes bij het daten en geef de gekozen persoon waarde.** — Te veel opties verminderen tevredenheid. — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:29:41`
@@ -23,6 +26,11 @@ afleveringen: 8
 - **Toon je authentieke zelf op datingapps.** — Authenticiteit wint volgens de data. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:01:36`
 - **Ga op een tweede date als je het goed had op de eerste.** — Gelukkige stellen voelden vaak niet meteen vonken; chemie kan groeien. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `24:50`
 - **Wees niet overdreven kieskeurig op apps; stel geen harde filters zoals minimale lengte.** — Aantrekking draait om pheromonen en vibe die op een foto ontbreken; zo'n filter sluit veel potentiële partners uit. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `49:41`
+- **Gebruik een tweesporenstrategie: datingapps en echte ontmoetingen.** — Een match levert niets op als je in het echt zenuwachtig of charisma-arm bent. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `29:07`
+- **Date alsof het je baan is.** — Een goede relatie is een speld in een hooiberg; het is een kwestie van aantallen en korter op de markt zijn betekent minder pijn. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:47:26`
+- **Zoek echte ontmoetingen buiten de app.** — Je creëert situaties; apps verbreden je cirkel maar mogen niet het enige kanaal zijn. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `04:09`
+- **Schrijf een bericht met nieuwsgierigheid en energie.** — Het toont dat je een persoon met leven en interesse bent; flirten en interesse tonen trekken aan. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `12:01`
+- **Probeer iets anders als het swipen niet werkt.** — Vijf jaar swipen zonder resultaat wijst op rigiditeit; zoek een andere parkeerplek. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `08:57`
 
 ## Inzichten
 - Datingapps investeren enorm in matchingalgoritmen, maar minder dan 2 procent van de gebruikers eindigt in een relatie of huwelijk die 10 jaar standhoudt; dat bewijst dat algoritmen compatibiliteit niet kraken. ⚠️ — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:12:01`
@@ -51,6 +59,21 @@ afleveringen: 8
 - Zonder verwachting dat mensen wachten en zonder monogamie kunnen aantrekkelijke high-status mannen met meerdere vrouwen tegelijk zijn zonder te committeren; vrouwen hopen op commitment dat niet komt en minder aantrekkelijke mannen houden niets over. Dating-appdata laat dit patroon zien. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `56:28`
 - Mannen daten later en zijn vaker single; ze kunnen tot hun late twintiger jaren zonder iemand zitten die hen nodig heeft (ouders, partner, werk), wat het gevoel van overbodigheid vergroot. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `59:39`
 - Op dating-apps krijgt de onderste ~50% van de mannen nauwelijks aandacht en de top ~10% bijna alles; een evolutiepsycholoog vond dat dit lijkt op de menselijke geschiedenis, waarin 95% van bekende samenlevingen polygaam was. ⚠️ — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:00:43`
+- In tien jaar nam het aantal online gestarte relaties met 250 procent toe en is nu meer dan 50 procent van de Amerikaanse koppels online ontmoet, terwijl het totaal aantal relaties sterk daalde. Dat is correlatie, maar suggestief: de opkomst van datingapps valt samen met een daling van alle relatievormen. ⚠️ — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `06:48`
+- Een goede strategie hangt af van waar je in de trechter vastloopt: geen matches, geen dates, of relaties die na drie maanden stranden. Het begin van de trechter is een marketingprobleem, omdat zowel een app (zes foto's, drie antwoorden) als een bar (een snelle blik) op snelle oppervlakkige beoordeling berusten. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `28:05`
+- De meeste mannen zijn bang om vrouwen aan te spreken (me-too, cancelen), maar Orion deed honderden koude benaderingen in San Francisco zonder ooit een vijandige reactie; als je het goed doet kun je een vrouw beter achterlaten dan je haar vond. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:05:42`
+- Voor een alleenstaande man van 35 met een goede baan geldt: 'date als je baan'. Een liefdevolle, rustige, veilige relatie is net als een goed betaalde, stressloze, passievolle baan een speld in een hooiberg: je moet misschien 200 sollicitaties versturen en rejectie accepteren. Vrouwen vallen in de val van de 'meet-cute' en wachten tot het gebeurt. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:46:55`
+- Wees massaal en behandel het als een wetenschapper (A/B-testen); zo bereik je in drie of vier maanden wat anders drie of vier jaar duurt, en verkort je de tijd op de markt, waardoor je minder afwijzing en traagheid ervaart. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:49:03`
+- AI, virtual reality en robots maken dezelfde valstrik als porno en worden waarschijnlijk veel overtuigender (holografische vriendinnen). Echte mensen stellen teleur en elke relatie vereist wat 'settelen'; met schijnbaar eindeloze opties wordt dat moeilijker. Het dating-landschap is ook van een kleine vijver in een oceaan veranderd; de beste datingapp is Instagram. ⚠️ — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:50:05`
+- Op Tinder krijgt ongeveer 20% van de mannen 80% van de swipes; vrouwen krijgen genoeg swipes, maar niet van de mannen die ze willen. Genetisch: er zijn ongeveer twee keer zoveel moeders als vaders in ons erfgoed, dus veel mannen kregen nooit een partner. ⚠️ — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `35:32`
+- Wie niet bovenaan scoort op de apps moet zijn kansen elders zoeken: vriendelijk, betrouwbaar, een goede vader. Vrouwen waarderen zulke mannen vaak als ze ouder worden en genoeg 'gewilde' mannen hebben gehad; apps laten die kwaliteiten niet zien. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `36:34`
+- Porno is een nagebootste vorm van seks. Jonge singles hebben minder seks dan twintig jaar geleden en kijken meer porno. De gast noemt het SMILS (social media induced laziness in social habits): thuisblijven in plaats van naar het feest gaan waar je iemand ontmoet. ⚠️ — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `40:44`
+- Wie alleen op een datingapp vertrouwt, raakt in een lus: uitgeput swipen, antwoorden met minimale moeite, geen matches, frustratie, pauze en dan weer terug naar de app, in plaats van echte ontmoetingen te zoeken. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `05:15`
+- De oorspronkelijke app was juist bedoeld om afwijzing te vermijden, maar afwijzing is een belangrijk onderdeel van relaties; leren leven met mensen die nee zeggen is essentieel. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `06:50`
+- De ellende van apps komt niet door het niet vinden van iemand, maar door de behandeling door semi-anonimiteit: ghosting en onbeleefdheid, waardoor mensen bitter en onzeker worden. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `10:30`
+
+## Protocollen
+- **Date als je baan**: Beslis wat je wilt (relatie versus casual) en waar de trechter breekt → Maak voldoende aanbod: profielen, afspraken, ontmoetingen in het echt → Behandel resultaten als experimenten (A/B-testen) → Oefen sociale en coachingvaardigheden → Houd de periode kort (drie tot vier maanden) om afwijzing en inertie te beperken — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `1:47:26`
 
 ## Verwant
-[[Loneliness]], [[Communication]], [[Marriage]], [[Pornography]], [[Conflict resolution]], [[Attachment style]], [[Therapy]], [[Vulnerability]], [[Hypergamy]], [[Authenticity]], [[Paradox of choice]], [[Alcohol]], [[Relationships]], [[Gender differences]], [[Values]]
+[[Loneliness]], [[Communication]], [[Marriage]], [[Pornography]], [[Vulnerability]], [[Therapy]], [[Conflict resolution]], [[Attachment style]], [[Alcohol]], [[Authenticity]], [[Status]], [[Habit formation]], [[Hypergamy]], [[Fertility rate]], [[Monogamy]]

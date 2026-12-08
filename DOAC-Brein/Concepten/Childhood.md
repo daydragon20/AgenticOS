@@ -20,4 +20,4 @@ afleveringen: 3
 - Carr's motivatie komt uit zijn jeugd: zijn depressieve, grappige moeder aan het lachen maken, wat zijn hele kindertijd richtte op humor. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `19:12`
 
 ## Verwant
-[[Parenting]], [[Career]], [[Purpose]], [[Communication]], [[Authenticity]], [[Work-life balance]], [[Priorities]], [[Entrepreneurship]], [[Cancel culture]], [[Family]], [[Ambition]], [[Regret]], [[Mental health]], [[Delegation]], [[Loneliness]]
+[[Parenting]], [[Career]], [[Authenticity]], [[Priorities]], [[Family]], [[Ambition]], [[Cancel culture]], [[Entrepreneurship]], [[Communication]], [[Regret]], [[Work-life balance]], [[Purpose]], [[Mental health]], [[Risk taking]], [[Trauma]]

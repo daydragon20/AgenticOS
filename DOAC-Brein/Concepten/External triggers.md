@@ -18,4 +18,4 @@ afleveringen: 1
 - Verpleegkundigen in het VK verminderden medicatiefouten met 88% door tijdens de medicijnronde een rood hesje te dragen met niet storen; de meeste fouten kwamen door onderbrekingen. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `1:33:05`
 
 ## Verwant
-[[Pre-commitment]], [[Procrastination]], [[Loneliness]], [[Ego depletion]], [[Learned helplessness]], [[Emotion regulation]], [[Distraction]], [[Sunk cost fallacy]], [[Sleep]], [[Exposure therapy]], [[Values]], [[Psychological safety]], [[Prioritization]], [[Traction]], [[Schedule syncing]]
+[[Psychological safety]], [[Traction]], [[Addiction]], [[Willpower]], [[Prioritization]], [[Chronic pain]], [[Sleep]], [[Procrastination]], [[ADHD]], [[Sunk cost fallacy]], [[Effort pact]], [[Emotion regulation]], [[Ego depletion]], [[Trauma]], [[Distraction]]

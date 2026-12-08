@@ -17,4 +17,4 @@ afleveringen: 1
 - Het autoalarmsysteem 'Kar' had een hoofdsleutel in leesbare tekst in een oude app; daardoor konden aanvallers via Bluetooth auto's ontgrendelen of lamleggen, ook als de eigenaar de app nooit installeerde. Volgens de gast zijn ongeveer 2,2 miljoen auto's in de VS getroffen. ⚠️ — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `53:02`
 
 ## Verwant
-[[Data breach]], [[Session cookie]], [[Parental monitoring]], [[Faraday bag]], [[Artificial intelligence]], [[Two-factor authentication]], [[VLAN]], [[Mobile advertising ID]], [[Sextortion]], [[Identity theft]], [[Wi-Fi security]], [[Data broker]], [[Remote access trojan]], [[Rolling code]], [[Zero-day exploit]]
+[[Two-factor authentication]], [[Mobile advertising ID]], [[Spyware]], [[Rolling code]], [[Identity theft]], [[Online grooming]], [[Parental monitoring]], [[Credit freeze]], [[Data broker]], [[Zero-day exploit]], [[Faraday bag]], [[Digital footprint]], [[Artificial intelligence]], [[Internet of things]], [[Data breach]]

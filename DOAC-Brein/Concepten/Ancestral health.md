@@ -20,4 +20,4 @@ afleveringen: 1
 - **De negen ancestrale tenets**: Sleep → Eet (nose to tail) → Beweeg → Shield (afschermen tegen niet-natuurlijke signalen) → Connect (grond/aarde) → Cold → Sun → Fight → Bond — [[0171 - Making $100 Million A Year Eating Raw Liver Liver King]] `23:43`
 
 ## Verwant
-[[Circadian rhythm]], [[Relationships]], [[Public speaking anxiety]], [[Loneliness]], [[Parenting]], [[Seed oil]], [[Sleep hygiene]], [[Leadership]], [[Resilience]], [[Screen time]], [[Accountability]], [[Wealth]], [[Fear of rejection]], [[Organ meat]], [[Entrepreneurship]]
+[[PANDAS]], [[Fear of rejection]], [[EMF]], [[Blue light]], [[Mobility]], [[Relationships]], [[Fasting]], [[Accountability]], [[Circadian rhythm]], [[Screen time]], [[Entrepreneurship]], [[Monogamy]], [[Public speaking anxiety]], [[Parenting]], [[Organ meat]]

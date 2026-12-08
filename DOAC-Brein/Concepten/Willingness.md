@@ -23,4 +23,4 @@ afleveringen: 1
 - Veranderen is moeilijk omdat we onze comfortzone niet willen verlaten; anders zou er geen zelfhulpindustrie bestaan. Pas als de pijn groot genoeg is, zijn we bereid door de angst voor het onbekende te gaan. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `55:06`
 
 ## Verwant
-[[Comfort zone]], [[Delegation]], [[Intuition]], [[Sustainability]], [[Boundaries]], [[Rock bottom]], [[Alcoholism]], [[Work-life balance]], [[Digital addiction]], [[Mortality]], [[Habits]], [[Addiction]], [[Self-worth]], [[Boredom]], [[Codependency]]
+[[Addiction]], [[Self-worth]], [[Digital addiction]], [[Sustainability]], [[Obsession]], [[Partnership]], [[Mortality]], [[Habits]], [[Work-life balance]], [[Burnout]], [[Codependency]], [[Intuition]], [[Plant-based diet]], [[Boundaries]], [[Delegation]]

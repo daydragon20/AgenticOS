@@ -18,4 +18,4 @@ afleveringen: 1
 - Wetgeving: de Robin Danielson Act werd tien keer door het Congres afgewezen; Lauren werkt met Dawn aan nieuwe wetten en transparantie, naar het voorbeeld van waarschuwingsbeelden op sigaretten. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]] `1:26:41`
 
 ## Verwant
-[[Amputation]], [[Forgiveness]], [[Family trauma]], [[Hyperbaric oxygen therapy]], [[Vulnerability]], [[Suicidal ideation]], [[Peer support]], [[Purpose]], [[Healthcare inequality]], [[Toxic shock syndrome]], [[Tampon safety]], [[Resilience]], [[Depression]], [[Acceptance]], [[Prosthetics]]
+[[Disability stigma]], [[Prosthetics]], [[Healthcare inequality]], [[Purpose]], [[Acceptance]], [[Forgiveness]], [[Vulnerability]], [[Peer support]], [[Toxic shock syndrome]], [[Suicidal ideation]], [[Sepsis]], [[Family trauma]], [[Depression]], [[Hyperbaric oxygen therapy]], [[Tampon safety]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 23
+afleveringen: 28
 ---
 # Intermittent fasting
 
-*Komt voor in 23 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - 16 tot 18 uur per dag niet eten, elke dag; normaliseert bloedsuiker en helpt met gewichtsverlies. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -27,6 +27,10 @@ afleveringen: 23
 - Een nachtelijk vastenvenster van 12-14 uur activeert herstel en opruimprocessen. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
 - Hof eet één keer per dag, laat in de middag of avond, en ervaart focus en energie. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
 - Een eetvenster en een vastenvenster per dag; volgens Pelz is tijdsbeperking belangrijker dan calorieen tellen. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
+- Eén van meerdere manieren om insuline te verlagen en ketose te bereiken, maar niet voor altijd vol te houden. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
+- Vasten kan insuline en mitochondriën helpen, maar stresst sommige mensen; individuele reactie meten. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
+- Volgens Attia geen voordeel boven dezelfde calorierestrictie. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
+- Een natuurlijke vastenperiode door na het avondeten niets meer te eten en pas een uur na het opstaan te ontbijten. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
 - Lange vasten (20-72 uur) zijn voor vrouwen risicovol; ze kiest een nachtelijke vast van ongeveer 10-11 uur. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - Een beperkt eetvenster verlaagt overeten en dwingt efficiëntie en mitofagie af. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 
@@ -53,6 +57,8 @@ afleveringen: 23
 - **Drink alleen water, zwarte (biologische) koffie of thee tijdens je vastenvenster.** — Dieetdrank of zoetstoffen kunnen honger opwekken en je bloedsuiker doen stijgen waardoor je niet in ketose komt. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `35:54`
 - **Leer kinderen hun eigen honger en bloedsuiker kennen in plaats van ze te laten vasten.** — Eetstoornisrisico en het verlies van het eigen hongersignaal. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:12:27`
 - **Laat je tong bepalen wanneer je een lang vasten (candida) afsluit.** — Pelz' gemeenschap gebruikt dit bij langere vasten om de gist af te voeren. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:32:16`
+- **Combineer ketogene voeding en intermittent fasting als je buikvet wilt verliezen, maar meet je eigen reactie.** — Ketonen verzadigen en zijn ontstekingsremmend; sommige mensen raken juist gestrest van vasten. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:08:29`
+- **Stop met eten zodra het avondeten voorbij is en wacht 's ochtends een uur met ontbijt.** — Zo verlengt je vasten op een natuurlijke manier en kan je metabolisme eerder vet verbranden. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:42:54`
 - **Vast niet lang; sluit de eetdag 2-3 uur voor het slapen en eet 's ochtends.** — Lange vasten kunnen de cyclus uitschakelen en maken genoeg eten moeilijk. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `28:10`
 - **Beperk je eetvenster.** — Maakt overeten moeilijker en dwingt de efficiëntiemodus af; veel mensen voelen meer energie. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:19:05`
 - **Zie ontbijt niet als verplicht.** — Een zware suikerrijke start geeft een dip; het ontbijtidee komt deels uit marketing. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:19:35`
@@ -98,6 +104,12 @@ afleveringen: 23
 - Een studie met een dag-om-dag-dieet liet mensen met slechte metabole waarden een jaar lang elke tweede dag vasten; waarden verbeterden, ze vielen af en hun smaak veranderde van hamburger naar salade. Een derde viel uit. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `39:35`
 - Een vasten van 36 uur wisselend met 12 uur eten gedurende 30 dagen liet de taille krimpen omdat het lichaam na circa 36 uur buikvet aanspreekt. ⚠️ — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `47:24`
 - Pelz heeft zelf een hardnekkige achillespeesblessure na vijf dagen waterkuur zien verdwijnen en schrijft dat toe aan stamcellen; ze weet geen studie die vasten voor spier- of pees-herstel bewijst en beloofde het uit te zoeken. ⚠️ — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:17:07`
+- Intermittent fasting en spieropbouw kunnen samengaan, maar je bouwt waarschijnlijk minder snel op dan met 3 tot 5 gespreide eiwitrijke maaltijden. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `47:30`
+- Ketogeen eten is volgens Ede de enige manier om veilig en duurzaam langdurig in ketose te blijven: vasten, sporten of onder 750 calorieën eten kun je niet eeuwig volhouden. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `36:28`
+- Ketonen verzadigen en remmen ontsteking, waardoor keto eenvoudiger vol te houden is dan calorie-tellen; combineren met intermittent fasting versnelt ketose. Het lichaam is gemaakt om te wisselen tussen glucose en ketonen, zoals een hybride auto. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:07:26`
+- Fasten werkt bij sommigen zonder stressreactie, maar is voor anderen een bron van stress; meet je eigen reactie via energie, brainfog en allergieën om te zien wat bij jou past. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:09:31`
+- Intermittent fasting levert geen voordeel boven dezelfde calorierestrictie; slaap en stress hebben dramatischer effect op viscerale vet. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:31:15`
+- Vasten is nuttig maar er bestaat geen universeel protocol. De eenvoudigste manier is slapen als vasten gebruiken en die periode verlengen. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:41:21`
 - Het vrouwelijk lichaam is gevoeliger voor voedselbeschikbaarheid: de eierstokken (ongeveer 100.000 mitochondriën per eicel) scannen of het veilig is zwanger te worden. Te vaak of te lang vasten kan een hongersignaal geven en de eisprong uitschakelen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `27:40`
 - Vasten leert je niet hoe je eet als je niet vast; in een beperkt eetvenster wordt het moeilijker genoeg eiwit, koolhydraten en vet binnen te krijgen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `28:40`
 - Er lijkt een drempelmodel: een haar verliest kleur zodra schade een drempel passeert. Zolang je er dichtbij zit kan een vakantie of intermittent fasting haar teruglaten naar donker; als je er te ver voorbij bent (10 jaar grijs) niet meer. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `41:22`
@@ -120,8 +132,9 @@ afleveringen: 23
 - **Insuline-voorbeeld: dezelfde 1500 calorieen, andere uitkomst**: Eet 1500 calorieen verspreid over de hele dag met veel koolhydraten: insuline blijft hoog en je verbruik zakt mee → Eet dezelfde 1500 calorieen met intermittent fasting: insuline daalt → Het lichaam verbrandt 2000 en haalt 500 uit lichaamsvet → Terug naar 2000 geeft geen gewichtstoename — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `29:24`
 - **Type 2 diabetes in twee stappen**: Stap 1: minder suiker erin (koolhydraatarm eten) → Stap 2: suiker eruit verbranden (vasten) — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `01:10:22`
 - **Metabolic switching met tijdsvenster**: Kies een eetvenster en een vastenvenster van minstens 12 uur, bij voorkeur bij daglicht. → Drink in het vastenvenster alleen water, zwarte koffie of thee. → Meet eventueel ketonen met een vingerprik. → Breek het vasten met een maaltijd rijk aan probiotica, prebiotica en polyfenolen, bv. avocado met zuurkool en hennepzaad. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `34:22`
+- **Natuurlijk intermittent fasting-venster**: Eet avondeten (bijv. 19:00-20:00) en ruim daarna af; geen snacks meer → Ga naar bed (bijv. 23:00) en slaap 8 uur tot 07:00 → Ontbijt niet direct: wacht minstens een uur na het opstaan (aankleden, wandelen, lezen) → Resultaat: ongeveer 12 uur vasten; voor 16:8 sla je het ontbijt over en eet je niet te veel bij de lunch — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:42:54`
 - **Nachtelijke vast voor vrouwen**: Stop met eten 2-3 uur voor bed. → Slaap 8-9 uur. → Eet bij het opstaan (circa 10-11 uur vast). — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `28:40`
 - **Beperkt eetvenster**: Kies een venster van 4-6 uur, bijvoorbeeld 14:00-18:00. → Eet normaal in dat venster rond een sociale maaltijd. → Let op energie en gevoel. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:19:05`
 
 ## Verwant
-[[Insulin resistance]], [[Sleep]], [[Cortisol]], [[Protein]], [[Autophagy]], [[Ketogenic diet]], [[Muscle mass]], [[Alcohol]], [[Longevity]], [[Dopamine]], [[Purpose]], [[Circadian rhythm]], [[Exercise]], [[Ultra-processed food]], [[Vitamin D]]
+[[Sleep]], [[Insulin resistance]], [[Cortisol]], [[Protein]], [[Alcohol]], [[Ketogenic diet]], [[Muscle mass]], [[Longevity]], [[Autophagy]], [[Gut microbiome]], [[Trauma]], [[Circadian rhythm]], [[Ultra-processed food]], [[Vitamin D]], [[Dopamine]]

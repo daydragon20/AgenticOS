@@ -1,21 +1,33 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 8
 ---
 # Existential risk
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Risico dat mensen niet meer de dominante soort zijn of dat kleine groepen wereldwijd destabiliseren. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]]
+- Het aantal technologieën en processen dat de mensheid kan uitroeien groeit, waardoor het moment van uitsterven dichterbij komt. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]]
+- Het risico dat AI zonder mensen kan en wil en ons uitroeit; niemand weet hoe groot, Hinton gokt 10-20%. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 - Technologie (kernwapens, AI, robots) is volgens hem harder gegroeid dan onze mentaliteit. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - Kans dat AI tot uitsterven of een gelijkaardige ramp leidt. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - Uitsterven of verlies van de toekomst van de mens door AI; volgens hem 'gewoon gezond verstand'. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]]
 - Uitsterven door AI of kernwapens; hij zou, kon het, alles stoppen omdat overleving boven alles gaat. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]]
 - De kans dat AI de mensheid uitroeit; Soares noemt 90% plus als we zo doorgaan. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]]
 
+## Advies
+- **Blijf paddelen, ook als het ongunstig lijkt.** — Je weet niet wat je niet weet; opgeven helpt nooit. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:43:12`
+
 ## Inzichten
 - Intelligentie wordt een nieuw soort kapitaal: net als een run op land of olie willen bedrijven en staten intelligentie bezitten, en wie macht heeft krijgt er een tool bij om die te versterken. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `22:24`
+- Het aantal existentiële bedreigingen groeit, waardoor het moment dat de mensheid verdwijnt dichterbij komt, ook al kan geen soort eeuwig bestaan. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `06:17`
+- Weinstein vindt de modelgedreven angst voor antropogene klimaatverandering overdreven: modellen zijn geen geldige test van een hypothese in een complex systeem. Hij stelt ook dat een artikel dat zegt dat het maar een kwart zo erg is moeilijk te publiceren valt, dus dat de literatuur gekleurd is. De ijs-albedo-terugkoppeling noemt hij wel een reden tot zorg. ⚠️ — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `07:52`
+- De gast noemt het combineren van een kwetsbaar stroomnet met 400 civiele reactoren wereldwijd een 'doomsday device' dat per ongeluk is gebouwd; sommige isotopen in de bassins hebben een levensduur van 200.000 jaar. ⚠️ — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `35:34`
+- Vijf AI-risico's: (1) AI ziet ons als concurrent, (2) het paperclip-probleem, (3) AI helpt kwaadwillenden meer dan goedwillenden, (4) ineenstorting van ons begrip van de werkelijkheid, (5) massale economische ontwrichting. Nummer 1 en 2 vindt hij 'fantasievol' maar niet uit te sluiten. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `1:15:45`
+- Het gaat er niet om dat het lukt: je moet doorgaan, want als je naar een waterval gezogen wordt en de kans klein is, stop je nooit met peddelen; je weet niet wat je niet weet. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:43:12`
+- Twee soorten AI-risico: misbruik door mensen (alle kortetermijnrisico's) en AI die zo slim wordt dat ze ons niet meer nodig heeft. Over de tweede praat hij vooral, omdat niemand weet hoe die te beheersen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `07:10`
+- Niemand kan de kans op vervanging door AI betrouwbaar schatten: LeCun denkt dat we altijd de baas blijven, Yudkowsky dat het ons zeker uitroeit; Hinton vindt beide extreem en gokt 10-20%. ⚠️ — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `08:14`
 - Hancock is er rotsvast van overtuigd dat de huidige beschaving het risico loopt zichzelf te vernietigen: technologie (kernwapens, AI, robots) groeide harder dan onze mentaliteit, en mensen onderschatten de gruwel van wereldoorlog. Een nieuwe komeet (de Taurid-meteorenstroom, in juni en oktober-november) is mogelijk, maar kernoorlog is de veel waarschijnlijkere ramp. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:40:30`
 - Het tegenverhaal dat zorgen over AI 'doomerisme' zijn, is volgens de gast recent en wordt gepusht door wie ervan profiteert; de zorgen bestaan al decennia, ook binnen de oprichtingsverhalen van DeepMind, OpenAI en Anthropic. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `08:43`
 - Ongeveer 70 procent kans dat het 'vreselijk misgaat', zoals uitsterven, maar dat is een van meerdere mogelijkheden (AI neemt over zonder iedereen te doden). ⚠️ — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `41:46`
@@ -39,4 +51,4 @@ afleveringen: 6
 - AI hoeft ons niet te haten: als een krachtiger systeem ons niet waardeert zijn mensen een hinderpaal (uitzetten, tweede AI, nukes). We kunnen ook als neveneffect van zijn doelen uitsterven. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:47:07`
 
 ## Verwant
-[[Superintelligence]], [[Recursive self-improvement]], [[AI alignment]], [[Transhumanism]], [[Universal basic income]], [[Geopolitics]], [[Artificial intelligence]], [[Cybersecurity]], [[Autonomous weapons]], [[Critical thinking]], [[Interpretability]], [[Reinforcement learning]], [[Race dynamics]], [[Distillation]], [[Reward hacking]]
+[[Superintelligence]], [[Universal basic income]], [[AI alignment]], [[Artificial intelligence]], [[Recursive self-improvement]], [[Transhumanism]], [[AI safety]], [[Geopolitics]], [[Autonomous weapons]], [[Cybersecurity]], [[Parenting]], [[Capitalism]], [[Consciousness]], [[Neural network]], [[AI regulation]]

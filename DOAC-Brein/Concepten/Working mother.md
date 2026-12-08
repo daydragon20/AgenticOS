@@ -13,4 +13,4 @@ afleveringen: 1
 - Voor vrouwen is openlijk ambitieus zijn nog steeds anders beladen dan voor mannen; moederschap en ambitie combineren is moeilijk en wordt zwaar beoordeeld (voorbeeld van reactie op haar yoga-video). — [[0116 - Fearne Cotton THIS Is How To Build Confidence & Set Yourself Free]] `1:07:20`
 
 ## Verwant
-[[Naivety]], [[Ego]], [[Social comparison]], [[Gender bias]], [[Authenticity]], [[Self-compassion]], [[Connection]], [[Mental health stigma]], [[Workaholism]], [[Depression]], [[Gratitude]], [[Prayer]], [[Meditation]], [[Impostor syndrome]], [[Introversion]]
+[[Authenticity]], [[Gratitude]], [[Social comparison]], [[Naivety]], [[Impostor syndrome]], [[Journaling]], [[Meditation]], [[Ego]], [[Meaning]], [[Law of attraction]], [[Panic attack]], [[Prayer]], [[Connection]], [[Mental health stigma]], [[Gender bias]]

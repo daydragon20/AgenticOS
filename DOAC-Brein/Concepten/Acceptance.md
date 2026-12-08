@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 21
+afleveringen: 25
 ---
 # Acceptance
 
-*Komt voor in 21 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Elke opkomende emotie toelaten en verwelkomen in plaats van die weg te duwen of te ontkennen. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -20,6 +20,10 @@ afleveringen: 21
 - Eerste stap van succesvolle mensen: accepteer wat voor je ligt en ga direct naar een plan, geen opgeven. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]]
 - De wereld nemen zoals ze is (tathagata) zonder te oordelen, naast hoop op verandering. — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]]
 - Acceptatie komt met tijd en voelen; je kunt het niet versnellen, wel kiezen wat je met wat je is overkomen doet. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]]
+- Wie liefheeft moet de ander accepteren; willen dat iemand beter wordt is een subtiele vorm van minachting. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]]
+- Eerst erkennen dat iets gebeurt, dan de spanning in lijf en geest loslaten; niet hetzelfde als goedkeuren. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]]
+- Pijn en onrust niet meer proberen te vermijden, waardoor de lijdensdruk afneemt. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]]
+- Niet berusting maar mededogen en zelfacceptatie op heel diep niveau, door je lijden niet weg te duwen. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 - Het erkennen van naderende dood geeft mensen regie en tijd; ontkenning is schadelijk voor patiënt en nabestaanden. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
 
 ## Advies
@@ -44,6 +48,11 @@ afleveringen: 21
 - **Herken waarom ik als universeel en ga dan in actie.** — Het geeft troost en voorkomt dat je in slachtofferschap blijft hangen. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `59:58`
 - **Geef tijd een kans en forceer geen acceptatie.** — Acceptatie kun je niet versnellen; elke kleine stap telt als succes. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]] `1:04:28`
 - **Wees een 'dress for the weather'-persoon: wees tevreden onder alle omstandigheden, en kies toch je voorkeur als dat kan.** — Routine of voorkeur die bijna een religie wordt maakt je fragiel. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `1:09:19`
+- **Laat je partner langzaam los van je marketing en toon wie je echt bent.** — Je kunt alleen liefhebben tot de diepte van je begrip. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `2:07:21`
+- **Accepteer je partner in plaats van hem of haar te veranderen.** — Verbeteren willen is een subtiele vorm van minachting. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `2:06:50`
+- **Erken eerst wat er gebeurt, laat dan de spanning in lijf en gedachten los en zoek een actieve rol.** — Acceptatie vermindert het lijden zonder het ermee eens te zijn. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `58:05`
+- **Laat ongemak toe en wees aanwezig zonder te mikken op een beloning erna.** — Controleverlies over comfort loslaten maakt minder angstig en geeft ruimte voor vreugde; acceptatie verlicht lijden. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:08:29`
+- **Gebruik lichamelijke pijn of emotie als meditatieobject: voel het zonder oordeel en stuur er liefde in.** — Wegduwen maakt het erger; door ernaartoe te bewegen en het met liefde te omarmen smelt de scherpte en ontstaat het gevoel 'ik kan oké zijn met niet oké zijn'. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:10:02`
 - **Praat open met je gezin over wat er gebeurt en aanvaard de naderende dood.** — Ontkenning ontneemt agency en tijd en maakt de rouw zwaarder; voorspelbare dood geeft minder schade. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `56:45`
 
 ## Inzichten
@@ -98,6 +107,18 @@ afleveringen: 21
 - Aanvankelijk verstopte ze zich in wijde kleren uit schaamte; later werden de gouden benen haar sieraad. Eigen maken en omarmen trekt nieuwsgierigheid aan in plaats van afstand. — [[0267 - Shocking TRUE Story “I Lost Both Of My Legs Because Of A Tampon” (Health]] `1:11:41`
 - Hoge verwachtingen en 'het moet zus of zo' zijn de wortel van veel spanning. Epictetus: wens niet dat dingen op een bepaalde manier gaan maar dat ze zijn zoals ze zijn; dat is het pad naar vrede. Vraag je af waarom je het nodig hebt en hoe fragiel je dan bent. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `1:07:46`
 - Liefde openstellen betekent het risico op pijn: wie van zijn kinderen houdt, kan ze verliezen; wie een boek schrijft, kan falen. De pijn vermijden betekent het leven vermijden. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:02:53`
+- Wie liefheeft, moet accepteren: willen dat de ander beter wordt is een subtiele minachting (je bent niet goed genoeg). Als je iemand niet kunt accepteren zoals hij of zij is, zoek dan een ander. Je kunt alleen liefhebben tot de diepte van je begrip, dus laat je partner langzaam de echte jij zien. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `2:06:50`
+- Elk begin komt voort uit het einde van iets anders. Eer het einde, rouw erom, en realiseer je dat er pas ruimte voor het volgende ontstaat doordat het ophoudt. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `27:24`
+- Acceptatie begint met erkenning; het is geen goedkeuring maar het loslaten van spanning in lijf en emotie. De werkelijkheid verandert niet: als de thee kapot is, ben je boos of blij, maar de kop is weg. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `57:35`
+- Liefde is in bruikleen, niet cadeau gegeven; wie dat beseft behandelt zijn partner, hond of kind met meer aandacht. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `59:41`
+- Omgaan met verandering is niet tegen de stroom in zwemmen of passief meedrijven, maar surfen: de golf volgen en toch actief meedoen met techniek en geduld. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:00:11`
+- We leven rond beloningen en projecteren onze psyche naar de toekomst in plaats van in het moment te zijn. 'Be here now' betekent hier zijn en je ongemakkelijk durven voelen en niet proberen je ervaring te beheersen. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:05:21`
+- Door te doen alsof er na een gebeurtenis geen beloning komt en discomfort toe te laten, wordt ze minder angstig en komt er vreugde. De cultuur schept de verwachting dat we altijd gelukkig moeten zijn, wat volgens Lembke niet klopt: leven is fundamenteel ongemakkelijk. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:08:29`
+- Na het verlies van een kind kreeg Lembke pas verlichting toen ze accepteerde dat de pijn blijft. Hetzelfde geldt voor het 'rock bottom'-moment bij verslaving: je kunt de pijn niet ontvluchten. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:10:34`
+- We zijn bedraad om pijn te ontlopen en nu kan dat gemakkelijk met een tab, doomscrollen, games of porno; ontsnappen werkt juist averechts. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:12:39`
+- Wegduwen van lijden maakt het erger; door de pijn zelf tot meditatie te maken beweeg je ernaartoe, en dan kan het je niet meer 'raken' omdat je het gekozen hebt. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `59:45`
+- Acceptatie betekent volgens de gast diep mededogen en zelfacceptatie, niet berusting; geluk is oké zijn met je lijden en liefde sturen naar de plek die je haatte. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:00:47`
+- Het is een doorlopend proces: de gast is 'nog steeds een rommeltje', maar oké met die rommel en vriendelijk voor zichzelf; dat is het geluk. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:41:36`
 - Ontkenning van de naderende dood is een van de ergste uitkomsten: een derde van de hospicepatiënten overlijdt binnen 7 dagen na opname. Kerr noemt dit medische schade omdat het hen agency, tijd en gesprekken ontneemt en de rouw van nabestaanden verergert. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `56:45`
 - Aanwezigheid bij het sterven en gedeelde rouw in de gemeenschap helpen; gesteriliseerde dood in een ic-afdeling of alles dat dehumaniseert, schaadt. Onderdrukken of ontkennen van gevoelens is schadelijk. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `57:47`
 - Na zijn eigen diagnose (stadium 4 kanker) is Kerr niet langer bang voor het sterfproces: angst werd minder gericht op zichzelf, hij kwam tot stilstand en leerde aanwezig te zijn, wat hem schoonheid liet zien in dingen als wilgenbomen die hij decennia eerder plantte. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:12:52`
@@ -110,4 +131,4 @@ afleveringen: 21
 - **De vier A's van genezing (zoals in het boek)**: Authenticity: word wie je werkelijk bent en laat het masker zakken. → Agency: neem verantwoordelijkheid voor hoe je nu de wereld interpreteert. → Anger: laat gezonde boosheid toe in plaats van onderdrukken. → Acceptance: aanvaard wat is, inclusief je verleden en beperkingen. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]] `1:02:07`
 
 ## Verwant
-[[Resilience]], [[Authenticity]], [[Relationships]], [[Gratitude]], [[Parenting]], [[Creativity]], [[Social media]], [[Mindfulness]], [[Grief]], [[Identity]], [[Trauma]], [[Addiction]], [[Forgiveness]], [[Ego]], [[Depression]]
+[[Resilience]], [[Authenticity]], [[Grief]], [[Relationships]], [[Parenting]], [[Mindfulness]], [[Gratitude]], [[Addiction]], [[Social media]], [[Creativity]], [[Trauma]], [[Identity]], [[Forgiveness]], [[Meditation]], [[Loneliness]]

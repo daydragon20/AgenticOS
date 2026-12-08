@@ -13,4 +13,4 @@ afleveringen: 1
 - Een wealth tax is inbeslagname van privebezit, strijdig met het stichtende principe van privebezit in de VS, en volgens hem juridisch niet houdbaar (Takings Clause, Vijfde Amendement). ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `19:11`
 
 ## Verwant
-[[Retirement planning]], [[National debt]], [[Open source AI]], [[Cancer]], [[Artificial intelligence]], [[Term limits]], [[Labor to capital transition]], [[Aging]], [[Free market]], [[Socialism]], [[UBI]], [[Yamanaka factors]], [[Automation]], [[Student loan]], [[Compound interest]]
+[[Labor to capital transition]], [[Wealth tax]], [[National debt]], [[Term limits]], [[Agency]], [[Epigenetic reprogramming]], [[Compound interest]], [[Inequality]], [[Job displacement]], [[Cancer]], [[Capital gains tax]], [[Automation]], [[Artificial intelligence]], [[UBI]], [[Free market]]

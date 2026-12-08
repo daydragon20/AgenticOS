@@ -13,4 +13,4 @@ afleveringen: 1
 - Diëten is moeilijk omdat een negatieve energiebalans een starvation response uitlokt: cortisol stijgt, honger en suikertrek nemen toe en het lichaam verdedigt zijn gewicht. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `30:19`
 
 ## Verwant
-[[Cortisol]], [[Sleep apnea]], [[Mismatch disease]], [[Cancer]], [[Dis-evolution]], [[Heart disease]], [[Diet]], [[Ketogenic diet]], [[Visceral fat]], [[Nasal breathing]], [[Thermoregulation]], [[Puberty]], [[Chronic inflammation]], [[Microbiome]], [[Myopia]]
+[[Consumerism]], [[Prevention]], [[Mismatch disease]], [[Microbiome]], [[Myopia]], [[Diet]], [[Back pain]], [[Sedentary behaviour]], [[Visceral fat]], [[Bone density]], [[Intermittent fasting]], [[Paleo fantasy]], [[Chronic stress]], [[Cancer]], [[Dis-evolution]]

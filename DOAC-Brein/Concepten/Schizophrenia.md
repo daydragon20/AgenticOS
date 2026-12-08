@@ -20,4 +20,4 @@ afleveringen: 2
 - Een scheiding en stress waren volgens Tim de katalysator waardoor de latente schizofrenie van zijn moeder zichtbaar werd; er waren al eerder tekenen van obsessief, verzamelend gedrag. ⚠️ — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `09:17`
 
 ## Verwant
-[[Addiction]], [[Cortisol]], [[Obesity]], [[Ketogenic diet]], [[Epilepsy]], [[Sleep]], [[Sugar]], [[Bipolar disorder]], [[Caffeine]], [[Anxiety]], [[Trauma]], [[Insulin resistance]], [[Inflammation]], [[Metabolic health]], [[Fight or flight]]
+[[Addiction]], [[Sugar]], [[Inflammation]], [[Bipolar disorder]], [[Autism]], [[Sleep]], [[Mental health epidemic]], [[ADHD]], [[Fasting]], [[Gut microbiome]], [[Epilepsy]], [[Trauma]], [[Anxiety]], [[Metabolic health]], [[Ketone bodies]]

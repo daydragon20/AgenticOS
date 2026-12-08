@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Friction
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Externe wrijving (omgeving, bv. gitaar in de kast) en interne wrijving (angst, perfectionisme, ongemak) maken beginnen moeilijker; haal beide weg. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]]
 - Elke drempel (extra apparaat, bestanden uploaden) remt groei; minder frictie maakt instappen makkelijk. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]]
 - Een beetje moeite of vertraging kan waarde, ritueel, placebo-effect en therapietrouw vergroten. — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]]
 - Bewust drempels inbouwen voor het gedrag dat je wilt laten, en drempels weghalen voor het gedrag dat je wilt doen, zodat de automatische piloot onderbroken wordt. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]]
+- Moeite en wachten (zoals in de rij voor een attractie) verhogen de waardering en de verbinding. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]]
 
 ## Advies
 - **Verlaag de externe wrijving van wat je wilt gaan doen.** — Uit het oog is uit het hart; makkelijker beginnen doorbreekt traagheid. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `22:38`
@@ -22,6 +23,7 @@ afleveringen: 6
 - **Bouw frictie in voor gedrag dat je wilt laten en verlaag frictie voor gedrag dat je wilt doen.** — Het onderbreekt de automatische piloot en geeft je een moment om te bedenken waarom je het niet wilde. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `35:42`
 - **Zorg dat je niet hongerig bent op de momenten dat je normaal laat snackt.** — Voor late-nachtsnacks is de eenvoudigste frictie gewoon niet hongerig zijn. — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `36:43`
 - **Verwijder wrijving om te oefenen.** — Dan is de kans groter dat je echt gaat zitten en oefenen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:56:55`
+- **Plan wachten en anticipatie in samen met je mensen in plaats van de snelste route te kiezen.** — Friction maakt ervaringen waardevoller en de verbinding is vaak het echte plezier. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:23:06`
 
 ## Inzichten
 - Procrastinatie is een startprobleem, vergelijkbaar met de eerste wet van Newton: een rustend object blijft rusten zonder externe duw. Overwin het door externe wrijving te verlagen (gitaar naast de bank), interne wrijving te verminderen (perfectionisme, angst) en gebruik daarna zo nodig trucs als hulp. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `22:08`
@@ -36,9 +38,10 @@ afleveringen: 6
 - Sommige reiswebsites vertragen het zoeken kunstmatig en tonen dat ze vliegmaatschappijen doorzoeken; mensen hechten dan meer waarde aan het resultaat en boeken vaker. Of dit oplichterij is, is een filosofische vraag: als het waarde laat voelen, is het dan een con? ⚠️ — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `46:00`
 - Nassim Taleb stelt dat mompelen of snel praten mensen aandachtiger maakt omdat ze moeite moeten doen om te begrijpen. ⚠️ — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `01:21:21`
 - Verlaag drempels voor oefening: leg de gitaar op een standaard naast je bank, niet in een koffer op zolder. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:56:55`
+- Bij een pretpark met overslaan van wachtrijen bleek het plezier te zitten in het samen wachten en praten, niet in de attracties. Moeite en anticipatie maken ervaringen waardevoller. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:21:04`
 
 ## Protocollen
 - **Uitstel overwinnen in vier stappen**: Verlaag de externe wrijving: leg wat je wilt doen zichtbaar en makkelijk bereikbaar. → Verlaag de interne wrijving: werk aan perfectionisme, angst en discomfort, en kies een doel dat je zelf kunt beheersen. → Maak de taak concreet tot een duidelijke volgende actie (niet 'icky'). → Gebruik als laatste hulpmiddel de twee-minutenregel: doe het twee minuten en mag je stoppen. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `22:08`
 
 ## Verwant
-[[Storytelling]], [[Entrepreneurship]], [[Remote work]], [[Procrastination]], [[Consistency]], [[Sleep]], [[Relationships]], [[Creativity]], [[Leadership]], [[Work-life balance]], [[Product-market fit]], [[Marketing]], [[Attention]], [[Self-worth]], [[Branding]]
+[[Storytelling]], [[Entrepreneurship]], [[Sleep]], [[Remote work]], [[Gratitude]], [[Consistency]], [[Procrastination]], [[Self-worth]], [[Curiosity]], [[Relationships]], [[Product-market fit]], [[Identity]], [[Branding]], [[Work-life balance]], [[Burnout]]

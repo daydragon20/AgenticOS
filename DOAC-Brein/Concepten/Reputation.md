@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 14
 ---
 # Reputation
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Consequent goed werk, ook in een baan die je niet leuk vindt, bouwt een onzichtbare reputatie die later deuren en investeringen opent. — [[0141 - Classpass Founder Quitting My 9-5 Led To A $1 Billion Business Payal Kada]]
@@ -14,6 +14,7 @@ afleveringen: 12
 - Door herhaaldelijk gelijk te hebben en uit te voeren wordt je reputatie onbetwistbaar; Steven noemt het een contribution score. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]]
 - Beschuldigingen leidden tot weigering van restaurant en autoverzekering, hoewel geen matchfixing werd vastgesteld. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]]
 - Hoe je mensen behandelt werkt als onzichtbare pr: mensen steunen je later en bevelen je aan in kamers waar je niet bent. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]]
+- In de SEAL-gemeenschap is eer en reputatie groot; publiek profiteren van het merk SEAL werd gezien als verraad. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
 - Wat je doet telt jaren later mee, ook onzichtbaar ('invisible PR'). — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
 
 ## Advies
@@ -25,6 +26,8 @@ afleveringen: 12
 - **Bescherm je reputatie.** — Het is het ene wat niemand kan aanvechten. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]] `42:42`
 - **Reageer niet impulsief op sociale media als je boos of gekwetst bent.** — Zijn tweet was roekeloos en schaadde meer dan het hielp; wat telt is wat mensen om je heen weten. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:29:47`
 - **Behandel mensen goed en blijf bereikbaar; bouw een goede reputatie.** — Dat steunt je later bij fouten en leidt tot aanbevelingen. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `43:52`
+- **Als je merkt dat het geen goede keuze is, verwijder het en draai om.** — Geen succes was het waard. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `49:37`
+- **Maak als ondergeschikte geen ophef om gemiste credits, en claim zelf geen eer die je niet toekomt.** — Klagen of eer opeisen schaadt je reputatie en kan je je baan kosten. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:38:48`
 - **Geef anderen genade, ook als iemand onbehoorlijk lijkt.** — Je weet niet wat er speelt, en alles wat je doet kan terugkomen. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:16:31`
 
 ## Inzichten
@@ -45,6 +48,12 @@ afleveringen: 12
 - Hij denkt dat de straf hem niet moet gaan definiëren; hij wil dat mensen over zijn goals praten en niet over het verleden. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:41:48`
 - Mensenvaardigheid en vriendelijkheid werken als 'onzichtbare pr': Ashley's reputatie en goede behandeling van mensen steunde hem bij fouten en leverde aanbevelingen op. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `43:52`
 - Twitter kopen schaadde Musks reputatie en waarschijnlijk Tesla's verkoop, terwijl SpaceX gefocust bleef. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `40:17`
+- Aan het einde van de SEAL-training rende hij weg tijdens de CS-gasoefening, werd door instructeurs en klasgenoten gezien en moest voor de rest van de training een 'bikini' over zijn broek dragen; de enige keuze was het te erkennen en toch elke dag te verschijnen. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `13:29`
+- In de SEAL-cultuur praat je niet over je SEAL-zijn voor eigen gewin, omdat het merk is gebouwd op gevallen collega's; hij deed het toch en werd verstoten. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `44:25`
+- Haat van echte SEALs die hem kenden, via berichten en blikken in de supermarkt, deed meer pijn dan internetnegativiteit omdat het persoonlijk was; hij verwijderde bijna alle SEAL-content. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `46:59`
+- Mensen misverstaan zijn motief: hij maakte SEAL-content niet vanuit superioriteit maar omdat hij na zijn uitstroom een nieuw leven moest opbouwen met het grootste wat hij had gedaan. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:14:56`
+- Naarmate de organisatie groeit zien mensen hem als corporate geldgraaier; zijn intentie blijft verhalen vertellen en zijn eigen baas zijn. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:18:07`
+- Een bijdrage-score (Stevens idee) bepaalt hoe serieus je wordt genomen: wie vaak half doordachte dingen zegt wordt weggewuifd, wie zelden spreekt krijgt aandacht als hij het wel doet. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:33:06`
 - Luck is een lang spel: zaadjes die je plant ontkiemen jaren later. Door haar gedrag op een vakantie in Costa Rica werd Seelig 15 jaar later beoordeeld door de reisleidster in haar sollicitatiecommissie. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:08:15`
 - Invisible PR: je reputatie komt op het cruciale moment tevoorschijn, gebouwd uit kleine daden uit het verleden (Steven's verhaal over Jenny en een pleister). Backchannel-referenties maken dat dit telt. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:11:52`
 - Behandel iedereen alsof die een gebroken hart heeft, want dat is vaak zo: geef anderen genade, want je weet niet wat er speelt. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:16:31`
@@ -53,4 +62,4 @@ afleveringen: 12
 - **De sprong naar een eigen bedrijf voorbereiden**: Verdien je strepen en bouw reputatie in je huidige baan → Bouw een spaarbuffer (zij: drie jaar eigen cash) en bepaal precies hoeveel runway je hebt → Doe marktonderzoek en haal indien mogelijk geld of een incubator binnen → Zeg dan pas op en mail je netwerk over wat je bouwt → Focus daarna alleen op het kernprobleem, niet op randzaken als rekeningen — [[0141 - Classpass Founder Quitting My 9-5 Led To A $1 Billion Business Payal Kada]] `32:09`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Leadership]], [[Parenting]], [[Relationships]], [[Happiness]], [[Empathy]], [[Discipline]], [[Emotional regulation]], [[Purpose]], [[Motivation]], [[Decision making]], [[Failure]], [[Mindset]], [[Success]]
+[[Resilience]], [[Mental health]], [[Parenting]], [[Happiness]], [[Motivation]], [[Purpose]], [[Leadership]], [[Focus]], [[Empathy]], [[Relationships]], [[Identity]], [[Communication]], [[Emotional regulation]], [[Failure]], [[Discipline]]

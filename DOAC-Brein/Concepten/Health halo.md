@@ -19,4 +19,4 @@ afleveringen: 1
 - Echt voedsel heeft geen gezondheidslabel nodig: een appel hoeft niet te vermelden dat hij vezel of vitamines bevat. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]] `50:27`
 
 ## Verwant
-[[Snacking]], [[Lang leven]], [[Circadian rhythm]], [[Alcohol]], [[Artificial sweetener]], [[Mouthwash]], [[Glycemic response]], [[Sleep]], [[Fermented food]], [[Fiber]], [[Coffee]], [[Protein]], [[8020 rule]], [[Weight loss]], [[Plant diversity]]
+[[8020 rule]], [[Sleep]], [[Coffee]], [[Probiotic]], [[Hydration]], [[Circadian rhythm]], [[Gut microbiome]], [[Fiber]], [[Emulsifier]], [[Mouthwash]], [[Snacking]], [[Supplement]], [[Glycemic response]], [[GLP-1 agonist]], [[Weight loss]]

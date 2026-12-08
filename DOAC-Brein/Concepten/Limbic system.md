@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Limbic system
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Oud hersengebied dat emoties en pleziersignalen produceert; reageert snel en primitief. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]
 - De emotiesystemen van het brein; bij een botsing wint emotie van logica, wat herhaling van ongezonde patronen verklaart. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
+- Het onbewuste, evolutionair oude deel van de hersenen waar aantrekking begint en waar nurturing en gehechtheid zetelen. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
 
 ## Inzichten
 - Alle emoties zijn informatie van het limbisch systeem; er zijn geen slechte emoties. Kwaadheid, verdriet, angst en walging (de grote vier negatieve) hielden je duizenden keren in leven. De prefrontale cortex moet ze duiden, maar vaak reageren we te snel. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `18:32`
@@ -17,6 +18,7 @@ afleveringen: 2
 - Het limbische systeem wint altijd van logica als ze botsen. Pas als je de energie van het trauma wegneemt (het abces lancet) kan logica weer meepraten en zie je zelf het patroon van zes of acht identieke relaties. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:07:11`
 - Delen van het brein haten ons niet maar zijn gebouwd voor overleven: negatieve ervaringen krijgen veel meer gewicht (een voedsel dat je ziek maakte vergeet je nooit). Dat is nu soms verouderd, bijvoorbeeld paniekaanvallen bij het verlaten van de voordeur na een aanval. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:09:15`
 - Schaamte, woede, angst en liefde zijn oerreacties met een overlevingsfunctie. Schaamte wordt in ons opgewekt en wij bouwen daarna een verhaal eromheen; omdat het gevoel eerst komt, kun je een ander verhaal kiezen waarin schaamte op de juiste plek terechtkomt. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:10:49`
+- Aantrekking heeft twee fasen: een onbewuste (limbisch systeem, miljoenen jaren oud) met geur, stem en lichaam, en een bewuste fase in de prefrontale cortex. De bewuste fase kan de onbewuste biologie overrulen zodra iemand iets onaardigs zegt. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `13:50`
 
 ## Verwant
-[[Addiction]], [[Cortisol]], [[Enjoyment]], [[Oxytocin]], [[Arrival fallacy]], [[Jealousy]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Exercise]], [[Empathy versus compassion]], [[Loneliness]], [[Learned helplessness]], [[Satisfaction]], [[Hedonic treadmill]]
+[[Addiction]], [[Relationships]], [[Jealousy]], [[Oxytocin]], [[Parenting]], [[Dopamine]], [[Prefrontal cortex]], [[Amygdala]], [[Neuroplasticity]], [[Homeostasis]], [[Delayed gratification]], [[Social network]], [[Gratitude]], [[Dating]], [[Empathy versus compassion]]

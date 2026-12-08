@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Career development
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 
@@ -24,10 +24,11 @@ afleveringen: 1
 - Haar eerste loonsverhogingen accepteerde ze zonder iets te zeggen omdat ze haar waarde niet kende; ze zou dat niemand aanraden. Je loopbaan is jouw eigen huiswerk, en niemand anders doet dat voor je. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `1:33:06`
 - Het ergste dat kan gebeuren als je vraagt is een nee, en dan weet je of je blijft, een route krijgt of iets anders moet zoeken. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `1:34:09`
 - Het vertrouwen van vrouwen daalt tussen eind twintig en dertig, wanneer velen afhaken rond kinderen; sterk verlofbeleid en promoties tijdens verlof maken talent loyaal. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `1:43:24`
+- LinkedIn-onderzoek onder ongeveer een half miljoen leden: de sterkste voorspeller van wie leidinggevende wordt in een bedrijfstak is het aantal fundamenteel verschillende functies dat men binnen die bedrijfstak had. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:54:06`
 
 ## Protocollen
 - **Een nieuwe baan evalueren**: Onderzoek het bedrijf. → Drink koffie met mensen in en rond het bedrijf en stel je eigen vragenlijst. → Schrijf een lijst met voor- en nadelen en wat gerepareerd moet worden en wat goed werkt. → Bespreek het met je partner als gezamenlijke beslissing. → Blik na enkele maanden terug op je aantekeningen en beoordeel wat je gedaan hebt. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `27:27`
 - **Vragen om opslag of een nieuwe rol**: Verken de markt en bepaal je waarde. → Noem je prestaties en de KPI's die je baas aan jou stelde. → Stel een bedrag of voorwaarden voor en bereid je op een onderhandeling voor. → Bij een 'nee': beslis of je blijft, een traject met criteria vraagt (bijvoorbeeld heroverweging over zes maanden), of elders kijkt. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `1:34:09`
 
 ## Verwant
-[[Salary negotiation]], [[Cancer]], [[Mental health]], [[Peer support]], [[Relationships]], [[Feedback]], [[Exercise]], [[Communication]], [[Catastrophizing]], [[Chronic illness]], [[Intentionality]], [[Preparation]], [[Sleep]], [[Gender bias]], [[Parenting]]
+[[Psychological safety]], [[Sleep]], [[Entrepreneurship]], [[Catastrophizing]], [[Authenticity]], [[Salary negotiation]], [[Mental health]], [[Privacy]], [[Workplace culture]], [[Vulnerability]], [[Chronic illness]], [[Empathy]], [[Curiosity]], [[Habit]], [[Strengths]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 13
 ---
 # Estrogen
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hormoon dat vrouwen extravert, verbaal en productief maakt in de eerste helft van de cyclus. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
@@ -14,12 +14,17 @@ afleveringen: 9
 - Volgens de gast de 'master regulator' van het vrouwelijke brein: brandstof voor neuronen, stimuleert glucoseverbranding, dendrietgroei, bloedtoevoer, plasticiteit en bescherming. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
 - Hormoon in de eerste helft van de cyclus dat goed samengaat met vasten en insulinegevoeligheid. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
 - Anti-inflammatoir, spier- en botbeschermend; receptoren zitten op alle musculoskeletale weefsels. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
+- Het geslachtshormoon dat rond dag 9 van de cyclus stijgt en rond dag 14 piekt; het stuurt lust, partnervoorkeur en spieropbouw en wordt door de pil laag gehouden. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]]
+- Hormoon met receptoren in bijna elke cel; daling na de menopauze verhoogt cardiovasculair risico en buikvet. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
+- Reguleert bij vrouwen vrijwel het hele lichaam (gewrichten, huid, stemming, vetverdeling) en is ook voor mannen nodig, onder meer voor sterke botten. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
+- Signaalstof voor botopbouw bij mannen en vrouwen; valt bij vrouwen weg na de menopauze. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
 - Hormoon dat bot, huid, slaap, hitte-opvliegers en vaginale weefsels ondersteunt. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 
 ## Advies
 - **Volg de cyclus van je partner of dochter en pas je gedrag aan.** — Estrogeen maakt vrouwen verbaal en ontvankelijk; progesteron maakt kwetsbaarder. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:10:26`
 - **Doe bloedonderzoek en bespreek opties bij menopauzeklachten en pas niet blind advies toe.** — Advies is tegenstrijdig en risico's (borstkanker) verschillen. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:23:11`
 - **Neem een bewuste beslissing over oestrogeenvervanging (vrouwen in perimenopauze).** — Oestrogen beschermt tegen ontsteking, spier- en botverlies. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:49:28`
+- **Doe een DEXA-scan en laat bij lage botdichtheid een endocrinoloog onderzoeken.** — Botten reageren alleen op zware belasting; medische behandeling kan helpen. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:15:41`
 
 ## Inzichten
 - Oestrogeen speelt een rol in elk orgaan; symptomen variëren van geen tot catastrofaal. Bij Davina waren brain fog en vergeetachtigheid het ergst. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:23:24`
@@ -50,6 +55,20 @@ afleveringen: 9
 - Oestrogen remt TNF (ontstekingsstof). Zonder oestrogen krijg je gewrichtspijn zonder oorzaak (artralgie) en bevroren schouder; de eerste beweging die verdwijnt is intern roteren (bh sluiten). — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:39:07`
 - Zonder oestrogen verliest een vrouw 2-3% spiermassa, spierstamcellen dalen 30-60%, botafbraak (osteoclasten) loopt ongecontroleerd door en kraakbeen breekt af, waardoor artrose bij vrouwen na 50 snel vordert. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:44:16`
 - De Women's Health Initiative-studie is volgens Wright grotendeels weerlegd; een vrouw moet haar oestrogenbeslissing nemen op basis van wetenschap, niet angst. Zij gebruikt het om bot, spier, brein en hart te beschermen. ⚠️ — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:49:28`
+- Estrogeen stijgt rond dag 9 van de cyclus en piekt rond dag 14; het vruchtbare venster loopt van ongeveer dag 9 tot 15, waarin vrouwen meer zin in seks hebben, meer seks hebben en vaker masturberen. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `26:37`
+- Studie waarbij vrouwen twee cycli lang dagelijks speeksel gaven en mannengezichten beoordeelden: hun voorkeur voor gezichten van mannen met hoger gemeten testosteron steeg mee met hun estrogeen. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `29:43`
+- Mannen letten meer op fysieke aantrekkelijkheid en jeugdigheid (zoals een zandlopervorm die samenhangt met estrogeen); vrouwen vinden een iets volwassener gezicht aantrekkelijker, omdat dat ouder en dus meer status betekent. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `37:29`
+- De pil onderdrukt de eisprong: progestine geeft de hypothalamus het signaal de eierstokken niet te stimuleren, waardoor eigen estrogeenproductie op laag niveau vlak blijft. Combinatiepillen bevatten wat estrogeen, maar progestine domineert. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `54:37`
+- Mannen vinden vrouwen aantrekkelijker, beter ruiken, geven meer fooi bij strippers en vinden bewegende silhouetten sexyer rond de ovulatie dan daarbuiten: ze zijn afgestemd op estrogeensignalen. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:04:34`
+- Als je partner de pil stopt, zal je aantrekking naar haar waarschijnlijk toenemen, vooral rond de ovulatie. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:06:38`
+- De geur van vruchtbare vrouwen (t-shirts en een inlegkruisje in een verneveld luchtmonster) verhoogt het testosteron van mannen. Of een partner op de pil het testosteron van een man lager maakt, is niet onderzocht; Hill noemt dat een mogelijke maar onbewezen bijdrage aan lager testosteron bij mannen, naast chemicalien en meer zorgtaken. ⚠️ — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:07:10`
+- Nieuw onderzoek: vrouwen op de pil die twaalf weken dezelfde training deden als natuurlijk cyclerende vrouwen, bouwden minder spier op en hadden lager testosteron; ook AMPK, dat bij hoog estrogeen stijgt en spiergroei helpt, is lager. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:37:28`
+- Menopauze: oestrogeen werkt op bijna elke cel; na de menopauze is het hartaanvalrisico vijf keer groter, abdominale obesitas vijf keer waarschijnlijker, stijgt LDL met ongeveer 25% en zijn glucose- en vetexcursies na maaltijden groter (Zoe PREDICT). — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:39:46`
+- Estrogeen en progesteron zijn ook voor mannen belangrijk: estrogeen voor botsterkte en progesteron voor slaap. Mannen hebben ongeveer tien keer meer testosteron dan vrouwen, maar alle zijn belangrijk. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `25:31`
+- Estrogeen heeft honderden functies bij vrouwen: smeert gewrichten (frozen shoulder is veelvoorkomend in de overgang), reguleert stemming, huid en collageen. Postpartum is een preview van de perimenopauze omdat estrogeen dan ook plotseling kelderdt. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `52:48`
+- Het microbioom is een controlefunctie voor estrogeen: drie bacteriën kunnen estrogeen laten recirculeren in plaats van uitscheiden, met hogere estrogeenspiegels en meer risico op prostaat-, borst- en baarmoederkanker tot gevolg. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:00:10`
+- Later kinderen krijgen hangt samen met meer borstkanker omdat het te maken heeft met levenslange estrogeenblootstelling; zwangerschap en borstvoeding verminderen die. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:39:00`
+- Oestrogeen is vermoedelijk na vitamine D het belangrijkste hormoon voor botgezondheid: botten sturen bij vervorming een chemisch signaal (oestrogeen) naar botbouwende cellen; dat verklaart de snelle botdaling na de menopauze. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:18:51`
 - Menopauze is volgens Rubin vergelijkbaar met castratie: zonder estrogeen krijg je opvliegers, nachtzweet, botverlies, depressie, laag libido en metabole klachten; dit raakt hele lichaam inclusief blaas, hart en brein. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `12:22`
 - Menstruatiecyclus: estrogeen stijgt en piekt rond ovulatie (van ~50 tot 150-300 en in de zwangerschap duizenden), progesteron stijgt in de tweede helft, en beide dalen voor de menstruatie; testosteron piekt rond de ovulatie. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `20:40`
 - Estrogeen zonder progesteron kan het baarmoederslijmvlies te dik maken en op lange termijn kanker veroorzaken; progesteron voorkomt dat. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `26:23`
@@ -58,4 +77,4 @@ afleveringen: 9
 - **Cyclussynchroon vasten voor vrouwen**: Eerste cyclushelft (estrogeen): vasten werkt goed en maakt insulinegevoelig. → Tijdens de ovulatie en daarna: eet meer maaltijden en geen langdurig vasten. → Week voor de menstruatie: niet vasten, glucose hoger houden, cortisol laag houden, extra rust. → Eén maaltijd per dag hooguit in de eerste ongeveer 10 dagen van de cyclus. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `50:29`
 
 ## Verwant
-[[Menopause]], [[Insulin resistance]], [[Hormone replacement therapy]], [[Progesterone]], [[Perimenopause]], [[Sleep]], [[Testosterone]], [[Vitamin D]], [[Intermittent fasting]], [[Muscle mass]], [[Menstrual cycle]], [[Protein]], [[Women's Health Initiative]], [[Alcohol]], [[Cancer]]
+[[Menopause]], [[Insulin resistance]], [[Sleep]], [[Hormone replacement therapy]], [[Testosterone]], [[Intermittent fasting]], [[Perimenopause]], [[Alcohol]], [[Vitamin D]], [[Progesterone]], [[Muscle mass]], [[Menstrual cycle]], [[Cortisol]], [[Protein]], [[Addiction]]

@@ -14,4 +14,4 @@ afleveringen: 2
 - Labeling theory en stereotype threat tonen dat een label of herinnering aan je groep je prestaties kan verlagen; Steven en de gast kiezen ervoor hun identiteit geen reden voor minder inzet te laten zijn. Discriminatie is echt, maar het is niet jouw taak elke ander te corrigeren. ⚠️ — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:51:54`
 
 ## Verwant
-[[Relationships]], [[Leadership]], [[Learning]], [[Anticipation]], [[Weather]], [[Well-being]], [[Artificial intelligence]], [[Loneliness]], [[Symbols]], [[Action]], [[Acceptance]], [[Hedonic adaptation]], [[Perfectionism]], [[Brainstorming]], [[Creativity]]
+[[Relationships]], [[Leadership]], [[Learning]], [[Color psychology]], [[Action]], [[Grit]], [[Mindset]], [[Nature]], [[Gratitude]], [[Recombination]], [[Nine-ending crisis]], [[Availability heuristic]], [[Stuckness]], [[Addiction]], [[Brainstorming]]

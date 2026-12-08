@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 27
+afleveringen: 29
 ---
 # Perfectionism
 
-*Komt voor in 27 aflevering(en).*
+*Komt voor in 29 aflevering(en).*
 
 ## Hoe gasten het zien
 - Grace is hard voor zichzelf bij fouten en noemt haar innerlijke criticus Miss Trunchbull uit Matilda. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]]
@@ -29,6 +29,7 @@ afleveringen: 27
 - Aandacht voor wat niet goed ging in plaats van wat wel goed ging; ontstaan door vaders kritiek. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
 - Geeft betere schoolcijfers maar geen betere werkprestaties en verhoogt het burn-outrisico; Grant pleit voor imperfectionisme: kalibreren wanneer goed genoeg volstaat. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 - Streven naar perfect in gezondheid is een toxische illusie; goed is genoeg. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
+- Zijn 'purity bubble': hoge persoonlijke normen verwachten van de wereld leidt tot teleurstelling. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]]
 - 98 uit 100 is mooi, maar de ontbrekende 2% laat zien dat er nog iets te verbeteren valt. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
 - Heeft niets met kwaliteit te maken (kwaliteit is voldoen aan spec); het is verstoppen omdat je nooit hoeft uit te brengen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - Werk blijven verfijnen uit zorg voor kwaliteit; anders dan uitstel dat uit angst om te publiceren komt. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
@@ -53,6 +54,7 @@ afleveringen: 27
 - **Stel voor elk project een doelcijfer en stop als je daar bent.** — Zo voorkom je dat je eindeloos aan kleine dingen schaaft en kun je meer doen of moeilijkere dingen proberen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `30:38`
 - **Stel realistische doelen per taak in plaats van perfectie na te streven.** — Er bestaat geen perfecte 10 en je groeit door moeilijker te oefenen. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `29:35`
 - **Streef naar goed in plaats van perfect in je gezondheid.** — Perfectionisme veroorzaakt angst die zelf toxisch is. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `26:32`
+- **Verlaag je verwachtingen van anderen en pas dat dagelijks toe.** — Een 'purity bubble' maakt je steeds teleurgesteld in mensen. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `2:54:32`
 
 ## Inzichten
 - Grace is hard voor zichzelf en heeft een innerlijke Miss Trunchbull uit Matilda die steeds meer eist. Fouten raken haar daardoor hard. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `1:36:08`
@@ -120,6 +122,8 @@ afleveringen: 27
 - Hyperoptimalisatie (het immuunsysteem 'boosten') is extreem; het lichaam werkt via homeostase en is gebaat bij balans, niet bij perfect. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `11:58`
 - Trucs uit zaken en communicatie (shortcuts, hacks) werken niet in de gezondheidszorg; geen salade of probiotica-wondermiddel lost alles op. Juist slimme zakenmensen zijn daardoor vatbaar voor simpele desinformatie. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `25:31`
 - Streven naar perfect veroorzaakt negatieve gevolgen en angsten die zelf giftig zijn voor het lichaam; perfect is een toxische illusie. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `26:32`
+- Een 'purity bubble' (perfectionisme en morele scrupules: de wereld zou net zo eerlijk en attent moeten zijn als ik) leidt tot permanente teleurstelling. Zijn moeder zei: de wereld past zich niet aan jouw zuiverheid aan; hoe sneller je dat leert, hoe gelukkiger je wordt. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `2:54:32`
+- Hij dacht vroeger dat hij de beste van de klas moest zijn; hij besefte dat niemand overal de beste is en dat obsessie met beste zijn ten koste gaat van andere dingen. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:17:23`
 - Zijn vader wilde niet dat hij voetballer werd maar een beter mens en student; alles wat hij deed moest hij voor 100% doen. Bij 98 op 100 moet je de ontbrekende 2% zien als iets om te verbeteren. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `04:40`
 - Perfectionisme heeft niets met kwaliteit te maken (kwaliteit is voldoen aan spec; een Toyota Celica uit 1998 had hogere kwaliteit dan een Rolls-Royce); perfect is onbereikbaar en dus een manier om nooit uit te brengen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:29:30`
 - Perfectionisten werken door omdat het beter moet worden (Tom Petty werkte 2,5 jaar aan Wildflowers); uitstellers wachten uit angst om te publiceren en hoe langer ze wachten, hoe zwaarder de verwachting. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:27:29`
@@ -129,4 +133,4 @@ afleveringen: 27
 - **Doelcijfer voor je werk**: Stel voor elk project een doelcijfer (bijvoorbeeld 6,5 voor een korte post, 9 voor een boek). → Werk tot het doel is bereikt. → Ga door naar het volgende of naar een moeilijker taak. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `30:38`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Creativity]], [[Therapy]], [[Mental health]], [[Leadership]], [[Imposter syndrome]], [[Addiction]], [[Burnout]], [[Social media]], [[Happiness]], [[Relationship]], [[Loneliness]], [[Communication]], [[Vulnerability]]
+[[Resilience]], [[Parenting]], [[Creativity]], [[Therapy]], [[Leadership]], [[Happiness]], [[Mental health]], [[Social media]], [[Imposter syndrome]], [[Addiction]], [[Relationship]], [[Burnout]], [[Communication]], [[Loneliness]], [[Self-awareness]]

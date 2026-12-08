@@ -16,4 +16,4 @@ afleveringen: 1
 - **Wetgevingsroute tegen een presidentieel veto**: Huis en Senaat passeren de wet → De president weigert te tekenen (veto) → De wet gaat terug naar Huis en Senaat → Met een tweederdemeerderheid in beide kamers wordt het veto overruled — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `1:13:00`
 
 ## Verwant
-[[Campaign finance]], [[Scandinavian model]], [[Lobbying]], [[Artificial intelligence]], [[Billionaire]], [[Minimum wage]], [[Healthcare]], [[Leadership]], [[Automation]], [[Income inequality]], [[Oligarchy]], [[Medicare for All]], [[Corporate media]], [[Superintelligence]], [[Democracy]]
+[[Lobbying]], [[Campaign finance]], [[Privacy]], [[Wealth tax]], [[Oligarchy]], [[Income inequality]], [[Minimum wage]], [[Democracy]], [[Billionaire]], [[Healthcare]], [[Artificial intelligence]], [[Automation]], [[Medicare for All]], [[Scandinavian model]], [[Populism]]

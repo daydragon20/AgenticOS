@@ -25,4 +25,4 @@ afleveringen: 1
 - De metafoor van het zaad en het onkruid: onkruid ziet eruit als de plant en groeit mee; dagelijks wieden (meditatie, reflectie) is nodig, soms moet je met veel kracht wortelen verwijderen. — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `43:02`
 
 ## Verwant
-[[Fixer and project roles]], [[Paradox of choice]], [[Coaching]], [[Long-distance relationship]], [[Ego]], [[Four pursuits of life]], [[Boundaries]], [[Pornography]], [[Quality time]], [[Self-sacrifice]], [[Delayed gratification]], [[Spiritualiteit]], [[Relaties]], [[Intimacy]], [[Vulnerability]]
+[[Delayed gratification]], [[Coaching]], [[Vulnerability]], [[Self-worth]], [[Pyramid of intimacy]], [[Empathy]], [[Relaties]], [[Long-distance relationship]], [[Paradox of choice]], [[Spiritualiteit]], [[Ego]], [[Quality time]], [[Dharma]], [[Four pursuits of life]], [[Pornography]]

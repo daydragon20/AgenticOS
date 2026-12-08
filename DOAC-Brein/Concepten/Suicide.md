@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 14
 ---
 # Suicide
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens hem het verschil: het vermogen om te verdragen hoe je je voelt; steun is cruciaal maar niet altijd genoeg. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -17,10 +17,13 @@ afleveringen: 10
 - Volgens de gast gaat het niet alleen om slechte omstandigheden maar om het gevoel dat het je eigen schuld is. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
 - Bij mannen vaak niet gekoppeld aan geestesziekte maar aan een leven dat objectief onhoudbaar lijkt en aan thwarted belongingness. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
 - De zelfdoding van haar vader (en eerder grootvader) vormde haar jeugd; ze beschrijft hoe suïcide als optie 'altijd in je hoofd zit' als het in de familie voorkomt. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
+- Vier van de vijf zelfdodingen in de VS zijn mannen; 'nutteloos' en 'waardeloos' zijn de woorden die het vaakst in afscheidsbrieven staan. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
+- Beck koppelt zelfmoordgedachten aan taal die verhalen over de toekomst creëert die erger zijn dan de dood. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
 
 ## Advies
 - **Neem rouw serieus en zoek een rouwtherapeut.** — Vasthouden aan details houdt je vast in één moment. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `30:08`
 - **Vraag door bij mensen die zich terugtrekken en niet praten.** — Wie besloten heeft zichzelf te doden, praat er meestal niet meer over. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `27:29`
+- **Bouw een code voor jonge mannen, via militair, religie, vrienden, familie of werk.** — Mannen die zich nutteloos en waardeloos voelen lopen hoger risico op zelfdoding; een code geeft richting. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:33:48`
 
 ## Inzichten
 - Het verschil tussen iemand die zichzelf het leven neemt en iemand die dat niet doet is volgens hem het vermogen om te verdragen hoe je je op een bepaald moment voelt. Hij kwam uit zijn diepste dalen door door te gaan, zijn vader kon dat niet en had te weinig steun. ⚠️ — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `30:10`
@@ -46,6 +49,12 @@ afleveringen: 10
 - Haar vader verborg zijn chronische pijn en diagnoses (rugbreuk door sleeën, bloedziekte die genezing verhinderde) voor het gezin en pleegde zelfmoord toen ze acht was. Haar moeder, psycholoog, vertelde de feiten helder en zei dat hij wilde dat de kinderen kind konden blijven. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `05:49`
 - Als kind koos ze het verhaal dat haar vader op zakenreis was om met zijn dood om te gaan; later bleek ook haar grootvader door suïcide te zijn overleden, dus het zat in twee generaties. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `09:57`
 - Direct na de nederlaag had ze suïcidale gedachten. Suïcide blijft een optie in je hoofd als het in je familie is voorgekomen, maar ze wilde haar pijn niet aan haar vriend (nu echtgenoot) doorgeven; haar vader stierf toch al door zijn ziekte, zij niet, en ze koos om voor hem en haar familie te leven. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `58:57`
+- Vier van de vijf zelfdodingen in de VS zijn mannen, en een man wordt na een scheiding ongeveer acht keer zo waarschijnlijk zijn eigen leven te nemen. Mannen voelen zich 'nutteloos en waardeloos', de twee woorden die het vaakst in afscheidsbrieven staan; een code (leger, religie, vrienden, familie, werk) beschermt. ⚠️ — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:33:16`
+- Gokken en crypto-speculatie zijn mannelijk gedomineerd door druk om kostwinner te zijn, sociaal isolement en dopamine/adrenaline; sommige slachtoffers plegen zelfmoord na grote verliezen in een bear market. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:37:56`
+- Mensen zijn de enige dieren die vaak zelfmoord plegen omdat taal ons een abstract toekomstbeeld laat maken dat erger is dan de dood zelf. ⚠️ — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `19:30`
+- Zelfmoord bij jonge mannen koppelt ze aan strijdcultuur ('pak een wapen'), isolatie zonder ouderen en militarisering door toxische leiders; ze noemt (zonder bron) dat zelfmoord de grootste doodsoorzaak voor jonge Britse mannen onder de 45 is, wat Steven stelt. ⚠️ — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `57:51`
+- Beck had van 13 tot haar twintigers dagelijkse suïcidale gedachten door lichamelijke en psychische pijn en merkte op haar 32e de eerste dag zonder dat verlangen. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:16:35`
+- Mannen hebben vaak alleen een romantische partner om op terug te vallen en voelen zich bij het delen van worsteling ontmanteld; meer dan driekwart van de zelfmoorden komt van mannen (75% in het VK; in de VS 77% richting 80%, vier op vijf). ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:00:29`
 
 ## Verwant
-[[Grief]], [[Resilience]], [[Mental health]], [[Authenticity]], [[Therapy]], [[Addiction]], [[Purpose]], [[Hedonic adaptation]], [[Parenting]], [[Depression]], [[Success]], [[Masculinity]], [[Trauma]], [[Motivation]], [[Conflict resolution]]
+[[Resilience]], [[Grief]], [[Mental health]], [[Masculinity]], [[Social media]], [[Authenticity]], [[Therapy]], [[Trauma]], [[Addiction]], [[Relationships]], [[Loneliness]], [[Communication]], [[Motivation]], [[Purpose]], [[Depression]]

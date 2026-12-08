@@ -20,4 +20,4 @@ afleveringen: 1
 - **Creatineladen (loading phase)**: Neem 20-30 g per dag gedurende 5-7 dagen, verdeeld over meerdere doses (vier scoops) → Ga daarna over op 3-5 g per dag onderhoudsdosis → Verwacht tijdelijke waterretentie van 3-5 dagen en mogelijk GI-klachten — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `10:19`
 
 ## Verwant
-[[Sarcopenia]], [[Vegetarian diet]], [[Circadian rhythm]], [[Rehabilitation]], [[Creatine]], [[Aging]], [[Concussion]], [[Alzheimer's disease]], [[Sleep deprivation]], [[Lean mass]], [[Bone density]], [[Protein]], [[Cardiovascular exercise]], [[Kidney function]], [[Inflammation]]
+[[Creatine monohydrate]], [[Sleep deprivation]], [[Habit formation]], [[Concussion]], [[Circadian rhythm]], [[Bone density]], [[Microdosing]], [[Creatinine]], [[Vegetarian diet]], [[Brain bioenergetics]], [[Kidney function]], [[Cognition]], [[Creatine]], [[ATP]], [[Menopause]]

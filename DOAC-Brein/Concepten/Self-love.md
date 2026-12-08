@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Self-love
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Liefde voor jezelf onvoorwaardelijk maken in plaats van gebaseerd op prestatie. — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]]
 - Gebrek aan zelfliefde noemt Mo de grootste oorzaak van ongeluk. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]]
 - Zelfliefde ontstond door hulp, steun en vertrouwen; ze scoort zichzelf 10 met open houding om te blijven leren. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]]
 - Doen wat nodig is om jezelf te genezen en te bevrijden; een energie om te evolueren, geen bubbelbad of consumptie. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]]
+- Je vindt pas liefde als je van jezelf houdt, aldus Sinek; algemene kennis die we niet toepassen omdat het moeite kost. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
 
 ## Advies
 - **Mediteer 15 tot 20 minuten en hoor je eigen gedachten aan zonder te oordelen.** — Het is een relatie met jezelf en vorm van eigenliefde; je gedachten horen is niet fout. — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]] `1:08:18`
@@ -25,6 +26,7 @@ afleveringen: 4
 - Zelfliefde is doen wat nodig is om jezelf te genezen en te bevrijden, een energie om te evolueren; consumptieve zelfzorg zoals een bubbelbad is vooral afleiding en gaat niet naar de kern. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `1:02:44`
 - Heling vraagt dat je in je innerlijk durft te kijken (wat heb ik doorgemaakt, waar zijn mijn blokkades) en dat je jezelf tijdens paniek of angst kalm en liefdevol begeleidt; zonder uitdaging geen overwinning. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `1:04:47`
 - De samenleving komt voort uit individuen en hun relaties; als mensen echte zelfliefde ontwikkelen, willen ze elkaar minder schaden. Collectief beheersen we de basisregels uit onze jeugd (delen, eerlijk zijn, niet slaan) nog niet. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `1:20:52`
+- Bumble wil mensen eerst van zichzelf leren houden voor ze een partner zoeken; Sinek stemt in dat zelfliefde vaak ontbreekt, maar het meeste is algemene kennis die we niet doen omdat 'goed' moeite kost. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:03:44`
 
 ## Verwant
-[[Meditation]], [[Relationship]], [[Self-awareness]], [[Purpose]], [[Disruption]], [[Friendship]], [[Anxiety]], [[Empathy]], [[Identity]], [[Grief]], [[Work-life balance]], [[Happiness]], [[Sacrifice]], [[Trauma]], [[Forgiveness]]
+[[Meditation]], [[Friendship]], [[Relationship]], [[Purpose]], [[Work-life balance]], [[Self-awareness]], [[Authenticity]], [[Empathy]], [[Identity]], [[Disruption]], [[Anxiety]], [[Gratitude]], [[Sacrifice]], [[Happiness]], [[Grief]]

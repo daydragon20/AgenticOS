@@ -40,4 +40,4 @@ afleveringen: 10
 - Shinya Yamanaka vond in 2006 vier eiwitten die een cel terugzetten naar stamcel. Een microdosis daarvan zet de schakelaars terug naar een jonge versie van hetzelfde celtype (epigenetische herprogrammering); gedaan in muizen (levensduur equivalent honderd+ jaar), apen (rimpels), en David Sinclairs bedrijf doseerde het in het netvlies bij patienten. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:39:45`
 
 ## Verwant
-[[Sleep]], [[Longevity]], [[Inflammation]], [[Mental health]], [[Purpose]], [[Depression]], [[Exercise]], [[Circadian rhythm]], [[Alcohol]], [[Parenting]], [[Happiness]], [[Anxiety]], [[Grief]], [[Resilience]], [[Confidence]]
+[[Sleep]], [[Longevity]], [[Inflammation]], [[Mental health]], [[Purpose]], [[Exercise]], [[Depression]], [[Circadian rhythm]], [[Alcohol]], [[Anxiety]], [[Resilience]], [[Grief]], [[Parenting]], [[Happiness]], [[Confidence]]

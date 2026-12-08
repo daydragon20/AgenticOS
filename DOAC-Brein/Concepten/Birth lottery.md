@@ -13,4 +13,4 @@ afleveringen: 1
 - De birth lottery (John Rawls): veel van je situatie is toeval van je geboorte (land, tijd, opvoeding, huidskleur, geslacht, zicht). Dat geeft empathie en een plicht om je privilege voor het goede te gebruiken en een eerlijke wereld te maken. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]] `1:36:39`
 
 ## Verwant
-[[Pitching]], [[Circadian rhythm]], [[If-then reward]], [[Purpose]], [[Choice architecture]], [[Intrinsic motivation]], [[Sales]], [[Counterfactual thinking]], [[Social comparison]], [[Communication]], [[Social connection]], [[Perspective taking]], [[Self-compassion]], [[Storytelling]], [[Creativity]]
+[[Persistence]], [[Social connection]], [[If-then reward]], [[Social comparison]], [[Storytelling]], [[Circadian rhythm]], [[Mastery]], [[Interrogative self-talk]], [[Sales]], [[Autonomy]], [[Communication]], [[Mimicry]], [[Regret]], [[Counterfactual thinking]], [[Experimentation]]

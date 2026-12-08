@@ -25,4 +25,4 @@ afleveringen: 1
 - **Interviewvoorbereiding naar Tyson**: Bestudeer de gastheer en zijn publiek (bijvoorbeeld met een stopwatch) → Noteer hoe lang gasten praten voordat de gastheer onderbreekt (9-12 seconden bij Jon Stewart) → Noteer hoe ver terug hij actualiteit gebruikt (1-2 dagen) → Studeer actualiteit van de laatste twee of drie dagen → Oefen soundbites in die lengte → Neem een brede gereedschapsriem aan antwoorden mee — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `1:01:52`
 
 ## Verwant
-[[Progress]], [[Emotion regulation]], [[Racism]], [[Polarization]], [[Wisdom]], [[Resilience]], [[Art]], [[Altruism]], [[Soundbite]], [[Stardust]], [[Mortality]], [[Effective communication]], [[Pop culture scaffold]], [[Cognitive bias]], [[Scientific method]]
+[[Scientific method]], [[Curiosity]], [[Polarization]], [[Social media]], [[Life extension]], [[Emotion regulation]], [[Soundbite]], [[Active listening]], [[Effective communication]], [[Wisdom]], [[Objective truth]], [[Cognitive bias]], [[Mortality]], [[Marriage]], [[Art]]

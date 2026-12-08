@@ -19,4 +19,4 @@ afleveringen: 2
 - Het leven wordt spannender als je niet liegt: je hebt de realiteit aan je kant, en wie liegt, werkt de werkelijkheid tegen. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `1:25:31`
 
 ## Verwant
-[[Conflict resolution]], [[Trauma]], [[Identity]], [[Active listening]], [[Forgiveness]], [[Authority]], [[Child sexual abuse]], [[Mental health]], [[Technologie & AI]], [[Communicatie & invloed]], [[Racism]], [[Self-care]], [[Psychologie & gedrag]], [[Relaties & liefde]], [[Fatherhood]]
+[[Conflict resolution]], [[Identity]], [[Active listening]], [[Trauma]], [[Mental health]], [[Addiction]], [[Toxic masculinity]], [[Vulnerability]], [[Safe space]], [[Football]], [[Self-care]], [[Forgiveness]], [[Fatherhood]], [[Sport & topprestatie]], [[Technologie & AI]]

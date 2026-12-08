@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 22
+afleveringen: 31
 ---
 # Decision making
 
-*Komt voor in 22 aflevering(en).*
+*Komt voor in 31 aflevering(en).*
 
 ## Hoe gasten het zien
 - Beoordeel beslissingen op de kwaliteit van het proces, niet op de uitkomst, want uitkomsten zijn mede geluk of pech. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
@@ -16,6 +16,9 @@ afleveringen: 22
 - Beslis bij ± 70% van de informatie; wachten op 100% is te laat. Niet beslissen is erger dan een verkeerde beslissing. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]]
 - Beslissers kunnen zich maar op een handvol dingen focussen; te veel info vervuilt. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]]
 - Besluiten snel nemen als iets niet klopt omdat besluiteloosheid het slechtste is. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]]
+- Uitgeruste mensen maken minder cognitieve fouten, beter oordeel en reageren sneller. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
+- Met de informatie die je hebt beslissen in plaats van wachten op perfecte data. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
+- Beslissingen nemen, ook foute, bouwt zelfvertrouwen op; neem geen beslissingen in een emotionele toestand. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
 - Hij bepaalt vooraf het beste en slechtste scenario en vraagt zich bij twijfel af wat de zwarte superheld zou doen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -43,6 +46,17 @@ afleveringen: 22
 - **Controleer een beslissing op uitbreiding versus krimp.** — Een juiste keuze voelt expansief, ook als je nerveus bent. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `10:52`
 - **Als je vastzit of de weg kwijt bent, begin gewoon te lopen.** — Perspectief verandert alleen door beweging; stilstaan is wachten op de ondergang. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `50:34`
 - **Neem beslissingen met scenarioplanning.** — Dit is zijn basismethode. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `2:04:47`
+- **Vertrouw de beste informatie boven vage beloftes: wacht niet op iemand die je zegt dat het volgende week gebeurt.** — Wachten kostte hem eerder een kans toen anderen wel overstaken. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `51:13`
+- **Neem een beslissing met de informatie die je hebt in plaats van op meer te wachten.** — Je krijgt nooit alle informatie; wachten kost kansen of leidt tot ergere uitkomst. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `30:35`
+- **Verlaat een situatie waarin je al jaren ongelukkig bent en probeer iets anders.** — Inertie is ook een keuze met een prijs en het is een kwestie van levenskwaliteit. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `33:10`
+- **Pieker niet over wat had kunnen zijn.** — Het leven is al moeilijk genoeg. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `34:45`
+- **Overcorrigeer niet; stop de pendule in het midden.** — Zijn overcorrectie tegen corporate leidde tot organisatiefouten. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `31:12`
+- **Stop met iedereen om advies vragen bij grote beslissingen.** — Veel meningen verwarren je en maken je instabiel. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `24:48`
+- **Neem zelf beslissingen, ook als je ze fout kunt nemen.** — Het bouwt zelfvertrouwen en vertrouwen in jezelf. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `25:19`
+- **Kies een weg en doe het als je twijfelt.** — Er is geen perfecte keuze en je faalt pas als je stopt. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `33:34`
+- **Gebruik een 'whole body yes' bij beslissingen.** — Cognitief ja zeggen op kansen leidt tot overbelasting; het lichaam geeft eerlijker signaal. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:19:00`
+- **Bouw een persoonlijke 'board of directors' voor grote beslissingen.** — Besluiten nemen is bedoeld als sociaal proces. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `53:59`
+- **Neem geen belangrijke beslissingen laat op de dag.** — Ruis loopt in de loop van de dag op. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `11:24`
 - **Wees deliberaat én besluitvaardig.** — Dat zijn de twee eigenschappen die leiders in complexe tijden nodig hebben. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `17:28`
 - **Neem je besluit om een openbaar ambt te zoeken serieus, ook voor je gezin.** — Het gewicht is groot, vooral met kinderen. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `09:15`
 - **Bepaal bij elke beslissing het beste en slechtste scenario.** — Als je beide kent, voel je je beter bij elke onderneming. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:36:16`
@@ -82,6 +96,22 @@ afleveringen: 22
 - Als je geen richting weet, loop dan gewoon: je perspectief verandert pas als je beweegt, en de ergste uitkomst is dat je de andere kant op moet. Stilstaan is wachten tot je verhongert. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `50:34`
 - Overdenken en piekeren om zekerheid te krijgen werkt niet: in het leger heb je nooit alle informatie en tegen de tijd dat je alles weet is alles veranderd. Neem de kleinst mogelijke beslissing en de kleinst mogelijke stap. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `52:07`
 - Zijn aanpak voor beslissingen is scenarioplanning: opties uitwerken, afwegingen en harde randvoorwaarden benoemen, uitspelen wat waarschijnlijk gebeurt per pad, en de beste kiezen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `2:04:47`
+- Uitgeruste mensen denken helderder, nemen betere beslissingen, hebben een betere stemming en zijn productiever; het is gratis en veilig, maar het kost tijd om proactief te zijn. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `03:42`
+- Uitgeruste mensen maken betere beslissingen, minder cognitieve fouten en reageren sneller. Mah noemt het onderzoeksrapport over de Challenger-ramp, dat vermoeidheid en slaaptekort bij belangrijke beslissers als factor aanwijst; dit is zoals de gast het noemt. ⚠️ — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `42:11`
+- Johnson zegt dat de druk van het premierschap zich opstapelt omdat alle beslissingen naar boven worden gestuwd en niemand ze voor je kan nemen. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:34:33`
+- Regel 4: beslis. Baker noemt het van de X af gaan, weg van de plaats van de hinderlaag. Je krijgt nooit alle informatie; wie verlamd raakt, mist kansen of krijgt iets ergs over zich heen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `30:03`
+- Beslissingen hebben zelden meer dan twee of drie opties; we overdenken en maken het te ingewikkeld. Lijsten met voors en tegens helpen volgens Baker niet altijd omdat je dan voor- en nadelen gaat bedenken. ⚠️ — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `32:09`
+- Blijven in een ongelukkige relatie of baan omdat het misschien beter wordt, is traagheid. Als je denkt dat je ergens anders gelukkiger bent, moet je het proberen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `33:10`
+- Zit niet te piekeren over wat had kunnen gebeuren; je leeft met je fouten en gevolgen, want het leven is al moeilijk genoeg. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `34:45`
+- Hij overcorrigeert beslissingen als een pendule: eerst anti-corporate uit angst voor dode innovatie, daarna besefte hij dat een ervaren C-suite nodig is, mits zij systemen bouwen zonder creativiteit te doden. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `31:12`
+- Geef jezelf de bestuurdersstoel: wie iedereen laat meepraten raakt ontregeld als een pingpongbal. Stop met iedereen om mening vragen en raadpleeg alleen specialisten voor specifieke kennis (bijv. een arts). — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `24:48`
+- Beslissingen nemen, ook foute, verhoogt zelfvertrouwen. Wetshandhavers zijn zelfverzekerd omdat ze op straat zelf moeten kiezen. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `26:21`
+- In een emotionele toestand neem je slechte beslissingen: bel, sms en beslis niet; ga stil en laat het tot je komen. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `27:23`
+- Grenzen begin je bij jezelf: wie alles vertelt, krijgt ongevraagd advies. Evy vertelt niemand over lopende projecten tot ze klaar zijn, zodat anderen haar niet verwarren. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `28:56`
+- Als je onzeker bent kies dan iets; er is geen perfecte keuze en je kunt later omkeren. Vrede vinden in 'ik koos' maakt je minder vast. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `33:34`
+- Beweging genereert informatie, zegt de host over Jocko Willink: als je verdwaald bent krijg je geen nieuwe info door te blijven staan. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `38:11`
+- Een 'whole body yes': beslis niet cognitief maar check hart, buik en lichaam of iets echt energie geeft en het waard is; leer jezelf alleen volledig ja te zeggen tegen wat bij je missie past. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:19:00`
+- Bezos zou na 13:00 geen beslissingen meer nemen omdat de ruis dan te hoog is; hij sloeg het signaal in de ochtenduren. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `11:24`
 - Hij zou alleen kandideren als hij ziet wat het ambt op dat moment nodig heeft en wat hij daaraan toevoegt; een besluit om te kandideren weegt voor je gezin zwaarder sinds hij kinderen heeft. Op de vraag naar zijn inclinatie voor 2028 zei hij 'meer geneigd dan niet'. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `10:46`
 - Met psilocybine kreeg hij helderheid over zakelijke, familie- en relatieproblemen, inclusief de motieven van zakenpartners; hij geloofde dat het echt was. ⚠️ — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `55:17`
 - Tot het definitieve startsein is gegeven kan een president de koers nog omkeren, zegt Pape op basis van zijn adviezen aan het Witte Huis. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `26:37`
@@ -97,7 +127,8 @@ afleveringen: 22
 - **Beslissen met beperkte focus**: Lijst wat je afweegt. → Bepaal hoeveel belangrijker elk criterium is en weeg ze niet gelijk. → Kies weinig prioriteiten (twee lijnen, geen vijf). → Verwijder overbodige informatie en trivialiteiten. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `1:27:32`
 - **Een nieuwe baan evalueren**: Onderzoek het bedrijf. → Drink koffie met mensen in en rond het bedrijf en stel je eigen vragenlijst. → Schrijf een lijst met voor- en nadelen en wat gerepareerd moet worden en wat goed werkt. → Bespreek het met je partner als gezamenlijke beslissing. → Blik na enkele maanden terug op je aantekeningen en beoordeel wat je gedaan hebt. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `27:27`
 - **Beslissingstest uitbreiding of krimp**: Word stil en ga naar binnen → Stel de vraag: voelt deze keuze als iets groots of kleins → Ga af op gevoel van groei of verschrompeling — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `11:25`
+- **Regels uit de CIA voor bedrijven**: Definieer en communiceer de missie → Ken je risicobereidheid → Ken je werkomgeving → Beslis met de informatie die je hebt (ga van de X af) — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `26:56`
 - **Beslissen met beste en slechtste scenario**: Bepaal het beste denkbare resultaat → Bepaal het slechtst denkbare resultaat → Weet je dan nog niet wat te doen: vraag wat de held in jouw verhaal zou doen → Doe dat met opgeheven hoofd, alsof het goed afloopt — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:36:16`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Work-life balance]], [[Purpose]], [[Entrepreneurship]], [[Career]], [[Relationships]], [[Creativity]], [[Communication]], [[Happiness]], [[Empathy]], [[Focus]], [[Parenting]], [[Habit]], [[Competition]]
+[[Leadership]], [[Resilience]], [[Relationships]], [[Purpose]], [[Entrepreneurship]], [[Work-life balance]], [[Empathy]], [[Communication]], [[Happiness]], [[Parenting]], [[Career]], [[Mental health]], [[Motivation]], [[Creativity]], [[Trauma]]

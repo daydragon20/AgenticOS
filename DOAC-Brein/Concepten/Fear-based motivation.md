@@ -13,4 +13,4 @@ afleveringen: 1
 - Oprichters branden vaak op en uiten stress in ongezonde dingen (gewichtstoename, gewichtsverlies, verslaving aan medicijnen). Wie begon uit angst of woede moet overgaan op vreugde en liefde als motor, anders stop je zodra je succes hebt. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `29:21`
 
 ## Verwant
-[[Fame]], [[Delegation]], [[Relationships]], [[Innovation]], [[Executive coaching]], [[Intrinsic motivation]], [[Founder-led company]], [[Media literacy]], [[Validation]], [[Communication]], [[Motivation]], [[Fundraising]], [[Parenting]], [[Authenticity]], [[Scaling]]
+[[Cryptocurrency]], [[Authenticity]], [[Founder-led company]], [[Focus]], [[Scaling]], [[Vulnerability]], [[Media literacy]], [[Self-doubt]], [[Habit]], [[Layoff]], [[Relationships]], [[Validation]], [[Product-market fit]], [[Network]], [[Remote work]]

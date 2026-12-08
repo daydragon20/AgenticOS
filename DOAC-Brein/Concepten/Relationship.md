@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 29
+afleveringen: 32
 ---
 # Relationship
 
-*Komt voor in 29 aflevering(en).*
+*Komt voor in 32 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een eerste relatie bracht Jack comfort en rust in situaties die hij eerder ongemakkelijk vond. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]]
@@ -22,6 +22,7 @@ afleveringen: 29
 - Conflict is een moment om elkaar te begrijpen in plaats van een strijd om te winnen; jullie samen tegen het probleem. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]]
 - Een partner die je kunt relateren en helpt je visie naar de toekomst te 'shippen'. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]]
 - Perel ziet relaties als de belangrijkste dimensie van het leven; zonder relaties sterf je een dood van de ziel. Ze vragen actief werk, zoals een bedrijf. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]]
+- De relatie als 'de derde': kies woorden en daden op wat het de relatie doet. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]]
 - De partner die je kiest verhoogt of verlaagt de kans dat je je doelen haalt. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 
 ## Advies
@@ -46,6 +47,11 @@ afleveringen: 29
 - **Vraag jezelf voor je iets zegt of doet wat het doet met de relatie.** — Verlicht eigenbelang: de relatie is een derde partij die jou dient. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:52:55`
 - **Schrijf je partner een brief vol waardering.** — Het vult de tank, doorbreekt verkalking en maakt weer fris wat vanzelfsprekend werd. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:54:30`
 - **Beschouw onvruchtbaarheid als teamprobleem met je partner.** — Beide partners dragen bij; het delen verbetert de relatie. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `17:39`
+- **Benoem de dingen in jezelf die een partner of vriend lastig kan vinden voordat ze een probleem worden.** — Het bouwt diepe relaties; zo accepteerde zijn vrouw dat de bruiloft werd uitgesteld. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:45:47`
+- **Ga naar een relatietherapeut om elkaar beter te leren begrijpen, ook zonder ruzie.** — Een derde partij helpt de ander te begrijpen. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:43:44`
+- **Als je met je hoofd bij werk bent thuis: wees eerlijk en vraag om uitstel in plaats van te zeggen 'jij begrijpt het niet'.** — Partners moeten in elkaar en elkaars werk geloven; gaslighten schaadt op lange termijn. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:46:51`
+- **Verander eerst jezelf in plaats van te wachten tot je partner verandert.** — Enlightened self-interest: het is de relatie die jij wilt. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `16:34`
+- **Schrijf je partner een brief na een inspirerend gesprek.** — Het vult de tank, doorbreekt kalkafzetting en werkt als smeermiddel. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `18:40`
 
 ## Inzichten
 - Dat succesvolle vrouwen mannen kunnen intimideren ziet Grace als een nuttige filter: ze wil geen partner die haar werk een bedreiging vindt. Het echte probleem in een relatie zal tijd zijn; een partner met dezelfde werkwaarden betekent dat jullie elkaar nog minder zien. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `52:01`
@@ -119,6 +125,16 @@ afleveringen: 29
 - Een brief schrijven aan je partner over wat je waardeert en mist werkt als 'tanken': het doorbreekt verkalking en maakt van vanzelfsprekendheid weer aandacht. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:54:30`
 - Als een partner constant zegt geen tijd te hebben, hoe druk ook, moet je evalueren of ze het echt willen; men maakt tijd voor wat men belangrijk vindt. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:24:55`
 - Schuld en schaamte bij onvruchtbaarheid zijn zwaar; behandel het als een teamprobleem van beide partners, ongeacht wie de diagnose heeft. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `17:07`
+- Zijn partner Michelle is zijn tegenpool (lokale gemeenschap, 'Quaker-boeddhistische' kunst) en hij leert van haar; verschillen in een relatie verrijken. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:18:23`
+- In relaties: benoem vooraf wat in jezelf lastig kan zijn voor de ander; Hoffman besprak de startup-intensiteit met zijn vrouw en vroeg een bruiloft uit te stellen, wat zij accepteerde omdat het duidelijk was. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:45:47`
+- Relatietherapie is zinvol als investering in begrip en niet alleen bij ruzie; ze houden regelmatig diners waar ze delen wat de ander niet begrijpt. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:43:44`
+- Een gesprek over 'je bent niet voluit aanwezig' hoort bij zijn relatie; je leert de werkgedachten wegzetten of eerlijk te vragen om morgen aanwezig te zijn. Oprichters die hun partner gaslighten ('ik doe dit voor ons') creëren een langetermijnprobleem; beiden moeten in elkaars werk geloven. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:46:51`
+- Beck verliet haar kerk, huwelijk en gemeenschap omdat ze haar waarheid volgde: haar man was homo, zij ook, en later werd ze verliefd op twee mensen tegelijk; ze zag dat als vreugde, niet angst. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:47:25`
+- Een relatie met drie mensen werkt volgens haar doordat niemand liegt en er constant gecommuniceerd wordt. ⚠️ — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:53:38`
+- Een relatie vraagt risico, kwetsbaarheid en verantwoordelijkheid. Bij problemen willen mensen dat de ander verandert; de gast zegt: verander jezelf eerst. Doe het omdat het de relatie is die je zelf wilt, 'enlightened self-interest'. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `16:34`
+- Veel mensen geven hun beste kant aan vrienden en collega's en de restjes aan hun partner. Ze hebben veel verbeelding voor alles buiten de relatie en daarna zeggen ze dat ze zich vervelen. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `13:59`
+- Een relatie is als eten koken: sommigen eten wat er in de koelkast ligt, anderen zoeken actief ingrediënten. Liefde is een werkwoord en vraagt kunst en moeite, anders ontstaat sleur door luiheid en gebrek aan verbeelding. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `17:36`
+- Een gemeend waarderend bericht aan je partner werkt als benzine bijvullen: het doorbreekt verkalking en werkt als smeermiddel. Zaken die je vanzelfsprekend vindt rotten als eten dat maanden op de plank staat. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `20:14`
 - Zijn echtgenote Leila steunde hem, geloofde in hem, is een pure operator die talent aantrok en hield; de partner verhoogt of verlaagt de kans dat je je doelen haalt. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:40:04`
 - Als je partner je ambitie niet steunt: bepaal wat je wilt en welke ruil je accepteert; Arthur Brooks' voorbeeld: Ferrari naar een restaurant alleen versus Camry naar Denny's met vijf vrienden. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:45:46`
 
@@ -126,6 +142,7 @@ afleveringen: 29
 - **Matrassen-tegen-de-muur conflictregel**: Blijf samen in de kamer. → Praat door tot er overeenstemming is. → Neem persoonlijke ruzies niet mee naar het werk. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `56:44`
 - **Drie veranderingen kiezen**: Kies drie dingen die je anders doet om de relatie te verbeteren. → Maak ze niet afhankelijk van wat de partner doet. → Geef een termijn en houd jezelf eraan. → Kijk wat er in de dynamiek verandert. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `40:45`
 - **Liefdesbrief als tanken**: Schrijf 's avonds een brief aan je partner over het gesprek van die dag. → Noem wat je herinnert van het begin en wat je mist. → Zeg wat je waardeert en dat je het vanzelfsprekend bent gaan vinden. → Deel het. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `1:54:30`
+- **Brief aan je partner**: Schrijf 's avonds na een gesprek over relaties een brief aan je partner. → Vertel waar je aan dacht en hoe je eerst kennismaakte met haar werk. → Erken dat je lang niet meer bent gaan kijken en wil laten zien dat je nog interesse hebt. → Noem de nieuwigheid die je zocht en het onderhoudsmoment, bijvoorbeeld de douche. → Zeg dat je waardeert, koestert en niet genoeg aandacht gaf en het als vanzelfsprekend nam. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `18:40`
 
 ## Verwant
-[[Trauma]], [[Anxiety]], [[Mental health]], [[Burnout]], [[Social media]], [[Parenting]], [[Imposter syndrome]], [[Resilience]], [[Self-awareness]], [[Work-life balance]], [[Exercise]], [[Depression]], [[Authenticity]], [[Loneliness]], [[Perfectionism]]
+[[Trauma]], [[Anxiety]], [[Social media]], [[Mental health]], [[Resilience]], [[Parenting]], [[Burnout]], [[Self-awareness]], [[Imposter syndrome]], [[Work-life balance]], [[Communication]], [[Loneliness]], [[Perfectionism]], [[Entrepreneurship]], [[Exercise]]

@@ -30,4 +30,4 @@ afleveringen: 4
 - Mensen kunnen laat doorbreken: hij verwijst naar honderden verhalen van mensen die pas op hun 65e iets opmerkelijks deden. ⚠️ — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:47:40`
 
 ## Verwant
-[[Relationships]], [[Ego]], [[Grief]], [[Work-life balance]], [[Gratitude]], [[Money]], [[Sales]], [[Intuition]], [[Parenting]], [[Anxiety]], [[Entrepreneurship]], [[Purpose]], [[Resilience]], [[Conditioning]], [[Neuroplasticity]]
+[[Gratitude]], [[Relationships]], [[Ego]], [[Work-life balance]], [[Grief]], [[Money]], [[Sales]], [[Entrepreneurship]], [[Parenting]], [[Anxiety]], [[Intuition]], [[Resilience]], [[Purpose]], [[Mindset]], [[Safety]]

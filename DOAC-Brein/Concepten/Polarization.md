@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 8
 ---
 # Polarization
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bewust een mening hebben waardoor een deel je haat en een deel je trouw volgt; je hebt maar tien mensen nodig. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]]
@@ -12,10 +12,15 @@ afleveringen: 5
 - Links-rechts-binair denken en cancel culture, door Brooke 'collectieve sabotage' genoemd, belemmert nuance. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]]
 - Binair denken (voor of tegen) is lui; bijna alles ligt op een spectrum. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]]
 - Door duidelijk ergens voor te staan creëer je vrienden en vijanden die je verdedigen en dus investeren in je; je krijgt invloed. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
+- Mensen zien de andere kant als vijand; algoritmes versterken dit door angst en woede aan te wakkeren. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
+- Partijen werken als quasi-religies; gerrymandering en small-dollar fondsenwerving belonen extremen en performers boven pragmatici. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
+- Interne verdeeldheid maakt democratieën kwetsbaar voor manipulatie door Rusland, China, Iran en Noord-Korea. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]
 
 ## Advies
 - **Zoek het midden in conflicten en waardeer het verschil.** — De wrijving tussen verantwoordelijkheids- en empathietypes is waardevol en nodig. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `49:28`
 - **Neem een duidelijk standpunt in en blijf consistent.** — Voorstanders verdedigen je en investeren in je; inconsistentie kost invloed. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:47:56`
+- **Zie politieke tegenstanders als rivalen en niet als vijanden, en blijf het gesprek voeren over moeilijke onderwerpen.** — Zodra je de ander als vijand ziet, wordt een verkiezing een oorlog en stort de democratie in. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `42:01`
+- **Bouw je eigen informatie-isolatie op zonder je huis te verlaten.** — Je kunt uit de polarisatie stappen zonder te verhuizen. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `2:22:10`
 
 ## Inzichten
 - Op sociale media heb je tien seconden aandacht; polariseren zorgt dat mensen je onthouden. Hij hoeft maar tien mensen die zaken met hem doen. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `20:03`
@@ -34,6 +39,24 @@ afleveringen: 5
 - Meningen op sociale media worden aangevallen; ruimte voor een gesprek met verschillende meningen is nodig. Een land met E pluribus unum is een land waar verschil gevierd wordt; allemaal hetzelfde heet dictatuur. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `28:05`
 - Power of polarity: wie voor iets staat creëert vijanden én vrienden; vrienden verdedigen je en vallen daardoor dieper in vertrouwen. Inconsistentie (zoals een vriend met wisselende LinkedIn-standpunten over alcohol) kost invloed. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:47:56`
 - Op YouTube trekken polariserende reacties meer engagement, en platforms belonen dat. Jane (oprichter van het merk 'Dermal', spelling uit transcript) zei: je moet 80% tegen je in het harnas jagen om je 20% te krijgen; liefde of haat betekent dat mensen in de vertrouwensfase zitten. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:52:06`
+- Het democratisch gesprek stort tegelijk in landen als de VS, Brazilie, Frankrijk en de Filipijnen, wat wijst op een onderliggende technologische oorzaak in plaats van lokale omstandigheden. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `13:39`
+- Democratie stort in zodra je politieke tegenstanders als vijanden ziet: verkiezingen worden dan een oorlog, je hebt geen reden een nederlaag te accepteren en bij een zege zorg je alleen voor je eigen stam. Democratie heeft als bloem drie voorwaarden: een informatietechnologie die gesprek mogelijk maakt, vertrouwen in instituties (zoals verkiezingen) en het idee dat de ander rivaal is, geen vijand. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `42:32`
+- Harari wil een gesprek over immigratie, gender en klimaat niet als links of rechts framen; het probleem begint wanneer een kant de ander demoniseert en complotten verspreidt, wat bij beide kanten gebeurt. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `41:29`
+- Mensen zijn nog machtiger dan AI, maar we zijn verdeeld en algoritmes vergroten die verdeeldheid; 'verdeel en heers' gebeurt nu op soortniveau, met een 'Silicon Curtain' die niet alleen China en de VS maar ook Democraten en Republikeinen, individuen en alle mensen van de AI scheidt. We hebben mogelijk 5, 10 of 20 jaar om te voorkomen dat het een dystopische kant uitgaat; daarvoor is samenwerking nodig. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:44:23`
+- Sociale media beloont politici die performers zijn: wie het meeste kleine-donatiegeld haalt, doet dat met prikkelende uitspraken die de tegenstander belachelijk maken; zo zitten Congresleden die nooit een wet hebben doorgekregen toch vol invloed. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `12:02`
+- Gerrymandering maakt districten hard rood of hard blauw, waardoor de voorverkiezing de echte verkiezing wordt en extremen worden gekozen; de meerderheid in het midden is slecht vertegenwoordigd en feitelijk heerst een minderheid. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `14:35`
+- Geen enkele kandidaat die nooit boven de 50% goedkeuring kwam is ooit herkozen, en een zittende regering met zo lage goedkeuring wordt bijna nooit herkozen: wie ook wint, het is een zeldzaam scenario. ⚠️ — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `23:29`
+- Jonge mannen gaan conservatiever, jonge vrouwen progressiever. Dat is ook een relatieprobleem: politiek is nu een genderkloof geworden en een extra reden om niet te daten of te paren. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `23:59`
+- Een grap die niet grappig is, schaadt dubbel: of een comedian ruime vrijheid moet krijgen is niet het punt; de grap over Puerto Rico over een 'drijvend eiland van afval' was tactisch dom omdat 400.000 Puerto Ricanen in toss-upstaat Pennsylvania wonen. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `53:09`
+- Galloway vermoedt dat China en Rusland de VS niet militair of economisch kunnen verslaan en sociale media inzetten om Amerikanen tegen elkaar op te zetten; zijn voorbeeld is 52 pro-Hamas-video's op TikTok voor elke pro-Israëlische. ⚠️ — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:09:14`
+- De rekensom voor bedrijven: wie Trump steunt en verliest heeft vrijwel geen risico, terwijl wie Harris steunt en Trump wint kans loopt op vergelding door overheidsinstanties; dat verklaart de neiging om Trump te steunen of er vriendelijk over te doen (hij noemt Jamie Dimon als voorbeeld). ⚠️ — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:22:47`
+- Vrede is niet altijd het beste antwoord; Galloway ziet een 'slechte vrede' en vindt dat Israëls offensieven een duurzamere vrede in het Midden-Oosten kunnen brengen via normalisatie met Saoedi-Arabië. Hij erkent dat dit een controversiële positie is. ⚠️ — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:29:34`
+- In een post-truth samenleving heeft niemand een monopolie op feiten; dat voedt angst, complottheorieën en maakt manipulatie door slimme actoren mogelijk. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `12:27`
+- Gepolariseerde westerse samenlevingen zijn kwetsbaarder voor manipulatie; je hebt niet het sterkste leger nodig maar het sterkste informatieleger en de bereidheid tot vuile middelen. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `14:00`
+- Algoritmen en TikTok bepalen wat jongeren zien over conflicten; TikTok is gedeeltelijk door de Chinese overheid beïnvloed volgens Radd. ⚠️ — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `18:41`
+- Jacobsen vindt dat politieke partijen in de VS zo gericht zijn op het verslaan van elkaar dat het de nationale veiligheid schaadt; tribalisme is gevaarlijk. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `19:46`
+- In een oorlogssimulatie met een tweede 6 januari wisten twee of drie trollen in hun twintiger jaren, met een versterkend algoritme, een ervaren Witte Huis-communicatieteam op de knieën te dwingen. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `37:24`
+- Een breuk in burgerlijke geletterdheid (weten hoe bestuur werkt, geven om buren) leidt tot polarisatie waarin je stemt op wie het hardst schreeuwt. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `2:16:58`
 
 ## Verwant
-[[Personal responsibility]], [[Resilience]], [[Personal branding]], [[Anxiety]], [[Attachment style]], [[Happiness]], [[Cancel culture]], [[Self-awareness]], [[Victimhood]], [[Social media]], [[Passion]], [[Trauma]], [[Labeling theory]], [[Mortality]], [[Brazilian jiu-jitsu]]
+[[Social media]], [[Personal responsibility]], [[Cancel culture]], [[Resilience]], [[Attachment style]], [[Anxiety]], [[Happiness]], [[Personal branding]], [[Storytelling]], [[Inequality]], [[Meditation]], [[Trust]], [[Self-awareness]], [[Victimhood]], [[Passion]]

@@ -1,20 +1,27 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 9
 ---
 # Religion
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - God als definitie van wat het meest fundamenteel gediend moet worden; ieder handelt ten opzichte van een goed. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
 - Religie gaf een groter verhaal, lagere verwachtingen en erkenning van onvolkomenheid; moderne mensen missen dat. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
+- Afname van religie laat een gat in zin, discipline en richting; de gast is zelf agnost. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]]
+- Een gedeeld verhaal met tradities en gemeenschap, dat je nodig hebt omdat je eigen ervaring te beperkt is om zelf te weten hoe te leven. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]]
+- Bidden geeft zin; kerkbezoek geeft vooral sociale verbinding, wat rijken meer helpt dan armen. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
+- Weinstein, zelf atheïst, vindt dat mensen niet gemaakt zijn om zonder religie te leven en dat je kunt meedoen zonder zeker te geloven. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
 - Een verdienstesysteem waarin je goede daden de slechte moeten overtreffen; volgens Lennox is dat het tegendeel van het christendom. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - Een structuur die existentiële angst voor de dood stilt, geen verklaring van de werking van de wereld. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
 
 ## Advies
 - **Maak jezelf op een gezonde manier klein.** — Acceptatie van je kleine plek in de kosmos is de toegang tot kalmte en harmonie. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `09:52`
 - **Herhaal je emotionele leerwerk regelmatig.** — Ons geheugen is een zeef; eenmalig leren verandert weinig. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:01:39`
+- **Omring je met mensen met hetzelfde doel die je verantwoordelijk houden.** — De strijd tussen directe bevrediging en lange termijn is echt en je kunt hem moeilijk alleen winnen. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:16:48`
+- **Zoek als rijke of geïsoleerde persoon regelmatig plekken waar je persoonlijk socialiseert.** — Rijke mensen missen de sociale opbrengst die armere netwerken vanzelf hebben. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:06:56`
+- **Doe mee aan religieuze traditie ook als je niet zeker weet of je gelooft.** — Hij ziet religie als noodzakelijke structuur; geloofszekerheid is geen toegangsvoorwaarde. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `01:04:28`
 - **Behandel mensen met respect, ook als je hun religie bevraagt.** — Anders voelen mensen zich neergekeken. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:00:01`
 - **Sta ruimte toe voor rituelen en het irrationele naast wetenschappelijk inzicht.** — Het maakt hem beter voelen, zelfs zonder geloof in een persoon die luistert. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `36:23`
 
@@ -27,6 +34,20 @@ afleveringen: 5
 - Iedereen is gebroken en onvolmaakt (zoals ook het katholieke begrip erfzonde zegt); dat is een goed startpunt voor kwetsbaarheid en vriendschap. Succesvolle mensen maken moeilijk vrienden omdat ze succes met onkwetsbaarheid associëren. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `10:56`
 - Ons geheugen is een zeef: religies laten mensen meerdere keren per dag bidden of lezen omdat herhaling nodig is. Eén boek of podcast verandert je leven niet; werk er herhaaldelijk aan. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:01:39`
 - Religie werkt via de gemeenschap die samenkomt, niet omdat God tevreden is; mensen zoeken nu proxies (voetbal, milieubeweging, politiek). Roem en fortuin hebben de hemel vervangen. Carr gelooft niet in een hiernamaals maar in een 'volgend leven' (ouderschap). — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `31:06`
+- Het verval van religie heeft mensen zonder zin, richting en discipline achtergelaten; Kisin denkt dat er nieuwe religies kunnen komen en dat AI ons gevoel van wie we zijn zal veranderen. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `57:01`
+- Jonge westerse mannen kiezen vaker voor de islam omdat die discipline, structuur, beloning en gemeenschap biedt en mannen sterk laat zijn, terwijl het westerse beeld de man als zwak neerzet. Kisin baseert dit op een gelezen onderzoek dat hij niet noemt. ⚠️ — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:00:07`
+- Het liberale individualisme werkt alleen als de conservatieve basis (gedeelde waarden, Joods-christelijke onderlaag) intact is. Die basis is nu wankel, daarom woeden culturele oorlogen en raken mensen gefragmenteerd. ⚠️ — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `02:37`
+- Mensen weten altijd iets van het goede, anders kun je niet handelen: positieve emoties volgen de voortgang richting een doel. Doelen zijn genest, met aan de top het goede zelf, dat Peterson als definitie God noemt (het goede waar alle goeden naar wijzen). ⚠️ — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `11:34`
+- De Bergrede leert: richt je op elk moment op het hoogste, doe wat nu het beste is op een manier die morgen, volgend jaar en over tien jaar werkt, voor je vrouw, kinderen, ouders en gemeenschap. Dit combineert het verste doel met maximale aandacht voor het moment, dat ook je podcast succesvol maakt. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:19:26`
+- Je kunt je eigen leven niet uitvinden uit eigen beperkte ervaring (kans nul); je hebt gemeenschap, familie, vrienden en traditionele verhalen nodig. In het Abraham-verhaal is God de stem van het avontuur, vaderlijk, en wie die volgt en offers brengt wordt de vader van volken. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:35:06`
+- De Bijbel is geen mening van een persoon maar het product van millennia van verzamelen, redactie en transformatie door buitengewoon geletterde mensen. Er is veel overlap met de Griekse filosofie en Peterson maakte in het boek geen claims die hij niet wetenschappelijk kon rechtvaardigen. ⚠️ — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:38:44`
+- Je kunt geen eigen waarden verzinnen (Nietzsche's Ubermensch faalt): waarden zijn echt, er zijn oneindig veel spellen maar maar weinig die duurzaam, speelbaar en schaalbaar zijn met je vrouw, kinderen, ouders en anderen. Wat blijft bestaan is niet willekeurig. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:44:28`
+- Seks en voortplanting zijn niet hetzelfde: mensen investeren sterk in nageslacht, dus overleven betekent een patroon dat generaties lang slaagt. Peterson ziet de Bijbel als een verhaal over de psyche in de samenleving in de natuur, onder andere over bewustwording. ⚠️ — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:54:23`
+- Peterson gelooft dat Christus de belichaming van profeten en wet is; Christus neemt de zonden van de wereld op zich, wat hetzelfde is als alle problemen vrijwillig onder ogen zien. Het patroon van de passie is vrijwillig confronteren en verwelkomen van alles wat gebeurt; de geest van terugdeinzen is niet goddelijk. ⚠️ — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `2:00:08`
+- Bidden maakt gelukkiger, ook bij mensen die niet naar de kerk gaan (General Social Survey). Kerkbezoek maakt mensen ruwweg twee keer zo vaak zeer gelukkig, vooral rijke mensen, omdat arme mensen de sociale voordelen al elders krijgen. Rijken moeten dus ergens regelmatig persoonlijk socialiseren. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:04:23`
+- Veel mensen hebben een 'god-shaped hole'; wie die behoefte heeft maar niet gelooft wordt ongelukkiger, wie wel gelooft gelukkiger. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:07:29`
+- Religie en gebed houden volgens hem het directe signaal (proximate) gekoppeld aan de diepe behoefte (ultimate); wie ze losmaakt kan een tijd lang plezier hebben, maar als iedereen dat doet stort de samenleving in. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `17:01`
+- Dat we te veel informatie hebben maakt ons te geraffineerd: de 'opportuniteitskost' van traditionele keuzes wordt meetbaar (bijvoorbeeld OnlyFans) en dat holt gezin en traditie uit; weinig mensen willen of krijgen nog kinderen. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `19:05`
 - Religie is voor Lennox een weegschaal: goede daden moeten de slechte overtreffen. Het christendom is het tegendeel: acceptatie komt aan het begin, niet als beloning, en dat maakt vrij om te leven. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `32:55`
 - Het argument dat 91% van de volwassenen het geloof van opvoeding behoudt (en 99% van moslims en hindoes) geldt ook voor atheïsme. Peter Singer, zelf atheïstisch opgevoed, behield het geloof van zijn ouders, zei Lennox in een debat. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `43:21`
 - Een goed en vriendelijk leven is volgens Lennox niet waar God om draait; hij biedt vergeving en nieuwe kracht, omdat wij zonder die kracht niet leven zoals we zouden moeten, bijvoorbeeld afgemeten aan de Bergrede. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `57:26`
@@ -38,4 +59,4 @@ afleveringen: 5
 - Bijna-doodervaringen verklaart hij met de verbeeldingskracht van het brein; hij ziet geen voorbeeld waar een bovennatuurlijke verklaring beter is dan een logische. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `37:28`
 
 ## Verwant
-[[Creativity]], [[Conflict resolution]], [[Trauma]], [[Attachment style]], [[Active listening]], [[Identity]], [[Education]], [[Meaning]], [[Mental health]], [[Resilience]], [[Artificial intelligence]], [[Meaning of life]], [[Consciousness]], [[Problem definition]], [[Exposure therapy]]
+[[Loneliness]], [[Identity]], [[Marriage]], [[Meaning]], [[Creativity]], [[Artificial intelligence]], [[Self-consciousness]], [[Responsibility]], [[Conflict resolution]], [[Attachment style]], [[Active listening]], [[Trauma]], [[Education]], [[Mental health]], [[Individualism]]

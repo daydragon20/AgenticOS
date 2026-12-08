@@ -24,4 +24,4 @@ afleveringen: 2
 - Een lang durend vitamine D3-tekort kan reumatoïde artritis nabootsen; corticosteroïden kunnen op termijn gewrichten aantasten en volgens zijn data leiden tot gewrichtsvervanging na ongeveer 6 jaar. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `47:21`
 
 ## Verwant
-[[Cortisol]], [[Circadian rhythm]], [[Homocysteine]], [[Sleep]], [[Catecholamine]], [[COMT]], [[Insulin resistance]], [[ADHD]], [[Methylation]], [[MTHFR]], [[Breathwork]], [[Grounding]], [[Vitamin B12]], [[Folic acid]], [[Emotional regulation]]
+[[Sleep]], [[ADHD]], [[COMT]], [[Circadian rhythm]], [[Vitamin B12]], [[MTHFR]], [[Grounding]], [[Cortisol]], [[Catecholamine]], [[Homocysteine]], [[Insulin resistance]], [[Methylation]], [[Breathwork]], [[Folic acid]], [[Methylfolate]]

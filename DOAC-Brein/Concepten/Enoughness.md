@@ -19,4 +19,4 @@ afleveringen: 2
 - Succes op haar 60e betekent dat ze nog steeds een compleet mens is en alles verder extra is; haar doel is nooit meer een boek hoeven schrijven. — [[0136 - Lilly Singh My Deepest Insecurities Led To My Greatest Achievements]] `1:15:32`
 
 ## Verwant
-[[Efficiency trap]], [[Cosmic insignificance]], [[Middling priorities]], [[Procrastination]], [[Fixed mindset]], [[Deferred happiness]], [[Radical incrementalism]], [[Distraction]], [[Self-awareness]], [[Prioritisation]], [[Finitude]], [[Perfectionism]], [[Impatience]], [[Mortality]], [[Productivity]]
+[[Fixed mindset]], [[Radical incrementalism]], [[Addiction to speed]], [[Focus]], [[Ambition]], [[Discomfort tolerance]], [[Procrastination]], [[Self-worth]], [[Displacement activity]], [[Positive thinking]], [[Productivity]], [[Time management]], [[Patience]], [[Impostor syndrome]], [[Journaling]]

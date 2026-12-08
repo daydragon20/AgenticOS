@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Long-term thinking
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een bedrijf bouwen dat mensen en investeerders overleeft (een 100-jaar-merk) in plaats van snel te verkopen. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]]
@@ -18,6 +18,7 @@ afleveringen: 7
 - **Overweeg je langetermijnbeslissingen die goed voelen te nemen, ook zonder bewijs.** — Veel van zijn grootste beslissingen waren niet te onderbouwen met cijfers. — [[0173 - Pret & Itsu Founder How I Built TWO Billion Dollar Brands At The Same Tim]] `47:02`
 - **Wees voorzichtig met zeer ambitieuze managers die op de korte termijn sturen.** — Kortetermijnwinst kan bergen verzetten maar die storten later in. — [[0173 - Pret & Itsu Founder How I Built TWO Billion Dollar Brands At The Same Tim]] `48:35`
 - **Neem de tijd om verder vooruit te denken dan de acute crisis.** — In de betalingscrisis kon hij niet verder denken dan 14:00; tijd voor reflectie gaf hem juist inzicht. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `1:31:09`
+- **Stel de vraag: wat zou ik doen als dit bedrijf er een was dat ik nooit zou verkopen?** — Het verandert je paradigma van uitstap-denken naar duurzaam bouwen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `55:27`
 - **Bouw je fundament voor een langere tijdshorizon.** — Foundations bepalen hoe hoog je kunt bouwen zonder opnieuw te beginnen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `09:15`
 - **Houd je levensonderhoud laag in de beginfase.** — Je kunt met veel minder leven dan je denkt en je bent niet 'handgeboeid' aan je levensstijl. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `30:11`
 
@@ -36,6 +37,7 @@ afleveringen: 7
 - Beslissingen die op onderbuik en lange termijn berusten zijn vaak niet te bewijzen; ceo's overtuigen anderen en rechtvaardigen achteraf met een studie of zeggen: laten we het proberen. — [[0173 - Pret & Itsu Founder How I Built TWO Billion Dollar Brands At The Same Tim]] `47:02`
 - Zeer ambitieuze managers zijn vaak kortetermijndenkers die hun eigen gewin voorop zetten; wie in jaren van 3 denkt kan bergen verzetten maar die storten later in. Metcalfe denkt in 30 jaar. — [[0173 - Pret & Itsu Founder How I Built TWO Billion Dollar Brands At The Same Tim]] `48:35`
 - Eenzame opsluiting gaf hem tijd om langer vooruit te denken dan 'twee uur vandaag'; hij noemt dat het enige positieve. In de Fyre-tijd kon hij niet verder dan 14:00 denken. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `1:31:09`
+- Stephen zegt nee tegen gasten met grote cijfers maar zonder interesse voor hem, omdat hij het 20 jaar wil volhouden en burn-out wil vermijden; lange termijn beslissingen vragen kortetermijnoffers. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `58:02`
 - Een langere tijdshorizon verandert je fundament: wie een bedrijf voor 'altijd' bouwt kiest andere materialen en dieper fundament, zoals Elon Musk met eigen batterijen en laadnetwerk. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `09:15`
 - De snelste weg naar 10 miljoen is niet de snelste weg naar 100 miljoen; wie bij de eerste verdieping al een groter gebouw wil, moet vaak twee stappen terug en het fundament herbouwen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `11:48`
 - Voorbeeld Bezos: kiezen voor logistiek als moat maakt Amazon moeilijk te onttronen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `13:23`
@@ -45,4 +47,4 @@ afleveringen: 7
 - Je probeert morgen's problemen op te lossen met de middelen van vandaag; de toekomstige jij heeft meer vaardigheid en middelen, maar is een vreemde. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:10:41`
 
 ## Verwant
-[[Work-life balance]], [[Product-market fit]], [[Company culture]], [[Self-awareness]], [[Marketing]], [[Therapy]], [[Community]], [[Relationships]], [[Grief]], [[Leadership]], [[Trauma]], [[Hiring]], [[Focus]], [[Consistency]], [[Boundaries]]
+[[Self-awareness]], [[Product-market fit]], [[Work-life balance]], [[Company culture]], [[Leadership]], [[Marketing]], [[Trauma]], [[Therapy]], [[Community]], [[Boundaries]], [[Relationships]], [[Entrepreneurship]], [[Grief]], [[Career]], [[Focus]]

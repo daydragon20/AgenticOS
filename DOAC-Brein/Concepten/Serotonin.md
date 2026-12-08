@@ -1,19 +1,25 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 8
 ---
 # Serotonin
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Neurotransmitter, volgens hem voor 90 procent in de darm, gemaakt uit tryptofaan via methylatie. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]]
 - Volgens de gast wordt ~95% in de darm gemaakt, slechts 5% in de hersenen. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]]
 - Remmende neurotransmitter voor geluk en tevredenheid; kan niet verslavend worden, maar wordt onderdrukt door te veel dopamine. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
+- Hoger serotonine betekent lager libido en moeilijker orgasme; wordt daarom benut bij vroegtijdige zaadlozing. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]]
+- Neurochemische stof van kalmte en erbij horen; Vanessa zegt dat je die anderen 'cadeau geeft' met acceptatie en me-too-momenten. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]]
+- Geen geluksstofje maar een metabole regulator die activiteit en leren mogelijk maakt zonder directe beloning. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
 
 ## Advies
 - **Pas de vier C's toe: connect, contribute, cope, cook.** — Verlaagt dopamine en cortisol en verhoogt serotonine, en is gratis. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:42:43`
 - **Zorg voor echt oogcontact en sociale verbinding in plaats van alleen digitale.** — Echte sociale verbinding genereert het serotoninesignaal dat tevredenheid geeft. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:43:14`
+- **Loop medicatie na als je libido verdwijnt.** — Serotoninestijging en bepaalde middelen verlagen libido. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `11:32`
+- **Grijp elk me-too-moment.** — Het verhoogt serotonine en sympathie. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `25:41`
+- **Laat in een tweede ontmoeting blijken dat de ander je bezighield.** — Iedereen wil weten of hij een indruk achterliet; het geeft veiligheid. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `27:15`
 
 ## Inzichten
 - Depressie wordt als laag serotonine gedefinieerd, maar SSRI's verdelen slechts de beperkte serotonine opnieuw en verhogen die niet; daarom zou de behandeling nooit de depressie beëindigen. Hij vraagt patiënten die 15-18 jaar op antidepressiva zitten wanneer ze dachten dat het zou werken. ⚠️ — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]] `24:19`
@@ -26,10 +32,21 @@ afleveringen: 5
 - Plezier en geluk zijn neurologisch verschillend: plezier is kortdurend, individueel en dopamine; geluk is langdurig, sociaal en serotonine. Het najagen van plezier onderdrukt serotonine, dus hoe meer plezier je zoekt hoe ongelukkiger je wordt. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `03:38`
 - Dopamine is exciterend en overstimulatie laat de ontvangende cel receptoren afbouwen (tolerantie) en uiteindelijk afsterven, wat de kern van verslaving is. Serotonine remt en kan daarom niet verslavend worden. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `04:41`
 - Voedsel voor serotonine vraagt tryptofaan (eieren, kip, vis), weinig fructose en omega-3 uit mariene bronnen; ALA uit planten komt volgens hem niet in de hersenen. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:45:50`
+- Libido kent veel oorzaken. Hormonale controle volgens het ezelsbruggetje PET: prolactine, oestrogeen, schildklier, testosteron. Neurotransmitters: meer dopamine geeft meer zin, meer serotonine minder. Daarom zijn antidepressiva een grote oorzaak van laag libido. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `11:32`
+- Ook medicijnen kunnen libido uitschakelen, bijvoorbeeld finasteride voor urinewegklachten, en antidepressiva door hun serotonineverhogend effect. Bij laag libido eerst de medicatie nalopen. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `12:04`
+- Libido en orgasme werken als een weegschaal van plussen en minnen (Michael Perelman, kantelpuntmodel): meer pluskrachten dan minkrachten geeft verlangen en orgasme. Hoge dopamine, oxytocine en noradrenaline en lage serotonine zijn gunstig; te veel serotonine maakt orgasme moeilijk. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `26:05`
+- Voor vroegtijdige zaadlozing is sekstherapie de echte genezing (start-stop- en knijptechniek) en pillen zijn een pleister. Antidepressiva (dagelijks, of op aanvraag 6 tot 8 uur van tevoren) werken via serotonine maar hebben bijwerkingen; lidocaine-sprays zonder recept verlagen de gevoeligheid. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:08:42`
+- In Khera's studie van bijna 850 mannen met lage testosteron had ongeveer 92 procent enige vorm van depressie en 17 procent een ernstige; na een jaar testosteron daalde het ernstige aandeel naar 2 procent, ook bij mannen op SSRI's. Testosteron is geen behandeling voor depressie, maar check het bij depressieve mannen. ⚠️ — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:13:19`
+- Goede communicators 'geven chemie cadeau': dopamine (opwinding), testosteron (je voelt je capabel) en serotonine (kalm, erbij horen). Dit is een vereenvoudigde uitleg van Vanessa. ⚠️ — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `23:38`
+- Me-too-momenten (gedeelde dingen) verhogen serotonine en sympathie; hoe meer 'draden' er tussen twee mensen zijn, hoe meer ze elkaar mogen. Op de date warmden beiden direct op bij een gedeeld sterrenbeeld. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `25:41`
+- Hoog neurotische mensen dragen volgens Vanessa de korte vorm van het serotonine-transporter-gen, maken minder serotonine en trager aan, en voelen negatieve gebeurtenissen langer; vrouwen scoren gemiddeld hoger op neuroticisme en agreeableness, mannen op extraversie. ⚠️ — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:49:44`
+- Depressie hangt samen met ontregeld cortisol, en SSRI's en SNRI's werken op serotonine en norepinefrine, die metabole regulatoren zijn. Het metabole karakter is dus geen aanname. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:13:33`
+- Dopamine is geen beloningsstof en serotonine geen gelukstof: beide zijn metabole regulatoren. Dopamine is nodig voor inspanning, fysiek of mentaal; serotonine laat dieren activiteit en leren volhouden zonder directe metabole opbrengst. Het verhaal van een chemische disbalans is een te grote vereenvoudiging. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:17:13`
+- Een diagnose zoals ADHD is een beschrijving van symptomen, geen verklaring, en wordt voornamelijk gebruikt voor het declareren van behandeluren. Behandelen als verklaring is essentialisme; competenties zijn context-afhankelijk: stilzitten en aandacht vasthouden is een verborgen voorwaarde van de maatschappij, en serotonine en dopamine werken verschillend per receptor en plek. ⚠️ — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:45:53`
 
 ## Protocollen
 - **Gedrag bij een partner met een 'nee-brein'**: Draai je vraag om ('je wilt waarschijnlijk niet mee'). → Pasta-diner en wandeling om serotonine te verhogen. → Een beetje pure chocolade en een rugmassage. → Vraag niet direct om seks. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:30:39`
 - **Vier C's voor contentment**: Connect: face-to-face sociaal contact → Contribute: geef aan anderen met een doel → Cope: slaap, mindfulness, beweging → Cook: tryptofaanrijk, weinig fructose, omega-3 — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:42:43`
 
 ## Verwant
-[[Cortisol]], [[Dopamine]], [[Sleep]], [[Insulin resistance]], [[ADHD]], [[Alcohol]], [[Loneliness]], [[Happiness]], [[Gratitude]], [[Omega-3]], [[Prefrontal cortex]], [[Beweging]], [[Fiber]], [[Short-chain fatty acids]], [[Ultra-processed food]]
+[[Dopamine]], [[Sleep]], [[Cortisol]], [[Alcohol]], [[Loneliness]], [[Addiction]], [[Communication]], [[ADHD]], [[Circadian rhythm]], [[Insulin resistance]], [[Gratitude]], [[Omega-3]], [[Trauma]], [[Beweging]], [[Happiness]]

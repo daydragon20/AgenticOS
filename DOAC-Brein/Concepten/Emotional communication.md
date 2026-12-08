@@ -19,4 +19,4 @@ afleveringen: 1
 - Een partner die tegenover je staat (koud versus open) kan nuttig zijn als tegenwicht: ze trekt uit je wat jij zelf niet geeft. — [[0281 - Ashley Walters (Top Boy) Me & Kano Didn't Have The Greatest Time!. The Un]] `1:08:37`
 
 ## Verwant
-[[Forgiveness]], [[Father absence]], [[Method acting]], [[Grief]], [[Directing]], [[Anger]], [[Inner voice]], [[Perfectionism]], [[Fatherhood]], [[Imposter syndrome]], [[Resilience]], [[Reputation]], [[Workaholism]], [[Belonging]], [[Rejection]]
+[[Inner voice]], [[Directing]], [[Self-worth]], [[Intergenerational trauma]], [[Forgiveness]], [[Reputation]], [[Fatherhood]], [[Imposter syndrome]], [[Typecasting]], [[Father absence]], [[Belonging]], [[Perfectionism]], [[Grief]], [[Resilience]], [[Rejection]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - De studie begon als twee studies: Harvard-studenten (mannen, 19 jaar) en jongens uit achterstandsgezinnen in Boston, om te onderzoeken wat mensen laat floreren in plaats van wat misgaat. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `06:43`
 
 ## Verwant
-[[Kindness]], [[Purpose]], [[Relationships]], [[Secure attachment]], [[Status and wealth]], [[Loneliness]], [[Social comparison]], [[Conflict]], [[Authenticity]], [[Weak ties]], [[Career]], [[Workplace friendship]], [[Inflammation]], [[Mind wandering]], [[Autonomy]]
+[[Workplace friendship]], [[Multitasking]], [[Gratitude]], [[Authenticity]], [[Vulnerability]], [[Mind wandering]], [[Social comparison]], [[Status and wealth]], [[Relationships]], [[Social media]], [[Conflict]], [[Remote work]], [[Autonomy]], [[Kindness]], [[Early childhood investment]]

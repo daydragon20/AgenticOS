@@ -16,4 +16,4 @@ afleveringen: 1
 - Audacity staat achter elk succes: je moet je hoofd boven het maaiveld steken, wat haters oplevert. Er is niemand die niet bekritiseerd wordt, en mensen die je toch nooit zouden kopen hoef je niet serieus te nemen. — [[0174 - James Smith Become Confident In 100 Minutes]] `21:08`
 
 ## Verwant
-[[Comfort zone]], [[Availability bias]], [[Alcohol]], [[Mental health]], [[Utility of deprivation]], [[Procrastination]], [[Pain point]], [[Social comparison]], [[Expectation effect]], [[Sunk cost fallacy]], [[Motivation]], [[Hot-cold empathy gap]], [[Growth mindset]], [[Habit]], [[Anxiety]]
+[[Dating]], [[Expectation effect]], [[Mental health]], [[Procrastination]], [[Social comparison]], [[Habit]], [[Hot-cold empathy gap]], [[Sunk cost fallacy]], [[Availability bias]], [[Monogamy]], [[Compound effect]], [[Imposter syndrome]], [[Pain point]], [[Trauma]], [[Relationship]]

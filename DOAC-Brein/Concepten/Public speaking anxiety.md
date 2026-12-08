@@ -16,4 +16,4 @@ afleveringen: 1
 - Spreekangst: de gast raakt verlamd, hart gaat te keer, woorden komen niet; hij hield het jaren geheim, sliep weken niet voor een grote podcast, en deed het toch. Hij beoordeelt zichzelf liever een F voor optreden dan niet verschijnen. — [[0171 - Making $100 Million A Year Eating Raw Liver Liver King]] `1:29:51`
 
 ## Verwant
-[[Circadian rhythm]], [[Relationships]], [[Loneliness]], [[Parenting]], [[Seed oil]], [[Sleep hygiene]], [[Leadership]], [[Resilience]], [[Screen time]], [[Ancestral health]], [[Accountability]], [[Wealth]], [[Fear of rejection]], [[Organ meat]], [[Entrepreneurship]]
+[[PANDAS]], [[Fear of rejection]], [[EMF]], [[Blue light]], [[Mobility]], [[Relationships]], [[Fasting]], [[Accountability]], [[Circadian rhythm]], [[Screen time]], [[Entrepreneurship]], [[Monogamy]], [[Ancestral health]], [[Parenting]], [[Organ meat]]

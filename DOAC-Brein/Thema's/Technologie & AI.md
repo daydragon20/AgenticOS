@@ -3,10 +3,10 @@ type: thema
 ---
 # Technologie & AI
 
-41 afleveringen.
+58 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Universal basic income]], [[Superintelligence]], [[Social media]], [[AI alignment]], [[Job displacement]], [[Wealth tax]], [[Geopolitics]], [[Recursive self-improvement]], [[Resilience]], [[Existential risk]], [[Inequality]], [[Grief]], [[Empathy]], [[Entrepreneurship]], [[Regulation]], [[Parenting]], [[Cybersecurity]], [[Deepfake]], [[Large language model]], [[Consciousness]], [[Meaning of life]], [[Happiness]], [[Attention]], [[Sleep]], [[Creativity]], [[Loneliness]], [[Competition]], [[Artificial general intelligence]], [[Narrow AI]], [[Psychedelics]], [[Meditation]], [[Transhumanism]], [[Autonomous weapons]], [[Unemployment]], [[Mutually assured destruction]], [[Hiring]], [[Data center]], [[Campaign finance]], [[Capitalism]]
+[[Artificial intelligence]], [[Universal basic income]], [[Social media]], [[Superintelligence]], [[Job displacement]], [[AI alignment]], [[Entrepreneurship]], [[Parenting]], [[Loneliness]], [[Existential risk]], [[Inequality]], [[Geopolitics]], [[Wealth tax]], [[Resilience]], [[Deepfake]], [[Large language model]], [[Consciousness]], [[Inflation]], [[Recursive self-improvement]], [[Algorithm]], [[Empathy]], [[Work-life balance]], [[Cybersecurity]], [[Autonomous weapons]], [[Authenticity]], [[Product-market fit]], [[Hiring]], [[Grief]], [[Leadership]], [[Creativity]], [[Regulation]], [[Competition]], [[Misinformation]], [[Echo chamber]], [[Meditation]], [[Purpose]], [[Meaning of life]], [[Company culture]], [[Automation]], [[Bitcoin]]
 
 ## Afleveringen
 - [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]
@@ -37,6 +37,23 @@ type: thema
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
+- [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]
+- [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
+- [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]]
+- [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
+- [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]]
+- [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
+- [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]]
+- [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]]
+- [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]]
+- [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
+- [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]]
+- [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]]
+- [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
+- [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]]
+- [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
+- [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]]
 - [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]]
 - [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
 - [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]]

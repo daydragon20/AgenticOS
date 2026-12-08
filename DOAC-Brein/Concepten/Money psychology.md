@@ -1,19 +1,21 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Money psychology
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Geld is emotioneel, zeker voor wie uit een arm of migrantengezin komt; plotselinge rijkdom leidt tot impulsaankopen. — [[0091 - Patricia Bright How She Made Her Millions]]
 - Je gedrag met geld komt vaak uit je jeugd (zinnen als 'we kunnen het ons niet veroorloven'). — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]]
+- Hoe je praat, je gedraagt en je voelt over geld; volgens Sethi zwak gecorreleerd met je banksaldo en naast cijfers kennen de tweede pijler van een gezonde geldrelatie. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]]
 
 ## Advies
 - **Ga met nieuwsgierigheid in plaats van afkeuring naar uitgaven van anderen.** — Dat opent je ogen voor wat jij zelf wilt en kunt uitgeven. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `1:06:53`
 - **Breng geld proactief ter sprake bij je partner, op natuurlijke momenten, en begin met een compliment.** — Voorkomt wrok en geeft inzicht in elkaars lens. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `1:14:33`
 - **Vraag je partner 'wat betekent geld voor jou?' en ga terug naar jeugdherinneringen.** — Onthult verschillende lenzen (groei versus veiligheid). — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `1:20:48`
+- **Ken je cijfers en je geldpsychologie.** — Dan krijg je een gezonde relatie met geld. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `07:17`
 
 ## Inzichten
 - Ondanks haar financiele opleiding wist ze niets van persoonlijke financien: belastingschuld, boetes en impulsaankopen van tassen. Een diploma in finance leert je dus niet automatisch omgaan met je eigen geld. — [[0091 - Patricia Bright How She Made Her Millions]] `20:40`
@@ -30,6 +32,17 @@ afleveringen: 2
 - Onze houding tot geld komt uit onze jeugd: zinnen als 'we kunnen het niet betalen' of 'geld groeit niet aan bomen' keren later terug als schuldgevoel bij aankopen, ook als je genoeg verdient. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `1:21:50`
 - Mannen beleggen volgens Ramit vaker agressiever en vrouwen conservatiever (veiligheid en zekerheid); maar sociaal-economische klasse is een andere belangrijke as. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `1:25:59`
 - Rijke mensen zijn vaak in meerdere domeinen heel goed: ze zijn op tijd, bereiden zich voor en zijn sociaal vaardig. Het idee dat topmensen thuis een ramp zijn is een geruststellend verhaal. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `1:29:01`
+- Uit gesprekken met honderden stellen: 50% weet het gezinsinkomen niet, 90% van de mensen met schulden weet niet hoeveel schuld ze hebben, en 100% van wie in creditcardschuld zit heeft moeite kinderen nee te zeggen. ⚠️ — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `03:07`
+- Hoe je je over geld voelt hangt nauwelijks samen met je banksaldo; multimiljonairs blijven zich zorgen maken. Daarom moet je twee dingen beheersen: je cijfers kennen en je geldpsychologie veranderen. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `06:46`
+- Mannen zien zichzelf als provider; als de vrouw meer verdient moeten ze zich afvragen wie ze nog zijn naast provider (verzorger, helper, leider). Vrouwen houden vaak een geheime rekening aan om historische en veiligheidsredenen (Amerikaanse grootmoeders mochten geen rekening openen). — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `04:41`
+- Alle mensen zijn irrationeel met geld; een stel met een vrouw die 200.000 per maand verdiende wilde dat haar vriend eens betaalde en weigerde het als hij aanbood, omdat ze eigenlijk wilde dat hij ook zijn pensioenrekening vulde. Oplossing was een afspraak waarbij zij hem haar kaart gaf om te betalen. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `08:49`
+- Wat je denkt te willen (meer verdienen, dat iemand betaalt) voelt vaak niet zoals verwacht als je het krijgt; daarom is een gezamenlijke visie van een rijk leven belangrijker dan een regel. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `10:20`
+- Worriers hebben meestal van hun ouders geleerd dat er te weinig is; een stel dacht 70.000 per jaar te verdienen terwijl het 120.000 was en voelde zich daarna niet beter, omdat gevoel niet aan het saldo hangt. Het helpt eerst de echte cijfers te kennen en wat 'genoeg' is. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `25:27`
+- Sethi zag geld als groei en zijn vrouw als veiligheid, wat hen op een nieuw spoor zette en de aanleiding werd voor zijn podcast en Netflix-show. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `40:00`
+- Zuinigheid of geldangst komt meestal voort uit iets wat een ouder zei ('geld groeit niet aan bomen') of een tragisch jeugdmoment (vader verloor baan); dat kan twee kanten op: sparen en bouwen, of angst en krenterigheid. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `47:13`
+- Een vrouw met een dubbele longtransplantatie en een levensverwachting van 5-10 jaar kon met haar miljoenen stoppen met werken maar durfde het niet omdat ze het inkomen en de baan wilde houden; stabiel inkomen is sterk emotioneel. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:17:21`
+- Stellen met een uitgavenprobleem zeggen altijd dat ze meer moeten verdienen; maar vaak verdienen ze al meer dan ze denken en maakt het niets uit omdat er een gat in de emmer zit. Ze beweren grote veranderingen te willen maar worstelen om zelfs Netflix te schrappen. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:20:01`
+- Veel mensen leven in defensief geldbewustzijn (is er genoeg voor boodschappen); als je automatisch spaart en belegt, kom je op een punt dat je je daar niet meer druk over hoeft te maken. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:41:11`
 
 ## Verwant
-[[Creator economy]], [[Fame]], [[Intrinsic motivation]], [[Real estate]], [[Social responsibility]], [[Immigrant mindset]], [[Double standard]], [[Consistency]], [[Boundaries]], [[Gender bias]], [[Authenticity]], [[Scaling]], [[Personal branding]], [[Childhood trauma]], [[Stalking]]
+[[Marriage]], [[Prenup]], [[Conscious spending plan]], [[Compound interest]], [[Opportunity cost]], [[Index fund]], [[Target date fund]], [[Authenticity]], [[Privacy]], [[Consistency]], [[Scaling]], [[Fear of loss]], [[Habit]], [[Therapy]], [[Privilege]]

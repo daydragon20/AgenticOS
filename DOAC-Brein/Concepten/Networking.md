@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 20
 ---
 # Networking
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Weten hoe je iets vraagt aan iemand die geen reden heeft om ja te zeggen: specifiek, onderzocht, met respect voor hun tijd. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -16,6 +16,7 @@ afleveringen: 16
 - Hij gelooft meer in 'het beste zijn in je eigen ding' zodat anderen jou vinden dan in actief netwerken. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]]
 - Relaties met assistenten van CEO's en consistente vriendelijkheid ontsluiten toegang. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
 - Een lange, gedetailleerde DM aan Steven twee jaar eerder plantte een zaadje dat later sponsoring opleverde. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
+- Een gerichte strategie wie je moet kennen en van wie je kunt leren; geen massaal visitekaartjes uitdelen. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]]
 - Beter te zien als het opbouwen van vertrouwensrelaties over tijd. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
 
 ## Advies
@@ -34,6 +35,9 @@ afleveringen: 16
 - **Wees de makkelijkste persoon om mee te werken en maak vrienden met assistenten van beslissers.** — Assistenten zijn invloedrijk en relaties bepalen veel uitkomsten. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `57:51`
 - **Zorg voor contexten waar je vreemden ontmoet.** — Het levert vrienden en mentors op en de moed om risico's te nemen. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `23:58`
 - **Stuur een lang, doordacht bericht aan mensen die je kunnen helpen en blijf zaadjes planten.** — Russ' uitgebreide DM aan Steven en zijn werk plantten een zaadje dat later sponsors opleverde. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `47:40`
+- **Begin lang voor je geld of een contract nodig hebt met het gesprek met investeerders, partners en talent.** — Wie pas om geld vraagt als hij het nodig heeft, begint op het slechtste moment. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `46:24`
+- **Bouw een netwerkstrategie rond je project.** — Netwerk is bijna altijd cruciaal voor het eerste team; massaal kaartjes uitdelen niet. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:02:32`
+- **Wees beschermend over met wie je omgaat, want je gaat denken en praten zoals zij.** — Dit bracht hem binnen 18 maanden op een niveau waar hij anders 8-9 jaar voor nodig had. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `19:15`
 - **Ga naar de bruiloft van een vriend die jou ooit hielp.** — Loyaliteit en timing leiden soms tot levensveranderende ontmoetingen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:08:27`
 - **Investeer in positieve interacties voor je iets groots vraagt.** — Een grote poel positieve ervaringen maakt ja zeggen makkelijker. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `28:29`
 - **Bouw vertrouwensrelaties op lange termijn in plaats van te 'netwerken'.** — Luck is een lang spel en zaadjes ontkiemen later. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:06:40`
@@ -63,6 +67,12 @@ afleveringen: 16
 - Na de Azië-Londen-run bedacht hij dat content maken merken kan aantrekken die avonturen betalen; het duurde drie tot vier jaar om die puzzel te leggen. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `46:08`
 - Hij had Steven twee jaar eerder een lange DM gestuurd; die zag het pas later, maar het liet zien dat zaadjes planten en iets opmerkelijks doen kansen opent. Steven bracht daarna Huel en Perfect Ted in als sponsors. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:00:35`
 - Voor het visum in Algerije koos hij een gedurfde online campagne op Twitter ('Hail Mary') omdat alleen iemand bovenaan kon beslissen; die werd viraal, Elon Musk reageerde en Algerije bood een visum aan. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:40:57`
+- Je twintiger en dertiger jaren zijn onbewust interviews met toekomstige partners: Steven's koude e-mail aan een miljardair leidde tot een baan, en een slimme persoon die hij toen ontmoette werd tien jaar later een zakenpartner. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `01:36:09`
+- Een toevallige LinkedIn-reactie op een onbekende (Jordan) leidde tot de liefdadigheidsorganisatie Elite Meet voor veteranen en tot zijn eerste ervaring met social media. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `41:52`
+- Een regio als Silicon Valley is een netwerk van talent, kapitaal, kennis en communicatie dat productiviteit versterkt; succes is dus deels geluk van locatie en niet alleen eigen genialiteit. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `08:53`
+- De PayPal-maffia ontstond door een hoge dichtheid aan risiconemende, contrarian talenten; de beursgang viel in een technologiewinter en door de eBay-overname hadden zij geld en netwerk terwijl Valley-investeerders het consumenteninternet als afgerond zagen. Zo konden zij zelf YouTube, LinkedIn e.d. financieren. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `39:42`
+- Begin gesprekken met investeerders, partners of talent ruim voordat je iets nodig hebt; 'always be recruiting' betekent praten met talent ook als je nu geen functie hebt. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `46:24`
+- Je hebt een strategie nodig voor je netwerk (wie, waarom, hoe) in plaats van massaal handen schudden; ondernemen is een teamsport en een slecht teambouwer slaagt niet op schaal. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:02:32`
 - Luck zeilt zelden solo: het komt via andere mensen, dus je moet een bemanning werven. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `18:42`
 - Elke interactie is een druppel water: helder positief, rood negatief. Bij een lange relatie met veel heldere druppels telt één rode nauwelijks; bij een vreemde kleurt een ongepaste vraag meteen de hele poel. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `27:58`
 - Als vuistregel zijn vijf positieve interacties nodig voor elke negatieve (door Steven toegeschreven aan het 'Losada-principe'), zodat feedback beter aankomt. ⚠️ — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `29:00`
@@ -72,4 +82,4 @@ afleveringen: 16
 - **Een drukke persoon goed benaderen**: Doe onderzoek naar de persoon → Maak je vraag specifiek en passiegedreven → Erken dat de persoon weinig tijd heeft → Overweeg een spraakbericht → Neem het voordeel van de twijfel als iets onhandig overkomt — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `1:17:00`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Parenting]], [[Relationships]], [[Entrepreneurship]], [[Purpose]], [[Communication]], [[Mentorship]], [[Gratitude]], [[Competition]], [[Mental health]], [[Self-awareness]], [[Alcohol]], [[Culture]], [[Feedback]]
+[[Resilience]], [[Leadership]], [[Parenting]], [[Entrepreneurship]], [[Communication]], [[Relationships]], [[Purpose]], [[Mentorship]], [[Self-awareness]], [[Gratitude]], [[Mental health]], [[Product-market fit]], [[Culture]], [[Feedback]], [[Motivation]]

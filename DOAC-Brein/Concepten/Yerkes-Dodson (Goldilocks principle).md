@@ -13,4 +13,4 @@ afleveringen: 1
 - Menselijke productiviteit en stress vormen een klokvormige curve: te weinig stress geeft apathie, te veel angst; het optimum zit in het midden (Goldilocks). Veel mensen zitten te ver rechts. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:10:53`
 
 ## Verwant
-[[HPA axis]], [[Cortisol]], [[Gut-brain axis]], [[MOST goal]], [[Doomscrolling]], [[Resilience rule of two]], [[Exercise]], [[Toxic resilience]], [[Popcorn brain]], [[Loneliness]], [[Self-efficacy]], [[Sleep]], [[Microbiome]], [[Expressive writing]], [[Amygdala]]
+[[Doomscrolling]], [[Toxic resilience]], [[Popcorn brain]], [[Multitasking]], [[Microbiome]], [[Delayed stress reaction]], [[Resilience rule of two]], [[Sleep]], [[Parasympathetic nervous system]], [[Media diet]], [[Brain drain]], [[Amygdala]], [[Atypical burnout]], [[HPA axis]], [[Therapeutic presence]]

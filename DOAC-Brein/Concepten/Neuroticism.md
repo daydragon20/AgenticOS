@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Neuroticism
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Persoonlijkheidstrek met meer gevoeligheid voor negatieve emotie en dreiging; geeft meer vals-positieven maar ook eerdere signalering. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
 - Lage neuroticisme betekent emotionele stabiliteit; belangrijk bij partners. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
+- Hoe je omgaat met zorgen; hoog neurotische mensen produceren volgens Vanessa minder serotonine, trager, en voelen negatieve gebeurtenissen langer en sterker. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]]
 
 ## Advies
 - **Selecteer partners op de vijf kernkwaliteiten.** — Deze kwaliteiten voorspellen een sterke relatie meer dan inkomen of lengte. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:42:13`
@@ -20,10 +21,13 @@ afleveringen: 2
 - Vrouwen brengen eerder problemen aan voordat de man ze ziet, vooral rond kinderen; de prijs is vals-positieve meldingen, het voordeel is vroege signalering. ⚠️ — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `41:37`
 - Vijf kernkwaliteiten van een goede partner: emotioneel fit (stabiel, lage neuroticisme, emotioneel intelligent), moedige visie, veerkrachtig vindingrijk, open-minded en nieuwsgierig, en meelevend ondersteunend. Ze hoeven niet alles te hebben maar moeten op weg zijn. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:42:13`
 - Een koppel dat twee jaar samen is voor het trouwt, heeft een lagere scheidingskans (ongeveer 22%), omdat je gedrag in ups en downs kunt zien. Veel mensen blijven bij slecht gedrag vanwege afgevinkte oppervlakkige criteria. ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:53:10`
+- Neurotische mensen maken zelfspot-grappen en dat vinden we sympathiek; weinig neurotische mensen grappen over anderen maar niet over zichzelf; iedereen heeft een eigen humorsmaak. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:17:43`
+- Hoog neurotische mensen dragen volgens Vanessa de korte vorm van het serotonine-transporter-gen, maken minder serotonine en trager aan, en voelen negatieve gebeurtenissen langer; vrouwen scoren gemiddeld hoger op neuroticisme en agreeableness, mannen op extraversie. ⚠️ — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:49:44`
+- Gewetensvolle en extraverte mensen leven volgens Vanessa het langst (gewoontes en steunnetwerk); hoog neurotische mensen het kortst door chronische stress, angst en depressie. ⚠️ — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:54:22`
 
 ## Protocollen
 - **Vijf kernkwaliteiten van een partner**: Beoordeel of de ander emotioneel fit is (stabiel, lage neuroticisme, emotioneel intelligent) → Zoek een moedige visie: iemand die ergens naartoe werkt → Zoek veerkrachtige vindingrijkheid: terugveren na tegenslag → Zoek open-mindedness en nieuwsgierigheid: echte interesse in jou → Zoek meelevende ondersteuning: iemand die er is als jij valt → Controleer ook fysieke aantrekking, gedeelde relatiedoelen en conflictoplossing — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:42:13`
 - **Partner screenen over tijd**: Wees minstens twee jaar samen voordat je trouwt → Observeer reactie bij hoogte- en dieptepunten → Check op de dark tetrad en op 'geen inspanning' → Zie of ze meewerken aan therapie, luisteroefeningen of vertrouwensoefeningen — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:53:10`
 
 ## Verwant
-[[Conflict resolution]], [[Attachment style]], [[Marriage]], [[Active listening]], [[Problem definition]], [[Exposure therapy]], [[Trauma]], [[Small steps]], [[Collaborative empiricism]], [[Listening in business]], [[Responsibility]], [[Geluk & welzijn]], [[Free association]], [[Carrière & werk]], [[Religion]]
+[[Active listening]], [[Conflict resolution]], [[Attachment style]], [[Marriage]], [[Narcissism]], [[Contempt]], [[Agoraphobia]], [[Listening in business]], [[Evil]], [[Self-consciousness]], [[Responsibility]], [[Religion]], [[Identity]], [[Trauma]], [[Education]]

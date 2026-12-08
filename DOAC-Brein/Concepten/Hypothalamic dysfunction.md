@@ -14,4 +14,4 @@ afleveringen: 1
 - Intens sporten of te weinig calorieën zorgt dat de hypothalamus FSH/LH uitschakelt; bij eetstoornissen kan herstel jaren duren. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:06:33`
 
 ## Verwant
-[[Smoking]], [[Alcohol]], [[Fertility]], [[Vaping]], [[Infertility]], [[PCOS]], [[Exercise]], [[Grief]], [[Loneliness]], [[Progesterone]], [[Endometriosis]], [[Cannabis]], [[Ovarian reserve]], [[Embryo banking]], [[Ovulation]]
+[[Egg quality]], [[Embryo banking]], [[Sleep]], [[Fertility]], [[IVF]], [[Family planning]], [[Progesterone]], [[Birth control pill]], [[Vaping]], [[Endometriosis]], [[Estrogen]], [[Miscarriage]], [[Third-party reproduction]], [[Regret]], [[Ovarian reserve]]

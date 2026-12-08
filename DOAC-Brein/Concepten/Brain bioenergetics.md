@@ -17,4 +17,4 @@ afleveringen: 1
 - Studies met slaaptekort: 20 g gaf acuut effect op MRI-metingen; één studie met 30 g (21 uur slaaploos) verhoogde hersencreatine en verminderde negatieve effecten, een lagere dosis (~14 g) deed dat niet. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `30:24`
 
 ## Verwant
-[[Sarcopenia]], [[Vegetarian diet]], [[Circadian rhythm]], [[Rehabilitation]], [[Creatine]], [[Aging]], [[Concussion]], [[Alzheimer's disease]], [[Sleep deprivation]], [[Lean mass]], [[Bone density]], [[Protein]], [[Cardiovascular exercise]], [[Kidney function]], [[Inflammation]]
+[[Creatine monohydrate]], [[Loading phase]], [[Sleep deprivation]], [[Habit formation]], [[Concussion]], [[Circadian rhythm]], [[Bone density]], [[Microdosing]], [[Creatinine]], [[Vegetarian diet]], [[Kidney function]], [[Cognition]], [[Creatine]], [[ATP]], [[Menopause]]

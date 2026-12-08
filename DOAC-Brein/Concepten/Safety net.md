@@ -16,4 +16,4 @@ afleveringen: 1
 - Een vangnet (A-levels, het thatcherwerk waar hij van hield) maakte het mogelijk om met een onzekere carrière als YouTuber te beginnen; hij ging het een jaar proberen en kon terug als het mislukte. — [[0172 - Growing A 10+ Million Youtube Following At The Age of 22 Joe Sugg]] `07:12`
 
 ## Verwant
-[[People pleasing]], [[Fame]], [[Procrastination]], [[Mentoring]], [[Catastrophizing]], [[Perfectionism]], [[Creativity]], [[Anxiety]], [[Imposter syndrome]], [[Therapy]], [[Burnout recovery]], [[Time chunking]], [[Relationship]], [[Burnout]], [[Routine]]
+[[Catastrophizing]], [[Nature]], [[Routine]], [[Procrastination]], [[People pleasing]], [[Self-doubt]], [[Therapy]], [[Social media]], [[Imposter syndrome]], [[Relationship]], [[Anxiety]], [[Burnout]], [[Mentoring]], [[Creativity]], [[Perfectionism]]

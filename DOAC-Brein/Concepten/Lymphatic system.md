@@ -17,4 +17,4 @@ afleveringen: 1
 - Oksel- en schaamhaar helpen volgens Pelz toxines af te voeren van eierstokken en testes; het lichaam doet niets om je dwars te zitten. ⚠️ — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:43:30`
 
 ## Verwant
-[[Cortisol]], [[Circadian rhythm]], [[Calorie set point]], [[mTOR]], [[Continuous glucose monitor]], [[Progesterone]], [[Zinc]], [[Ketone]], [[Toxins]], [[Gut health]], [[Microbiome]], [[Endocrine disruptors]], [[Estrogen]], [[Magnesium]], [[Testosterone]]
+[[Microbiome]], [[Continuous glucose monitor]], [[Gut health]], [[Vitamin D]], [[Blood sugar]], [[Progesterone]], [[Fasting]], [[Feast-famine cycling]], [[Muscle mass]], [[Circadian rhythm]], [[Toxins]], [[Estrogen]], [[Zinc]], [[Intermittent fasting]], [[Hormonal hierarchy]]

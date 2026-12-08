@@ -18,4 +18,4 @@ afleveringen: 1
 - Fysieke stress is het makkelijkst te herkennen: spijsverteringsklachten, hoofdpijn, slecht slapen, niet uitgerust wakker worden. Het lichaam is een machine die geruisloos hoort te lopen; als het schudt moet je stoppen en onderzoeken. Elke stress heeft een eigen fysieke signatuur (angst voel je in je maag, vrees overal en wil je vluchten). — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:01:58`
 
 ## Verwant
-[[Meetings]], [[Comfort zone]], [[Scarcity vs abundance]], [[Purpose]], [[Relationships]], [[Grief]], [[Artificial intelligence]], [[Intuition]], [[Communication]], [[Social connection]], [[Boundaries]], [[Sleep]], [[Time]], [[Parenting]], [[Creativity]]
+[[Noise]], [[Priorities]], [[Gratitude]], [[Status]], [[Focus]], [[Limit, learn, lesson]], [[Body scan]], [[Panic]], [[Sleep]], [[Meetings]], [[Parasympathetic nervous system]], [[Pareto principle]], [[Longevity]], [[Relationships]], [[Anticipation of threat]]

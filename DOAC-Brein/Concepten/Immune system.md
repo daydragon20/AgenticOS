@@ -1,13 +1,15 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 5
 ---
 # Immune system
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het aangeboren afweersysteem dat volgens Hof getraind en bewust gestuurd kan worden. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
+- Volgens Dispenza reageert het sterker (IgA) op verheven emoties dan op stressemoties. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
+- Het immuunsysteem ruimt microscopische kankers op en kan met immunotherapie worden gewekt. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
 
 ## Inzichten
 - Volgens zijn verhaal past moedermelk zich aan via speeksel van de baby aan het nipple (ijzer, zink, vitamine D), waardoor borstgevoede baby's een beter immuunsysteem hebben. Geen bron genoemd. ⚠️ — [[0152 - Example The Dark Side Of Money & Fame]] `42:19`
@@ -16,6 +18,12 @@ afleveringen: 3
 - In 2010 (Radboud, Nederland) werd Hof ingespoten met dode E. coli-endotoxine en had hij nauwelijks een griepachtige reactie (alleen lichte hoofdpijn), met hoge cortisol, adrenaline en IL-10. Hij trainde 18 vrijwilligers in 4 dagen in Polen en zij hadden ten opzichte van een controlegroep van 12 minder ziekteverschijnselen en herstelden sneller. ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `54:46`
 - Hof meent dat de wetenschap niet genoeg onderzoek doet naar deze methode omdat de farmaceutische industrie financiert; natuurlijke methoden die medicatie kunnen evenaren zouden grondig onderzocht moeten worden. ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `56:53`
 - Hof zegt dat cardiovasculaire ziekte de nummer één killer is en dat de methode die aanpakt via verbinding met de diepe hersenen, sterker immuunsysteem en hart-vaatsysteem. ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `1:23:06`
+- In een studie van 3 dagen oefenen met verheven emoties zouden IgA-niveaus met 50 procent stijgen; het lichaam gaat dan in een voedende omgeving geloven en maakt meer interne verdediging. Eigen studie, niet onafhankelijk bevestigd. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:02:32`
+- Bloed van gevorderde meditators zou een eiwit bevatten dat een pseudovirus niet in cellen met ACE2-receptoren laat komen; in 84 procent van mensen met transcendente momenten zou er bloedinformatie zijn die mitochondriale en glycolytische functie van kankercellen uitschakelt. Gepubliceerd naar zijn zeggen, nog niet onafhankelijk bevestigd. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:20:09`
+- Zonder cijferbasis claimt Dispenza dat het autonome zenuwstelsel een apotheek aan chemicalien maakt die beter werkt dan geneesmiddelen: een geneesmiddelentrial is circa 25 procent effectief over 60 tot 90 dagen, terwijl 75 tot 100 procent van zijn 7-dagen deelnemers effecten zou hebben. Geen peer-reviewed vergelijking genoemd. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:44:00`
+- Kanker die je kunt voelen (bijvoorbeeld 1 cm in de borst) heeft al ongeveer een miljard cellen en vraagt 100 miljoen bloedvaten; je hebt dus een goede immuunrespons nodig, niet alleen chemo of hormoontherapie. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `12:31`
+- Chronische stress verlaagt het immuunsysteem, verhoogt bloeddruk, put de bloedvaten uit en beschadigt DNA; een beetje stress is juist goed, maar aanhoudende stress laat de afweer inzakken. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `22:58`
+- Li's moeder (80) had stadium-4-endometriumkanker; met drie immunotherapie-behandelingen in negen weken, een aangepast dieet en wat bestraling ging ze van stadium 4 naar stadium 0 zonder chemo, en is 10-11 jaar later gezond (genoemd als individueel geval). ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:00:09`
 
 ## Verwant
-[[Breathwork]], [[Mental health]], [[Loneliness]], [[Sleep]], [[Anxiety]], [[Resilience]], [[ADHD]], [[Meditation]], [[Stress]], [[Purpose]], [[Men's mental health]], [[Sauna and ice bath]], [[Breastfeeding]], [[Running]], [[Competition]]
+[[Sleep]], [[Meditation]], [[Breathwork]], [[Mental health]], [[ADHD]], [[Anxiety]], [[Spirituality]], [[Loneliness]], [[Resilience]], [[Stress]], [[Inflammation]], [[Cortisol]], [[Purpose]], [[Sodium]], [[Autonomic nervous system]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - In een scan van mensen in de eerste weken van romantische liefde zijn beloningsgebieden en de insula actief. Bij langere relaties verschuift dit naar een ouderlijk-achtig patroon, wat een winst is en geen verlies. Of het ongebruikt blijven van het liefdesgebied het vermogen verkleint is niet onderzocht. ⚠️ — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `1:11:45`
 
 ## Verwant
-[[Stress response]], [[Neuroplasticity]], [[Memory palace]], [[Memory]], [[Exercise]], [[Grief]], [[Loneliness]], [[Social connection]], [[Sleep]], [[Alzheimer's disease]], [[Novelty]], [[Self-experimentation]], [[Amygdala]], [[Anxiety]], [[Parasympathetic nervous system]]
+[[Mediterranean diet]], [[Novelty]], [[Cold shower]], [[Sleep]], [[Parasympathetic nervous system]], [[Social media]], [[Amygdala]], [[Self-experimentation]], [[Meditation]], [[Working memory]], [[Prefrontal cortex]], [[Dopamine]], [[Exercise]], [[Anxiety]], [[Memory palace]]

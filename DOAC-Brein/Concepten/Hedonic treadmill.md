@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Hedonic treadmill
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Na positieve of negatieve gebeurtenissen keer je terug naar een basisniveau van geluk. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]]
 - Door homeostase keer je na iets moois terug naar je basisniveau, waardoor je steeds meer wilt (de miljardair die nog een miljard nodig heeft). — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]
 - Je went aan hoe goed je het hebt, waardoor je leven subjectief slechter voelt dan het objectief is (de heet-douche-gedachte). — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Aankopen geven korte pieken van geluk en je moet steeds het volgende kopen. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
 
 ## Advies
 - **Stel jezelf als tussendoel je fysieke doelen, maar maak je einddoel geloof, familie, vriendschap en werk dat anderen dient.** — Deze doelen zetten je niet op de hedonische tredmolen, in tegenstelling tot geld, macht, plezier en roem. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `30:59`
@@ -22,6 +23,8 @@ afleveringen: 3
 - Satisfaction = haves gedeeld door wants. Succesvolle mensen moeten hun wants beheren nog meer dan hun haves; minder willen komt uit spiritualiteit, discipline, fitness en dieet. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `27:19`
 - Doelen die je niet op de hedonische tredmolen zetten zijn: geloof (filosofisch leven), familie, vriendschap en werk dat anderen dient. Geld, macht, plezier en roem zijn alleen goed als tussendoelen die dat makkelijker maken. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `30:59`
 - Dankbaarheid helpt: je zou in de toekomst alles wat je bezit geven om nu zo jong en gezond te zijn. Wij lijden aan 'life dysmorphia': ons leven is objectief nooit beter geweest maar voelt subjectief slechter door gewenning en afgunst. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `02:04`
+- Geluk en externe bevestiging lijken op elkaar maar zijn niet hetzelfde; wie koopt om gelukkig te zijn belandt op de hedonic treadmill met korte pieken. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `24:08`
+- De eerste aanschaf van iets (zoals een iPhone) geeft veel geluk, upgrades steeds minder (diminishing returns). — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `1:05:24`
 
 ## Verwant
-[[Dopamine]], [[Meaning]], [[Relationships]], [[Novelty]], [[Creativity]], [[Depression]], [[Mindfulness]], [[Purpose]], [[Exercise]], [[Loneliness]], [[Parenting]], [[Integrity]], [[Anxiety]], [[Delayed gratification]], [[Politics]]
+[[Meaning]], [[Dopamine]], [[Novelty]], [[Relationships]], [[Creativity]], [[Depression]], [[Delayed gratification]], [[Gratitude]], [[Agency]], [[Exercise]], [[Parenting]], [[Anxiety]], [[Integrity]], [[Happiness]], [[Loneliness]]

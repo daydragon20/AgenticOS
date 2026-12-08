@@ -20,4 +20,4 @@ afleveringen: 1
 - Timbre (stemkwaliteit) is deels fysiek maar vooral hoe je je stem gebruikt; iedereen kan het maximaliseren, met een coach. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `23:29`
 
 ## Verwant
-[[Sound design]], [[Public speaking]], [[Validation]], [[Communication]], [[Acceptance]], [[Prosody]], [[Audio branding]], [[Open-plan office]], [[Authenticity]], [[Parenting]], [[Storytelling]], [[Values]], [[Echo chamber]], [[Resilience]], [[Conflict avoidance]]
+[[Authenticity]], [[Gratitude]], [[Sound design]], [[Empathy]], [[Storytelling]], [[Validation]], [[Public speaking]], [[Judgment]], [[Communication]], [[Active listening]], [[Parenting]], [[Open-plan office]], [[Echo chamber]], [[Values]], [[Audio branding]]

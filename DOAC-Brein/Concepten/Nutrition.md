@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 16
 ---
 # Nutrition
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Voeding beïnvloedt zowel het herstel van mentale problemen als het presteren van de hersenen op het basisniveau. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -12,6 +12,7 @@ afleveringen: 14
 - Verwerkt voedsel met chemicaliën veroorzaakt ontsteking; kies biologisch, divers en plantaardig. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]]
 - Vermindering van voedingswaarde in voedsel door uitgeputte bodem wordt als oorzaak van mentale achteruitgang genoemd. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]]
 - Een dieet moet zowel op gewicht als op voedingsstoffen kloppen; alleen calorieën tellen (grapefruitdieet) is ongezond. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
+- Opschrijven wat je eet, één ding weglaten en noteren hoe je je voelt; zijn eigen experimenteermethode. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 
 ## Advies
 - **Neem bij slapeloosheid en angst geen slaappillen als eerste stap maar onderzoek de oorzaak, en raadpleeg een diëtist.** — Medicatie die alleen die nacht helpt lost het probleem niet op; Dan lost het op via voeding. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `56:22`
@@ -27,6 +28,8 @@ afleveringen: 14
 - **Vertel je arts wat je al hebt geprobeerd.** — De arts kan dan een haalbaarder advies geven. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `20:20`
 - **Eet vruchtbaarheidsvriendelijk: veel groente, fruit, vis; weinig bewerkt, suiker en rood vlees.** — Antioxidanten, vezels en ontstekingsremming; bewerkt vlees is klasse-1-carcinogeen; rood vlees gaf in een IVF-studie minder embryo's. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `58:18`
 - **Kies volle zuivel boven magere, en met mate.** — Volle zuivel hangt samen met betere vruchtbaarheid en ovulatie. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `59:54`
+- **Eet vetrijk-paleo met veel planten: gezonde vetten, gezond eiwit en veel groenten; vermijd suiker en snelle koolhydraten.** — Mayo-studie: koolhydraatrijk dieet 400% meer Alzheimerrisico. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:15:45`
+- **Zoek uit welke voeding bij je past door op te schrijven wat je eet en één ding per dag weg te laten.** — Ieders lichaam is anders; hij is geen voedingsdeskundige maar dit werkte voor hem. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:27:32`
 
 ## Inzichten
 - Dan had van ongeveer 23 tot 27 boulimie (eten en het grotendeels weer uitbraken) zonder fysieke oorzaak; hij had het zo diep begraven dat hij het jarenlang niet als mentale aandoening benoemde en er pas recent publiek over sprak. Het verdween vanzelf. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `01:34`
@@ -52,6 +55,7 @@ afleveringen: 14
 - In een IVF-studie leverden meer porties rood vlees per week minder embryo's op; het gaat om hoeveelheid, niet één portie. ⚠️ — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `57:17`
 - Het vruchtbaarheidsdieet is rijk aan groente en fruit (vezels, antioxidanten, ontstekingsremming); vis is goed (omega-3), maximaal 3 keer per week vanwege kwik. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `58:18`
 - Volle zuivel hangt samen met betere vruchtbaarheid en ovulatie dan magere zuivel, mogelijk door verwerking; steroïdhormonen hebben vet/cholesterol uit gezonde bronnen (noten, avocado, olie) nodig. ⚠️ — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `59:21`
+- Een Mayo Clinic-studie: vetrijk (vis, olijfolie, avocado, noten) 42% minder Alzheimerrisico, eiwitrijk 21% minder, standaard Amerikaans koolhydraatrijk dieet 400% meer risico. Hoge bloedsuiker maakt bloedvaten broos; een beroerte verhoogt Alzheimerrisico tienvoudig. ⚠️ — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:14:05`
 
 ## Protocollen
 - **Vier fundamenten van een gezond leven**: Voeding: wat je in je lichaam stopt → Beweging: hoe je je lichaam beweegt → Geest: een praktijk ontwikkelen die bij je past → Slaap: ervoor zorgen dat het klopt — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `01:14:45`
@@ -59,6 +63,7 @@ afleveringen: 14
 - **Kookworkshop in een voedselwoestijn**: Inspecteer samen de keuken en gooi bewerkt voedsel eruit → Gebruik de EWG-gids voor goedkoop eten → Kook samen een eenvoudige maaltijd (kalkoenchili, salade met olijfolie en azijn, geroosterde zoete aardappel, gebakken groenten) → Zorg voor basisgereedschap als snijplank en mes — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `21:44`
 - **Japanse schoollunch-principes**: Gekwalificeerde voedingsdeskundige ontwerpt de maaltijd → Alles verse bereiding op dezelfde dag, geen verwerkt voedsel → Vijf kleine onderdelen per maaltijd → Wissel af tussen onderdelen en eet tot 80% vol → Leer kinderen waarom (bijv. calcium) elke voedingsgroep belangrijk is — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:00:23`
 - **Vruchtbaarheidsvriendelijk weekmenu**: Meatless Monday → Op andere dagen één portie vlees, maximaal één rood vlees per week → Vis tot 3 keer per week → Veel groente en fruit; gezonde vetten (noten, avocado, olie) → Volle in plaats van magere zuivel, met mate → Bewerkt, suiker, geraffineerd en bewerkte vleeswaren hoogstens af en toe — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `58:49`
+- **Voedingsexperiment**: Schrijf een dag lang op wat je eet. → Laat de volgende dag één ding weg. → Schrijf op hoe je je voelt. → Herhaal dagelijks; kom tot vaste maaltijden op vaste tijden en pas koolhydraten aan rond zware training. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:27:32`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Trauma]], [[Stress]], [[Happiness]], [[Depression]], [[Parenting]], [[Mindfulness]], [[Empathy]], [[Creativity]], [[Ultra-processed food]], [[Social media]], [[Meditation]], [[Insulin resistance]], [[Longevity]]
+[[Sleep]], [[Exercise]], [[Trauma]], [[Parenting]], [[Stress]], [[Anxiety]], [[Happiness]], [[Social media]], [[Meditation]], [[Insulin resistance]], [[Depression]], [[Alcohol]], [[Empathy]], [[Grief]], [[Mindfulness]]

@@ -3,10 +3,10 @@ type: thema
 ---
 # Lang leven & veroudering
 
-39 afleveringen.
+53 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Alcohol]], [[Protein]], [[Circadian rhythm]], [[Sarcopenia]], [[Ultra-processed food]], [[Cortisol]], [[Alzheimer's disease]], [[Menopause]], [[Muscle mass]], [[GLP-1]], [[Gut microbiome]], [[Vitamin D]], [[Dopamine]], [[Inflammation]], [[Exercise]], [[Longevity]], [[Mitochondria]], [[Estrogen]], [[Testosterone]], [[Obesity]], [[Social connection]], [[Autophagy]], [[Ketogenic diet]], [[Visceral fat]], [[Fiber]], [[Menstrual cycle]], [[Strength training]], [[VO2 max]], [[Heart rate variability]], [[Creatine]], [[Addiction]], [[Aging]], [[Purpose]], [[Caffeine]], [[Dementia]], [[Fasting]], [[Progesterone]]
+[[Sleep]], [[Insulin resistance]], [[Alcohol]], [[Intermittent fasting]], [[Protein]], [[Circadian rhythm]], [[Alzheimer's disease]], [[Sarcopenia]], [[Cortisol]], [[Vitamin D]], [[Mitochondria]], [[Menopause]], [[Ultra-processed food]], [[Gut microbiome]], [[Dopamine]], [[Inflammation]], [[Exercise]], [[Muscle mass]], [[GLP-1]], [[Longevity]], [[Estrogen]], [[Testosterone]], [[Obesity]], [[Ketogenic diet]], [[Visceral fat]], [[Hormone replacement therapy]], [[Stress]], [[Creatine]], [[Omega-3]], [[Dementia]], [[Fasting]], [[Fiber]], [[PCOS]], [[Menstrual cycle]], [[Strength training]], [[Cancer]], [[VO2 max]], [[Sugar]], [[Mediterranean diet]], [[Progressive overload]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -17,6 +17,20 @@ type: thema
 - [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
+- [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]]
+- [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
+- [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
+- [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
+- [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
+- [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
+- [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
+- [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
+- [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]]
+- [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]]
+- [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]]
+- [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
+- [[0386 - Glucose Goddess The Scary New Research On Sugar!]]
 - [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
 - [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
 - [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]

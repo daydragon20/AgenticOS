@@ -25,4 +25,4 @@ afleveringen: 1
 - Een goede relatie met jezelf maakt je aantrekkelijk en voorkomt dat je een partner gebruikt om tekortkomingen te compenseren, afhankelijk of controlerend te worden; uitzonderingen bestaan. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:56:32`
 
 ## Verwant
-[[Laughter]], [[People pleasing]], [[Peer pressure]], [[Chimp model]], [[Grief]], [[Gremlin and goblin]], [[Emotion regulation]], [[Criticism]], [[Acceptance]], [[Assertiveness]], [[Motivation]], [[Parenting]], [[Self-compassion]], [[Cognitive dissonance]], [[Values]]
+[[Assertiveness]], [[Belief system]], [[Commitment]], [[Habit formation]], [[People pleasing]], [[Exercising the chimp]], [[Social media]], [[Emotion regulation]], [[Chimp model]], [[Brain development]], [[Cognitive dissonance]], [[Criticism]], [[Trauma]], [[Parenting]], [[Laughter]]

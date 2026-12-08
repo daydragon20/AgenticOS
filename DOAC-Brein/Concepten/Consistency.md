@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 16
 ---
 # Consistency
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Regelmatig een bescheiden inspanning (bijv. twee of drie keer per week sporten) maakt intensiteit overbodig; intensiteit wijst vaak op eerdere inconsistentie. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -19,6 +19,7 @@ afleveringen: 15
 - Regelmatig actief zijn is belangrijker dan sneller worden; verbondenheid met mensen die je schelen maakt je consistenter. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]]
 - Zelfde team sinds ze 16 was; consistentie en bekendheid werken voor haar. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]]
 - Kleine dagelijkse acties (tanden poetsen, sporten, relatie) tellen meer dan incidentele intensiteit. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- Uithouden en consequent blijven en anderen 'overleven' wordt door de gast onderschat als succesfactor. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 - Een belofte maken en die steeds houden is het wat professionals doen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - De meeste mensen verschijnen niet dag na dag voor het werk; wie dat wel doet, zit in een eigen baan. — [[0618 - Druski They're Lying To You About Overnight Success!]]
 
@@ -81,6 +82,9 @@ afleveringen: 15
 - Duurzaam succes komt uit het juiste team (dezelfde sinds haar 16e), consistentie, offers en het doen van het huiswerk, zoals een genre echt leren voordat je het maakt. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `36:32`
 - Relaties worden de 'residual beneficiary': zij krijgen wat overblijft omdat ze niet in de agenda staan en verwaarlozing pas jaren later pijn doet. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:03:44`
 - We ruilen consistentie voor intensiteit: tandenpoetsen elke dag versus de tandarts; dagelijkse kleine acties bouwen vertrouwen op, maar zijn moeilijk te meten, vooral voor ondernemers. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:04:46`
+- In een individuele sport zoals MMA leer je dat wat je erin stopt eruit komt, en dat alles (gedachten, voeding, herstel, herhalingen) publiek wordt afgerekend. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `22:18`
+- Het duurt jaren om een overnight success te worden; uitlasten en consequent zijn wint vaak van talent. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `50:12`
+- Zijn carrièregrafiek was lang vlak en daarna plotseling steil: de titelgevechtkans op twee weken van tevoren kwam door een afvaller, en zijn populariteit door zijn stijl. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:00:08`
 - Authenticiteit is voor amateurs: vrienden willen het, niemand anders. Professionals zijn consistent: ze beloven iets en leveren het steeds. Kies een belofte die je gelukkig kunt volhouden. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:30:32`
 - Toen hij zijn doelen opschreef verdween alles uit zijn leven (auto in beslag genomen); de meeste mensen stoppen op dat breekpunt, hij ging door. — [[0618 - Druski They're Lying To You About Overnight Success!]] `45:08`
 - Met niets meer te verliezen maakte hij video's in het huis van zijn moeder als filmset en rapporteerde voortgang in volgers, nog zonder inkomsten. — [[0618 - Druski They're Lying To You About Overnight Success!]] `46:39`
@@ -95,4 +99,4 @@ afleveringen: 15
 - **Een podcast laten groeien**: Kies een vaste dag en tijd en publiceer elke week zonder uitzondering. → Haal gasten binnen die hun eigen publiek meebrengen. → Zorg voor zichtbaarheid buiten de podcast-apps, zoals YouTube, sociale netwerken en clips. → Bewaak de kwaliteit; publiceer niets dat onder je standaard zit. — [[0094 - How I Make $1.2 Million A Year From This Podcast]] `05:10`
 
 ## Verwant
-[[Authenticity]], [[Resilience]], [[Purpose]], [[Intrinsic motivation]], [[Self-awareness]], [[Leadership]], [[Motivation]], [[Anxiety]], [[Relationships]], [[Community]], [[Grief]], [[Insecurity]], [[Burnout]], [[Procrastination]], [[Communication]]
+[[Resilience]], [[Authenticity]], [[Anxiety]], [[Intrinsic motivation]], [[Self-awareness]], [[Purpose]], [[Leadership]], [[Motivation]], [[Relationships]], [[Social media]], [[Community]], [[Grief]], [[Imposter syndrome]], [[Burnout]], [[Insecurity]]

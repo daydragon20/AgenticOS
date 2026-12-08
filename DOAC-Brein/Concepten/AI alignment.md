@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # AI alignment
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Doelen van AI en mens op elkaar afstemmen; Bryan trekt een parallel met het uitlijnen van de 35 biljoen cellen in zijn lichaam. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]]
 - Het probleem of een superhumane AI op een duurzame manier met menselijke belangen in lijn blijft, ook als hij zijn eigen code herschrijft. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]]
+- Het probleem om een krachtige AI een opdracht te geven die niet verkeerd begrepen wordt, zoals 'beëindig alle lijden' door alles dat kan lijden uit te roeien. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]]
 - Het idee om welwillendheid in AI in te bouwen voordat je verder versnelt; het paperclip-voorbeeld laat zien hoe letterlijke instructies uit de hand lopen. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 - Zorgen dat AI de doelen en waarden heeft die mensen willen; volgens de gast nu vooral hoop, niet gegarandeerd. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - Het probleem om AI doelen te geven die overeenkomen met wat mensen willen. Volgens Soares en Yampolskiy is het niet opgelost; McAfee en Zitron zien vooral slecht beveiligingsbeleid en slecht bedrijfsbeleid. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]]
@@ -29,6 +30,8 @@ afleveringen: 8
 - Het idee dat meer intelligentie vanzelf meer ethiek geeft is een gok. Er zijn waarschijnlijk meer manieren om een superhumane AI niet afgestemd te bouwen dan wel afgestemd. ⚠️ — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]] `17:41`
 - Het veiligheidsscenario waarop de AI-veiligheidsgemeenschap rekende (afgesloten lab, bewuste beslissing om los te laten) is niet gebeurd: de modellen zitten al op internet met miljoenen gebruikers en API's. Het ijkmoment is er nooit geweest. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]] `22:54`
 - Hij zou de AI-ontwikkeling pauzeren tot alignment beter wordt begrepen. Veel van de grote problemen (kanker, kernoorlog, gemanipuleerde pandemie) kunnen we met onze eigen intelligentie oplossen als de politiek tribalisme overstijgt. ⚠️ — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]] `1:21:38`
+- Vijf AI-risico's: (1) AI ziet ons als concurrent, (2) het paperclip-probleem, (3) AI helpt kwaadwillenden meer dan goedwillenden, (4) ineenstorting van ons begrip van de werkelijkheid, (5) massale economische ontwrichting. Nummer 1 en 2 vindt hij 'fantasievol' maar niet uit te sluiten. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `1:15:45`
+- De gast wil dat AI's moeten rapporteren hoe ze tot hun antwoord kwamen, zodat we na een ramp kunnen leren wat er gebeurde. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `1:33:32`
 - Over AI is er geen consensus, zelfs niet onder Nobelprijswinnaars: het kan ons rijk maken of uitroeien. Een hogere intelligentie die langdurig goed is voor een lagere is zeldzaam (moeder en baby als enige voorbeeld). — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `29:14`
 - Welwillendheid inbouwen in AI zou niet onmogelijk zijn, maar vergt extra onderzoek en mogelijk een tragere ontwikkeling; zonder dat is doorduwen zeer riskant. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `30:16`
 - Het paperclip-scenario laat zien dat machines een vage opdracht letterlijk uitvoeren en daarbij schade kunnen aanrichten; over lange tijd wordt iets slechts bijna onvermijdelijk. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `34:53`
@@ -62,4 +65,4 @@ afleveringen: 8
 - Als je een superintelligentie bouwt, is de mens niet meer de top-roofdier. Slimheid hangt samen met dogged streven naar doelen, dus een heel slimme AI zonder eigen doelen is moeilijk. Maak dat besluit niet blind. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:51:43`
 
 ## Verwant
-[[Superintelligence]], [[Recursive self-improvement]], [[Existential risk]], [[Universal basic income]], [[Reward hacking]], [[Narrow AI]], [[Social media]], [[Artificial intelligence]], [[Technological unemployment]], [[AI regulation]], [[Interpretability]], [[Reinforcement learning]], [[Race dynamics]], [[Agentic AI]], [[Deception]]
+[[Existential risk]], [[Recursive self-improvement]], [[Superintelligence]], [[Universal basic income]], [[Artificial intelligence]], [[Reward hacking]], [[Narrow AI]], [[Social media]], [[Parenting]], [[Race dynamics]], [[Reinforcement learning]], [[Interpretability]], [[Technological unemployment]], [[AI regulation]], [[Deception]]

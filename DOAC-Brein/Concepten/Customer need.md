@@ -12,4 +12,4 @@ afleveringen: 1
 - De HMV-topman zag niet dat mensen van muziek hielden, niet van cd's. Het product is de behoefte, niet de drager. — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `18:51`
 
 ## Verwant
-[[Adoption curve]], [[Customer service]], [[Innovation]], [[Perceived value]], [[Brand building]], [[Counter-signaling]], [[Friction]], [[Uncertainty]], [[Communication skills]], [[Serendipity]], [[Self-awareness]], [[Storytelling]], [[Scarcity]], [[Personal branding]], [[Novelty]]
+[[Personalization]], [[Perceived value]], [[Performance marketing]], [[Novelty]], [[Harm reduction]], [[Focus]], [[Privacy]], [[Adoption curve]], [[Curiosity]], [[Habit]], [[Storytelling]], [[Counter-signaling]], [[Framing]], [[Customer service]], [[Remote work]]

@@ -1,0 +1,22 @@
+---
+type: concept
+afleveringen: 1
+---
+# Vinegar
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Bevat azijnzuur dat de afbraak van zetmeel vertraagt en spieren glucose laat opnemen. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]]
+
+## Advies
+- **Drink voor een maaltijd één eetlepel azijn in een groot glas water.** — Kan de glucosepiek met tot 30% en de insulinepiek met tot 20% verlagen (azijnzuur vertraagt afbraak en laat spieren glucose opnemen). Handig als je toch dat koekje wilt. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `22:52`
+
+## Inzichten
+- Azijnzuur vertraagt de afbraak van zetmeel tot glucose, waardoor glucose langzamer in het bloed komt, en zorgt dat spieren glucose opnemen zodra het binnenkomt. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `23:25`
+
+## Protocollen
+- **Azijndrank voor de maaltijd**: Meng 1 eetlepel azijn met een hoog glas water → Drink het vóór de maaltijd — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `22:52`
+
+## Verwant
+[[Sugar]], [[Starch]], [[Fiber]], [[Calorie]], [[Food order]], [[Fruit juice]], [[Soleus muscle]], [[Savory breakfast]], [[Glucose spike]], [[Cravings]], [[Mitochondria]], [[Whole fruit]], [[Vegetable starter]], [[Acetic acid]], [[Post-meal walk]]

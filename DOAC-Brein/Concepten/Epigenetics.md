@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 13
 ---
 # Epigenetics
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - De omgeving zet genen aan of uit; getoond in rattenstudies waar moederlijk verzorgingsgedrag het stressapparaat van jongen veranderde. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]]
@@ -15,6 +15,8 @@ afleveringen: 9
 - Levenservaringen veranderen welke genen aan of uit staan, en die verandering kan aan nakomelingen worden doorgegeven. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
 - Regulatie van genexpressie door leefstijl en omgeving; bepaalt biologische leeftijd en kan generaties doorwerken. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
 - Een kind van een moeder of vader met metabole disfunctie wordt in utero aan insuline blootgesteld en epigenetisch gemarkeerd. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
+- Omgeving bepaalt of een gen wordt aangezet; gevoelige zorg kan het 'gevoeligheidsgen' neutraliseren. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
+- Genexpressie die verandert door omgeving en ervaringen; volgens Dispenza ook door emoties. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
 - Moleculaire schakelaars op het DNA die bepalen welke genen aan of uit staan per celtype. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]]
 
 ## Inzichten
@@ -35,7 +37,17 @@ afleveringen: 9
 - Trauma en toxines kunnen generaties doorwerken: kinderen van Holocaust-overlevenden hebben meer angst en stress, kinderen van vrouwen die zwanger waren tijdens 9/11 hebben veranderde genexpressie, en glyfosaat bij muizen gaf drie generaties later meer kanker en stofwisselingsproblemen. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:27:21`
 - Moore ziet metabole disfunctie als belangrijkste driver van de vruchtbaarheidscrisis (PCOS, zaadkwaliteit, eicellen) en noemt dat kinderen van ouders met metabole disfunctie epigenetisch gemarkeerd worden, wat de cyclus doorgeeft. ⚠️ — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `59:40`
 - Genen laden het geweer, de omgeving haalt de trekker over: wie epigenetisch belast is, is niet gedoemd, maar moet het systeem stil houden; een virale infectie, stress of bevalling kan alsnog ontregelen. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:09:03`
+- Blootstelling van een zwangere moeder werkt door in kinderen, kleinkinderen (de eicellen van de dochter zitten al in de foetus) en via epigenetische veranderingen zelfs in achterkleinkinderen, ook als die schoon leven. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `14:32`
+- Kanker is volgens de gast niet alleen genetisch; omgeving en leefstijl (ook van voorouders) bepalen of een aanleg zoals BRCA tot ziekte leidt, en de kankerleeftijd schuift naar eerder. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `32:12`
+- Brain reserve begint voor de conceptie (epigenetica van ouders), en het brein ontwikkelt vanaf ~3 weken na de bevruchting, dus stress, infecties, voeding en slaap van de moeder tellen. Twee soldaten in dezelfde tank na een IED: één loopt weg, de ander blijft invalide, door het verschil in reserve. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:05:41`
+- Komisar stelt dat er geen genetische voorloper is voor ADHD, depressie en angst (wel voor schizofrenie en bipolaire stoornis); kinderen erven vaak via opvoeding door een depressieve ouder ('inheritance of acquired characteristics'). ⚠️ — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `11:06`
+- Wat wel erfelijk is: een korte allel op de serotoninereceptor (het 'gevoeligheidsgen') maakt gevoeliger voor stress. Als zulke kinderen in het eerste jaar emotioneel en fysiek aanwezige, gevoelige zorg krijgen, wordt de expressie geneutraliseerd; bij verwaarlozing wordt het erger. ⚠️ — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `11:38`
+- Getuigenissen op het podium (kanker, MS, Raynaud) maken genezing aannemelijk voor anderen: gezondheid kan net zo besmettelijk worden als ziekte. Hij noemt vijf mensen die op een evenement uit een rolstoel stapten en vier mensen met Raynaud die zonder symptomen waren; dit zijn zijn eigen aanwijzingen, zonder onafhankelijke bevestiging. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `39:07`
+- In een studie van 3 dagen oefenen met verheven emoties zouden IgA-niveaus met 50 procent stijgen; het lichaam gaat dan in een voedende omgeving geloven en maakt meer interne verdediging. Eigen studie, niet onafhankelijk bevestigd. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:02:32`
+- Bloed van gevorderde meditators zou een eiwit bevatten dat een pseudovirus niet in cellen met ACE2-receptoren laat komen; in 84 procent van mensen met transcendente momenten zou er bloedinformatie zijn die mitochondriale en glycolytische functie van kankercellen uitschakelt. Gepubliceerd naar zijn zeggen, nog niet onafhankelijk bevestigd. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:20:09`
+- Na 7 dagen retreat zou het microbioom van deelnemers volledig veranderd zijn zonder dieetwijziging, en zouden duizenden genen anders reguleerd worden; bijna 80 procent maakte dezelfde genen en eiwitten (een emergent collectief bewustzijn). ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:21:09`
+- Boosheid of verdriet is niet verkeerd, maar de duur telt. Gedachten alleen kunnen de stressreactie aanzetten; langdurige stresshormonen reguleren genen omlaag en kunnen ziekte veroorzaken, dus je gedachten kunnen je ziek maken. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:41:24`
 - Veroudering is de kernziekte: DNA breekt voortdurend (door alcohol, zon, roken, verbrand eten), de cel herstelt het, maar elke keer kunnen epigenetische schakelaars verschuiven; cellen maken dan verkeerde eiwitten en weefsel gaat disfunctioneren. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:37:10`
 
 ## Verwant
-[[Trauma]], [[Addiction]], [[Sleep]], [[Stress]], [[Insulin resistance]], [[Neuroplasticity]], [[Inflammation]], [[Meditation]], [[Awareness]], [[Acceptance]], [[Creativity]], [[ADHD]], [[Dopamine]], [[Agency]], [[Artificial intelligence]]
+[[Trauma]], [[Addiction]], [[Stress]], [[Sleep]], [[Meditation]], [[Insulin resistance]], [[Neuroplasticity]], [[ADHD]], [[Inflammation]], [[Dopamine]], [[Amygdala]], [[Parenting]], [[Depression]], [[Happiness]], [[Nutrition]]

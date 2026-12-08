@@ -19,4 +19,4 @@ afleveringen: 1
 - Logica kan emotie niet verslaan; zoals je een alcoholist niet met argumenten van drank afbrengt, moet je een betere emotie vinden die het oude gevoel vervangt. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]] `1:13:46`
 
 ## Verwant
-[[Subconscious mind]], [[Belief]], [[Childhood conditioning]], [[Learned helplessness]], [[Self-labeling]], [[Pornography]], [[Repetition]], [[Infidelity]], [[Hypnosis]], [[Parent-child dynamic in relationships]], [[Intimacy]], [[Eroticism]], [[Affirmation]], [[Self-sabotage]], [[Familiarity bias]]
+[[Fantasy]], [[Parent-child dynamic in relationships]], [[Self-worth]], [[Affirmation]], [[Infidelity]], [[Familiarity bias]], [[Self-labeling]], [[Childhood conditioning]], [[Eroticism]], [[Erectile dysfunction]], [[Needs in relationships]], [[Pornography]], [[Learned helplessness]], [[Self-esteem]], [[Repetition]]

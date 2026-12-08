@@ -14,4 +14,4 @@ afleveringen: 1
 - Monogamie werkt als 'seksueel socialisme': high-status mannen kunnen niet meerdere vrouwen verzamelen. Polygame systemen zijn instabieler: veel gefrustreerde, seksloze mannen met weinig te verliezen, meer huiselijk geweld en meer conflict. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `58:33`
 
 ## Verwant
-[[Oxytocin]], [[Peer pressure]], [[Contraception]], [[Intuition]], [[Hypergamy]], [[Pornography]], [[Parenting]], [[Sex differences]], [[Testosterone]], [[Mimetic behavior]], [[Dating apps]], [[Divorce]], [[Consent]], [[Monogamy]], [[Addiction]]
+[[Addiction]], [[Casual sex]], [[Dating apps]], [[Stepparent]], [[Oxytocin]], [[Monogamy]], [[Gender roles]], [[Sexual revolution]], [[Divorce]], [[Sex differences]], [[Parenting]], [[Mimetic behavior]], [[Hypergamy]], [[Marriage]], [[Peer pressure]]

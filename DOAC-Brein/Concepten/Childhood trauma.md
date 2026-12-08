@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 31
+afleveringen: 33
 ---
 # Childhood trauma
 
-*Komt voor in 31 aflevering(en).*
+*Komt voor in 33 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bij veel hoogpresteerders ligt een jeugdervaring of onzekerheid onder hun obsessie. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -32,6 +32,8 @@ afleveringen: 31
 - Vroeg verlies, spraakstoornis en pesten vormden haar en dreven haar naar sport. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
 - Een boze vader met uitbarstingen en fysiek geweld en emotioneel/financieel misbruik van haar moeder. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
 - Vroege ervaringen als misbruik en pesten vormen volwassen gedrag zoals pleasen en onzekerheid. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- Gemeten met de ACE-score (0-10); hoge score activeert het limbisch systeem en verhoogt risico op angst, depressie en vroege dood. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
+- Een afwezige vader, een moeder met zware schulden en pesten vormden hem. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - Een jeugd vol relatiechaos, huiselijke ruzies en een verslaafde moeder, waarin 'gekte normaal' leek totdat hij het in andermans wereld naast de zijne zag. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Geweld thuis, een alcoholistische vader en gescheiden ouders kunnen onbewust doorwerken bij volwassenen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 - Geweld thuis maakte hem hypervigilant en vormde zijn humor als coping; zijn broer ontwikkelde schizofrenie en bipolaire stoornis. — [[0618 - Druski They're Lying To You About Overnight Success!]]
@@ -159,6 +161,11 @@ afleveringen: 31
 - Het misbruik werkt door als people-pleasing: hij liet het gebeuren om niet uitgemaakt te worden voor lelijk. Grenzen zetten is nodig als jezelf ongemakkelijk maken de enige manier is om iemand te plezieren. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `14:41`
 - Pesten door neven omdat hij met witte kinderen omging en een bril droeg leidde ertoe dat hij zich aansloot bij de plegers; om erbij te horen moest hij erger zijn dan zij. Dit was een zoektocht naar veiligheid en overleving. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `17:21`
 - Zijn vader strafte hem voor dingen die hij nooit had geleerd, zoals een stopbord negeren terwijl hij zijn vader volgde, en sloeg hem zonder uitleg. Hij verklaart zijn onzekerheid, angst en impostor-gevoel hieruit; de depressie noemt hij mogelijk een chemische onbalans. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `31:03`
+- Een studie van Amen onder 21.000 mensen kon PTSS van traumatisch hersenletsel scheiden met hoge nauwkeurigheid; herhaald bij soldaten. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `39:53`
+- Bij de ACE-score (0-10): vier of meer verhoogt het risico op zeven van de tien belangrijkste doodsoorzaken, zes of meer betekent 20 jaar eerder overlijden. Hoge scores gaan samen met overactieve anterior cingulate gyrus, de 'versnellingspook' van het brein, waardoor mensen blijven piekeren. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `40:58`
+- Het brein dat je in een trauma meeneemt bepaalt vaak hoe je ermee omgaat: wie gezond start, herstelt beter. Daarom eerst het brein gezond maken (geen alcohol, bewegen, eten, supplementen). — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `43:07`
+- Zijn moeder zei dat het 'okay is om gemiddeld te zijn' toen hij opgaf met lezen; dat bleef een leven lang hangen en dreef hem tot overcompensatie. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `09:13`
+- Zijn moeder wilde niet dat hij de politiek in ging omdat zijn vader politiek volgde, verloor, in schulden raakte en wegging; ze had er spijt van op haar sterfbed. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `32:24`
 - Vance groeide op met meerdere vaderfiguren in korte tijd en met een moeder in verslaving, waardoor relatiechaos normaal voelde en hechten moeilijk was omdat hij verwachtte dat mensen zouden verdwijnen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `06:08`
 - Kinderen uit chaotische of traumatische omgevingen die het toch goed doen hebben volgens een kinderpsycholoog bijna altijd één anker: een leraar, maatschappelijk werker, grootouder of oom/tante. Voor Vance was dat zijn grootmoeder. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `08:43`
 - Zijn vader is zijn hele leven alcoholist en heeft huwelijken, vriendschappen en gezinsrelaties verwoest; hij is nu dakloos. Poirier kon niet stoppen met aan hem te denken, wat de uitbarsting voedde. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `10:25`
@@ -172,4 +179,4 @@ afleveringen: 31
 - **Trauma-erkenning in vijf minuten (Kaiser-experiment)**: Neem de patiënt of persoon die een traumageschiedenis heeft tijdens een normaal consult apart. → Zeg dat je hebt gezien wat er is gebeurd (bijvoorbeeld misbruik) en dat het je spijt. → Zeg dat het nooit had mogen gebeuren en dat de persoon beschermd had moeten worden. → Vraag of de persoon erover wil praten; ongeveer 60 procent wil, gemiddeld vijf minuten. → Bied doorverwijzing naar een therapeut aan; die groep verbeterde nog meer. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `57:03`
 
 ## Verwant
-[[Resilience]], [[Therapy]], [[Relationships]], [[Parenting]], [[Authenticity]], [[Happiness]], [[Social media]], [[Purpose]], [[Depression]], [[Addiction]], [[Anxiety]], [[Identity]], [[Grief]], [[Mental health]], [[Creativity]]
+[[Resilience]], [[Therapy]], [[Parenting]], [[Authenticity]], [[Relationships]], [[Happiness]], [[Social media]], [[Purpose]], [[Grief]], [[Anxiety]], [[Addiction]], [[Depression]], [[Identity]], [[Mental health]], [[Empathy]]

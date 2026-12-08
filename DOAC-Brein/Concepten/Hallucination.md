@@ -21,4 +21,4 @@ afleveringen: 2
 - Als mensen code laten schrijven door AI en het minder controleren, groeit complaceny (menselijke luiheid), terwijl het merk beloften van volledige autonomie blijft doen. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `57:29`
 
 ## Verwant
-[[Autonomous vehicle]], [[Circular financing]], [[Relationships]], [[Large language model]], [[Dot-com bubble]], [[Token]], [[Data center]], [[Agentic AI]], [[GPU]], [[Annualized run rate]], [[Subsidized pricing]], [[Venture capital]], [[Rot-com bubble]], [[Capital expenditure]], [[AI bubble]]
+[[AI bubble]], [[Open source]], [[Generative AI]], [[Relationships]], [[Circular financing]], [[Venture capital]], [[Dot-com bubble]], [[Job displacement]], [[Autonomous vehicle]], [[Agentic AI]], [[Innovator's dilemma]], [[GPU]], [[Token]], [[Subsidized pricing]], [[Large language model]]

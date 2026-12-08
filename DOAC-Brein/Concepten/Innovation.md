@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 21
+afleveringen: 23
 ---
 # Innovation
 
-*Komt voor in 21 aflevering(en).*
+*Komt voor in 23 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vereist variatie en experimenten; verschilt van Six Sigma dat variatie juist wegpoetst. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]]
@@ -17,6 +17,8 @@ afleveringen: 21
 - Eerste zijn met nieuwe voorzieningen en ideeën die later de industrie overneemt. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]]
 - Inspiratie halen uit andere branches dan de eigen, zodat je niet hetzelfde doet als de grote spelers. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]]
 - Innovatie is twee of meer bestaande dingen combineren in een nieuwe context, niet iets volledig nieuws. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
+- Een klein, plat team dat veel dingen probeert, gekoppeld aan de grote organisatie die opschaalt (Loonshots). — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
+- Kleine bedrijven innoveren omdat hun ambities groter zijn dan hun middelen; grote kopen innovatie. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
 - Innovatie is combinatorisch; diverse groepen presteren aantoonbaar beter dan homogene groepen van topspelers. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 
 ## Advies
@@ -29,6 +31,9 @@ afleveringen: 21
 - **Benchmark extern en beloon risico's om innovatie te vergroten.** — Innovatieve bedrijven doen dit; oprichtersgeleide bedrijven zijn vaak innovatiever. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `1:16:47`
 - **Neem als startup net afgestudeerden aan als je geen geld hebt voor ervaren mensen.** — Ze denken praktisch en doen dingen anders dan de gevestigde partijen. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `14:07`
 - **Neem inspiratie uit andere branches dan de jouwe.** — Wie alleen de eigen branche volgt, doet hetzelfde als de grote spelers maar met minder middelen. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `1:35:41`
+- **Genereer veel ideeen in plaats van het perfecte idee te zoeken.** — 99% van de ideeen is niet goed, 1% wel; je bent slecht in gokken welk idee wint. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `47:00`
+- **Leer van anderen en ga voor moeilijke producten die lang kosten om te kopieren.** — Grote partijen met kapitaal kopieren gemakkelijke zaken. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:24:12`
+- **Kies technologiebets met intuitie en feedback en zet nieuwe producten snel bij ontwikkelaars.** — Hoe sneller je leert, hoe sneller je product-market fit vindt. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:50:31`
 
 ## Inzichten
 - Om innovatief te blijven moet je soms opgeven wat je succesvol maakte ('if it ain't broke, break it'); innovatie is het blauwdruk doorbreken. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]] `1:03:30`
@@ -74,12 +79,25 @@ afleveringen: 21
 - Innovatie is bijna nooit iets geheel nieuws: het is twee of meer dingen in een nieuwe context samenbrengen. Daarom is breed studeren (bedrijf, product, drijfveren) nuttig. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `14:06`
 - Ek zag Spotify als haalbaar na ruim 500 uur onderzoek naar het probleem; de schaarste is tijd, en wie duizenden uren op een probleem zet vindt nieuwe oplossingen. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `45:56`
 - The Innovator's Dilemma: gevestigde bedrijven richten zich op de 'upward' kans (snellere paarden) en negeren de 'downward' kans (auto's); YouTube nam de tv-markt zonder dat de BBC het merkte. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:18:00`
+- Volgens het boek Loonshots houden bedrijven die lang innoveren naast hun grote, rigoureuze organisatie een klein, plat team dat gekke dingen probeert, en bouwen ze een goede relatie tussen die twee (zoals radar uit WOII dat door het leger werd getest). — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `40:48`
+- Het Snapchat-designteam is negen mensen, volledig plat, iedereen is productontwerper. Op je eerste dag moet je al een idee laten zien in de wekelijkse critique; dat idee is meestal niet geweldig, en dat haalt de angst voor falen weg en opent creativiteit. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `42:21`
+- Van de ideeen van het designteam is 99% niet goed en 1% wel; de beste manier om een goed idee te krijgen is veel ideeen te hebben. Het team koppelt dat aan een flywheel met de grotere engineering- en productorganisatie. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `43:22`
+- De productorganisatie vormt de brug tussen design en engineering, naar het voorbeeld van Spiegel (design) en Bobby (engineering). De tik-voor-foto, houd-voor-video functie vroeg dialoog omdat de animaties en vingerbeweging technisch lastig waren. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `44:25`
+- Inspiratie ophalen bij anderen is onderdeel van innoveren: een bezoek aan ByteDance (Toutiao) inspireerde Snap om creator-/uitgeverscontent te scheiden en met ML-aanbevelingen te sturen, terwijl vriendencontent gescheiden blijft. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:23:40`
+- Of grote techbedrijven monopolisten zijn doet minder ertoe: rechtszaken duren 10+ jaar. Voor kleine bedrijven gaat het om fundamentele technologie waarmee je ze op achterstand zet, zoals Microsoft de mobiele golf miste. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:26:49`
+- Beursnotering was lastig, maar kwartaalcontrole dwingt tot goed voorspellen en bijsturen. Het probleem zit bij langetermijninnovatie: die vraagt consistente investering, ook bij hogere rente en lagere koers; Snap blijft daarom meer investeren ondanks pijnlijke projectstops. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:46:56`
+- Het kiezen van technologiebets is deels intuitie, deels feedback: Spectacles generatie vijf ging snel naar ontwikkelaars om te leren wat ze willen. Timing is onzeker (Google Glass, VR), maar je kunt de tijdlijn versnellen door nieuwe technologie uit te vinden. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:50:31`
+- Kleine bedrijven innoveren omdat hun ambities groter zijn dan hun middelen; grote bedrijven zijn minder innovatief omdat hun ambities binnen hun capaciteit blijven en ze innovatie dan kopen. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `37:50`
+- Als AI veel kan, hebben we grotere visies nodig; richt je op iets groters dan eindig succes en oefen dankbaarheid. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `39:24`
+- Goede ondernemers werken aan iets persoonlijks; wie alleen een marktkans ziet wordt door geld en macht gedreven en heeft niet het doorzettingsvermogen. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `46:40`
+- Falen op 80% van een ambitieus doel is beter dan slagen op 30% van een laag doel; dromen groter dan je vaardigheden zijn de bron van creativiteit en vindingrijkheid. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `48:11`
 - Hanauer: innovatie is combinatorisch (rots plus stok geeft hamer, speer, bijl). Diverse groepen presteren aantoonbaar consistent beter dan homogene groepen van topspelers, dus inclusie in de economie versnelt innovatie. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `2:07:36`
 - Bij de UFC is het enige wat je niet mag zeggen 'nee'; onmogelijke ideeën worden gerealiseerd op een niveau dat mensen verbaast, zoals een concert in de Sphere en een mogelijk gevecht bij het Witte Huis. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:23:01`
 - Innoveren is nodig in sport en zaken: Cuban nam de eerste fulltime analytics-medewerker in de NBA aan (Wayne Winston). Je moet de eye test en data beide gebruiken; sommige spelers scoren lelijk maar winnen toch meer. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:21:47`
 
 ## Protocollen
 - **70/20/10 resource allocation**: Stuur 70% van de middelen naar de huidige kernactiviteit die schaalt en de meeste omzet maakt. → Stuur 20% naar aanpalende weddenschappen die de kern uitbreiden. → Stuur 10% naar venture-weddenschappen: gekke ideeën met hoge faalkans. → Houd dit vast in goede en slechte markten. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]] `37:00`
+- **Wekelijkse design-critique met eerste-dag-presentatie**: Plan een wekelijkse sessie van enkele uren waarin het team nieuw werk bekijkt → Laat nieuwe teamleden op dag een eigen idee presenteren → Bekijk veel ideeen rondom echte problemen (hoe maken we iets makkelijker?) → Selecteer de enkele goede ideeen en koppel ze aan de bredere engineering- en productorganisatie — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `42:21`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Parenting]], [[Entrepreneurship]], [[Work-life balance]], [[Happiness]], [[Relationships]], [[Failure]], [[Focus]], [[Grief]], [[Delegation]], [[Purpose]], [[Community]], [[Motivation]], [[Company culture]]
+[[Leadership]], [[Resilience]], [[Parenting]], [[Work-life balance]], [[Entrepreneurship]], [[Happiness]], [[Focus]], [[Relationships]], [[Community]], [[Failure]], [[Purpose]], [[Company culture]], [[Grief]], [[Hiring]], [[Delegation]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Rock bottom
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Moment van diepste pijn waarop iemand bereid is te veranderen; mensen gaan pas naar rehab als ze daar zitten. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]]
@@ -14,6 +14,7 @@ afleveringen: 7
 - Een keerpunt waarbij je veranderen wilt omdat je niet langer tevreden bent met jezelf: 'het beste uitzicht op de hemel is vanuit de hel'. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
 - Een gebeurtenis (voor hem een bootongeluk) waarna je beseft dat je koers dodelijk of hopeloos is en je moet kiezen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
 - Een periode van gokken, drinken, werk dat hij haatte, geen familiecontact, huilen in de ochtend en donkere gedachten. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]]
+- Het punt waarop de pijn van hetzelfde blijven groter wordt dan de pijn van veranderen. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
 
 ## Advies
 - **Maak met een partner of vriend een expliciete, eerlijke 'crisis' van een probleem dat je al lang negeert.** — Mensen vermijden ongemak en uitstellen groeit; een gepresenteerde toekomst zonder verandering maakt het ongemak nu groot genoeg. — [[0254 - How To TRANSFORM Your Life At Any Moment The Alcoholic Lawyer That Became]] `52:32`
@@ -37,6 +38,9 @@ afleveringen: 7
 - Zijn rotbodem was een bootongeluk op zijn 24e: wakker worden in een nest van reigers na een drankrit. Samen met het zien van eindstadium-alcoholisten in zijn stamkroeg zag hij waar hij naartoe ging en dat dit erger voelde dan sterven. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `19:04`
 - Als jurylid in een moordzaak werd hij elke dag geconfronteerd met sterfelijkheid: haar leven, zijn vrijheid. Dat versterkte zijn besef dat hij op een slechte koers zat. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `25:23`
 - Vier à vijf baantjes, een duur flatje en een sales-baan leidden tot gokken en drinken in het weekend als enige houvast; de combinatie van geldverlies, een baan die hij haatte en weinig verbinding maakte hem zo ellendig dat hij huilend wakker werd. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `24:14`
+- Op de kelder van zijn moeder zag hij in dat het zijn eigen schuld was: hij had een patroon en denkwijze gecreeerd dat hem daar bracht. Eerst was hij boos op zijn ouders; daarna kwam de omslag naar verantwoordelijkheid. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `06:13`
+- Zijn moeder (alleenstaand) liet hem niet ontsnappen: huur betalen of verhuizen. Dat zette hem aan om zijn leven te veranderen; geen zachte landing. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `28:26`
+- Het citaat dat verandering komt wanneer de pijn van hetzelfde blijven groter wordt dan de pijn van veranderen (aangehaald door Steven) past bij zijn rock-bottom ervaring. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `29:59`
 
 ## Verwant
-[[Addiction]], [[Creativity]], [[Trauma]], [[Happiness]], [[Boundaries]], [[Discipline]], [[Relationships]], [[Resilience]], [[Therapy]], [[Authenticity]], [[Shame]], [[ADHD]], [[Gratitude]], [[Social media]], [[Work-life balance]]
+[[Addiction]], [[Trauma]], [[Therapy]], [[Resilience]], [[Happiness]], [[Creativity]], [[Burnout]], [[Boundaries]], [[Discipline]], [[Relationships]], [[Responsibility]], [[Motivation]], [[Authenticity]], [[Gratitude]], [[ADHD]]

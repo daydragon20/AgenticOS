@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 25
+afleveringen: 33
 ---
 # Mentorship
 
-*Komt voor in 25 aflevering(en).*
+*Komt voor in 33 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een mentor vragen werkt als je hun belangen begrijpt en bijna niets vraagt en iets teruggeeft. — [[0103 - 6 BEST Pieces Of Business Advice That Made Me Millions]]
@@ -29,6 +29,13 @@ afleveringen: 25
 - Oudere artiesten (Chuck D, Big Daddy Kane) gaven hem kennis; hij geeft dat nu door aan jonge artiesten. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
 - Humberto Gatica, Paul Anka en Ryan Reynolds gaven hem cruciale adviezen op kantelmomenten. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - Mensen als Peter Waterman en advocaat Tony Russell namen hem onder hun hoede nadat hij liet zien dat hij werk wilde verzetten. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
+- Randolph's missie nu: anderen helpen hun kans op succes als ondernemer te vergroten. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
+- Mentoren verwerf je door kleine vragen, snelle opvolging en aantoonbare impact (follow-through). — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]
+- Je hebt geen mentor nodig, wel modellen van mensen voor je waarvan je gedrag kunt nabootsen. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
+- Hij laat zich begeleiden door ervaren schaalmanagers en mentort zelf jonge ondernemers. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
+- Mentoring is de rode draad in Michelle's vreugde; ouders, Valerie en Barack waren haar mentoren. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]]
+- Zoek geen mentor, maar stel vragen aan wie er om je heen is en gebruik iedereen in je omgeving als leermeester. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
+- Kies werk op basis van wie je leert; goede leiders laten je fouten zelf herstellen. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
 - Prince leerde hem dat onafhankelijkheid het waardevolste bezit van een artiest is. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -60,6 +67,17 @@ afleveringen: 25
 - **Als je een machtig iemand moet overtuigen: toon wat je al hebt, vraag één kans en beloof dat je daarna nooit meer vraagt.** — Het is een kleine, afgebakende vraag die confrontatieschuwe mensen kunnen inwilligen. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `32:12`
 - **Win een mentor door te laten zien dat je bereid bent het werk te doen.** — Wie slimmer is, neemt je onder zijn hoede als je werk wilt verzetten. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `46:34`
 - **Zoek iemand die slimmer is dan jij en laat zien dat je werkt.** — Slim zijn is de juiste mentor vinden. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:47:43`
+- **Koppel je als jonge starter aan de grootste, meest succesvolle persoon die je kunt bereiken en lever hem of haar zoveel mogelijk waarde.** — Echte competentie en honger zijn zeldzaam; wie veel middelen heeft, mist vooral mensen. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `24:56`
+- **Zoek rijke mensen in concentrische cirkels, beginnend bij wie je fysiek kunt bereiken.** — Minder concurrentie en lagere inzet; beroemdheden worden bestookt, een anonieme rijke eigenaar niet. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `27:02`
+- **Stel mentoren één korte vraag en laat daarna zien wat je ermee deed.** — Follow-through is zeldzaam; mensen voelen zich zo geïnvesteerd in jouw succes. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `31:14`
+- **Leer van modellen: consumeer interviews van mensen die verder zijn en kopieer hun beslisgedrag.** — Je bespaart jaren fouten. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:30:04`
+- **Haal mensen binnen die eerder succesvol hebben geschaald.** — Elke groeifase was nieuw en fouten uit onwetendheid zijn duur. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `30:41`
+- **Mentor jonge ondernemers.** — Hij hielp een vriend van 40K naar 400K omzet per maand op YouTube en een snackmerk naar acht cijfers. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:00:41`
+- **Bouw langzaam een kleine kring van vertrouwde mensen.** — Dit zijn mensen die je kunt raadplegen zonder dat ze elke dag meepraten. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `32:33`
+- **Zoek geen mentor maar stel vragen aan iedereen om je heen.** — Goede mentoren hebben geen tijd en je hebt niet altijd de juiste mensen om je heen. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `18:54`
+- **Reserveer vaste momenten om founders te mentoren.** — Zo schaalt ze mentorschap en geeft ze terug. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:56:03`
+- **Kies een uitgever of baan op de persoon met wie je het best kunt vechten of van wie je leert.** — Wie bij mentoren werkt krijgt een opleiding die geld niet geeft; mensen die het hoogste bod kozen schreven slechte boeken. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:45:30`
+- **Laat je team experimenteren en leer ze wat je weet.** — De schoolbus-test: blijft het bedrijf bestaan zonder jou? — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `2:01:32`
 
 ## Inzichten
 - Leer van mensen die verder zijn en neem kansen aan zonder je onzeker te voelen over een ondergeschikte rol; wie te onzeker is om te leren of te steunen blijft kleiner. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `58:33`
@@ -115,6 +133,27 @@ afleveringen: 25
 - Zijn advocaat zei dat de ineenstorting het beste was wat hem kon overkomen en dat hij beter mede-eigenaar van een label kon worden; BMG nam hem aan met een jaar de tijd om aan verkoopcijfers te voldoen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `42:24`
 - Peter Waterman was het belangrijkste moment van zijn carriere; hij kwam bijna elke dag langs in zijn studio, zette thee en keek hoe hij werkte, anderhalf jaar lang. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `46:34`
 - Slim zijn is iemand vinden die slimmer is dan jij en bereid is je onder zijn hoede te nemen; laat zien dat je bereid bent het werk te doen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:47:43`
+- Zijn vader (beleggingsadviseur, risicomijdend) overleed een week voor de dotcom-crash en miste zo dat hij gelijk had over de onzinwaarderingen. Hij had Randolph's werk daarvoor nooit begrepen en de speech voor de dvd-fabrikanten liet hem voor het eerst zien waar zijn zoon goed in was. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:15:55`
+- Zijn vaders leven liet zien dat je jezelf trouw kunt blijven en tevreden zijn zonder trends te volgen. Zijn 'Randolph rules of success' waren geen businesstips maar dat je een fatsoenlijk mens kunt zijn en toch slagen: doe 10% meer dan gevraagd, wees prompt, klaag niet, uit alleen constructieve kritiek, geen meningen zonder feiten. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:19:04`
+- In je twintiger jaren hoort de focus op leren te liggen, niet op verdienen: zie je salaris als geld dat kennis in je hoofd stopt en leer bij iemand van wie je het leven later wilt. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `10:46`
+- Als je jong bent: koppel je aan de grootste, meest succesvolle persoon die je kunt vinden en lever hem of haar zoveel mogelijk waarde; echte competentie is zeldzaam. Rijke mensen hebben mensen nodig, geen extra aandacht of ideeën. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `24:25`
+- Begin met concentrische cirkels: de rijkste persoon in je straat, school of gemeenschap, en ga bij een van hen een half jaar tot een jaar leren, kies dan de volgende. Mensen verwarren roem met rijkdom en doen daardoor niet wat werkt: ga waar het water het ondiepst is. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `27:02`
+- Follow-through is zeldzaam en goud waard: Codie vroeg mensen een boek te lezen en terug te komen, en van hen kwamen er misschien vijf. Een mentor bij State Street voelde zich door twintig opvolgingen in twee jaar 'geïnvesteerd' in haar succes. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `32:15`
+- Je hebt geen mentor nodig maar modellen; alles wat Hormozi doet 'ladder up or down' naar gedrag. Hij consumeert Musk, Bezos en Zuckerberg om hun beslissingsproces op zijn gedrag toe te passen en is sceptisch over manifestatie. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:30:04`
+- Op 22 reed Hormozi het land door naar 'Seven Figure Sam'; op een meetup met sportschooleigenaren hoorde hij op één dag wat er mis was aan zijn model (apparatuur, vierkante meters, huurprijs) en dat werd jaren van fouten. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:32:40`
+- Investeren in iemand die tien jaar blijft noemt hij het achtste wereldwonder van een bedrijf. Voorbeeld is Tyler, die scripts schrijft en regisseert: ± 4 jaar lang 5-6 uur per dag intensief getraind, nu doet hij het werk dat MrBeast maar 5% van zijn tijd kan doen. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `24:28`
+- Hij heeft ± 500 mensen maar nooit eerder een bedrijf geschaald; elke mijlpaal (100, 200, 300) was nieuw. Hij haalt nu mensen binnen die succesvol hebben geschaald zodat ze hem kunnen begeleiden en hij minder fouten uit onwetendheid maakt. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `30:10`
+- Bouw langzaam een kleine kring van vertrouwde mensen met wie je specifieke dingen kunt bespreken; haal geen publiek binnen maar enkele edelstenen. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `32:33`
+- Michelle's moeder luisterde maanden naar haar klachten over een chaotische tweede klas, ging toen naar school en regelde toetsing; Michelle kon een klas overslaan. Een kind dat om hulp roept en gehoord wordt, krijgt het gevoel dat de wereld te beïnvloeden is. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `09:19`
+- Een journalvraag om te achterhalen wat je echt wilt: welke activiteit op je agenda doet je uit bed springen en verandert hoe je je over de dag voelt? Voor Michelle was dat mentoren. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `38:03`
+- Michelle meent dat vrouwen rond 60 hun wijsheid gaan claimen en dat hun podcast IMO een manier is om het mentorschap dat ze kregen terug te geven; wie leert, houdt het vast door het door te geven. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:18:55`
+- Zoek geen mentor; wie mentor kan zijn heeft geen tijd. Gebruik wie er om je heen is: ze schreef op wat haar baas in sales calls zei en gebruikte het later, en ze stelde klanten-CEO's extra vragen. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `17:52`
+- Emma zegt dat ze zonder kantoorwerk in haar twintigers niet was waar ze nu is: haar beste relaties (inclusief haar man) en het leren door te kijken kwamen van kantoor. Thuiswerken verliest de snelle, directe uitwisseling. ⚠️ — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `24:39`
+- Je kunt niet zijn wat je niet ziet; Emma had weinig rolmodellen in Engeland en richtte zich op Oprah. Haar dromen waren incrementeel: weg uit de buurt, baan, de juiste mensen, steeds het volgende benutten. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:21:23`
+- Haar podcast Aspire is bedoeld om mentorschap op te schalen: Emma belt vier van de vijf dagen een founder voor 30 minuten en wil een eerlijke tegenhanger zijn van 'toxic positivity' in vrouwelijke media. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:55:32`
+- Kies een uitgever of baan op basis van met wie je het best kunt vechten en van wie je leert, niet op het hoogste bod. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:45:30`
+- Sinek koos banen op mentor in plaats van loon; goede leiders beloonden gedrag en initiatief, niet resultaat, en lieten hem zelf fouten herstellen. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:46:33`
+- Een mentor die vragen terugspeelt ('wat denk jij?') leert zelfredzaamheid en het hebben van een standpunt en een back-upplan. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:50:39`
 - Prince leerde hem dat artiesten uiteindelijk onafhankelijk willen zijn: wie begint als zijn eigen enige geloofde, verkoopt stukken van zijn onafhankelijkheid zodra anderen investeren. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:14:22`
 
 ## Protocollen
@@ -123,6 +162,8 @@ afleveringen: 25
 - **Het perfecte bericht aan iemand van wie je iets wilt**: Vraag zo weinig mogelijk → Bied vooraf iets van waarde, ook als het symbolisch is → Erken hun drukte en tijdsgebrek → Doe onderzoek (interesses, hond, club) en toon dat → Bied aan een dag mee te kijken of een klein klusje te doen — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `1:02:32`
 - **Eén kans vragen bij een machtig persoon**: Zorg dat je al iets concreets hebt (vier of vijf songs/demo's) → Vraag een persoonlijk gesprek op een rustige plek → Vraag niets meer dan één kans om bij de besluitvormer te pitchen → Beloof dat je nooit meer vraagt als het nee is → Bied aan nuttig werk voor hem te doen — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `31:41`
 - **Het opbouwen van een mentorrelatie**: Zoek wie het beste is in je vak. → Neem contact op en kom regelmatig langs. → Doe nuttig werk (thee zetten, kijken, leren). → Laat zien dat je bereid bent te werken zonder betaling. → Vraag na verloop van tijd om samenwerking. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `46:34`
+- **Mentorschap door micro-follow-up**: Stel een kort specifieke vraag over een keuze die iemand maakte → Zeg dat een zin genoeg is en dat ze niet hoeven te antwoorden → Pas het antwoord toe → Meld enkele weken later wat je ermee gedaan hebt en bedank → Herhaal over maanden tot jaren — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `31:14`
+- **Een medewerker opleiden voor tien jaar**: Kies iemand die coachbaar en geobsedeerd is en een lange carrière ziet. → Besteed jarenlang uren per dag aan hem (voorbeeld Tyler: 5-6 uur per dag, ± 4 jaar). → Betaal steeds meer naarmate hij waardevoller wordt. → Laat hem het werk doen waar jij zelf maar 5% van je tijd aan kunt besteden. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `25:00`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Imposter syndrome]], [[Work-life balance]], [[Leadership]], [[Entrepreneurship]], [[Mental health]], [[Purpose]], [[Creativity]], [[Sleep]], [[Authenticity]], [[Happiness]], [[Social media]], [[Grief]], [[Networking]]
+[[Resilience]], [[Parenting]], [[Work-life balance]], [[Leadership]], [[Imposter syndrome]], [[Purpose]], [[Entrepreneurship]], [[Mental health]], [[Authenticity]], [[Happiness]], [[Creativity]], [[Communication]], [[Empathy]], [[Sleep]], [[Hiring]]

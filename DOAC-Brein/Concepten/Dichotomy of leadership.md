@@ -13,4 +13,4 @@ afleveringen: 1
 - Jocko schat dat actie in ongeveer 7 van de 10 gevallen beter is dan niets doen, dus zet 'actie' als standaard; de overige gevallen vragen om terughouding (de dichotomie van leiderschap). ⚠️ — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `58:52`
 
 ## Verwant
-[[Coaching]], [[Public speaking]], [[Reversible decisions]], [[Purpose]], [[Delegation]], [[Ego]], [[Grief]], [[Exercise]], [[Sleep schedule]], [[Action]], [[Emotion regulation]], [[Risk]], [[Detachment]], [[Uncertainty]], [[Communication]]
+[[Action]], [[Grit]], [[Servant leadership]], [[Gratitude]], [[Routine]], [[Open-mindedness]], [[Coaching]], [[Reversible decisions]], [[Empathy]], [[Risk]], [[Habit]], [[Humility]], [[Rumination]], [[Public speaking]], [[Freedom]]

@@ -27,4 +27,4 @@ afleveringen: 3
 - **Type 2 diabetes in twee stappen**: Stap 1: minder suiker erin (koolhydraatarm eten) → Stap 2: suiker eruit verbranden (vasten) — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `01:10:22`
 
 ## Verwant
-[[Exercise]], [[Breakfast]], [[Insulin resistance]], [[Insulin]], [[Dopamine]], [[Obesity]], [[Satiety]], [[Longevity]], [[Ultra-processed food]], [[GLP-1]], [[Mental health]], [[Fertility]], [[Carbohydrate]], [[Fat loss]], [[PCOS]]
+[[Exercise]], [[Breakfast]], [[Insulin resistance]], [[Dopamine]], [[Insulin]], [[Longevity]], [[GLP-1]], [[Satiety]], [[Obesity]], [[Ultra-processed food]], [[Carbohydrate]], [[Mental health]], [[Sleep]], [[Fertility]], [[Blood sugar]]

@@ -21,4 +21,4 @@ afleveringen: 1
 - Mannen die 21 of meer keer per maand ejaculeren krijgen minder vaak prostaatkanker; mogelijke verklaring: prostaatstagnatie ('pijpen schoonmaken') of simpelweg gezondere mannen; relatiekwaliteit werd niet gecontroleerd. ⚠️ — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `01:00:08`
 
 ## Verwant
-[[Cortisol]], [[Penile health]], [[Mindfulness]], [[Foreplay]], [[Relationships]], [[Ouderschap & opvoeding]], [[Post-nut clarity]], [[Sleep]], [[Pornography]], [[Lubricant]], [[Squirting]], [[Pelvic floor]], [[Endocrine disruptors]], [[Testosterone]], [[Spontaneous desire]]
+[[Sleep]], [[Lubricant]], [[Sex education]], [[Voeding]], [[Orgasm]], [[Relationships]], [[Sexual communication]], [[Refractory period]], [[Post-nut clarity]], [[Trauma]], [[Spontaneous desire]], [[Sex therapy]], [[Erectile dysfunction]], [[Sperm count]], [[Clitoris]]

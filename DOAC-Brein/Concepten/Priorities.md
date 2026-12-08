@@ -66,4 +66,4 @@ afleveringen: 9
 - **Grote beslissing nemen**: Praat eerst met je partner → Praat met alle mensen die je vertrouwt → Weeg wat iedereen zegt → Besluit zelf — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:28:43`
 
 ## Verwant
-[[Communication]], [[Parenting]], [[Entrepreneurship]], [[Purpose]], [[Boundaries]], [[Authenticity]], [[Anxiety]], [[Creativity]], [[Trauma]], [[Friendship]], [[Resilience]], [[Attachment style]], [[Relationships]], [[Career]], [[Work-life balance]]
+[[Communication]], [[Entrepreneurship]], [[Parenting]], [[Authenticity]], [[Boundaries]], [[Purpose]], [[Anxiety]], [[Creativity]], [[Trauma]], [[Attachment style]], [[Friendship]], [[Resilience]], [[Family]], [[Ambition]], [[Relationships]]

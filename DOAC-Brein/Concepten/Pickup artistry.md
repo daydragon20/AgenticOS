@@ -1,0 +1,13 @@
+---
+type: concept
+afleveringen: 1
+---
+# Pickup artistry
+
+*Komt voor in 1 aflevering(en).*
+
+## Hoe gasten het zien
+- Pickup-gemeenschap als gedragswetenschappers in het veld die uitkomsten laten bepalen wat werkt. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]]
+
+## Verwant
+[[Pornography addiction]], [[Status]], [[Novelty]], [[Addiction]], [[Compromise]], [[Vulnerability]], [[Sublimation]], [[Dating apps]], [[Game of please no]], [[Selection criteria]], [[Forgiveness]], [[Social media]], [[Communication]], [[Monogamy]], [[Seduction]]

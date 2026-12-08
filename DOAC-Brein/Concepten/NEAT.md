@@ -22,4 +22,4 @@ afleveringen: 2
 - Overmaat aan calorieën maakt mitochondria ziek volgens Jared Rutter; beweging, beweging, beweging. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `2:10:25`
 
 ## Verwant
-[[Creatine]], [[Exercise]], [[Sleep]], [[Caffeine]], [[Sarcopenia]], [[Artificial sweetener]], [[Mindfulness]], [[Adherence]], [[Ketogenic diet]], [[Basal metabolic rate]], [[Visceral fat]], [[Progressive overload]], [[Motivation]], [[Binge eating]], [[Appetite regulation]]
+[[Sleep]], [[Exercise]], [[Creatine]], [[Caffeine]], [[Calorie deficit]], [[Basal metabolic rate]], [[Accountability]], [[Hypertrophy]], [[Gut microbiome]], [[Load management]], [[Progressive overload]], [[Visceral fat]], [[Habit identity]], [[Intermittent fasting]], [[Healthy user bias]]

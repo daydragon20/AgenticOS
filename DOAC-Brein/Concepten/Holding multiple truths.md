@@ -17,4 +17,4 @@ afleveringen: 1
 - Resilience en kwetsbaarheid kunnen samengaan: je kunt dagelijkse online haat van je af laten glijden en toch diep rouwen als een geliefde sterft. Het is niet of-of. — [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]] `51:20`
 
 ## Verwant
-[[Emotional regulation]], [[Fear of success]], [[Relationships]], [[Avoidance]], [[Communication]], [[Shadow work]], [[Self-awareness]], [[Polarization]], [[Victimhood]], [[Pornography]], [[Personal branding]], [[Tantric sex]], [[Sexual shame]], [[Trauma]], [[Resilience]]
+[[Personal responsibility]], [[Labeling theory]], [[Discomfort]], [[Vulnerability]], [[Relationships]], [[Polarization]], [[Accountability]], [[Cancel culture]], [[Attachment style]], [[Identity]], [[Communication]], [[Emotional regulation]], [[Regret]], [[Love languages]], [[Trauma]]

@@ -15,4 +15,4 @@ afleveringen: 2
 - Het is een race: als de 10-jaarsrente van 5,2% naar 6-10% gaat moet er iets geven. De VS betaalt nu een biljoen dollar rente per jaar; hyperscalers concurreren om dezelfde geldbron, iets wordt verdrongen. ⚠️ — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `55:00`
 
 ## Verwant
-[[Artificial intelligence]], [[Career]], [[Diversification]], [[Productivity]], [[Entrepreneurship]], [[Geopolitics]], [[Capital controls]], [[Wealth gap]], [[Debt cycle]], [[Big cycle]], [[Bubble]], [[Unemployment]], [[Adaptability]], [[Collateral]], [[Leverage]]
+[[Productivity]], [[Entrepreneurship]], [[Diversification]], [[Artificial intelligence]], [[Career]], [[Unemployment]], [[Collateral]], [[Wealth tax]], [[Gold]], [[Geopolitics]], [[Bitcoin]], [[Capitalism]], [[Big cycle]], [[Leverage]], [[Bubble]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - De darmbarrière (menselijke cellen) wordt elke 3-4 dagen vernieuwd; microben vermenigvuldigen zich ongeveer elke 20 minuten, zodat één microbe in 24 uur ten minste duizend nieuwe produceert. Voedselkeuzes werken zo versterkt door. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `16:30`
 
 ## Verwant
-[[Gut-brain axis]], [[Alcohol]], [[Postbiotics]], [[Prebiotics]], [[Chronic inflammation]], [[Semaglutide]], [[Social connection]], [[Fermented food]], [[Serotonin]], [[Fiber]], [[Colorectal cancer]], [[Childhood trauma]], [[Gut transit time]], [[Short-chain fatty acids]], [[Legumes]]
+[[Lipopolysaccharide]], [[Legumes]], [[Calorie balance]], [[Gut microbiome]], [[Fiber]], [[Childhood trauma]], [[Postbiotics]], [[F-goals]], [[Prebiotics]], [[Gut-brain axis]], [[Serotonin]], [[Plant diversity]], [[Alcohol]], [[Gut transit time]], [[GLP-1]]

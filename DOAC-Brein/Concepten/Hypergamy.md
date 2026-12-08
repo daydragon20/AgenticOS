@@ -1,16 +1,19 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 8
 ---
 # Hypergamy
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - De neiging van vrouwen om omhoog en gelijk in opleiding en inkomen te daten. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]]
 - Vrouwen daten horizontaal en omhoog, mannen horizontaal en omlaag; daardoor krimpt de pool geschikte mannen. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]]
 - Zoeken naar een partner met gelijke of hogere middelen, vooral bij heteroseksuele vrouwen. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
 - De neiging van vrouwen om omhoog te trouwen in status, opleiding en inkomen. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
+- De neiging van vrouwen om omhoog te daten qua opleiding en inkomen, wat bij meer hoogopgeleide vrouwen de partnerpool verkleint. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]]
+- Vrouwen zoeken een partner die voordeel biedt ten opzichte van henzelf, waardoor hoogopgeleide succesvolle vrouwen een kleine pool kandidaten hebben. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]]
+- Vrouwen zoeken traditioneel partners met meer status of inkomen; nu studeren meer vrouwen dan mannen, waardoor het aanbod krimpt. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]]
 
 ## Inzichten
 - Het 'tall girl problem': naarmate vrouwen hoger opklimmen in opleiding en werk, wordt de pool van mannen die minstens zo opgeleid en bemiddeld zijn kleiner. Veel mannen onderaan worden onzichtbaar, veel vrouwen concurreren om een klein topsegment, dat commitment-averse is. Dat voedt wederzijdse wrok. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `58:28`
@@ -21,6 +24,14 @@ afleveringen: 4
 - Hypergamie: vrouwen swipen vaker op mannen met minstens een gelijke opleiding of hoger. Brunson ziet dit als een erfenis van eeuwen waarin vrouwen geen keuze hadden en middelen nodig waren, en die verandert pas langzaam. ⚠️ — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:15:35`
 - Volgens Perry zijn de grote winnaars van de seksuele revolutie een kleine groep aantrekkelijke mannen met veel seksuele eetlust (het Hugh Hefner-type); veel andere mannen hebben er niet van geprofiteerd. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `06:16`
 - Zonder verwachting dat mensen wachten en zonder monogamie kunnen aantrekkelijke high-status mannen met meerdere vrouwen tegelijk zijn zonder te committeren; vrouwen hopen op commitment dat niet komt en minder aantrekkelijke mannen houden niets over. Dating-appdata laat dit patroon zien. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `56:28`
+- Vrouwen zijn hypergaam: ze hebben een voorkeur voor een partner met minstens evenveel opleiding en inkomen. Nu vrouwen gemiddeld hoger opgeleid zijn dan mannen, wordt de pool van geschikte partners smaller en kiezen steeds meer vrouwen ervoor single te blijven. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `06:16`
+- Vrouwen kiezen niet bewust voor single zijn los van het aanbod: het is een combinatie van een keuze en een gebrek aan opties. Liever alleen dan een partner die niet aan hun eisen voldoet. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `08:22`
+- Voor vrouwen is de tijd korter: vruchtbaarheid kelderd rond 35, een op drie koppels van 30 heeft al problemen met zwanger worden (definitie: een jaar proberen). Peterson zag hoogopgeleide vrouwen in advocatenkantoren die rond 30 zich afvroegen wat ze deden met 70-urige weken, en zonder partner zaten. ⚠️ — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `40:18`
+- Mannen zijn gericht op status en competitie en voor vrouwen is succes in de mannenhierarchie een zeer sterke voorspeller van aantrekkelijkheid, terwijl mannen niet geven om de carrière van een vrouw. Hoogopgeleide aantrekkelijke vrouwen schrikken 90 procent van de mannen af en vrouwen zijn hypergaam; er is een negatief verband tussen IQ en kans op huwelijk bij vrouwen. ⚠️ — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `43:26`
+- Seksloosheid neemt toe en het is een catastrofe. Een belangrijke oorzaak: in een vrije datingomgeving kunnen vrouwen mannen niet vertrouwen, omdat de pool van kortetermijnzoekers narcistische, manipulatieve, psychopathische en sadistische trekken bevat. Een vrije seksmarkt gooit vrouwen voor de psychopaten. ⚠️ — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `46:02`
+- Hoogopgeleide vrouwen daten vaker omhoog (hypergamie), een script dat vrouwen werd opgelegd om te overleven; nu overleven we met minder partnerafhankelijkheid, dus herzie wat je echt wilt. Met Maslow: partnerkeuze draaide vroeger om de laagste trede, nu om verbondenheid en zelfontplooiing. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:17:20`
+- Door hypergamie zoeken vrouwen partners met meer status; omdat 60% van de studenten vrouw is en er straks per twee vrouwelijke afgestudeerden één man is, ontstaat een mating gap. Emotionele intelligentie is de nieuwe valuta, maar mannen zijn opgevoed als provider ('de leeuw jagen, niet de tijger'). — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `28:05`
+- Ongeveer 75% van de vrouwen vindt economische levensvatbaarheid belangrijk, tegen 25% van de mannen; 50-80% van de vrouwen zou geen man kiezen die korter is dan zij (Chris Williamson 'high heels effect'). Galloway verklaart dit instinctief. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `31:12`
 
 ## Verwant
-[[Pornography]], [[Dating apps]], [[Relationships]], [[Loneliness]], [[Motivation]], [[Authenticity]], [[Habit formation]], [[Parenting]], [[Addiction]], [[Attraction]], [[Marriage]], [[Fertility rate]], [[Fertility window]], [[Mating market]], [[Learning by teaching]]
+[[Loneliness]], [[Pornography]], [[Marriage]], [[Communication]], [[Attraction]], [[Habit formation]], [[Dating apps]], [[Relationships]], [[Motivation]], [[Addiction]], [[Parenting]], [[Resilience]], [[Narcissism]], [[Authenticity]], [[Social skills]]

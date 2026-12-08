@@ -16,4 +16,4 @@ afleveringen: 2
 - Maslow vergat dat we groepsdieren zijn: Sinek hoorde nooit van iemand die zichzelf doodde door honger, wel door eenzaamheid. Zelfverwezenlijking is voor een groepslid eigenlijk 'gedeelde actualisatie'. ⚠️ — [[0176 - Simon Sinek The Advice Young People NEED To Hear]] `10:54`
 
 ## Verwant
-[[Communication]], [[Trauma]], [[Resilience]], [[Neuroplasticity]], [[Purpose]], [[Pornography]], [[Sexual shame]], [[Anxiety]], [[Love languages]], [[Self-narrative]], [[Happiness]], [[Depression]], [[Gratitude]], [[Neurogenesis]], [[Negativity bias]]
+[[Communication]], [[Trauma]], [[Resilience]], [[Personal growth]], [[Gratitude]], [[Neurogenesis]], [[Self-narrative]], [[Meditation]], [[Love languages]], [[Anxiety]], [[Negativity bias]], [[Perseverance]], [[Sexual shame]], [[Happiness]], [[Pornography]]

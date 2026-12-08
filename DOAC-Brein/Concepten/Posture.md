@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Posture
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Houding bepaalt bij hem de bloedafvoer uit de hersenen via de smalle halsaders (jugulair), dus intracraniële druk. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]]
@@ -13,6 +13,7 @@ afleveringen: 3
 ## Advies
 - **Werk aan houding en de spieren die dat dragen.** — Bloedstroom van het brein; bij hem verminderde dit klachten door intracraniële druk. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]] `1:29:24`
 - **Zit rechtop met ontspannen ruggengraat en wissel zitten en staan af.** — Een gebogen houding blokkeert het dalen van het middenrif. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `30:13`
+- **Werk aan houding en manieren.** — Houding hangt samen met datingsucces en geeft jezelf een gevoel van kracht. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:40:02`
 
 ## Inzichten
 - Thuiswerken tijdens de pandemie zorgde voor een slechtere houding en een hernia, pijn, slecht slapen, pijnstillers en geen beweging. Samen met eenzaamheid vormde dit een 'perfecte storm' en burn-out. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `01:08:32`
@@ -26,4 +27,4 @@ afleveringen: 3
 - **Laag-naar-hoog ademoefening (biomechanica)**: Leg je handen boven de bekkenbotten en adem diep in; de handen moeten zijwaarts naar buiten bewegen. → Meet eventueel je omtrek met een meetlint en werk op naar 1 tot 1,5 inch verschil. → Leg je vingers op je sleutelbeenderen en breng de adem vanuit de onderbuik omhoog; de vingers moeten uit elkaar bewegen terwijl de schouders omlaag blijven. → Leg je handen om je nek; er mag geen spanning zijn. Herhaal tot het soepel gaat. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `57:01`
 
 ## Verwant
-[[Sleep]], [[Alcohol]], [[Relationships]], [[Creativity]], [[Stress]], [[Heart rate variability]], [[Longevity]], [[Emotional regulation]], [[Subconscious]], [[Idea validation]], [[Mental health]], [[Psychedelics]], [[Mindfulness]], [[Ego]], [[Subscription pricing]]
+[[Sleep]], [[Relationships]], [[Alcohol]], [[Mental health]], [[Self-worth]], [[Empathy]], [[Social media]], [[Communication]], [[Exercise]], [[Creativity]], [[Loneliness]], [[Stress]], [[Heart rate variability]], [[Longevity]], [[Depression]]

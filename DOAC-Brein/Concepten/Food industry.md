@@ -21,4 +21,4 @@ afleveringen: 1
 - Een betere route is financiering zonder institutionele beleggers: een non-profit farmaceutisch bedrijf betaalt iedereen gewoon salaris, behalve de CEO die inleverde, en richt zich op minder ongelijkheid; zulke structuren kunnen ook voor voedsel. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:21:26`
 
 ## Verwant
-[[Poverty]], [[Nagging]], [[Artificial sweetener]], [[Obesity]], [[Exercise]], [[Dietary supplement]], [[Gene-environment interaction]], [[Parenting]], [[Processed food]], [[Satiety]], [[Gut microbiome]], [[Willpower]], [[Depression]], [[Food environment]], [[Ultra-processed food]]
+[[Whole food]], [[Willpower]], [[Food addiction]], [[Processed food]], [[Constrained energy expenditure]], [[Calorie deficit]], [[Dietary supplement]], [[Gut microbiome]], [[Food environment]], [[Exercise]], [[Parenting]], [[Nagging]], [[Marketing to children]], [[Satiety]], [[Gene-environment interaction]]

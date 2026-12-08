@@ -15,4 +15,4 @@ afleveringen: 1
 - Penetratieseks past bij mannelijke anatomie: ongeveer 80% van de vrouwen komt niet klaar door penetratie, en vrouwen waarderen handen of orale seks op de clitoris meer. Voor mannen scoort penetratie het hoogst. Een grote orgasmekloof verlaagt het verlangen van wie minder beloning krijgt. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `52:14`
 
 ## Verwant
-[[Mindfulness]], [[Conditions for good sex]], [[Communication]], [[Initiation]], [[Sleep]], [[Long-term relationship]], [[Novelty]], [[Spontaneous desire]], [[Sexual satisfaction]], [[Open relationship]], [[Parenthood]], [[Orgasm gap]], [[Arousal non-concordance]], [[Sex frequency]], [[Monogamy]]
+[[Novelty]], [[Sex frequency]], [[Sleep]], [[Parenthood]], [[Sexual currency]], [[Orgasm gap]], [[Communication]], [[Monogamy]], [[Sexual desire]], [[Initiation]], [[Spontaneous desire]], [[Arousal non-concordance]], [[Sexual satisfaction]], [[Responsive desire]], [[Pressure]]

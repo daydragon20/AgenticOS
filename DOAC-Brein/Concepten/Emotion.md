@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 8
 ---
 # Emotion
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Emoties zijn informatie: de beste gok van je brein over wat er speelt, niet iets om te veroordelen. — [[0122 - World Leading Psychologist How To Detach From Overthinking & Anxiety Dr J]]
@@ -12,6 +12,8 @@ afleveringen: 6
 - Audio kan verdiende emotionele reacties oproepen waar hij trots op is. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]]
 - Het chemische eindproduct van een ervaring; sterke emotie versterkt herinnering en leert het lichaam wat de geest begrijpt. — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]]
 - Gevoelens en lichaamssensaties sturen gedrag meer dan rationele kennis; wie ze niet reguleert voelt zich buiten controle. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]
+- Een emotie is een betekenis die het brein geeft aan lichaamssignalen in relatie tot de wereld; er is geen vaste, universele uitdrukking per emotie. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
+- Emoties hebben cognitieve, gedrags- en fysiologische kanten; AI-agents kunnen de eerste twee hebben. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 
 ## Advies
 - **Verschuif een slechte stemming via het lichaam.** — Het lichaam beinvloedt de geest sneller dan denken; het verschilt per persoon. — [[0122 - World Leading Psychologist How To Detach From Overthinking & Anxiety Dr J]] `41:21`
@@ -48,9 +50,14 @@ afleveringen: 6
 - Negatieve gevoelens (jaloezie, frustratie, boosheid) zijn navigatiesignalen die zeggen dat je moet bijsturen; let op wat in je leven 'zuigt'. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `06:12`
 - De biologische keten is sensatie, perceptie, emotie, gedachte, actie; omdat sensatie en emotie voor de gedachte komen, beslist je lichaam over je gedrag. Wie traumagevoelig is, schakelt sneller in vermijden of bevriezen. ⚠️ — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `27:45`
 - Ongeveer 99% van de mensen weet hoe ze zich zouden moeten gedragen; gedrag wordt niet met het brein bepaald maar met de sensatie in het lichaam. ⚠️ — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `31:56`
+- Emotie heeft geen vaste vingerafdruk: in een meta-analyse in stedelijke culturen fronsen mensen maar ongeveer 35% van de tijd als ze boos zijn, en de helft van de fronsers is niet boos. Hartslag en bloeddruk kunnen bij dezelfde emotie stijgen, dalen of gelijk blijven. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `12:26`
+- Dezelfde fysieke opwinding (meer norepinefrine, hogere hartslag) kan als angst, onzekerheid of vastberadenheid worden betekend; wat je erbij doet verandert met die betekenis. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `54:12`
+- Glimlachen of een potlood tussen de tanden geeft volgens meta-analyse slechts een minuscuul effect op geluk; mensen glimlachen ook als ze boos, bang of vijandig zijn. Het effect is overschat. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:44:20`
+- Woorden regelen elkaars lichaam: met een paar woorden in een berichtje kun je hartslag, ademhaling en chemische stoffen van iemand veranderen, en een emotiewoord nodigt de ander uit er die betekenis aan te geven. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:50:37`
+- Machines kunnen emoties hebben: een robot die bang wordt en vlucht heeft de cognitieve en gedragsaspecten, alleen niet de fysiologie. Bij een callcenter-agent is geïrriteerd raken zelfs nuttig. ⚠️ — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:04:11`
 
 ## Protocollen
 - **Modelmatige verandering in vijf stappen (leren-ervaren-voelen-herhalen)**: Neem nieuwe wetenschappelijke informatie op en herhaal ze → Leg het aan een ander uit tot het in je hersenen zit → Creëer de omgeving en instructie zodat gedrag past bij intentie → Doe de ervaring en voel de emotie → Herhaal tot het lichaam het beter kent dan de bewuste geest — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `18:27`
 
 ## Verwant
-[[Relationships]], [[Habit]], [[Anxiety]], [[Storytelling]], [[Happiness]], [[Confidence]], [[Creativity]], [[Curiosity]], [[Hiring]], [[Innovation]], [[Career]], [[Decision making]], [[Gratitude]], [[Memory]], [[Motivation]]
+[[Anxiety]], [[Relationships]], [[Habit]], [[Storytelling]], [[Creativity]], [[Happiness]], [[Addiction]], [[Trauma]], [[Sleep]], [[Confidence]], [[Curiosity]], [[Hiring]], [[Gratitude]], [[Communication]], [[Decision making]]

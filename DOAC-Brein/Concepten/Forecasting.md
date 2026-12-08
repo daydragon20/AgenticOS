@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Forecasting
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Voorspellen van economie of markten is onmogelijk; investeer in voorbereiding, niet voorspelling. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
@@ -21,8 +21,9 @@ afleveringen: 3
 - De grootste risico's voor de VS in twee generaties (Pearl Harbor, 9/11, Covid, Lehman in 2008) werden door niemand voorzien en deden hun schade snel. Het grootste nieuws en risico van de komende jaren is iets waar nu niemand over praat. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `41:46`
 - Taleb: investeer in voorbereiding, niet in voorspelling. Zorg voor voldoende buffer, cash, liquiditeit en angst voor schuld, zodat je elke uitkomst kunt doorstaan. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `44:20`
 - De belangrijkste les is nederigheid: 'ik weet het niet', en niemand anders weet het ook. Beleggingsvoorspellingen zijn als horoscopen: geruststellend omdat mensen onzekerheid willen verminderen. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:10:01`
+- De slechtste voorspellers in Tetlocks 20-jarig programma (ruim 83.000 kansvoorspellingen) waren smalle specialisten die de wereld door een lens zagen (hedgehogs). De beste waren foxes die veel kleine dingen wisten, verschillende perspectieven verzamelden, anderen hun hypothese lieten falsificeren, en versloegen de inlichtingengemeenschap met toegang tot geheime informatie; in groepen werden ze nog beter. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:49:59`
 - De gast zet de mediane kans (50 procent) op superintelligentie rond 2029, met mogelijke uitloop naar 2028 of tot ongeveer 10 jaar. Belangrijker dan het jaartal is het tempo van de trends. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `03:04`
 - De timelines van de gast schoven heen en weer: bij publicatie van AI 2027 lag zijn 50 procent-punt op 2028, later 2030, en nu zeggen mensen bij Anthropic en OpenAI dat hij ze weer naar 2027-2028 moet terugbrengen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `23:13`
 
 ## Verwant
-[[Hedonic adaptation]], [[Resilience]], [[Humility]], [[Complacency]], [[Proactivity]], [[Meetings]], [[Hierarchy]], [[Mental health]], [[Fame]], [[Public speaking]], [[Complex problems]], [[Innovation]], [[Six Sigma]], [[Intrinsic motivation]], [[Ego]]
+[[Psychological safety]], [[Complacency]], [[Humility]], [[Hedonic adaptation]], [[Entrepreneurship]], [[Resilience]], [[Deliberate practice]], [[Cognitive diversity]], [[Action]], [[Fixed mindset]], [[Learned behavior]], [[Mental health]], [[Skill acquisition]], [[Open-mindedness]], [[Meetings]]

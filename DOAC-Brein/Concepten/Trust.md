@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 29
+afleveringen: 36
 ---
 # Trust
 
-*Komt voor in 29 aflevering(en).*
+*Komt voor in 36 aflevering(en).*
 
 ## Hoe gasten het zien
 - Basis van elk team: zonder vertrouwen geen eerlijk debat en geen echte commitment aan een besluit. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -28,6 +28,11 @@ afleveringen: 29
 - Geld en financiele instrumenten zijn middelen om vertrouwen tussen vreemden te scheppen; gevaarlijk als vertrouwen verschuift naar niet-menselijke intelligentie. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]]
 - Het antwoord op 'ben je er voor me in allerlei situaties?'; samen met commitment een draagmuur van de relatie. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
 - Vertrouwen in mensen is belangrijker dan het contract; vertrouw je gevoel over mensen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- Vertrouwen is bewijs; het kan niet worden afgedwongen of gespeeld (Bartlett). — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
+- Geld, bureaucratie en democratie draaien op vertrouwen; bij vervalste video's moeten instituties de authenticiteit bevestigen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
+- Vertrouwen, dat door ontrouw wordt vernield en stap voor stap moet worden herbouwd. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
+- Wie eerlijk is, ook over eigen zwaktes, wordt gezien als waarheidsspreker en behoudt vertrouwen op lange termijn. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
+- Een sprong in het onbekende; in relaties en op het werk betekent het dat de ander je rug dekt. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
 - De band tussen een natie en haar jonge mensen is een contract gebouwd op vertrouwen; als leiders liegen, wordt het uitgehold. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 
 ## Advies
@@ -55,6 +60,11 @@ afleveringen: 29
 - **Neem een regrettable incident achteraf door met de vijfstappenmethode.** — Je verontschuldigt je pas als je de impact kent; zo herstelt vertrouwen. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:14:39`
 - **Neem een vakantie zonder werk en zonder te checken.** — Controleren ondermijnt vertrouwen; ontwenningsverschijnselen verdwijnen na 2-3 dagen en je gaat beter bonden. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:09:26`
 - **Vertrouw je gevoel over mensen, ook als het advies inhoudelijk klopt.** — Elke keer dat Sinek zo iemand volgde werd hij uitgebuit; met slechte mensen sluit je geen goede deals. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:56:26`
+- **Vraag bij een omstreden of kwetsbare situatie zorgvuldig wie je vertrouwt en neem verantwoordelijkheid voor je partners.** — Franzese hield zijn zwakke partner weg van de baas en kon zo schade beperken. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:19:53`
+- **Vertrouw op instituties die informatie verifieren, niet op losse video's of berichten.** — Video's zijn niet langer technisch betrouwbaar; instituties zijn de basis van vertrouwen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `52:30`
+- **Let op betrouwbaarheid: doet de ander wat hij of zij zegt en belt hij of zij als hij te laat is?** — Toont consideratie voor jouw tijd en energie. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `23:06`
+- **Als je bent vreemdgegaan: beantwoord elke vraag volledig transparant, zeg oprecht sorry (honderden keren) en luister zonder defensiviteit.** — Eerste fase van herstel; PTSD verdwijnt niet. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:49:57`
+- **Vraag bij ruzie waarvoor je vecht.** — De inhoud van de ruzie is zelden de kern. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:16:16`
 - **Wees als leider eerlijk over wat je van jonge mensen vraagt en schilder geen tegenstander als Hitler als dat niet klopt.** — Liegen, ook onbedoeld, put het vertrouwen en het patriottisme van jongeren uit. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `38:36`
 
 ## Inzichten
@@ -118,6 +128,27 @@ afleveringen: 29
 - We herkennen nemers en gevers omdat onze oerhersenen op vertrouwen zijn afgestemd: slapen op wacht vraagt vertrouwen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:27:11`
 - Succes correleert met toegeven wat je niet weet; vertrouw je lichaam als iemand die expertise heeft toch niet goed voelt. Sinek werd herhaaldelijk uitgebuit door adviseurs die verkeerd voelden. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:55:56`
 - Beste zakelijke relaties laten het contract in de la; je verbreekt het continu omdat er vertrouwen is. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:58:29`
+- Hij hield zijn partner buiten de ontmoetingen met de baas omdat hij wist dat hij zwak was en onder druk zou praten; dat beperkte de schade. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:19:21`
+- Bartlett: vertrouwen is bewijs en kan niet gespeeld worden; hij laat los waar hij bewijs heeft dat iemand het beter kan dan hijzelf, en blijft op details zitten als dat vertrouwen er nog niet is. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `2:00:00`
+- Taal is het fundament van geld, banken, relaties en democratie; AI heeft taal onverwacht snel onder de knie. Geld is vertrouwen tussen vreemden en financiele uitvindingen zijn symbolisch; AI kan nieuwe financiele instrumenten maken. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `17:22`
+- Vervalste video's: we vertrouwden video's omdat ze niet te vervalsen waren; nu moeten we net als bij geschreven tekst op instituties vertrouwen (de Guardian, CNN, Wall Street Journal) en niet op de technologie. Een samenleving zonder betrouwbare instituties is ideaal voor dictators, want een dictatuur draait op angst, niet op vertrouwen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `51:27`
+- Als seks in een langdurige relatie wegvalt en voor één partner veel belangrijker is dan voor de ander, kan dat een serieus probleem worden; vaak liggen er emotionele wonden, verbroken vertrouwen of verbroken verbinding onder. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `50:17`
+- Een affaire verwoest het wereldbeeld van de gekwetste: wat ze dachten te weten over de partner en gedeelde waarden blijkt fout; de relatie is het fundament van ons leven. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:46:18`
+- Pal ontwikkelt een Raoul-bot, getraind op al zijn materiaal; de verschuiving gaat van één-naar-velen naar één-op-één. Steven twijfelt of mensen om hem als persoon geven of alleen om de informatie. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `44:02`
+- Blockchain lost het Byzantijnse generaalsprobleem op: vertrouwen in een derde partij (bank, notaris, accountant) wordt vervangen door consensus van duizenden computers; een 'security truth machine'. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:06:18`
+- Hoe je op een fout reageert is de tweede kans: eigenaarschap tonen toont karakter en kan een relatie sterker maken dan voor de fout; ook Steven bevestigt dit uit zijn ervaring met klanten. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `15:03`
+- Een pauze voor je antwoordt laat zien dat je echt luistert: wat je daarna zegt wordt meer vertrouwd en maakt de luisteraar nieuwsgierig. Wie meteen antwoordt klinkt alsof hij niet nadacht. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `17:03`
+- Een zin als 'ik ben zeker dat ik waarde toevoeg' na een korte pauze komt geloofwaardiger over dan een snel antwoord, omdat het lijkt of de spreker het heeft 'gecheckt'. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `18:05`
+- Verbinding betekent dat de ander begrijpt wat jij zegt en dat erkent; je kunt je nog steeds boos voelen. Beginnen met 'ik probeer je mening niet te veranderen' ontspant omdat de ander zich niet hoeft te verdedigen. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `37:52`
+- Een leugenaar wil zekerheid dat jij hem gelooft; jouw twijfelende stilte geeft die zekerheid niet, dus hij praat door. Een eerlijk iemand heeft geduld, want hij weet dat bewijs zijn gelijk laat zien. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:22:20`
+- Een zweterige, nerveuze pleiter werd door een jurylid afgewezen omdat het leek alsof hij niet in zijn eigen zaak geloofde; kleine dingen wegen mee. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:29:01`
+- Je bereikt meer door voor te stellen dat je cliënt fouten heeft gemaakt dan door 100% perfectie te claimen: de jury gelooft de pleiter die imperfectie erkent. Eenmaal waarheidsvertellende wordt je moeilijk te negeren, bijvoorbeeld rechters die weten dat je ook ongunstige jurisprudentie aanlevert. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:33:40`
+- Eerlijk zijn over de zwakke punten van je eigen team bij een klant (de host) bouwde vertrouwen over jaren en leverde de deal op. Het is de lange termijn tactiek. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:36:15`
+- Een kind dat nooit durft te komen praten omdat het eerder neergehaald werd, zoekt hulp elders en vaak destructief. Wees een veilige plek: bedank je kind dat het naar jou kwam. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `2:07:11`
+- Duizend virtuele vrienden betekent niet dat iemand je kat voert. Echte vriendschap is: wie haalt mijn medicijnen, wie haalt me op, wie is er voor me? Dat is de basis van vertrouwen. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `20:22`
+- De meeste ruzies draaien om drie dingen: macht en controle (wie beslist), vertrouwen en zorg (heb je mijn rug), en respect en erkenning (waardeer je me). Vraag niet waar je over vecht maar waarvoor. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:15:44`
+- Op het werk zijn er vier relationele pijlers: vertrouwen, erbij horen, erkenning en collectieve veerkracht. Soft skills worden de nieuwe bottom line. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:18:21`
+- Vertrouwen is niet zeker weten maar een sprong in het onbekende; op het werk betekent het dat je op elkaar kunt rekenen, dat de ander je niet verraadt en geen eer opeist die jou toekomt. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:18:51`
 - Zijn donkere kant volgens zijn vrouw: groot wantrouwen en het gevoel dat alles uit elkaar kan vallen, ook in een goed huwelijk. Zijn lichte kant: een zeer hoog empathisch vermogen en de neiging het beste in mensen te zien. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `12:18`
 - Leiders mogen patriottisme alleen aanspreken als het echt nodig is. De Irak-oorlog was volgens hem misbruik: Saddam als 'Hitler' afschilderen putte het reservoir van vertrouwen tussen natie en jongeren uit. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `36:03`
 - Een oorlog tegen terrorisme was volgens Vance niet existentieel zoals WO II voor Groot-Brittannië; leiders moeten eerlijk zijn over wat ze van jongeren vragen, anders is het vertrouwen weg. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `38:36`
@@ -127,6 +158,7 @@ afleveringen: 29
 - **Teamstem bij aanname**: Stuur de kandidaat naar een winkel voor een volledige betaalde dag → Laat zoveel mogelijk teamleden ongeveer 25 minuten met de kandidaat spreken → Om 16:00 stemt het hele team anoniem op een servet ja of nee → Bel de kandidaat op en meld de uitslag — [[0173 - Pret & Itsu Founder How I Built TWO Billion Dollar Brands At The Same Tim]] `39:51`
 - **Bank worden voor een vertrouwensmarkt**: Interview de spelers en vind wat er mis is met bestaande aanbieders → Wees eerlijk, consistent en betrouwbaar → Garandeer betalingen en neem het stiff-risico zelf → Check kredietwaardigheid van spelers voordat je krediet geeft — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `35:48`
 - **Vijfstappen herstel na een ruzie**: Noem elk de gevoelens die je had. → Vertel je kant vanuit 'ik', terwijl de ander meeschrijft, samenvat en valideert. → Deel triggers uit je verleden ('enduring vulnerabilities'). → Neem verantwoordelijkheid voor je aandeel en verontschuldig je. → Noem één ding dat jij en één ding dat je partner kan doen om herhaling te voorkomen. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:14:39`
+- **Verifieer vertrouwen bij vervalste media**: Ga er niet van uit dat een video of bericht echt is omdat het echt lijkt → Controleer of een betrouwbare instelling het verifieert (officiele site van een gerenommeerd medium) → Behandel anonieme bronnen op sociale media als niet-geverifieerd — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `52:30`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Communication]], [[Grief]], [[Purpose]], [[Relationships]], [[Social media]], [[Mental health]], [[Trauma]], [[Anxiety]], [[Ego]], [[Self-awareness]], [[Therapy]], [[Entrepreneurship]]
+[[Resilience]], [[Parenting]], [[Communication]], [[Leadership]], [[Trauma]], [[Relationships]], [[Social media]], [[Purpose]], [[Grief]], [[Identity]], [[Active listening]], [[Mental health]], [[Therapy]], [[Entrepreneurship]], [[Ego]]

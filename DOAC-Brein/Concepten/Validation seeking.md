@@ -57,4 +57,4 @@ afleveringen: 10
 - Na haar eerste verlies stopte ze cold turkey met het dagelijks lezen van reacties en tags, omdat ze te veel emotionele waarde aan de internetreacties hechtte. Een publiek bij wrestling is als een live commentaarsectie, en ze was gelukkigst als heel (de slechterik) die het publiek niet probeerde te behagen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:11:18`
 
 ## Verwant
-[[Parenting]], [[Authenticity]], [[Self-awareness]], [[Anxiety]], [[Happiness]], [[Social media]], [[Mindfulness]], [[Boundaries]], [[Therapy]], [[Creativity]], [[Imposter syndrome]], [[Purpose]], [[Insecurity]], [[Motivation]], [[Depression]]
+[[Parenting]], [[Authenticity]], [[Anxiety]], [[Self-awareness]], [[Happiness]], [[Social media]], [[Therapy]], [[Mindfulness]], [[Boundaries]], [[Imposter syndrome]], [[Creativity]], [[Burnout]], [[Motivation]], [[Insecurity]], [[Purpose]]

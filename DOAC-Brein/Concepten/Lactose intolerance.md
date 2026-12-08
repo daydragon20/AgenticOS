@@ -17,4 +17,4 @@ afleveringen: 1
 - Ongeveer 65 procent van de volwassenen is lactose-intolerant. Het normale patroon is dat het enzym lactase uitgaat na de zuigelingentijd; de mutatie die het aan laat dateert van circa 7500 jaar geleden en komt voor bij ongeveer 85 procent van de noordelijke Europeanen. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `59:43`
 
 ## Verwant
-[[Weight stigma]], [[Obesity]], [[Added sugar]], [[Ketogenic diet]], [[Body positivity]], [[Orthorexia]], [[BMI]], [[Gluten intolerance]], [[MC4R]], [[Fiber]], [[Genetics]], [[Veganism]], [[Alkaline diet]], [[Set point]], [[Protein]]
+[[BMI]], [[Alkaline diet]], [[Gluten intolerance]], [[MC4R]], [[Safe fat carrying capacity]], [[Muscle mass]], [[Fiber]], [[Calorie]], [[Food environment]], [[Fruit juice]], [[Veganism]], [[Orthorexia]], [[Intermittent fasting]], [[Added sugar]], [[Genetics]]

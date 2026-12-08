@@ -34,4 +34,4 @@ afleveringen: 5
 - **Eigen bloedtest onder de microscoop (grounding-demonstratie)**: Prik in je vinger en smeer een druppel bloed op een glaasje. → Bekijk onder een basismicroscoop of rode bloedcellen klonteren. → Raak 10 minuten blote aarde, gras of zand aan. → Herhaal de test en vergelijk. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `56:07`
 
 ## Verwant
-[[Circadian rhythm]], [[Cold exposure]], [[Cortisol]], [[Sleep]], [[Breathwork]], [[Anxiety]], [[Loneliness]], [[Sleep hygiene]], [[Fasting]], [[Stress]], [[Vitamin D3]], [[Homocysteine]], [[Catecholamine]], [[COMT]], [[Insulin resistance]]
+[[Circadian rhythm]], [[Cold exposure]], [[Sleep]], [[Cortisol]], [[Breathwork]], [[Anxiety]], [[Fasting]], [[Loneliness]], [[Stress]], [[Sleep hygiene]], [[ADHD]], [[Vitamin D3]], [[COMT]], [[Vitamin B12]], [[MTHFR]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 15
 ---
 # Autonomy
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gevoel van controle over je werk beschermt tegen burn-out en verhoogt motivatie. — [[0067 - The Secret To Loving Your Work with Bruce Daisley]]
@@ -15,6 +15,9 @@ afleveringen: 12
 - Controle over je werk en leven voorspelt betere gezondheid. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]]
 - Controle over wat je doet en wanneer; gebrek eraan veroorzaakt stress en fysiologische schade. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
 - Keuzevrijheid verhoogt gevoel van controle en genot; geen keuze veroorzaakt angst. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]]
+- Een partner die in zijn eigen element is en je niet nodig heeft, houdt de erotische spanning in stand. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]]
+- Zelfbestuur, doen wat ik nu wil; in het welvarende Westen doorgeschoten ten koste van verbinding. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
+- Kunnen beslissen over de vorm van je leven; een van de drie winsten van de seksuele revolutie volgens Frances-White. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]]
 - Carrick geeft principes en niet-onderhandelbare regels, maar laat spelers in de wedstrijd zelf beslissingen nemen. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
 - Controle over je eigen tijd is het doel; geen horloge omdat dat werken voor andermans tijd is. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
@@ -26,6 +29,10 @@ afleveringen: 12
 - **Behoud je autonomie en laat een merk niet voorschrijven wat je zegt.** — Zodra het als werk voelt en autonomie wegvalt, daalt motivatie; het project hoort bij 'dingen die ik doe voor de lol'. — [[0094 - How I Make $1.2 Million A Year From This Podcast]] `21:17`
 - **Betaal mensen eerlijk en goed en bied daarbovenop autonomie, mastery en purpose in plaats van if-then beloningen voor complex werk.** — If-then beloningen vernauwen de focus; complex werk heeft een brede focus nodig. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]] `13:17`
 - **Wijs een deal af die je autonomie, vrijheid en waardigheid kost, ook al riskeer je alles.** — Zij zag dat accepteren geen autonomie meer zou betekenen. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `28:28`
+- **Ga je partner in zijn of haar element bekijken en geef elkaar afstand.** — Zien dat je partner een aparte, bekwame en nog deels onbekende persoon is, is het sterkste aantrekkingsmoment. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `09:51`
+- **Geef af en toe je eigen voorkeur op voor wat vrienden of partner willen doen.** — Stellen en vrienden brengen steeds minder tijd samen door; autonomie opgeven herstelt verbinding. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:34:19`
+- **Als je jong en ambitieus bent: werk hard, maar bepaal vooraf een einddatum en succescriteria.** — Zonder vooraf plan blijf je de lat verschuiven ('nog een jaar') en kun je een eenzaam leven leiden. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:35:51`
+- **Laat je niet pesten door het vrijheidsnarratief en kies bewust wat voor jou werkt.** — Beide kanten van het debat zijn legitiem; eigen keuze is het punt. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `2:22:53`
 - **Geef je team principes en vaste regels en laat ze in het moment zelf beslissen.** — De manager kan niet in het hoofd van de speler zitten; 90 minuten verlopen anders dan gepland. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `45:51`
 
 ## Inzichten
@@ -46,11 +53,24 @@ afleveringen: 12
 - Keuze is belangrijk voor controle en genot; geen keuze veroorzaakt angst en te veel opties overweldigen (experiment met 60 soorten jam). Zoek het midden, bijvoorbeeld 'Chef's Choice' als eigen keuze. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `22:19`
 - Uit enquetes was de nummer een factor voor geluk 'betekenis', gevolgd door controle en sociale verbondenheid; inkomen stond niet hoog. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `36:23`
 - Een uitgangspunt voor werkplezier: een mix van vooruitgang, uitdaging, autonomie, betekenis en steun; mensen willen een sweet spot tussen te makkelijk en te moeilijk. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `43:14`
+- Aantrekking tot je partner is het sterkst wanneer je hem of haar in het eigen element ziet: gepassioneerd en competent, zonder jou nodig te hebben. Die ruimte tussen mij en de ander is waar de erotische energie zit. Dit is volgens de gast wereldwijd het meest genoemde antwoord. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `08:51`
+- Erotische stellen accepteren dat de ander een eigen erotische binnenwereld heeft met eigen gedachten en fantasieën die niet alleen over de relatie gaan, en voelen zich daardoor niet bedreigd. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `16:02`
+- De grote fout van het moderne Westen, vooral bij welvarende, hoogopgeleide stedelingen: we kiezen steeds voor 'doen wat ik nu wil' in plaats van verbinding, ook in kleine dingen zoals een filmkeuze. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `05:39`
+- Mensen wonen vaker alleen, zien hun buren minder en zelfs getrouwde stellen doen minder samen, bijvoorbeeld doordat elk naar de eigen sportschool gaat. Trouwen en samenwonen nemen af in rijke landen. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `07:11`
+- Elke keer dat we autonomie boven verbinding kiezen maken we mogelijk een fout: we denken dat het ons gelukkiger maakt, maar het maakt ons stap voor stap minder gelukkig. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `08:43`
+- Mensen op het platteland zijn gelukkiger dan in steden, hoewel stedelingen in de VS ongeveer 25% meer verdienen. Steden draaien om autonomie en kansen; de prijs is isolatie: je kent je buren minder, vertrouwt minder mensen met je sleutels en bent minder tevreden over je vriendschappen. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `13:53`
+- Dat singles minder vaak zeer gelukkig zijn (ongeveer de helft zo vaak) komt volgens de gast niet door het niet-trouwen, maar doordat ze overal autonomie boven verbinding kiezen. Mensen die later scheiden waren al minder gelukkig voordat ze hun partner ontmoetten. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `56:06`
+- Voorouders hadden zelden echte autonomie. Nu kiezen we, als we de keuze hebben, steeds autonomie ('miswanting'), terwijl de Hadza een veel betere balans houden. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:16:47`
+- Frances-White: de revolutie gaf vrouwen agency, autonomie en emotionele vrijheid; ze komt uit een sekte en weet hoe het is zonder. Emotionele vrijheid is nog niet bereikt vanwege schuld. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `07:45`
+- Komisar: te veel vrijheid zonder structuur laat mensen zich losgekoppeld voelen, zoals kinderen zich zonder structuur niet geliefd en veilig voelen. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `13:25`
 - Carrick geeft stabiliteit en rust, plus fundament, vaste regels en vrijheid in de wedstrijd; hij vertelt waar de ruimte zit, maar de pass en de schot beslist de speler zelf. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `43:47`
 - Voor een speler is het belangrijkste weten waar de ruimte komt. Carrick wijst zwakke plekken van de tegenstander aan; spelers leren die in de wedstrijd lezen en aan te passen. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `45:51`
 - Na de verkoop van MicroSolutions kocht Cuban een levenslang American Airlines-ticket en reisde; hij droeg geen horloge meer omdat dat werken op andermans tijd is. Zwaai is anderen kunnen vertellen hoe zij zich kleden. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:00:10`
 - Rijkdom veranderde alles omdat hij kon doen wat hij wilde, bijvoorbeeld de Mavs kopen; het draait om controle over je eigen tijd, iets dat zijn ouders nooit hadden. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:01:13`
 - Niet iedereen is gemaakt voor ondernemerschap. Wie zich afvraagt of hij ondernemer kan zijn, is het waarschijnlijk niet. Ondernemers hebben juist minder controle over hun leven door klanten en medewerkers. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:11:57`
 
+## Protocollen
+- **Einddatum voor een startup of groot doel**: Schrijf bij de start op wat succes is (bijvoorbeeld inkomen). → Schrijf op hoeveel tijd je zonder inkomsten geeft voordat je het mislukt noemt. → Houd je aan die twee grenzen, ook als je 'nog een jaar' wilt. → Ga intussen wel op vrijdagavond uit met vrienden of ondernemers. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:37:25`
+
 ## Verwant
-[[Purpose]], [[Relationships]], [[Social comparison]], [[Parenting]], [[Depression]], [[Social media]], [[Resilience]], [[Intrinsic motivation]], [[Hedonic adaptation]], [[Self-awareness]], [[Authenticity]], [[Childhood trauma]], [[Entrepreneurship]], [[Empathy]], [[Meaning]]
+[[Loneliness]], [[Social comparison]], [[Relationships]], [[Social media]], [[Parenting]], [[Purpose]], [[Depression]], [[Happiness]], [[Resilience]], [[Authenticity]], [[Empathy]], [[Hedonic adaptation]], [[Entrepreneurship]], [[Emotional regulation]], [[Childhood trauma]]

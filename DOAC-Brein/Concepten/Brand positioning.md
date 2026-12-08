@@ -18,4 +18,4 @@ afleveringen: 1
 - Op een wereldconferentie in 1987 werd haar de microfoon afgenomen omdat ze zei dat salons niet gendergebonden moeten zijn, dat huidverzorging een noodzaak is en dat je producten moet verkopen voor thuisgebruik. Dit schokte 80% maar de 20% therapeuten applaudisseerde en vormde haar tribe. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `48:27`
 
 ## Verwant
-[[Exit strategy]], [[Succession]], [[Purpose]], [[Feedback]], [[Grief]], [[Validation]], [[Self-care]], [[Boundaries]], [[Courage]], [[Disruption]], [[Self-awareness]], [[Parenting]], [[Friendship]], [[Career]], [[Leadership]]
+[[Persistence]], [[Priorities]], [[Self-funding]], [[Marketing]], [[Empathy]], [[Self-care]], [[Therapy]], [[Validation]], [[Insomnia]], [[Conflict resolution]], [[Attachment style]], [[Brand]], [[Entrepreneurship]], [[Courage]], [[Customer loyalty]]

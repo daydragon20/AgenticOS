@@ -19,4 +19,4 @@ afleveringen: 2
 - Estee Lauder deed in acht weken van eerste gesprek tot getekende deal de eerste investering (29 procent); de eigenaar groeide in zeven jaar naar een meerderheid, wat ongebruikelijk traag en respectvol verloopt tussen startup en groot bedrijf. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `42:09`
 
 ## Verwant
-[[Transparency]], [[Work-life balance]], [[Company culture]], [[Happiness]], [[Authority]], [[Naivety]], [[Customer service]], [[Fear of commitment]], [[Generosity]], [[Validation]], [[Minority ownership]], [[Childhood trauma]], [[Trust]], [[Failure]], [[Carrière & werk]]
+[[Transparency]], [[Work-life balance]], [[Happiness]], [[Company culture]], [[Generosity]], [[Ambition]], [[Validation]], [[Naivety]], [[Customer service]], [[Childhood trauma]], [[Founder-led business]], [[Long-term thinking]], [[Hiring]], [[Trust]], [[Failure]]

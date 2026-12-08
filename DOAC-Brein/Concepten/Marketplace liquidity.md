@@ -13,4 +13,4 @@ afleveringen: 1
 - Hinge kreeg tractie door een dood simpele mobiele app (foto, leeftijd, ja/nee) en een lanceerfeest waar mensen zich in het openbaar de app zagen downloaden en gebruiken; dat doorbrak het stigma. Steden werden daarna een voor een geopend via een wachtlijst en een feest. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `21:44`
 
 ## Verwant
-[[Online dating]], [[Addiction recovery]], [[Loneliness]], [[Artificial intelligence]], [[Authenticity]], [[Mental model]], [[North Star metric]], [[Decision-making]], [[Word of mouth]], [[Company culture]], [[Product-market fit]], [[Vulnerability]], [[Stigma]], [[Failure]], [[First principles thinking]]
+[[Authenticity]], [[Vulnerability]], [[Empathy]], [[Online dating]], [[Product-market fit]], [[Social media]], [[Stigma]], [[Mental model]], [[Matchmaking]], [[Artificial intelligence]], [[First principles thinking]], [[Decision-making]], [[Hiring]], [[North Star metric]], [[Failure]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Compartmentalization
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volledig aanwezig zijn op werk en thuis volledig afschakelen, zoals zijn mede-oprichter Paul kon. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]]
@@ -12,6 +12,7 @@ afleveringen: 6
 - Snel tussen projecten schakelen en je volledig op het huidige richten. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]]
 - Als kind scheidde ze school en thuis strikt; ze beschermde haar veilige plek door pijn buiten te houden. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]]
 - Therapietechniek om werk en eigenwaarde te scheiden zodat een mislukking niet alles instort. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]]
+- Gevoelens en trauma opzij zetten om door te gaan; Bartlett twijfelt of dat blijvend lukt. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
 
 ## Advies
 - **Leer compartimentaliseren: volledig aanwezig op werk en daarna afschakelen.** — Het beschermt relaties en gezondheid en bevordert het besef dat je niet je bedrijf bent. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `1:05:57`
@@ -25,6 +26,7 @@ afleveringen: 6
 - Hij schakelt gemakkelijk tussen projecten (een tv-serie 's ochtends, een film 's middags) en kan zich volledig op het huidige werk richten, wat sommige schrijvers moeilijk vinden. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]] `1:10:29`
 - Ze verborg het pesten voor haar liefdevolle ouders: thuis was ze de echte, vrolijke Alex en school was een aparte wereld die ze niet wilde laten besmetten. Ze scheidde beide strikt. — [[0234 - Alex Cooper The World's No.1 Female Podcaster Finally Opens Up! (Call Her]] `07:44`
 - Werk als bron van veiligheid is een zegen en een vloek: als iets misgaat, stort er meer in dan nodig, omdat haar werk haar geluk regelt. Therapie leert haar compartimentaliseren. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `15:10`
+- Hij kan goed compartimenteren, maar zijn vrouw zegt dat hij in zijn slaap vecht; Bartlett betwijfelt of verdringing blijvend werkt. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:01:32`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Relationships]], [[Communication]], [[Parenting]], [[Creativity]], [[Vulnerability]], [[Authenticity]], [[Anxiety]], [[Mental health]], [[Grief]], [[Exercise]], [[Consistency]], [[Trust]], [[Fear of failure]]
+[[Leadership]], [[Resilience]], [[Vulnerability]], [[Relationships]], [[Communication]], [[Parenting]], [[Trust]], [[Creativity]], [[Authenticity]], [[Anxiety]], [[Mental health]], [[Consistency]], [[Social media]], [[Identity]], [[Exercise]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - **Zoek een arts of compounding-apotheek die individuele doses kan voorschrijven.** — Apotheken kunnen een dosis maken die voor jou verdraagbaar is. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:38:31`
 
 ## Verwant
-[[Sarcopenia]], [[Circadian rhythm]], [[Risk-reward ratio]], [[Fertility]], [[PCOS]], [[Metabolic dysfunction]], [[Psoriatic arthritis]], [[Semaglutide]], [[Protein]], [[Insulin resistance]], [[Epigenetics]], [[Bioidentical hormone replacement]], [[Gut microbiome]], [[Leptin resistance]], [[Food noise]]
+[[Strength training]], [[Addiction]], [[Fertility]], [[Neuroinflammation]], [[Food noise]], [[Circadian rhythm]], [[Gut microbiome]], [[Peptide]], [[Heat shock proteins]], [[Microdosing]], [[Metabolic dysfunction]], [[Leptin resistance]], [[Risk-reward ratio]], [[GLP-1]], [[Semaglutide]]

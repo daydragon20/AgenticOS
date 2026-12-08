@@ -17,4 +17,4 @@ afleveringen: 1
 - In studies van alleenstaande vrouwen was het dadbod het populairst; vrouwen associeerden het met een meer betrokken, zorgzame vader. ⚠️ — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:18:01`
 
 ## Verwant
-[[Cortisol]], [[Oxytocin]], [[Neuroplasticity]], [[Validation]], [[Postpartum depression]], [[Mentalizing network]], [[Gray matter]], [[Fatherhood]], [[Conflict resolution]], [[Sleep hygiene]], [[Testosterone]], [[Facultative adaptation]], [[Alloparenting]], [[Parental leave]], [[Social support]]
+[[Mentalizing network]], [[Maternal gatekeeping]], [[Paternity uncertainty]], [[Brain age]], [[Validation]], [[Conflict resolution]], [[Oxytocin]], [[Monogamy]], [[Fatherhood]], [[Weaponized incompetence]], [[Social support]], [[Relationship satisfaction]], [[Fertility rate]], [[Gray matter]], [[Alloparenting]]

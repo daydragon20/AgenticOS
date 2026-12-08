@@ -17,4 +17,4 @@ afleveringen: 1
 - Robots zijn geen oplossing voor vergrijzing als de ketens breken, omdat ze koper, lithium, silicium en zeldzame aardmetalen uit verre landen vereisen; mensen zijn dan goedkoper en 'vervangbaarder' dan robots, dus immigratie blijft nodig. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `39:14`
 
 ## Verwant
-[[Surveillance]], [[Geopolitics]], [[Artificial intelligence]], [[Insurance]], [[Petrodollar]], [[Water scarcity]], [[Power and empathy]], [[Parenting]], [[Meritocracy]], [[Bronze Age collapse]], [[Trauma]], [[Pax Americana]], [[Hegemony]], [[Specialization]], [[Globalization]]
+[[Hegemony]], [[Globalization]], [[Geopolitics]], [[Pax Americana]], [[Insurance]], [[Surveillance]], [[Water scarcity]], [[Migration]], [[Bronze Age collapse]], [[Faith]], [[Power and empathy]], [[Petrodollar]], [[Trauma]], [[Parenting]], [[Artificial intelligence]]

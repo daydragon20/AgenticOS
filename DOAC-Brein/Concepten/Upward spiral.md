@@ -13,4 +13,4 @@ afleveringen: 1
 - Zelfvertrouwen en machteloosheid werken als op- of neerwaartse spiralen: goed optreden leidt tot betere reactie en betere volgende keer; wie in overlevingsmodus zit, vermijdt elke dreiging en komt nooit omhoog. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `39:44`
 
 ## Verwant
-[[Self-story]], [[Self-perception theory]], [[Sense of power]], [[Culture]], [[Workplace]], [[Power pose]], [[Public speaking]], [[Self-affirmation]], [[Surge capacity]], [[Deception detection]], [[Facial feedback]], [[Body language]], [[Authenticity]], [[Leadership]], [[Complementarity]]
+[[Authenticity]], [[Status]], [[Behavioral approach system]], [[Deception detection]], [[Negotiation]], [[Posttraumatic stress disorder]], [[Workplace]], [[Habit]], [[Eye contact]], [[Self-affirmation]], [[Self-story]], [[Scarcity mindset]], [[Longevity]], [[Power pose]], [[Public speaking]]

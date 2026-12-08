@@ -33,4 +33,4 @@ afleveringen: 5
 - **Cardio: zone 2 en sprints**: Basistraining circa 60% inspanning, 3 uur per week → Twee keer per week sprinten: 30 seconden maximaal, 2-3 minuten herstel → Voorbeeld: 45 minuten rond 130 hartslag, daarna 30 seconden tot circa 186 slagen per minuut — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:52:36`
 
 ## Verwant
-[[Insulin resistance]], [[Alcohol]], [[VO2 max]], [[Intermittent fasting]], [[Muscle mass]], [[Sleep]], [[Protein]], [[Menopause]], [[Sarcopenia]], [[Healthspan]], [[Cardiorespiratory fitness]], [[Cortisol]], [[Motivation]], [[Caffeine]], [[Estrogen]]
+[[Insulin resistance]], [[VO2 max]], [[Muscle mass]], [[Intermittent fasting]], [[Alcohol]], [[Sleep]], [[Protein]], [[Menopause]], [[Sarcopenia]], [[Healthspan]], [[Cardiorespiratory fitness]], [[Motivation]], [[Caffeine]], [[Cortisol]], [[Estrogen]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Transhumanism
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Geloof dat geest of ziel los van het biologische lichaam bestaat en naar een computer geüpload kan worden; Suleyman ziet daar geen bewijs voor. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]]
@@ -13,6 +13,7 @@ afleveringen: 4
 
 ## Inzichten
 - Transhumanisten geloven dat geest in een server kan worden geüpload (cryogeen bewaren van hersenen); Suleyman ziet geen bewijs voor dualisme, ook niet in de neurowetenschap, en vindt het niet plausibel. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `51:18`
+- De mensheid kan zich splitsen in wie met machines versmelt (zoals Neuralink) en wie ze verwerpt; Pal gebruikt de vergelijking met Neanderthalers en Homo sapiens. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `48:40`
 - Transhumanisme is volgens Lennox de moderne vorm van zelfvergoddelijking, een drang die door de hele geschiedenis loopt. Harari noemt twee agendapunten voor de 21e eeuw: de fysieke dood als technisch probleem oplossen en geluk vergroten met bio- en cyborg-engineering. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `06:52`
 - AI heeft kenmerken die we aan God koppelen (alwetend, alomtegenwoordig). Er bestaan al groepen die AI aanbidden; dat noemt Lennox afgoderij omdat het minder is dan God. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `18:54`
 - Het christelijke antwoord op transhumanisme is omgekeerd: niet mensen die kleine goden worden, maar een God die mens werd. De fysieke dood is volgens Lennox al opgelost met de opstanding van Christus; het grote 'uploaden' komt bij zijn terugkeer. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `28:15`
@@ -21,4 +22,4 @@ afleveringen: 4
 - Hij wil zo weinig mogelijk samensmelten met technologie (geen hersenchips) maar wel dat AI ons nodig vindt en niet wil uitschakelen; ons gesprek over AI uitschakelen gebeurt in aanwezigheid van AI, wat hij gevaarlijk vindt. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:22:43`
 
 ## Verwant
-[[Superintelligence]], [[Universal basic income]], [[Existential risk]], [[Geopolitics]], [[Artificial intelligence]], [[Cybersecurity]], [[Autonomous weapons]], [[Deepfake]], [[Recursive self-improvement]], [[AI alignment]], [[Race condition]], [[Mutually assured destruction]], [[Pessimism aversion trap]], [[Large language model]], [[Nation state]]
+[[Universal basic income]], [[Existential risk]], [[Artificial intelligence]], [[Superintelligence]], [[Geopolitics]], [[Autonomous weapons]], [[Cybersecurity]], [[Deepfake]], [[Agentic AI]], [[AI alignment]], [[Recursive self-improvement]], [[Omni-use technology]], [[Unemployment]], [[Open source]], [[Energy]]

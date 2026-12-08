@@ -19,4 +19,4 @@ afleveringen: 3
 - Fitnessdoelen worden zelfdestructief als ze het einddoel zijn: wie in september zijn spieren heeft maar geen extra aandacht krijgt, ervaart de arrival fallacy. Een beter einddoel is intrinsiek, zoals lang leven met je gezin. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `33:03`
 
 ## Verwant
-[[Loneliness]], [[Relationships]], [[Parenting]], [[Leadership]], [[Screen time]], [[Cortisol]], [[Serotonin]], [[Happiness]], [[Dopamine]], [[Gratitude]], [[Prefrontal cortex]], [[Circadian rhythm]], [[Public speaking anxiety]], [[Seed oil]], [[Sleep hygiene]]
+[[Loneliness]], [[Relationships]], [[Screen time]], [[Parenting]], [[Leadership]], [[Gratitude]], [[Serotonin]], [[Happiness]], [[Cortisol]], [[Dopamine]], [[Prefrontal cortex]], [[PANDAS]], [[Fear of rejection]], [[EMF]], [[Blue light]]

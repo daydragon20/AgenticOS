@@ -24,4 +24,4 @@ afleveringen: 3
 - Cole werd na tien jaar vegan omdat hij last kreeg van vermoeidheid, brainfog en spijsverteringsklachten; hij kreeg niet genoeg compleet eiwit, biologisch beschikbaar ijzer, B12/folaat en echt vitamine A (retinol, enkel dierlijk). Supplementen waren synthetisch, wat voor hem de vraag opriep of het dan het ideale dieet was. ⚠️ — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `1:00:44`
 
 ## Verwant
-[[Intermittent fasting]], [[Weight stigma]], [[Obesity]], [[Added sugar]], [[Ketogenic diet]], [[Body positivity]], [[Orthorexia]], [[BMI]], [[Gluten intolerance]], [[MC4R]], [[Fiber]], [[Genetics]], [[Alkaline diet]], [[Lactose intolerance]], [[Set point]]
+[[Intermittent fasting]], [[BMI]], [[Alkaline diet]], [[Gluten intolerance]], [[MC4R]], [[Safe fat carrying capacity]], [[Muscle mass]], [[Fiber]], [[Calorie]], [[Food environment]], [[Fruit juice]], [[Orthorexia]], [[Added sugar]], [[Genetics]], [[Body positivity]]

@@ -16,4 +16,4 @@ afleveringen: 2
 - Verandering van context is volgens Mo mogelijk de grootste mislukking van de mensheid: als overlevingsmachines willen we alles gelijk houden. Vastklampen aan vaste dingen (koffiemachine, baan, route) is een belangrijke bron van ongeluk. — [[0144 - Happiness Expert Returns Retrain Your Brain For Maximum Happiness Mo Gawd]] `15:36`
 
 ## Verwant
-[[Relationships]], [[Ego]], [[Self-awareness]], [[Work-life balance]], [[Emotional regulation]], [[Forgiveness]], [[Psychedelics]], [[Mental health]], [[Mindfulness]], [[Purpose]], [[Delegation]], [[Intrinsic motivation]], [[Exercise]], [[Brand building]], [[Moonshot]]
+[[Relationships]], [[Ego]], [[Work-life balance]], [[Self-awareness]], [[Emotional labor]], [[Authenticity]], [[Mental health]], [[Behavioral economics]], [[Commitment]], [[Gold medal syndrome]], [[Addiction]], [[Expectations]], [[Social comparison]], [[Empathy]], [[Therapy]]

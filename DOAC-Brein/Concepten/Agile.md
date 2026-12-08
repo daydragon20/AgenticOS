@@ -16,4 +16,4 @@ afleveringen: 1
 - Klarna paste onderdelen van agile toe (daily standups, weekly retros, kleine teams) en zag dat ongeveer 50% van de teams dit volgt. Opleggen levert afvinkgedrag op; inzicht moet uit eigen interesse en ervaring komen. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `20:06`
 
 ## Verwant
-[[Forgiveness]], [[Competition]], [[CTO]], [[Rules]], [[Advisors]], [[Challenge]], [[Equity]], [[Immigrant entrepreneurship]], [[Boundaries]], [[Parenting]], [[Alcoholism]], [[Work-life balance]], [[Remote work]], [[Money and happiness]], [[Company culture]]
+[[Contracts]], [[Forgiveness]], [[Money and happiness]], [[Co-founder alignment]], [[Challenge]], [[Remote work]], [[Entrepreneurship]], [[Positive spiral]], [[Advisors]], [[Parenting]], [[Technical hiring]], [[Rules]], [[Immigrant entrepreneurship]], [[Work-life balance]], [[Self-confidence]]

@@ -3,10 +3,10 @@ type: thema
 ---
 # Leiderschap & management
 
-85 afleveringen.
+101 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Leadership]], [[Work-life balance]], [[Company culture]], [[Entrepreneurship]], [[Hiring]], [[Grief]], [[Loneliness]], [[Authenticity]], [[Purpose]], [[Delegation]], [[Imposter syndrome]], [[Failure]], [[Parenting]], [[Remote work]], [[Focus]], [[Social media]], [[Burnout]], [[Empathy]], [[Identity]], [[Vulnerability]], [[Self-awareness]], [[Storytelling]], [[Anxiety]], [[Creativity]], [[Team culture]], [[Innovation]], [[Risk taking]], [[Mentorship]], [[Trust]], [[Mental health]], [[Perfectionism]], [[Artificial intelligence]], [[Happiness]], [[Depression]], [[Decision making]], [[Community]], [[Addiction]], [[Trauma]], [[Fear of failure]]
+[[Leadership]], [[Resilience]], [[Work-life balance]], [[Company culture]], [[Hiring]], [[Entrepreneurship]], [[Loneliness]], [[Authenticity]], [[Grief]], [[Social media]], [[Purpose]], [[Remote work]], [[Delegation]], [[Imposter syndrome]], [[Focus]], [[Empathy]], [[Parenting]], [[Mentorship]], [[Failure]], [[Artificial intelligence]], [[Identity]], [[Burnout]], [[Product-market fit]], [[Self-awareness]], [[Creativity]], [[Innovation]], [[Storytelling]], [[Vulnerability]], [[Anxiety]], [[Community]], [[Trust]], [[Team culture]], [[Mental health]], [[Risk taking]], [[Active listening]], [[Happiness]], [[Decision making]], [[Perfectionism]], [[Trauma]], [[Fear of failure]]
 
 ## Afleveringen
 - [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]]
@@ -20,6 +20,22 @@ type: thema
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
+- [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
+- [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
+- [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
+- [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]]
+- [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]]
+- [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
+- [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
+- [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
+- [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
+- [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]]
+- [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
+- [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]]
+- [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]]
+- [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
+- [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
 - [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 - [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]

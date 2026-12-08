@@ -20,4 +20,4 @@ afleveringen: 1
 - Een brein in nood heeft een ander brein nodig, als kalibratie. Volgens de gast heeft alle psychische ziekte ergens een tekort aan liefde of ervaring van wreedheid als oorzaak, en genezing komt altijd via een ervaring van liefde (vriend, therapeut, professional). ⚠️ — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `1:18:47`
 
 ## Verwant
-[[Sexless relationship]], [[Mental health]], [[Suicide]], [[Individualism]], [[Self-awareness]], [[Meritocracy]], [[Perfectionism]], [[Conflict resolution]], [[Projection]], [[Childhood trauma]], [[Romanticism]], [[Psychosomatic symptoms]], [[Habituation]], [[Resilience]], [[Attachment style]]
+[[Mental health]], [[Unprocessed emotion]], [[Habituation]], [[Romanticism]], [[Insomnia]], [[Religion]], [[Conflict resolution]], [[Attachment style]], [[Suicide]], [[Childhood trauma]], [[Active listening]], [[Individualism]], [[Projection]], [[Shame]], [[Good enough parent]]

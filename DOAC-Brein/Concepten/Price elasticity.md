@@ -12,4 +12,4 @@ afleveringen: 1
 - Een sterk merk maakt zaken makkelijker (easy mode): klanten vergeven fouten (de Apple-antenne), zijn minder prijsgevoelig, en directe marketing werkt beter na massamedia. Het prijspremie-effect is moeilijk te meten omdat het tegenvoorbeeld ontbreekt; de zoektocht naar perfecte meting is 'een valse god'. — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `01:09:24`
 
 ## Verwant
-[[Adoption curve]], [[Customer service]], [[Innovation]], [[Perceived value]], [[Brand building]], [[Counter-signaling]], [[Friction]], [[Uncertainty]], [[Communication skills]], [[Serendipity]], [[Self-awareness]], [[Storytelling]], [[Scarcity]], [[Personal branding]], [[Novelty]]
+[[Personalization]], [[Perceived value]], [[Performance marketing]], [[Novelty]], [[Harm reduction]], [[Focus]], [[Privacy]], [[Adoption curve]], [[Curiosity]], [[Habit]], [[Storytelling]], [[Counter-signaling]], [[Framing]], [[Customer service]], [[Customer need]]

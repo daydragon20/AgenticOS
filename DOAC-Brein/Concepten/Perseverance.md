@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Perseverance
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Doorzetten ('don't give up, be kind') als levensles die van kleine stappen komt. — [[0175 - 4 Moments On The Diary Of A CEO That Changed My Life]]
@@ -12,6 +12,7 @@ afleveringen: 6
 - 48 pitches en ongeveer 300 e-mails voordat één investeerder toehapte. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]]
 - Doorzetten is ook een kunst: weten wanneer iets futiel is en wanneer het de moeite waard is. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
 - Tien jaar clubs, labels en managers die nee zeiden; Bublé hield vol uit overtuiging dat hij live zou overtuigen als de juiste persoon hem zag. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- Hij maakte tien jaar video's terwijl bijna niemand keek en zegt dat stoppen nooit echt een optie was. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
 
 ## Advies
 - **Geef meer als anderen opgeven.** — Zo bouw je de veerkrachtspier en onderscheid je jezelf. — [[0175 - 4 Moments On The Diary Of A CEO That Changed My Life]] `32:45`
@@ -45,9 +46,12 @@ afleveringen: 6
 - Bij de Warner-president, die zei al Sinatra te hebben, antwoordde hij dat Sinatra dood is en dat hij de muziek levend zou houden en alles zou geven. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `33:44`
 - Zelfs na de deal bleef de doorbraak uit: debuut op 198 in Billboard. Zijn manager stuurde hem naar Zuidoost-Azië en Afrika, waar zijn eerste echte hit kwam; hij deed showcases in Duitsland in een hotellobby voor acht journalisten. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `36:19`
 - Het is nooit te laat: iets kan niet uit niets komen, maar jij maakt wel iets uit niets. Relaties en bedrijven falen, maar een passie als muziek laat je nooit in de steek. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:19:20`
+- Zijn mentale gezondheid is geen feest. Langdurig ongemak verdragen (7 dagen begraven, 7 dagen op een onbewoond eiland) is volgens hem een van de diepste voordelen, juist omdat bijna niemand zo wil leven. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `48:47`
+- Als hij vermoeid is zegt hij: hoe ik me nu voel is waarom niemand anders doet wat ik doe. Door ongemak jaar na jaar door te staan ontstaat een voorsprong die anderen niet inhalen. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `49:19`
+- Stoppen als creator overweegt hij vaak, maar hij zegt dat hij nooit echt zou stoppen; hij vergelijkt YouTube met kolen in een trein gooien op een loopband die nooit vertraagt. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `55:34`
 
 ## Protocollen
 - **Quit-or-stay vragen**: Is het moeilijk maar de moeite waard? Blijf → Is het onaangenaam en niet de moeite waard? Stop → Kun je het minder vervelend maken? Probeer dat eerst → Controleer of het gat tot je doel krimpt → Vraag naar de opportuniteitskosten — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `26:15`
 
 ## Verwant
-[[Entrepreneurship]], [[Leadership]], [[Hedonic adaptation]], [[Creativity]], [[Work-life balance]], [[Loneliness]], [[Communication]], [[Self-awareness]], [[Anxiety]], [[Imposter syndrome]], [[Team building]], [[Therapy]], [[Happiness]], [[Community]], [[Strategy]]
+[[Entrepreneurship]], [[Leadership]], [[Gratitude]], [[Purpose]], [[Relationships]], [[Hedonic adaptation]], [[Creativity]], [[Work-life balance]], [[Mentorship]], [[Therapy]], [[Team building]], [[Communication]], [[Imposter syndrome]], [[Community]], [[Strategy]]

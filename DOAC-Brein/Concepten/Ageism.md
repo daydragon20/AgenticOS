@@ -14,4 +14,4 @@ afleveringen: 1
 - Toen een investeerder zei dat het alleen voor millennials werkte omdat vrouwen van haar leeftijd niet online make-up kopen, vertrok ze en wist ze dat ze die investeerder niet wilde. Je bepaalt ook of zij bij jou passen: vraag wat ze bijdragen aan andere bedrijven. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `43:34`
 
 ## Verwant
-[[Customer retention]], [[Suicide]], [[Delegation]], [[Grief]], [[Lymphatic drainage]], [[Fundraising]], [[Hedonic adaptation]], [[Sunscreen]], [[Authenticity]], [[Single parenting]], [[Creativity]], [[Career]], [[Imposter syndrome]], [[Work-life balance]], [[Skincare]]
+[[Authenticity]], [[Addiction]], [[Customer retention]], [[Personalisation]], [[Hedonic adaptation]], [[Lymphatic drainage]], [[Sunscreen]], [[Entrepreneurship]], [[Suicide]], [[Meditation]], [[Imposter syndrome]], [[Community]], [[Success]], [[Work-life balance]], [[Relapse]]

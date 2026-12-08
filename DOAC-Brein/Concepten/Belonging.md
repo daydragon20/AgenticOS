@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 13
 ---
 # Belonging
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - De chimp wil bij een troep horen en goedkeuring krijgen; wij verruimen dat onterecht naar de hele wereld. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
@@ -17,6 +17,8 @@ afleveringen: 11
 - Airbnb's kern is het gevoel dat je erbij hoort, met liefde in het centrum. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]]
 - Erbij horen en liefde zijn overlevingsbehoeften; baby's zonder aanraking kunnen overlijden. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
 - Behoefte om bij iets te horen: religie, kerkdiensten, populistische bewegingen en bedrijfsculturen vullen dat gat. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- Noah vindt zijn plek niet in een plaats, maar in momenten en activiteiten met mensen die dezelfde liefde delen. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]]
+- Het gevoel deel te zijn van een groep en daardoor te weten wie je bent. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
 
 ## Advies
 - **Zoek goedkeuring bij je eigen 'troep' en niet bij de hele wereld.** — De chimp kent alleen een kleine troep; wij verbreden dat tot de wereld en raken uit balans. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `20:42`
@@ -25,6 +27,9 @@ afleveringen: 11
 - **Geef kritiek en feedback aan mensen in je team in plaats van het te laten glippen.** — Het bevestigt dat ze erbij horen; negeren maakt hen overbodig. Niet conflict maar verwaarlozing is de vijand. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `1:14:37`
 - **Leg bedrijven en teams duidelijk uit waarom fysiek samenkomen telt.** — Mensen hebben het gevoel nodig te zijn en erbij te horen; een alleen-salaris-relatie is zwak. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `1:18:48`
 - **Zorg voor een tribe van mensen die jouw ervaring delen.** — Sommige ervaringen begrijpt alleen wie ze kent. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]] `43:43`
+- **Zoek verbinding via een activiteit die je leuk vindt in plaats van direct via jezelf.** — Belonging ontstaat makkelijker als de verbinding om iets gaat dan om jou als persoon. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:05:59`
+- **Zoek je mensen en plek in plaats van alleen te blijven, en vermijd gemeenschap gebaseerd op haat.** — Het is de meest belonende investering, en gedeelde negativiteit verteert je. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:36:46`
+- **Gebruik conversatiekaarten voor een wekelijks ritueel op het werk.** — Verhalen delen verandert de dynamiek en maakt mensen geïnteresseerd en aandachtig. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:24:05`
 
 ## Inzichten
 - Goedkeuring van anderen zoeken is geen echte drijfveer maar chimpgedrag: de chimp wil bij zijn troep horen en bewijst zich daarom. Het probleem: wij zoeken goedkeuring van de hele wereld terwijl alleen je eigen troep telt. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `20:11`
@@ -59,6 +64,9 @@ afleveringen: 11
 - Kerken verliezen leden door irrelevantie; moderniseren (muziek, kleding, taal) zonder het geloof te veranderen trekt jongeren aan, zoals Hillsong en de Sunday Service van Kanye. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `33:23`
 - Een groot zakelijk gat: gemeenschap, geloof en waarden bieden waar mensen naar zoeken en nu bij het eerste het beste aanhaken. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `36:33`
 - In de Tweede Wereldoorlog stuurden ouders kinderen weg en bleven achter om te dienen; in de VS pleegden meer mensen zelfmoord omdat ze niet opgeroepen werden dan door de oproep zelf (volgens Sinek). ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `48:35`
+- Eenzaamheid wordt erger als je probeert te verbinden alleen op basis van jezelf. Verbinden via een gedeelde activiteit die je leuk vindt (sport, lezen, vissen, iets met je handen) maakt belonging makkelijker. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:05:27`
+- Mensen vinden nu gemeenschap in negativiteit (samen haten), maar dat verteert hen. Gemeenschap rond iets wat je graag doet is duurzamer. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:37:17`
+- Op het werk zijn er vier relationele pijlers: vertrouwen, erbij horen, erkenning en collectieve veerkracht. Soft skills worden de nieuwe bottom line. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:18:21`
 
 ## Verwant
-[[Grief]], [[Leadership]], [[Loneliness]], [[Resilience]], [[Relationships]], [[Work-life balance]], [[Company culture]], [[Parenting]], [[Imposter syndrome]], [[Addiction]], [[Storytelling]], [[Remote work]], [[Innovation]], [[Creativity]], [[Mentorship]]
+[[Loneliness]], [[Grief]], [[Resilience]], [[Leadership]], [[Parenting]], [[Relationships]], [[Work-life balance]], [[Company culture]], [[Therapy]], [[Imposter syndrome]], [[Gratitude]], [[Addiction]], [[Trust]], [[Storytelling]], [[Remote work]]

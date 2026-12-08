@@ -13,4 +13,4 @@ afleveringen: 1
 - Als je merk bekend staat om kwaliteit hoef je bij nieuwe lanceringen bijna niet te adverteren, mensen proberen het uit en elk goed bedrijf maakt de volgende lancering makkelijker. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `41:19`
 
 ## Verwant
-[[Dyslexia]], [[Competition]], [[Mental health]], [[Delegation]], [[Innovation]], [[Parenting]], [[Personal branding]], [[Leadership]], [[Resilience]], [[Risk taking]], [[Diversification]], [[Failure]], [[Instinct]], [[Entrepreneurship]], [[Crisis management]]
+[[Mental health]], [[Family]], [[Dyslexia]], [[Focus]], [[Risk taking]], [[Pride]], [[Crisis management]], [[Customer experience]], [[Brand]], [[Entrepreneurship]], [[Parenting]], [[Diversification]], [[Failure]], [[Instinct]], [[Resilience]]

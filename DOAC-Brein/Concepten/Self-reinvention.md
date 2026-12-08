@@ -17,4 +17,4 @@ afleveringen: 1
 - Heaton haatte zijn uiterlijk, was verlegen, boos en negatief, at slecht en was slecht in aannemen. Hij tekende zelfs hoe hij eruit wilde zien en wilde zichzelf en het merk opnieuw maken. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `29:12`
 
 ## Verwant
-[[Mission]], [[Mentor]], [[Quality]], [[Loneliness]], [[Brand DNA]], [[Trademark]], [[Motivation]], [[Rock bottom]], [[Environment]], [[75 Hard]], [[Co-founder]], [[Anxiety]], [[Attachment style]], [[Work-life balance]], [[Company culture]]
+[[Environment]], [[Imitation]], [[Mentor]], [[Attachment style]], [[Brand DNA]], [[Quality]], [[Founder-led CEO transition]], [[Community]], [[Mission]], [[Anxiety]], [[Direct-to-consumer]], [[Habits]], [[Work-life balance]], [[Trademark]], [[Hiring]]

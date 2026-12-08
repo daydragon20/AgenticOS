@@ -13,4 +13,4 @@ afleveringen: 1
 - Mensen verwerken visuele informatie 6 tot 60 keer sneller dan tekst, daarom schreef hij Adrift met 100 grafieken. ⚠️ — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `1:24:37`
 
 ## Verwant
-[[Physical fitness]], [[Online dating]], [[Kindness]], [[Partner choice]], [[Mental health]], [[Innovation]], [[Relationships]], [[Feedback]], [[Loneliness]], [[Sports]], [[Economic security]], [[Parenting]], [[Self-compassion]], [[Gender gap in education]], [[Leadership]]
+[[Grit]], [[Gratitude]], [[Dating]], [[Mental health]], [[Longevity]], [[Relationships]], [[Online dating]], [[Social skills]], [[Gender gap in education]], [[Humility]], [[Social media]], [[Entrepreneurship]], [[National service]], [[Kindness]], [[Misogyny]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 13
 ---
 # Persistence
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hard werk, geluk en natuurlijk talent plus kansen grijpen en leren van fouten zijn de ingrediënten voor succes. — [[0109 - Russell Howard How To Laugh Through Fear, Anxiety & Imposter Syndrome]]
@@ -12,6 +12,8 @@ afleveringen: 10
 - Niet stoppen is volgens hem de enige gemeenschappelijke factor bij wie het haalt. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]]
 - Volharden bij vele afwijzingen is de gemeenschappelijke factor van succesvolle mensen die ze zag. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]]
 - Doorzetten tot voorbereiding en kans elkaar raken, vaak na lange tijd falen en door anderen niet serieus genomen worden. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
+- Doorzetten tegen alle kansen in: zes mislukte zeepogingen en een prikkeldraadhek, en toch weer proberen. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]]
+- Blijven doorgaan door afwijzing heen, ook als het nog niet lukt; wat je doet kan je naar een ander passend punt leiden. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
 - Er is altijd een andere weg naar het doel; wees creatief en volhardend. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 - Hij hield zes jaar vol tot de eerste mijlpaal en vijftien jaar tot zijn eerste special. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
@@ -21,6 +23,11 @@ afleveringen: 10
 - **Stop niet met je creatieve pad zolang je genoeg hebt om van te leven.** — Wie niet stopt kan het maken, wie stopt zeker niet; het is de enige gemeenschappelijke factor die hij ziet. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]] `46:49`
 - **Blijf volhouden bij herhaalde afwijzing als je in je product of verhaal gelooft.** — Persistentie was volgens haar wat succesvolle mensen gemeen hadden. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `1:15:16`
 - **Wees geduldig en ga door, ook als niemand ernaar kijkt.** — Succes komt na jaren falen; geduld ontmoet uiteindelijk kans. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `28:58`
+- **Probeer het, ook als je niet weet of je er goed in bent.** — Het belangrijkste is een poging geven en alles inzetten. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `35:21`
+- **Probeer te blijven handelen in plaats van te twijfelen of iets mogelijk is.** — Niemand weet wat mogelijk is, en pas na het resultaat noemen anderen je een genie. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `02:03:36`
+- **Blijf doorgaan door afwijzing heen en accepteer dat je geslagen wordt.** — Wie volhoudt, komt uiteindelijk op de plek waar hij hoort. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `30:38`
+- **Zorg voor tijd op het podium en ervaring boven geld.** — Podiumtijd was onbetaalbaar voor zijn groei. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `16:02`
+- **Leer samenwerken met anderen als je solo werkt.** — Stand-up is solo; acteren is een vaardigheid met anderen. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `28:32`
 - **Vraag je af wat de beste weg naar het doel is en werk achterwaarts.** — Er is altijd een manier om te winnen. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:37:06`
 
 ## Inzichten
@@ -43,6 +50,18 @@ afleveringen: 10
 - Het belangrijkste dat hij als 19-jarige wilde horen: niemand geeft om je. Wie dat accepteert als creatief, is volledig vrij en doet wat klopt; dan wordt je beter en komt volharding samen met kans. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:37:50`
 - Hij vroeg zijn baas om 5.000 pond voor een video en promotie van zijn eerste single, ook toen het label werd gesloten, en bleef het weekend aandringen tot hij ja kreeg. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `30:51`
 - Peter Waterman was het belangrijkste moment van zijn carriere; hij kwam bijna elke dag langs in zijn studio, zette thee en keek hoe hij werkte, anderhalf jaar lang. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `46:34`
+- Drie jaar na vertrek uit het dorp (op 22) pakte hij zijn droom daadwerkelijk aan; tot dan bleef het dromen. Hij moest zijn bezit verkopen en onbekend gebied in om te beginnen. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `14:16`
+- Bij het hek in Melilla scouten groepen dagenlang waar prikkeldraad ontbreekt, hoe de bewaking wisselt en wanneer ze bidden; de aanval vergt informatie, maar blijkt vaak te mislukken door onzichtbare extra draad of mensen die achter je duwen. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `36:24`
+- Zijn reden om niet op te geven: wie een droom heeft die groter is dan zijn risico's, ziet alleen wat in zijn hoofd zit, niet het obstakel ervoor. Opgeven betekende dat hij zichzelf niet meer in de spiegel kon aankijken, en later machteloos een ziek kind zou zien. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `45:20`
+- Hij werd kapitein van de rubberboot ondanks dat hij niet kon zwemmen, door het vaak te doen tot hij het organiseren, het weer en de wind kon lezen; ervaring maakt je deskundig in iets dat je niet kunt. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `42:10`
+- Mensen stellen limieten voor zichzelf omdat ze denken dat iets niet kan; niemand weet wat kan. Handelen helpt, en pas als het lukt noemen mensen je een genie, terwijl je alleen bleef proberen. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `02:03:06`
+- Consistentie en tijd (zoals het uitslijten van de Grand Canyon door water of een gloeiend ijzer dat buigt) werken beter dan brute kracht; het verschil tussen twee even slimme mensen is volgens Codie grit, tijd, consistentie en steeds grotere problemen aanpakken. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `01:35:07`
+- Bij The Improv in LA was een optreden 7,25 dollar waard; het ging om de podiumtijd om een act en persona op te bouwen. Een zaterdagoptreden betaalde zo'n 20 dollar plus eten. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `16:02`
+- Een acteercoach adviseerde hem als stand-upper met anderen leren acteren; spelen met en luisteren naar medespelers is een vaardigheid. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `28:32`
+- Hij auditioneerde voor circa 30 shows en films zonder rol; een afwijzing 'te groen' bleef terugkeren. Zijn raad: volhouden, het brengt je misschien op een andere plek waar je hoort. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `30:38`
+- Hij verwerkte een SNL-uitstapclausule in zijn Warner Bros-contract en overbrugde zo financieel de tijd tot een tweede audition; zijn manager stuurde bovendien herhaaldelijk tapes. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `47:56`
+- Zijn eerste SNL-audition mislukte door een korte slot van 3 minuten en een publiek dat niet meeging; hij ging terug naar LA, werkte aan zijn act en kreeg binnen korte tijd een tweede kans. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `50:05`
+- Tijdens de tweede audition werd hem gezegd dat Lorne Michaels niet lacht; toch lachte hij om zijn Adam Sandler-imitatie. Nieuwheid van de imitatie hielp. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `55:16`
 - Zijn CIA- en SEAL-ervaring leerde hem dat er altijd een manier is om te winnen: wees creatief, reverse-engineer het doel en blijf volhouden. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:37:06`
 - Zijn kernprincipe: wie de concurrentie uitwerkt wint. Hij leerde dat in landschapsverzorging, sneeuwscheppen en verkoop: meer en goedkoper doen dan volwassenen met dezelfde middelen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:00:45`
 - Hij behandelde comedy als een echte baan: acht uur per dag, zeven dagen per week, in de overtuiging dat concurrenten dat niet kunnen bijbenen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:02:54`
@@ -54,4 +73,4 @@ afleveringen: 10
 - **Katt's 100-steden-methode voor een nieuwe uurshow**: Schrijf een uur nieuw materiaal → Toer 100 steden in west, oost, noord en zuid → Schrap wat niet grappig genoeg is en herschrijf wat bijna werkt → Na 100 steden: schaal naar wereldwijd → Schrijf direct daarna het volgende uur en begin opnieuw — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:07:04`
 
 ## Verwant
-[[Purpose]], [[Creativity]], [[Entrepreneurship]], [[Happiness]], [[Parenting]], [[Work-life balance]], [[Therapy]], [[Grief]], [[Leadership]], [[Social media]], [[Resilience]], [[Authenticity]], [[Imposter syndrome]], [[Patience]], [[Anxiety]]
+[[Creativity]], [[Purpose]], [[Parenting]], [[Entrepreneurship]], [[Happiness]], [[Grief]], [[Resilience]], [[Authenticity]], [[Therapy]], [[Work-life balance]], [[Imposter syndrome]], [[Leadership]], [[Social media]], [[Communication]], [[Decision making]]

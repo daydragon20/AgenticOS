@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Co-founder
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - De keuze van mede-oprichters en het kernteam bepaalt volgens Tom het meest of een bedrijf slaagt of faalt. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]]
@@ -12,6 +12,7 @@ afleveringen: 5
 - Kies medeoprichters op commitment, intensiteit en bescheidenheid, met duidelijke, complementaire verantwoordelijkheden. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]]
 - Een medeoprichter die steun geeft en een vangnet biedt maakt dat de oprichter doorzet. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
 - Een medeoprichter is een buffer tegen eenzaamheid en geeft de reden waarom je doorgaat. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
+- Twee tot drie medeoprichters hebben meer slagkracht dan één oprichter. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]]
 
 ## Advies
 - **Leer programmeren als je later een bedrijf wilt starten.** — Technisch zijn is een groot voordeel, en het vinden van een technische mede-oprichter is het grootste vroege probleem. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `09:03`
@@ -21,6 +22,7 @@ afleveringen: 5
 - **Kies medeoprichters op commitment, intensiteit en bescheidenheid.** — De eerste zes maanden en jaren zijn zwaar; startups falen als oprichters stoppen of het geld op is. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `29:19`
 - **Neem een dilemma vaak door met 'waarom niet' tot je het idee kunt dragen.** — Zo verdween de aarzeling tot hij het durfde. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `27:07`
 - **Deel de last met iemand.** — Dat gaf Ek de duw om door te gaan toen de platenmaatschappijen nee zeiden. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `52:08`
+- **Zoek een technische medeoprichter als je zelf niet technisch bent en een AI-startup wilt starten.** — Teams slagen vaker dan individuele oprichters en tech-startups zijn zonder techneut moeilijk. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `1:59:54`
 
 ## Inzichten
 - Technisch kunnen programmeren is een enorm voordeel voor een oprichter; het grootste probleem in de vroege fase is het vinden van een technische mede-oprichter. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `08:32`
@@ -39,4 +41,4 @@ afleveringen: 5
 - Een medeoprichter is een groot buffer tegen eenzaamheid en de reden dat je doorgaat. Hij weet niet of hij zou doorgaan zonder zijn broer Mike. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:27:51`
 
 ## Verwant
-[[Resilience]], [[Entrepreneurship]], [[Burnout]], [[Hiring]], [[Relationships]], [[Fundraising]], [[Parenting]], [[Leadership]], [[Work-life balance]], [[Product-market fit]], [[Habits]], [[Motivation]], [[Company culture]], [[Purpose]], [[Feedback]]
+[[Entrepreneurship]], [[Hiring]], [[Resilience]], [[Product-market fit]], [[Parenting]], [[Work-life balance]], [[Burnout]], [[Leadership]], [[Relationships]], [[Feedback]], [[Habits]], [[Happiness]], [[Fundraising]], [[Motivation]], [[Company culture]]

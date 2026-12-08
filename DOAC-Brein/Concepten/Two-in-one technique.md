@@ -17,4 +17,4 @@ afleveringen: 1
 - **Spiegelen en overnemen van de leiding in een gesprek**: Spiegel houding (handen, voeten) en emotie van de ander. → Spiegel net genoeg tot de ander jou begint te spiegelen. → Neem de leiding en open 'ramen' van kwetsbaarheid. → Gebruik two-in-one om dieper te gaan. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `42:32`
 
 ## Verwant
-[[Perception]], [[Coercion]], [[Ego]], [[Geopolitics]], [[Sales]], [[Action]], [[Public, private and secret life]], [[Intuition]], [[Mirroring]], [[Training]], [[Motivation]], [[Customer lifetime value]], [[Time]], [[Parenting]], [[Career]]
+[[Action]], [[Nuclear weapons]], [[Family]], [[Moral flexibility]], [[Recruitment]], [[Geopolitics]], [[RICE]], [[Messaging and narrative]], [[Time]], [[Mirroring]], [[Identity]], [[Sales]], [[Entrepreneurship]], [[Perspective]], [[Espionage]]

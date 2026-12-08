@@ -21,4 +21,4 @@ afleveringen: 1
 - **Je omgeving en binnenste kring herzien**: Vraag: aan wie ben ik het meest blootgesteld? → Bepaal wie energie geeft en wie chaos brengt. → Verplaats chaotische personen naar de rand van je kring, zonder drama. → Controleer elke paar jaar of mensen nog passen bij wie ze nu zijn. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `27:22`
 
 ## Verwant
-[[Cortisol]], [[Emotional regulation]], [[Mental health]], [[Relationships]], [[Exercise]], [[Risk]], [[Communication]], [[Motivation]], [[Boundaries]], [[Body language]], [[Parenting]], [[Victimhood]], [[Conflict resolution]], [[Leadership]], [[Integrity]]
+[[Standards]], [[Labeling theory]], [[Mental health]], [[Risk]], [[Eye contact]], [[Relationships]], [[Responsibility]], [[Paralinguistics]], [[Therapy]], [[Accountability]], [[Lie detection]], [[Conflict resolution]], [[Screen time]], [[Identity]], [[Compound interest]]

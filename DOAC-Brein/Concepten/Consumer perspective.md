@@ -16,4 +16,4 @@ afleveringen: 1
 - Hij weigerde te weten hoe een plaat wordt gemaakt zodat hij als gewone luisteraar kon blijven oordelen; hij is geen producer maar kan wel hits herkennen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `31:53`
 
 ## Verwant
-[[Rehabilitation]], [[Mental health]], [[Fame]], [[Sunk cost]], [[Grief]], [[Exercise]], [[Artificial intelligence]], [[Talent scouting]], [[Risk]], [[Intuition]], [[Customer insight]], [[Sleep]], [[Courage]], [[Authenticity]], [[Parenting]]
+[[Authenticity]], [[Persistence]], [[Television]], [[Mental health]], [[Differentiation]], [[Negotiation]], [[Debt]], [[Sleep]], [[Music industry]], [[Curiosity]], [[Risk]], [[Therapy]], [[Legacy]], [[Responsibility]], [[Intellectual property]]

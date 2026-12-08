@@ -26,4 +26,4 @@ afleveringen: 2
 - Op de derde dag van een cocaine-binge met lachgas was de psychose het heftigst. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `1:05:36`
 
 ## Verwant
-[[Resentment]], [[Therapy]], [[Alcohol]], [[Racism]], [[Acceptance]], [[Male emotional expression]], [[Authenticity]], [[Sleep deprivation]], [[Creativity]], [[Trauma]], [[Resilience]], [[Escapism]], [[Mental health stigma]], [[Adverse childhood experiences]], [[Vulnerability]]
+[[Therapy]], [[Resentment]], [[Labeling theory]], [[Authenticity]], [[Adverse childhood experiences]], [[Male emotional expression]], [[Vulnerability]], [[Sleep deprivation]], [[Role models]], [[Self-medication]], [[Identity]], [[Entrepreneurship]], [[Assimilation]], [[Trauma]], [[Alcohol]]

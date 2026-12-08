@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 19
 ---
 # Work ethic
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 19 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hard werken moet een dagelijkse levensstijl zijn, geen aan/uit-knop; dan is wedstrijddag geen grote verschuiving. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]]
@@ -19,6 +19,8 @@ afleveringen: 17
 - Khan kreeg van zijn ouders het idee dat privilege verantwoordelijkheid betekent: hard werken en iets teruggeven. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]]
 - Een niet-aflatend trainingsethos dat hij als kind van zijn vader leerde en nooit losliet. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]]
 - Overwerken om te bewijzen dat ze erbij hoort; ze denkt niet dat het gevoel van 'het is genoeg' ooit komt. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]]
+- Een beetje harder werken dan anderen geeft een onevenredig voordeel en is volledig te beheersen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
+- Blijven opdagen en werk verzetten houdt een carrière spannend; het wordt een gewoonte als tandenpoetsen. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
 - Elke training 100% en extra werk als het niet genoeg voelt. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
 - Grote kunstenaars werken keihard en voortdurend; een gids is Eminem die dag en nacht schrijft. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 - Echt hard werk is fysiek zwaar werk zoals bouw; kinderen moeten dat zien om hun eigen inzet te leren. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
@@ -40,6 +42,9 @@ afleveringen: 17
 - **Ga trainen of bewegen ook als je er geen zin in hebt.** — De opbrengst na afloop is voor hem de beloning. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `18:32`
 - **Neem vrij van werk en geniet van tijd met je gezin en reizen als je dat kunt.** — Hij voelt altijd dat hij moet werken; dankbaarheid helpt. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `1:38:58`
 - **Wees aanwezig waar je gewenste vakgebied zich afspeelt, ook onbetaald.** — Je moet er zijn op het juiste moment; zo kwam zij in contact met Jay Brown. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `26:39`
+- **Werk een beetje harder dan de rest.** — Het is volledig te beheersen en geeft een onevenredig voordeel. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `02:00:23`
+- **Leer je kinderen eerlijk, loyaal en vriendelijk te zijn en hard te werken.** — Dit zijn de dingen die je kunt controleren, in tegenstelling tot lengte of talent. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `02:00:23`
+- **Blijf elke dag opdagen en jezelf uitdagen.** — Wie stopt met proberen wordt de volgende dag saai. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:12:37`
 - **Train altijd op 100% en doe extra als de training niet genoeg voelde.** — Dit onderscheidt hem van anderen naast genetica. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `59:19`
 - **Werk fysiek hard om te leren wat echt werk is en laat je kinderen eerst echte banen doen.** — Kinderen moeten hard werk en zelfstandigheid leren. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `09:14`
 
@@ -89,6 +94,11 @@ afleveringen: 17
 - Het hustle-verhaal (stage, sneakerwinkel, vergaderruimtes binnendringen) komt voort uit haar vluchtelingenachtergrond en is de echte reden dat ze nu waar is. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `1:16:41`
 - Je moet het hele werk liefhebben, niet alleen de glamourzijde; mensen zijn jaloers op wat je hebt, niet op hoe je het kreeg (tien uur per dag grappen schrijven). — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `14:31`
 - Geluk wordt te star bekeken: Margot Robbie's 'geluk' wordt gezien als schoonheid maar niet haar acteerwerk; Oppenheimer's IQ en erfelijke werkethiek heet geen geluk. Werkethiek is deels erfelijk, dus wees milder voor jezelf en anderen. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `58:52`
+- Hard werken is controleerbaar en geeft een onevenredig voordeel, maar het is niet sexy omdat mensen trucjes willen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `02:04:32`
+- Hij werkte vanaf zijn 13e en gaf nooit om geld; het ging hem om de ervaring van werken, mogelijk omdat hij zijn vader wilde navolgen. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `14:28`
+- Faam is leuk, maar trots haalt hij uit het werk zelf en uit onverwachte momenten zoals de spiegelsketch met Mick Jagger, die hij noodgedwongen als laatste idee pitchte. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:06:15`
+- Een carrière blijft fris door te blijven opdagen, jezelf uit te dagen met nieuwe projecten (kerstalbum, kinderboeken) en elke dag te vragen wat je kunt doen; dat wordt een gewoonte. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:12:37`
+- Fallon gelooft dat tv en entertainment blijven bestaan, omdat mensen een scherm en een uitlaatklep willen; hij ziet geen volgende golf en wil de talkshow zo lang doen als er een publiek is. ⚠️ — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:27:14`
 - Wat niet onderhandelbaar is, is commitment: rennen, vechten en teamgeest, ongeacht de positie die hij speelt. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `58:18`
 - Hij traint altijd op 100% en doet extra als de training niet genoeg was. Hij oefent afwerken en passes in de laatste derde juist als hij moe is, zodat zijn lichaam en brein in de laatste 20 minuten blijven werken. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `59:19`
 - Hij wil de club laten winnen, geen individuele prijzen; hij zei nooit dat hij het assistrecord of speler van het seizoen wilde worden. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `1:09:43`
@@ -98,4 +108,4 @@ afleveringen: 17
 - Als kind wist hij dat hij nooit meer klusjes zou doen zodra hij een dollar verdiende; zijn moeder zorgde dat hij en zijn zus klusjes deden terwijl zij werkte. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `08:44`
 
 ## Verwant
-[[Resilience]], [[Grief]], [[Parenting]], [[Mental health]], [[Authenticity]], [[Exercise]], [[Creativity]], [[Leadership]], [[Social media]], [[Role model]], [[Ambition]], [[Work-life balance]], [[Happiness]], [[Communication]], [[Identity]]
+[[Resilience]], [[Parenting]], [[Grief]], [[Mental health]], [[Authenticity]], [[Creativity]], [[Social media]], [[Exercise]], [[Leadership]], [[Role model]], [[Ambition]], [[Communication]], [[Work-life balance]], [[Happiness]], [[Focus]]

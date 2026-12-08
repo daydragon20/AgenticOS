@@ -14,4 +14,4 @@ afleveringen: 2
 - Hij nam zorgvuldig zorg voor de portier van zijn gebouw met cadeaus en fooien; dat netwerk waarschuwde hem toen de politie zijn appartement had afgeluisterd. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `43:48`
 
 ## Verwant
-[[Happiness]], [[Entrepreneurship]], [[Fame]], [[Delegation]], [[Relationships]], [[Innovation]], [[Executive coaching]], [[Intrinsic motivation]], [[Founder-led company]], [[Media literacy]], [[Validation]], [[Communication]], [[Motivation]], [[Fundraising]], [[Parenting]]
+[[Entrepreneurship]], [[Happiness]], [[Cryptocurrency]], [[Authenticity]], [[Founder-led company]], [[Focus]], [[Scaling]], [[Vulnerability]], [[Media literacy]], [[Self-doubt]], [[Habit]], [[Layoff]], [[Relationships]], [[Validation]], [[Product-market fit]]

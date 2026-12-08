@@ -13,4 +13,4 @@ afleveringen: 1
 - Het 'tall girl problem': naarmate vrouwen hoger opklimmen in opleiding en werk, wordt de pool van mannen die minstens zo opgeleid en bemiddeld zijn kleiner. Veel mannen onderaan worden onzichtbaar, veel vrouwen concurreren om een klein topsegment, dat commitment-averse is. Dat voedt wederzijdse wrok. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `58:28`
 
 ## Verwant
-[[Relationships]], [[Fertility window]], [[Mating market]], [[Loneliness]], [[Learning by teaching]], [[Communication]], [[Motivation]], [[Hypergamy]], [[Authenticity]], [[Pornography]], [[Gender differences]], [[Self-trust]], [[Morning routine]], [[Imposter syndrome]], [[Embodiment]]
+[[Learning by teaching]], [[Authenticity]], [[Status]], [[Male sedation hypothesis]], [[Habit formation]], [[Dating apps]], [[Mating market]], [[Relationships]], [[Social skills]], [[Trade-offs]], [[Young male syndrome]], [[Communication]], [[Regret]], [[Imposter syndrome]], [[Anxiety cost]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Een stijgende creatinine in een bloedtest door creatinegebruik is meestal een vals alarm: bij ongeveer 99 van de 100 keer zijn de nieren in orde, en gerandomiseerde studies tonen geen nierschade. Een hoog vlees- of watertekort kan creatinine ook verhogen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `08:13`
 
 ## Verwant
-[[Sarcopenia]], [[Vegetarian diet]], [[Circadian rhythm]], [[Rehabilitation]], [[Creatine]], [[Aging]], [[Concussion]], [[Alzheimer's disease]], [[Sleep deprivation]], [[Lean mass]], [[Bone density]], [[Protein]], [[Cardiovascular exercise]], [[Kidney function]], [[Inflammation]]
+[[Creatine monohydrate]], [[Loading phase]], [[Sleep deprivation]], [[Habit formation]], [[Concussion]], [[Circadian rhythm]], [[Bone density]], [[Microdosing]], [[Vegetarian diet]], [[Brain bioenergetics]], [[Kidney function]], [[Cognition]], [[Creatine]], [[ATP]], [[Menopause]]

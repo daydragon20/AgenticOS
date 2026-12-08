@@ -1,16 +1,18 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 7
 ---
 # Weight loss
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Afvallen komt volgens James neer op energiebalans, niet op toxines of een wondermethode. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]]
 - Beweging helpt vooral gewichtstoename en terugval voorkomen, minder het snel afvallen. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]]
 - Duurzaam, klein en geleidelijk afvallen zonder meer honger te krijgen; crashdiëten leiden tot jojo-effect. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]]
 - Zij verloor ongeveer 35 kilo in 2020 door werk te laten vallen, 2 tot 2,5 uur per dag te trainen, hoog eiwit zelf te koken en emotioneel werk. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
+- Voeding doet ongeveer 80% van het werk, beweging ongeveer 20% (heuristiek). — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
+- Volgens Ede hangt vetverlies af van lage insuline: zonder lage insuline verbrand je geen vet. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
 
 ## Advies
 - **Begin met het principe, niet met een methode: eet iets minder dan je verbrandt.** — Alle diëten zijn verpakkingen van het calorietekort; het principe leren maakt je onafhankelijk. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `31:54`
@@ -23,6 +25,7 @@ afleveringen: 5
 - **Maak een jaar van gezondheid met een publiek doel zodat je verantwoordelijk bent.** — Zo bleef ze verantwoordelijk, en zonder werkstress lukte volhouden. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:02:06`
 - **Zoek een motivatie groter dan jezelf als gewichtsverlies telkens mislukt.** — Na 20 mislukte pogingen werkte het pas met die motivatie. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `58:31`
 - **Luister naar je innerlijke gevoel ook als je team het afraadt.** — Haar team adviseerde zijn miljoenenniche te behouden, maar ze wist dat ze ongezond at. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:00:02`
+- **Pak afvallen vooral via je dieet aan en gebruik beweging als aanvulling.** — Dieet bepaalt ongeveer 80% van het effect en is makkelijker vol te houden dan wegtrainen. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:08:07`
 
 ## Inzichten
 - Eenheidsplannen laten mensen falen en zichzelf de schuld geven, terwijl het plan niet bij hen paste; veel mensen gaven hun ambities op door verkeerd advies. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `29:21`
@@ -50,10 +53,14 @@ afleveringen: 5
 - Na haar gewichtsverlies vreesde men dat ze minder grappig zou zijn, maar Senior Year werd in 10 dagen op ongeveer 89 miljoen Netflix-accounts bekeken; haar comedy hangt van meer af dan lichaamsbouw. Sommige mensen reageren negatief op verandering omdat het hen confronteert met hun eigen keuzes. ⚠️ — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:13:33`
 - Haar vader overleed aan een hartaanval met diabetescomplicaties, kort na Pitch Perfect 1; ze zag dat ze dezelfde route opging. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:14:34`
 - Na het afvallen kreeg ze veel positieve aandacht (deuren die opengehouden werden, boodschappen gedragen) wat ze zag als 'positief vooroordeel' voor aantrekkelijke mensen; ze vond het moeilijk om niet van die validatie te gaan houden. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:16:09`
+- Bij beginners die thuis met twee dumbbells van 10-20 lb (4,5-9 kg) trainen, twee keer per week 20 minuten, kun je in 6 maanden bij goede voeding 2-5 kg spier opbouwen en 5-7,5 kg vet verliezen. ⚠️ — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `18:02`
+- Een veelgemaakte fout bij afvallen is 'perfect of mislukt': een cheeseburger maakt je dieet niet kapot en kan zelfs herstel helpen. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:03:31`
+- Afvallen is ongeveer 80% voeding en 20% beweging. Door de 'constrained energy hypothesis' (Pontzer) compenseert het lichaam extra beweging; en een donut van 300 kcal eet je in 5 seconden, terwijl je gemiddeld 100-150 kcal per mijl verbrandt, dus je kunt een slecht dieet niet wegtrainen. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:07:06`
+- Je kunt geen vet verbranden als insuline te hoog is; als je niet in ketose bent, ziet het brein de lichaamsvetvoorraad niet als beschikbare energie en blijft het om koolhydraten vragen. Vetverlies hangt dus aan insuline, niet alleen aan calorieën. ⚠️ — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:29:14`
 
 ## Protocollen
 - **Afvallen met het principe**: Schat je dagelijkse energieverbruik. → Eet ongeveer 15 procent minder. → Stel een eiwitdoel. → Werkt het niet, dan zit je nog te hoog; word je zwaarder, dan heb je het gemist. → Leer begrijpen hoe het werkt zodat je coach overbodig wordt. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `31:54`
 - **Rebels gezondheidsjaar 2020**: Kies 2020 als het jaar van gezondheid en neem geen werk aan. → Maak het publiek op Instagram voor verantwoording. → Bel elke twee weken een arts die emoties en lichaam koppelt en verwerk emoties. → Train 2 tot 2,5 uur per dag. → Kook zelf en eet hoog-eiwit. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:02:06`
 
 ## Verwant
-[[Sleep]], [[Dopamine]], [[Aging]], [[Inflammation]], [[Insulin]], [[Strength training]], [[Circadian rhythm]], [[Protein]], [[Brazilian jiu-jitsu]], [[Expectation]], [[Personal training]], [[Validation]], [[Income satiety]], [[Sunk cost fallacy]], [[Consistency]]
+[[Sleep]], [[Insulin]], [[Protein]], [[Intermittent fasting]], [[Anxiety]], [[Dopamine]], [[Strength training]], [[Aging]], [[Inflammation]], [[Circadian rhythm]], [[Gut microbiome]], [[Ultra-processed food]], [[Longevity]], [[Creatine]], [[Caffeine]]

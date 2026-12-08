@@ -21,4 +21,4 @@ afleveringen: 2
 - McLeod's eigen patroon: relaties van twee tot zes weken, afgebroken zodra iets 'fout' voelde, omdat zijn fantasie van een relatie die altijd sexy en fijn is kapot was. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `44:33`
 
 ## Verwant
-[[Word of mouth]], [[Product-market fit]], [[Failure]], [[Hiring]], [[Idea filtering]], [[Deathbed test]], [[Retail]], [[Exit strategy]], [[Mindfulness]], [[Purpose]], [[Relationships]], [[Innovation]], [[Delegation]], [[Grief]], [[Exercise]]
+[[Product-market fit]], [[Hiring]], [[Failure]], [[Word of mouth]], [[Pattern recognition]], [[Gratitude]], [[Retail]], [[Behavioral economics]], [[Employee retention]], [[Risk taking]], [[Curiosity]], [[Relationships]], [[Deathbed test]], [[Lifetime value]], [[Management]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - B5 heeft kracht over slaap: 400 mg gaf haar en patienten rusteloze benen, agitatie en slapeloosheid, terwijl B100 (100 mg elk) wel hielp. Te veel of te weinig geeft hetzelfde effect: slechter slapen. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `58:08`
 
 ## Verwant
-[[Sleep apnea]], [[Circadian rhythm]], [[Supplements]], [[Narcolepsy]], [[Sleep]], [[Fermented food]], [[Headache]], [[Acetylcholine]], [[Vitamin D]], [[Sunlight exposure]], [[Deep sleep]], [[Gut microbiome]], [[Probiotic]], [[Gestational diabetes]], [[Choline acetyltransferase]]
+[[Vitamin D]], [[Acetylcholine]], [[Deep sleep]], [[Sleep]], [[Choline acetyltransferase]], [[Probiotic]], [[Gestational diabetes]], [[Circadian rhythm]], [[Gut microbiome]], [[Headache]], [[Autonomic nervous system]], [[Infrared light]], [[Sunlight exposure]], [[Coenzyme A]], [[Supplements]]

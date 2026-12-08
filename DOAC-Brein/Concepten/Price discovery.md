@@ -13,4 +13,4 @@ afleveringen: 1
 - Venture- en private-equityfondsen houden recordhoeveelheden onverkochte oude investeringen (een tienjarig VC-fonds heeft nog 70% van wat het investeerde), omdat ze geen prijsontdekking willen. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `55:58`
 
 ## Verwant
-[[Healthcare stocks]], [[Free cash flow]], [[Token routing]], [[Circular financing]], [[Neocloud]], [[Total factor productivity]], [[Nvidia]], [[Commodity prices]], [[Reserve currency]], [[Retirement savings rate]], [[Sports betting]], [[Cost of capital]], [[Labor market AI impact]], [[Kessler effect]], [[Credit spread]]
+[[Labor market AI impact]], [[Retirement savings rate]], [[Cost of capital]], [[Recession]], [[Open-weight model]], [[Circular financing]], [[Sports betting]], [[Commodity prices]], [[Total factor productivity]], [[PEG ratio]], [[Cash vs bonds]], [[Nvidia]], [[Credit spread]], [[Yield curve]], [[Neocloud]]

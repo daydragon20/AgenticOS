@@ -14,4 +14,4 @@ afleveringen: 1
 - Het positieve verhaal 'het is geweldig, iedereen is aardig' van vrouwen in de industrie noemt ze grooming; wie de industrie aanprijst, moet een kanttekening plaatsen. ⚠️ — [[0248 - Mia Khalifa's Heart Breaking Reality Of Being Controlled By The Adult Ind]] `38:35`
 
 ## Verwant
-[[People pleasing]], [[Relationships]], [[Loneliness]], [[Boundaries]], [[Internalized racism]], [[Colorism]], [[Anxiety]], [[Adult entertainment industry]], [[Resilience]], [[Shame]], [[Confidence]], [[Childhood experiences]], [[Therapy]], [[Instinct]], [[Entrepreneurship]]
+[[Colorism]], [[Contracts]], [[People pleasing]], [[Therapy]], [[Relationships]], [[Social media]], [[Self-forgiveness]], [[Childhood experiences]], [[Entrepreneurship]], [[Anxiety]], [[Internalized racism]], [[Adult entertainment industry]], [[Shame]], [[Social anxiety]], [[Instinct]]

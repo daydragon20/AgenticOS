@@ -21,4 +21,4 @@ afleveringen: 2
 - **Eerste jaar bootstrap-verkoop (Amoruso's methode)**: Koop dingen voor een lage prijs (thrift, eBay-fouten zoals verkeerd gespelde merknamen). → Verkoop ze voor meer dan je betaalde. → Geef de winst niet uit maar stop alles terug in het bedrijf. → Verbeter copy, styling en foto's en leer van concurrenten. → Ga na een tijd naar eigen site en schaal met curatie op vakbeurzen op basis van klantkennis. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `52:24`
 
 ## Verwant
-[[Authority]], [[Intuition]], [[Imposter advantage]], [[Valuation]], [[Leadership]], [[Imposter syndrome]], [[Resilience]], [[Hoffman process]], [[Magical thinking]], [[Self-criticism]], [[Venture capital]], [[ADHD]], [[Pre-existing condition]], [[Product-market fit]], [[Rebellion]]
+[[Product validation]], [[Hoffman process]], [[ADHD]], [[Imposter advantage]], [[Product-market fit]], [[Venture capital]], [[Magical thinking]], [[Brand]], [[Bootstrapping]], [[Self-criticism]], [[Imposter syndrome]], [[Rebellion]], [[Valuation]], [[First principles thinking]], [[Hiring]]

@@ -26,4 +26,4 @@ afleveringen: 2
 - Lichaamsverandering na kinderen zorgt voor onuitgesproken angst over aantrekkelijkheid; door het uit te spreken verdwijnt het probleem vaak meteen. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:26:04`
 
 ## Verwant
-[[Attention]], [[Stress]], [[Anticipation]], [[Memory]], [[Optimism bias]], [[Relationships]], [[Innovation]], [[Misinformation]], [[Exercise]], [[Sense of control]], [[Optimism]], [[Risk]], [[Uncertainty]], [[Explanatory style]], [[Investing]]
+[[Attention]], [[Stress]], [[Gratitude]], [[Choice rationalization]], [[Common ground]], [[Behavioral design]], [[Optimism]], [[Investing]], [[Risk]], [[Relationships]], [[U-shape of happiness]], [[Storytelling]], [[Hedonic adaptation]], [[Exploration vs exploitation]], [[Pygmalion effect]]

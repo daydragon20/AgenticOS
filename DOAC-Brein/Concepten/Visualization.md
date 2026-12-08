@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Visualization
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een race of doel levendig met alle zintuigen voor je zien, inclusief tegenslagen en herstel, zodat je voorbereid bent en gelooft dat het kan. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -15,6 +15,8 @@ afleveringen: 8
 - Wat je voelt komt door de beelden die je in je hoofd maakt en de woorden die je tegen jezelf zegt. — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]]
 - Jezelf op het podium zien en echt geloven in je doel, praktisch opgevat als stuurmiddel, niet bovennatuurlijk. — [[0186 - Christian Horner The Truth Behind Red Bull Racing's Success!]]
 - Je moet winnen kunnen voor je zien; hij bezocht huizen die hij zich nog niet kon veroorloven en zag zijn dromen vooraf. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]]
+- Doelen voorstellen helpt, maar het is nuttiger de brein- en lichaamstoestand te leren die bij het werk past. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]]
+- Mentaal 'drillen': de walk-out 10.000 keer in je hoofd doen, plus opschrijven wat je wilt en dat herlezen. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 
 ## Advies
 - **Bekijk een nieuwe carrière of rol vanuit enthousiasme, niet vanuit angst.** — Onzekerheid is eng; focus op wat je kunt winnen maakt de stap haalbaar. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `33:15`
@@ -27,6 +29,8 @@ afleveringen: 8
 - **Verander het beeld in je hoofd van iets dat je wilt vermijden.** — Hoe je je voelt over eten komt uit de beelden in je hoofd. — [[0154 - World Leading Therapist 3 Simple Steps To Remove Your Negative Thoughts M]] `1:03:37`
 - **Visualiseer je winst en laat niemand je droom blokkeren.** — Wat je in je geest ziet kun je laten gebeuren; wie niet kan visualiseren wint niet. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `31:03`
 - **Droom groot en egoïstisch.** — Dromen kosten niets en je kunt anderen alleen helpen als je zelf 100% bent. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `40:55`
+- **Schrijf op wat je wilt bereiken en lees het regelmatig.** — Het is geen woo-woo; het zet je mindset vast en tegengaat dat je in negatieve verhalen en complotdenken schiet. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `37:20`
+- **Doe mentale 'drills': beleef belangrijke momenten vele malen in gedachten.** — Als het zover is voelt het normaal en kost het minder angst. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `35:18`
 
 ## Inzichten
 - Zelfvertrouwen komt uit een bank van herinneringen. Als je er niet bewust voor kiest, pak je makkelijk de mislukkingen en voed je twijfel; we denken in beelden, dus een herinnerd falen speelt zich weer af in je hoofd. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `22:24`
@@ -47,6 +51,8 @@ afleveringen: 8
 - Wie niet kan zien dat hij wint, wint niet. Hij stelt dat 99% van de mensen is geprogrammeerd om niet te winnen en dat angst vaak is aangeleerd, juist voor succes en onafhankelijkheid. ⚠️ — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `31:03`
 - Dromen leren is het eerste wat hij zijn zoon vraagt; dromen moeten groot en egoïstisch zijn omdat je anderen niet kunt helpen als je zelf niet 100% bent. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `39:54`
 - Hij voelt zich op dit moment achter op zijn schema; hij wil mode terug, 100 acres met studio, schoolgebouwen en een Web3-cultuur die creatiever is. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `1:28:11`
+- Doelen visualiseren helpt, maar je kent het eindpunt vaak niet; belangrijker is leren welke brein- en lichaamstoestand bij het werk past. Huberman sluit zijn ogen drie minuten en volgt zijn ademhaling voor hij gaat schrijven. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:03:16`
+- Doelen aan mensen vertellen werkt als je er verantwoordelijkheid of angst door voelt, maar kan gevaarlijk zijn omdat sociale goedkeuring al een beloning geeft zodat je het niet meer doet. Of tegenstand motiveert is onduidelijk; je hebt waarschijnlijk zowel angst of competitie als plezier in het vak nodig. ⚠️ — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:03:46`
 
 ## Protocollen
 - **Visualisatie voor een prestatie**: Ga liggen en ontspan om je geest leeg te maken; dat maakt scherp zien makkelijker → Neem een vaste tijd, 2 tot 15 minuten → Zie jezelf het plan perfect uitvoeren met alle zintuigen → Visualiseer alle varianten: elke baan, tegenwind, rugwind, regen, vertraagde start → Zie ook dat je iets laat mislukken (slechte start) en herstelt → Zie jezelf winnen van achteren én van voren → Eindig met het beeld dat het gebeurt zoals je het wilt, zodat je gelooft dat het kan — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `34:18`
@@ -54,6 +60,7 @@ afleveringen: 8
 - **Visualisatie voor een doel (Anna Hemmings)**: Ga liggen en ontspan eerst; hoe meer je je hoofd leegmaakt, hoe helderder je ziet. → Reserveer bewust 2, 5 of 15 minuten. → Zie het hele doel van begin tot einde, uitgevoerd zoals je wilt. → Zie alle omstandigheden: elke baan, tegenwind, meewind, regen, gedwongen start, een slechte start. → Zie jezelf herstellen en winnen van achter en van voren. → Zorg dat alle zintuigen betrokken zijn en dat het levendig is. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] `28:26`
 - **Visualiseer de brug van bakstenen**: Kies een groot doel (bijvoorbeeld de London Marathon) → Visualiseer niet alleen de finish maar de moeilijke tussenstappen (schoenen kopen, vriend om advies, eerste training, regenrun) → Beeld ook offers en obstakels uit (vroeg opstaan, nee zeggen, kramp) — [[0108 - Mel Robbins This One Hack Will Unlock Your Happier Life]] `1:27:55`
 - **Visualisatie van het proces**: Ga zitten en sluit je ogen. → Zie jezelf het proces uitvoeren (bewegen, spreken, energie). → Zie geen applaus of uitslag. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `47:35`
+- **Mentaal drillen van de walk-out**: Kies het moment (bijvoorbeeld de walk-out of de start van het gevecht). → Beleef het keer op keer in gedachten, als technische herhaling. → Stel jezelf bij elke herhaling voor dat je ervan geniet. → Schrijf een korte zin op over wat je wilt en lees die af en toe. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `35:18`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Purpose]], [[Self-esteem]], [[Limiting belief]], [[Growth mindset]], [[Vulnerability]], [[Trust]], [[Identity]], [[Strengths]], [[Sleep]], [[Work-life balance]], [[Entrepreneurship]], [[Personal responsibility]], [[Addiction]]
+[[Resilience]], [[Sleep]], [[Leadership]], [[Addiction]], [[Social media]], [[Purpose]], [[Therapy]], [[Motivation]], [[Self-esteem]], [[Emotional regulation]], [[Anxiety]], [[Fear]], [[Stress]], [[Parenting]], [[Vulnerability]]

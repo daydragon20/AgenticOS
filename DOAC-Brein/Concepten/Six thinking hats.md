@@ -19,4 +19,4 @@ afleveringen: 1
 - **Zes denkhoeden**: Wit: feiten en data → Rood: gevoel en buik → Zwart: risico en wat kan misgaan → Geel: optimisme en wat kan goed gaan → Groen: nieuwe mogelijkheden en derde opties → Blauw: overzicht en besluit — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `22:15`
 
 ## Verwant
-[[Gut-brain axis]], [[Neuroplasticity]], [[Circadian rhythm]], [[Memory]], [[Explanation effect]], [[Mindfulness]], [[Purpose]], [[Reticular activating system]], [[Exercise]], [[Procrastination]], [[Motivation]], [[Sleep]], [[Alzheimer's disease]], [[Sugar]], [[Cognitive types]]
+[[Mindset]], [[Sugar]], [[Limiting beliefs]], [[BDNF]], [[Microbiome]], [[Vitamin D]], [[Subvocalization]], [[Sleep]], [[Self-worth]], [[Dominant question]], [[Omega-3]], [[Environment]], [[Procrastination]], [[Longevity]], [[Zeigarnik effect]]

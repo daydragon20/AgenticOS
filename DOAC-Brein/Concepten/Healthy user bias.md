@@ -23,4 +23,4 @@ afleveringen: 2
 - Als twee experts het oneens zijn, kunnen leken niet beoordelen wie gelijk heeft. Daarom zet zijn team elke maand onderzoek om naar gewone taal. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `2:03:20`
 
 ## Verwant
-[[Exercise]], [[Ketogenic diet]], [[Visceral fat]], [[Sleep]], [[Caffeine]], [[Gut microbiome]], [[Sauna]], [[Cortisol]], [[Circadian rhythm]], [[Neuroplasticity]], [[Mental health]], [[Added sugar]], [[Nutritional psychiatry]], [[Bliss point]], [[Melatonin]]
+[[Sleep]], [[Gut microbiome]], [[Visceral fat]], [[Exercise]], [[Caffeine]], [[Ketogenic diet]], [[Cholesterol]], [[Mediterranean diet]], [[Mental health]], [[Habituation]], [[Nutrient density]], [[Circadian rhythm]], [[Attachment style]], [[Childhood trauma]], [[Bliss point]]

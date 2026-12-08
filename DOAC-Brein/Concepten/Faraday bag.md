@@ -13,4 +13,4 @@ afleveringen: 1
 - **Gebruik een Faraday-zak voor je telefoon bij gevoelige afspraken.** — Het gaat vooral om locatiegegevens en wie met wie is, minder om afluisteren. — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `1:02:50`
 
 ## Verwant
-[[Data breach]], [[Session cookie]], [[Parental monitoring]], [[Artificial intelligence]], [[Two-factor authentication]], [[VLAN]], [[Mobile advertising ID]], [[Sextortion]], [[Identity theft]], [[Wi-Fi security]], [[Data broker]], [[Remote access trojan]], [[Rolling code]], [[Zero-day exploit]], [[Hardware security key]]
+[[Two-factor authentication]], [[Mobile advertising ID]], [[Spyware]], [[Rolling code]], [[Identity theft]], [[Online grooming]], [[Parental monitoring]], [[Credit freeze]], [[Data broker]], [[Zero-day exploit]], [[Digital footprint]], [[Artificial intelligence]], [[Internet of things]], [[Data breach]], [[Session cookie]]

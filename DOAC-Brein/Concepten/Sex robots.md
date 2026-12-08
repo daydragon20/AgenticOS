@@ -13,4 +13,4 @@ afleveringen: 1
 - AI plus seksrobots zou mannen relaties met algoritmes en poppen laten aangaan; de industrie zou binnen vijf tot zes jaar groter zijn dan de Amerikaanse bioscoopomzet. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `17:12`
 
 ## Verwant
-[[Self-improvement]], [[Culture]], [[Alcohol]], [[Mental health]], [[Online dating]], [[Suicide]], [[Vocational training]], [[Relationships]], [[Purpose]], [[Misinformation]], [[Exercise]], [[Loneliness]], [[Artificial intelligence]], [[Frugality]], [[Gender]]
+[[Grit]], [[Frugality]], [[Dating]], [[Mental health]], [[Workplace relationships]], [[Deaths of despair]], [[Addiction]], [[Vocational training]], [[Investing]], [[Intergenerational inequality]], [[Third places]], [[Relationships]], [[Online dating]], [[Gender]], [[Social media]]

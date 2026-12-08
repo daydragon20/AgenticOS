@@ -24,4 +24,4 @@ afleveringen: 1
 - Voedsel is volgens Lustig een substraat dat groei of verbranding bevordert; ultrabewerkt voedsel remt groei (lagere lengte in populaties met veel UPF) en door fructose ook verbranding, dus is het geen voedsel maar een toxine. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:17:56`
 
 ## Verwant
-[[Cortisol]], [[Corporate interference]], [[Added sugar]], [[Visceral fat]], [[Serotonin]], [[Microbiome]], [[Fiber]], [[Endocrine disruptors]], [[Amygdala]], [[Glucose]], [[Obesogens]], [[Insulin resistance]], [[Artificial sweeteners]], [[Calorie]], [[Insulin]]
+[[Obesogens]], [[Microbiome]], [[Addiction]], [[Omega-3]], [[Fiber]], [[Calorie]], [[Amygdala]], [[Corporate interference]], [[Visceral fat]], [[Free will]], [[Added sugar]], [[Metabolic Matrix]], [[Serotonin]], [[Leptin]], [[Artificial sweeteners]]

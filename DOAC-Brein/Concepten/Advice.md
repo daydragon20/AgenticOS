@@ -12,4 +12,4 @@ afleveringen: 1
 - Advies is altijd bespoke, zoals een recept van een dokter: je kunt niet generiek zeggen 'geloof in jezelf' zonder iemands vaardigheid, aspiraties en mindset te kennen. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:33:42`
 
 ## Verwant
-[[Mental health]], [[Jealousy]], [[Purpose]], [[Education system]], [[Communication]], [[Hedonic adaptation]], [[Preventive therapy]], [[Authenticity]], [[Self-fulfilling prophecy]], [[Independence]], [[Building blocks]], [[Altruism]], [[Confidence]], [[Skill]], [[Narrative control]]
+[[Authenticity]], [[Control]], [[Social comparison]], [[Long-term success]], [[Human connection]], [[Social media]], [[Extrinsic motivation]], [[Online anonymity]], [[Loss of control]], [[Communication]], [[Regret]], [[Reality TV]], [[Anxiety]], [[Echo chamber]], [[Decoy effect]]

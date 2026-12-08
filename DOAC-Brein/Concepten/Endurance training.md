@@ -15,4 +15,4 @@ afleveringen: 1
 - Krachttraining vóór duurtraining laat je duurprestatie niet lijden, maar duurtraining eerst maakt je moe en verslechtert je krachttraining. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `2:12:12`
 
 ## Verwant
-[[Body recomposition]], [[Conditioning]], [[Precision nutrition]], [[First night effect]], [[Circadian rhythm]], [[Sleep restriction]], [[Performance anchor]], [[Adherence]], [[Creatine]], [[Carbohydrate]], [[Heart rate variability]], [[Digital twin]], [[Fall prevention]], [[Ketogenic diet]], [[Sleep extension]]
+[[Carbohydrate]], [[Strength training]], [[Allostatic load]], [[Heart rate variability]], [[VO2 max]], [[Sympathetic nervous system]], [[Vitamin D]], [[First night effect]], [[Sleep]], [[Hidden stressors]], [[Nervous system]], [[Fall prevention]], [[Longevity]], [[Respiratory rate]], [[Circadian rhythm]]

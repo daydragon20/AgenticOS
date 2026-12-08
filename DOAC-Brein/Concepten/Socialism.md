@@ -22,4 +22,4 @@ afleveringen: 2
 - Voorspelling 2028: AOC wint de presidentsverkiezing, omdat mensen wanhopig zijn over rekeningen, zorg en kinderopvang en minder om vrijheid geven; dit is zijn meningsvoorspelling. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:54:40`
 
 ## Verwant
-[[Artificial intelligence]], [[Wealth tax]], [[Campaign finance]], [[Robotics]], [[Mixed economy]], [[Lobbying]], [[Geopolitics]], [[Humanoid robot]], [[Universal basic income]], [[Data center]], [[Creative destruction]], [[Oil price]], [[Unemployment]], [[Income inequality]], [[Interregnum]]
+[[Wealth tax]], [[Artificial intelligence]], [[Drone warfare]], [[Lobbying]], [[Unemployment]], [[Campaign finance]], [[Robotics]], [[Geopolitics]], [[Middle-out economics]], [[Income inequality]], [[Interregnum]], [[Capitalism]], [[Universal basic income]], [[Strait of Hormuz]], [[Oil price]]

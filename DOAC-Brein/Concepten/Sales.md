@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 18
 ---
 # Sales
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - De kunst om anderen te overtuigen een actie te ondernemen; volgens Steven de belangrijkste vaardigheid in de wereld. — [[0071 - Extremely Honest Q&A]]
@@ -16,6 +16,7 @@ afleveringen: 14
 - Het vermogen om mensen te laten instemmen met je verzoek; ook de basis van leiderschap en marketing. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]]
 - Iemand overtuigen te kopen en hem als tevreden klant opzetten; het deel waar geld binnenkomt. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
 - Beter verkopen door perspectief, open vragen en emotionele boodschappen in plaats van scripts en kengetallen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
+- Wie niet kan verkopen krijgt Emma's geld niet; het is onuitbesteedbaar en essentieel voor founders. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
 - Verkopen is volgens Cuban de basisvaardigheid van elke ondernemer: je kent je product, geeft om de klant en helpt hem zijn doel te bereiken. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 - Zijn deur-tot-deurverkoop gaf hem het inzicht dat angst voor ongemakkelijke gesprekken de grootste rem is. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
@@ -31,6 +32,9 @@ afleveringen: 14
 - **Verkoop met tijd: bouw relaties in plaats van impulsaankopen.** — Minder leads nodig, betere kwalificatie. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:29:16`
 - **Laat de potentiële klant het product zo snel mogelijk ervaren of zich erin verbeelden, en gebruik verhalen.** — Mensen overtuigen zichzelf via mentale simulatie. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:08:51`
 - **Begin verkoopgesprekken met een open vraag in plaats van een script.** — Je leert de behoefte kennen en bouwt meer vertrouwen dan met kale cijfers of scripts. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `42:59`
+- **Nodig mensen uit in plaats van ze te overtuigen.** — Overtuigen toont een tekort; filteren maakt relaties en verkoop duurzaam. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:17:53`
+- **Verkoop je visie en strategie om topmensen aan te trekken.** — Goede mensen weten dat een founder alleen nergens komt. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:28:34`
+- **Zorg dat je kunt verkopen en je idee kunt overbrengen.** — Dit kun je niet uitbesteden en Emma investeert niet in founders die niet kunnen verkopen. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:16:40`
 - **Leer verkopen, bij voorkeur via deur-aan-deur of een callcenter.** — Elk nee brengt je dichter bij een ja en verkopen geeft een baan voor het leven. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `06:20`
 - **Beslis zelf of het antwoord klopt en verkoop het zelf.** — AI is niet slim en kan het probleem niet identificeren. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `44:39`
 - **Maak van afwijzingen een tel- en verzamelspel.** — Dan hinderen nee's niet meer en weet je dat het werkt. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:01:17`
@@ -65,6 +69,13 @@ afleveringen: 14
 - Voor een aankoop simuleren mensen mentaal hoe hun leven eruitziet met het product. Verhalen laten dat deel van de hersenen werken; bij autoverkoop is regel nummer één de klant zo snel mogelijk achter het stuur te krijgen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:08:17`
 - Spy education zet CIA-vaardigheden en -frameworks in voor ondernemers en CEO's om leiderschap, verkoop en omzet te verbeteren. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `04:42`
 - Verkopers oefenen vaak een script en de wet van de gemiddelden (100 bellen voor 12% conversie) in plaats van een open vraag als opening die de ander vanuit zijn realiteit laat praten. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `42:59`
+- Mindset 4: 'ik hoef niemand te overtuigen'. Overtuigen laat een gemis zien en vervreemdt; nodig uit en filter: wie kiest wil, blijft, en relaties en verkoop worden duurzamer. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:17:53`
+- Zakelijk verschuift men van transactioneel naar langdurige relaties; wie oprecht gemogen wordt blijft klant. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `2:10:15`
+- Eerlijk zijn over de zwakke punten van je eigen team bij een klant (de host) bouwde vertrouwen over jaren en leverde de deal op. Het is de lange termijn tactiek. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:36:15`
+- Ideeën blijven waardeloos als ze alleen in je hoofd bestaan; Emma belde honderden keren, stuurde brieven en bracht ze persoonlijk rond bij PR-bureaus in de West End. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `12:12`
+- Het idee voor Good American ontstond uit ergernis: ze werd voor endorsement-deals met equity betaald met een vaste fee terwijl de waarde van het bedrijf omhoogschoot (bij Pharrell), dus maakte ze zelf een bedrijf met een talent als aandeelhouder. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:00:31`
+- Wie niet kan verkopen krijgt Emma's investering niet: je kunt het niet uitbesteden. Haar pitch: schets het probleem, toon de unieke oplossing, geef een waardepropositie en de juiste prijs. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:16:40`
+- Topmensen aantrekken vraagt verkopen van een visie en strategie, omdat vroege equity weinig waard is; goede mensen weten dat een founder alleen nergens komt. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:28:34`
 - Verkopen leer je het best door deur-aan-deur of via callcenters: elk nee brengt je dichter bij een ja, je leert met bezwaren omgaan en snel reageren. Wie kan verkopen heeft een baan voor het leven. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `06:20`
 - Geen bedrijf is ooit zonder verkoop geslaagd; goede verkoop is iemand helpen met zijn doel, niet hem overhalen tegen zijn belang. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `06:52`
 - Wie een product kent, geeft om de klant en zijn belang begrijpt, is een goede verkoper; als je het product zelf geweldig vindt is verkopen eenvoudig. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `07:23`
@@ -76,7 +87,8 @@ afleveringen: 14
 ## Protocollen
 - **Sceptische klant overtuigen (Sullivan-deal)**: Ga persoonlijk langs en wacht tot de klant je ontvangt → Presenteer met feiten en cijfers wat het voor hem oplevert → Prijs het pakket als impulsaankoop: niet te veel, niet te weinig → Bied een risicovrije garantie (alleen betalen als de verkoop stijgt) → Bouw de relatie jarenlang uit — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `15:04`
 - **SADRAT voor klanten**: Spot: vind een potentiele klant. → Assess: beoordeel of hij een productieve, langdurige klant wordt (lifetime value, verwijzingen, reviews). → Develop: bouw de relatie en vertrouwen op. → Recruit: verkoop hem je product. → Handle: onderhoud de relatie. → Terminate: beeindig de relatie als het nodig is. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:10:34`
+- **Pitch voor een idee of investering**: Wees gepassioneerd over het onderwerp → Schets het probleem en waar het zit → Toon je unieke oplossing → Maak een waardepropositie → Bepaal de perfecte prijs → Laat zien hoe je het op een unieke manier bij de klant brengt — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:17:10`
 - **Nee-telmethode in verkoop**: Bepaal je ratio, bijvoorbeeld 300 nee's per 30 ja's → Stel een dagdoel van nee's (bijvoorbeeld 900 voor 90 verkopen) → Verzamel nee's zonder je ergens aan te storen → Meet alleen volume, niet het gevoel — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:01:17`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Work-life balance]], [[Entrepreneurship]], [[Creativity]], [[Hiring]], [[Purpose]], [[Identity]], [[Career]], [[Motivation]], [[Storytelling]], [[Deliberate practice]], [[Relationships]], [[Social comparison]], [[Self-awareness]]
+[[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Work-life balance]], [[Career]], [[Communication]], [[Hiring]], [[Purpose]], [[Empathy]], [[Parenting]], [[Relationships]], [[Self-awareness]], [[Persuasion]], [[Creativity]], [[Mentorship]]

@@ -1,15 +1,18 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 8
 ---
 # Echo chamber
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Algoritmes en vrienden die hetzelfde zeggen versterken je bestaande standpunt; Bartlett volgt bewust mensen die hij niet volgt uit instemming. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]]
 - Alleen mensen volgen die je gelijk geven; cultiveert extreme standpunten. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]]
 - Algoritmes en eigen curatie leiden tot gescheiden informatie-universums, 'podcast-stan'. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]]
+- Informatiebubbels waarin mensen elk een andere werkelijkheid zien, versterkt door persoonlijke feeds. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
+- Je spreekt alleen nog mensen met dezelfde mening, waardoor radicalisering sneller gaat. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]]
+- Aanbevelingsalgoritmes tonen steeds extremere en bevestigende inhoud omdat dat klikken en dus advertentie-inkomsten oplevert. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 
 ## Advies
 - **Lees bewust mensen die het niet met je eens zijn.** — Je begrijpt dan waarom je ze ongelijk geeft of ontdekt een zwakte in je eigen redenering. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:14:30`
@@ -25,6 +28,9 @@ afleveringen: 5
 - Polarisatie komt door de behoefte gelijk te hebben: de makkelijkste manier om gelijk te hebben is de ander ongelijk geven, wat leidt tot ontmenselijking. Online zoekt men alleen bevestiging, wat extreme silo's voedt. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `34:21`
 - Als iets je ongemakkelijk maakt, is dat een signaal om je standpunt te heroverwegen: botst het met je waarden of met sociale conditionering? — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `1:35:52`
 - Steven (host) volgt bewust mensen die hij oneens is om zijn blik te verbreden; Treasure ziet schaamte door online meuten als gevaarlijk. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `1:33:17`
+- De metafoor van internet is verschoven van een web dat verbindt naar een cocon die je omsluit; mensen leven in eigen informatiebubbels en zien een andere werkelijkheid (voorbeeld: Liverpool-feed versus Manchester United-feed). Dit is een oude angst: Plato's grotallegorie en het Indiase 'maya'; filosofische vragen worden technisch uitvoerbaar. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:11:23`
+- Kisin: vroeger moest je, ook met rare ideeën, in de kerk naast mensen met andere opvattingen zitten; nu kun je alleen nog contact hebben met gelijkdenkenden en zo radicaliseren. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:12:07`
+- YouTube en Facebook tonen wat verontwaardiging oproept omdat dat klikken oplevert; resultaat zijn echo chambers, extremer wordend aanbod en het verlies van een gedeelde werkelijkheid. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `19:07`
 
 ## Verwant
-[[Social media]], [[Mental health]], [[Communication]], [[Confidence]], [[Failure]], [[Parenting]], [[Resilience]], [[Hedonic adaptation]], [[Authenticity]], [[Social connection]], [[Happiness]], [[Honesty]], [[Anxiety]], [[Fame]], [[Intrinsic motivation]]
+[[Social media]], [[Communication]], [[Parenting]], [[Confidence]], [[Failure]], [[Mental health]], [[Resilience]], [[Free speech]], [[Artificial intelligence]], [[Authenticity]], [[Human connection]], [[Anxiety]], [[Intrinsic motivation]], [[Growth mindset]], [[Grief]]

@@ -27,4 +27,4 @@ afleveringen: 3
 - Rond je late dertiger jaren daalt de vreugde die je uit eigen prestaties haalt; je gaat meer genieten van het succes van anderen, gemeenschap, betrokkenheid en anderen helpen. De verschuiving van 'ik, ik, ik' naar 'kan ik iemand helpen' hoort bij een gezond pad. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `54:30`
 
 ## Verwant
-[[People pleasing]], [[Self-awareness]], [[Authenticity]], [[Parenting]], [[Imposter syndrome]], [[Work-life balance]], [[Validation seeking]], [[Relationship]], [[Creativiteit]], [[Mental health]], [[Father absence]], [[Mindfulness]], [[Acceptance]], [[Boundaries]], [[Fear]]
+[[Authenticity]], [[People pleasing]], [[Validation seeking]], [[Imposter syndrome]], [[Parenting]], [[Relationship]], [[Work-life balance]], [[Self-awareness]], [[Creativiteit]], [[Mental health]], [[Difficult second album]], [[ADHD]], [[Suppressed anger]], [[Spiritualiteit]], [[Father absence]]

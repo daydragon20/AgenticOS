@@ -18,4 +18,4 @@ afleveringen: 1
 - Rusland verspreidde dat hij gevlucht was, dus Zelenskyy liet zich twee tot drie keer per dag zien; het leger zei later dat het hen kracht gaf omdat hun president bleef. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `57:34`
 
 ## Verwant
-[[Forgiveness]], [[Information warfare]], [[Ceasefire]], [[Grief]], [[Energy ceasefire]], [[Air defense]], [[Nuclear deterrence]], [[Disinformation]], [[Resilience]], [[Crisis management]], [[Family]], [[Security guarantees]], [[Mobilization]], [[Empire]], [[Justice]]
+[[Family]], [[Disinformation]], [[Security guarantees]], [[Forgiveness]], [[Mobilization]], [[Ceasefire]], [[Identity]], [[Sanctions]], [[Justice]], [[Nuclear deterrence]], [[Grief]], [[Resilience]], [[Deterrence]], [[Energy ceasefire]], [[Empire]]

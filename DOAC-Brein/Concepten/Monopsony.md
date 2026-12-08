@@ -13,4 +13,4 @@ afleveringen: 1
 - Haar diagnose voor de VS: belastingwetgeving, monopolies en monopsony (werkgevers die lonen dicteren) funnelen geld naar een paar families, niet immigranten; ze noemt dat ongeveer duizend families een miljard of meer bezitten. ⚠️ — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `48:11`
 
 ## Verwant
-[[American hubris]], [[Death ground]], [[Norms]], [[Problem vs situation]], [[Democratic core]], [[Nuclear proliferation]], [[Compounding wealth]], [[Half-court tennis]], [[Institution building]], [[Economic growth]], [[Levels of war]], [[Disinformation]], [[Continentalism]], [[Alliance system]], [[Maritime order]]
+[[Rules-based order]], [[Half-court tennis]], [[Disinformation]], [[American hubris]], [[Problem vs situation]], [[Alliance system]], [[Death ground]], [[Democratic core]], [[Limited vs unlimited objectives]], [[Norms]], [[Economic growth]], [[Sanctions]], [[Levels of war]], [[Pivotal error]], [[Institution building]]

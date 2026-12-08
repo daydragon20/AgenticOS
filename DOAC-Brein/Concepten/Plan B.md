@@ -24,4 +24,4 @@ afleveringen: 2
 - Een puzzelstudie (door Steven genoemd): de groep die wist dat het snack ook in een automaat lag was minder toegewijd, besteedde minder tijd en deed het slechter. Een plan B leidt af van plan A. ⚠️ — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `26:03`
 
 ## Verwant
-[[Fame]], [[Self-efficacy]], [[Authenticity]], [[Parenting]], [[Creativity]], [[Originality]], [[Hustle]], [[Privilege]], [[Management]], [[Failure]], [[Compounding]], [[Happiness]], [[Entrepreneurship]], [[Validation seeking]], [[Luck]]
+[[Authenticity]], [[Persistence]], [[Validation seeking]], [[Privilege]], [[Social media]], [[Fearlessness]], [[Compounding]], [[Hustle]], [[Management]], [[Exit]], [[Patience]], [[Entrepreneurship]], [[Parenting]], [[Daily vlog]], [[Burnout]]

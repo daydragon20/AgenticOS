@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 19
+afleveringen: 20
 ---
 # Ambition
 
-*Komt voor in 19 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zeer ambitieuze mensen kunnen een soort vloek ervaren: ze zijn niet tevreden zonder de volgende berg. — [[0071 - Extremely Honest Q&A]]
@@ -17,6 +17,7 @@ afleveringen: 19
 - Zijn motivatie is niet prijzen maar bewijzen dat hij meer kan dan hij denkt, voor de jongen die koeien molk. — [[0183 - How I Became The Worlds Best DJ With Only One Arm Black Coffee]]
 - Ambitie en drijfveer zijn belangrijker dan passie, die ze overschat vindt. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]]
 - Ambitie is goed, maar je moet onderweg genieten van de ervaring. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]]
+- Mik als eerste keuze op het hoogste van het hoogste en bijstellen kan altijd later. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 
 ## Advies
 - **Stel na het bereiken van een doel een groter doel dat dezelfde uitdaging geeft.** — Zonder uitdaging verlies je de honger en blijft geluk uit. — [[0071 - Extremely Honest Q&A]] `28:21`
@@ -29,6 +30,7 @@ afleveringen: 19
 - **Wees voorzichtig met zeer ambitieuze managers die op de korte termijn sturen.** — Kortetermijnwinst kan bergen verzetten maar die storten later in. — [[0173 - Pret & Itsu Founder How I Built TWO Billion Dollar Brands At The Same Tim]] `48:35`
 - **Spreek je ambitie hardop uit met een tijdshorizon.** — Uitspreken maakt het een verplichting om ernaartoe te werken. — [[0183 - How I Became The Worlds Best DJ With Only One Arm Black Coffee]] `39:08`
 - **Geniet van de ervaring terwijl je ambitie nastreeft.** — Je onthoudt de prestatie maar vergeet te genieten (voorbeeld Gary Neville). — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `1:23:05`
+- **Mik eerst op het hoogste; stel het doel later bij als het moet.** — In een arbeidersstad wordt dromen vaak klein gehouden; dat zou niet aangemoedigd moeten worden. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `2:00:14`
 
 ## Inzichten
 - Na het bereiken van doelen (financiële vrijheid, erkenning) moet je bewust nieuwe, grotere doelen stellen om dezelfde honger en uitdaging te voelen als op je 18e. Je wordt niet twee keer financieel vrij, tenzij je alles verliest. Dat verklaart waarom miljardairs vaak filantropisch grote problemen aanpakken. — [[0071 - Extremely Honest Q&A]] `28:21`
@@ -70,9 +72,10 @@ afleveringen: 19
 - Hoger mikken kost ongeveer evenveel inspanning als net iets hoger mikken dan nu, dus je kunt net zo goed groter proberen. Veel mensen houden zich in uit angst voor falen, niet uit angst voor succes. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `10:29`
 - Het tegenovergestelde van dankbaarheid is wrok; Nietzsche: als je denkt dat iemand je leven heeft verpest, heb je gelijk, het ben jij. Ambitie is zelf actie ondernemen om de kloof te dichten; recht (entitlement) is denken dat het andermans probleem is. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `50:05`
 - Marihuana is volgens Carr een 'performance-inhiberend' middel dat ambitie en agency afneemt; ongeschikt voor tieners en twintigers, die juist hun energie en ambitie nodig hebben. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:33:00`
+- Hij jaagde nooit op één persoon: hij wilde de onbetwiste titel en de nummer één zijn; Jon Jones was een bonus voor zijn cv. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `03:38`
 - Zijn nieuw-atheïsme paste bij zijn ambitie: het was volgens hem de ideale filosofie voor iemand die alleen wilde winnen en slim gevonden worden, met te veel nadruk op diploma's en inkomen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:24:55`
 - Zijn drive heeft een prijs (4 dagen thuis in twee maanden) maar hij zou niets veranderen; hij heeft geen eindbestemming: 'bigger' en dan sterft hij. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:16:14`
 - Zijn doel voor de komende zeven jaar (Paramount-deal) is het grootste vechtsportmerk te bouwen op een niveau dat niet te kopiëren is; wie zegt dat iets niet kan, geeft hem brandstof. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:21:58`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Happiness]], [[Communication]], [[Relationships]], [[Grief]], [[Authenticity]], [[Work-life balance]], [[Gratitude]], [[Identity]], [[Creativity]], [[Social media]], [[Entrepreneurship]], [[Self-awareness]]
+[[Resilience]], [[Parenting]], [[Leadership]], [[Happiness]], [[Communication]], [[Relationships]], [[Social media]], [[Grief]], [[Authenticity]], [[Work-life balance]], [[Gratitude]], [[Identity]], [[Imposter syndrome]], [[Creativity]], [[Entrepreneurship]]

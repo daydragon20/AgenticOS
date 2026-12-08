@@ -31,4 +31,4 @@ afleveringen: 3
 - **Partner screenen over tijd**: Wees minstens twee jaar samen voordat je trouwt → Observeer reactie bij hoogte- en dieptepunten → Check op de dark tetrad en op 'geen inspanning' → Zie of ze meewerken aan therapie, luisteroefeningen of vertrouwensoefeningen — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:53:10`
 
 ## Verwant
-[[Narcissism]], [[Authenticity]], [[Therapy]], [[Grandiose narcissism]], [[Boundaries]], [[Parenting]], [[Gaslighting]], [[Leadership]], [[Vulnerable narcissism]], [[Psychopathy]], [[Michelangelo effect]], [[Limerence]], [[Arranged marriage]], [[Self-acceptance]], [[Hypergamy]]
+[[Narcissism]], [[Authenticity]], [[Therapy]], [[Psychopathy]], [[Gaslighting]], [[Parenting]], [[Vulnerable narcissism]], [[Boundaries]], [[Grandiose narcissism]], [[Leadership]], [[Premium effect]], [[Limerence]], [[Metacognition]], [[Habit formation]], [[Dating apps]]

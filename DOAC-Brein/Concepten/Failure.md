@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 32
+afleveringen: 35
 ---
 # Failure
 
-*Komt voor in 32 aflevering(en).*
+*Komt voor in 35 aflevering(en).*
 
 ## Hoe gasten het zien
 - Falen softer maken door succes te herdefiniëren als groei en leren, en door het te laten onderzoeken met een bedrijfspsycholoog. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -35,6 +35,8 @@ afleveringen: 32
 - Falen doet pijn maar is een onvermijdelijk deel van het proces; de angst ervoor is vooral angst voor wat anderen denken. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
 - Grote innovatiesprongen vragen veel mislukking; leiders moeten dat zelf voorleven. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
 - Falen is feedback; actie met fouten is beter dan niets doen uit perfectionisme. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]]
+- Falen is volgens Francis niet mislukken, maar niet proberen uit angst. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]]
+- Een mislukking is feedback en kan je een betere versie van jezelf maken. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
 - Het merendeel van de experimenten mislukt; sleutel is blijven bijsturen en snel doden wat niet werkt. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]]
 
 ## Advies
@@ -76,6 +78,10 @@ afleveringen: 32
 - **Vraag jezelf eerlijk af wat goed en slecht ging en vraag feedback, zodat je niet dezelfde fouten blijft maken.** — Zonder eerlijke zelfbeoordeling word je niet beter, zowel in herstel als in ondernemen. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `58:28`
 - **Beschouw falen als feedback en blijf actie ondernemen.** — Niets doen is erger dan falen; je leert alleen door te proberen. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:48:02`
 - **Probeer te falen en bouw een gezonde relatie met 'nee'.** — Dit bouwt veerkracht en checkt je ego. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `47:30`
+- **Probeer het, ook als je niet weet of je er goed in bent.** — Het belangrijkste is een poging geven en alles inzetten. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `35:21`
+- **Probeer te blijven handelen in plaats van te twijfelen of iets mogelijk is.** — Niemand weet wat mogelijk is, en pas na het resultaat noemen anderen je een genie. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `02:03:36`
+- **Eigen je fouten publiekelijk en toon dat je bereid bent te blijven werken.** — De reactie op de fout is je tweede kans en toont karakter. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `14:32`
+- **Neem de feedback van mislukkingen mee naar de volgende poging.** — Falen is feedback, feedback is kennis. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:07:45`
 - **Kill wat een matig succes is en ga door.** — Voorkomt verspreiding en afleiding. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:10:51`
 - **Houd minstens enkele jaren vol met een onderneming.** — Pas na jaren focus en bijsturen werkt een nieuwe technologie. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:03:33`
 
@@ -161,9 +167,21 @@ afleveringen: 32
 - Om faalcultuur te krijgen moet de leider zelf fouten toegeven en zijn eigen ontwikkelpunten delen; cultuur moet van boven worden voorgeleefd, anders zorgen prikkels ervoor dat niemand een risico neemt. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `56:25`
 - Vertraagde beloning is ondergewaardeerd. Hij verplichtte zichzelf tot tien jaar consequent trainen voor hij zou stoppen als zijn benen niet gegroeid waren; actie is beter dan perfectionistische verlamming. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `1:47:30`
 - Falen is een van de grote geschenken van stand-up: je maakt vrienden met falen, leert gracieus verliezen en test hoeveel je iets wilt. Kinderen die nooit mogen verliezen leren dat niet. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `46:59`
+- Zonder voorgeschiedenis in sport wist hij niet hoe je je op een titelgevecht voorbereidt; zijn verloren eerste titelgevecht werd het belangrijkste gevecht van zijn carrière omdat hij daarna alles wat hij leerde toepaste. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `01:17:26`
+- Mensen stellen limieten voor zichzelf omdat ze denken dat iets niet kan; niemand weet wat kan. Handelen helpt, en pas als het lukt noemen mensen je een genie, terwijl je alleen bleef proberen. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `02:03:06`
+- Falen is niet niet-slagen, maar niet beginnen: mensen zijn zo bang om te falen dat ze het niet proberen, en dat is het echte falen. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `02:05:40`
+- Zijn rebellie tegen een briljant academisch gezin (Pulitzer-prijzen, PhD) bestond uit willens en wetens een slechte student zijn en vechten; dit leidde tot een katastrofale start op de universiteit. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `03:06`
+- In zijn eerste semester haalde hij een GPA van 1,016 en liep hij mee in een rel; hij werd bijna van de universiteit gestuurd en moest zijn ouders eerlijk vertellen dat hij loog over zijn cijfers. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `04:08`
+- Aan het einde van de SEAL-training rende hij weg tijdens de CS-gasoefening, werd door instructeurs en klasgenoten gezien en moest voor de rest van de training een 'bikini' over zijn broek dragen; de enige keuze was het te erkennen en toch elke dag te verschijnen. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `13:29`
+- Hoe je op een fout reageert is de tweede kans: eigenaarschap tonen toont karakter en kan een relatie sterker maken dan voor de fout; ook Steven bevestigt dit uit zijn ervaring met klanten. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `15:03`
+- In falen ligt de beste kans op succes: zijn fout in de universiteit en de CS-gasmislukking maakten hem volgens hem een betere SEAL. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `16:04`
+- Haat van echte SEALs die hem kenden, via berichten en blikken in de supermarkt, deed meer pijn dan internetnegativiteit omdat het persoonlijk was; hij verwijderde bijna alle SEAL-content. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `46:59`
+- Beginnen te bewegen opent deuren die bij stilstand dicht blijven; ook mislukte pogingen geven feedback en kennis voor de volgende stap. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:06:43`
+- Als je ondernemer wilt worden, doe het in je twintigers: je hebt dan minder risico (hypotheek, gezin), mag een of meer keer falen en hebt maar één succes nodig. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `34:28`
+- Zorg dat geen enkele slechte uitkomst definieert wie je bent. Je krijgt slechte uitkomsten bij risico; een investering die failliet gaat kan dezelfde dag worden opgevolgd door een beursgang met 400 keer rendement. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `35:31`
 - Het plan was er niet: ze vonden iets, committeerden zich 'come hell or high water', kregen honderd keer klappen en stelden elke keer bij. Succes ontstaat door dat wat mensen willen (een bankrekening die 10% betaalt) te geven met technologie die drie jaar eerder niet bestond. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `55:10`
 - Wie vooroploopt neemt de pijlen: bij de vertaalexperiment van de host bleek Spaans langer (3u10 versus 3u) en moesten thumbnails en titels in 20 talen; 90% van experimenten mislukt, ~5 van 60 zijn 'meh', 2 zijn gamechangers. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:08:15`
 - Wat mislukt (gematigd succes maar niet genoeg): doden en doorgaan. Jonge mensen die na 9 maanden naar het volgende modeding (zoals CBD) swingen 'van tak naar tak' maken geen opwaartse beweging. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:10:21`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Entrepreneurship]], [[Leadership]], [[Imposter syndrome]], [[Happiness]], [[Anxiety]], [[Purpose]], [[Social media]], [[Parenting]], [[Communication]], [[Work-life balance]], [[Hiring]], [[Risk taking]], [[Depression]]
+[[Resilience]], [[Mental health]], [[Entrepreneurship]], [[Leadership]], [[Imposter syndrome]], [[Happiness]], [[Purpose]], [[Anxiety]], [[Social media]], [[Communication]], [[Work-life balance]], [[Parenting]], [[Hiring]], [[Authenticity]], [[Identity]]

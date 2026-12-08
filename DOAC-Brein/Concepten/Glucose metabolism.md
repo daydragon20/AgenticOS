@@ -16,4 +16,4 @@ afleveringen: 1
 - Drie vrouwen van 50 (regelmatige cyclus, perimenopauze, postmenopauze) hadden zichtbaar verschillende hersenscans, wat tegen het argument 'het is gewoon veroudering' pleit; dit zijn voorlopig drie casussen. ⚠️ — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:47:23`
 
 ## Verwant
-[[Alcohol]], [[Grandmother hypothesis]], [[Endocrine disruptor]], [[Sleep]], [[Alzheimer's disease]], [[Brain fog]], [[Antioxidant]], [[Estrogen]], [[Omega-3 fatty acids]], [[Amygdala]], [[Caffeine]], [[Surgical menopause]], [[Menopause]], [[Amyloid plaque]], [[Mediterranean diet]]
+[[Amyloid plaque]], [[Mediterranean diet]], [[Zone 2 training]], [[Glymphatic system]], [[Endocrine disruptor]], [[Sleep]], [[Women's Health Initiative]], [[Hydration]], [[Estrogen]], [[Neuroendocrine system]], [[Amygdala]], [[Surgical menopause]], [[Alcohol]], [[Mitochondria]], [[Menopause]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - De term sheet met Iran: Hormuz en blokkade snel open, ontmijnen, verrijkt materiaal vernietigen door VS, Iran en IAEA samen, langdurig toezicht en in ruil daarvoor reïntegratie in de wereldeconomie en afbouw van een circa 60 pagina's sancties. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `54:04`
 
 ## Verwant
-[[Christianity]], [[Surveillance]], [[Geopolitics]], [[Grief]], [[Artificial intelligence]], [[Patriotism]], [[Iraq War]], [[Self-awareness]], [[Parenting]], [[Fatherhood]], [[Leadership]], [[Childhood trauma]], [[Automation]], [[Resilience]], [[Humility]]
+[[Gratitude]], [[Ambition]], [[Addiction]], [[Iraq War]], [[Atheism]], [[Geopolitics]], [[Empathy]], [[Therapy]], [[Social cohesion]], [[Christianity]], [[Humility]], [[Attachment style]], [[Agency]], [[Surveillance]], [[Childhood trauma]]

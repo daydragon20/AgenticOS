@@ -19,4 +19,4 @@ afleveringen: 1
 - Hij is naar eigen zeggen 65% dj en 35% producer; dj-en betaalt de rekeningen, daarom is releasen bijzaak en is er geen druk om trends te volgen. — [[0183 - How I Became The Worlds Best DJ With Only One Arm Black Coffee]] `44:25`
 
 ## Verwant
-[[Public speaking]], [[Loneliness]], [[Intention]], [[Acceptance]], [[Authenticity]], [[Parenting]], [[Brachial plexus injury]], [[Creativity]], [[Childhood trauma]], [[Resilience]], [[Divorce]], [[Therapy]], [[Happiness]], [[Deliberate practice]], [[Role model]]
+[[Authenticity]], [[Ambition]], [[Therapy]], [[Legacy]], [[Intention]], [[Public speaking]], [[Identity]], [[Childhood trauma]], [[Divorce]], [[Music]], [[Parenting]], [[Work ethic]], [[Happiness]], [[Creativity]], [[Loneliness]]

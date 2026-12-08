@@ -16,4 +16,4 @@ afleveringen: 1
 - Operante conditionering: je overtuigt niet maar regelt de omstandigheden zodat de gewenste uitkomst het meest waarschijnlijk is (opa en de pil in koude limonade met een bordspel). — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:14:15`
 
 ## Verwant
-[[Customer retention]], [[Stakes]], [[Delegation]], [[Grief]], [[Artificial intelligence]], [[Credibility]], [[Market positioning]], [[Offer]], [[Self-awareness]], [[Pricing]], [[Parenting]], [[Fear]], [[Mental toughness]], [[Decision-making]], [[Incentives]]
+[[Subjective well-being]], [[Focus]], [[Customer retention]], [[Credibility]], [[Market positioning]], [[Product-market fit]], [[Stakes]], [[Unscalable work]], [[Patience]], [[Value equation]], [[Parenting]], [[Relationship]], [[Incentives]], [[Artificial intelligence]], [[Long-term thinking]]

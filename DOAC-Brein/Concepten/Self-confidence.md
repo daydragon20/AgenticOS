@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Self-confidence
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zelfvertrouwen groeit volgens Krissy door bewijs van jezelf te verzamelen via consequent trainen; het trekt ook de juiste mensen aan. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -14,6 +14,7 @@ afleveringen: 7
 - Geloof in je eigen invloed op je leven is volgens hem de weg naar geluk. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]]
 - Morgan noemt zelfvertrouwen en 'back yourself' de eerste basis van zijn succes. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]]
 - Geen product van affirmaties maar van een stapel onweerlegbaar bewijs (Hormozi-idee): vertrouwen komt uit gedane acties. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]]
+- Vertrouwen is geen voorwaarde maar uitkomst; je krijgt het door assertieve dingen te doen. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
 
 ## Advies
 - **Begin met trainen voor jezelf, niet om anderen te behagen.** — Het geeft een gevoel van controle en evidentie dat je iets kunt, wat zelfvertrouwen opbouwt. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `13:01`
@@ -29,6 +30,7 @@ afleveringen: 7
 - **Back yourself: vertrouw op je eigen kunnen, ook tegenover een geduchte tegenstander.** — Zelfvertrouwen en zelfvertrouwen in risico's is de basis van succes en zichtbaarheid. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]] `39:27`
 - **Volg je passie vanaf je jeugd en verander niets aan je levenspad als het jouw droom is.** — Morgan zou niets veranderen: nieuws was zijn passie op vijfjarige leeftijd. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]] `1:12:35`
 - **Begin bij zelfvertrouwen met actie, niet met positief denken.** — Wie chronisch onzeker is, wordt door een negatief basispunt platgedrukt als hij met positiviteit begint. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `24:15`
+- **Begin zinnen met woorden die de zin vooruit duwen, zoals 'omdat' en 'ik heb nodig'.** — Mensen met weinig zelfvertrouwen beginnen met aarzelende woorden; de juiste beginwoorden veranderen de uitkomst. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `22:50`
 
 ## Inzichten
 - Zelfvertrouwen komt van binnen en niet van het oordeel van anderen; wie zich blijft aanpassen, gaat uiteindelijk door het masker heen of valt door de mand. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `08:19`
@@ -57,10 +59,15 @@ afleveringen: 7
 - Zelfvertrouwen komt niet uit affirmaties maar uit een stapel onweerlegbaar bewijs (Hormozi). Het voelt als 'een berg bouwen met lagen verf' (Rogan): elke laag is dun, na honderden afleveringen is het substantieel. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `19:06`
 - Negatieve ervaringen leggen dikkere lagen bewijs dan positieve: één publiek mislukte speech op je zevende weegt zwaarder dan één succes. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `23:45`
 - Wie chronisch onzeker is, moet met actie beginnen: positief denken wordt door een sterk negatief basispunt platgedrukt. Identiteit loopt volgens Mark Manson ongeveer 1 tot 2 jaar achter op je status/gedrag. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `24:15`
+- Wie slecht communiceert gaat negatief over zichzelf praten, loopt steeds tegen dezelfde problemen in relaties en banen aan en kan zijn grenzen niet uitspreken of afdwingen, wat tot hopeloosheid leidt. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `08:16`
+- Snel praten maakt je onrustig en minder krachtig; als je dezelfde zin woord voor woord vertraagt klink je alsof je volledige controle hebt, ook zonder emotie. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `21:14`
+- Zelfvertrouwen is geen vooraf aanwezig gevoel maar de uitkomst van assertieve daden. Je kunt het niet oproepen zoals je verdriet of angst niet kunt oproepen; mensen met de meeste zelfverzekerdheid hebben het al gedaan. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `24:22`
+- Onzekerheid is luid en zelfvertrouwen is stil: onzekere mensen moeten alles zeggen en namen droppen om geloofwaardig te lijken, zekere mensen hebben niets te bewijzen en zeggen het minst. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `29:35`
+- Constant sorry zeggen voor dingen die geen fout zijn knaagt druppel voor druppel aan je zelfwaardering; vervang het door dankbaarheid ('bedankt voor het wachten'). — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `34:14`
 
 ## Protocollen
 - **Bank van successen opbouwen**: Maak een lijst van alle successen, ook uit andere situaties → Vraag per succes welke rol jij speelde in plaats van het toe te schrijven aan weer of team → Haal de eigenschappen en sterktes eruit die je daarvoor gebruikte → Roep die eigenschappen en herinneringen bewust op vóór een nieuwe uitdaging — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `23:28`
 - **Zelfvertrouwen opbouwen met bouwstenen**: Begin met een haalbare uitdaging die je zelf kunt dragen → Laat het slagen een fundament zijn en leg de volgende uitdaging iets hoger → Houd de sprong tussen opeenvolgende uitdagingen realistisch, niet te groot → Bouw de vaardigheid die bij het doel hoort → Verhoog geleidelijk tot je einddoel (Fogle: eiland, Sahara-marathon, oceaan, Everest) — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `59:01`
 
 ## Verwant
-[[Authenticity]], [[Social media]], [[Intrinsic motivation]], [[Regret]], [[Bullying]], [[Growth mindset]], [[Friendship]], [[Work-life balance]], [[Habit formation]], [[Entrepreneurship]], [[Depression]], [[Discipline]], [[Social connection]], [[Resilience]], [[Identity]]
+[[Authenticity]], [[Social media]], [[Habit formation]], [[Regret]], [[Intrinsic motivation]], [[Bullying]], [[Growth mindset]], [[Communication]], [[Relationships]], [[Parenting]], [[Entrepreneurship]], [[Friendship]], [[Work-life balance]], [[Depression]], [[Discipline]]

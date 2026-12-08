@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 20
 ---
 # Gut microbiome
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Voeding voor darmbacteriën en vitaminen voor de darmwand als basis van zijn product. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -20,6 +20,10 @@ afleveringen: 16
 - Samenhang met gezondheid is duidelijk, maar manipuleren via pillen of tests is nog niet bewezen. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
 - Darmbacterien die volgens Pelz mede je trek, bloedsuikerreactie en hormoonafbraak sturen. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]]
 - De darmflora; verstoord door antibiotica en voeding, volgens Moore gunstig te verschuiven door GLP-1 bij voorzichtige dosering. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
+- Darmflora bepaalt ook het hergebruik van geslachtshormonen; diversiteit door veel plantaardige variatie. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
+- Darmflora, besproken in verband met vezel en butyraat. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
+- Darmbacteriën reguleren mede estrogeenspiegels; sommige laten estrogeen steeds opnieuw circuleren. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
+- Darmbacterie Akkermansia muciniphila bepaalt mee of immunotherapie aanslaat. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
 - Darmbacterien die als commensalen B-vitamines produceren in ruil voor vitamine D van de gastheer. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 - Darmbacteriën maken stoffen zoals korteketenvetzuren die genexpressie en hersenfunctie beïnvloeden. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -33,6 +37,10 @@ afleveringen: 16
 - **Eet vezelrijk en plantaardig en leef gezond voor een goed microbioom.** — Dit is wat werkt; consumententests zijn te voorlopig. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:05:38`
 - **Maak de eerste maaltijd na het vasten rijk aan probiotica, prebiotica en polyfenolen.** — De eerste maaltijd voedt de goede bacterien nadat slechte zijn uitgehongerd. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `42:14`
 - **Probeer appelazijn voor of na een maaltijd, of in je vastenvenster, om je glucosepiek te verlagen.** — Het voedt darmbacterien die de lever aansturen om de glucosereactie te stabiliseren. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `59:18`
+- **Eet meer eiwit, regelmatig verdeeld, en divers plantaardig in de overgang.** — Anabole resistentie; de standaardaanbeveling is gebaseerd op sedentaire oudere mannen. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:49:26`
+- **Eet veel vezels en wissel plantaardig voedsel af.** — Het microbioom leeft van vezels en bepaalt mede de estrogeenspiegels en bloedsuikerstabiliteit. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `59:07`
+- **Eet voedsel dat de darmbacterie Akkermansia voedt.** — Akkermansia hangt samen met respons op immunotherapie, metabolisme en mogelijk dementierisico. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:12:07`
+- **Gebruik supplementen alleen om bij te vullen.** — Vitamine D en omega-3 zijn lastig uit voeding te halen. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:54:22`
 - **Neem na het opbouwen van vitamine D een B50-complex gedurende 3 maanden.** — Het geeft het microbioom de groeifactoren om weer zelf B's te maken. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:08:01`
 - **Eet gefermenteerd voedsel (kimchi, zuurkool, kefir, yoghurt) voor een gezonder microbioom.** — Het levert bacterien die B-vitamines en reuteri maken. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:34:26`
 - **Eet het dieet dat bij jou past en kijk hoe je darmen reageren.** — Je klachten tonen of je bacterien tevreden zijn. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:43:42`
@@ -100,6 +108,18 @@ afleveringen: 16
 - Chronische gutontsteking gaat volgens Moore gepaard met neuro-inflammatie ('als de darm ontstoken is, is de hersenen ontstoken'); haar moeder (Crohn) verloor angst en stress zodra ze een zeer lage dosis semaglutide nam. ⚠️ — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `16:10`
 - Naast voeding noemt Moore verstoring van de microbioom door antibiotica, eenzaamheid, sedentair leven, gebrek aan zonlicht en het verdwijnen van gemeenschap (kerken, pubs, sportscholen) als bouwstenen van een ongezonde mens. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:05:22`
 - Moore denkt dat haar jeugdklachten (maagpijn, depressie, ADHD-achtige 'hyperkinetic') deels voortkwamen uit ultrabewerkt voedsel; het advies van haar oude arts was een hond, veel beweging en vermijden van 'witte' bewerkte voeding. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:49:51`
+- Keto verlaagt de diversiteit van het darmmicrobioom (70-80 procent vet laat vetetende bacterien groeien, te weinig vezels voor 30 verschillende planten). Dat vermindert vitamineproductie, serotonine en de heractivering van geslachtshormonen in de darm. Vrouwen zijn al metabool flexibel. ⚠️ — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `53:11`
+- Probiotica-pillen werken vooral in de bovenste darm en twee tot drie bedrijven maken de meeste; langetermijneffecten zijn onbekend en overgroei kan dysbiose geven; vezelrijke groenten en fruit verhogen diversiteit beter. ⚠️ — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `54:14`
+- Geslachtshormonen gaan via de lever en gal in de darm, waar bepaalde bacterien ze heractiveren (second pass), zodat een diverse darmflora nodig is voor hormoonwerking. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `55:46`
+- Creatine verbetert de integriteit van het darmslijmvlies; maagdarmklachten bij hardlopen komen volgens haar ongeveer 5 keer zo vaak voor bij vrouwen. Gerandomiseerde studies tonen dat 3-5 g creatine vrouwen sneller uit een depressie helpt dan een SSRI alleen. ⚠️ — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:03:05`
+- Perimenopauze begint rond 35 en duurt tot gemiddeld 52. Vroege signalen: training werkt niet meer, meer vet, slechter slapen, stemming. Midden-40-er: hoger LDL, hogere HbA1c, lagere microbioomdiversiteit, viscerale vetopslag omdat vrije vetzuren minder worden verbrand. Een bloedtest werkt niet; het gaat om symptomen. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:42:14`
+- Met het ouder worden word je anabool resistent tegen eiwit, dus je hebt meer nodig; de aanbevolen dagelijkse hoeveelheid is gebaseerd op sedentaire oudere mannen. Eet vaker eiwit over de dag en veel kleurrijke plantaardige voeding voor microbioomdiversiteit. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:49:26`
+- Ede weerlegt gangbare vezelclaims: vezel dempt glucosepieken bij een koolhydraatrijk dieet, maar je kunt de pieken beter vermijden. Het 'bezem van de darm'-idee is volgens haar onbewezen en vezel is per definitie niet verteerbaar. Butyraat voor darmcellen kan ook uit ketonen komen. ⚠️ — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:22:30`
+- Het microbioom is een controlefunctie voor estrogeen: drie bacteriën kunnen estrogeen laten recirculeren in plaats van uitscheiden, met hogere estrogeenspiegels en meer risico op prostaat-, borst- en baarmoederkanker tot gevolg. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:00:10`
+- Bij immunotherapie met checkpointremmers bleek het enige verschil tussen responders en niet-responders de darmbacterie Akkermansia muciniphila (Zitvogel, Parijs). Muizen die niet reageerden, reageerden na toediening wel. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:09:03`
+- Voedsel dat Akkermansia laat groeien: granaatappel, cranberry, Concord-druif, chilipeper en Chinese zwarte azijn. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:12:07`
+- Volgens Li is voeding de beste bron van micronutriënten; supplementen zijn om bij te vullen. Hij gebruikt vitamine D, omega-3, Akkermansia-probiotica en Lactobacillus reuteri. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:54:22`
+- Lactobacillus reuteri verlaagt ontsteking, bouwt immuniteit op, stimuleert oxytocine en, gekauwd, doodt bacteriën van gaatjes en tandvleesziekte. ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:55:58`
 - De acht B-vitamines worden door darmbacterien gemaakt (als groeifactoren) en door ons opgenomen; het microbioom is volgens de gast het productiesysteem van B-vitamines. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:01:16`
 - Het menselijk microbioom heeft ± 200 normale bacterien in vier groepen, waarvan we slechts ± 2% kennen, maar het genetische profiel van alle is bekend. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:02:50`
 - Vitamine D beinvloedt het microbioom (pas sinds 2020 onderzocht); in haar hypothese leveren mensen D en leveren bacterien in ruil de B-vitamines, als commensalen. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:05:24`
@@ -119,4 +139,4 @@ afleveringen: 16
 - Maagzuurremmers (PPI's) veranderen de pH van de darm en de bacteriën, kunnen de darmwand lekkend maken, waardoor ontstekingsstoffen de hersenen bereiken en microglia verschuiven. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:18:49`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Ultra-processed food]], [[Depression]], [[Ketogenic diet]], [[Insulin resistance]], [[Alcohol]], [[Circadian rhythm]], [[Protein]], [[Trauma]], [[Anxiety]], [[Artificial sweetener]], [[Fermented food]], [[Intermittent fasting]], [[Visceral fat]]
+[[Sleep]], [[Ultra-processed food]], [[Ketogenic diet]], [[Insulin resistance]], [[Exercise]], [[Alcohol]], [[Depression]], [[Circadian rhythm]], [[Intermittent fasting]], [[Cortisol]], [[Protein]], [[Anxiety]], [[Trauma]], [[Visceral fat]], [[Fiber]]

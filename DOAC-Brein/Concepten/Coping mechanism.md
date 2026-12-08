@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Coping mechanism
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Werk als manier om met slechte tijden om te gaan: werkt voor prestaties, maar is ongezond als het alles overheerst. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]]
 - Simpele technieken van een psychiater om perspectief te houden bij slechte dagen en nervositeit. — [[0170 - Gary Neville From Football Legend To Building A Business Empire]]
 - Fantasie, werk, eetstoornis en drank dienden als manieren om niet te voelen. — [[0224 - Lucy Hale Opens Up For The First Time About Eating Disorders, Relationshi]]
 - Werk en structuur als overlevingsstrategie na het verlies van zijn moeder. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]]
+- Werk of studie als verdoving is bij Johnson een manier van emotionele zelfbescherming die hij als kind ontwikkelde. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]]
 
 ## Advies
 - **Gebruik simpele coping-mechanismen bij nervositeit en slechte dagen.** — Het zet slechte dagen en beslissingen in perspectief en je komt er aan de andere kant uit. — [[0170 - Gary Neville From Football Legend To Building A Business Empire]] `1:16:21`
@@ -18,6 +19,7 @@ afleveringen: 4
 - **Zoek wat je met drank of eten of werk probeert te vermijden en pak dat aan.** — Alcohol was de oplossing, niet het probleem; zonder onderliggende pijn aan te pakken blijft het terugkomen. — [[0224 - Lucy Hale Opens Up For The First Time About Eating Disorders, Relationshi]] `49:15`
 - **Maak een plan voor wat je veilig laat voelen voordat je aan een nieuwe baan begint.** — Ze weet nu hoe ze emoties beheert tijdens werk, wat eerst het grote probleem was. — [[0224 - Lucy Hale Opens Up For The First Time About Eating Disorders, Relationshi]] `1:03:21`
 - **Speel de rol als je ergens nerveus voor bent, zoals een kritisch gesprek.** — Het helpt tegen imposter syndrome in ongemakkelijke momenten. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `26:16`
+- **Probeer emotionele pijn te verwerken door jezelf te verliezen in zinvol werk of studie.** — Johnson noemt het de beste therapie tegen emotionele pijn, omdat de pijn over zelfwaardering gaat. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `12:02`
 
 ## Inzichten
 - Grace is altijd extreem hard blijven werken, uit een soort angst om in iets te belanden wat ze haat. Haar moeder werkte veel en vond dat heerlijk, en Grace noemt werk dat bij je vaardigheden past een flow state die meer voldoening geeft dan iets anders. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `25:48`
@@ -31,6 +33,8 @@ afleveringen: 4
 - Alcohol was niet het probleem maar de oplossing voor een gevoel van binnen. Het werkte lang, tot het haar depressief, angstig, eenzaam en waardeloos achterliet. Verslaving is meer dan zwakte of feesten. — [[0224 - Lucy Hale Opens Up For The First Time About Eating Disorders, Relationshi]] `49:15`
 - Steven reflecteert dat langdurig buiten jezelf leven (via identiteit, alcohol of werk om pijn te ontlopen) onhoudbaar is en leidt tot meer pijn. Lucy beaamt dat acteren haar hielp om niet te hoeven uitzoeken wie ze is. — [[0224 - Lucy Hale Opens Up For The First Time About Eating Disorders, Relationshi]] `1:23:02`
 - Zijn moeders plotselinge dood op zijn 29e voelde als een zombie-jaar: hij ging op de automatische piloot door, en werk gaf houvast, maar de rouw kwam later in vlagen terug. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `1:22:29`
+- Toen zijn moeder (OCD) als 10-jarige acht maanden in een psychiatrische kliniek verbleef, werden de vier kinderen een hechte groep; Johnson verdedigt haar als ouder en zegt dat zij zichzelf te veel verweet. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `07:18`
+- Johnson vindt werk de beste therapie voor emotionele pijn: je verliest jezelf erin. Emotionele pijn gaat volgens hem over zelfwaardering, en bij een scheiding denken kinderen onterecht dat zij tekortschoten. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `12:02`
 
 ## Verwant
-[[Social media]], [[Leadership]], [[Resilience]], [[Mental health]], [[Delegation]], [[Self-compassion]], [[Relationship]], [[Burnout]], [[Grief]], [[Work ethic]], [[Authenticity]], [[Impostor syndrome]], [[Toxic positivity]], [[Self-care]], [[Gender bias]]
+[[Social media]], [[Leadership]], [[Mental health]], [[Resilience]], [[Grief]], [[Relationship]], [[Burnout]], [[Delegation]], [[Self-compassion]], [[Work ethic]], [[Authenticity]], [[Impostor syndrome]], [[Relationships]], [[Toxic positivity]], [[Focus]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Superintelligente agents kunnen met achterdeurtjes alle computers overnemen; wij kunnen niet eens vaststellen of onze eigen tablet gehackt is. Verdediging werkt nu doordat er geen superhackers bestaan. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `32:31`
 
 ## Verwant
-[[Transhumanism]], [[Power seeking]], [[Humanoid robot]], [[Universal basic income]], [[Sandbox]], [[Distillation]], [[Taste]], [[Cybersecurity]], [[Autonomous weapons]], [[Mutual assured destruction]], [[Automation of work]], [[Superintelligence]], [[Reward hacking]], [[Recursive self-improvement]], [[Interpretability]]
+[[Compute]], [[Agent collusion]], [[Reward hacking]], [[Mutual assured destruction]], [[Transhumanism]], [[Automation of work]], [[Deception]], [[Universal basic income]], [[Interpretability]], [[Power seeking]], [[Existential risk]], [[Sandbox]], [[Distillation]], [[AI alignment]], [[Autonomous weapons]]

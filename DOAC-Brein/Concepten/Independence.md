@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Independence
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Door zich als kind buiten het zicht van zijn vader bezig te houden (tekenen) ontwikkelde hij onafhankelijkheid en creativiteit. — [[0078 - Jim Chapman Overcoming Failure Anxiety, Finding Love & Life-Changing Ther]]
@@ -12,6 +12,8 @@ afleveringen: 8
 - Zonder label zelf muziek uitbrengen via onafhankelijke pluggers; Skepta adviseerde dat en daarna kwamen de labels zelf. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]]
 - Hij raadt aan het alleen te doen, zonder investeerders of bedrijven die je kunst beperken, voor het geluk van autonomie. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]]
 - Controle over je tijd, werk en toekomst dankzij gespaard geld; een van de grootste bronnen van geluk en gezondheid. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
+- Controle over je tijd, werk en leven; het kernwaardedoel van geld en sparen. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
+- Eubank koos ervoor zijn carrière zelf te sturen om uit de schaduw van zijn vader te komen. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
 - Eigen werk zelf financieren en alleen licenseren behoudt eigendom en onderhandelingsmacht, zoals Prince hem leerde. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -23,6 +25,9 @@ afleveringen: 8
 - **Doe het onafhankelijk zodat niemand je kunst of bedrijf kan beperken.** — Wie investeerders of bedrijven binnenhaalt, moet uiteindelijk weglopen of oorlog voeren, en ongelukkig zijn als iemand je kunst beperkt. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `58:03`
 - **Spaar en behandel elke gespaarde euro als een stuk toekomst dat van jou is.** — Onafhankelijkheid geeft meer geluk, gezondheid en carrièrevrijheid dan een betere auto, huis of kleding. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `32:31`
 - **Bepaal welk werk je zou doen als je niet voor geld hoefde te werken en richt je daarop.** — Genoeg hebben betekent kiezen welk werk je doet. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `57:09`
+- **Spaar zoveel mogelijk als symbool van onafhankelijkheid.** — Dat maakt sparen makkelijker dan sparen voor een auto. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:36:35`
+- **Beheer je verwachtingen om onafhankelijk te worden.** — Onafhankelijkheid hangt af van verwachtingen, niet alleen van geld. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `33:23`
+- **Schrijf een brief als je iets belangrijks moet zeggen en een gesprek altijd wordt onderbroken.** — Zo kan de boodschap volledig aankomen. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `32:15`
 - **Behoud je onafhankelijkheid en eigendom zolang mogelijk.** — Wie investeerders binnenhaalt, verkoopt stukken van zijn onafhankelijkheid. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:15:23`
 
 ## Inzichten
@@ -51,9 +56,22 @@ afleveringen: 8
 - Financieel adviseurs vinden het moeilijkst om cliënten die altijd gespaard hebben te laten uitgeven bij pensioen. Leer wat voor jou een rijk leven is (Housel: bank, joggingbroek, boek, wandelen met zijn vrouw; Ramit Sethi: eersteklas vliegen). — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `54:35`
 - De FIRE-beweging: mensen die op 31 stopten waren na twee weken verveeld en na zes maanden depressief. Genoeg hebben betekent kiezen welk werk je doet, niet stoppen met werken. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `56:38`
 - Patrick O'Shaughnessy-vraag: als je een miljard won maar niet kon vertrekken, welk deel van je baan zou je dan blijven doen? Iedereen heeft een antwoord, wat laat zien wat je echt wilt. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `57:09`
+- Zijn grootste waarde met geld is onafhankelijkheid, niet auto's of huizen; zijn schoonmoeder leefde van $1.700 per maand en was gelukkiger dan miljardairs. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `30:08`
+- Onafhankelijkheid hangt meer af van het beheersen van je verwachtingen dan van maximaal sparen; groeien je verwachtingen sneller dan je vermogen, dan voel je je nooit onafhankelijk. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `32:50`
+- Chuck Feeney (DFS, circa $9 miljard) leefde eerst als miljardair, vond het niks, ging eenvoudig leven en gaf alles weg; dat is ware onafhankelijkheid ('FU money'). — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `37:35`
+- Zijn vriend Ben Carlson stelt dat een vermogen van $7-10 miljoen in de VS een geweldig leven mogelijk maakt; subjectief en zonder wetenschap. ⚠️ — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `43:15`
+- Sparen is geen verspild geld maar een stukje onafhankelijkheid: elke gespaarde dollar is een stukje van je toekomstige tijd dat jij beheerst; schuld is een stuk van je toekomst dat een ander bezit. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:20:28`
+- Tip: zie elke gespaarde dollar als een symbool van onafhankelijkheid, dat maakt sparen makkelijker dan sparen voor een auto. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:36:35`
+- Zijn grootste uitgave is onafhankelijkheid: controle over zijn agenda en kunnen weigeren; hij kocht dure skispullen voor zijn zoon uit eigen onzekerheid maar de zoon gaf er niets om. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:39:46`
+- Om uit de schaduw van een beroemde vader te komen moest hij loskomen in carrièrebeslissingen: training, contracten, media. Een leven waarin je ouder alles beslist is niet je eigen verhaal. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `30:41`
+- Hij schreef zijn vader een brief in plaats van het gesprek aan te gaan, zodat zijn vader het zonder onderbreking kon lezen en herlezen; maar de boodschap 'ik ben de baas' brak zijn vader omdat die altijd de leiding had gehad. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `32:15`
+- Hij brak met zijn zwager Frank Smith (CEO van Matchroom) toen die zijn zakelijke carrière dwarsboomde; bedrijfsbelang ging voor familie. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `1:42:14`
 - Prince leerde hem dat artiesten uiteindelijk onafhankelijk willen zijn: wie begint als zijn eigen enige geloofde, verkoopt stukken van zijn onafhankelijkheid zodra anderen investeren. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:14:22`
 - Door zijn specials zelf te betalen kon hij de beste regisseur, producent en locatie kiezen, ze licenseren aan HBO of Comedy Central voor een maand en daarna de rechten terug voor dvd-verkoop. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:15:53`
 - Hij was dankbaar dat niemand in hem geloofde, want daardoor bleef het product van hem. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:16:25`
 
+## Protocollen
+- **Sparen als onafhankelijkheid**: Zie sparen als stukje onafhankelijkheid → Bouw ruimte voor fouten (buffer, geen schulden) → Spaar extra als het goed gaat → Beheer verwachtingen — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:20:28`
+
 ## Verwant
-[[Resilience]], [[Mental health]], [[Communication]], [[Authenticity]], [[Work-life balance]], [[Relationship]], [[Trust]], [[Therapy]], [[Money]], [[Grief]], [[Hiring]], [[Leadership]], [[Mindfulness]], [[Avoidance]], [[Self-awareness]]
+[[Resilience]], [[Mental health]], [[Grief]], [[Authenticity]], [[Communication]], [[Relationship]], [[Work-life balance]], [[Therapy]], [[Parenting]], [[Trust]], [[Money]], [[Social comparison]], [[Regret]], [[Endurance]], [[Hiring]]

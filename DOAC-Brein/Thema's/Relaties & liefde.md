@@ -3,10 +3,10 @@ type: thema
 ---
 # Relaties & liefde
 
-115 afleveringen.
+152 afleveringen.
 
 ## Kernconcepten
-[[Loneliness]], [[Authenticity]], [[Resilience]], [[Vulnerability]], [[Trauma]], [[Social media]], [[Grief]], [[Anxiety]], [[Therapy]], [[Self-awareness]], [[Imposter syndrome]], [[Addiction]], [[Parenting]], [[Active listening]], [[Attachment style]], [[Gratitude]], [[Work-life balance]], [[Purpose]], [[Depression]], [[Conflict resolution]], [[Leadership]], [[Empathy]], [[People pleasing]], [[Mental health]], [[Marriage]], [[Boundaries]], [[Stress]], [[Meditation]], [[Burnout]], [[Sleep]], [[Intimacy]], [[Mindfulness]], [[Happiness]], [[Relationship]], [[Forgiveness]], [[Ego]], [[Pornography]], [[Identity]], [[Dopamine]], [[Emotional regulation]]
+[[Loneliness]], [[Resilience]], [[Authenticity]], [[Trauma]], [[Vulnerability]], [[Grief]], [[Social media]], [[Active listening]], [[Anxiety]], [[Parenting]], [[Therapy]], [[Self-awareness]], [[Attachment style]], [[Gratitude]], [[Empathy]], [[Work-life balance]], [[Purpose]], [[Imposter syndrome]], [[Marriage]], [[Addiction]], [[Pornography]], [[Depression]], [[Identity]], [[Boundaries]], [[Leadership]], [[Artificial intelligence]], [[Sleep]], [[Communication]], [[People pleasing]], [[Conflict resolution]], [[Dopamine]], [[Forgiveness]], [[Mental health]], [[Stress]], [[Infidelity]], [[Trust]], [[Friendship]], [[Happiness]], [[Meditation]], [[Masculinity]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -20,6 +20,43 @@ type: thema
 - [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
+- [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
+- [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
+- [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
+- [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]]
+- [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
+- [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
+- [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
+- [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
+- [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]]
+- [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]]
+- [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]]
+- [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]]
+- [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
+- [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
+- [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]]
+- [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
+- [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
+- [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]]
+- [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
+- [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]]
+- [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]]
+- [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]]
+- [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]]
+- [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]]
+- [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]]
+- [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]]
+- [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
+- [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]]
+- [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]]
+- [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]]
+- [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]]
+- [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
+- [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]]
+- [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]]
+- [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
+- [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
 - [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
 - [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
 - [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Apps zijn verkocht met de belofte van verbinding, maar maken ons afgeleid en losgekoppeld; de internet moet hervormd worden met compassionate design. Wisdom Ventures investeert in pre-seed en seed bedrijven die daarop letten. — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `1:16:43`
 
 ## Verwant
-[[Emotional regulation]], [[Delegation]], [[Expectation]], [[Vipassana]], [[Distraction]], [[Self-awareness]], [[Perfectionism]], [[Compassion]], [[Equanimity]], [[Trauma]], [[Screen time]], [[Dissatisfaction]], [[Dating]], [[Shame]], [[Emotional maturity]]
+[[Dating]], [[Addiction]], [[Impermanence]], [[Vulnerability]], [[Emotional maturity]], [[Expectation]], [[Craving]], [[Productivity]], [[Screen time]], [[Radical honesty]], [[Identity]], [[Dissatisfaction]], [[Emotional regulation]], [[Meditation]], [[Self-love]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Markers van voortgang zoals tikkende tijd laten mensen en zoogdieren sneller werken; aftellen helpt vooral. Dat illustreert ze met opruimliedjes voor kleuters en Parkinson's wet: werk vult de beschikbare tijd. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:20:08`
 
 ## Verwant
-[[Short-form content]], [[Circadian rhythm]], [[Neuroplasticity]], [[Progress principle]], [[Artificial intelligence]], [[Variable reward]], [[Social connection]], [[Sleep]], [[VIP notifications]], [[Meaning of life]], [[Default settings]], [[Focus sprint]], [[Strategic automaticity]], [[Grayscale]], [[Dopamine]]
+[[Variable reward]], [[Digital hygiene]], [[Multitasking]], [[Meaning of life]], [[Short-form content]], [[Sleep]], [[Grayscale]], [[Most important tasks]], [[Switch cost]], [[Rumination]], [[Circadian rhythm]], [[Brain break]], [[Attentional residue]], [[Progress principle]], [[VIP notifications]]

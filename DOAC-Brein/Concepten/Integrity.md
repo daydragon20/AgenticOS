@@ -1,16 +1,18 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Integrity
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - In de Marines ook: durven zeggen dat je je niet goed voelt, zodat anderen je kunnen steunen. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
 - Weigeren om uit de watergelden salarissen te betalen, ook als dat de organisatie kost. — [[0153 - How I Raised $700 Million Charity Water Founder]]
 - Reputatie en morele lijn die elk merk en elke beslissing moeten dragen; je reputatie is je grootste bezit. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]]
 - Handelen naar wat je weet dat waar is; verlies ervan trok haar zelfrespect omlaag en werd haar juridische strategie. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]]
+- Heel zijn: lichaam, hart, geest en ziel vertellen hetzelfde verhaal; liegen verzwakt het lichaam. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
+- Kleine leugens ondermijnen je overtuigingskracht; niet-gezegde eerlijkheid is ook een lek. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
 - Hij corrigeert fouten publiekelijk en kiest alignment boven adverteerders. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 
 ## Advies
@@ -22,6 +24,9 @@ afleveringen: 8
 - **Wijs een deal af die je autonomie, vrijheid en waardigheid kost, ook al riskeer je alles.** — Zij zag dat accepteren geen autonomie meer zou betekenen. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `28:28`
 - **Kies voor integriteit als strategie, ook bij een juridisch of professioneel conflict.** — Het gaf haar zelfrespect en een weg vooruit na haar ergste fout. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `1:01:14`
 - **Schrijf je morele filosofie op en leef eraan.** — Wie tegen eigen waarden handelt, doet zichzelf geweld aan en voelt zich laag in agency. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `49:36`
+- **Vraag een zaal of jezelf of je echt comfortabel zit en voel hoe het lichaam antwoordt.** — Het leert je het lichaam te vertrouwen boven verbale zelfbedrog. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:19:11`
+- **Check of een uitspraak waar, vriendelijk en nodig is voordat je je waarheid vertelt.** — Je hoeft niet je hele mening uit te spreken om integer te zijn. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:42:47`
+- **Wees eerlijk in kleine dingen en spreek moeilijke waarheden liefdevol uit.** — Leugens ondermijnen je overtuiging; eerlijkheid is diepe liefde. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:15:16`
 - **Zend geen interviews uit als je de feiten niet kunt vertrouwen.** — Het publiek vertrouwt je en medische of andere keuzes kunnen erop gebaseerd worden. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `33:16`
 
 ## Inzichten
@@ -46,9 +51,17 @@ afleveringen: 8
 - Carl Jung: de basis van geluk is uitzoeken wat je gelooft en daarnaar leven; de basis van ongeluk is leven tegen je eigen moraal in. Ook de religieuze notie van zonde is volgens Brooks zelfbeschadiging, niet God beledigen. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `48:35`
 - Zorg ook voor wat niemand ziet (Steve Jobs en het circuitbord, de achterkant van het hek); je self-story schrijft zich door wat je doet, ook als niemand kijkt (Chris Eubank Jr. die de laatste 8 km kreupel rent). — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:40:15`
 - De Secret Service zoekt vooral betrouwbaarheid en integriteit: wie liegt over een formulier of een domme fout op zijn negentiende, wordt ook later niet vertrouwd. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `44:30`
+- Als we liegen worden onze spieren zwak: de spierkracht van een uitgestrekte arm is lager bij 'ik hou van overgeven' dan bij 'ik hou van frisse lucht'. Het lichaam leeft in de werkelijkheid, alleen de verbale geest kan liegen. ⚠️ — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `00:00`
+- Het lichaam is eerlijk, de verbale geest niet: mensen zeggen 'ik zit comfortabel' terwijl ze dat niet doen. Lijden is een goedaardige vriend die zegt wat niet werkt. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:19:11`
+- We zijn getraind om niet te luisteren naar hoe we ons voelen; Beck (met Ken Robinson) noemt dat lichamen als mechanismen die onze hoofden naar vergaderingen brengen. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:22:20`
+- Ze besloot niet meer te liegen omdat het licht verdween als ze loog; ze twijfelt aan elke gedachte die haar van het licht wegtrekt en houdt een open 'don't know mind'. ⚠️ — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:40:13`
+- Doe niets voor 'optics'; doe het omdat het het gesprek beter maakt. Wie voor optics kiest, glijdt langzaam af van integriteit; wat nu deugdzaam is, kan later 'gecanceld' zijn. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `59:36`
+- Mindset 2: 'ik geef meer om mijn karakter dan mijn reputatie'; zo leid je door voorbeeld en leer je een team wat telt. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:02:13`
+- Mindset 3: onberispelijke eerlijkheid en integriteit; kleine leugens ('ik ben onderweg') leren je brein dat je soms niet te vertrouwen bent en ondermijnen je overtuiging. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:14:22`
+- Wie anderen kleine leugens ziet vertellen, gaat betwijfelen wat ze jou vertellen; niet uitgesproken eerlijkheid in vriendschappen is ook een integriteitsgat. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:15:48`
 - Hij zond sommige interviews niet uit omdat hij twijfelde aan de feiten, bijvoorbeeld een gast die wisselde tussen COVID-19- en SARS-vaccinpatent, een nepexpert over het World Economic Forum en een gast die alleen over de polygraaf sprak. Hij wil niet bewust onjuiste informatie verspreiden. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `32:44`
 - Zijn publieke ervaringen verstevigden zijn geloof; hij ziet het als een strijd tussen goed en kwaad. Een adverteerder (levensverzekeraar) zegde af omdat hij niet adverteert op geloofsgerichte content, wat hij als beïnvloeding ziet. ⚠️ — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:20:22`
 - Zijn show draait om geen angst voor vragen en niet te tribaal zijn; hij kan zeggen dat hij fouten maakt en verbetert publiekelijk. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:24:31`
 
 ## Verwant
-[[Resilience]], [[Addiction]], [[Identity]], [[Purpose]], [[Parenting]], [[Happiness]], [[Emotional regulation]], [[Work-life balance]], [[Growth mindset]], [[Imposter syndrome]], [[Relationships]], [[Trauma]], [[Confidence]], [[Entrepreneurship]], [[Mindfulness]]
+[[Resilience]], [[Purpose]], [[Trauma]], [[Addiction]], [[Identity]], [[Entrepreneurship]], [[Parenting]], [[Happiness]], [[Confidence]], [[Anxiety]], [[Communication]], [[Emotional regulation]], [[Work-life balance]], [[Imposter syndrome]], [[Growth mindset]]

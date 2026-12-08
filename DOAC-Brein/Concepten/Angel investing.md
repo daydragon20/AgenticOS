@@ -20,4 +20,4 @@ afleveringen: 2
 - **Incubatiestudio voor startups**: Verzamel vier of vijf vrienden. → Bedenk een idee en zet er een CEO en managementteam op. → Incubeer 12-18 maanden: bouw de eerste versie en doe de marketing. → Draag het over en houd een minderheidsbelang. → Herhaal het jaarlijks voor een portfolio van 6-10 bedrijven. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `1:21:36`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Product-market fit]], [[Marketing]], [[First principles thinking]], [[Brand]], [[Hiring]], [[Compartmentalization]], [[Naivety]], [[Mental health]], [[Purpose]], [[Relationships]], [[Customer service]], [[Feedback]], [[Press]]
+[[Product-market fit]], [[Brand]], [[First principles thinking]], [[Hiring]], [[Resilience]], [[Leadership]], [[Marketing]], [[Cryptocurrency]], [[Authenticity]], [[Mental health]], [[Organizational politics]], [[Press]], [[Investor relations]], [[Sleep]], [[Emotional detachment]]

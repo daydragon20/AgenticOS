@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 15
 ---
 # Divorce
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een breuk in het gezin is pijnlijk; Portas ziet haar twee huwelijken niet als falen maar als levensfases. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]]
@@ -15,12 +15,17 @@ afleveringen: 9
 - Scheiding van zijn ouders op 11-jarige leeftijd veroorzaakte woede en slecht gedrag. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
 - Beeindiging van het huwelijk; ongeveer 56% van de huwelijken eindigt zo en bij meetellen van ongelukkig samenblijven faalt ongeveer 70 tot 75%. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
 - Scheiding is deels cultureel bepaald; veel mensen betreuren het later en de cijfers verschillen sterk per opleidingsniveau. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
+- Zijn ouders bleven na de scheiding hartelijk voor elkaar, wat de kinderen steun gaf. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]]
+- Volgens James eindigt elk huwelijk in dood of scheiding; scheidingspercentage ongeveer 56% in de VS, en een groot deel van de rest blijft ongelukkig samen. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]]
+- Een stressfactor voor kinderen, ook als de scheiding goed verloopt. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
 
 ## Advies
 - **Neem de tijd om te rouwen na een relatie en breng niemand binnen voor je klaar bent.** — Ze was drie jaar alleen en kwam sterker uit die periode; ze gelooft dat ze het nieuwe heeft 'gemanifesteerd'. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]] `01:22:13`
 - **Zoek een eigen plek na een scheiding of grote verandering.** — Je leert weer zelfstandig te staan. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `1:17:34`
 - **Wees voorzichtig met snel hertrouwen na een scheiding.** — Het gevoel dat het nu anders is, is een blinde vlek; hij zag een man die na een vreselijke scheiding binnen 4 maanden een prenup tekende met een veel jongere vrouw. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `07:13`
 - **Ga na de komst van kinderen niet overhaast uit elkaar bij vage ontevredenheid, vooral niet in het eerste jaar na de geboorte.** — Ongeveer een derde betreurt de scheiding; kinderen doen het gemiddeld beter als ouders bij elkaar blijven, behalve bij misbruik. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:09:24`
+- **Maak kinderen duidelijk dat ze niet schuldig zijn aan een scheiding.** — Kinderen nemen het op zichzelf en denken dat ze tekortschieten; dat klopt niet. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `17:16`
+- **Als je een scheiding nadert: neem alleen een advocaat die bij de zaak past en vermijd wraakprocedures.** — Procedures als wapen kosten veel en schaden kinderen. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `18:09`
 
 ## Inzichten
 - Bij haar scheidingen was de stress zo groot dat ze drie nachten niet sliep en ongeveer een 'stone' (ca. 6 kg) afviel; toch moest ze doorgaan omdat ze verantwoordelijk was voor haar kinderen. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]] `15:12`
@@ -42,6 +47,24 @@ afleveringen: 9
 - Elite-gediplomeerden 'praten de jaren zestig maar leven de jaren vijftig': ze trouwen, blijven getrouwd en hebben gemiddeld 2,5 kind, terwijl ze vrijheid prediken. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:10:25`
 - Bij vage ontevredenheid (uit elkaar gegroeid, seks minder) is bij elkaar blijven meestal beter voor kinderen dan scheiden; bij misbruik is scheiden beter. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:10:57`
 - Het is makkelijk jezelf bij ontevredenheid in een relatie wijs te maken dat alles beter wordt met iemand anders; het stiefouderrisico is een reden dat te toetsen. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:14:39`
+- Johnson vindt werk de beste therapie voor emotionele pijn: je verliest jezelf erin. Emotionele pijn gaat volgens hem over zelfwaardering, en bij een scheiding denken kinderen onterecht dat zij tekortschoten. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `12:02`
+- De scheiding van zijn ouders werd verteerbaar doordat beiden aanhankelijk bleven en het geen oorlog was; het gaf de kinderen de verklaring dat er liefde bleef maar samenleven praktisch onmogelijk was. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `14:10`
+- De meeste huwelijken eindigen niet door een groot incident maar door slippage: kleine keuzes en weggewuifde irritaties tellen op tot het plotseling stukloopt. Het is het 'langzaam en dan ineens' van Hemingway. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:15:10`
+- Bij een scheiding stort het zelfbeeld in ('ik was Bobs vrouw'); mensen zijn dan veel sterker en veerkrachtiger dan ze zelf denken en bouwen een nieuwe identiteit op. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `09:47`
+- Een breuk is een verlies voor beide partijen, ook voor degene die haar zette; de dumper verdient evenveel sympathie, want geen van beiden wilde dat het goed ging eindigen. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `21:44`
+- Veel scheidende mensen zweren nooit meer lief te hebben, maar 86% hertrouwt binnen 5 jaar volgens James; pijn en vergeten horen bij een gezonde cyclus. ⚠️ — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `31:00`
+- Alle relaties eindigen, in dood of scheiding. Onze cultuur praat er niet over uit angst het te laten gebeuren, maar niet praten voorkomt niets; het maakt je alleen slechter voorbereid. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `35:10`
+- Bijna niemand trouwt om te scheiden: 99,999% van zijn cliënten wilde dat niet. Verliefdheid maakt ons vergevingsgezind en blind voor vroege waarschuwingssignalen. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:07:57`
+- Het enige duidelijke patroon dat hij in 25 jaar ziet is middelengebruik: als een of beide partners veel drinken of drugs gebruiken, eindigt het vaak in scheiding, omdat één partner later meestal minder gaat gebruiken terwijl de ander verder afglijdt. Andere kenmerken (religie, leeftijd, cultuur, relatielengte) voorspellen niets. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:10:31`
+- Bijna iedereen die op zijn kantoor komt probeerde het 'zoals het hoort' en het faalt 56% van de tijd; wie het anders inricht heeft ruimte, want jullie twee zijn de enige gekwalificeerden. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:41:37`
+- Wat twee mensen echt verbindt blijft deels onverklaarbaar 'magie'; hij zag het aan een stel dat hand in hand wegliep en voelde dat hij dat niet had met zijn toenmalige vrouw. Zij voelde hetzelfde. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:54:03`
+- Trouwen is niet 'slecht' maar 'gevaarlijk' zoals skydiven, maar met een veel hoger faalpercentage (56% scheiding plus veel ongelukkig blijvende stellen). Een persoon kan zijn zelfbeeld verliezen in een ongelukkig huwelijk. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `2:01:50`
+- Iets wat je voor het huwelijk bezat of dat gegroeid is voor jullie samen waren (zoals Amazon bij Bezos) telt anders dan wat tijdens het huwelijk is opgebouwd; scheidingsadvocaten mogen geen percentage van de uitkomst vragen om de prikkel zuiver te houden. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `2:31:17`
+- Stressfactoren thuis zijn onder meer vroege daycare, scheiding (50% van de koppels scheidt), ruzie, sibling rivalry, de geboorte van een broertje of zusje, verhuizen, ziekte of psychische ziekte van een ouder, verslaving, overlijden van een familielid. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `09:03`
+- Galloway noemt data dat huwelijken waarin de vrouw gaat meer verdienen twee keer zo vaak eindigen in scheiding en drie keer vaker leiden tot gebruik van ED-medicatie, omdat mannen zingeving en zelfvertrouwen verliezen; tegelijk vindt hij niet dat het een misdaad is als vrouwen meer verdienen. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `29:38`
+- De belangrijkste financiële beslissing is met wie je trouwt: bij scheiding verlies je vaak tot twee derde van je vermogen aan de ex en de belasting (kapitaalwinstbelasting bij liquidatie). Wie voor de derde keer trouwt, heeft het probleem vermoedelijk bij zichzelf. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:11:25`
+- Gesprekken met topscheidingsadvocaten in Noord-Amerika leerden hem dat de meeste huwelijken infidelity overleven maar financiële stress niet. Mensen doen geen due diligence op elkaars uitgavepatroon, schulden of familie. Hij noemt bijna 90% van de scheidingen financieel gedreven. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:13:00`
+- Na de menopauze, door de lange leeftijd daarna, stijgt het aantal scheidingen na 50 dat door vrouwen wordt ingezet: de partner die goed was voor gezinsopbouw past niet per se bij de volgende levensfase. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `12:48`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Leadership]], [[Mental health]], [[Relationships]], [[Grief]], [[Intuition]], [[Authenticity]], [[Creativity]], [[Fear]], [[Therapy]], [[Social comparison]], [[Attraction]], [[Mindfulness]], [[Innovation]]
+[[Parenting]], [[Resilience]], [[Mental health]], [[Relationships]], [[Leadership]], [[Grief]], [[Attraction]], [[Communication]], [[Marriage]], [[Authenticity]], [[Social media]], [[Emotional regulation]], [[Decision making]], [[Intuition]], [[Creativity]]

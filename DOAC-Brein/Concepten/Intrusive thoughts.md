@@ -16,4 +16,4 @@ afleveringen: 1
 - Gedachten die opkomen zijn geen weergave van wie je bent; ze zijn ideeen, meningen en herinneringen van je brein. Wie intrusieve gedachten probeert te onderdrukken heeft ze al, dus laat ze er zijn en kies wat je ermee doet. — [[0122 - World Leading Psychologist How To Detach From Overthinking & Anxiety Dr J]] `1:06:09`
 
 ## Verwant
-[[Acceptance and commitment therapy]], [[Relationships]], [[Intrinsic motivation]], [[Goals]], [[Overload]], [[Cognitive analytic therapy]], [[Sleep]], [[Self-compassion]], [[Breathing exercises]], [[Values]], [[Core belief]], [[Habit]], [[Anxiety]], [[Mental filter]], [[Confidence]]
+[[Mental filter]], [[Sleep]], [[Human connection]], [[Relationships]], [[Habit]], [[Affirmations]], [[Goals]], [[Mortality]], [[Anxiety]], [[Cognitive analytic therapy]], [[Core belief]], [[Intrinsic motivation]], [[Values]], [[Emotion]], [[Overload]]

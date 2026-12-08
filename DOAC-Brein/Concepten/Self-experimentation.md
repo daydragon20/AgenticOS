@@ -16,4 +16,4 @@ afleveringen: 1
 - Cafeïne is een stimulerend middel waarop mensen verschillend reageren; te veel maakt het moeilijk om woorden te vinden. Er is geen vaste regel, dus zelf experimenteren met de dosering is de aanpak. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `43:42`
 
 ## Verwant
-[[Stress response]], [[Neuroplasticity]], [[Memory palace]], [[Memory]], [[Exercise]], [[Grief]], [[Loneliness]], [[Romantic love]], [[Social connection]], [[Sleep]], [[Alzheimer's disease]], [[Novelty]], [[Amygdala]], [[Anxiety]], [[Parasympathetic nervous system]]
+[[Mediterranean diet]], [[Novelty]], [[Cold shower]], [[Sleep]], [[Parasympathetic nervous system]], [[Social media]], [[Amygdala]], [[Romantic love]], [[Meditation]], [[Working memory]], [[Prefrontal cortex]], [[Dopamine]], [[Exercise]], [[Anxiety]], [[Memory palace]]

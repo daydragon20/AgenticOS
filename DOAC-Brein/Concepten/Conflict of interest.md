@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Conflict of interest
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Financiering door farmabedrijven van onderzoekers, instituten en toezichthouders (hij noemt MHRA 86% via industrie). — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
@@ -20,7 +20,8 @@ afleveringen: 2
 - Hij zegt dat geen van de politici met wie hij sprak kwaadwillend was, maar dat ze door lobbyisten worden gevoed en dat het systeem is gericht op winst. Bij de obesitasstrategie waren er 99 vergaderingen met de voedingsindustrie en geen met een volksgezondheidsarts. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `53:22`
 - Hij beweert dat veel cardiologen hem privé gelijk geven maar niet publiekelijk durven te spreken, en dat zijn werk onrust veroorzaakt in de medische gemeenschap. ⚠️ — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:05:16`
 - Hij zegt dat de arts later een gerandomiseerde trial deed maar die niet gepubliceerd kreeg omdat het 'de stentbusiness' zou schaden. Dit is een tweedehands verhaal zonder bevestiging; hij zegt zelf dat hij het zich mogelijk verkeerd herinnert. ⚠️ — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:46:21`
+- Pal begon met Bitcoin, wisselde in 2020 naar Ethereum, daarna naar Solana en Sui (waarvan hij in het bestuur van de foundation zit); hij noemt zichzelf een 'huurling' voor zijn kapitaal en heeft dus een belangenconflict. ⚠️ — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:27:30`
 - Een president moet zowel weloverwogen als besluitvaardig zijn, met oordeelsvermogen dat niet door corrupte belangen wordt gekleurd; hij wijst op buitenlands geld in het cryptofonds en bedrijven van Trumps familie. ⚠️ — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `17:28`
 
 ## Verwant
-[[Heart disease]], [[Added sugar]], [[Exercise]], [[Loneliness]], [[Informed consent]], [[Chronic inflammation]], [[Social connection]], [[Sleep]], [[Saturated fat]], [[Absolute risk reduction]], [[Insulin resistance]], [[Statin]], [[Mediterranean diet]], [[Myocardial infarction]], [[Relative risk reduction]]
+[[Loneliness]], [[Inequality]], [[Artificial intelligence]], [[Cholesterol]], [[Mediterranean diet]], [[Cardiac arrest]], [[LDL cholesterol]], [[Sleep]], [[Fasting]], [[Myocardial infarction]], [[Meditation]], [[Added sugar]], [[Relative risk reduction]], [[Exercise]], [[Pharmaceutical industry]]

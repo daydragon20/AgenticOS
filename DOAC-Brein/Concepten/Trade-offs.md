@@ -29,4 +29,4 @@ afleveringen: 4
 - **Vooraf kiezen waarin je tekortschiet**: Kies je prioriteiten voor de komende 6-12 maanden → Benoem welke andere domeinen een deuk zullen oplopen → Spreek met jezelf af dat dat de prijs is → Houd vast wat je kunt maar accepteer achteruitgang — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:46:11`
 
 ## Verwant
-[[Purpose]], [[Authenticity]], [[Parenting]], [[Relationships]], [[Innovation]], [[Grief]], [[Creativity]], [[Career]], [[Childhood trauma]], [[Anxiety]], [[Shame]], [[Dating]], [[Happiness]], [[Luck]], [[Meaning]]
+[[Authenticity]], [[Parenting]], [[Purpose]], [[Dating]], [[Relationships]], [[Childhood trauma]], [[Anxiety]], [[Meaning]], [[Shame]], [[Happiness]], [[Creativity]], [[Grief]], [[Luck]], [[Career]], [[Innovation]]

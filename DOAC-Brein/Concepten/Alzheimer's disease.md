@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 18
 ---
 # Alzheimer's disease
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ziekte zonder behandeling of genezing, veel ingrijpender dan vergeetachtigheid; hij beschrijft het verloop bij zijn schoonmoeder. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]]
@@ -15,11 +15,17 @@ afleveringen: 14
 - Vorm van dementie waar Suzuki's vader aan leed; geen goede medicijnen, dus preventie via leefstijl telt. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
 - Begint volgens de gast al in de middelbare leeftijd; bijna tweederde van de patiënten is vrouw, vooral na de menopauze. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
 - Slaapveranderingen kunnen jaren voor de ziekte beginnen; onduidelijk of slaapproblemen oorzaak of vroeg symptoom zijn. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
+- Volgens Lyon deels samenhangend met gezondheid van skeletspier en hersen-insulineresistentie. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
+- Gingivalis-bacterien en hun gingipaine-enzymen worden in verband gebracht met afbraak van hersencellen en sneller cognitief verval. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]]
+- Heeft veel oorzaken en is volgens Amen niet alleen beta-amyloid; het BRIGHT MINDS-model somt 11 risicofactoren op. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
+- Volgens de gast een vasculaire en metabole ziekte; NO zou bloedstroom, glucoseopname en ontsteking verbeteren. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
 - Neurodegeneratieve ziekte waarbij hersencreatine verlaagd is; kleine studies zonder placebo zagen met 20 g/dag meer hersencreatine en betere cognitie. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Beschouwd als energiestoornis: eerst hypermetabool, later hypometabool, met moeite om glucose te benutten. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Volgens Perlmutter primair een metabole aandoening van het brein waarbij synapsen worden afgebroken door overactieve microglia; grotendeels voorkombaar. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
 ## Advies
+- **Hou je mond ook gezond bij beginnende dementie en laat iemand helpen met poetsen.** — Tandvleesziekte versnelt cognitief verval bij Alzheimer. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `46:38`
+- **Blijf nieuwe dingen leren in je werk.** — Stagnatie verhoogt Alzheimerrisico. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:53:53`
 - **Neem de regie over je hersengezondheid en wacht niet op een wondermedicijn.** — Hoop is geen strategie; er is nu geen betekenisvolle behandeling, dus agency ligt bij jezelf. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `12:25`
 - **Bij een diagnose of aanleg: pak bloedsuiker, gewicht en beweging aan.** — Na 20 weken stabiliseerde of verbeterde ±70% van 51 deelnemers. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:34:16`
 
@@ -53,6 +59,19 @@ afleveringen: 14
 - Parkinson kan decennia vooraf beginnen met dromen uitspelen; slaappatroon, diepte, duur en dutten kunnen een voorbode van Alzheimer zijn. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `24:05`
 - Het glymfatische systeem verwijdert afvalstoffen zoals amyloide uit de hersenen en zou in diepe slaap ongeveer 60% meer open staan; een recent onderzoek betwist dat, maar de rol van slaap als hersenonderhoud blijft waarschijnlijk. ⚠️ — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `58:21`
 - Chronisch slaaptekort en insomnia zijn gekoppeld aan cognitieve achteruitgang en dementie, maar het kan ook dat slaappillen of de beginnende ziekte zelf de slaap veranderen; de causaliteit is niet vastgesteld. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:02:03`
+- Sedentaire mensen van 30 hebben volgens Lyon waarschijnlijk al beginnende Alzheimer en hart- en vaatziekten; bij 61 volgen laag testosteron, slechtere zaadkwaliteit, buikobesitas, slaapapneu en weinig conditie. Dit is haar klinische schatting zonder bron. ⚠️ — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:30:26`
+- Als spier insulineresistent is, is vaak ook het brein insulineresistent (type 3 diabetes); Alzheimer is volgens haar een metabole stoornis en je kunt een brein niet herstellen maar wel verzwakking voorkomen. Lyon schreef met Louisa Nicola een overzichtsartikel over krachttraining en hersenfunctie. ⚠️ — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:33:00`
+- Tandvleesziekte langer dan tien jaar gaf in een studie onder meer dan 20.000 mensen, 20 jaar gevolgd, 70% hogere kans op Alzheimer. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `44:33`
+- P. gingivalis kan de bloed-hersenbarriere passeren en maakt gingipaine-enzymen die neuronen afbreken. In het hersenvocht van Alzheimerpatienten werden gingipainen bij 97% aangetroffen tegen 0% bij mensen zonder Alzheimer. ⚠️ — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `45:06`
+- Bij mensen met Alzheimer daalt de cognitie sneller als zij ook tandvleesziekte hebben (opvolging na zes maanden); mondverzorging blijft dus belangrijk, desnoods met hulp van een verzorger. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `46:08`
+- Volgens Amen heeft 50% van de mensen van 85+ Alzheimer; Alzheimer heeft meerdere wegen en beta-amyloid alleen verklaart het niet. Voorspeld 150-160 miljoen mensen in 2050. ⚠️ — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:07:51`
+- Depressie verdubbelt Alzheimerrisico bij vrouwen en verviervoudigt het bij mannen. COVID verhoogt volgens een nieuwe studie ook het risico. ⚠️ — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:10:26`
+- Overgewicht of hoge bloedsuiker raakt 10 van de 11 BRIGHT MINDS-risicofactoren: lagere doorbloeding, ontsteking door adipokines, toxineopslag, depressie, verzwakte immuniteit, omzetting van testosteron in oestrogeen en slechte slaap. Amens studie van 33.000 mensen: hoe hoger het gewicht, hoe kleiner en slechter het brein. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:11:32`
+- Een Mayo Clinic-studie: vetrijk (vis, olijfolie, avocado, noten) 42% minder Alzheimerrisico, eiwitrijk 21% minder, standaard Amerikaans koolhydraatrijk dieet 400% meer risico. Hoge bloedsuiker maakt bloedvaten broos; een beroerte verhoogt Alzheimerrisico tienvoudig. ⚠️ — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:14:05`
+- Wie een baan heeft zonder nieuw leren heeft een hoger risico op Alzheimer; blijf leren op het werk. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:53:53`
+- Gehoorverlies is een risicofactor voor Alzheimer omdat het brein minder input krijgt en, met veel ANTs, lege plekken met negativiteit of paranoia opvult. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:56:34`
+- De gast beweert dat Alzheimer een vasculaire en metabole ziekte is (verminderde doorbloeding, insulineresistentie, oxidatieve stress, immuundisfunctie, verkeerd gevouwen eiwitten) en dat NO elke oorzaak aanpakt; hij is 'absoluut overtuigd' dat het Alzheimer zal genezen, mits vroeg gegeven (vasculaire dementie, milde cognitieve stoornis). ⚠️ — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `18:39`
+- Klinische trials slagen of falen op basis van welke patiënten (welk ziektestadium) je includeert; er is een punt van geen terugkeer waarna geen therapie omkeert. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `20:20`
 - Bij Alzheimer, depressie en hersenschudding is hersencreatine verlaagd; supplementatie kan helpen als veiligheidsnet, maar creatine is geen wondermiddel voor het brein en wordt volgens hem overhyped. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `37:02`
 - Twee kleine Alzheimer-studies zonder placebo (Matt Taylor, Aaron Smith): 20 g/dag gedurende 8 weken verhoogde hersencreatine en leek geheugen en cognitie te verbeteren; de host noemde 11 procent hogere hersencreatine en 1,9 kg meer handknijpkracht. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `41:15`
 - De amyloïde-plaquehypothese van Alzheimer klopt niet: mensen kunnen vol plaques zitten met normale cognitie, en mensen zonder plaques kunnen vol Alzheimer hebben. Alzheimer is een energiestoornis: eerst hypermetabool (meer werk), dan hypometabool. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:01:30`
@@ -67,4 +86,4 @@ afleveringen: 14
 - Zijn vader doorliep ±5 jaar van gedragsverandering tot overlijden; bewustzijn van het verlies is in het begin heel pijnlijk en verdwijnt later. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:41:58`
 
 ## Verwant
-[[Sleep]], [[Depression]], [[Alcohol]], [[Insulin resistance]], [[Exercise]], [[Inflammation]], [[Creativity]], [[Anxiety]], [[Circadian rhythm]], [[Glymphatic system]], [[Mitochondria]], [[Parenting]], [[Social media]], [[Sleep deprivation]], [[Caffeine]]
+[[Sleep]], [[Insulin resistance]], [[Alcohol]], [[Depression]], [[Exercise]], [[Inflammation]], [[Parenting]], [[Anxiety]], [[Mitochondria]], [[Dopamine]], [[Creativity]], [[Glymphatic system]], [[Circadian rhythm]], [[Meditation]], [[Trauma]]

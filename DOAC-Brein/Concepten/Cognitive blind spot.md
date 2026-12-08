@@ -16,4 +16,4 @@ afleveringen: 1
 - Een cognitief blind spot ontstaat als je een les van trauma als waarheid opneemt (zoals 'ik ben niet iemand die vooruitkomt' of 'mannen houden niet van mij'). Hoe jonger, hoe krachtiger; het brein herziet zulke lessen niet vanzelf omdat teruggaan gevaarlijk voelt. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `58:48`
 
 ## Verwant
-[[Opioid]], [[Neuroplasticity]], [[Biological age]], [[Post-trauma syndrome]], [[Self-soothing]], [[Otherness]], [[Chronic trauma]], [[Sleep]], [[Victimhood]], [[Self-talk]], [[Life narrative]], [[Amygdala]], [[Acute trauma]], [[Trauma]], [[Inflammation]]
+[[Addiction]], [[Vicarious trauma]], [[Inflammation]], [[Sleep]], [[Curiosity]], [[Intergenerational trauma]], [[Limbic system]], [[Amygdala]], [[Acute trauma]], [[Trauma]], [[Multiple hit hypothesis]], [[Chronic trauma]], [[Shame]], [[Repetition compulsion]], [[Self-talk]]

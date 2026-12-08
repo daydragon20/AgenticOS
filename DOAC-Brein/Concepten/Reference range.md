@@ -20,4 +20,4 @@ afleveringen: 1
 - Albumine stijgt bij uitdroging en daalt bij ontsteking; bij een beetje van allebei lijkt de waarde normaal. Zo kan je bloeduitslag 'goed' ogen terwijl je je slecht voelt, en is ingrijpen op albumine zelf zinloos: je moet drinken en ontsteking verlagen. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `29:57`
 
 ## Verwant
-[[Body recomposition]], [[Conditioning]], [[Precision nutrition]], [[First night effect]], [[Circadian rhythm]], [[Sleep restriction]], [[Endurance training]], [[Performance anchor]], [[Adherence]], [[Creatine]], [[Carbohydrate]], [[Heart rate variability]], [[Digital twin]], [[Fall prevention]], [[Ketogenic diet]]
+[[Carbohydrate]], [[Strength training]], [[Allostatic load]], [[Heart rate variability]], [[VO2 max]], [[Sympathetic nervous system]], [[Vitamin D]], [[First night effect]], [[Sleep]], [[Hidden stressors]], [[Nervous system]], [[Fall prevention]], [[Longevity]], [[Respiratory rate]], [[Circadian rhythm]]

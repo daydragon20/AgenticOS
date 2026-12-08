@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 16
 ---
 # Amygdala
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het oudste deel van het brein waar de meeste mensen vanuit handelen; meditatie verschuift de nadruk naar de prefrontale cortex. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]]
@@ -13,9 +13,15 @@ afleveringen: 9
 - Angst- en emotiecentrum van de hersenen; volgens Lustig ontregeld door stress, slaaptekort en ultrabewerkt voedsel. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
 - Amandelvormige structuur voor de hippocampus die emotioneel beladen herinneringen extra vastlegt. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
 - Emotiecentrum dat na de menopauze negatieve prikkels minder sterk verwerkt maar positieve even sterk, wat past bij meer tevredenheid. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
+- Oud hersengebied dat alarm slaat bij onbekende dingen; links leidt dit tot controle en een angstverhaal, rechts tot nieuwsgierigheid. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
+- De rookmelder van het brein; bij trauma overgevoelig, waardoor kleine dingen als bedreiging aanvoelen. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]]
+- Het oude, primitieve deel van het brein dat stress aanzet; volgens Komisar moet het de eerste één tot drie levensjaren 'offline' blijven. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
+- Emotioneel en overlevingscentrum; wordt tijdens seksuele stimulatie onderdrukt, waardoor angst tijdelijk verdwijnt. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
 
 ## Advies
 - **Stuur geen berichten of e-mails als je gestrest bent; wacht tot de volgende dag.** — De amygdala schrijft dan de e-mail. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:39:27`
+- **Wees zo aanwezig mogelijk voor je kind in de eerste drie jaar.** — Houdt de amygdala rustig, bouwt veiligheid op en voorkomt hypervigilantie. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `02:41`
+- **Vermijd slaaptraining en laat baby's niet uithuilen.** — Het zet cortisol en amygdala vroegtijdig aan. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `04:19`
 
 ## Inzichten
 - Meditatie verschuift de afhankelijkheid van de amygdala (oudste breindeel) naar de prefrontale cortex, waardoor je kunt plannen, vooruitdenken en relativeren. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `54:02`
@@ -34,7 +40,17 @@ afleveringen: 9
 - Vier dingen laten herinneringen blijven hangen: herhaling, associatie (de hippocampus koppelt dingen aan elkaar), nieuwigheid en emotionele lading. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `28:01`
 - Emotionele lading maakt herinneringen sterker doordat de amygdala de hippocampus een extra impuls geeft, bij zowel zeer blije als zeer droevige gebeurtenissen. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `30:38`
 - Na de menopauze reageert de amygdala minder sterk op negatieve prikkels maar even sterk op positieve, wat emotionele controle en tevredenheid kan verklaren (werk van anderen). ⚠️ — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:37:59`
+- Zweet van sportieve skydivers veroorzaakte bij onwetende ruikers amygdala-activatie (angst); zweet van loopbandsporters niet. We ruiken angst en nemen die over, wat het belang van intuitie onderstreept. ⚠️ — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `36:43`
+- Matthew Lieberman (UCLA): wie een angstmicro-expressie leerde benoemen had minder amygdala-activatie. Cues labelen in je hoofd maakt je rustiger en geeft controle. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `40:49`
+- Vereenvoudigd: links maakt de amygdala je alert, activeert controle en vertelt taal-en-tijd-gebaseerde verhalen; rechts maakt de amygdala je nieuwsgierig (zoals bij een ongeluk kijken), met beelden en zintuiglijke details die verbanden leggen en creatief zijn. ⚠️ — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `21:35`
+- Een gebied achter in de hersenstam (periaqueductaal grijs), dat hij het kakkerlakkencentrum noemt, blijft bij trauma continu vuren: je voelt gevaar zonder te weten wat. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `46:42`
+- Een overgevoelige amygdala (rookmelder) maakt dat je kleine opmerkingen als grote belediging ervaart; hij wijst erop dat mensen elkaars slechte dag oppikken en dat samen in problemen komen. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `49:15`
+- De amygdala hoort de eerste één tot drie levensjaren rustig te blijven; scheiding van moeder en baby (daycare, slaaptraining, laten huilen) activeert hem te vroeg, waarna hij groot en overactief wordt en later uitgeput raakt en blijvend uitvalt. ⚠️ — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `02:41`
+- Bij gestreste kinderen groeit de amygdala (aan-schakelaar) te groot terwijl de hippocampus (uit-schakelaar) klein blijft: gas zonder rem, wat gedragsproblemen en agressie op school oplevert. ⚠️ — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `05:22`
+- Een tweede keer iets kwetsends herhalen is veel moeilijker dan de eerste keer, want de eerste was emotie (amygdala), de tweede dwingt tot logisch nadenken (prefrontale cortex). Vandaar dat 'zeg dat nog eens' vaak werkt. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:12:01`
+- Bij aantrekking vuren de nucleus accumbens en oxytocine en dopamine: oxytocine dempt de amygdala (minder angst, meer vertrouwen), dopamine motiveert om actie te ondernemen; samen maken ze het brein plastisch. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `20:38`
+- Seksuele stimulatie onderdrukt de amygdala (angst, overleving), waardoor porno werkt als emotionele coping, 'aromatherapie voor de hersenen'; veel verslaafden kijken uren zonder te masturberen. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `11:52`
 - Bij hoge psychopathie is de prefrontale cortex minder actief en minder verbonden (impulscontrole, moreel redeneren) en is de amygdala kleiner en minder actief (weinig angst, slecht aversief leren). — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `45:06`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Meditation]], [[Stress]], [[Alcohol]], [[Loneliness]], [[Communication]], [[Burnout]], [[Social media]], [[Prefrontal cortex]], [[Dopamine]], [[Alzheimer's disease]], [[Parasympathetic nervous system]], [[Addiction]], [[Emotional regulation]]
+[[Sleep]], [[Communication]], [[Dopamine]], [[Loneliness]], [[Trauma]], [[Parenting]], [[Social media]], [[Emotional regulation]], [[Meditation]], [[Stress]], [[Prefrontal cortex]], [[Empathy]], [[Relationships]], [[Exercise]], [[Addiction]]

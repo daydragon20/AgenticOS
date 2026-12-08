@@ -12,4 +12,4 @@ afleveringen: 1
 - Ek en zijn medeoprichter staken zelf ongeveer 10 miljoen dollar in Spotify, ongehoord voor een seedfase in 2007; Ek riskeerde zijn financiële zekerheid. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `58:53`
 
 ## Verwant
-[[Culture]], [[Platform power]], [[Competition]], [[Ideas]], [[Purpose]], [[Relationships]], [[Innovation]], [[Delegation]], [[Simplicity]], [[Platform strategy]], [[Equity]], [[Hedonic adaptation]], [[Self-awareness]], [[Parenting]], [[Asymmetric bet]]
+[[Personalization]], [[Status]], [[Ambition]], [[Platform power]], [[Effort]], [[Risk taking]], [[Relationships]], [[Hedonic adaptation]], [[Careers]], [[Culture]], [[Asymmetric bet]], [[Team building]], [[Entrepreneurship]], [[Strengths-based development]], [[Networking]]

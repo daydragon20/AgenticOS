@@ -3,10 +3,10 @@ type: thema
 ---
 # Ondernemen & startups
 
-80 afleveringen.
+98 afleveringen.
 
 ## Kernconcepten
-[[Work-life balance]], [[Resilience]], [[Entrepreneurship]], [[Leadership]], [[Authenticity]], [[Company culture]], [[Imposter syndrome]], [[Hiring]], [[Delegation]], [[Purpose]], [[Failure]], [[Product-market fit]], [[Anxiety]], [[Social media]], [[Burnout]], [[Self-awareness]], [[Focus]], [[Grief]], [[Therapy]], [[Mentorship]], [[Loneliness]], [[Gratitude]], [[Sleep]], [[Community]], [[Parenting]], [[Innovation]], [[Risk taking]], [[Competition]], [[Sales]], [[Happiness]], [[Hedonic adaptation]], [[Depression]], [[Relationships]], [[Mental health]], [[Vulnerability]], [[Intrinsic motivation]], [[First principles thinking]], [[Fundraising]], [[Goal setting]], [[Storytelling]]
+[[Work-life balance]], [[Entrepreneurship]], [[Resilience]], [[Leadership]], [[Hiring]], [[Company culture]], [[Authenticity]], [[Product-market fit]], [[Imposter syndrome]], [[Delegation]], [[Social media]], [[Self-awareness]], [[Focus]], [[Mentorship]], [[Purpose]], [[Failure]], [[Loneliness]], [[Burnout]], [[Anxiety]], [[Grief]], [[Artificial intelligence]], [[Parenting]], [[Community]], [[Therapy]], [[Gratitude]], [[Sleep]], [[Innovation]], [[Competition]], [[Sales]], [[Empathy]], [[Happiness]], [[Relationships]], [[Mental health]], [[Risk taking]], [[Remote work]], [[Hedonic adaptation]], [[Depression]], [[Ownership]], [[First principles thinking]], [[Vulnerability]]
 
 ## Afleveringen
 - [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
@@ -19,6 +19,24 @@ type: thema
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
+- [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
+- [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
+- [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]]
+- [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
+- [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
+- [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]]
+- [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]]
+- [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
+- [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
+- [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]]
+- [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
+- [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]]
+- [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]]
+- [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]]
+- [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]]
+- [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
+- [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]
+- [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
 - [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
 - [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]

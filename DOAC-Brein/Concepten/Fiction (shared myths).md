@@ -17,4 +17,4 @@ afleveringen: 1
 - Taal is de meesterssleutel van onze beschaving, en juist taal is wat large language models beheersen. Geld, banken en cryptovaluta bestaan uit verhalen en woorden en zijn dus kwetsbaar voor AI. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `22:24`
 
 ## Verwant
-[[Cooperation]], [[Intelligence]], [[Artificial intelligence]], [[Global order]], [[AI safety]], [[Sleep]], [[Manipulation]], [[Immortality]], [[Intimacy]], [[Trust]], [[Bioengineering]], [[Inequality]], [[Free will]], [[Happiness]], [[Information diet]]
+[[AI arms race]], [[Sleep]], [[Bioengineering]], [[Universal basic income]], [[Reskilling]], [[Free will]], [[Inequality]], [[Meditation]], [[AI safety]], [[Consciousness]], [[Intelligence]], [[Artificial intelligence]], [[Trust]], [[Manipulation]], [[Happiness]]

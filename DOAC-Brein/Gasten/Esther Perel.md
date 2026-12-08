@@ -7,6 +7,8 @@ Belgisch-Amerikaanse psychotherapeut met ruim 40 jaar praktijk, auteur van Matin
 
 ## Afleveringen
 - [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] — De kwaliteit van je leven wordt bepaald door de kwaliteit van je relaties, en die vragen actief werk, net als een bedrijf
+- [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] — Een compilatie van de meest herbeluisterde momenten over liefde en overspel
+- [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] — Perel waarschuwt voor sociale atrofie: we verliezen sociale vaardigheden omdat we minder oefenen en verbinding zoeken buiten de menselijke wereld (apps, schermen, AI)
 
 ## Belangrijkste concepten
-[[Relationship]], [[Relational pattern]], [[Figure-eight loop]], [[Pursuer-distancer dynamic]], [[Outsourcing of needs]], [[Security vs freedom]], [[Bids for connection]], [[Ambiguous loss]], [[Interdependence]], [[Conflict]], [[Negative sentiment override]], [[Eroticism]], [[Desire]], [[Maintenance sex]], [[Infidelity]]
+[[Infidelity]], [[Loneliness]], [[Relationship]], [[Ambiguous loss]], [[Conflict]], [[Eroticism]], [[Desire]], [[Maintenance sex]], [[Pornography]], [[Novelty]], [[Relational pattern]], [[Figure-eight loop]], [[Pursuer-distancer dynamic]], [[Outsourcing of needs]], [[Security vs freedom]]

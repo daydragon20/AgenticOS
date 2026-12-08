@@ -16,4 +16,4 @@ afleveringen: 1
 - Geld in relaties gaat over macht, controle en symboliek. Een grote trigger voor scheiding is wanneer de man zijn baan verliest en zijn partner kostwinner wordt: mannen raken vaak in depressie omdat ze zich als verzorger definieren, en sommige vrouwen vinden een niet-verdienende man minder aantrekkelijk. ⚠️ — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:45:00`
 
 ## Verwant
-[[Prenuptial agreement]], [[Mindfulness]], [[Grief]], [[Fidelity clause]], [[Social comparison]], [[Communication]], [[Postnuptial agreement]], [[Assets and liabilities]], [[Gender differences]], [[Infidelity]], [[Hit send now]], [[Tradition]], [[Love]], [[Open relationship]], [[Divorce]]
+[[Hit send now]], [[Assets and liabilities]], [[Commitment]], [[Impermanence]], [[Social comparison]], [[Tradition]], [[Infidelity]], [[Communication]], [[Divorce]], [[Gender differences]], [[Marriage]], [[Sex in relationships]], [[Postnuptial agreement]], [[Prenuptial agreement]], [[Domestic violence]]

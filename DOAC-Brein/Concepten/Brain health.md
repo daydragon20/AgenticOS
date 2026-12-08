@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Brain health
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Amen herdefinieert psychiatrische klachten als hersengezondheidsproblemen: als de hersenen gezond zijn, volgt de geest. — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]]
@@ -28,9 +28,10 @@ afleveringen: 2
 - Het brein is niet statisch: 'je zit niet vast aan het brein dat je hebt'. Elke dag maak je het beter of slechter. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `21:35`
 - Amen vindt het psychiatrisch model verkeerd ('laat me je repareren') en wil liever een topsportmodel ('laat me je helpen je beste te zijn'). 25% van de Amerikanen gebruikt psychiatrische medicatie. ⚠️ — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:13:01`
 - BRIGHT MINDS is zijn lijst van 11 risicofactoren voor hersenproblemen: bloedtoevoer (B), ontsteking (I), hoofdtrauma (H), toxines (T), mentale gezondheid (M), immuniteit en infecties (I), neurohormonen (N), diabesity (D) en slaap (S); de letters R en G worden in het gesprek niet uitgelegd. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `26:16`
+- Nieuw onderzoek (genoemd door de gast) laat creatinevoordelen voor de hersenen zien: depressie (ook naast medicijnen), prestaties bij slaaptekort en stress, en mogelijk vertraging/preventie van MS en Parkinson door een betere energiestatus van neuronen. ⚠️ — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `1:54:08`
 
 ## Protocollen
 - **One-page miracle**: Schrijf op één pagina specifiek wat je wilt: relaties, werk, geld, fysieke, emotionele, spirituele gezondheid. → Vraag bij elk gedrag of het je dat oplevert. → Herlees en stuur bij. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:02:29`
 
 ## Verwant
-[[Cortisol]], [[Vitamin D]], [[EMDR]], [[Dopamine]], [[Prefrontal cortex]], [[Cerebellum]], [[Forgiveness]], [[ANTs]], [[Neuroplasticity]], [[Four circles]], [[ACE score]], [[Conscientiousness]], [[Progesterone]], [[Adenosine]], [[Brain envy]]
+[[Vitamin D]], [[EMDR]], [[Cortisol]], [[Dopamine]], [[Prefrontal cortex]], [[Sugar]], [[Delayed gratification]], [[Cerebellum]], [[Tiny habits]], [[ACE score]], [[Forgiveness]], [[Progesterone]], [[Myelination]], [[Conscientiousness]], [[Hormone disruptors]]

@@ -28,4 +28,4 @@ afleveringen: 1
 - Verpakking is waar een product voor het eerst een merk wordt: persoonlijkheid, identiteit en implied doelgroep. De gele Selfridges-doos met zijdepapier geeft een haloeffect op de waargenomen waarde. — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `01:01:39`
 
 ## Verwant
-[[Adoption curve]], [[Customer service]], [[Innovation]], [[Brand building]], [[Counter-signaling]], [[Friction]], [[Uncertainty]], [[Communication skills]], [[Serendipity]], [[Self-awareness]], [[Storytelling]], [[Scarcity]], [[Personal branding]], [[Novelty]], [[Career]]
+[[Personalization]], [[Performance marketing]], [[Novelty]], [[Harm reduction]], [[Focus]], [[Privacy]], [[Adoption curve]], [[Curiosity]], [[Habit]], [[Storytelling]], [[Counter-signaling]], [[Framing]], [[Customer service]], [[Customer need]], [[Remote work]]

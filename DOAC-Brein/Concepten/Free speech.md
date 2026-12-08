@@ -1,20 +1,27 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 9
 ---
 # Free speech
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het fundamentele recht, omdat niemand weet wat er gaande is en we voortdurend moeten overleggen over koers. — [[0113 - Jordan Peterson How To Become The Person You’ve Always Wanted To Be]]
 - Het recht op een eigen mening en het recht om naar meningen te luisteren waar je het niet mee eens bent; volgens hem de kern van democratie. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]]
 - Vrije meningsuiting is een middel naar een vreedzame samenleving, niet het einddoel. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]]
 - Vrijheid van meningsuiting voorkomt dat ideeën ondergronds gaan; censuur heeft zelden de 'goeden' gediend. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Harari: vrijheid van meningsuiting is voor mensen, niet voor bots of algoritmes. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
+- Saad is absolutist: alleen directe oproep tot geweld mag beperkt worden; slechte ideeen versla je met betere ideeen. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]]
+- Vrijheid om te spreken, ook over impopulaire opvattingen; volgens Kisin noodzakelijk om machthebbers te kunnen bekritiseren. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]]
+- Kisin ziet vrijheid van meningsuiting als netto positief, ook met de lelijke kanten; Galloway wil aansprakelijkheid voor algoritmisch versterkte inhoud. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]]
 
 ## Advies
 - **Zoek bewust tegenspraak en vind jezelf niet alleen bevestiging.** — Anders volgens beide heren gaat het debat verloren en blijf je in een tribale bubbel. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]] `1:11:34`
 - **Praat met mensen met wie je het oneens bent.** — Voorkomt echokamers en kampvorming. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:29:21`
+- **Verifieer of je met een mens praat voordat je online aandacht of vertrouwen geeft aan accounts met veel bereik.** — Bots hebben geen vrijheid van meningsuiting en vervalsen het gesprek. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:28:09`
+- **Verdedig vrijheid van meningsuiting ook voor opvattingen die je niet bevallen.** — Een samenleving die uitingen en grappen verbiedt is geen samenleving die je wilt; vrijheid is nodig om machthebbers te kunnen bekritiseren. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:25:30`
+- **Als je een gesprek voert over een omstreden onderwerp, laat dan zien dat je in goede trouw bent.** — Goede trouw verandert een gesprek net zo als kwade trouw dat doet. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:56:03`
 
 ## Inzichten
 - Peterson meent dat de coronareactie voortkwam uit angst en naïviteit, en dat beleid meer door opiniepeilingen dan door wetenschap werd gestuurd. Hij verwacht dat de respons uiteindelijk meer dood en ellende heeft veroorzaakt dan het virus zelf. ⚠️ — [[0113 - Jordan Peterson How To Become The Person You’ve Always Wanted To Be]] `38:17`
@@ -31,6 +38,26 @@ afleveringen: 5
 - Respectabiliteit is een gevangenis met open poorten waar mensen binnen willen; grappen zijn magneten die aantrekken en afstoten, en je bent niet voor iedereen. Cancel culture is het nieuwe boekverbranden: bekritiseer ideeën, cancel geen mensen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:02:28`
 - Zelfcensuur is wijdverbreid: mensen zeggen niet wat ze denken, waardoor opiniepeilingen minder accuraat zijn; comedy is cathartisch en kan het Overton-window verruimen. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:25:14`
 - Censuur is nooit door de 'goeden' gedaan; ideeën gaan niet weg maar worden onderdrukt. Praat met iedereen, ook met wie je afkeurt, anders raken we vastgelopen in kampen (het 'deplorables'-voorbeeld van Hillary Clinton). ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:26:17`
+- Het probleem van sociale media is niet de menselijke sprekers maar de algoritmes: die zijn de 'editors' en 'koningmakers' die kiezen wat wordt aanbevolen of automatisch afgespeeld. Bedrijven verschuilen zich achter 'wij maken de content niet', maar dat zou gelijk zijn aan een hoofdredacteur van de New York Times die een haatcomplot op de voorpagina zet en zegt dat hij het niet schreef. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `34:10`
+- Een groot deel van de online gesprekken wordt door bots gestuurd; een verhaal krijgt veel verkeer van bots, mensen zien dit en denken dat veel mensen interesse hebben. Nepmensen (bots die zich voordoen als mensen) vervalsen het gesprek en hebben geen vrijheid van meningsuiting. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `38:23`
+- Maak bedrijven aansprakelijk voor de acties van hun algoritmes, niet voor de berichten van individuele gebruikers. Een algoritme dat opzettelijk een racistische complottheorie verspreidt is geen vrije meningsuiting; de managers van het bedrijf horen aansprakelijk te zijn, niet de persoon die iets zei in privesfeer. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:24:58`
+- Onderscheid privaat en publiek: in prive heb je het recht op domheid, publiek niet. Het onderscheid vervaagt (WhatsApp kan viraal gaan). Wie veel volgers heeft moet aan een andere standaard worden gehouden, minstens te laten verifieren dat het een mens is, zonder dat iedereen gecertificeerd moet worden. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:26:02`
+- Wees deontologisch over fundamentele principes: vrije meningsuiting, waarheidszoeken, presumptie van onschuld en journalistieke integriteit mogen niet 'consequentialistisch' worden opgeofferd wanneer ze politiek ongemakkelijk zijn. Anders verdwijnt het fundament. ⚠️ — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `2:14:46`
+- Vrije meningsuiting kent alleen een grens bij directe aanzet tot geweld. Beledigende of onjuiste ideeen (ook Holocaustontkenning) moet je met betere ideeen bestrijden; geen enkele ideologie of geloof staat boven kritiek. ⚠️ — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `2:09:04`
+- Er bestaat geen 'verboden kennis': ook gevoelige groepsverschillen moet je onbevooroordeeld onderzoeken en publiceren; betwist het met data, niet met taboe. Saad zegt zelf geen aanstoot te nemen aan eventuele onwelgevallige uitkomsten. ⚠️ — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `2:14:46`
+- Vrijheid van meningsuiting wordt door beide kanten als wapen tegen de ander gebruikt; je hebt mensen in het midden nodig die zeggen dat je haar altijd nodig hebt om de machthebbers te kunnen bekritiseren, wie dat ook zijn. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:11:31`
+- Political correctness is volgens Kisin uitgevonden in de Sovjet-Unie om dissidenten de mond te snoeren ('feitelijk juist maar politiek incorrect') en dient altijd om afwijkende meningen te onderdrukken. ⚠️ — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:12:32`
+- Tijdens de pandemie werden redelijke onderwerpen gecensureerd, zoals de laboratoriumoorsprong van het virus, die Kisin nu 'bijna zeker' acht (gain-of-function-onderzoek). Wie dat vroeg zei, werd verbannen, terwijl de herkomst voor herhaling van belang is. ⚠️ — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:14:05`
+- Censuur werkt alleen als je alle kanalen controleert; zodra één platform (X na Musk) niet meegaat, wordt het zinloos. Kisin noemt dat Zuckerberg achteraf zei dat bepaalde verboden fout waren. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:15:08`
+- Na de open koers van Twitter is ook het aantal verschrikkelijke uitingen toegenomen. Kisin pleit niet voor verbieden maar voor 'vrijheid van spreken, niet van bereik': antisemitisme hoeft niet verboden maar ook niet aan het breedste publiek te worden gepromoot. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:16:10`
+- Het westerse succes komt uit vrijheid van expressie en onderzoek, kapitalisme, privébezit, rechtsstaat en de waardigheid van de mens (grotendeels christelijk); de technologische voorsprong, niet het aantal mensen, geeft de dominantie. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:21:52`
+- Strafrechtelijk vervolgen voor online uitingen glijdt af: de Britse Chelsea Russell werd veroordeeld voor een haatmisdrijf omdat ze rapteksten met een scheldwoord plaatste ter nagedachtenis van een overleden vriend, en won pas na jaren in hoger beroep. Kisin noemt het als voorbeeld. ⚠️ — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:24:27`
+- Een racistische uitspraak hoort niet strafbaar te zijn tenzij die aanzet tot geweld; sociale gevolgen (vrienden afhaken, kroegbaas die je eruit zet) zijn de normale en juiste reactie. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:26:01`
+- Kwade trouw verandert alles, maar goede trouw ook: een gesprek lukt alleen als beide partijen oprecht de waarheid zoeken en niet de basisinstincten bespelen voor aandacht en geld. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:56:03`
+- Kisin: het wegnemen van censuur op X heeft een prijs (onaangename mensen zijn nu hoorbaar), maar het is netto positief; zonder die vrijheid zouden onderwerpen als de laboratoriumherkomst van COVID of de Hunter Biden-laptop onderdrukt blijven. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `56:37`
+- Kisin: Musks aandacht voor de Britse grooming gangs dwong de regering tot actie, en vrije platforms laten overlevenden doorgaan tot er echt onderzoek en verandering komt. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `59:11`
+- Kisin: de Westerse cultuur is nu één geheel, dus wetten op spraakbeperking in het VK of de EU hebben effect in de VS en andersom; Musk probeert volgens hem de Britse politiek te beïnvloeden vanuit een visie van optimisme en pioniersgeest. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:01:14`
+- Het veranderen van de informatieruimte (de boekdrukkunst) leidde tot twee eeuwen religieuze oorlog; Kisin hoopt dat ongecensureerde platforms dat nu voorkomen door verschillende ideeën te laten botsen. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:23:32`
 
 ## Verwant
-[[Happiness]], [[Purpose]], [[Career]], [[Anxiety]], [[Meaning]], [[Grief]], [[Resilience]], [[Cancel culture]], [[Self-awareness]], [[Authenticity]], [[Envy]], [[Mental health]], [[Parenting]], [[Risk taking]], [[Failure]]
+[[Happiness]], [[Social media]], [[Parenting]], [[Resilience]], [[Masculinity]], [[Anxiety]], [[Meaning]], [[Career]], [[Self-awareness]], [[Purpose]], [[Cancel culture]], [[Echo chamber]], [[Grief]], [[Communication]], [[Loneliness]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 17
 ---
 # Vitamin D
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Tekort kan bij een baby tot lage calcium en een convulsie leiden; centraal in het levensverhaal van de gast. — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]]
@@ -13,6 +13,11 @@ afleveringen: 12
 - Vitamine én hormoon; ongeveer 85% van haar patiënten in de menopauze is deficiënt. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
 - Veelvoorkomend tekort met veilig profiel; Galpin vindt supplementeren hiervan acceptabel. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]]
 - Hormoon dat bot, immuunsysteem en brein beïnvloedt; vrijwel iedereen heeft een tekort. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
+- Een tekort is volgens de gast waarschijnlijk omdat kleding, gebouwen en glas UV blokkeren. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]]
+- Vitamine D3 ondersteunt herstel, spieren, hersenen, bot en bijna alle systemen. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
+- Meet je niveau en optimaliseer het; donkere huid heeft vijf keer zoveel zon nodig. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
+- Vaak tekort; heeft veel functies, onder meer het intact houden van de darmbarrière. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
+- Een vetoplosbaar vitamine en hormoon dat via de celkern de DNA-transcriptie beïnvloedt; volgens de gast deels een marker van hoeveel buitenlicht iemand krijgt. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
 - Een prohormoon voor sekshormonen, ontsteking en cognitie; ook mensen in zonnige streken zijn vaak tekort. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - Volgens Gominak een hormoon (geen vitamine) dat de huid maakt onder UVB-licht; binnen een smalle bandbreedte houden, want te veel en te weinig zijn allebei slecht. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 - Betrokken bij hersenen, darm, hormonen, immuunsysteem, bot en spiergroei; vaak (sub)klinisch laag; eerst zonlicht en voeding, anders supplement. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
@@ -26,6 +31,11 @@ afleveringen: 12
 - **Laat je vitamine D controleren en vul zo nodig aan.** — Ongeveer 85% van haar patiënten is deficiënt (niet alleen laag); lage waarden hangen samen met hypertensie, diabetes en beroerte. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]] `34:28`
 - **Supplementeer vitamine D als je niet kunt testen en weinig zon krijgt.** — Vaak laag en veilig; zon is nog beter. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `22:08`
 - **Laat je vitamine D meten en suppleer indien laag; neem het met kalium en magnesium.** — Belangrijk voor bot, immuunsysteem en brein. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:17:23`
+- **Corrigeer je vitamine D-tekort.** — De gast zegt dat hij en Bartlett waarschijnlijk beide tekortkomen. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:22:44`
+- **Neem vitamine D3.** — Functionele vorm; helpt herstel, spier, brein, bot. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:05:42`
+- **Neem een multivitamine, optimaliseer je vitamine D en neem omega-3.** — Basis voor hersengezondheid; je kunt niet veranderen wat je niet meet. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `43:38`
+- **Neem vitamine D als supplement als je weinig zon krijgt, en laat je spiegel controleren.** — Te veel is mogelijk en kan het calcium te hoog maken (zeldzaam). — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:20:47`
+- **Eet vitamine D-bronnen zoals paddenstoelen en vette vis.** — Voedsel bevat ook vitamine D. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:23:25`
 - **Neem vitamine D3 met K2, minimaal 4.000 IE per dag.** — Prohormoon voor sekshormonen, ontsteking en cognitie. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `51:03`
 - **Neem geen supplementen, zeker geen vitamine D, als er niets mis met je is.** — Supplementen zijn volgens de gast net zo riskant als medicijnen. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:29:48`
 - **Meet je vitamine D-bloedwaarde en pas je dosis aan op je bloedspiegel.** — Hormonen horen in een smalle band; iedereen heeft een eigen dosis nodig. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:13:43`
@@ -45,6 +55,17 @@ afleveringen: 12
 - Vitamine D is een van de meest voorkomende tekorten; een laag niveau hangt samen met lage botdichtheid, spiermassa en -kracht, cognitie, immuunfunctie en stemming. Het heeft een zeer veilig profiel, dus is hoog doseren relatief laag-risico. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `21:36`
 - Bloedmarkers beïnvloeden elkaar. Een afwijkende waarde 'omhoog duwen' kan een andere waarde omlaag trekken, dus behandel de oorzaak en niet het getal. Vitamine D mag je wel direct aanvullen; bij mineralen en medicatie moet een arts meekijken. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `27:52`
 - Vitamine D werkt als hormoon voor bot, immuunsysteem en brein; Wright zegt dat bijna iedereen laag zit, laat het meten en suppleer. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:17:23`
+- Gezondheid komt niet uit pillen: het lichaam is gebouwd om zichzelf te herstellen, en farmacie verdient aan ziekte. Een uitzondering is vitamine D, waar we vaak tekort aan hebben omdat kleding, gebouwen en glas UV blokkeren. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:22:12`
+- Vitamine D3 is de functionele vorm; D2 is een opslagvorm. Door weinig zon, zonnebrand en weinig vitamine D-rijk voedsel zijn veel mensen tekort, vooral in de winter op het noordelijk halfrond. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:05:42`
+- Botmassa piekt rond 20 jaar en wordt door oestrogeen en progesteron gestuurd; zonder cyclus of met pil verandert dat. Belasting (springen, krachttraining) en vitamine D zijn nodig. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:24:32`
+- De meeste mensen erven ongeveer vijf tot zeven genetische kwetsbaarheden (bijvoorbeeld een zwakke vitamine D-receptor) waaromheen je kunt werken met supplementen. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `31:13`
+- Een tekort aan vitamine D komt voor bij ongeveer 70-80% van de mensen volgens Szal; het heeft 400 functies, waaronder de tight junctions van de darm intact houden (tegen leaky gut). ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `32:14`
+- Zonlicht is niet gelijk aan vitamine D: wie alleen een supplement neemt, mist de andere effecten van zonlicht. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `08:17`
+- Vitamine D-tabletten hielpen op de IC nauwelijks, terwijl een hoge bloedspiegel voorspelde wie het overleefde; Seheult denkt dat vitamine D vooral een marker is van wie buiten komt en infrarood licht kreeg. Dit is zijn hypothese. ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `30:05`
+- In de winter bij lage zon filtert de atmosfeer het UVB (nodig voor vitamine D), maar het langgolvige infrarood komt wel door; dan moet je vitamine D bijslikken maar krijg je nog wel infrarood. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `32:38`
+- Studies uit Edinburgh in de VS, Engeland en Italië vonden lagere COVID-sterfte waar meer zonlicht was, onafhankelijk van vitamine D. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `46:38`
+- Dagelijks vitamine D verlaagde in meta-analyses van RCT's (Martineau, BMJ) het risico op acute luchtweginfecties, en 2000 IE per dag verlaagde het risico op auto-immuunziekten in een grote studie. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:19:15`
+- Vitamine D is vetoplosbaar, werkt als hormoon in de celkern op DNA-transcriptie en raakt calciumhuishouding en immuunsysteem; ongeveer 1 miljard mensen zouden tekort hebben en 50% een te lage spiegel. ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:20:16`
 - Vitamine D werkt als prohormoon voor sekshormonen, ontsteking en cognitie; ook patiënten in zonnige streken zoals Florida blijken tekort. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `51:03`
 - Veel moderne aandoeningen (ADHD, depressie, vette lever, diabetes, slaapproblemen) verschijnen vanaf het midden van de jaren '80, toen zonnebrandcreme, computers en airco de mens naar binnen brachten. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `17:16`
 - In haar groep van ± 500 patienten (sept-dec 2009) waren alle vitamine D-spiegels laag; twee CPAP-gebruikers met aanhoudende hoofdpijn knapten pas op na vitamine D. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `34:17`
@@ -76,4 +97,4 @@ afleveringen: 12
 - **Huberman's supplementenkeuze**: Magnesium threonaat of bisglycinaat voor slaap (niet nodig bij goede slaap) → Minstens 1 g EPA omega-3 per dag → 5.000 tot 10.000 IU vitamine D → Alpha-GPC 600 tot 900 mg met 600 mg knoflook → Creatine 5 tot 10 g — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:59:35`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Caffeine]], [[Cortisol]], [[Intermittent fasting]], [[Omega-3]], [[Creatine]], [[Protein]], [[Insulin resistance]], [[Menopause]], [[Muscle mass]], [[Inflammation]], [[Progressive overload]], [[Habit stacking]], [[Stress]]
+[[Sleep]], [[Circadian rhythm]], [[Cortisol]], [[Insulin resistance]], [[Omega-3]], [[Intermittent fasting]], [[Menopause]], [[Creatine]], [[Protein]], [[Caffeine]], [[Stress]], [[Inflammation]], [[Mitochondria]], [[Trauma]], [[Dopamine]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 9
 ---
 # Evolutionary mismatch
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - De moderne levensstijl past slecht bij hoe mensen zich ontwikkelden, en dat verklaart volgens Steven veel klachten. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -12,9 +12,14 @@ afleveringen: 7
 - De moderne wereld past niet bij het lichaam dat voor feast-famine is gebouwd. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
 - Oude drijfveren die in een wereld van schaarste hielpen overleven, werken nu averechts in een wereld van overvloed en gemak, wat chronische ziekten en mentale klachten geeft. — [[0295 - The Exercise Expert This Popular Lifestyle Is Killing 1 Person Every 33 S]]
 - Het verschil tussen langzame biologische evolutie en snelle culturele verandering, waardoor we in omstandigheden leven waarvoor we slecht zijn toegerust. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]]
+- Mensen zijn uitstekend gebouwd voor de voorouderlijke omgeving en passen slecht op de moderne wereld; gezondheid en geluk komen van het verkleinen van die kloof. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]]
+- Onze biologie evolueerde met weinig koolhydraten en schaarste, terwijl eten en technologie sneller veranderden. — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]]
 
 ## Advies
 - **Overweeg minimale schoenen, vooral voor kinderen.** — Moderne schoenen en comfort zijn een mismatch; Lieberman suggereert dat dit beter kan zijn. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:21:51`
+- **Eet voedsel dat lijkt op wat je voorouders aten, onbewerkt en niet door nieuwe additieven vervangen.** — Ons lichaam is hierop gebouwd en blijft zichzelf tot laat in het leven herstellen. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:20:35`
+- **Denk niet dat gezondheid draait om welke pillen je slikt.** — Het lichaam herstelt zichzelf; de farmaceutische industrie verdient aan ziekte. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:22:12`
+- **Breng meer tijd door buiten en onderhoud blijvende, hechte relaties.** — Dat past bij het voorouderlijke patroon en je wordt er gezonder van. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:24:21`
 
 ## Inzichten
 - De nieuwe-leeftijdstechnieken voor mentale gezondheid (meditatie, digitale detox, gezonde voeding, therapie, vriendschap) zijn in feite oude principes van hoe mensen vroeger leefden; volgens Steven zijn we een verkeerde afslag genomen met landbouw, overprikkeling, alcohol, cafeïne, slechte voeding, eenzaamheid en gemak. ⚠️ — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]] `11:21`
@@ -32,6 +37,17 @@ afleveringen: 7
 - Cultuur verandert veel sneller dan biologie; dat versnelt mismatches. Voorbeeld: bijziendheid is vooral het gevolg van veel binnen zijn op jonge leeftijd en niet alleen van lezen. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `46:29`
 - De fundamentele les: ons normale leven (voedsel, beweging, schoenen, auto's) is evolutionair niet normaal; dat is geen oordeel over goed of slecht, maar een aanleiding om te vragen of we ermee moeten leven. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:21:21`
 - Evolutionaire en antropologische kennis helpt begrijpen waarom een onnatuurlijke wereld problemen geeft (angst was een overlevingsvoordeel), maar conclusies over wat holbewoners aten zijn onbetrouwbaar. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:20:18`
+- Mensen zijn gebouwd voor de omgeving waarin ze evolueerden; het huidige veranderingstempo (hyper-novelty) is te snel om bij te benen, waardoor we elk jaar slechter passen bij het leven dat we leiden. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `04:43`
+- Mensen pendelen tussen een cultuurmodus (toepassen wat voorouders overleverden) en een bewuste modus (samen denken bij nieuwe omstandigheden), mogelijk gemaakt door taal die breuk tussen geesten overbrugt; er is een collectieve slimheid waarbij je weegt wie je vertrouwt waarvoor. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `1:26:11`
+- Het beste is een leven dat zo min mogelijk afwijkt van de voorouderlijke omgeving: verminder novelty in zoveel mogelijk levensgebieden, want wij zijn briljant ontworpen voor een wereld waarin we niet meer leven. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:19:34`
+- Zaadoliën zijn volgens hem 'hergebruikte smeermiddelen' die met detergentia uit zaden worden gehaald en onterecht als hartgezond zijn verkocht; olijf- en avocadoolie komen uit het vruchtvlees en zijn veilig. Planten willen niet dat je hun zaden eet. ⚠️ — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:21:07`
+- Gezondheid komt niet uit pillen: het lichaam is gebouwd om zichzelf te herstellen, en farmacie verdient aan ziekte. Een uitzondering is vitamine D, waar we vaak tekort aan hebben omdat kleding, gebouwen en glas UV blokkeren. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:22:12`
+- Over statines: volgens de gast zijn mensen er schade van gekomen, is het aantal dat ervan profiteerde klein en het aantal verkopers groot. ⚠️ — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:23:16`
+- Meer buiten zijn en blijvende, hechte relaties met vrienden en geliefden passen bij onze voorouderlijke patronen; afwijken van het voorouderlijke patroon moet een hoge drempel hebben. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:24:21`
+- Volgens de gast waren onze voorouders zo'n anderhalf miljoen jaar in voedingsketose omdat er weinig koolhydraten waren; kanker was daarom zeldzaam. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `18:11`
+- Kanker was volgens waarnemers als Albert Schweitzer extreem zeldzaam bij traditioneel levende Afrikanen, Arctische volken en aboriginals, en nam toe met moderne leefstijl. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `21:52`
+- Er is volgens de gast nooit borstkanker bij vrouwelijke chimpansees gedocumenteerd; dieren in dierentuinen eten hun natuurlijke dieet, mensen niet. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `22:55`
+- Obesitas is volgens de gast 'evolutie in actie': mensen met efficiënte energieopslag in een omgeving met overvloed. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `1:15:06`
 
 ## Verwant
-[[Intermittent fasting]], [[Loneliness]], [[Microbiome]], [[Insulin resistance]], [[Anxiety]], [[Depression]], [[Monogamy]], [[Marriage]], [[Grief]], [[Resilience]], [[Chronic inflammation]], [[Chronic stress]], [[Cortisol]], [[Menstrual cycle]], [[Exercise]]
+[[Intermittent fasting]], [[Loneliness]], [[Microbiome]], [[Insulin resistance]], [[Exercise]], [[Monogamy]], [[Anxiety]], [[Marriage]], [[Depression]], [[Grief]], [[Resilience]], [[Chronic stress]], [[Chronic inflammation]], [[Seed oil]], [[Vitamin D]]

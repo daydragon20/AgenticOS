@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Creator economy
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vergelijking van YouTube met mainstream media, brand deals en views. — [[0087 - The Rise, The Fall & The Rebuild Of True Geordie]]
@@ -19,6 +19,7 @@ afleveringen: 3
 - Ze kreeg vier jaar niet betaald voor YouTube en uploadde elk weekend omdat het een hobby was; nu worstelt ze met het behouden van plezier nu het werk is. — [[0091 - Patricia Bright How She Made Her Millions]] `26:52`
 - Omdat ze begon in een tijd dat content authentiek was en zonder bedrijfsdoel, heeft ze een basis van verbinding in plaats van perfectie, wat ze als trainingsveld ziet. — [[0091 - Patricia Bright How She Made Her Millions]] `1:10:47`
 - De beste 'creators' die merken bouwen verbeteren iets wat al bestaat voor hun publiek, in plaats van hun logo op bestaand product te zetten. Voorbeelden: Kylie Jenner met Kylie Cosmetics en MrBeast met Feastables en Beast Burger. Hij zou in zo'n creator, in een nichespecialist (James Perse en zwarte t-shirts) en in iemand die een duur kwaliteitsproduct betaalbaar maakt (een goedkopere Shure-microfoon) investeren. — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `1:06:16`
+- Door het succes van Beast Games stromen volgens hem honderden miljoenen naar creators; Amazon noemde het hun grootste unscripted show en er kwamen ± 700.000 nieuwe kijkers per dag. ⚠️ — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:31:10`
 
 ## Verwant
-[[Communication]], [[Boundaries]], [[Parenting]], [[Personal branding]], [[Authenticity]], [[Resilience]], [[Empathy]], [[Privacy]], [[Product-market fit]], [[Therapy]], [[Forgiveness]], [[Boxing]], [[Alcohol]], [[Mental health]], [[Purpose]]
+[[Parenting]], [[Authenticity]], [[Mental health]], [[Privacy]], [[Sleep]], [[Empathy]], [[Communication]], [[Exercise]], [[Motivation]], [[Resilience]], [[Boundaries]], [[Personal branding]], [[Purpose]], [[Leadership]], [[Therapy]]

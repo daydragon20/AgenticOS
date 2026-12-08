@@ -15,4 +15,4 @@ afleveringen: 1
 - Met moreel flexibel denken wordt alles een kwestie van nut: kun je iemand motiveren, doe dat dan; lukt dat niet, dan is manipuleren een groen licht. Wie zich hier schuldig over voelt, redt het niet in de inlichtingenwereld. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `52:23`
 
 ## Verwant
-[[Perception]], [[Coercion]], [[Ego]], [[Geopolitics]], [[Sales]], [[Action]], [[Public, private and secret life]], [[Intuition]], [[Mirroring]], [[Training]], [[Motivation]], [[Customer lifetime value]], [[Time]], [[Parenting]], [[Career]]
+[[Action]], [[Two-in-one technique]], [[Nuclear weapons]], [[Family]], [[Recruitment]], [[Geopolitics]], [[RICE]], [[Messaging and narrative]], [[Time]], [[Mirroring]], [[Identity]], [[Sales]], [[Entrepreneurship]], [[Perspective]], [[Espionage]]

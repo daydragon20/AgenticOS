@@ -23,4 +23,4 @@ afleveringen: 2
 - **Een idee testen met de touwbrug**: Laat meerdere 'wolken' van input botsen tot een mogelijk idee ontstaat → Zet je voet op de eerste plank (het idee) en probeer of het houdt → Ga een plank verder en test opnieuw → Zakt je voet bij de derde of vierde plank erdoorheen, leg het idee op de plank → Houdt het steeds, loop door en neem het risico → Weeg de kosten aan tijd en relaties voordat je op 'groen' drukt — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `1:15:31`
 
 ## Verwant
-[[Relationships]], [[Storytelling]], [[Creativity]], [[Work-life balance]], [[Social support]], [[Empathy]], [[Curiosity]], [[Social media]], [[Emotional regulation]], [[Subconscious]], [[Alcohol]], [[Mental health]], [[Psychedelics]], [[Mindfulness]], [[Ego]]
+[[Empathy]], [[Curiosity]], [[Relationships]], [[Storytelling]], [[Social media]], [[Work-life balance]], [[Social support]], [[Creativity]], [[Subscription pricing]], [[Mental health]], [[Sleep]], [[Sleep story]], [[Self-worth]], [[Brain]], [[Intellectual property]]

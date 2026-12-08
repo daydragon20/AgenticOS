@@ -13,4 +13,4 @@ afleveringen: 1
 - Geinspireerde aanslagen zijn niet door een staat aangestuurd maar worden door wraakgevoelens opgewekt; het vliegtuigincident richting Tel Aviv zou daar een voorbeeld van zijn. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `34:56`
 
 ## Verwant
-[[Checks and balances]], [[Insurrection Act]], [[Suicide terrorism]], [[Sunk cost fallacy]], [[Lame duck Congress]], [[Violent populism]], [[Emergency preparedness]], [[Ukraine war]], [[Media and government]], [[Proxy war]], [[Decision making]], [[Strait of Hormuz]], [[Political violence]], [[Escalation trap]], [[Firebreak]]
+[[Violent populism]], [[Firebreak]], [[Emergency preparedness]], [[Insurrection Act]], [[Instant Thunder]], [[Sunk cost fallacy]], [[Suicide terrorism]], [[Cyber warfare]], [[Ukraine war]], [[World War III]], [[Political violence]], [[Strait of Hormuz]], [[Decision making]], [[Escalation trap]], [[Checks and balances]]

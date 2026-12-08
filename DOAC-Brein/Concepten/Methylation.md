@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Methylation
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het raffinageproces waarmee het lichaam grondstoffen (aminozuren, vitaminen) omzet in bruikbare vorm, zoals neurotransmitters; Brecka ziet gebroken methylatie als wortel van veel klachten. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]]
@@ -30,9 +30,10 @@ afleveringen: 2
 - Foliumzuur uit groene groenten wordt methylfolaat, dat homocysteïne omzet in methionine dat de geest kalmeert; zo kan een groen blad indirect slaap verbeteren. Dit heet methylering. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `09:53`
 - Een MTHFR-variant komt voor bij 44 procent van de bevolking en maakt het moeilijk foliumzuur om te zetten; methylfolaat is goedkoop. Hij stelt dat methylfolaat, niet foliumzuur, neuralebuisdefecten voorkomt. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `10:55`
 - Vijf genen om te laten testen: MTHFR, MTR, MTRR, AHCY en COMT. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `14:33`
+- Verhoogd homocysteïne (hartspecifieke ontsteking, idealiter 5-7) wijst vaak op gestoorde methylering en een tekort aan gemethyleerde B-vitamines; een CFO van 52 had 14,7 en kreeg aanvulling. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `33:19`
 
 ## Protocollen
 - **Basis-labtest en gentest**: Laat een glycemisch profiel (glucose, HbA1c, insuline) doen. → Laat een hormoonpanel doen met DHEA en SHBG. → Laat nutriënten testen: D3, magnesium, kalium, B12. → Doe eenmalig een methyleringstest op MTHFR, MTR, MTRR, AHCY en COMT. → Supplementeer op de gevonden tekorten en test opnieuw. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `11:57`
 
 ## Verwant
-[[Cortisol]], [[Circadian rhythm]], [[Vitamin D3]], [[Homocysteine]], [[Sleep]], [[Catecholamine]], [[COMT]], [[Insulin resistance]], [[ADHD]], [[MTHFR]], [[Breathwork]], [[Grounding]], [[Vitamin B12]], [[Folic acid]], [[Emotional regulation]]
+[[Sleep]], [[Circadian rhythm]], [[Cortisol]], [[Homocysteine]], [[Insulin resistance]], [[Breathwork]], [[ADHD]], [[Vitamin D3]], [[COMT]], [[Vitamin B12]], [[MTHFR]], [[Grounding]], [[Catecholamine]], [[Ketogenic diet]], [[Strength training]]

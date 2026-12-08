@@ -13,4 +13,4 @@ afleveringen: 1
 - DARVO: ontkennen, aanvallen, en slachtoffer en dader omdraaien. Voorbeeld: partner komt om 1 uur thuis en keert het gesprek om naar 'ik werk zo hard voor ons en ik ben de slechterik?' — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:09:25`
 
 ## Verwant
-[[Radical acceptance]], [[Grandiose narcissism]], [[Euphoric recall]], [[Feedback]], [[Grief]], [[Workplace narcissism]], [[Malignant narcissism]], [[Verslaving]], [[Seks]], [[Boundaries]], [[Self-awareness]], [[Narcissism]], [[Authenticity]], [[Parenting]], [[Gaslighting]]
+[[Euphoric recall]], [[Communal narcissism]], [[Authenticity]], [[Psychopathy]], [[Privilege and entitlement]], [[Narcissistic supply]], [[Empathy]], [[Dark tetrad]], [[Therapy]], [[Social media]], [[Rumination]], [[Accountability]], [[Malignant narcissism]], [[Temperament]], [[Narcissistic personality disorder]]

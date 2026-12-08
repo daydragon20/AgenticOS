@@ -24,4 +24,4 @@ afleveringen: 1
 - **Hormoontherapie stap voor stap (voorbeeldpatient)**: Start met vaginale hormonen bij droogte, pijn, UTI's → Voeg bij opvliegers, nachtzweet en botverlies estrogeen toe, met progesteron 's avonds als je een baarmoeder hebt → Voeg bij aanhoudend laag libido testosteron toe; verwacht 4-6 maanden voor effect → Controleer botdichtheid en bespreek gedeeld besluit — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `41:21`
 
 ## Verwant
-[[Hormonal contraception]], [[Progesterone]], [[Informed consent]], [[Communication]], [[Sex recession]], [[Pornography]], [[Libido]], [[Pelvic floor]], [[Estrogen]], [[Shared decision-making]], [[Testosterone]], [[Hormone therapy]], [[Genitourinary syndrome of menopause]], [[Sex therapy]], [[Menopause]]
+[[Genitourinary syndrome of menopause]], [[Hormone therapy]], [[Sexual pain]], [[Women's Health Initiative]], [[Progesterone]], [[Orgasm gap]], [[Sex recession]], [[Estrogen]], [[Communication]], [[Sex therapy]], [[Vaginal microbiome]], [[Urinary tract infection]], [[GLP-1]], [[Informed consent]], [[Clitoris]]

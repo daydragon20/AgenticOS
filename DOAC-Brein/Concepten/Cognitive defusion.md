@@ -18,4 +18,4 @@ afleveringen: 1
 - De geest produceert automatisch gedachten, ook de ergste (marteling van de man, zelfdoding); je bent niet je gedachten maar de waarnemer. Zo'n gedachte betekent niet dat je het wilt of een slecht mens bent; de geest zoekt een oplossing of uitweg uit pijn. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `25:28`
 
 ## Verwant
-[[Emotional regulation]], [[Forgiveness]], [[Social script]], [[Mindfulness]], [[Ego]], [[Attachment to outcomes]], [[Grief]], [[Acceptance]], [[Emotional awareness]], [[Authenticity]], [[Infidelity]], [[Resilience]], [[Love]], [[Intimacy]], [[Enmeshment]]
+[[Social script]], [[Authenticity]], [[Sense of self]], [[Forgiveness]], [[Infidelity]], [[Desire]], [[Monogamy]], [[Emotional regulation]], [[Emotional awareness]], [[Ego]], [[Attachment to outcomes]], [[Marriage]], [[First principles thinking]], [[Evolutionary mismatch]], [[Enmeshment]]

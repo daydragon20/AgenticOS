@@ -19,4 +19,4 @@ afleveringen: 1
 - **75 Hard (zoals Heaton het deed)**: 75 dagen lang elke dag, geen dag overslaan. → Twee workouts per dag, een ervan buiten. → Geen alcohol. → Drink de voorgeschreven hoeveelheid water. → Lees elke avond tien pagina's van een boek. → Schrijf elke dag vijf dingen op die je gaat doen. → Plan de rest van de dag rond de trainingen. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `32:49`
 
 ## Verwant
-[[Mission]], [[Mentor]], [[Quality]], [[Loneliness]], [[Self-reinvention]], [[Brand DNA]], [[Trademark]], [[Motivation]], [[Rock bottom]], [[Environment]], [[Co-founder]], [[Anxiety]], [[Attachment style]], [[Work-life balance]], [[Company culture]]
+[[Environment]], [[Imitation]], [[Mentor]], [[Attachment style]], [[Brand DNA]], [[Quality]], [[Founder-led CEO transition]], [[Community]], [[Mission]], [[Anxiety]], [[Direct-to-consumer]], [[Habits]], [[Work-life balance]], [[Trademark]], [[Hiring]]

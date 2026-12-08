@@ -10,4 +10,4 @@ afleveringen: 1
 - Een macht groter dan jezelf vraagt nederigheid en is het tegenovergestelde van het ego. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]]
 
 ## Verwant
-[[Shadow]], [[Surrender]], [[Twelve-step program]], [[Relationships]], [[Ego]], [[Well-being]], [[Static]], [[Hedonic adaptation]], [[Attachment]], [[Parenting]], [[Gaslighting]], [[Childhood trauma]], [[Anxiety]], [[Love]], [[Mortality]]
+[[Gratitude]], [[Ambition]], [[Soul Boom]], [[Addiction]], [[Therapy]], [[Relationships]], [[Hedonic adaptation]], [[Identity]], [[Gaslighting]], [[Childhood trauma]], [[Surrender]], [[Dukkha]], [[Meditation]], [[Present moment]], [[Ego]]

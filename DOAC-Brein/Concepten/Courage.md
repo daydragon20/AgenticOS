@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Courage
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Ben is moed niet gevechtsbereidheid maar de eerste stap zetten, zoals je moeder vertellen dat je toch het leger in wilt. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
 - Moed komt eerst en vertrouwen volgt; door stappen buiten je comfortzone te zetten bouw je bewijs op. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]]
 - Definitie: doen wat je vreest; verschil tussen ondernemers en aspirant-ondernemers. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
+- Moed is handelen ondanks angst; je bent pas een lafaard als angst je gedrag van je doel afdraait. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
 - Moed is besmettelijk; vragen stellen en standpunt innemen valt vaak mee. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 
 ## Advies
@@ -41,6 +42,9 @@ afleveringen: 9
 - Courage is doen wat je vreest. Ondernemers hebben moed om te proberen; aspirant-ondernemers praten over de dag dat ze die moed hebben. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `45:36`
 - Bustamante noemt 'vertrouwen in jezelf' eigenlijk gokken op kansen die je geleerd hebt; zoals Schwarzenegger weet dat niemand zijn mislukte films onthoudt, onthoudt men alleen successen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `47:12`
 - Een goede leider heeft eerlijkheid, objectiviteit en moed, en moet bereid zijn eenzaam te zijn: 'lonely at the top' is het onvermijdelijke prijskaartje. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:34:35`
+- Wat beginnende ondernemers denken te willen (een tactiek) is niet wat ze nodig hebben: de moed om fout te zitten en publiek schaamte te dragen. Hoe moeilijker de mentale gevangenis om uit te breken, hoe sterker het verhaal. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `03:34`
+- Je bent pas lafaard als je angst je gedrag van je doel af laat sturen; moed is handelen ondanks angst. Hormozi is banger voor het etiket lafaard dan voor falen. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `11:20`
+- Het winnende idee voor 2025 is de moed om jezelf te zijn; je moet vaak een diluted versie vermijden want 'verdunning' wordt het werk van iedereen. Elk groot effect roept een even grote tegenkracht op. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `39:34`
 - Coming out: hij erkende het pas ver in zijn twintigers omdat hij wilde dat het niet waar was; het proces eindigde met het vertellen aan een vriend toen hij burgemeester werd. Het keerpunt was de brief die hij schreef voor het geval hij niet terug zou komen uit Afghanistan: 'ik weet niet wat het is om verliefd te zijn'. Hij beloofde zichzelf het aan te pakken bij veilige terugkeer. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:46:04`
 - Zijn show draait om geen angst voor vragen en niet te tribaal zijn; hij kan zeggen dat hij fouten maakt en verbetert publiekelijk. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:24:31`
 - Moed is besmettelijk: je kunt over controversiële zaken praten en het valt meestal mee met de reacties. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:26:03`
@@ -49,4 +53,4 @@ afleveringen: 9
 - **Eerste stap uit een verslaving en leegte (Bens route)**: Herinner je wat je als kind wilde worden; ga zitten met de vraag wat je echt wilt. → Vertel het aan iemand die dichtbij staat en zoek steun (bij hem moeder en vriendin). → Gooi de middelen weg en begin direct met kleine gezonde stappen: hardlopen, gezond eten, opruimen. → Begin een concreet traject met een einddoel (sollicitatie, selectie) en werk eraan met fysieke training. → Haal de eerste mijlpaal en erken die voor jezelf. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `31:06`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Trauma]], [[Addiction]], [[Purpose]], [[Work-life balance]], [[Happiness]], [[Parenting]], [[Decision making]], [[Therapy]], [[Entrepreneurship]], [[Grief]], [[Marketing]], [[Persistence]], [[Responsibility]]
+[[Resilience]], [[Trauma]], [[Work-life balance]], [[Happiness]], [[Leadership]], [[Addiction]], [[Purpose]], [[Parenting]], [[Marketing]], [[Therapy]], [[Entrepreneurship]], [[Decision making]], [[Responsibility]], [[Grief]], [[Persistence]]

@@ -21,4 +21,4 @@ afleveringen: 3
 - Microbioom: er is verband tussen bacteriesoorten, aandoeningen en voeding, maar manipuleren met pre- en probiotica is nauwelijks bewezen; vezels correleren met betere gezondheid, maar of een prebiotisch supplement hetzelfde doet is onbekend. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `1:04:04`
 
 ## Verwant
-[[Gut microbiome]], [[Ultra-processed food]], [[Gut-brain axis]], [[Exercise]], [[Fermented food]], [[Plant diversity]], [[Depression]], [[Fiber]], [[Calorie balance]], [[Circadian rhythm]], [[Artificial sweetener]], [[Glucose spike]], [[Ketogenic diet]], [[Epidemiology]], [[Gluten intolerance]]
+[[Gut microbiome]], [[Ultra-processed food]], [[Gut-brain axis]], [[Exercise]], [[Plant diversity]], [[Depression]], [[Fermented food]], [[Calorie balance]], [[Fiber]], [[Sugar]], [[Coffee]], [[Gluten intolerance]], [[Olive oil]], [[ADHD]], [[Circadian rhythm]]

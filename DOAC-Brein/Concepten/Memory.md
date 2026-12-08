@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Memory
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zijn recall verslechterde door de klappen en leeftijd; hij traint het door zich te dwingen te onthouden en hersenspelletjes. — [[0159 - Chris Eubank Jr. Opens Up About His Grief, Living In His Father’s Shadow]]
@@ -18,6 +18,7 @@ afleveringen: 6
 - **Beoordeel jezelf van 0 tot 10 op de tien breinsleutels en werk aan de laagste.** — Er is geen magische pil, maar wel een proces; twee derde van de prestatie hangt van je gedrag af. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `51:50`
 - **Doe nieuwe en gevarieerde dingen om meer herinneringen te maken.** — Mensen willen meer herinneringen, niet alleen langer leven. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `18:08`
 - **Gebruik geheugentechnieken: herhaling, associatie (memory palace), nieuwigheid en emotie.** — De hippocampus koppelt dingen aan elkaar en de amygdala versterkt emotioneel beladen herinneringen. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `28:01`
+- **Herlees belangrijke dingen en koppel nieuwe kennis aan wat je al weet.** — Nieuwe termen kosten werkgeheugen; koppelen aan je semantische netwerk helpt onthouden. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `38:15`
 
 ## Inzichten
 - Eubank merkt dat zijn recall slechter is dan in zijn twintiger jaren (een naam kostte een week). Hij dwingt zichzelf te onthouden in plaats van te googelen, zoals een spier trainen. — [[0159 - Chris Eubank Jr. Opens Up About His Grief, Living In His Father’s Shadow]] `57:09`
@@ -33,10 +34,11 @@ afleveringen: 6
 - Emotionele lading maakt herinneringen sterker doordat de amygdala de hippocampus een extra impuls geeft, bij zowel zeer blije als zeer droevige gebeurtenissen. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `30:38`
 - In Suzuki's lab verbeterden slecht-getrainde mensen die 2-3 keer per week 45 minuten spinden in stemming, geheugen en aandachtsverschuiving. In een tweede studie gold voor mensen die al twee keer per week sportten: hoe meer ze deden (tot zeven keer), hoe meer hersenverandering. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `38:29`
 - Slaap doet twee dingen: de hippocampus consolideert de herinneringen van de dag, en hersenvocht spoelt afvalstoffen weg. Zonder genoeg slaap bouwt zich afval op, een gunky brein. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `45:47`
+- Kennis nieuwe stof beter onthouden begint met herlezen en met koppelen aan wat je al weet (semantisch netwerk): kinderen die weinig van lezen weten maar wel veel van honkbal begrijpen een honkbaltekst beter dan goede lezers zonder honkbalkennis. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `38:15`
 
 ## Protocollen
 - **PIE-methode voor onthouden**: Place: kies een vaste plek of context waar je de informatie opbergt → Imagine: maak er een levendig beeld van → Entwine: verbind beeld en plek aan elkaar — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `48:43`
 - **Vier dingen die geheugen laten blijven**: Herhaling → Associatie, bijvoorbeeld memory palace → Nieuwigheid → Emotionele lading — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `28:01`
 
 ## Verwant
-[[Exercise]], [[Grief]], [[Motivation]], [[Resilience]], [[Confidence]], [[Happiness]], [[Gratitude]], [[Anxiety]], [[Neuroplasticity]], [[Mental health]], [[Relationships]], [[Risk]], [[Aging]], [[Parenting]], [[Longevity]]
+[[Exercise]], [[Gratitude]], [[Happiness]], [[Motivation]], [[Grief]], [[Resilience]], [[Attention]], [[Confidence]], [[Entrepreneurship]], [[Anxiety]], [[Sleep]], [[Creativity]], [[Neuroplasticity]], [[Mental health]], [[Focus]]

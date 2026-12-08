@@ -7,6 +7,7 @@ Financieel auteur en podcastmaker (I Will Teach You To Be Rich, New York Times-b
 
 ## Afleveringen
 - [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] — Rijk worden vraagt geen genialiteit maar een paar eenvoudige gewoonten: vroeg beginnen, elke maand automatisch en fors beleggen in goedkope, gespreide fondsen, kosten laag houden en je inkomen laten groeien
+- [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] — Geld is een van de belangrijkste oorzaken van relatieproblemen, maar de meeste stellen praten er alleen over als er iets misgaat
 
 ## Belangrijkste concepten
-[[Conscious spending plan]], [[Rich life]], [[Compound interest]], [[Target date fund]], [[Index fund]], [[Diversificatie]], [[Opportunity cost]], [[Phantom costs]], [[Buy vs rent]], [[Fees]], [[Automatisering]], [[Emergency fund]], [[Status]], [[Money psychology]], [[Prenup]]
+[[Conscious spending plan]], [[Compound interest]], [[Target date fund]], [[Index fund]], [[Opportunity cost]], [[Money psychology]], [[Prenup]], [[Rich life]], [[Diversificatie]], [[Phantom costs]], [[Buy vs rent]], [[Fees]], [[Automatisering]], [[Emergency fund]], [[Status]]

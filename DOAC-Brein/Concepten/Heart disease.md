@@ -34,4 +34,4 @@ afleveringen: 3
 - **Mount Abu-leefstijlplan voor het omkeren van arteriële blokkades**: Eet een hoogvezelrijk vegetarisch dieet → Loop twee keer per dag 30 minuten stevig → Doe 40 minuten Raja-yogameditatie per dag → Herhaal na 2 jaar een angiogram om blokkades te meten — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:44:17`
 
 ## Verwant
-[[Insulin resistance]], [[Sleep apnea]], [[Visceral fat]], [[Sleep]], [[Cholesterol]], [[Chronic inflammation]], [[Fasting glucose]], [[HDL cholesterol]], [[Supplements]], [[Gary Taubes]], [[Cardio]], [[Continuous glucose monitor]], [[Vegan diet]], [[Sugar]], [[Processed food]]
+[[Insulin resistance]], [[Cholesterol]], [[Sleep]], [[Visceral fat]], [[Sleep apnea]], [[Chronic inflammation]], [[Sugar]], [[Continuous glucose monitor]], [[Whole food]], [[HDL cholesterol]], [[Processed food]], [[Longevity]], [[Cardio]], [[Triglycerides]], [[Fasting glucose]]

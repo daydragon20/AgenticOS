@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 19
 ---
 # Social comparison
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 19 aflevering(en).*
 
 ## Hoe gasten het zien
 - Jaloezie ontstaat via vergelijking, wat aangeboren is; Instagram is een vergelijkingsmachine. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -22,6 +22,8 @@ afleveringen: 17
 - Zie andermans succes als bewijs dat het kan, in plaats van als reden voor haat. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]]
 - We vergelijken ons met anderen en passen ons aan nieuwe normen aan; een eigen baseline zonder indruk te willen maken is een groot voordeel. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
 - Mensen vergelijken hun relatie met geromantiseerde of op sociale media geshowde relaties, wat tot onrealistische verwachtingen leidt. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
+- Vergelijken van je relatie en leven met geënsceneerde sociale-mediabeelden maakt je ongelukkig met jezelf en je partner. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]]
+- Jezelf vergelijken met anderen; de bron van veel ontevredenheid. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
 
 ## Advies
 - **Vergelijk je niet met mensen op hun huidige punt in de grafiek.** — Waar anderen nu zijn, kun je over vijf jaar naast staan. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `50:09`
@@ -38,6 +40,8 @@ afleveringen: 17
 - **Laat vergelijkingen met anderen los.** — Vergelijken maakt minder gelukkig, ook als het positief lijkt. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `21:53`
 - **Stop met proberen anderen te imponeren zodra je gesetteld bent.** — Niet hoeven imponeren is een bezit; pronken is puur verlies na het zoeken van een partner. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `23:12`
 - **Vergelijk je relatie met echte relaties en niet met een ideaalbeeld of sociale media.** — Een denkbeeldig ideaal wint altijd en maakt ontevreden. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:41:20`
+- **Vergelijk jezelf niet met geënsceneerde sociale media.** — Het maakt je ongelukkig met jezelf en je relatie. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:53:33`
+- **Meet je tevredenheid aan een interne maatstaf.** — Tevredenheid is wat mensen eigenlijk zoeken. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `2:06:41`
 
 ## Inzichten
 - Jaloezie komt door vergelijking en is volgens Jake aangeboren. Hij ziet het leven als grafiek: ooit verdiende hij £6.000 per jaar, nu zit hij naast Gerrard en Ferdinand in de studio. Je weet niet waar de lijn naartoe gaat, dus maak je niet druk om waar anderen nu staan. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `49:38`
@@ -80,6 +84,16 @@ afleveringen: 17
 - Mensen die hun relatie opvallend publiek als perfect tonen, zijn vaak minder gelukkig ('lege vaten maken het meeste lawaai'). Vergelijken met zulke gepolijste beelden maakt je eigen goede relatie onterecht ontevreden. Hetzelfde geldt voor rijkdom: wie veel toont heeft vaak schulden. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `39:29`
 - Cultuur is vijandig: partners afkraken ('de ouwe', 'happy wife happy life') leidt tot minachting. Sexton vergelijkt het met zijn oude hond: je gaat niet op zoek naar een puppy omdat hij ouder wordt; partners zouden zo ook behandeld moeten worden. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `53:02`
 - Vergelijk je partner niet met een denkbeeldige ideale partner: die wint altijd. Zelfs de romantische film Titanic is perfect omdat het eindigde voordat het kon mislukken. Laat een ongelukkig stel vertellen hoe ze elkaar ontmoetten: dan worden ze zachter. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:41:20`
+- Technologie maakt vreemdgaan eenvoudiger (neutrale ingangen als sociale groepen, privéberichten) én laat meer bewijs achter, bv. berichten die op de iPad van een kind verschijnen. Het gaat nog steeds om dezelfde heartbreak als 50 jaar geleden. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:35:24`
+- Cultuur wordt steeds meer voor een publiek ingericht; mensen verkopen een droom en zijn privé ongelukkig (ook beroemdheden die publiek verliefd zijn maar al gescheiden leven). De werkelijkheid is mooier dan de droom. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:43:41`
+- Beroemdheden voeren soms nepmoeilijkheden of financiële schijnrelaties op; het publiek wil geloven in sprookjes omdat het de pijn van scheidingsstatistieken verzacht. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:45:14`
+- Sociale media tonen een gestileerde versie van relaties, trainingsroutines en ouderschap; wie zich daaraan spiegelt wordt ongelukkig met zichzelf en zijn partner, vergelijkbaar met je seksleven vergelijken met porno. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:49:56`
+- Het boek vertelt niet wat je moet doen; psychologie (hebzucht, angst, jaloezie, ongeduld) is belangrijker dan formules en data, en die emoties zijn tijdloos. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `02:35`
+- Kinderen hebben via social media een andere definitie van rijkdom (privé-eiland, privéjet, MrBeast). — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `43:45`
+- We zijn gevangen door ons verleden; ruzies over geld zijn vaak mensen met verschillende achtergronden die langs elkaar heen praten, en 'all behavior makes sense with enough information'. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:24:07`
+- Met meer bescheidenheid sparen mensen meer: niemand kijkt naar je Rolex of Range Rover; veel uitgaven zijn een voorstelling voor onbekenden die niet kijken. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:37:38`
+- De gast houdt zijn kring klein (gezin, ouders, drie vrienden): een Ferrari zou hem niet meer liefde geven van wie hij houdt. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:38:42`
+- Schopenhauer: gelukkig zijn is makkelijk, gelukkiger zijn dan anderen is moeilijk; de oplossing is van externe vergelijking naar interne maatstaf gaan: zou ik dit willen als niemand keek? — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `2:06:10`
 
 ## Verwant
-[[Authenticity]], [[Relationships]], [[Communication]], [[Hedonic adaptation]], [[Depression]], [[Gratitude]], [[Resilience]], [[Regret]], [[Social media]], [[Mental health]], [[Mindfulness]], [[Purpose]], [[Intrinsic motivation]], [[Happiness]], [[Parenting]]
+[[Authenticity]], [[Communication]], [[Relationships]], [[Hedonic adaptation]], [[Regret]], [[Resilience]], [[Parenting]], [[Depression]], [[Gratitude]], [[Social media]], [[Mental health]], [[Identity]], [[Intrinsic motivation]], [[Happiness]], [[Purpose]]

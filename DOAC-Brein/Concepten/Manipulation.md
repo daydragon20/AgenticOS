@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Manipulation
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Dezelfde vaardigheden (EQ, presence) kunnen voor goed of kwaad worden gebruikt; manipulatie is gericht op eigen gewin zonder win-win. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]]
 - Mensen zijn te hacken: gedrag is te voorspellen en te sturen door partijen, bedrijven en AI. — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]]
 - Mensen laten doen wat jij wilt; de keerzijde van motivatie, een munt met twee kanten, zonder moreel oordeel maar op nut. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
+- Iedereen manipuleert en acteert; beter het toegeven en bewust, gedoseerd inzetten dan ontkennen. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]]
 - Het bewust sturen van gedrag en beslissingen van een ander zonder dat hij het doorheeft; kern van alle besproken technieken. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
 
 ## Advies
@@ -31,6 +32,8 @@ afleveringen: 5
 - Pathologische manipulatie verschilt van normale (zoals verkoop of onderhandelen): je guard is niet omhoog in intieme relaties en de narcist laat jouw opoffering voelen als in jouw eigen belang. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:00:07`
 - Manipulatie en motivatie zijn twee kanten van dezelfde munt. Motiveren is mensen laten doen wat ze willen, manipuleren is ze laten doen wat jij wilt; beide hebben waarde, en anderen manipuleren jou altijd al, ook al zie je het niet. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `08:48`
 - Met moreel flexibel denken wordt alles een kwestie van nut: kun je iemand motiveren, doe dat dan; lukt dat niet, dan is manipuleren een groen licht. Wie zich hier schuldig over voelt, redt het niet in de inlichtingenwereld. ⚠️ — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `52:23`
+- Iedereen is een acteur, al vanaf drie jaar; kinderen zijn consummate manipulatoren. Taal maakt liegen mogelijk en als iedereen zei wat hij voelde zouden we elkaar hebben uitgeroeid. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:28:23`
+- Beter om te erkennen dat je kunt manipuleren, vaak onbewust en passief-agressief, en het bewust te kunnen inzetten, dan het te ontkennen. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:30:29`
 - Een machtige oudere man wordt kwetsbaar als een veel jongere, aantrekkelijke vrouw hem aandacht geeft: ego, leeftijd, verveling in het huwelijk en eenzaamheid maken dat hij niet meer helder denkt. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `10:26`
 - De opleiding bestond voor 70 tot 80% uit mannenpsychologie en voor de rest uit het sturen van het brein van een man via intimiteit. ⚠️ — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `22:23`
 - Een spion kan geen liefde ervaren: voor Alya is werk het eerste, obsessie van mannen is geen liefde, en ze houdt zichzelf single om niemand te kwetsen. John zegt dat zijn bronnen hem uiteindelijk deden als vriend omdat ze van hem hielden. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `48:21`
@@ -41,4 +44,4 @@ afleveringen: 5
 - Het leven als agent laat schuld, pijn, een zelfmoordpoging en onvermogen tot liefde achter; Alya wil nu mensen leren manipulatie te zien en droomt van een eiland met een weeshuis zonder internet. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:57:49`
 
 ## Verwant
-[[Parenting]], [[Trust]], [[Ego]], [[Isolation]], [[Intuition]], [[Trauma]], [[Accountability]], [[Happiness]], [[Entrepreneurship]], [[Active listening]], [[Gaslighting]], [[Career]], [[Dissociation]], [[Mirroring]], [[Motivation]]
+[[Parenting]], [[Entrepreneurship]], [[Trust]], [[Happiness]], [[Career]], [[Motivation]], [[Negotiation]], [[Accountability]], [[Credit]], [[Reputation]], [[Emotional regulation]], [[Active listening]], [[Ego]], [[Trauma]], [[Isolation]]

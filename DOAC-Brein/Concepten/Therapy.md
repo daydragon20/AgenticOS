@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 60
+afleveringen: 65
 ---
 # Therapy
 
-*Komt voor in 60 aflevering(en).*
+*Komt voor in 65 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een neutrale buitenstaander kan helderheid geven; Joe noemt sport zijn therapie en deed een sessie. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
@@ -57,6 +57,8 @@ afleveringen: 60
 - Therapie kan goed zijn maar ook niet; Tim heeft het gebruikt, nu even niet. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
 - Hij begon eind 2015 of begin 2016, eerst eenmaal per week, en noemt het onmisbaar voor genezing. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 - Therapie helpt hem prioriteiten te herordenen, minder te piekeren en opgekropte zaken kwijt te raken; geen zwakte maar kracht. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
+- Noah zag therapie als een manier om zichzelf te leren kennen en ziet gesprekken met ouderen, vrienden of een partner als verwante vormen. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]]
+- Geeft perspectief, geen vergetelheid; hardop vertellen aan een neutrale derde helpt. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
 - Hij vond therapie te zelfreferentieel en vreesde dat het stimuleert om anderen of het verleden de schuld te geven, waardoor je regie over je eigen leven opgeeft. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Therapie is geen eenmalige oplossing maar werk dat je altijd moet blijven doen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 - Een neutrale luisteraar die met een paar vragen helpt je eigen problemen op te lossen en je verantwoordelijk houdt. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
@@ -131,6 +133,10 @@ afleveringen: 60
 - **Probeer therapie, maar behandel het niet als gegarandeerd.** — Het kan helpen bij het verwerken van trauma, maar werkt niet voor iedereen. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `53:26`
 - **Zoek therapie en gebruik meerdere genezingsmiddelen.** — Succes alleen loste zijn angst en depressie niet op. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:00:39`
 - **Overweeg therapie en probeer het minstens een keer.** — Het geeft je andere prioriteiten en lucht opgekropte dingen op; het is geen schande. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:37:16`
+- **Ga naar therapie om jezelf te leren kennen, ook zonder acute crisis.** — Je ontdekt beperkingen en patronen waarvan je niet wist dat ze er waren. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:52:02`
+- **Leer je gevoelens te voelen en te benoemen, niet alleen te analyseren.** — Intellectueel begrijpen is niet genoeg; voelen bepaalt hoe je reageert. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:57:42`
+- **Praat over wat je dwarszit, met een therapeut of vertrouwde persoon, en zeg het hardop.** — Demonen kun je niet wegpraten; hardop zeggen geeft perspectief. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:39:55`
+- **Praat met een vertrouwd persoon als je het moeilijk hebt, ook al voelt het ontmannend.** — Wie zwijgt wordt eenzaam; emotie leren voelen helpt je zelf. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:59:25`
 - **Stop niet met therapie en mentale routines zodra je je beter voelt.** — Mentale gezondheid is dagelijks werk, geen eenmalige genezing. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `18:16`
 - **Zoek hulp en praat erover, ook als het zwak voelt.** — Wat eerst zwak voelde bleek achteraf kracht. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `20:18`
 - **Zoek hulp via therapie als je vastzit, zeker als je een ander wilt helpen.** — Mensen lossen veel problemen zelf op door ze uit te spreken. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `50:08`
@@ -257,6 +263,17 @@ afleveringen: 60
 - Therapie was voor hem als de sportschool: eerst ongemakkelijk, daarna een opluchting; je weet het antwoord vaak al maar een expert bevestigt het. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:37:16`
 - De meeste mensen kroppen dingen op in hun lichaam; therapie is een uitlaatklep, geen zwakte maar een teken van sterkte. Hij gelooft dat niemand uit een goede therapeut stapt met de gedachte dat hij het niet nodig had. ⚠️ — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:39:24`
 - Zijn therapeut Justin heeft zijn lijst met prioriteiten herschud en zijn denken vereenvoudigd; hij overdenkt veel dingen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:41:57`
+- Therapie helpt als er rapport is en als de therapeut inzicht biedt dat tot actie leidt, niet alleen luisteren; je lichaamstoestand (slaap, zonlicht, beweging) beinvloedt emotie, maar je moet echte gevoelens niet maskeren met fysiologie. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `3:30:19`
+- Het beste tegengif voor oude schaamte of onzekerheid is het zelf bewijzen van het tegendeel: nieuw eerste-hands bewijs van jezelf, herhaald, vervangt oude 'boeken in je bibliotheek'. Therapie en vrienden helpen, maar 'het doen' (overwinnen en excelleren) geneest ook. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:44:16`
+- Therapie voelde Noah aan als fysiotherapie voor de geest: je ontdekt patronen en beperkingen waar je zelf niet aan dacht. Gesprekken met ouderen, vrienden of een partner zijn vormen van hetzelfde. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:52:02`
+- Therapie heeft een stigma omdat het formeel een label kreeg; in veel culturen (ouderen raadplegen, barman, kapper) bestaat het al eeuwen, vaak zonder dat het zo heet. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:55:07`
+- Noah kon situaties intellectueel analyseren maar niet voelen. In therapie leerde hij zijn gevoelens te benoemen (moe, verontwaardigd, hopeloos) en te onderzoeken waarom bepaalde mensen hem raken. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:57:42`
+- Na zijn pensioen was hij steeds boos en gespannen en wilden zijn vrouw en kinderen niet bij hem zijn; zij zeiden dat hij hulp nodig had. In therapie (rond 2018) begon hij zichzelf te vergeven door hardop over zijn ervaringen te praten. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:32:37`
+- Therapie is niet om te vergeten maar om perspectief te krijgen dat je niet had; zijn identiteitsverlies als SEAL en trots op zijn dienst bestaan naast elkaar. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:33:38`
+- Een demon is een gedachte die je niet kunt wegpraten, vaak met een vaste trigger of tijdstip; je kunt hem niet overtuigen te verdwijnen, wel verlichten door erover te praten met een neutrale derde, zoals een therapeut. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:39:22`
+- Hardop zeggen wat je jezelf niet kon geloven te zeggen (in therapie) is verlichtend; een goede therapeut luistert en geeft perspectief zonder te oordelen. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:40:27`
+- Hij interpreteerde zijn vaders bezorgdheid over zijn SEAL-plan als ongeloof in hem; dat werd jarenlang een motivatie ('wil niet horen dat ik het niet gehaald heb') en pas via therapie ontdekte hij dat zijn vader bezorgd was en dacht dat zijn zoon hem niet mocht; ze hebben zich hersteld. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:44:36`
+- Emotie leren voelen is niet alleen voor je partner maar voor jezelf: iemand die zijn verdriet niet voelt, laat het als woede naar buiten komen (verhaal over Kumail Nanjiani en een T-shirt na een autoongeluk van zijn vader). — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:02:03`
 - Hij vond therapie niet fijn omdat het te zelfreferentieel aanvoelde en uitnodigde om anderen, het verleden of zijn moeder de schuld te geven, wat hem het gevoel gaf regie op zijn leven weg te geven. Hij zegt zelf dat dit geen kritiek op therapie in het algemeen is. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `15:24`
 - Toen hij zich beter ging voelen stopte hij met de dingen die hij in therapie leerde, waarna het gevoel terugkwam; hij beseft nu dat therapie geen oplossing is maar continu werk. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `12:00`
 - De eerste duidelijke klachten (emotioneel, wisselende dagen) begonnen drie à vier jaar geleden na een verloren titelgevecht; dat bracht hem naar therapie. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `17:15`
@@ -274,7 +291,8 @@ afleveringen: 60
 - **Herstel uit een depressie volgens Khalifa**: Blijf in therapie (twee sessies per week in 2019-2020). → Laat je therapeut je doorverwijzen naar een psychiater. → Gebruik medicatie onder begeleiding (zij gebruikte Lexapro en propranolol). → Houd een steunsysteem van vrienden en collega's. → Houd werk en doelen die je aanmoedigen. → Bouw langzaam nieuwe successen op waar je trots op bent. — [[0248 - Mia Khalifa's Heart Breaking Reality Of Being Controlled By The Adult Ind]] `53:37`
 - **Charlamagnes genezingstoolkit**: Wekelijkse therapie → Meditatie en ademhalingsoefeningen → Reiki en kristallen → Plantaardige geneeskunde en een ayahuasca-reis → Gebed en dagelijkse affirmaties — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:00:39`
 - **Terugkomen na een zwaar ongeluk (Cowell)**: Na de operatie: eerst de pijn doorstaan en afbouwen van pijnstillers zodra het kan. → Begin met 20 stappen in de tuin. → Bouw steeds verder op, tot 20.000-30.000 stappen per dag. → Let op de voeten; ze moeten eraan wennen. → Gebruik de tijd om na te denken en eventueel therapie te starten. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:33:09`
+- **Demonen aanpakken**: Herken de gedachte die je niet kunt wegpraten en die steeds terugkomt. → Probeer niet stop te denken; zoek een neutrale derde. → Zeg hardop ook wat beschamend is. → Gebruik het perspectief dat je krijgt, niet om te vergeten maar om te begrijpen. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:39:22`
 - **Ochtendroutine voor mentaal herstel**: Sta vroeg op → Lees iets → Schrijf in je dagboek → Drink koffie en zit rustig → Doe iets moeilijks in de ochtend — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `18:16`
 
 ## Verwant
-[[Resilience]], [[Social media]], [[Grief]], [[Parenting]], [[Authenticity]], [[Anxiety]], [[Trauma]], [[Creativity]], [[Boundaries]], [[Relationships]], [[Vulnerability]], [[Addiction]], [[Happiness]], [[Self-awareness]], [[Childhood trauma]]
+[[Resilience]], [[Social media]], [[Parenting]], [[Grief]], [[Trauma]], [[Authenticity]], [[Anxiety]], [[Creativity]], [[Addiction]], [[Relationships]], [[Vulnerability]], [[Boundaries]], [[Self-awareness]], [[Happiness]], [[Depression]]

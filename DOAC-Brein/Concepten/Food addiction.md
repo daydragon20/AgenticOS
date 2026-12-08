@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Food addiction
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Verslaving aan voedsel met eetbuien en strenge controle, vergelijkbaar met vodka na vodka, volgens Osman het laatste taboe. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]]
 - Voortgezet gebruik ondanks kennis van schade en herhaalde pogingen om te stoppen; volgens hem het kenmerk van veel UPF-gebruik. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]]
 - Volgens de Yale Food Addiction Scale voldoet 14% van volwassenen en 12% van kinderen aan de criteria. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]]
+- Suikerverslaving noemt Ede een echt biochemisch fenomeen; ketose werkt volgens haar als een 'harnas' tegen verleiding. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
 
 ## Advies
 - **Stel grenzen en regels bij eten als je voedselverslaving hebt.** — Anders dan alcohol kun je eten niet weglaten. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `49:06`
@@ -35,9 +36,12 @@ afleveringen: 3
 - Verslaving overwin je niet door te weerstaan maar door van aangetrokken naar walging te gaan; liefde en walging liggen volgens hem neurologisch dicht bij elkaar, zoals bij 'uitverliefd' of rokers die walgen. ⚠️ — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:18:23`
 - Ibogaine zet onthoudingsverschijnselen bij verslaving in één dosis uit; Hyman speculeert dat noribogaine ook voedselverslaving zou kunnen aanpakken. Het grootste risico is verlenging van het QT-interval (hartritmestoornis), te mitigeren met magnesium en monitoring. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:07:07`
 - Volgens de Yale Food Addiction Scale voldoet 14% van de volwassenen en 12% van de kinderen wereldwijd aan de criteria voor voedselverslaving aan ultrabewerkt voedsel, suiker en geraffineerde koolhydraten. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:08:10`
+- Het ketodieet stabiliseert honger-, verzadigings-, stress- en voortplantingshormonen, waardoor cellen tussen maaltijden energie krijgen. Daardoor is het volgens Ede het makkelijkst vol te houden dieet dat zij ooit probeerde; ketose werkt als een 'harnas', niet als onkwetsbaarheid. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `39:04`
+- Ultrabewerkte voedingsmiddelen zijn zo ontworpen dat je ze te veel eet: ze omzeilen hormonale stopsignalen. Ongeraffineerde voeding zoals vlees, vis, eieren en fruit heeft verzadiging ingebouwd (vezel, water), dus je stopt vanzelf. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:12:09`
+- De psychologie van eten (geschiedenis, cultuur, verslaving, steun van gezin) is het grootste deel van het werk; de wetenschap is zo uitgelegd, het gedragsverandering is het moeilijk. Daarom werkt een team het beste: keto-diëtist, voorschrijver en coach of therapeut. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:35:27`
 
 ## Protocollen
 - **Eet-mee-methode tegen UPF-verslaving**: Verbied het UPF niet; eet het gewoon terwijl je het boek leest. → Lees bij elke maaltijd de ingrediëntenlijst. → Merk op dat alle producten hetzelfde smaakprofiel hebben (zout, zoet, zuur). → Wacht tot de walging komt; dit is geen belofte, maar het gebeurde bij hem en bij veel lezers. → Eet daarna de rest van je leven nauwelijks meer UPF; sociaal eet je het nog beleefd mee. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `39:12`
 
 ## Verwant
-[[Purpose]], [[Grief]], [[Parenting]], [[Happiness]], [[Willpower]], [[Ultra-processed food]], [[Forgiveness]], [[Doubt]], [[Idea validation]], [[Relationships]], [[Innovation]], [[Sales]], [[Self-acceptance]], [[Risk]], [[Validation]]
+[[Ultra-processed food]], [[Parenting]], [[Anxiety]], [[Happiness]], [[Grief]], [[Purpose]], [[Willpower]], [[Gut microbiome]], [[Intermittent fasting]], [[Insulin resistance]], [[Authenticity]], [[Dating]], [[Addiction]], [[Empathy]], [[Curiosity]]

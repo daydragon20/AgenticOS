@@ -17,4 +17,4 @@ afleveringen: 1
 - Wat telt is de vorm van de lus, niet het onderwerp. Elk thema (geld, kinderen, seks, schoonfamilie) wordt door hetzelfde filter bekeken. Je herkent het patroon zoals je na vier noten van een melodie de volgende vier voorspelt. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `11:33`
 
 ## Verwant
-[[Sexual desire gender bias]], [[Negative sentiment override]], [[Pursuer-distancer dynamic]], [[Interdependence]], [[Loneliness]], [[Uncertainty tolerance]], [[Ambiguous loss]], [[Gender socialization]], [[Conflict]], [[Bids for connection]], [[Attachment]], [[Pornography]], [[Figure-eight loop]], [[Novelty]], [[Infidelity]]
+[[Interdependence]], [[Figure-eight loop]], [[Novelty]], [[Uncertainty tolerance]], [[Maintenance sex]], [[Gender socialization]], [[Conflict]], [[Sexual communication]], [[Infidelity]], [[Desire]], [[Outsourcing of needs]], [[Eroticism]], [[Trauma]], [[Relationship]], [[Security vs freedom]]

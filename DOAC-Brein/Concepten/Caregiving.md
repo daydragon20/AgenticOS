@@ -17,4 +17,4 @@ afleveringen: 1
 - Getrouwd zijn met iemand die iets traumatisch doormaakt is lastig: het is moeilijk te weten hoe je goed ondersteunt en gevoelens begeleidt. De dood na jaren zieken voelt deels als opluchting en tegelijk als verwoestend, en dat moet je jezelf blijven herinneren. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]] `59:59`
 
 ## Verwant
-[[Compartmentalization]], [[Tourette syndrome]], [[Fame]], [[Financial insecurity]], [[Criticism]], [[Communication]], [[Alzheimer's disease]], [[Parenting]], [[Creativity]], [[Anxiety]], [[Imposter syndrome]], [[Resilience]], [[Product-market fit]], [[Collaboration]], [[Hard work]]
+[[Persistence]], [[Self-doubt]], [[Social media]], [[Product-market fit]], [[Collaboration]], [[Communication]], [[Imposter syndrome]], [[Community]], [[Criticism]], [[Parenting]], [[Anxiety]], [[Marriage]], [[Financial insecurity]], [[Creativity]], [[Tourette syndrome]]

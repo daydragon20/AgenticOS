@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Pricing
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - De prijs hangt af van wat de klant bereid is te betalen, niet van wat jij vindt dat je verdient. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
@@ -21,6 +21,7 @@ afleveringen: 3
 - Voor Soap & Glory wilde ze kwalitatieve producten tegen een massaprijs maken, wat moeilijk is door retailmarges; ze begon bij Harvey Nichols en kwam via Boots in ongeveer 300 winkels. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `53:28`
 - Soap & Glory leerde haar hoeveel mensen van een deal houden (kerstzakken die vrouwen bij drie tegelijk meenamen) en hoe het is om met een retailer met monopolie-achtige macht (Boots) om te gaan. — [[0099 - How I Built 5 Multi-Million Dollar Companies Marcia Kilgore]] `58:14`
 - Calm kwam in 2015 bijna zonder geld te zitten; een boekvoorschot van Penguin hield het bedrijf in leven, en de verhoging van de jaarprijs van $10 naar $40 gaf geen verlies aan aanmeldingen en bracht het keerpunt. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `58:09`
+- Verdien meer door je vaardigheid toe te passen op een markt waar klanten prijsongevoelig zijn of waar een kleine groep veel geld heeft (high-end vastgoed tegenover tweekamerappartementen; Google's ramen boven die van een bungalow). — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `34:04`
 - Zonder tijd zijn de oorzaken meestal dunne marges: je aanbod of prijs is te laag, of je marketing en sales tonen de waarde niet. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `17:58`
 - Nieuwe ondernemers 'verkopen vanuit hun eigen portemonnee': omdat iets voor hen makkelijk is, rekenen ze weinig, raken overbelast en kunnen niemand inhuren. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `18:28`
 - Begin met een absurd haalbaar premium aanbod: voeg een of twee nullen toe aan je prijs, bedenk wat je zou moeten doen om dat waard te zijn, en je hebt er maar vijf klanten nodig. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:07:07`
@@ -33,4 +34,4 @@ afleveringen: 3
 - **Van Westendorp-prijsanalyse**: Vraag: bij welke prijs is het zo duur dat je het niet overweegt? → Vraag: bij welke prijs is het zo goedkoop dat het niet waardevol kan zijn? → Vraag: bij welke prijs twijfel je maar koop je het wel? → Vraag: bij welke prijs is het een koopje? → Zet de antwoorden uit en laat AI de analyse doen, eventueel gesplitst per klantsegment — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:30:44`
 
 ## Verwant
-[[Product-market fit]], [[Mindfulness]], [[Relationships]], [[Delegation]], [[Grief]], [[Exercise]], [[Creativity]], [[Leadership]], [[Work-life balance]], [[Perspective]], [[Curiosity]], [[Identity]], [[Hiring]], [[Active listening]], [[Marketing]]
+[[Product-market fit]], [[Curiosity]], [[Relationships]], [[Identity]], [[Perspective]], [[Active listening]], [[Community]], [[Exercise]], [[Work-life balance]], [[Hiring]], [[Trust]], [[Happiness]], [[Creativity]], [[Grief]], [[Delegation]]

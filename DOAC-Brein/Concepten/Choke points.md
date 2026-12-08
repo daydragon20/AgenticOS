@@ -17,4 +17,4 @@ afleveringen: 1
 - **Tien containment-gebieden (genoemde: veiligheid, audits, choke points, belasting)**: Veiligheid: AI's ontwikkelen die andere AI's helpen beheersen → Audits: auditen wat in open-sourcemodellen wordt gebouwd → Choke points: toegang tot kabels, chips en cloud beperken → Belasting op AI-bedrijven om herscholing en onderwijs te financieren en de technologie af te remmen (internationaal gecoördineerd) — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `1:15:24`
 
 ## Verwant
-[[Transhumanism]], [[Race condition]], [[Mutually assured destruction]], [[Geopolitics]], [[Artificial intelligence]], [[Pessimism aversion trap]], [[Large language model]], [[Nation state]], [[Energy]], [[Short-termism]], [[Unemployment]], [[Scaling laws]], [[Omni-use technology]], [[Cybersecurity]], [[Synthetic pathogens]]
+[[Omni-use technology]], [[Unemployment]], [[Open source]], [[Energy]], [[Radical abundance]], [[Scaling laws]], [[Geopolitics]], [[Containment]], [[Quantum computing]], [[Transhumanism]], [[Universal basic income]], [[Short-termism]], [[Synthetic pathogens]], [[Precautionary principle]], [[Synthetic biology]]

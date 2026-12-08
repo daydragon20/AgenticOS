@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 12
 ---
 # Emotional intelligence
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen individueel kennen en per persoon kiezen tussen schreeuwen of een arm om de schouder; Ferguson kende details over ieders familie. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]]
@@ -14,6 +14,8 @@ afleveringen: 10
 - Gangbare emotionele vaardigheid met vaak een focus op uitkomst; Molly contrasteert het met effective presence dat om verbinding zelf draait. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]]
 - Emotionele fitheid met lage neuroticisme: je blijft dezelfde persoon bij ups en downs. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]]
 - Wie zijn gedachten laat dicteren door sociale media heeft een lage emotionele IQ, ook als hij hoogopgeleid is. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- Je eigen triggers en die van anderen herkennen en niet je knoppen laten indrukken. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
+- Ury: de nieuwe valuta in dating; mannen zijn vaak niet opgevoed om emotionele steun te geven. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]]
 
 ## Advies
 - **Ken je mensen individueel en pas je aanpak aan.** — Iedereen neemt kritiek anders op; kleine gebaren tonen oprechte zorg en maken stevige druk mogelijk. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `33:55`
@@ -22,6 +24,8 @@ afleveringen: 10
 - **Oefen het lezen van emoties met kinderen door een goedgespeelde romcom zonder geluid te kijken.** — Het traint het lezen van gezichten en emoties. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `1:08:04`
 - **Leer warmte en liefde van mensen die het natuurlijk doen, ook als je het thuis niet leerde.** — Wilson moest zijn volwassen zelf 'heropvoeden'. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `1:14:53`
 - **Selecteer partners op de vijf kernkwaliteiten.** — Deze kwaliteiten voorspellen een sterke relatie meer dan inkomen of lengte. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:42:13`
+- **Benoem hardop wat je voelt in het gesprek.** — Je claimt het gevoel in plaats van erdoor geclaimd te worden. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:16:08`
+- **Behandel iemand die je niet mag alsof jullie elkaar mogen.** — Je geeft hem geen vijand, je bewaart je integriteit en voelt je beter. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:38:17`
 
 ## Inzichten
 - Achteraf onthouden we vooral het goede van mensen; maar Ferguson maakte fouten en herstelde ze steeds. Toen Rio weigerde een antiracisme-shirt te dragen werd Ferguson woedend, maar de volgende dag zei hij dat hij het begreep en dat hij spijt had van zijn reactie. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `28:47`
@@ -41,10 +45,22 @@ afleveringen: 10
 - Wilson kopieerde als kind het gedrag van 'normale' mensen in de lunchroom omdat hij niet wist hoe warmte en connectie werkten, en leert nog steeds van zijn vrouw Holiday, die liefde natuurlijk uitstraalt. Steven herkent dat in zijn eigen partner. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `1:14:53`
 - Vijf kernkwaliteiten van een goede partner: emotioneel fit (stabiel, lage neuroticisme, emotioneel intelligent), moedige visie, veerkrachtig vindingrijk, open-minded en nieuwsgierig, en meelevend ondersteunend. Ze hoeven niet alles te hebben maar moeten op weg zijn. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:42:13`
 - Slimme, hoogopgeleide mensen verliezen zichzelf aan social media; hun denken wordt door het platform gestuurd en ze zijn meer met online relaties bezig dan met echte. Wie zich zo laat sturen heeft een lage emotionele intelligentie. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `1:02:44`
+- Onzekerheid is luid en zelfvertrouwen is stil: onzekere mensen moeten alles zeggen en namen droppen om geloofwaardig te lijken, zekere mensen hebben niets te bewijzen en zeggen het minst. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `29:35`
+- Wie zich laat triggeren geeft de afstandsbediening van zijn emoties weg. Beter is een 'handleiding' geven: duidelijk zeggen wat je wel en niet tolereert, zoals dat je niet reageert op schreeuwen. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `31:09`
+- De persoon die je ziet is niet altijd de persoon met wie je praat. Een boze getuige bleek een bezorgde zoon die zijn moeder net in een verzorgingstehuis had gezet en brieven van advocaten kreeg; de vraag 'wat mis ik?' bracht dat boven. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `48:12`
+- Wie een belediging of grofheid met een teruggeslagen sneer beantwoordt, escaleert alleen; de macht zit in 'be like water': het uit de weg duwen zodat wat de ander zegt niet bedreigend lijkt. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `59:03`
+- Vragen over intentie ('bedoelde je dat zo?') geven ook de ander genade: een kans om te verduidelijken in plaats van dat je het persoonlijk neemt, vooral bij tekstberichten waar toon ontbreekt. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:14:04`
+- Door hardop te zeggen 'ik merk dat ik defensief word' claim je het gevoel in plaats van dat het jou claimt; je wordt het gevoel niet. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:16:08`
+- Met iemand die je niet mag, behandel je hem alsof hij jou wel mag en je hem ook: beperk de contacttijd, let op wie er toekijkt (argumenteer je met een dwaas, dan zien omstanders het verschil niet) en geef hem geen vijand. Zo voel je je beter en versterk je zijn afkeer niet. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:38:17`
+- Abraham Lincoln nodigde na zijn nominatie zijn rivalen uit voor zijn kabinet; ze gingen van hem haten tot huilen op zijn begrafenis. Je vijanden dichterbij halen en begrijpen levert je een beter leven op. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:44:28`
+- Door hypergamie zoeken vrouwen partners met meer status; omdat 60% van de studenten vrouw is en er straks per twee vrouwelijke afgestudeerden één man is, ontstaat een mating gap. Emotionele intelligentie is de nieuwe valuta, maar mannen zijn opgevoed als provider ('de leeuw jagen, niet de tijger'). — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `28:05`
+- Eerste datingparadox (Ury): vrouwen willen emotionele steun nu ze zelf voor hun inkomen zorgen, maar mannen zijn daar niet voor opgeleid ('vrouwen zitten op de universiteit, mannen in groep 5'); en als mannen zich openen, worden ze soms afgewezen. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `42:04`
+- Emotie leren voelen is niet alleen voor je partner maar voor jezelf: iemand die zijn verdriet niet voelt, laat het als woede naar buiten komen (verhaal over Kumail Nanjiani en een T-shirt na een autoongeluk van zijn vader). — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:02:03`
+- De host noemt dat als CEO leren gevoelloos te blijven niet helpt bij het oplossen van problemen, en dat gokken en andere verslaving dan een uitlaatklep worden zonder ander ventiel. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:04:06`
 
 ## Protocollen
 - **Emoties lezen leren met kinderen**: Kies een goed geacteerde romcom → Zet het geluid uit → Vraag wat de personages denken, voelen en gaan doen → Zet het geluid aan en controleer samen — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `1:08:04`
 - **Vijf kernkwaliteiten van een partner**: Beoordeel of de ander emotioneel fit is (stabiel, lage neuroticisme, emotioneel intelligent) → Zoek een moedige visie: iemand die ergens naartoe werkt → Zoek veerkrachtige vindingrijkheid: terugveren na tegenslag → Zoek open-mindedness en nieuwsgierigheid: echte interesse in jou → Zoek meelevende ondersteuning: iemand die er is als jij valt → Controleer ook fysieke aantrekking, gedeelde relatiedoelen en conflictoplossing — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:42:13`
 
 ## Verwant
-[[Relationships]], [[Resilience]], [[Parenting]], [[Active listening]], [[Leadership]], [[Identity]], [[Ego]], [[Grief]], [[Motivation]], [[Career]], [[Trust]], [[Curiosity]], [[Ambition]], [[Social media]], [[Gratitude]]
+[[Relationships]], [[Parenting]], [[Resilience]], [[Active listening]], [[Leadership]], [[Conflict resolution]], [[Social media]], [[Identity]], [[Trust]], [[Motivation]], [[Gratitude]], [[Addiction]], [[Trauma]], [[Therapy]], [[Mental health]]

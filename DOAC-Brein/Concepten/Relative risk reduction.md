@@ -18,4 +18,4 @@ afleveringen: 1
 - Zijn voorbeeld van relatief versus absoluut risico: twee hartaanvallen in de placebogroep tegen één in de medicijngroep is 50% relatieve reductie maar slechts 1% absolute baat. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `45:36`
 
 ## Verwant
-[[Heart disease]], [[Added sugar]], [[Exercise]], [[Loneliness]], [[Informed consent]], [[Conflict of interest]], [[Chronic inflammation]], [[Social connection]], [[Sleep]], [[Saturated fat]], [[Absolute risk reduction]], [[Insulin resistance]], [[Statin]], [[Mediterranean diet]], [[Myocardial infarction]]
+[[Cholesterol]], [[Mediterranean diet]], [[Cardiac arrest]], [[LDL cholesterol]], [[Sleep]], [[Fasting]], [[Myocardial infarction]], [[Meditation]], [[Added sugar]], [[Exercise]], [[Pharmaceutical industry]], [[COVID-19 vaccine]], [[Statin]], [[Metabolic syndrome]], [[Informed consent]]

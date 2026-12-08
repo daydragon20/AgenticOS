@@ -19,4 +19,4 @@ afleveringen: 2
 - Leer van concurrenten door hun producten te kopen en te ontleden: labels, verpakking, prijzen, kanalen, reclame. Dat onderzoek is vrijwel gratis; combineer het met eigen klantgesprekken voor je eigen twist. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:17:49`
 
 ## Verwant
-[[Competition]], [[Sales]], [[Creativity]], [[Decision making]], [[Entrepreneurship]], [[Hiring]], [[Pitching]], [[Customer retention]], [[Self-delusion]], [[Retail]], [[Public speaking]], [[Product focus]], [[Delegation]], [[Philanthropy]], [[Intrinsic motivation]]
+[[Sales]], [[Entrepreneurship]], [[Decision making]], [[Hiring]], [[Creativity]], [[Competition]], [[Personalization]], [[Retail]], [[Philanthropy]], [[Focus]], [[Investing]], [[Customer retention]], [[Humility]], [[Public speaking]], [[Customer acquisition cost]]

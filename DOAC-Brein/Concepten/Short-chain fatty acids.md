@@ -21,4 +21,4 @@ afleveringen: 2
 - Vezels worden door bacterien omgezet in korteketenvetzuren zoals butyraat, die het immuunsysteem dempen; gebrek hieraan hielp verklaren waarom covid erger was bij mensen met metabool syndroom. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:25:22`
 
 ## Verwant
-[[Serotonin]], [[Fiber]], [[Ultra-processed food]], [[Gut-brain axis]], [[Alcohol]], [[Postbiotics]], [[Prebiotics]], [[Chronic inflammation]], [[Semaglutide]], [[Social connection]], [[Fermented food]], [[Colorectal cancer]], [[Childhood trauma]], [[Gut transit time]], [[Legumes]]
+[[Fiber]], [[Serotonin]], [[Ultra-processed food]], [[Lipopolysaccharide]], [[Legumes]], [[Calorie balance]], [[Gut microbiome]], [[Childhood trauma]], [[Postbiotics]], [[F-goals]], [[Prebiotics]], [[Gut-brain axis]], [[Plant diversity]], [[Alcohol]], [[Gut transit time]]

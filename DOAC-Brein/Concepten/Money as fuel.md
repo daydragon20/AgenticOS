@@ -16,4 +16,4 @@ afleveringen: 1
 - Geld is brandstof, niet bestemming: kies werk dat je energie geeft boven geld; werken met mensen die je niet mag put je uit. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:14:40`
 
 ## Verwant
-[[Student mindset]], [[Public speaking]], [[Difficult conversation]], [[Individualism]], [[Loneliness]], [[Insecurity]], [[Validation]], [[Service]], [[Consistency]], [[Storytelling]], [[Giving mindset]], [[Friendship]], [[Conflict resolution]], [[Leadership]], [[Remote work]]
+[[Addiction]], [[Consistency]], [[Workplace culture]], [[Longevity]], [[Validation]], [[Storytelling]], [[Public speaking]], [[Mental fitness]], [[Conflict resolution]], [[Remote work]], [[Difficult conversation]], [[Individualism]], [[Active listening]], [[Community]], [[Friendship]]

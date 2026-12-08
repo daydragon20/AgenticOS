@@ -1,14 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 5
 ---
 # Skill acquisition
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vaardigheden verwerven is volgens Bilyeu wat het leven is en wat een mens zowel hardwired wil als dient. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]]
 - Snel een nieuwe vaardigheid leren door een concreet doel, deconstructie en gerichte oefening. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
+- Doe een enorm volume herhalingen, analyseer de top 10% en verbeter de volgende ronde. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
+- Het opbouwen van echte, diepe vaardigheden (liefst twee of drie die je later combineert) als belangrijkste doel in je 20s. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]]
 
 ## Advies
 - **Geloof en beslis dat je door inspanning beter kunt worden.** — Het brengt je gedrag in lijn met leren en geeft houvast als je je beperkt voelt. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `02:03`
@@ -16,6 +18,9 @@ afleveringen: 3
 - **Kies voor een nieuwe vaardigheid een klein, concreet doel.** — Een vaag, groot doel geeft niets om mee te werken. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:44:30`
 - **Ontleed de vaardigheid in subvaardigheden en kies wat eerst komt.** — Zo vind je de kantelpunten met snelle vooruitgang. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:46:01`
 - **Oefen veel verschillende stukken matig in plaats van één stuk perfect.** — Je leert de gemeenschappelijke fundamenten en variatie. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:57:57`
+- **Leer nieuwe vaardigheden met 100 herhalingen en bekijk telkens de top 10%.** — Procedurele kennis komt van volume plus feedback. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:08:26`
+- **Kies in je 20s voor echte vaardigheden boven geld, reputatie of roem.** — Met combinaties van unieke vaardigheden kun je op je 30e iets creëren dat niemand heeft bedacht. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `20:24`
+- **Neem de baan bij de startup voor 30.000 in plaats van de bankbaan voor 150.000 als je moet kiezen.** — Je leert veel meer en hebt later meer opties. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `21:28`
 
 ## Inzichten
 - Communiceren is een leerbare vaardigheid, ook al neemt het af door schermen. Veel topsprekers hebben het geoefend. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:40:21`
@@ -31,9 +36,20 @@ afleveringen: 3
 - De eerste ~10 uur van leren zijn emotioneel zwaar (frustratiebarrière): alles is onduidelijk en zelfbewustzijn is op volle toeren. Daar stoppen de meeste mensen; het is een emotioneel managementprobleem. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:53:19`
 - Precommitment: leg je vooraf vast op 20 uur, liefst tegenover anderen; dat brengt je door het onderzoeksstadium en de frustratie heen. Wie zich niet wil vastleggen op 20 uur, vindt het waarschijnlijk niet belangrijk genoeg. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:54:21`
 - Benadruk kwantiteit en snelheid vroeg: veel nummers niet perfect spelen of mixen leert meer dan één stuk perfect maken, omdat je de gemeenschappelijke fundamenten (akkoorden, tempo) leert. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:57:27`
+- Een bedrijf is op te delen in taken (sales, marketing, support, product, design); je hoeft er maar één te leren om een vaardigheid te verhandelen zonder baas. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `24:15`
+- Het snelle-leerproces van de consultant: vind vijf experts, vraag ze om vijf experts, zet interviews in kaart, categoriseer ruwe notities, destilleer tot kernwaarheden en leid daaruit af wat goed eruitziet en wat te doen. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:18:17`
+- Een nieuw domein leer je met enorm volume: doe 100 repetities, kijk wat de top 10% anders had, doe dat in de volgende 100. Chris Rock bouwt zijn show zo op door nieuw materiaal aan een goed vijftal minuten toe te voegen en het beste vooraan te zetten. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:08:26`
+- Parrots versus practitioners: declaratieve kennis (weten over) is iets anders dan procedurele kennis (weten hoe). Je leert meer van je eerste 100 verkoopgesprekken dan van 100 boeken. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:37:17`
+- Het volume van repetities dat 'onredelijk' maakt dat je slecht bent, kies dat getal en kijk na elke 10-20 naar de top 10-20%; zonder feedback is het slechts herhalen. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:40:25`
+- Op YouTube zagen ze dat video's met proof, promise, plan het best deden, daarna kwamen picture en pain erbij; je kunt meerdere vakjes afvinken met één zin. Dat is het verschil tussen een video met 10.000 en een miljoen views. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:42:29`
+- In de eerste levensfase moet je niet zoeken naar geld of reputatie, maar naar echte, diepe vaardigheden; twee of drie daarvan laten je op je 30e iets unieks combineren. Vaardigheden zijn het goud van de 21e eeuw. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `20:24`
+- Wie door geld wordt gedreven loopt vast; Steve Jobs wilde mooie technologie maken, werd daardoor ook rijk en gaf niet om geld. Het geld komt als je de vaardigheden jong opbouwt en dan een eigen bedrijf start. ⚠️ — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `23:01`
 
 ## Protocollen
 - **Vijf stappen om snel een vaardigheid te leren**: Kies een klein concreet doel dat je écht belangrijk vindt → Focus op één vaardigheid tegelijk → Definieer het doelprestatieniveau → Ontleed de vaardigheid in subvaardigheden en kies wat eerst → Doe net genoeg onderzoek, verwijder drempels en oefen veel en snel (kwantiteit boven perfectie) → Leg je vooraf vast op 20 uur, ca. 40 minuten per dag — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:44:30`
+- **Snel leren zoals een consultant**: Vind vijf experts via de eerste expert → Interview ze en noteer alles → Categoriseer de ruwe notities → Destilleer tot kernwaarheden → Leid af wat goed eruitziet, wat de problemen en oplossingen zijn — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:18:48`
+- **Volume en top-10%-lus**: Doe 100 herhalingen → Kijk naar de top 10% → Noteer wat daar anders was → Doe dat bij de volgende 100 → Herhaal tot je checklist klopt — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:08:26`
+- **Je levenstaak zoeken**: Voel urgentie: besef dat je over vijf jaar echt vast zit als je zo doorgaat → Besteed minder aandacht aan wat anderen zeggen en doen → Graaf in je vroegste fascinaties (2-5 jaar) en ook in wat je haat → Reverse-engineer succesvolle mensen om hun lijn te zien → Probeer verschillende dingen als avontuur binnen de algemene richting → Bouw echte vaardigheden en blijf bij één ding — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `05:42`
 
 ## Verwant
-[[Mental health]], [[Comparison]], [[Hedonic adaptation]], [[Motivation]], [[Parenting]], [[Growth mindset]], [[Habit]], [[Resilience]], [[Deliberate practice]], [[Entrepreneurship]], [[Social media]], [[Storytelling]], [[Proactivity]], [[Meetings]], [[Hierarchy]]
+[[Mental health]], [[Social media]], [[Entrepreneurship]], [[Parenting]], [[Happiness]], [[Motivation]], [[Resilience]], [[Career]], [[Focus]], [[Storytelling]], [[Habit]], [[Hedonic adaptation]], [[Communication]], [[Feedback]], [[Training]]

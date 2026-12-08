@@ -21,4 +21,4 @@ afleveringen: 1
 - **Goede koffie thuis met klein budget**: Koop een schijfmolen van ongeveer 100-200 pond (liefst 150) → Koop een simpele filterbrouwer of pour-over kegel (ongeveer 20 pond) → Koop hele bonen → Maal vlak voor het zetten → Zet filterkoffie (pour-over of filterapparaat) → Drink hem zwart en laat hem afkoelen om de smaak te laten openen — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `48:23`
 
 ## Verwant
-[[Freshness]], [[Cancer]], [[Specialty coffee]], [[Epidemiology]], [[Communication skills]], [[Sleep]], [[Alzheimer's disease]], [[Adenosine]], [[Cognitive decline]], [[Coffee]], [[Caffeine]], [[Habit]], [[Anxiety]], [[Gut microbiome]], [[Depression]]
+[[Caffeine withdrawal]], [[Sleep]], [[Coffee]], [[Cognitive decline]], [[All-cause mortality]], [[Empathy]], [[Habit]], [[Decaf coffee]], [[Gut microbiome]], [[Caffeine tolerance]], [[Epidemiology]], [[Communication skills]], [[Anxiety]], [[Cancer]], [[Polyphenol]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 28
+afleveringen: 33
 ---
 # Habit
 
-*Komt voor in 28 aflevering(en).*
+*Komt voor in 33 aflevering(en).*
 
 ## Hoe gasten het zien
 - Goede gewoonten vormen een cultuur, maar je moet eerst begrijpen wat je doet voordat je er een gewoonte van kunt maken. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]]
@@ -22,6 +22,8 @@ afleveringen: 28
 - Een automatische reeks gedachten, gedrag en emoties door herhaling; het lichaam kent het beter dan de bewuste geest. — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]]
 - Dagelijkse cafeineroutine maakt dat mensen zonder koffie niet 'functioneren'; de gast pleit voor mindful consumptie. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]]
 - Gedrag moet je ook uitvoeren als je er geen zin in hebt; Robbins hoeft er niet van te houden. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]]
+- Wat discipline ogenschijnlijk lijkt is een habit; discipline is slechts een theelepel aan het begin. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
+- Patronen ontstaan door continu herhaald gedrag; nieuwe patronen vorm je met dagelijkse consistente training. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]]
 
 ## Advies
 - **Stel vragen als je iets niet begrijpt.** — Anders word je beoordeeld op onbegrip en voer je het verkeerd uit; je kunt pas een goede gewoonte vormen als je het begrijpt. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `10:20`
@@ -64,6 +66,14 @@ afleveringen: 28
 - **Houd kleine beloftes aan jezelf.** — Breken ervan ondermijnt zelfvertrouwen en vertrouwen in jezelf. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `1:02:48`
 - **Verwijder wrijving om te oefenen.** — Dan is de kans groter dat je echt gaat zitten en oefenen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:56:55`
 - **Verwijder wrijving en versterk je waarom bij het opbouwen van een gewoonte.** — Gewoonten blijven plakken als de reden sterk is en de drempel laag. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `2:02:58`
+- **Bouw gezonde eetgewoonten op in plaats van eeuwig calorieen te tellen.** — Zo kun je het behaalde gewicht onderhouden zonder constant te tellen. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `56:15`
+- **Begin met kleine stappen en voorkom angst; geen alles-of-niets aanpak.** — Proberen alles weg te gooien gaf de gast zelf extra stress en stress is schadelijk. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `30:08`
+- **Ga 30 dagen op een 'autopilot-dieet' van standaardvragen.** — Stap een: autopilot doorbreken. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `2:36:50`
+- **Begin met micro-gewoonten en stel bijproducten als doel.** — Discipline is slechts een theelepel aan het begin; de rest is gewoonte. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:38:59`
+- **Gebruik een visiebord dat continu zichtbaar en herhaald is.** — Het zoogdierenbrein begrijpt beelden en herhaling. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:46:50`
+- **Verstoor je omgeving om oude scripts te doorbreken.** — Het brein volgt oude scripts in een identieke omgeving. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:45:15`
+- **Zoek de bron van je volgende ontwikkelstap door te kijken wat je afgelopen week en maand het meest stoorde.** — Een blokkade die je niet aanpakt blijft jaren terugkomen als hetzelfde patroon. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `2:21:45`
+- **Train nieuwe patronen elke dag consistent.** — Gewoonten bouwen op continue herhaling. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `33:28`
 
 ## Inzichten
 - Als je iets niet snapt dat je coach zegt, vraag het dan; anders word je beoordeeld op onbegrip en voer je het verkeerd uit. Je kunt pas een goede gewoonte vormen als je begrijpt wat het is. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `12:23`
@@ -144,6 +154,16 @@ afleveringen: 28
 - Verlaag drempels voor oefening: leg de gitaar op een standaard naast je bank, niet in een koffer op zolder. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:56:55`
 - Leefstijl dagelijks leven is makkelijker dan op je 50e een grote ommezwaai maken met 50 lb overgewicht en weinig spier. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:15:20`
 - Een eigen langetermijndoel (levend zijn voor haar dochter tot 97) geeft Wright een sterke reden om dagelijks te investeren; discipline = sterkte van het waarom plus plezier minus wrijving. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:57:46`
+- Beter dan blijven tellen is gezonde eetgewoonten aanleren (magere eiwitten, groente, fruit, volkoren, gezonde vetten, af en toe een cheatmeal) en je gewicht regelmatig controleren; dan kan je het resultaat onderhouden zonder tellen. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `56:15`
+- Veel innerlijke stemmen ontstonden rond je achtste of negende als overlevingsstrategie ('apps' voor veiligheid en vriendschap) en draaien onbewust door in je volwassen leven. ⚠️ — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `22:52`
+- Wat er als discipline uitziet bij anderen is meestal een gewoonte; je hebt slechts een theelepel discipline aan het begin nodig om een micro-gewoonte te starten. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:39:30`
+- Stel geen doelen maar de bijproducten die je wilt en de gewoonten die die vormen. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:38:59`
+- Wie decennia hetzelfde doel najaagt zonder resultaat, heeft twee opties: het doel loslaten of de aanpak herzien. Een ander leven vraagt loslaten van oude denkpatronen. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `27:06`
+- Zijn opvoeding (altijd meer, nooit genoeg) bouwde een schild en emotionele muren; die oude patronen sluipen nog in zijn nieuwe relatie en vaderschap. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `31:18`
+- Een patroon doorbreken begint met het zien dat je het hebt, daarna vervang je het door nieuwe gewoonten via dagelijkse consistentie, niet af en toe veel. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `32:56`
+- Karakter en gedrag kun je net als spieren trainen: kies welke eigenschappen je nodig hebt en oefen die als een trainingsregime. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `34:28`
+- De eigenschappen achter het breken van een steen (consistentie, geduld, uithoudingsvermogen) vormen ook de basis om andere levensdoelen te realiseren. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:20:56`
+- Gewoon niet in het oude patroon blijven (bijvoorbeeld de volgende keer wel je hand opsteken) is de eenvoudigste uitbreiding van je comfortzone. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:53:22`
 
 ## Protocollen
 - **Ideeën omzetten in actie (action cycle, Frese)**: Laat nooit een idee zonder actie → Plan concrete eerste stappen zoals bellen, schrijven of aanbieden → Herhaal tot het routine wordt — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:07:47`
@@ -156,6 +176,8 @@ afleveringen: 28
 - **Kleine simpele stap**: Vraag: wat is de kleinste actie die ik nu kan doen en waarbij ik niet kan falen? → Doe die ene kleine actie (schoenen aan, boek openen, één regel lezen) → Laat het Zeigarnik-effect je naar afronding trekken — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:30:07`
 - **Ochtendroutine tegen foetushouding**: Strek je uit in een sterrenhouding voor je je voeten op de grond zet → Eventueel hand op heup tijdens tandenpoetsen — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `17:45`
 - **Gedrag-eerst om de keten om te draaien**: Besef dat sensatie, perceptie, emotie en gedachte je actie voorafgaan → Kies het gedrag van iemand die is wie jij wilt zijn → Voer het uit ook al heb je geen zin → Herhaal elke dag en laat je zelfbeeld meeverschuiven — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `30:53`
+- **Zelf-hersenspoelen met FEAR**: Focus: maak je doel zichtbaar (visiebord, leeftijdsfoto). → Emotie: koppel een terugkerende emotionele reden eraan. → Agitatie: verstoor je omgeving en patronen. → Repetitie: blijf het continu herhalen. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:44:13`
+- **Zoek je volgende ontwikkelblokkade**: Vraag wat je het meest stoorde de afgelopen week of maand → Onderzoek wat of wie die emotie triggert → Bepaal in welk levensgebied het speelt (zaken, gezin, relatie) → Zet al je energie op een oplossing — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `2:21:45`
 
 ## Verwant
-[[Anxiety]], [[Resilience]], [[Leadership]], [[Relationships]], [[Motivation]], [[Confidence]], [[Sleep]], [[Mental health]], [[Career]], [[Curiosity]], [[Authenticity]], [[Addiction]], [[Purpose]], [[Exercise]], [[Communication]]
+[[Anxiety]], [[Resilience]], [[Confidence]], [[Motivation]], [[Leadership]], [[Sleep]], [[Relationships]], [[Communication]], [[Career]], [[Mental health]], [[Curiosity]], [[Parenting]], [[Exercise]], [[Authenticity]], [[Gratitude]]

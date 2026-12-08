@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 21
 ---
 # Self-compassion
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 21 aflevering(en).*
 
 ## Hoe gasten het zien
 - Jezelf behandelen zoals je een kind of huisdier zou behandelen; sta aan je eigen kant. — [[0108 - Mel Robbins This One Hack Will Unlock Your Happier Life]]
@@ -22,6 +22,8 @@ afleveringen: 18
 - Zelfcompassie dempt de ontstekingsreactie op stress. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]]
 - Jezelf zien en niet aan eigen oordelen vastzitten; voorkomt dat de mening van anderen je raakt. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]]
 - Zelfmedeleven geeft meer verantwoordelijkheid en verandering dan zelfkastijding. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
+- Vriendelijk, uitnodigend zelfpraten tegen het angstige deel van jezelf, zoals je een bang hondje zou benaderen. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
+- Jezelf vasthouden zoals je een rouwende vriend zou vasthouden; geen egomanie maar vriendelijkheid voor jezelf. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 - Wees mild voor eigen fouten in een digitaal geheugen dat niets vergeet, en geef die mildheid door aan anderen. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]]
 
 ## Advies
@@ -56,6 +58,12 @@ afleveringen: 18
 - **Leer jezelf zien: merk op waar je jezelf niet ziet.** — Als je jezelf ziet, raakt het gebrek aan zien door anderen je minder. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:15:49`
 - **Definieer je doelen en vergelijk ze met hoe je je tijd werkelijk besteedt.** — Echte intenties blijken uit gedrag, niet uit wat je zegt. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:34:49`
 - **Heb zelfmedeleven in plaats van jezelf af te kraken.** — Het geeft meer verantwoordelijkheid dan zelfkastijding. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:18:03`
+- **Benader het angstige deel van jezelf als een bang dier.** — Bevechten verergert angst; vriendelijkheid laat het volume dalen. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `43:14`
+- **Gebruik vriendelijke interne zelftaal (KISSED volgens Beck) en wens jezelf goed.** — Dit is de basis van liefdevolle vriendelijkheid in het Tibetaans boeddhisme en verbindt je met het reële deel van jezelf. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:31:15`
+- **Wees eerst vriendelijk voor jezelf bij leed en vraag dan wat je ervan kunt maken.** — Dat schuift je naar de creatieve modus en laat je wakker worden uit de nachtmerrie. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `2:13:15`
+- **Als je jezelf aanvalt vanwege angst, stop daarmee en vraag niet om 'weg' of 'omlaag' met chemie of dwang.** — Angst is geen kapotte machine maar een bang dier. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `40:34`
+- **Zoek hulp en vergeef jezelf in de zware jaren (18-45).** — Iedereen worstelt; online beeld van succes is niet echt. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:14:26`
+- **Gebruik lichamelijke pijn of emotie als meditatieobject: voel het zonder oordeel en stuur er liefde in.** — Wegduwen maakt het erger; door ernaartoe te bewegen en het met liefde te omarmen smelt de scherpte en ontstaat het gevoel 'ik kan oké zijn met niet oké zijn'. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:10:02`
 - **Wees mild voor je eigen fouten en geef die mildheid door.** — In een digitaal geheugen dat niets vergeet stapelen fouten zich op. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:51:20`
 
 ## Inzichten
@@ -102,6 +110,13 @@ afleveringen: 18
 - Een goede relatie vraagt dat je alleen kunt zijn zonder eenzaam te zijn; niemand kan je van buitenaf vullen. Als verliefdheid slijt en je afhankelijkheid ontdekt, wordt de ander je vijand. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:23:33`
 - Je echte intenties zie je niet in wat je zegt maar in hoe je leeft: Maté zei dat hij het geluk van zijn kinderen wilde, maar als workaholic-arts diende hij vooral zijn eigen belangrijkheid. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `01:36:21`
 - Zelfkastijding helpt niet; zelfmedeleven geeft meer verantwoordelijkheid, zoals je een kind dat een toets verknalde helpt in plaats van uitschreeuwt. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:18:03`
+- Angst bestrijden maakt het erger, omdat je het deel van jezelf aanvalt dat bang is; angst is geen kapotte machine maar een bang dier dat je kunt kalmeren zoals je een bange puppy zou benaderen. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `40:34`
+- In plaats van de situatie te controleren (bloemen kopen, ruzie maken) kun je het angstige deel in je lichaam opmerken en tegen het zeggen 'ik ben hier, ik hoor je'; het volume gaat dan merkbaar omlaag. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `43:14`
+- Beck zegt dat tegen je jongere zelf: je kunt in continue vreugde leven zonder te sterven; begin met aan je lijden zeggen 'ik hou van je, het komt goed, ik ben hier'. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:30:43`
+- Als je in het leed zit hoef je niet meteen heroïsch te zijn: wees eerst vriendelijk voor jezelf en vraag dan 'wat kan ik hieruit maken' in plaats van 'wat moet ik hieraan doen'. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `2:13:15`
+- Acceptatie betekent volgens de gast diep mededogen en zelfacceptatie, niet berusting; geluk is oké zijn met je lijden en liefde sturen naar de plek die je haatte. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:00:47`
+- Onze geest is van nature mededogend; we zijn geen vecht-of-vluchtmachines. Als je het gevoel voelt zonder woorden en het met liefde omarmt, 'smelt' de scherpte. ⚠️ — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:10:36`
+- Het is een doorlopend proces: de gast is 'nog steeds een rommeltje', maar oké met die rommel en vriendelijk voor zichzelf; dat is het geluk. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:41:36`
 
 ## Protocollen
 - **High Five Habit (ochtend)**: Poets je tanden → Leg de tandenborstel neer en kijk jezelf in de ogen in de spiegel → Steek je hand op en geef jezelf een high five → Ga je dag in met het besef dat je je eigen rug dekt (woorden zijn niet nodig) — [[0108 - Mel Robbins This One Hack Will Unlock Your Happier Life]] `1:03:56`
@@ -110,6 +125,9 @@ afleveringen: 18
 - **Omgaan met een pijndag**: Erken hoe slecht het is zonder jezelf te beoordelen. → Laat verwachtingen en to-dos van die dag los. → Zeg 'laten we vandaag gewoon pijn hebben'. → Vermijd zelfveroordeling en stress om de emotionele laag te verlagen. → Vertraag zonder jezelf te straffen. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `48:57`
 - **Vriendentest voor zelfpraat**: Schrijf de naam van iemand van wie je houdt midden op een pagina → Schrijf op wat je tegen die persoon zou zeggen als hij van zijn pad was geraakt en je hem erdoorheen moest helpen → Streep zijn naam door en schrijf je eigen naam → Neem dat advies over en gebruik het bij je eigen terugval — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `21:45`
 - **Gesprek met je trek (vriendelijk en vastberaden)**: Verwacht dat je lichaam protesteert bij het wegvallen van de beloning → Erken het gevoel met begrip → Blijf bij je besluit → Herhaal dit tot het gemakkelijker wordt — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `33:10`
+- **Angstig deel opmerken en geruststellen**: Merk op waar de angst in je lichaam zit → Zeg tegen dat deel dat je er bent en het ruimte geeft → Zeg dat het alles mag voelen en vertellen, dat je niet tegen het vecht en het niet wegstuurt → Ga eventueel naar een andere kamer om erbij te zitten → Schrijf op wat je voelt — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `43:14`
+- **Vriendelijke zelftaal (Beck's 'KISSED')**: Zit met je lijdende zelf → Zeg: 'moge je gelukkig zijn' → Zeg: 'moge je vrij zijn van lijden' → Zeg: 'moge je je veilig en beschermd voelen' → Zeg: 'moge je met gemak leven' — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:31:15`
+- **Liefde sturen naar pijn in het lichaam**: Zoek waar je het gevoel (knoop, vlam, zinkend gevoel) in je lichaam voelt. → Focus er alleen op, zoals je op de adem focust. → Omzeil gedachten zoals 'ik wil dat dit weggaat' of 'waarom gebeurde dit'; voel alleen het gevoel. → Houd het met mededogen, als bij een rouwende vriend; stuur liefde in het gevoel. → Merk dat de scherpte smelt en je oké kunt zijn met niet oké zijn. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:10:02`
 
 ## Verwant
-[[Trauma]], [[Social media]], [[Authenticity]], [[Leadership]], [[Resilience]], [[Purpose]], [[Relationships]], [[Stress]], [[Imposter syndrome]], [[Burnout]], [[Gratitude]], [[Self-esteem]], [[Depression]], [[Loneliness]], [[Vulnerability]]
+[[Trauma]], [[Social media]], [[Resilience]], [[Purpose]], [[Authenticity]], [[Relationships]], [[Burnout]], [[Leadership]], [[Depression]], [[Loneliness]], [[Stress]], [[Communication]], [[Parenting]], [[Self-worth]], [[Imposter syndrome]]

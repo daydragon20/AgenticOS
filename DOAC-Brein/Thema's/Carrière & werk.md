@@ -3,10 +3,10 @@ type: thema
 ---
 # Carrière & werk
 
-104 afleveringen.
+129 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Imposter syndrome]], [[Authenticity]], [[Work-life balance]], [[Social media]], [[Entrepreneurship]], [[Purpose]], [[Parenting]], [[Grief]], [[Burnout]], [[Mental health]], [[Anxiety]], [[Creativity]], [[Therapy]], [[Mentorship]], [[Loneliness]], [[Gratitude]], [[Failure]], [[Self-awareness]], [[Happiness]], [[Leadership]], [[Depression]], [[Fame]], [[Risk taking]], [[Artificial intelligence]], [[Perfectionism]], [[Luck]], [[Meditation]], [[Sleep]], [[Delegation]], [[Cancel culture]], [[Hedonic adaptation]], [[Goal setting]], [[Relationship]], [[Intuition]], [[Work ethic]], [[Storytelling]], [[Empathy]], [[Marriage]], [[Comfort zone]]
+[[Resilience]], [[Imposter syndrome]], [[Authenticity]], [[Work-life balance]], [[Purpose]], [[Entrepreneurship]], [[Parenting]], [[Grief]], [[Mentorship]], [[Social media]], [[Creativity]], [[Mental health]], [[Burnout]], [[Loneliness]], [[Therapy]], [[Anxiety]], [[Gratitude]], [[Failure]], [[Artificial intelligence]], [[Self-awareness]], [[Leadership]], [[Happiness]], [[Empathy]], [[Depression]], [[Fame]], [[Intuition]], [[Storytelling]], [[Risk taking]], [[Goal setting]], [[Luck]], [[Work ethic]], [[Hiring]], [[Perfectionism]], [[Focus]], [[Meditation]], [[Sleep]], [[Vulnerability]], [[Marriage]], [[Identity]], [[Delegation]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -27,6 +27,31 @@ type: thema
 - [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
+- [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
+- [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]]
+- [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
+- [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]]
+- [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
+- [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]]
+- [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]]
+- [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
+- [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]]
+- [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]]
+- [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
+- [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
+- [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
+- [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
+- [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]]
+- [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
+- [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
+- [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]]
+- [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]]
+- [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]]
+- [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]]
+- [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]
+- [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]]
+- [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
 - [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
 - [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
 - [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]

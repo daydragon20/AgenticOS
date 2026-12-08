@@ -16,4 +16,4 @@ afleveringen: 2
 - Alleen de VS kan nu superintelligentie bouwen; China heeft een fractie van de chips en blijft afhankelijk van distillatie (90% van het niveau voor een tiende van de kosten). Als de VS stopt, stopt China ook, dus er is meer tijd dan het lijkt. ⚠️ — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:50:11`
 
 ## Verwant
-[[Superintelligence]], [[Reward hacking]], [[Recursive self-improvement]], [[AI alignment]], [[Compute]], [[Existential risk]], [[Transhumanism]], [[Power seeking]], [[Humanoid robot]], [[Supply chain attack]], [[Universal basic income]], [[Sandbox]], [[Taste]], [[Cybersecurity]], [[Autonomous weapons]]
+[[Compute]], [[Reward hacking]], [[Existential risk]], [[AI alignment]], [[Recursive self-improvement]], [[Superintelligence]], [[Agent collusion]], [[Mutual assured destruction]], [[Transhumanism]], [[Automation of work]], [[Deception]], [[Universal basic income]], [[Interpretability]], [[Power seeking]], [[Supply chain attack]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Effective altruism meet impact: GiveWell vindt dat de Against Malaria Foundation ongeveer 2.000-3.000 pond kost om statistisch een leven te redden, en een arts in het Westen redt in zijn carrière ongeveer zeven levens. Door counterfactual impact is een vervangbare arts minder uniek dan iemand met een eigen YouTube-kanaal. ⚠️ — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]] `1:26:43`
 
 ## Verwant
-[[Intrinsic motivation]], [[Procrastination]], [[Insecurity]], [[Social comparison]], [[Friction]], [[Consistency]], [[Hedonic adaptation]], [[Sleep]], [[Authenticity]], [[Values]], [[Extrinsic motivation]], [[Counterfactual impact]], [[Time blocking]], [[Virtue signaling]], [[Compound interest]]
+[[Content marketing]], [[Authenticity]], [[Gratitude]], [[Status]], [[Consistency]], [[Quitting]], [[Procrastination]], [[Social comparison]], [[Sleep]], [[Spaced repetition]], [[Hedonic adaptation]], [[Accountability]], [[Virtue signaling]], [[Productivity]], [[Extrinsic motivation]]

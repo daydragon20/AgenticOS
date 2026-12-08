@@ -18,4 +18,4 @@ afleveringen: 1
 - Niet-schaalbaar werk levert betere klanten, contact met rijkere mensen die je wereldbeeld veranderen, en echte data om later te schalen; anker daarna hoog (Tesla Roadster-model) en werk naar beneden. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:08:08`
 
 ## Verwant
-[[Customer retention]], [[Stakes]], [[Delegation]], [[Grief]], [[Artificial intelligence]], [[Credibility]], [[Market positioning]], [[Offer]], [[Self-awareness]], [[Pricing]], [[Parenting]], [[Fear]], [[Mental toughness]], [[Decision-making]], [[Incentives]]
+[[Subjective well-being]], [[Focus]], [[Customer retention]], [[Credibility]], [[Market positioning]], [[Product-market fit]], [[Stakes]], [[Patience]], [[Value equation]], [[Parenting]], [[Relationship]], [[Incentives]], [[Artificial intelligence]], [[Long-term thinking]], [[Persuasion]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Wie zichzelf comfortabel 'waarom' durft te vragen, durft het ook aan anderen te vragen; weigert iemand te antwoorden, dan verbergt hij iets. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `39:58`
 
 ## Verwant
-[[Mission]], [[Partner choice]], [[Ego]], [[Belief]], [[Leadership]], [[Childhood trauma]], [[Resilience]], [[Investor]], [[Venture capital]], [[Hard work]], [[Success]], [[Digital detox]], [[Unit economics]], [[First principles]], [[Spirituality]]
+[[Personal growth]], [[Focus]], [[Belief]], [[Venture capital]], [[Self-forgiveness]], [[Unit economics]], [[First principles]], [[Childhood trauma]], [[Mission]], [[Success]], [[Ego]], [[Founder]], [[Spirituality]], [[Resilience]], [[Hard work]]

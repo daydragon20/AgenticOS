@@ -22,4 +22,4 @@ afleveringen: 3
 - Obesitas is zelden genetisch (zeldzame mutaties in leptine- of MC4R-gen); gewone obesitas is een omgevingsprobleem. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:01:37`
 
 ## Verwant
-[[Weight stigma]], [[Obesity]], [[Added sugar]], [[Fiber]], [[Genetics]], [[Satiety]], [[Metabolism]], [[Calorie]], [[Intermittent fasting]], [[Cortisol]], [[Insulin resistance]], [[Insulin]], [[Dopamine]], [[Ultra-processed food]], [[Ketogenic diet]]
+[[Fiber]], [[Calorie]], [[Intermittent fasting]], [[Added sugar]], [[Genetics]], [[Satiety]], [[Obesity]], [[Weight stigma]], [[Metabolism]], [[Cortisol]], [[Ultra-processed food]], [[Insulin resistance]], [[Dopamine]], [[Insulin]], [[BMI]]

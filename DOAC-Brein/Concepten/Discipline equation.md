@@ -17,4 +17,4 @@ afleveringen: 1
 - Teams presteren onder omdat leiders de persoonlijke waarden van mensen niet koppelen aan de taak; zet het waarom aan de persoonlijke waarden en maak de omgeving uitdagend. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:37:26`
 
 ## Verwant
-[[Cortisol]], [[Oxytocin]], [[Circadian rhythm]], [[Alcohol]], [[Mental health]], [[Shift work]], [[Sedentary behavior]], [[Heart rate variability]], [[Polarized training]], [[Melatonin]], [[Motivation]], [[Sleep]], [[Non-neutrality]], [[Leadership]], [[Psychological safety]]
+[[Gratitude]], [[Zone 2 training]], [[Heart rate variability]], [[Psychological safety]], [[Physiological sigh]], [[Mental health]], [[Blue light]], [[Sleep]], [[Habit formation]], [[Parasympathetic nervous system]], [[Longevity]], [[Circadian rhythm]], [[Circadian disruption]], [[Oxytocin]], [[Non-neutrality]]

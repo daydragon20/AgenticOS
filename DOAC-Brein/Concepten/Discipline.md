@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 24
 ---
 # Discipline
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 24 aflevering(en).*
 
 ## Hoe gasten het zien
 - Discipline uit training sijpelt door naar studie en werk als domino-effect; ze hoefde geen energiedrank meer om scherp te blijven. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -17,6 +17,11 @@ afleveringen: 18
 - Motivatie is een boost, discipline is de brandstoftank; scheid je gevoel van het proces. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]]
 - Een instructieboek van dingen die je voor jezelf moet doen om te worden wie je wilt zijn; werkt elke dag, ongeacht motivatie. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
 - Volgens Jocko leidt meer discipline tot meer vrijheid (gezondheid, geld, tijd); gebrek eraan maakt je slaaf van ziekte, schulden en een baan die je haat. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
+- Volgens Lyon eenvoudig en te oefenen; motivatie is vluchtig, dus uitvoeren zonder te veel nadenken. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
+- Het prioriteren van de behoeften van je toekomstige zelf boven je huidige zelf. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
+- Een deugd die pas werkt als je ook ziet wanneer het moment van verleiding of trigger begint. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]]
+- Motivatie is overschat: die brengt je hooguit naar de sportschool, discipline houdt je daar. Discipline groeit door vroeg succes. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
+- Het vermogen om 'nee' te zeggen tegen aankopen en het geld te laten werken; de kern van vermogensopbouw. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
 
 ## Advies
 - **Kom tien minuten te vroeg (Lombardi time).** — Het is de belangrijkste discipline van winnende teams volgens Clive Woodward. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `05:10`
@@ -38,6 +43,14 @@ afleveringen: 18
 - **Begin klein: 10.000 stappen of een training van 20 minuten, en bouw dat langzaam op.** — Resultaat komt van kleine winst die bij elkaar optelt, ook al duurt het lang. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `35:21`
 - **Kies discipline boven motivatie.** — Motivatie duurt 2 minuten of een uur; discipline werkt over jaren. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:24:12`
 - **Begin vandaag aan fysieke discipline.** — Het leidt tot kracht, gezondheid, focus en vrijheid. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:14:53`
+- **Plan je trainingen in je agenda als niet-onderhandelbaar.** — Het is voorspelbaar hoe je je voelt na lange dagen zonder beweging; je agenda voorspelt je toekomst. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:45:27`
+- **Wees eerlijk tegen jezelf over excuses.** — Als iets telt, vind je een manier. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:26:17`
+- **Maak een leeftijdsfoto van jezelf (oud-filter) en hang die overal op.** — Zo bouw je een zoogdierrelatie met je toekomstige zelf, wat eetgedrag, uitgaven, slaap en alcohol beïnvloedt. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `26:32`
+- **Bouw discipline op door voor je toekomstige zelf te zorgen als een butler.** — Dat verlaagt de drempel en maakt je verleden zelf een dopaminebron. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:35:17`
+- **Laat zien dat je een plan hebt en weg bent bij het feest voor je werk.** — Vrouwen zoeken signalen van discipline en toekomstige middelen. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `47:45`
+- **Doe dagelijks een staande houding om wilskracht te trainen.** — Wilskracht en energie gaan hand in hand. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:41:24`
+- **Stop het onderhandelen en zet de eerste stap naar de training.** — Het pad van de minste weerstand is anders te aantrekkelijk. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `09:19`
+- **Koop geen duur horloge of andere luxe op krediet.** — Je hoeft niet 50.000 uit te geven om in een hobby te komen. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:07:50`
 
 ## Inzichten
 - Discipline uit de sportschool werkt door als domino-effect: ze studeerde gerichter, zonder energiedrank, en bleef hyperfocused. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `20:11`
@@ -77,10 +90,25 @@ afleveringen: 18
 - Discipline betekent vrijheid: gebrek aan discipline in sport en eten maakt je slaaf van ziekte, in sparen en werk slaaf van geldzorgen, in tijdsbeheer van tijdgebrek; wie discipline heeft, krijgt vrijheid. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:13:21`
 - Het vrijmaken van tijd en gezondheid begint klein en nu: wegleggen van junkfood, push-ups, een pull-upbalk, en dat groeit uit tot sterkte, focus en veerkracht in alle levensgebieden. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:14:53`
 - In de training bleken er andere prestatienormen voor vrouwen te bestaan; de gast haalde de mannelijke norm en trainde daarvoor extra hard. Ze oordeelt niet over wie de vrouwelijke norm koos. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:53:58`
+- Discipline is makkelijk en te oefenen, motivatie is vluchtig en je moet er niet op wachten. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `10:55`
+- Stel standaarden, geen doelen: een doel kan je halen of missen, een standaard blijft en leidt vanzelf tot resultaten. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:23:44`
+- Als iets echt belangrijk is, vind je een manier; excuses zijn vaak een keuze en vragen om eerlijkheid tegenover jezelf. Een duidelijk consequent maakt gedrag makkelijk, zoals iemand met cupcakes als je dog erdoor zou lijden. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:26:17`
+- Je kunt aan iemands agenda zien hoe die er over 10 jaar uitziet; wie trainen niet inplant, doet het niet. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:45:58`
+- Het zoogdierenbrein spreekt geen taal: affirmaties werken niet, beelden wel; daarom helpt het een visuele relatie met je toekomstige zelf op te bouwen (bijv. leeftijds-app). ⚠️ — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `26:01`
+- Discipline is een poort naar alles in autoriteit en de snelste manier om andere dingen te veranderen; het is een keuze voor je toekomstige zelf. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:33:12`
+- Als je terugkijkt met dankbaarheid in plaats van spijt, wordt je verleden zelf een bron van dopamine voor je huidige zelf; zorg ervoor dat je toekomstige zelf kan terugkijken en 'wow, dank' zegt. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:34:45`
+- Wat er als discipline uitziet bij anderen is meestal een gewoonte; je hebt slechts een theelepel discipline aan het begin nodig om een micro-gewoonte te starten. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:39:30`
+- Discipline-vergelijking (Steven): waarom + versterking minus kosten; de 'waarom' moet zich naar de toekomst uitstrekken, anders wint genot in het heden altijd. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:41:02`
+- Discipline helpt niet zonder bewustzijn van het moment waarop verleiding begint; je moet de vonk zien voordat de brand te groot is. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `44:28`
+- Motivatie is overschat; discipline houdt je bij training. Discipline komt voort uit vroeg succes, waardoor je zelfgemotiveerd raakt. Cavaliere had geen goede genetica maar hield vol omdat het hem voldoening gaf. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `06:42`
+- Doe-het-moeilijke-dingen: elke keer dat je doet wat je niet wilt, ontdek je dat je meer aankunt, en dat gevoel straalt uit naar andere levensdomeinen zoals moeilijke gesprekken aangaan. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `16:07`
+- Steven citeert Huberman: een hersengebied voor doe-het-moeilijke-dingen groeit door te doen wat je moeilijk vindt en krimpt weer als je het gaat leuk vinden, dus je moet uitdaging blijven zoeken. ⚠️ — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `15:05`
+- Vermogensopbouw komt neer op één woord: discipline, de kracht om nee te zeggen. Ook werknemers die financieel vrij zijn geworden, hadden die discipline vroeg. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:07:19`
 
 ## Protocollen
 - **Vertrouwen opbouwen met beloftes aan jezelf**: Kies een belofte die zo klein is dat je niet nee kunt zeggen (bijvoorbeeld niet op snooze drukken) → Houd deze een maand vol → Mis je een dag, doe de volgende dag perfect en mis nooit twee dagen op rij → Bouw geleidelijk uit naar een volgende belofte — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `29:23`
 - **75 Hard (zoals Heaton het deed)**: 75 dagen lang elke dag, geen dag overslaan. → Twee workouts per dag, een ervan buiten. → Geen alcohol. → Drink de voorgeschreven hoeveelheid water. → Lees elke avond tien pagina's van een boek. → Schrijf elke dag vijf dingen op die je gaat doen. → Plan de rest van de dag rond de trainingen. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `32:49`
+- **Standing practice (Shaolin)**: Kies één houding → Houd die 15 minuten vast → Gebruik wilskracht om de houding te behouden → Leer spanning los te laten en daarna weer op te bouwen — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:41:24`
 
 ## Verwant
-[[Motivation]], [[Resilience]], [[Relationships]], [[Work-life balance]], [[Identity]], [[Imposter syndrome]], [[Gratitude]], [[Mental health]], [[Leadership]], [[Exercise]], [[Career]], [[Authenticity]], [[Regret]], [[Purpose]], [[Communication]]
+[[Motivation]], [[Resilience]], [[Relationships]], [[Identity]], [[Work-life balance]], [[Parenting]], [[Mental health]], [[Communication]], [[Happiness]], [[Leadership]], [[Gratitude]], [[Imposter syndrome]], [[Exercise]], [[Confidence]], [[Authenticity]]

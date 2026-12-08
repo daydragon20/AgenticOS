@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 19
 ---
 # Mindset
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 19 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gedachten (woorden en beelden in je hoofd) bepalen gevoel en daarmee handelen; wie gedrag wil veranderen begint bij de denkwijze. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
@@ -16,6 +16,8 @@ afleveringen: 14
 - Zijn mindset omschrijft hij als zeker zijn van winnen en niet zien dat je kunt verliezen. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]]
 - Je aannames en houding over iets: wat je mogelijk acht, waartoe je jezelf in staat acht en wat je verdient. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]]
 - Zijn vader leerde hem de mentaliteit van een Premier League-speler te hebben, ongeacht in welke divisie je speelt. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]]
+- Overtuigingen en interpretatie van stress sturen je fysiologie en je vermogen te veranderen. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
+- Geloof dat je rijk kunt worden, geld als gereedschap, overvloed in plaats van schaarste, en plicht tot financiële zelfredzaamheid. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]]
 - Attitude is de vonk die kennis en verbeelding aandrijft. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
 
 ## Advies
@@ -33,6 +35,13 @@ afleveringen: 14
 - **Behoud de mentaliteit van het niveau waar je naartoe wilt, ook als je nu lager speelt.** — Zijn vader leerde: anders werkt het niet. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `15:08`
 - **Leer je kinderen dat honger en houding ver brengen.** — Attitude brengt je ver, niet alleen in voetbal. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:26:40`
 - **Neem een mentale pauze tussen werk en date.** — Je mindset beïnvloedt het resultaat sterk. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `59:23`
+- **Beschouw stress als meer dan vechten of vluchten en oefen moed.** — Het beperkt minder je fysiologie en je herstelt sneller. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `20:07`
+- **Richt je op prestatie (kracht, vaardigheid) en niet op uiterlijk.** — Uiterlijke vergelijking is een spel dat je niet wint; prestaties blijven nuttig. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `37:22`
+- **Wees eerlijk tegen jezelf over excuses.** — Als iets telt, vind je een manier. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:26:17`
+- **Kies bewust een periode van opoffering om je financiën om te draaien.** — Aandacht gaat naar wat je prioriteit geeft; jezelf eerst rijk maken komt later ten goede aan al je andere doelen. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `42:28`
+- **Zeg tegen jezelf 'ik word rijk' en bepaal je 'waarom' (wie doe je het voor).** — Zonder geloof dat je het kunt, lukt het niet; geen 'woo-woo'-meditatie maar motivatie en discipline. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `55:27`
+- **Herformuleer ongemak als voordeel.** — Het maakt doorzetten een reden en geen straf. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `49:19`
+- **Herkader beperkende gedachten als bewuste keuze.** — Voorkomt dat het gevoel je depressief maakt. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `53:30`
 
 ## Inzichten
 - David Coulthard leerde Jake in de F1-teamvergadering alleen over wat fout gaat te praten (hoe laat het goede de boot sneller varen?). Jake focuste daardoor jaren op wat hij niet goed deed, en kiest voor 2021 de omgekeerde aanpak. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `06:14`
@@ -81,6 +90,30 @@ afleveringen: 14
 - Afwijzing door Leicester op 15 voelde als 'niet goed genoeg', maar hij herinterpreteerde het als 'niet goed genoeg voor Leicester'; iemand anders kan zijn kwaliteit meer waarderen. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `05:13`
 - Zijn vader leerde hem: heb altijd de mentaliteit van een Premier League-speler, ook als je in League One speelt; anders werkt het niet. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `15:08`
 - Hij wil dat zijn zonen werken voor wat ze willen en geen privéschool of alles krijgen; advies: eet de mentaliteit dat je de beste speler bent en houd honger en de juiste houding. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:25:38`
+- Francis zegt dat in Afrika kinderen vroeg leren dat ze op niemand kunnen rekenen en alles zelf moeten uitzoeken, terwijl mensen in westerse landen soms klagen terwijl er veel kansen zijn. Hij ziet wat anderen aanbieden slechts als een opstap naar een veel groter doel. ⚠️ — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `30:31`
+- Burnout komt voort uit de drive naar steeds meer; een neutrale mindset (niet te hoog, niet te laag) helpt je fysiologie te managen. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `08:21`
+- Of mensen een plan uitvoeren hangt volgens Lyon af van het gevoel waardig te zijn; wie zichzelf niet de moeite waard vindt, saboteert zichzelf. Dat gevoel moet eerst worden aangepakt voor verandering plaatsvindt. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `09:24`
+- Drukke CEO's stellen testen uit (3 tot 6 maanden) maar doen ze uiteindelijk, omdat hun gezondheid de gemeenschappelijke noemer is; Lyon onderscheidt archetypes: de CEO, de teleurgestelde met 13 artsen achter de rug en wie worstelt met waardigheid door oud trauma. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `16:33`
+- Stress is meer dan vechten of vluchten: er zijn ook 'tend and befriend' (oxytocine, anderen helpen) en de moedreactie. Wat je gelooft over een ervaring bepaalt je fysiologie. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `18:04`
+- In een hotelkamermeisjes-onderzoek (Stanford) kregen schoonmaaksters te horen dat hun werk goede lichaamsbeweging was; zij hadden daarna lagere bloeddruk, betere glucose en insuline en verloren wat gewicht, puur door interpretatie. Lyon beschrijft het verkort. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `18:35`
+- Slapeloosheid kan een trauma als oorzaak hebben: een patiënte had normale slaaptest en hormonen, maar haar hartslag steeg bij het slapengaan door vergeten aanranding. Lyon verwees door omdat psychologie hier van belang was. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `22:46`
+- Vergelijken met anderen op uiterlijk is een mindvirus: wie zich op uiterlijk richt, jaagt een spel na dat hij niet wint, omdat veroudering onvermijdelijk is. Richt je op fysieke paraatheid: prestatie, vaardigheid en kracht. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `33:41`
+- Bij SEAL-training vallen volgens haar man vaak de beste atleten het eerst af: ze waren op fysieke zekerheid getraind en niet op mentale onzekerheid. ⚠️ — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `34:44`
+- Wie zich volledig op uiterlijke aspecten richt, worstelt met veroudering; je gaat altijd vergelijken. Hoe je psychologie beheert, bepaalt je fysiologie. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `36:20`
+- Een sterk lichaam kan niet zonder mentale kracht: wie afgeleid leeft, berooft zichzelf van zijn toekomst. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `41:32`
+- Als iets echt belangrijk is, vind je een manier; excuses zijn vaak een keuze en vragen om eerlijkheid tegenover jezelf. Een duidelijk consequent maakt gedrag makkelijk, zoals iemand met cupcakes als je dog erdoor zou lijden. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:26:17`
+- Je moet kiezen: het is nu moeilijk of de rest van je leven; wie meerdere doelen tegelijk wil (liefde, geld, gezondheid) verdeelt zijn aandacht, en in een seizoen van opoffering kun je daarna alles genieten. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `42:28`
+- Steven denkt dat focus op jezelf aantrekkelijker maakt dan achter anderen aanrennen; hij koppelt dit aan zijn ervaring. ⚠️ — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `43:29`
+- Als je bang bent om arm te lijken ga je schulden maken om rijk te lijken, en dat houdt je arm; dopaminejacht (gokken, impulsaankopen) uit een sombere situatie drijft roekeloze uitgaven. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `46:35`
+- Mindset en discipline komen eerst; zonder die kun je veel investeringskennis hebben maar word je toch slachtoffer van get-rich-quick-schema's die inspelen op emotie. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `48:09`
+- Als kinderen in Detroit hun droomauto noemen, zeggen ze Mustang, niet Bugatti, omdat ze denken dat mensen als zij dat nooit kunnen hebben; wie niet gelooft dat hij meer waard is, gaat er niet voor werken. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `57:30`
+- Geld is een gereedschap dat vergroot wie je bent; er zijn vier fitheden (fysiek, mentaal, spiritueel, financieel). Financiële problemen schaden de andere drie (sportschool, voedsel, stress, scheiding, doel). — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `1:16:12`
+- Geld is overvloedig: andermans rijkdom beperkt de jouwe niet; schaarstedenken komt voort uit aandacht van ouders. Als je alleen op uitgaven snijdt, is dat begrensd, maar inkomen niet; mik op een veelvoud (50.000 naar 500.000) door te leren en te groeien. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `1:18:48`
+- Het is jouw plicht om rijk te worden en voor je gezin te zorgen; leunen op overheid of pensioen is riskant. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `1:20:19`
+- Wie zich 'lucky' voelt ziet meer kansen: in Wiseman's krantexperiment zagen mensen die zich lucky noemden de advertentie 'stop met tellen, er zijn 42 beelden' en onlucky mensen niet. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `33:35`
+- Je zelfnarratief is te veranderen via kleine heldendaden: kleine experimenten waarmee je 'ik ben ongemakkelijk' vervangt door 'ik herstel van ongemak'. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `34:06`
+- Als hij vermoeid is zegt hij: hoe ik me nu voel is waarom niemand anders doet wat ik doe. Door ongemak jaar na jaar door te staan ontstaat een voorsprong die anderen niet inhalen. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `49:19`
+- Als hij zich een dier zonder vrije wil voelt, herkadert hij het als bewuste keuze: dit is de prijs voor succes en precies wat anderen niet willen doen. Zo voorkomt hij dat het gevoel hem depressief maakt. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `52:59`
 - Geloof dat je het kunt zorgt dat je niet stopt en met overtuiging en energie handelt; attitude is een kernonderdeel van luck. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `38:49`
 - Seelig's innovatiemotor uit 'Ingenious': attitude is de vonk voor kennis, kennis is de gereedschapskist voor verbeelding, en verbeelding voedt weer attitude. Daaromheen zitten cultuur, bronnen en habitat (regels, beloningen, ruimte). — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `40:54`
 - Cultuur beïnvloedt attitude: waar falen wordt gestraft durf je geen experimenten te doen; ook de fysieke ruimte beïnvloedt verbeelding (kleuterklas versus vastgeschroefde schoolbanken). — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `43:01`
@@ -92,4 +125,4 @@ afleveringen: 14
 - **Limitless-model**: Kies een gebied waar je vastzit en noteer het doel → Mindset: wat geloof je mogelijk, wat kun jij, wat verdien je → Motivatie: purpose x energy x small simple steps → Methoden: kies of upgrade de aanpak die nu werkt — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:24:22`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Decision making]], [[Focus]], [[Gratitude]], [[Mental health]], [[Purpose]], [[Happiness]], [[Entrepreneurship]], [[Relationships]], [[Procrastination]], [[Communication]], [[Consistency]], [[Motivation]], [[Self-awareness]]
+[[Resilience]], [[Decision making]], [[Leadership]], [[Gratitude]], [[Mental health]], [[Focus]], [[Entrepreneurship]], [[Purpose]], [[Stress]], [[Relationships]], [[Communication]], [[Networking]], [[Happiness]], [[Motivation]], [[Sleep]]

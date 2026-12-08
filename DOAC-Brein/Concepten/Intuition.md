@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 24
 ---
 # Intuition
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 24 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het diepe gevoel dat iets klopt of niet; Portas' grootste fouten kwamen door intuïtie negeren ten gunste van logica en data. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]]
@@ -21,6 +21,9 @@ afleveringen: 17
 - Volgens de gast 'je gut' is gebaseerd op emotie en meestal onjuist; wantrouw het. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
 - Zijn carriere steunde op vertrouwen in zijn gevoel voor wat het publiek wil, ook als anderen dat gek vonden. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - Het onderbuikgevoel (bijvoorbeeld de ick) als evolutionair afgestemd waarschuwingssysteem. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
+- Gutinstinct of 'vibes' als beste indicator voor wie goed voor je is; luister ernaar en laat anderen het niet wegpraten. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
+- Onderscheid een gut feeling die je raakt van algemene opwinding over geld. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
+- Hinton: houd vast aan een intuïtie die iedereen afwijst tot je zelf weet waarom ze fout is. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 - De innerlijke 'knowingness' of antenne die zegt wat goed voor jou is; hij stelt dat die roest als je jezelf niet vertrouwt en groeit als je hem gebruikt. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -45,6 +48,13 @@ afleveringen: 17
 - **Neem je intuïtie en lichaamssignalen serieus.** — Als je de taal kent kun je stress er snel mee aanpakken. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `59:52`
 - **Neem geen belangrijke beslissing op ego.** — Het is vaak je ego dat zegt: het is mijn idee, dus het moet werken. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:26:54`
 - **Luister naar je onderbuikgevoel en negeer slechte vibes op een date of bij onbekenden.** — Intuïtie is evolutionair afgestemd; je onbewuste ziet signalen die je bewuste brein mist (verhaal uit The Gift of Fear). — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `34:22`
+- **Schrijf je twijfels over iemand op en verifieer claims.** — 'Bij twijfel is er geen twijfel'; schuldgevoel over controleren is een valkuil. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `52:52`
+- **Vertrouw je gevoel over mensen en omgeving.** — Achteraf wist je het vaak al. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `19:41`
+- **Gebruik een 'whole body yes' bij beslissingen.** — Cognitief ja zeggen op kansen leidt tot overbelasting; het lichaam geeft eerlijker signaal. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:19:00`
+- **Neem meerdere perspectieven op voor grote besluiten, maar beslis zelf op je gevoel.** — Meningen verschillen en de eindbeslissing is van jou. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `14:15`
+- **Onderscheid intuïtie van opwinding over geld.** — Besluiten gebaseerd op financiële opwinding lopen volgens Emma niet goed af. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:19:16`
+- **Houd vast aan je intuïtie tot je zelf begrijpt waarom ze fout is.** — Meestal is een intuïtie die van iedereen afwijkt fout, maar soms heb je gelijk en iedereen niet (zoals bij neurale netwerken). — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:21:13`
+- **Wijs aanbiedingen af waar je gut nee zegt, ongeacht het bedrag.** — Een verkeerde associatie kan je merk besmetten en toekomstige kansen kosten. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:50:14`
 - **Gebruik de smaaktest: welke van twee dingen vind ik zelf beter?** — Zelfvertrouwen in eigen smaak is de basis van oorspronkelijk werk. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `47:10`
 - **Gebruik je intuïtie zo vaak mogelijk, ook bij kleine keuzes.** — Zelfvertrouwen groeit door gebruik en roest als je niet luistert. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:24:06`
 
@@ -97,6 +107,18 @@ afleveringen: 17
 - Vertrouw op je gevoel en doe onconventionele dingen; tv bleek een krachtig middel om vraag te creeren. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `56:59`
 - Het is een valkuil als ego (maar het is mijn idee) wint van je gevoel dat iets niet werkt; soms moet je eerder stoppen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:26:54`
 - Het onderbuikgevoel (de ick, vibes) is volgens Perry vaak een evolutionair afgestemd waarschuwingssysteem; vrouwen wijzen gevaarlijke straten aan die overeenkomen met echte misdaadcijfers zonder die statistieken te kennen. Het negeren van slechte vibes is gevaarlijk (verhaal uit The Gift of Fear). — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `34:22`
+- Je onbewuste is een sterke cue-lezer (je ruikt bijvoorbeeld adrenaline), dus gevoelens bij iemand zijn een reden voor extra onderzoek, niet voor meteen afbreken. Verwachting kan ook zichzelf bewaarheiden (Pygmalion). — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:22:35`
+- 'If there is doubt, there is no doubt' bij aannemen en ontslaan; Houpert voelde zich schuldig om een sollicitatie te verifiëren en het lucht uitspreken van twijfel vervangt het aanpakken ervan. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `52:52`
+- Als je zelf in een relatie zit normaliseer je gedrag ('ze bedoelde het niet'), terwijl je bij anderen de rode vlaggen direct ziet. Luister daarom naar mensen die jou liefhebben en waarschuwen. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `11:24`
+- Steven (de host) vertelt dat hij zijn grootste beslissingen (school verlaten, bedrijven achterlaten) op een gevoel nam, niet op logica, en dat vibes soms de beste indicator zijn om te kiezen met wie je omgaat; Evy beaamt dit. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `17:05`
+- Mensen negeren hun intuïtie omdat ze niet kunnen verwoorden waarom; Evy kiest zelfs welke podcast ze doet op vibe. Luister naar het gevoel, ook als iemand niets verkeerds deed. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `19:09`
+- Vertrouwen in jezelf betekent geloven dat je gevoel klopt en je niet laten wegpraten; achteraf blijkt vaak dat je het wist. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `20:11`
+- Familie die zekerheid wil (immigrantenouders: 'neem een 9-tot-5-baan') kan je bij ambitie ontmoedigen; Evy deed wat zij voelde ondanks gelach, omdat ze later boos zou zijn dat ze naar anderen luisterde. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `23:15`
+- Een 'whole body yes': beslis niet cognitief maar check hart, buik en lichaam of iets echt energie geeft en het waard is; leer jezelf alleen volledig ja te zeggen tegen wat bij je missie past. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:19:00`
+- Voor grote besluiten belt ze veel mensen, maar uiteindelijk beslist ze zelf met haar gevoel; klantfeedback is anders: alles wat een klant zegt is waar voor hem, dus gebruik het om te behagen en op te tellen via enquêtes. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `14:15`
+- Eerste principes: wees trouw aan jezelf met overtuiging, weet wat je niet weet en huur in de gaten, en neem risico's omdat niets gemakkelijk komt. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:13:29`
+- Intuïtie verschilt van opwinding over geld: vraag of iets je emotioneel raakt of dat het gewoon financieel aantrekkelijk lijkt; wat alleen financieel opwindend is, loopt volgens Emma nooit goed af. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:18:46`
+- Bij een deal moet je goed voelen: veel deals die geweldig klinken, wijst hij af op basis van een gutgevoel dat voortkomt uit ervaring met winnaars en verliezers. Hij weigert aanbiedingen onaantrekkelijk voor zijn merk, ook als er veel geld of een aandelenbelang tegenover staat. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:49:13`
 - 'Onverdedigbaar' werk is goed: je moet iets maken dat je niet met redenen kunt verklaren. Redenering is een klein deel van hoe beslissingen ontstaan; intuïtie en openheid voor leiding spelen een grotere rol. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `04:07`
 - Rubin wees The Strokes twee keer af omdat hij geen weg erin zag; de derde keer hoorde hij in een demo van 20 seconden op een spraakbericht wat het kon worden. Hij herkent dat aan 'knowingness': vooroverleunen, opnieuw willen luisteren en nieuwsgierig worden. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `49:13`
 - Rubin stelt geen doelen en maakt geen plannen; zijn huis in Malibu brandde af en dat bewees hem dat onbestendigheid echt is. Hij rijdt als het ware zonder routeplanner en gelooft dat het onmogelijke regelmatig mogelijk wordt. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `51:18`
@@ -109,4 +131,4 @@ afleveringen: 17
 - **Een sessie waarin je voelt of iets kan werken (Rubins tegen-scherm test)**: Luister of lees het werk en let op het gevoel: leun je naar voren of leun je terug → Wil je het opnieuw horen en word je nieuwsgierig? → Speel het aan een vriend en kijk of het hem raakt → Als een eerste schets of demo het goed doet, bewaar die voor je het groot gaat uitwerken — [[0617 - How Do You Know When Your Art Is Actually Finished]] `50:47`
 
 ## Verwant
-[[Parenting]], [[Authenticity]], [[Creativity]], [[Resilience]], [[Burnout]], [[Entrepreneurship]], [[Mental health]], [[Purpose]], [[Grief]], [[Work-life balance]], [[Identity]], [[Boundaries]], [[Leadership]], [[Fame]], [[Depression]]
+[[Authenticity]], [[Parenting]], [[Resilience]], [[Creativity]], [[Work-life balance]], [[Leadership]], [[Entrepreneurship]], [[Purpose]], [[Identity]], [[Burnout]], [[Boundaries]], [[Communication]], [[Career]], [[Mental health]], [[Relationships]]

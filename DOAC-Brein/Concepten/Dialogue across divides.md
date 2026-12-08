@@ -18,4 +18,4 @@ afleveringen: 1
 - Politiek gaat over ontmoeten: praat ook met mensen die het niet met je eens zijn (hij was net bij Fox News); dat is een van de manieren om je plek te verdienen. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:53:21`
 
 ## Verwant
-[[Campaign finance]], [[Checks and balances]], [[Identity and work]], [[Founder mindset]], [[National debt]], [[Public dividend]], [[Competition]], [[Billionaire power]], [[Alliances]], [[Artificial intelligence]], [[Credibility]], [[Foreign policy]], [[Conflict of interest]], [[American dream]], [[Proportional representation]]
+[[Identity and work]], [[Campaign finance]], [[Family]], [[Bureaucracy]], [[Time stewardship]], [[Wealth tax]], [[National debt]], [[Alliances]], [[Credibility]], [[Responsibility]], [[Foreign policy]], [[Israel-Palestine]], [[Democracy]], [[Paid family leave]], [[Stein's law]]

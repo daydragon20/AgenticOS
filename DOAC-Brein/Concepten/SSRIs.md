@@ -12,4 +12,4 @@ afleveringen: 1
 - Moderne behandelingen voor mentale problemen lijken terug te keren naar menselijke verbinding, beweging en natuur in plaats van alleen chemische correctie met SSRI's; Steven verwijst naar Johann Hari. Forest bathing (stil in het bos liggen en kijken) komt uit Japan en Zweden. ⚠️ — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:26:21`
 
 ## Verwant
-[[Mental health]], [[Jealousy]], [[Purpose]], [[Education system]], [[Communication]], [[Hedonic adaptation]], [[Preventive therapy]], [[Authenticity]], [[Self-fulfilling prophecy]], [[Independence]], [[Building blocks]], [[Altruism]], [[Confidence]], [[Skill]], [[Narrative control]]
+[[Authenticity]], [[Control]], [[Social comparison]], [[Long-term success]], [[Human connection]], [[Social media]], [[Extrinsic motivation]], [[Online anonymity]], [[Loss of control]], [[Communication]], [[Regret]], [[Advice]], [[Reality TV]], [[Anxiety]], [[Echo chamber]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Het aandeel mannen in psychologie en counseling in VS en VK is sterk gedaald; een mannelijke therapeut kan voor veel mannen en jongens beter werken. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:34:41`
 
 ## Verwant
-[[Male friendship]], [[Need to be needed]], [[Men's sheds]], [[Loneliness]], [[Male suicide]], [[Evolutionary psychology]], [[Provider role]], [[Fatherhood]], [[Gender equality]], [[Algorithm]], [[Dating apps]], [[Shoulder-to-shoulder communication]], [[Exit power]], [[Mature masculinity]], [[Overlapping distribution]]
+[[Need to be needed]], [[Toxic masculinity]], [[Dating apps]], [[Shoulder-to-shoulder communication]], [[Role models]], [[Evolutionary psychology]], [[Male suicide]], [[Exit power]], [[Fatherhood]], [[Algorithm]], [[Men's sheds]], [[Mature masculinity]], [[Overlapping distribution]], [[Education]], [[Marriage]]

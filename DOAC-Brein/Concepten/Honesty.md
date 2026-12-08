@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 18
 ---
 # Honesty
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Eerlijkheid naar jezelf en anderen als kernwaarde; een mentale gewoonte die je blijft trainen. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]]
@@ -18,6 +18,7 @@ afleveringen: 17
 - Niet liegen, ook niet wit; een ware uitspraak werkt op alle niveaus en tijdstippen tegelijk. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
 - Volgens de AA-lijn val je terug in gebruik als je een compulsieve leugenaar blijft; eerlijkheid was voor Tim het moeilijkste onderdeel. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]]
 - Stoppen met liegen tegen jezelf en die leugens ongevraagd aan anderen te vertellen; anders sterf je als leugenaar. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
+- Open zijn over je fouten laat anderen kiezen of ze met je omgaan, en kan anderen helpen. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]]
 
 ## Advies
 - **Wees eerlijk tegen je partner, ook over lastige zaken.** — De beste relaties zijn die waarin je alles kunt zeggen zonder vrees voor aanstoot. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:10:51`
@@ -41,6 +42,9 @@ afleveringen: 17
 - **Stop met liegen en stop met dingen doen waarvan je weet dat ze verkeerd zijn.** — Je komt dichter bij de waarheid en hebt de werkelijkheid aan je kant; leugens leiden tot ellende. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `1:25:31`
 - **Wees eerlijk, ook in herstel.** — Als je een compulsieve leugenaar blijft, val je volgens het AA-principe terug in gebruik. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `26:26`
 - **Wees eerlijk tegen jezelf en vertel anderen geen ongevraagde leugens.** — Leven met falsehoods geeft depressie, angst en impostor-gevoelens. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `02:34`
+- **Vertel de waarheid en neem de gevolgen van je keuzes op je.** — Liegen kost elke dag moeite om de leugens te onthouden en onder druk te staan om ontdekt te worden; eerlijkheid is op de lange termijn makkelijker. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `59:52`
+- **Voer moeilijke gesprekken nu in plaats van ze uit te stellen.** — Mensen die bang zijn voor gevolgen denken aan het onmiddellijke, niet aan wat het later kost; alles heeft uiteindelijk een prijs. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `1:00:54`
+- **Wees open over je fouten, ook als het pijn doet.** — Het geeft rust en kan een ander redden: mensen die suïcide overwogen, schreven Dowd na zijn verhaal. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `1:01:56`
 
 ## Inzichten
 - Holly Tucker: liever een gat dan een eikel naast je; McConaughey: geef mij de eikel, want dan weet je tenminste waar je staat. Jake en Steven willen vooral duidelijkheid over waar ze staan. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `41:21`
@@ -103,4 +107,4 @@ afleveringen: 17
 - **Eerlijke feedback bij emotionele ander**: Zeg in het moment iets waars en steunends → Wacht tot de adrenaline weg is → Bel de volgende dag en geef rationele feedback — [[0176 - Simon Sinek The Advice Young People NEED To Hear]] `1:39:12`
 
 ## Verwant
-[[Relationships]], [[Anxiety]], [[Communication]], [[Purpose]], [[Resilience]], [[Happiness]], [[Social media]], [[Self-awareness]], [[Authenticity]], [[Identity]], [[Mental health]], [[Mindfulness]], [[Leadership]], [[Grief]], [[Trust]]
+[[Relationships]], [[Anxiety]], [[Communication]], [[Authenticity]], [[Social media]], [[Happiness]], [[Resilience]], [[Purpose]], [[Identity]], [[Self-awareness]], [[Mental health]], [[Mindfulness]], [[Leadership]], [[Grief]], [[Community]]

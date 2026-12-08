@@ -23,4 +23,4 @@ afleveringen: 1
 - **Denken als een wetenschapper**: Beschouw elke mening als een hypothese. → Zie elk besluit als een experiment dat kan slagen of falen. → Baseer je identiteit op waarden, niet op overtuigingen. → Verander snel van mening zodra de evidentie dat vraagt. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:32:47`
 
 ## Verwant
-[[Procrastination]], [[Disagreeable giver]], [[Communication]], [[Perfectionism]], [[Originality]], [[Psychological safety]], [[Growth mindset]], [[Feedback vs advice]], [[Resilience]], [[Challenge network]], [[Delayed gratification]], [[Cognitive entrenchment]], [[Risk taking]], [[Team culture]], [[Brainwriting]]
+[[Disagreeable giver]], [[Delayed gratification]], [[Tempered radical]], [[Psychological safety]], [[Procrastination]], [[Risk taking]], [[Idea promotion]], [[Habit formation]], [[Feedback vs advice]], [[Impostor syndrome]], [[Communication]], [[Regret]], [[Child prodigy]], [[Givers and takers]], [[Cognitive entrenchment]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Racism
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Evra pleit voor opvoeding en consequent optreden in plaats van alleen verbannen; racisme wordt geleerd, vaak van de eigen ouders. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]]
@@ -16,6 +16,7 @@ afleveringen: 9
 - Institutioneel racisme als tegenkracht in zijn loopbaan; zichtbaarheid als expert verandert het beeld van mensen. — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]]
 - Ervaringen als immigrantenkind en in de modewereld. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]]
 - Hij ontvangt vaak racistische berichten en vindt dat de knieval zijn betekenis verloren heeft. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]]
+- Hun ouders leerden hen racisme te zien als domme onwetendheid en niet te laten bepalen wie ze zijn. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]]
 
 ## Advies
 - **Bestrijd racisme met onderwijs en consequente maatregelen, niet alleen met verbannen of symbolische gebaren.** — Niemand wordt als racist geboren; het wordt geleerd. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]] `1:20:19`
@@ -55,9 +56,12 @@ afleveringen: 9
 - Naar een nieuw land verhuizen en racisme ervaren in je tienerjaren geeft het gevoel dat je er niet bij hoort; een geheel zwarte school hielp hem later zwarte mensen vanzelfsprekend mooi in beeld te brengen. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]] `12:04`
 - Incidenten (beveiliging liet hem niet binnen, tweede rij bij een show) herinneren hem dat het werk nooit af is en dat je moet blijven vechten; angst is geen optie. — [[0251 - Editor Of Vogue (Edward Enninful OBE) How To Become No.1 In Your Industry]] `53:33`
 - Hij ontvangt veel racistische berichten (ongeveer 100 als hij alles postte); veel komt van mensen die op hem gewed hebben of fantasy-punten misten. Hij is gestopt met knielen omdat het gebaar zijn betekenis verloor en meer actie nodig is, zoals strengere handhaving door platforms en politie. — [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]] `1:31:20`
+- Bij white flight verlaten witte gezinnen een buurt massaal wanneer zwarte gezinnen opklimmen. Kinderen voelen dat ze 'weggerend van' worden; hun ouders leerden hen dat racisme domme onwetendheid is en ze door moeten gaan. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `15:19`
+- Ouders bewapenden Craig met zelfvertrouwen en empathie zodat hij niet boos zou worden, omdat woede voor een jonge zwarte jongen gevaarlijk was. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `19:52`
+- Woede en haat van anderen heeft meestal niets met jou te maken maar met de staat van de wereld: angst, gebrek aan kansen, 'otherizing' voor stabiliteit. Als je dit begrijpt, neem je de haat niet in je op. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:10:59`
 
 ## Protocollen
 - **Omgaan met racistische vijandigheid zoals Harewoods moeder het leerde**: Houd je hoofd hoog en laat het je niet raken → Merk op dat dit niet altijd werkt en geef toe wat het met je doet → Praat er later over in plaats van het weg te stoppen → Zoek therapie als het zich ophoopt — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]] `19:18`
 
 ## Verwant
-[[Resilience]], [[Fatherhood]], [[Leadership]], [[Parenting]], [[Mental health]], [[Trauma]], [[Vulnerability]], [[Identity]], [[Creativity]], [[Marriage]], [[Grief]], [[Therapy]], [[Fear]], [[Forgiveness]], [[Self-care]]
+[[Resilience]], [[Parenting]], [[Fatherhood]], [[Leadership]], [[Marriage]], [[Grief]], [[Mental health]], [[Vulnerability]], [[Identity]], [[Trauma]], [[Creativity]], [[Therapy]], [[Fear]], [[Self-care]], [[Forgiveness]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - Zachte kleding zou oxytocine vrijmaken, zoals een zachte pillow of puppy; het product combineert comfort, stijl, pasvorm, kwaliteit, ademend materiaal en aloë vera in de wasbehandeling. ⚠️ — [[0102 - David Gandy Highest Paid Male Model Opens Up About Insecurities & Imposte]] `53:19`
 
 ## Verwant
-[[Men's mental health]], [[Gold medal depression]], [[Sustainability]], [[Sleep]], [[Personal branding]], [[Cyberbullying]], [[Fear of missing out]], [[Anxiety]], [[Imposter syndrome]], [[Resilience]], [[Self-criticism]], [[Risk taking]], [[Work-life balance]], [[Failure]], [[Entrepreneurship]]
+[[Fear of missing out]], [[Sleep]], [[Risk taking]], [[Goal setting]], [[Entrepreneurship]], [[Sustainability]], [[Gold medal depression]], [[Self-criticism]], [[Imposter syndrome]], [[Strategy]], [[Anxiety]], [[Men's mental health]], [[Work-life balance]], [[Cyberbullying]], [[Failure]]

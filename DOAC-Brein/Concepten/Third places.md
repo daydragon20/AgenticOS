@@ -16,4 +16,4 @@ afleveringen: 1
 - Het aantal tieners dat dagelijks vrienden ziet is gehalveerd; we isoleren elkaar en dat is slecht voor sociale dieren als mensen. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `13:34`
 
 ## Verwant
-[[Self-improvement]], [[Culture]], [[Alcohol]], [[Mental health]], [[Online dating]], [[Suicide]], [[Vocational training]], [[Relationships]], [[Purpose]], [[Misinformation]], [[Exercise]], [[Loneliness]], [[Artificial intelligence]], [[Frugality]], [[Gender]]
+[[Grit]], [[Frugality]], [[Dating]], [[Mental health]], [[Workplace relationships]], [[Deaths of despair]], [[Addiction]], [[Vocational training]], [[Investing]], [[Intergenerational inequality]], [[Relationships]], [[Online dating]], [[Gender]], [[Social media]], [[Accountability]]

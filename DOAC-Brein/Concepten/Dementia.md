@@ -1,15 +1,17 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 8
 ---
 # Dementia
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Neurodegeneratieve aandoening die jaren tot decennia ontstaat en daarom volgens Lugavere vermijdbaar is. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]]
 - Cognitieve achteruitgang die het dagelijks leven beperkt; volgens de gast is ongeveer 40% van het risico leefstijlgebonden. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]]
 - Aandoening waarbij de hippocampus als eerste wordt aangetast; oorzaak onbekend, wel duidelijke verbanden met leefstijl. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]]
+- Meer stappen gaan samen met lager dementierisico. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]]
+- Gekoppeld aan mitochondriale dysfunctie en een tekort aan buitenlicht. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
 - Overkoepelende term voor het falen van cognitieve functies op meerdere gebieden; Alzheimer is de meest voorkomende vorm. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
 ## Advies
@@ -34,10 +36,12 @@ afleveringen: 6
 - Rouw gaat samen met cognitieve en structurele hersenveranderingen; depressie, verlies van sociaal contact en eenzaamheid dragen bij. Onbehandelde depressie kan op dementie lijken doordat je minder oplet; behandeling (beweging, medicatie of therapie) is dus eerste stap. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `01:10:45`
 - Grijpkracht is een zeer sterke marker van veroudering. Galpins groep (met Tommy Wood) kan op basis van grijpkracht-tests dementie- en Alzheimerrisico voorspellen, en ze kunnen spierkwaliteit voorspellen uit vier bloedmarkers, gevalideerd in UK Biobank en NHANES. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `17:26`
 - De oorzaak van dementie en Alzheimer is nog onbekend, er zijn geen goede medicijnen, maar er zijn duidelijke verbanden met leefstijl. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `22:18`
+- Chronische ziekten die hij tijdens COVID op de IC zag (obesitas, hartziekte, nierziekte, dementie) delen mitochondriale dysfunctie; de output van mitochondria daalt met leeftijd met ongeveer 70%. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `20:45`
+- Afhankelijk van het weefsel uit zich lage mitochondriale energie als verhoogde leververvetting, hartcongestie of dementie. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `22:21`
 - Mensen die geestelijk en lichamelijk actief en sociaal verrijkt blijven, kunnen plaques en tangles hebben zonder dementie (Masud Husain). — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:46:43`
 - Kafeïne van 200 tot 400 mg per dag hangt correlatief samen met minder dementie, niet causaal bewezen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `2:03:11`
 - Als je 85 wordt is de kans op dementie, meestal Alzheimer, bijna een muntworp (hoog 40%); Alzheimer is de derde doodsoorzaak in de VS en volgens Perlmutter grotendeels voorkombaar. Vrouwen hebben twee keer zoveel risico als mannen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `06:42`
 - Dementie is de overkoepelende term; onder de vormen vallen Alzheimer, vasculaire dementie (slechte bloedtoevoer), Lewy body en frontotemporale dementie. Ze delen één mechanisme: ontregeling van het immuunsysteem van de hersenen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `05:08`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Circadian rhythm]], [[Neuroplasticity]], [[Ketogenic diet]], [[Melatonin]], [[Caffeine]], [[Protein]], [[Mediterranean diet]], [[Social connection]], [[Alzheimer's disease]], [[Prefrontal cortex]], [[Cortisol]], [[Visceral fat]], [[Hormesis]]
+[[Sleep]], [[Circadian rhythm]], [[Exercise]], [[Melatonin]], [[Mediterranean diet]], [[Caffeine]], [[Neuroplasticity]], [[Protein]], [[Depression]], [[Ketogenic diet]], [[Alzheimer's disease]], [[Social connection]], [[Vitamin D]], [[Prefrontal cortex]], [[Mitochondria]]

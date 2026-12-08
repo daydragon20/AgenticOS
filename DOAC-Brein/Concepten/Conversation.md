@@ -1,15 +1,18 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Conversation
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gesprek als vaardigheid die je kunt trainen en als middel om te krijgen wat je wilt, van promotie tot partner. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 
 ## Advies
+- **Ga niet meer vragen 'wat doe je?', 'hoe gaat het?' of 'waar kom je vandaan?' maar stel nieuwsgierige vragen.** — Standaardvragen zetten het brein op autopilot; de nieuwe vragen geven toestemming tot verbinding en onthullen waarden. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:24:08`
+- **Houd je opener simpel.** — Je lichaam doet al veel; het brein van de ander moet eerst zien dat je veilig bent. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `2:32:46`
+- **Ga 30 dagen op een 'autopilot-dieet' van standaardvragen.** — Stap een: autopilot doorbreken. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `2:36:50`
 - **Check je spreektijd.** — Boven 45 seconden wordt het een monoloog; onder 15 seconden praat je misschien te weinig. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `41:50`
 
 ## Inzichten
@@ -31,7 +34,8 @@ afleveringen: 1
 - Een gesprek vereist een plan maar ook dynamiek: volg de cues van de ander; als een vraag uren duurt, is dat prima. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `2:18:30`
 
 ## Protocollen
+- **30-dagen challenge**: Doorbreek autopilot in gesprekken (geen standaardvragen). → Doe de warmte- en competentiequiz en een e-mailaudit. → Laat iemand die je goed kent de quiz over jou invullen en vergelijk. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `2:36:50`
 - **Yap challenge**: Neem met je telefoon een mening of uitleg op zonder notities → Controleer de duur: 15-30 seconden is goed, 45 seconden max → Meer dan 1-2 minuten betekent waarschijnlijk te veel praten — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `1:11:40`
 
 ## Verwant
-[[Contamination narrative]], [[Loneliness]], [[Artificial intelligence]], [[Dream killing]], [[Boundaries]], [[Behavioral interviewing]], [[Archetype]], [[Psychological safety]], [[Growth mindset]], [[Peak-end effect]], [[Redemption narrative]], [[Self-narrative]], [[Charisma]], [[Vulnerability]], [[Locus of control]]
+[[Vulnerability]], [[Eye contact]], [[Self-narrative]], [[Charisma]], [[Loneliness]], [[Warmth and competence]], [[Introversion]], [[Mindset]], [[Levels of intimacy]], [[Resting face]], [[Nonverbal bridge]], [[Dating]], [[Ambivalent relationship]], [[Habit]], [[Lie detection]]

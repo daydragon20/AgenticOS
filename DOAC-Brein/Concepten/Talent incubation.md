@@ -13,4 +13,4 @@ afleveringen: 1
 - Wild 'N Out werd een podium dat talent traint onder druk: wie daar slaagt wordt een ster. Pete Davidson, Kevin Hart en Katt Williams zijn voorbeelden. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `55:27`
 
 ## Verwant
-[[Mortality]], [[Mentorship]], [[Flow]], [[Narcissism]], [[Parenting]], [[Business model]], [[Stress]], [[Legacy]], [[Grief]], [[Lupus]], [[Intellectual property]], [[Gratitude]], [[Networking]], [[Hard work]], [[Resilience]]
+[[Flow]], [[Gratitude]], [[Hard work]], [[Frequency]], [[Perspective]], [[Stress]], [[Narcissism]], [[Mentorship]], [[Business model]], [[Networking]], [[Legacy]], [[Grief]], [[Intellectual property]], [[Parenting]], [[Mortality]]

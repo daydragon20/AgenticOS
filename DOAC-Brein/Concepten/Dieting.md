@@ -20,4 +20,4 @@ afleveringen: 2
 - Keto geeft snel gewichtsverlies (veel is water), maar de data tonen geen effectieve langetermijnstrategie; het is geen negatieve energiebalans en zet waarschijnlijk niet dezelfde herstelmechanismen aan. ⚠️ — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:08:21`
 
 ## Verwant
-[[Motivation]], [[Boundaries]], [[Habit change]], [[Self-compassion]], [[Shame]], [[Binge eating]], [[Trauma response]], [[Self-talk]], [[All-or-nothing thinking]], [[Anxiety]], [[Imposter syndrome]], [[Self-efficacy]], [[Friction]], [[Addiction]], [[Trigger and response]]
+[[Trigger and response]], [[Trauma response]], [[Anxiety]], [[Addiction]], [[All-or-nothing thinking]], [[Shame]], [[Friction]], [[Binge eating]], [[Self-worth]], [[Self-efficacy]], [[Motivation]], [[Imposter syndrome]], [[Habit change]], [[Self-talk]], [[Boundaries]]

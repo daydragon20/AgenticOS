@@ -1,17 +1,19 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Succession
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Opvolgers van een legendarische leider hebben het moeilijk, zoals de opvolgers van Busby, Ferguson en anderen. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]]
+- Babyboomers hebben geen opvolgplan voor hun bedrijf; dat is een kans om bedrijven over te nemen. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]
 
 ## Advies
 - **Verkoop of geef het stokje door als je het bedrijf zo ver hebt gebracht als je kunt.** — Latere etappes vragen andere lopers; je relevantie neemt af naarmate de wereld verandert. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `1:17:58`
 - **Onderzoek bij een grote carrièrekans de details en geschiedenis grondig.** — Moyes miste dit bij Manchester United en wijst erop dat opvolgers van dynastieën vaak mislukken. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]] `52:51`
+- **Richt je op eigenaren van 65+ met een bedrijf zonder opvolger.** — Meer dan 50% van de kleine bedrijven is van babyboomers, van wie velen geen plan hebben. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `01:12:47`
 
 ## Inzichten
 - Ze verkochten omdat ze het bedrijf zo ver hadden gebracht als zij konden; bedrijfsgroei lijkt op een estafette waarin latere etappes andere lopers vragen. Geen beursgang gewenst; Unilever werd gekozen op gedeelde waarden en de eerste ceo bleef aan. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `1:17:27`
@@ -20,6 +22,7 @@ afleveringen: 2
 - Hij had de details en geschiedenis beter moeten onderzoeken; Howard Wilkinson wees erop dat opvolgers van Busby, Ferguson en andere dynastieën nooit slaagden. De schittering van een grote kans leidt tot minder due diligence. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]] `52:51`
 - Moyes voelde dat het vertrouwen deels beschaamd werd: na Ferguson moest een grote verandering komen met een loyale spelersgroep die een nieuwe manager moest accepteren, wat de overgang moeilijk maakte. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]] `58:01`
 - Na Moyes faalden ook Van Gaal, Mourinho en Solskjaer bij Manchester United, wat tijd in zijn voordeel liet werken; Moyes ziet Manchester City als het grootste probleem. — [[0213 - David Moyes Reveals The Truth About Managing The Worlds Greatest Teams]] `1:12:25`
+- Babyboomers bezitten meer dan 50% van de kleine bedrijven, 65% heeft geen opvolgplan, en ongeveer 90% van hun nettowaarde zit in het bedrijf. Kopen we die bedrijven niet, dan nemen BlackRock en Blackstone ze over; richt je op 65-plussers die openstaan voor seller financing. ⚠️ — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `01:11:46`
 
 ## Verwant
-[[Career]], [[Leadership]], [[Resilience]], [[Work-life balance]], [[Decision making]], [[Exit strategy]], [[Purpose]], [[Feedback]], [[Grief]], [[Validation]], [[Self-care]], [[Boundaries]], [[Courage]], [[Disruption]], [[Self-awareness]]
+[[Persistence]], [[Decision making]], [[Work-life balance]], [[Career]], [[Resilience]], [[Leadership]], [[Hiring]], [[Due diligence]], [[Priorities]], [[Brand positioning]], [[Self-funding]], [[Marketing]], [[Empathy]], [[Self-care]], [[Therapy]]

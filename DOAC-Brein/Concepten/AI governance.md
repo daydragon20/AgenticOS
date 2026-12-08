@@ -24,4 +24,4 @@ afleveringen: 1
 - **Bedrijfsbrede afspraken van de AI-labs**: Spreek gezamenlijk drempels af waar niemand overheen gaat → Verifieer die afspraken → Laat AI's geen AI-onderzoek doen → Verleg rekenkracht van smarter bouwen naar goedkoper bedienen van gebruikers — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `59:44`
 
 ## Verwant
-[[Robotics]], [[Collective action]], [[Black box]], [[AI safety]], [[Distillation]], [[Hallucination]], [[Mathematics]], [[Hyperbolic growth]], [[Superintelligence]], [[Reward hacking]], [[Recursive self-improvement]], [[Sycophancy]], [[Reinforcement learning]], [[Superintelligence race with China]], [[Self-sufficiency]]
+[[Biosecurity]], [[Sycophancy]], [[Compute]], [[Robotics]], [[AI arms race]], [[Reward hacking]], [[Superintelligence race with China]], [[Reinforcement learning]], [[Self-sufficiency]], [[AI safety]], [[Collective action]], [[Mathematics]], [[Existential risk]], [[Black box]], [[Distillation]]

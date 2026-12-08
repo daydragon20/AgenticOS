@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 20
 ---
 # Family
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een familie hoeft er niet perfect uit te zien; ook een gebroken of ongewone familie kan je veel leren. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]]
@@ -12,6 +12,7 @@ afleveringen: 17
 - Een goed leven bestaat uit onvoorwaardelijke liefde voor kinderen en dromen volgen. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]]
 - Tijd met naasten is de kern van spijtvrij leven; zijn moeder is zijn grootste invloed. — [[0207 - Gary Vee’s Emotional Confession About His Success & Family!]]
 - Gezin en een geaarde partner zijn voor hem een anker tegen de ruis van roem. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]]
+- Kinderen opvoeden en dicht bij familie leven is voor hem de rijkste bron van betekenis en de basis van een toekomst. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
 - Falen als ouder is volgens White het ultieme falen; hij werd een betere ouder door zijn eigen ouders. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
 - Zijn kinderen houden hem gegrond en zijn voorbeeld; hij mist zijn gezin ook als ze dichtbij zijn. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]]
 
@@ -26,6 +27,8 @@ afleveringen: 17
 - **Laat een geaarde partner of vertrouweling je prioriteiten toetsen.** — Anderen merken het eerder dan jijzelf. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `1:10:25`
 - **Compartimenteer je passie: ga er volledig in op en laat het dan los.** — Zo blijft er ruimte voor gezin en relaties. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `1:05:45`
 - **Geef aandacht aan tijd met je volwassen kinderen.** — Tijd met ouders neemt over de jaren sterk af. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:29:57`
+- **Krijg kinderen en stimuleer anderen dat ook te doen.** — Kinderen geven toekomst en betekenis; je geniet meer van fruit dat je een kind geeft. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `02:25:33`
+- **Kijk naar meteoorregens met mensen van wie je houdt (en neem de hond mee).** — Het wekt het besef van een bestemming en brengt gezinnen samen. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `02:21:53`
 - **Wees een voorbeeld voor je kinderen zonder je pijn te verbergen.** — Mensen zijn levend, en dat is zowel zwakte als kracht. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `09:53`
 - **Schaf geen onderdelen van je leven af als familie belangrijker is dan werk.** — Zaken zijn secundair; de jaren glijden weg. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:30:23`
 
@@ -60,6 +63,13 @@ afleveringen: 17
 - Robbins' doel is het leven zoveel mogelijk te genieten en een goede relatie met haar kinderen en man te houden; tijd met ouders neemt na verloop van tijd af. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:28:54`
 - Zijn eerste publiek in clubs bestond uit familie, die iedereen belde om te komen. Zonder connecties droeg alleen liefde en inzet van zijn familie hem naar de eerste volle zalen. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `03:37`
 - Hij en zijn vrouw (ook CIA) stapten in 2014 op, vooral voor het gezin: 12 tot 16-urige werkdagen in een afgeschermde ruimte lieten geen plek voor hun kind van 1. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:48:59`
+- Zijn moeder gaf hem onbedoeld de tools: internet en soms 20-30 dollar per maand voor materiaal. Zij verdiende ± 40.000 dollar per jaar, hetzelfde als zijn eerste brand deal. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:37:27`
+- Hij laat zijn moeder lichaamsscans, beweging en vitaminen doen en stress verminderen, zodat ze actief kan zijn als hij kinderen krijgt: wat ze nu doet bepaalt hoe actief ze later is. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:39:03`
+- Familie die zekerheid wil (immigrantenouders: 'neem een 9-tot-5-baan') kan je bij ambitie ontmoedigen; Evy deed wat zij voelde ondanks gelach, omdat ze later boos zou zijn dat ze naar anderen luisterde. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `23:15`
+- Dat we te veel informatie hebben maakt ons te geraffineerd: de 'opportuniteitskost' van traditionele keuzes wordt meetbaar (bijvoorbeeld OnlyFans) en dat holt gezin en traditie uit; weinig mensen willen of krijgen nog kinderen. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `19:05`
+- Kinderen opvoeden was voor Weinstein onovertroffen en is voor bijna iedereen beschikbaar; hij noemt het ongeloofwaardig dat een samenleving kinderen vroeg het huis uit duwt en kindergezinnen onder één dak als achterlijk ziet. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `47:44`
+- Als je kinderen hebt kies je zonder nadenken om het laatste stuk fruit aan je kind te geven en geniet je er meer van; dat is de manier waarop het leven 'doorgaat'. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `01:01:47`
+- Meteoorregens kijken met je kinderen en de hond onder een donkere hemel is voor hem een van de mooiste vaderervaringen en wekt het idee dat sterren een bestemming zijn. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `02:21:53`
 - Zijn ouders reageerden met liefde en acceptatie; zijn vader maakte zich zorgen over zijn toekomst en zijn moeder vroeg of hij iemand datete; hij vertelde het tijdens zondagdiner terwijl hij met zijn ijsje speelde. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:49:43`
 - Zijn gezin heeft het zwaar; zijn vrouw staat naast hem, en hij vraagt zich af of dit voor altijd blijft. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:12:01`
 - Liefde is volgens hem datgene waarvoor je bereid bent te sterven; voor hem is dat zijn gezin. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:37:37`
@@ -73,4 +83,4 @@ afleveringen: 17
 - Het overlijden van zijn ouders confronteerde Cuban met zijn sterfelijkheid en bracht de broers dichter bij elkaar; het speelde mee bij het verlaten van Shark Tank en het verkopen van de Mavs. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:10:26`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Work-life balance]], [[Entrepreneurship]], [[Happiness]], [[Mental health]], [[Leadership]], [[Identity]], [[Regret]], [[Authenticity]], [[Decision making]], [[Social media]], [[Career]], [[Motivation]], [[Purpose]]
+[[Parenting]], [[Resilience]], [[Entrepreneurship]], [[Work-life balance]], [[Leadership]], [[Happiness]], [[Mental health]], [[Decision making]], [[Career]], [[Authenticity]], [[Identity]], [[Regret]], [[Motivation]], [[Relationships]], [[Social media]]

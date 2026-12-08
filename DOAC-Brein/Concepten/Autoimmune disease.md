@@ -20,4 +20,4 @@ afleveringen: 4
 - Je immuunsysteem is nog even oud als dat van je voorouders. In een steriele omgeving heeft het niets te doen en valt het sneller het eigen lichaam aan, waardoor allergieën (pinda, melk) en auto-immuunziekten toenemen. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]] `1:26:32`
 
 ## Verwant
-[[Stress]], [[Sleep apnea]], [[Nasal breathing]], [[Carbon dioxide]], [[Breathwork]], [[Mindfulness]], [[Trauma]], [[Intermittent fasting]], [[Vagus nerve]], [[Heart rate variability]], [[Email apnea]], [[Diabetes]], [[Industrial food]], [[BOLT score]], [[Hyperventilation]]
+[[Stress]], [[Carbon dioxide]], [[Breathwork]], [[Nasal breathing]], [[Sleep apnea]], [[Trauma]], [[Mindfulness]], [[Intermittent fasting]], [[Heart rate variability]], [[Diabetes]], [[Sympathetic nervous system]], [[Diaphragm]], [[Sleep]], [[Parasympathetic nervous system]], [[Lung capacity]]

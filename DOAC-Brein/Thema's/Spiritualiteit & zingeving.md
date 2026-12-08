@@ -3,10 +3,10 @@ type: thema
 ---
 # Spiritualiteit & zingeving
 
-54 afleveringen.
+67 afleveringen.
 
 ## Kernconcepten
-[[Purpose]], [[Meditation]], [[Addiction]], [[Ego]], [[Meaning]], [[Happiness]], [[Resilience]], [[Trauma]], [[Identity]], [[Social media]], [[Loneliness]], [[Gratitude]], [[Therapy]], [[Work-life balance]], [[Depression]], [[Self-awareness]], [[Psychedelics]], [[Spirituality]], [[Authenticity]], [[Grief]], [[Artificial intelligence]], [[Sleep]], [[Vulnerability]], [[Creativity]], [[Consciousness]], [[Meaning of life]], [[Goal setting]], [[Entrepreneurship]], [[Anxiety]], [[Relationships]], [[Community]], [[Burnout]], [[Honesty]], [[Perfectionism]], [[Mortality]], [[Emotional regulation]], [[Childhood trauma]], [[Mental health]], [[Remote work]], [[Active listening]]
+[[Purpose]], [[Meditation]], [[Addiction]], [[Trauma]], [[Identity]], [[Meaning]], [[Ego]], [[Loneliness]], [[Grief]], [[Social media]], [[Happiness]], [[Resilience]], [[Artificial intelligence]], [[Gratitude]], [[Psychedelics]], [[Work-life balance]], [[Self-awareness]], [[Spirituality]], [[Therapy]], [[Consciousness]], [[Forgiveness]], [[Depression]], [[Sleep]], [[Authenticity]], [[Fear]], [[Creativity]], [[Faith]], [[Meaning of life]], [[Vulnerability]], [[Anxiety]], [[Goal setting]], [[Entrepreneurship]], [[Burnout]], [[Neuroplasticity]], [[Dopamine]], [[Emotional regulation]], [[Religion]], [[Relationships]], [[Community]], [[Honesty]]
 
 ## Afleveringen
 - [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
@@ -23,6 +23,19 @@ type: thema
 - [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
+- [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
+- [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
+- [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
+- [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
+- [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]]
+- [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
+- [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]]
+- [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
+- [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]]
+- [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]]
+- [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]]
+- [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
+- [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
 - [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
 - [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
 - [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]

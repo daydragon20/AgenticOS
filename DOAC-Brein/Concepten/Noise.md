@@ -24,4 +24,4 @@ afleveringen: 3
 - Een te koude slaapkamer kan averechts werken: aan- en afslaande airco wekt door geluidsverandering, een vuile airco blaast stof en dander rond en kan een verstopte neus en een apneu-achtig event geven, een ventilator op het gezicht droogt de mond. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `50:06`
 
 ## Verwant
-[[Comfort zone]], [[Sarcopenia]], [[Exercise]], [[Gratitude]], [[Status]], [[Sleep]], [[Longevity]], [[Stress]], [[Snacking]], [[Perceived exertion]], [[Loneliness]], [[Near miss]], [[Dunbar's number]], [[Self-efficacy]], [[Variable reward]]
+[[Status]], [[Gratitude]], [[Exercise]], [[Sarcopenia]], [[Comfort zone]], [[Sleep]], [[Longevity]], [[Stress]], [[Variable reward]], [[Addiction]], [[Scarcity loop]], [[Hedonic adaptation]], [[Intermittent fasting]], [[Hero's journey]], [[Snacking]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - Verschillen in overtuiging, zoals kristallen, zijn niet het probleem; het gaat erom of je openstaat om te leren en niet met je ogen rolt. — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `1:18:30`
 
 ## Verwant
-[[Oxytocin]], [[Holding space]], [[Purpose]], [[Emotional suppression]], [[Feedback]], [[Loneliness]], [[Communication]], [[Context]], [[Victimhood]], [[Co-creation]], [[Dating apps]], [[ADHD]], [[Accountability]], [[Vulnerability]], [[Trust]]
+[[Servant leadership]], [[Context]], [[Vulnerability]], [[Dating apps]], [[Emotional suppression]], [[ADHD]], [[Accountability]], [[Mental fitness]], [[Oxytocin]], [[Communication]], [[Meditation]], [[Balance]], [[Feedback]], [[Co-creation]], [[Trust]]

@@ -27,4 +27,4 @@ afleveringen: 3
 - **Uit je schulp komen (verlegenheid)**: Lees of luister naar motivatiemateriaal dat sociale vaardigheden leert. → Spreek elke dag vijf nieuwe mensen aan. → Sluit je aan bij sportteams en clubs. → Oefen debatteren en spreken in het openbaar. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `24:39`
 
 ## Verwant
-[[Public speaking]], [[Innovation]], [[Purpose]], [[Customer feedback]], [[Parenting]], [[Leadership]], [[Childhood trauma]], [[Community]], [[Comfort zone]], [[Forgiveness]], [[Crisis leadership]], [[Cancer]], [[People pleasing]], [[Optimism bias]], [[Relationships]]
+[[Customer feedback]], [[Public speaking]], [[Childhood trauma]], [[Community]], [[Parenting]], [[Purpose]], [[Leadership]], [[Innovation]], [[Betrayal]], [[IVF]], [[People pleasing]], [[Sexual abuse]], [[Relationships]], [[Forgiveness]], [[Legacy]]

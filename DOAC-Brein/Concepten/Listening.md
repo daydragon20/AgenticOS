@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Listening
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Tijd en aandacht geven is wat medewerkers het meest willen; wie denkt alles te weten, weet niets. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]]
@@ -22,6 +22,7 @@ afleveringen: 6
 - **Beoordeel een eerste ontmoeting op twee dingen: minimale fysieke aantrekking en kritisch luisteren.** — Dat is volgens Brunson chemie. — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:35:26`
 - **Luister bij de eerste date naar wat iemand zegt wie hij is en wat hij wil.** — Mensen vertellen meteen wie ze zijn. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `1:30:57`
 - **Neem een notitieboekje mee en luister naar medewerkers en klanten.** — Luisteren is volgens hem een van de belangrijkste eigenschappen van een leider. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `38:06`
+- **Oefen conflictoplossing: luister en spiegel terug.** — Het voelt onnatuurlijk voor mannen, maar het is een leerbare vaardigheid die verbinding bouwt. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:41:07`
 
 ## Inzichten
 - Wat medewerkers het meest van je willen is je tijd en aandacht en in de kamer zijn waar beslissingen vallen, steeds meer dan geld of status. Ze moeten kunnen spreken zonder angst voor gevolgen. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `21:19`
@@ -45,10 +46,11 @@ afleveringen: 6
 - Chemie is volgens Brunson één deel wederzijdse fysieke aantrekking plus één deel kritisch luisteren; heb je die twee, dan kun je verder. — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:35:26`
 - Beste datingtip volgens Osman: de eerste date vertelt iemand wie hij is; alles daarna is terugkrabbelen, dus luister goed. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `1:30:57`
 - Een goede leider is een goede luisteraar: hij neemt een notitieboekje mee, luistert naar personeel en klanten, handelt en koppelt terug naar degene die het idee gaf. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `38:06`
+- Conflictoplossing met een vrouwelijke partner vraagt volgens de host de vaardigheid om lang te luisteren (soms wekelijks 60-90 minuten), notities te maken en terug te spiegelen; dat voelt onnatuurlijk maar kan worden geleerd. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:41:07`
 
 ## Protocollen
 - **Open besluitvorming voor grote beslissingen**: Bepaal de gezamenlijke visie of de beslissing → Betrek iedere betrokken groep, van commercie tot supportersgroep → Bespreek in een informele, conversationele sfeer → Neem de beslissing gezamenlijk en met plezier — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `25:28`
 - **Extreem luisteren**: Laat de ander zijn emmer leegmaken → Gebruik alleen: 'ga door', 'vertel me meer', 'wat nog meer' → Repareer niets en corrigeer niets → Zoek de blokkade onder het probleem — [[0176 - Simon Sinek The Advice Young People NEED To Hear]] `19:11`
 
 ## Verwant
-[[Resilience]], [[Communication]], [[Parenting]], [[Leadership]], [[Entrepreneurship]], [[Sales]], [[Work-life balance]], [[Service]], [[Career]], [[Monogamy]], [[Validation]], [[Acceptance]], [[Authenticity]], [[Storytelling]], [[Values]]
+[[Resilience]], [[Communication]], [[Parenting]], [[Entrepreneurship]], [[Leadership]], [[Empathy]], [[Dating]], [[Therapy]], [[Relationships]], [[Sales]], [[Kindness]], [[Gender pay gap]], [[Work-life balance]], [[Monogamy]], [[Trauma]]

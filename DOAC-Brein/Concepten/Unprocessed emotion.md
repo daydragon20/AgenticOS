@@ -20,4 +20,4 @@ afleveringen: 1
 - Een belangrijke oorzaak van minder seks in langdurige relaties is opgeslagen, onbewuste woede door microteleurstellingen (niet gebeld, niet gelachen, niet royaal). Je wilt niemand in je buurt die je diep boos maakt, ook al weet je niet dat je boos bent. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `43:00`
 
 ## Verwant
-[[Sexless relationship]], [[Mental health]], [[Psychotherapy]], [[Suicide]], [[Individualism]], [[Self-awareness]], [[Meritocracy]], [[Perfectionism]], [[Conflict resolution]], [[Projection]], [[Childhood trauma]], [[Romanticism]], [[Psychosomatic symptoms]], [[Habituation]], [[Resilience]]
+[[Psychotherapy]], [[Mental health]], [[Habituation]], [[Romanticism]], [[Insomnia]], [[Religion]], [[Conflict resolution]], [[Attachment style]], [[Suicide]], [[Childhood trauma]], [[Active listening]], [[Individualism]], [[Projection]], [[Shame]], [[Good enough parent]]

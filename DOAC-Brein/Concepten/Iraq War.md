@@ -13,4 +13,4 @@ afleveringen: 1
 - Leiders mogen patriottisme alleen aanspreken als het echt nodig is. De Irak-oorlog was volgens hem misbruik: Saddam als 'Hitler' afschilderen putte het reservoir van vertrouwen tussen natie en jongeren uit. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `36:03`
 
 ## Verwant
-[[Christianity]], [[Surveillance]], [[Geopolitics]], [[Grief]], [[Artificial intelligence]], [[Nuclear deal]], [[Patriotism]], [[Self-awareness]], [[Parenting]], [[Fatherhood]], [[Leadership]], [[Childhood trauma]], [[Automation]], [[Resilience]], [[Humility]]
+[[Gratitude]], [[Ambition]], [[Addiction]], [[Atheism]], [[Nuclear deal]], [[Geopolitics]], [[Empathy]], [[Therapy]], [[Social cohesion]], [[Christianity]], [[Humility]], [[Attachment style]], [[Agency]], [[Surveillance]], [[Childhood trauma]]

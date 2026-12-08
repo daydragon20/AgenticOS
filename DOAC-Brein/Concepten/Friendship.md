@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 25
 ---
 # Friendship
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Echte vrienden zijn eerlijk en hinderen je groei niet; sommige vriendschappen moet je afbouwen. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -18,6 +18,12 @@ afleveringen: 18
 - Echte vrienden zijn mensen die je kunt bellen zonder bij te praten; Chesky wil zowel oude als nieuwe vrienden met dezelfde ervaring. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]]
 - Haar vriendschap met Tupac was emotioneel en intellectueel intiem, nooit romantisch. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]]
 - Volgens Sinek fundamenteel een daad van dienstbaarheid: een vriend is er in slechte én goede tijden en je moet leren een vriend te zijn voor je er een maakt. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- Een of meer betrouwbare vrienden, bijvoorbeeld via een dagelijks goedemorgenbericht, zijn volgens Huberman het krachtigste anti-eenzaamheidsprotocol. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]]
+- Een vriendennetwerk is een voorwaarde voor het vinden van liefde en versterkt relaties. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
+- Vriendschap is voor Noah de belangrijkste relatie en een bron van groei en veerkracht; vriendschappen zijn als spaarpotten waar je in stort. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]]
+- Vriendschappen sluiten werkt als daten: vind gelijkgestemden en bouw stap voor stap op. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]]
+- Hoffman vindt vriendschap te weinig besproken en wil een boek erover schrijven; werk graag met vrienden. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]]
+- Volgens Sinek de ultieme biohack, onderschat in vergelijking met carrière en romantiek. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
 
 ## Advies
 - **Omring je met vrienden die je eerlijk de waarheid zeggen en bij wie je niet de superieure partij bent.** — Ze houden je met beide benen op de grond. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `57:10`
@@ -48,6 +54,21 @@ afleveringen: 18
 - **Zeg tegen mannelijke vrienden dat je van ze houdt.** — Verdiept de band en maakt verbinding mogelijk. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `28:13`
 - **Gebruik preciezere woorden voor relaties: kennis, werkvriend, dealvriend.** — Verwachtingen en investeringen worden helderder. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `29:47`
 - **Ontmoet mensen naast elkaar in plaats van tegenover elkaar.** — Minder tegengesteld en stilte is niet ongemakkelijk. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `57:28`
+- **Stuur elke ochtend een goedemorgenbericht naar een vriend of familielid.** — Voorspelbare, betrouwbare verbinding geeft het gevoel bij de stam te horen. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `2:44:47`
+- **Bouw een kern van circa 10 tot 15 mensen aan wie je regelmatig aandacht geeft.** — Vrienden dragen je door moeilijke tijden. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `2:54:35`
+- **Bouw eerst een vriendennetwerk en praat met vreemden voor je serieus gaat daten.** — Wie niet eenzaam is, is niet wanhopig en vindt makkelijker een partner. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `10:23`
+- **Onderzoek of je jezelf kunt zijn bij een vriend om te weten of het een goede vriendschap is.** — Een slechte vriendschap herken je aan voelen, niet aan label; het hoeft niet te betekenen dat de ander slecht is. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:09:04`
+- **Kies bewust vrienden die het beste in je zien.** — De mensen om je heen bepalen hoe je jezelf ziet en hoe je wilt zijn. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:11:09`
+- **Oefen gewoon samen zijn zonder programma met vrienden.** — Mannen zijn minder geoefend in samen zijn zonder doel dan in veel andere culturen. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `55:38`
+- **Kies met wie je werkt boven wat je doet.** — Je kunt niet kiezen wat er gebeurt, wel met wie je het aanpakt. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:28:48`
+- **Plan wachten en anticipatie in samen met je mensen in plaats van de snelste route te kiezen.** — Friction maakt ervaringen waardevoller en de verbinding is vaak het echte plezier. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:23:06`
+- **Verzamel kennissen via een activiteit die je leuk vindt.** — Mensen vinden elkaar in gedeelde activiteiten. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `2:18:23`
+- **Wees eerlijk in kleine dingen en spreek moeilijke waarheden liefdevol uit.** — Leugens ondermijnen je overtuiging; eerlijkheid is diepe liefde. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:15:16`
+- **Kijk of je tijd verdeelt over wie het belangrijkst voor je is.** — Waar je tijd naartoe gaat bepaalt de relatie; urgentie is vaak nep. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:42:26`
+- **Kies met wie je werkt en bevriend bent op energie.** — Als er iets misgaat wil je die persoon kunnen bellen. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:43:58`
+- **Help iemand anders met eenzaamheid in plaats van eerst je eigen probleem op te lossen.** — Dienstbaarheid verlicht je eigen eenzaamheid en je hoeft geen energie voor risico's te hebben. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:25:50`
+- **Neem het kleine risico om iets van jezelf te delen.** — Zonder risico geen verbinding; beide kanten (jij opent of de ander graaft) werken. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:28:29`
+- **Volg op na een goede ontmoeting met bellen of een brief.** — Het menselijke gebaar valt op en vriendschap vraagt inspanning. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:59:27`
 
 ## Inzichten
 - Ze heeft weinig echte vrienden, maar een online community voelt voor haar als familie die haar beter begrijpt dan sommige mensen in haar omgeving; kwaliteit boven kwantiteit. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `01:34:11`
@@ -105,10 +126,45 @@ afleveringen: 18
 - Je kunt geen vriend maken tot je leert te dienen; vriendschap is een daad van service en je moet leren een vriend te zijn voor je er een maakt. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `29:15`
 - We gebruiken het woord vriend te breed; kennis, werkvriend of deal-vriend geven verschillende diepte aan. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `29:47`
 - Verbinden is makkelijker naast elkaar dan tegenover elkaar (museum, wandelen, buffet); stilte is dan niet ongemakkelijk. Ideale persoonlijke afstand ± 18 inch. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `57:28`
+- Een betrouwbare, regelmatige sociale verbinding, zelfs een dagelijks goedemorgenbericht, laat je deel voelen van de stam en is volgens Huberman een van de krachtigste dingen tegen eenzaamheid; de voorspelbaarheid is wat helpt. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `2:44:47`
+- Vrienden maak je door oprechte interesses te hebben ('mensen met interesses zijn interessant') en door van dienst te zijn: wees degene die het goedemorgenbericht stuurt of iemand opzoekt. Rijkdom van interactie telt, niet de frequentie. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `2:50:28`
+- Vriendschap wordt gebouwd door aanwezig te zijn wanneer niets aan de hand is en door je volledige aandacht te geven; in moeilijke tijden hoef je niets op te lossen: iemand die gewoon bij je zit (Simon Sinek: 'in de modder zitten') heeft een medicinaal effect. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `2:58:12`
+- Bij valse of eenzijdige publieke beschuldigingen heb je drie opties: het verhaal tegenspreken, zwijgen of het eens zijn. Een echte volwassene erkent wat klopt en ontkent wat onwaar is; de openbare arena is niet de plek om te genezen. Vertrouw op een kleine groep mensen met heldere blik en kies naar je geweten. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `3:04:25`
+- Een vriendennetwerk is een voorwaarde voor het vinden van een partner: wie niet eenzaam is, is niet wanhopig en vindt makkelijker iemand. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `10:23`
+- Wanneer de omgeving een relatie ondersteunt, doet die relatie het beter; gemeenschapsgevoel heeft gay en lesbische stellen geholpen. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:33:13`
+- Vrouwen leerden door langdurige uitsluiting van de werkvloer zin te vinden in gemeenschap (boekenclub, breiclub). Mannen oefenden dat minder en hebben vaak een derde ding nodig om samen te zijn. ⚠️ — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `54:05`
+- Plekken om zonder geld samen te zijn (winkelcentra) zijn verdwenen, waardoor jongeren minder kans hebben om contacten te onderhouden; vriendschap is steeds meer verbonden aan geld en transacties. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `57:09`
+- Een goede vriend ziet het deel van jou dat je wilt laten groeien en stimuleert dat. Een slechte vriendschap herken je door te voelen of je jezelf kunt zijn. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:08:02`
+- De mensen met wie je omgaat, veranderen hoe je jezelf ziet. Zijn moeder zei dat je niet kunt rondhangen met mensen die in beweging zijn zonder zelf te willen bewegen. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:11:09`
+- Noah vindt gemeenschap de belangrijkste factor in het leven en kiest zijn werk en woonplaats nu op basis van vrienden. Vriendschappen zijn spaarpotten: je stort erin en breekt ze later open. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:14:19`
+- Bij een pretpark met overslaan van wachtrijen bleek het plezier te zitten in het samen wachten en praten, niet in de attracties. Moeite en anticipatie maken ervaringen waardevoller. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:21:04`
+- Je kunt niet kiezen wat je overkomt, maar wel met wie je het aanpakt. Noah neemt daarom liever een slechte baan met goede mensen dan andersom. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:28:18`
+- Doorzetten wordt vaak verkocht als individueel, maar volgens Noah is er altijd iemand die je aanmoedigt en lasten draagt. Hij zou zonder zijn vrienden niet door The Daily Show zijn gekomen. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:37:00`
+- Zijn biologische vader leerde hem door voorbeeld hoe belangrijk vriendschappen op oudere leeftijd zijn; de meeste lessen van ouders worden gezien, niet onderwezen. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:16:30`
+- Naarmate hij comfortabeler is met alleen zijn, kan hij beter een relatie aangaan, omdat hij erin kan investeren in plaats van ervan te verwachten dat die alles voor hem doet. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:24:16`
+- Mensen met een sterke vriendengroep hebben volgens Noah, die naar studies en een meta-analyse verwijst, betere romantische relaties omdat de last niet op één partner rust. ⚠️ — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:37:48`
+- Vriendschap sluiten werkt als daten: zoek gelijke waarden en activiteiten, ga op 'vriendendates' en bouw stap voor stap op; jezelf kwetsbaar opstellen (zoals een jongen die in een zaal vroeg hoe hij vrienden kon maken) is zelf al hoe je vrienden maakt. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `2:15:48`
+- Hij adviseert met vrienden te werken (tegen gangbare wijsheid in) en zijn vriendschap met Peter Thiel blijft bestaan ondanks politieke tegenstellingen. ⚠️ — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:41:42`
+- Wie anderen kleine leugens ziet vertellen, gaat betwijfelen wat ze jou vertellen; niet uitgesproken eerlijkheid in vriendschappen is ook een integriteitsgat. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:15:48`
+- Een vriend die liefdevol vertelt wat hij ziet, is zeldzaam en waardevol; het is diepe liefde en respect. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:16:51`
+- AI-vriendschap is een bevestigingsmachine van een commercieel bedrijf; het voelt als vriendschap maar je leert niet om zelf vriend te zijn. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `09:47`
+- We investeren vooral voor ons eigen dierbaren: wie een miljard kon besteden om een geliefde te genezen zou dat doen, maar zijn agenda laat zien dat die mensen verwaarloosd worden. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `45:37`
+- Een community is een groep mensen die afspreekt samen te groeien; vrienden zijn minstens twee mensen die dat doen. Gedeelde interesses, gedeelde doelen en gedeelde waarden zijn de startpunten; het verschil met publiek is relatie en waarden. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:11:57`
+- Eenzaamheid verlichten doe je door een ander te helpen: je eigen eenzaamheid hardop toegeven geeft anderen veiligheid om hetzelfde te doen. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:25:50`
+- Ongeveer meer dan 90% van nieuwe bedrijven faalt in de eerste drie jaar; open zijn voor risico geldt ook voor liefde en vriendschap en zonder risico geen beloning. ⚠️ — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:27:58`
+- Veel urgentie is nep; plan vrienden als meetings in en geef ze hetzelfde gewicht als werk. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:42:26`
+- Werk alleen met mensen die je iets leren, laten lachen of inspireren; wie je energie zuigt hoort niet bij je zakelijke of vriendenkring. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:43:58`
+- Voor een succesvolle carrière en een succesvol huwelijk heb je vrienden nodig; vriendschap is de remedie voor eenzaamheid, depressie, angst en stress en wordt veronachtzaamd in vergelijking met carrière en romantiek. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:53:45`
+- Vriendschap is niet altijd makkelijk, maar smaakt als chocoladetaart met de voordelen van spinazie. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:55:19`
+- Beroemdheid en macht maken mensen lui in vriendschap omdat anderen het werk doen en niemand hen aanspreekt. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:57:54`
+- Vriendschap vraagt inspanning en opvolging; bel of schrijf een brief om menselijk te zijn, er komt een premie op menselijkheid. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:59:27`
 
 ## Protocollen
 - **Twee keer vragen (twee-oké-regel)**: Kies drie mensen die je regelmatig spreekt. → Begin het gesprek met 'Ben je oké?'. → Voer het gesprek en keer er daarna naar terug. → Vraag opnieuw: 'Vertel, ben je écht oké?'. → Neem de uitkomst serieus en blijf in contact. — [[0123 - Roman Kemp Why Communication Is More Important Than Ever]] `47:04`
 - **Eenzaamheid doorbreken**: Begin met therapie om vaardigheden en lichaamstaal te trainen (Brunson: 3 tot 6 maanden) → Zoek één persoon om rapport mee op te bouwen, heel langzaam → Bouw van daaruit een community — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:05:41`
+- **Goedemorgen-ritueel voor verbinding**: Kies 1 tot 2 mensen (vriend of familie) → Stuur elke ochtend een kort bericht, eventueel met 'hoe sliep je?' → Wees de initiator; als er nooit gereageerd wordt, zoek elders → Bouw uit tot een kerngroep van circa 10 tot 15 mensen — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `2:44:47`
+- **Vrienden maken als daten**: Stel je mindset: je zoekt een vriendschapssoulmate. → Kies activiteiten die je leuk vindt en ga naar groepen of plaatsen. → Stel vragen als 'werk je aan iets spannends?' en 'wat is je doel?'. → Ga op vriendendates met wisselende locaties die waarden testen. → Ga niet te snel te diep. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `2:15:48`
+- **Vrienden inplannen als meeting**: Plan een vriend in de agenda midden op de dag, bijvoorbeeld 16:00 thee → Verlaat het kantoor alsof je naar een meeting gaat → Annuleer niet omdat er een telefoontje wacht → Geef het dezelfde weging als werkafspraken en vraag je af of werk echt vandaag moet — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:42:26`
 
 ## Verwant
-[[Purpose]], [[Authenticity]], [[Leadership]], [[Resilience]], [[Trauma]], [[Anxiety]], [[Grief]], [[Gratitude]], [[Entrepreneurship]], [[Depression]], [[Therapy]], [[Communication]], [[Sleep]], [[Parenting]], [[Happiness]]
+[[Purpose]], [[Resilience]], [[Gratitude]], [[Loneliness]], [[Authenticity]], [[Leadership]], [[Communication]], [[Trauma]], [[Social media]], [[Entrepreneurship]], [[Therapy]], [[Parenting]], [[Sleep]], [[Happiness]], [[Community]]

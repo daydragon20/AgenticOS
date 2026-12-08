@@ -21,4 +21,4 @@ afleveringen: 1
 - **Metabolic Matrix: voedsel beoordelen**: Beschermt het de lever (weinig fructose/geraffineerde koolhydraten)? → Voedt het de darm (voldoende vezels)? → Ondersteunt het de hersenen (tryptofaan, omega-3, weinig fructose)? → Doet het alle drie: gezond, ook als bewerkt; doet het geen van drie: gif — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:38:02`
 
 ## Verwant
-[[Cortisol]], [[Corporate interference]], [[Added sugar]], [[Visceral fat]], [[Fructose]], [[Serotonin]], [[Microbiome]], [[Fiber]], [[Endocrine disruptors]], [[Amygdala]], [[Glucose]], [[Obesogens]], [[Insulin resistance]], [[Artificial sweeteners]], [[Calorie]]
+[[Obesogens]], [[Microbiome]], [[Addiction]], [[Omega-3]], [[Fructose]], [[Fiber]], [[Calorie]], [[Amygdala]], [[Corporate interference]], [[Visceral fat]], [[Free will]], [[Added sugar]], [[Metabolic Matrix]], [[Serotonin]], [[Leptin]]

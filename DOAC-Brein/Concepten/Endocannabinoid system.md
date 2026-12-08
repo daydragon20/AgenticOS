@@ -15,4 +15,4 @@ afleveringen: 1
 - De beloningen van beweging komen niet meteen. Wie onfit begint, schiet vaak door in intensiteit en mist het goede gevoel; houd het lang genoeg vol om wat fitheid op te bouwen. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `57:20`
 
 ## Verwant
-[[Myokines]], [[Alcohol]], [[Green exercise]], [[Sedentary behavior]], [[Social connection]], [[Sleep]], [[Alzheimer's disease]], [[Cognitive reserve]], [[Exercise snacks]], [[Hippocampus]], [[Habit formation]], [[Mediterranean diet]], [[Depression]], [[Neurogenesis]], [[Cognitively challenging exercise]]
+[[BDNF]], [[Mediterranean diet]], [[Sleep]], [[Habit formation]], [[Green exercise]], [[Myokines]], [[Neurogenesis]], [[Hunter-gatherer lifestyle]], [[Cognitively challenging exercise]], [[Air pollution]], [[Physical activity]], [[Alcohol]], [[Sedentary behavior]], [[Exercise snacks]], [[Alzheimer's disease]]

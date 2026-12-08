@@ -16,4 +16,4 @@ afleveringen: 3
 - Mensen willen niet langer leven maar meer herinneringen; novelty en variatie geven meer herinneringen dan dagelijkse routine (een jaar dezelfde reis is één herinnering). — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `18:08`
 
 ## Verwant
-[[Trauma]], [[Sarcopenia]], [[Alcohol]], [[Insulin resistance]], [[Intermittent fasting]], [[Muscle mass]], [[Purpose]], [[Blue zone]], [[Loneliness]], [[Grief]], [[Happiness]], [[Community]], [[Eulogy virtues]], [[Lipoprotein(a)]], [[Slaap]]
+[[Trauma]], [[Muscle mass]], [[Intermittent fasting]], [[Alcohol]], [[Sarcopenia]], [[Insulin resistance]], [[Community]], [[Blue zone]], [[Happiness]], [[Loneliness]], [[Grief]], [[Purpose]], [[Lipoprotein(a)]], [[VO2 max]], [[Zone 2 training]]

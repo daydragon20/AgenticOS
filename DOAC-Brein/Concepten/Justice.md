@@ -1,12 +1,13 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Justice
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
+- Zijn antwoord op de afsluitende vraag: perfecte rechtvaardigheid in real time. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
 - Een rechtvaardige vrede vraagt dat de schuldigen gestraft worden of minstens een pad daarnaartoe. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]]
 
 ## Inzichten
@@ -15,4 +16,4 @@ afleveringen: 1
 - Een rechtvaardige vrede betekent dat de schuldigen gestraft worden of dat er minstens een pad is naar bestraffing; mensen die alles verloren hebben hebben een proces of morele troost nodig. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:24:12`
 
 ## Verwant
-[[Forgiveness]], [[Information warfare]], [[Ceasefire]], [[Grief]], [[Energy ceasefire]], [[Air defense]], [[Leadership under pressure]], [[Nuclear deterrence]], [[Disinformation]], [[Resilience]], [[Crisis management]], [[Family]], [[Security guarantees]], [[Mobilization]], [[Empire]]
+[[Hunter-gatherers]], [[Allomothering]], [[Status]], [[Heart rate variability]], [[Sleep]], [[Neurodiversity]], [[Habit formation]], [[Pets]], [[Dating apps]], [[Sexual selection]], [[Power]], [[Religion]], [[Evolutionary psychology]], [[Autonomy]], [[Kindness]]

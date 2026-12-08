@@ -3,16 +3,22 @@ type: thema
 ---
 # Beweging & sport
 
-19 afleveringen.
+25 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Insulin resistance]], [[Sarcopenia]], [[Intermittent fasting]], [[Creatine]], [[Visceral fat]], [[Strength training]], [[Inflammation]], [[Muscle mass]], [[Vitamin D]], [[Protein]], [[Progressive overload]], [[Dopamine]], [[Exercise]], [[VO2 max]], [[Menopause]], [[Bone density]], [[Alzheimer's disease]], [[Social connection]], [[Circadian rhythm]], [[Cholesterol]], [[Resistance training]], [[Sleep apnea]], [[Physical activity]], [[Habit formation]], [[Alcohol]], [[Zone 2 training]], [[Gut microbiome]], [[Meditation]], [[Dementia]], [[Mediterranean diet]], [[Omega-3]], [[Calorie deficit]], [[Weight loss]], [[Consistency]], [[Goal setting]], [[Anxiety]], [[Work-life balance]], [[Burnout]], [[Grief]]
+[[Sleep]], [[Insulin resistance]], [[Protein]], [[Sarcopenia]], [[Creatine]], [[Progressive overload]], [[Intermittent fasting]], [[Visceral fat]], [[Resistance training]], [[Strength training]], [[Muscle mass]], [[Vitamin D]], [[Dopamine]], [[Inflammation]], [[VO2 max]], [[Menopause]], [[Bone density]], [[Alzheimer's disease]], [[Circadian rhythm]], [[Discipline]], [[Exercise]], [[Habit formation]], [[Alcohol]], [[Gut microbiome]], [[Testosterone]], [[Dementia]], [[Social connection]], [[Grip strength]], [[Hypertrophy]], [[Omega-3]], [[Calorie deficit]], [[Weight loss]], [[Burnout]], [[Sugar]], [[Cholesterol]], [[Sleep apnea]], [[Physical activity]], [[Sedentary behavior]], [[Healthspan]], [[Zone 2 training]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 - [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]]
+- [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
+- [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
+- [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
+- [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
+- [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
 - [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
 - [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
 - [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 19
 ---
 # Public speaking
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 19 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ook in vergaderingen durven spreken telt; wie zwijgt wordt gedevalueerd. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]]
@@ -17,6 +17,8 @@ afleveringen: 15
 - Carr stelt dat grote sprekers rond 92 beats per minuut een ritme aanhouden. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
 - Debatteren en spreken dwong ze zichzelf te doen om verlegenheid te overwinnen en leidde tot een jeugdambassadeurprogramma. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
 - Spreken als geven, met oogcontact per gedachte, we-taal en vertrouwen op een boodschap. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- Doelgericht lopen, blokkeren van het podium en gebaren die woorden omlijnen. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]]
+- Spreek met stiltes in plaats van vulwoorden en gebruik ruime gebaren. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
 
 ## Advies
 - **Oefen publiek spreken in een club zoals Toastmasters.** — Je leert spreken door te doen en feedback te krijgen; een slechte eerste keer is geen bewijs dat je er niet voor geschikt bent. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `11:01`
@@ -36,6 +38,11 @@ afleveringen: 15
 - **Vertel eerst een verhaal, geef daarna de uitleg en cijfers.** — Verhalen blijven hangen en wekken emotie. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:46:30`
 - **Kijk één persoon in de ogen voor een volledige zin of gedachte en schilder de randen.** — Ook omstanders voelen de verbinding. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:50:12`
 - **Spreek in we-taal in plaats van jij als je anderen aanspoort.** — Je staat naast het publiek in plaats van erboven. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:52:15`
+- **Omlijn je woorden met je handen als je presenteert: groot is groot, klein is klein, drie punten tonen met drie vingers.** — Gebaren verhogen engagement en competentie; te veel gerepeteerd leest stijf. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `44:57`
+- **Beweeg doelgericht op het podium en blokkeer je talk.** — Doelgericht lopen straalt zekerheid uit en helpt publiek categoriseren. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:47:17`
+- **Maak je zin af voordat iemand je laat onderbreken.** — Wegsterven lijkt fragiel en nodigt uit tot overspreken. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:13:10`
+- **Vervang vulwoorden door stiltes.** — Stilte trekt aandacht als een vacuüm. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:54:46`
+- **Gebaar met je hele arm en vul je eigen ruimte.** — Het is boeiender en maakt je stem luider. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:56:37`
 
 ## Inzichten
 - De belangrijkste vaardigheid: in elke vergadering mensen aankijken en overtuigen dat jouw idee goed is. Wie zich niet duidelijk kan uitdrukken wordt niet gehoord. Scholen erkennen dit steeds meer. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `36:45`
@@ -63,6 +70,12 @@ afleveringen: 15
 - Wie een presentatie geeft om iets te krijgen (financiering, volgers, boekverkoop) wordt als nemer ervaren; wie komt om te geven wordt vertrouwd. Mensen voelen het verschil, ook bij commissie-winkels versus salaris-winkels. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:21:26`
 - Verbind door oogcontact met één persoon per volledige gedachte; in een proef voelden zo'n acht mensen rond één persoon verbinding. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:50:43`
 - Gebruik we in plaats van jij: spreker is geen autoriteit maar medereiziger. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:52:15`
+- In TED-talks van 2010 gebruikten de meest virale sprekers gemiddeld 465 gebaren in 18 minuten, de minst virale 271. Gebaren zijn engagement, niet alleen zelfvertrouwen. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `44:26`
+- Hij is doodsbang voor spreken in het openbaar (hij verstijfde ooit tijdens een diner in San Francisco) maar deed toch een tour met 15 shows; de angst was vooraf het ergst. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:10:51`
+- Spreek als een leider: antwoord niet-letterlijk, breng humor en waarden in, en vervang vulwoorden door stilte, want stilte trekt aandacht. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:54:34`
+- Gebaren: til je ellebogen van je zij en vul je eigen ruimte volledig; het is boeiender, brengt je stem omhoog en maakt je dynamischer. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:56:12`
+- Door tijdens keynotes twee GoPro's tegen elkaar te plakken en publiek mee te filmen, zag Vinh waar hij mensen verloor (telefoons lichten op). Een tangent die hij zes maanden had laten staan bleek niets toe te voegen. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:01:23`
+- Zichzelf opgelegde labels zoals het bamboe-plafond belemmerden Vinh zolang hij ze geloofde. Door te kiezen er niet in te geloven en zo goed te worden dat ze hem niet konden negeren, bereikte hij podia die hij onmogelijk achtte. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:25:49`
 
 ## Protocollen
 - **Toastmasters-oefening**: Zoek de dichtstbijzijnde club → Houd een voorbereide speech en ontvang feedback van een mentor → Doe mee aan table topics: pak een kaart met een onbekend onderwerp → Praat een minuut spontaan → Herhaal over meerdere jaren — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `11:31`
@@ -73,6 +86,7 @@ afleveringen: 15
 - **Eén kleine verandering per uitdaging**: Kies een situatie die je met angst tegemoet gaat en met spijt verlaat → Kies één verandering (bijvoorbeeld langzamer en dieper ademen of handen vrij van je lichaam houden) → Voer die uit in de situatie → Herhaal en voeg later iets toe — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `37:07`
 - **Uit je schulp komen (verlegenheid)**: Lees of luister naar motivatiemateriaal dat sociale vaardigheden leert. → Spreek elke dag vijf nieuwe mensen aan. → Sluit je aan bij sportteams en clubs. → Oefen debatteren en spreken in het openbaar. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `24:39`
 - **Spreken met verhaal-eerst**: Begin met een verhaal of een vraag die nieuwsgierigheid wekt → Laat mensen emotioneel investeren → Geef daarna de relevante feiten en cijfers → Gebruik we-taal en schilder de randen met oogcontact — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:46:30`
+- **Podium blokkeren**: Kies een beginpunt, loop er doelgericht naartoe tijdens je introductie. → Zet feiten en onderzoek links van het podium en persoonlijke verhalen rechts. → Bij een chronologisch verhaal begin je links en schuif je langzaam naar rechts. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `1:47:48`
 
 ## Verwant
-[[Communication]], [[Parenting]], [[Resilience]], [[Leadership]], [[Confidence]], [[Happiness]], [[Purpose]], [[Career]], [[Trauma]], [[Trust]], [[Innovation]], [[Humility]], [[Entrepreneurship]], [[Self-esteem]], [[Delegation]]
+[[Communication]], [[Resilience]], [[Parenting]], [[Confidence]], [[Purpose]], [[Career]], [[Leadership]], [[Trauma]], [[Happiness]], [[Trust]], [[Entrepreneurship]], [[Self-esteem]], [[Identity]], [[Friendship]], [[Loneliness]]

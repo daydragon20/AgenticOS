@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 21
+afleveringen: 25
 ---
 # Storytelling
 
-*Komt voor in 21 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Videos als delen van een universum met doorlopende grappen, zodat kijkers meer willen zien. — [[0095 - How To Build A Following Of 10 Million + Mrwhosetheboss]]
@@ -23,6 +23,10 @@ afleveringen: 21
 - Het beste verhaal wint, niet het juiste antwoord; verhalen worden onthouden en overtuigen. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
 - Het oudste en meest waardevolle middel om waarden door te geven. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
 - Verhaal eerst, uitleg later; mensen onthouden verhalen, niet uitleg of data. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- Emotionele anekdotes winnen het van statistieken, ook bij mensen die weten dat de anekdote niet klopt. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
+- Goed vertellen draait om commitment en delivery en een payoff aan het eind. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
+- Een persoonlijk verhaal over pijn is overtuigender dan logische voordelen; het raakt emotie. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
+- Een verhaal herbeleven in plaats van rapporteren, gevolgd door een concrete toepassing. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]]
 - Hij ziet elke moeilijke situatie als een scene in een verhaal met een boog, wat wanhoop en slachtofferschap voorkomt. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -41,6 +45,11 @@ afleveringen: 21
 - **Vertel verhalen in plaats van alleen feiten en cijfers.** — Het beste verhaal wint en wordt onthouden. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:41:57`
 - **Vertel eerst een verhaal, geef daarna de uitleg en cijfers.** — Verhalen blijven hangen en wekken emotie. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:46:30`
 - **Laat de potentiële klant het product zo snel mogelijk ervaren of zich erin verbeelden, en gebruik verhalen.** — Mensen overtuigen zichzelf via mentale simulatie. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:08:51`
+- **Vertel verhalen met volle commitment en zonder script.** — Delivery doet meer dan perfecte woorden. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:53:53`
+- **Bouw je verhaal op naar een payoff en onthul het resultaat niet vooraf.** — Anders verlies je de spanning, zoals bij een nieuwskop. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:54:24`
+- **Vertel waarom jij dit probleem belangrijk vindt en wees geobsedeerd.** — Obsessie en verhaal raken de emotie en overtuigen investeerders en klanten. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `30:26`
+- **Lees je kinderen voor met veel emotie.** — Veilige plek om te oefenen en je ziet direct het effect. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `47:28`
+- **Vertel verhalen met VAKS-details en sluit af met een toepasbare les.** — Verhalen blijven hangen en bouwen rapport. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `44:50`
 - **Zie je moeilijke situatie als scene in een verhaal.** — Het geeft een boog en voorkomt wanhoop en slachtofferschap. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:33:40`
 
 ## Inzichten
@@ -81,6 +90,15 @@ afleveringen: 21
 - Het beste verhaal wint, niet het juiste antwoord. Ken Burns en comedians nemen bekende informatie en vertellen die goed. Verhalen worden onthouden en verminderen onzekerheid, dus mensen geloven ze zelfs als ze overduidelijk onwaar zijn (Trump's naaldenverhaal over vaccins; zelfs neurowetenschapper Tali Sharot voelde de aantrekkingskracht). — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:41:57`
 - Mensen onthouden verhalen en niet uitleg; begin met het verhaal en geef daarna de feiten. Data meet data, emotie meet emotie. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:46:30`
 - Voor een aankoop simuleren mensen mentaal hoe hun leven eruitziet met het product. Verhalen laten dat deel van de hersenen werken; bij autoverkoop is regel nummer één de klant zo snel mogelijk achter het stuur te krijgen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:08:17`
+- Emotie wint van feiten: een neurowetenschapper zei dat zelfs zij minder geneigd was haar dochter te laten vaccineren na Trumps anekdote over een kind met autisme, hoewel ze wist dat hij niet de waarheid sprak. Verhalen verslaan data. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:03:33`
+- Na mislukte pogingen (sketchcomedy, autotune-trend) schreef hij een document met de Dyatlov Pass; een TikTok van 60 seconden daarover kreeg meer dan 5 miljoen views, tegenover 100.000 voor al zijn eerdere content. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `59:58`
+- Een goed verhaal hangt meer af van delivery en commitment dan van de inhoud: hij gebruikt geen script, leert het verhaal, internaliseert en bewoont het. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:53:22`
+- Zorg dat er een payoff aan het einde is en onthul de uitkomst niet vooraf (anders dan een krantenkop); houd spanning vast en leg aan het eind de samenhang uit. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:54:24`
+- Bedrijfsideeën komen uit drie P's: pain (een eigen probleem), past profession (je vorige beroep, economisch al bewezen) of passion; je hebt er maar één nodig. Diepe kennis van de klant of de zaak maakt een product beter en een pitch overtuigender. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `23:42`
+- Een persoonlijk verhaal over pijn (Hormozi's neusproblemen en neusstrips) is veel overtuigender dan logische voordelen; investeerders en kijkers reageren op obsessie. Bezos' missionarissen verdienen meer dan huurlingen. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `26:50`
+- Mensen onthouden verhalen beter dan lijstjes tips. De meesten rapporteren een verhaal als een nieuwsverslaggever; je moet het herbeleven met details. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `41:12`
+- Naast wie, wat, waar en wanneer maken visuele, auditieve, kinesthetische en geurdetails (VAKS) en dialoog van rapporteren een herbeleving. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `44:20`
+- Eerst een verhaal delen en daarna pas de tips geven bouwt rapport, ontspant het publiek en laat de les beter beklijven. Vinh stelt dat dit in de social-mediatijd van snelle tips verloren is gegaan. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `44:50`
 - Hij las de gebeurtenissen als bewijs van betekenis: als iets zo zwaar was, moest het wel voor iets groots dienen, naar het model van Assepoester waar eerst slechte dingen gebeuren voor het goede komt. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `08:22`
 - Hij hield zijn persoonlijke verhaal bewust achter omdat het verhaal van iemand die 35 keer gearresteerd is pas goed eindigt als je er iets groots mee bereikt; iedereen laat een verhaal na. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:33:08`
 - Iemand die een zware situatie ziet als bestemming valt in wanhoop; wie het ziet als deel van een verhaal met een boog kan eruit werken. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:35:14`
@@ -88,6 +106,7 @@ afleveringen: 21
 ## Protocollen
 - **Business storytelling met de klant als held**: Onderzoek eerst het publiek: groepen, helden, schurken, waarden en motivatie. → Begin met een emotioneel, persoonlijk verhaal. → Zet de klant als held met een doel. → Positioneer jezelf als hulpfiguur (light figure) die hem helpt zijn doel te bereiken. → Gebruik feiten alleen om het gevoel te ondersteunen, niet als opening. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `32:30`
 - **Spreken met verhaal-eerst**: Begin met een verhaal of een vraag die nieuwsgierigheid wekt → Laat mensen emotioneel investeren → Geef daarna de relevante feiten en cijfers → Gebruik we-taal en schilder de randen met oogcontact — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:46:30`
+- **Verhalen vertellen zoals MrBallen**: Leer het verhaal en internaliseer het; geen script. → Bewoon het verhaal en vertel het met commitment, gebaren en nadruk op de details die jou boeien. → Houd de afloop voor het einde; bouw spanning op. → Zorg voor een payoff die de samenhang en vraag aan het eind bij elkaar brengt. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:53:22`
 
 ## Verwant
-[[Leadership]], [[Creativity]], [[Curiosity]], [[Parenting]], [[Resilience]], [[Career]], [[Relationships]], [[Mental health]], [[Communication]], [[Work-life balance]], [[Marketing]], [[Empathy]], [[Loneliness]], [[Hedonic adaptation]], [[Authenticity]]
+[[Leadership]], [[Marketing]], [[Resilience]], [[Career]], [[Relationships]], [[Curiosity]], [[Communication]], [[Work-life balance]], [[Creativity]], [[Parenting]], [[Authenticity]], [[Loneliness]], [[Mental health]], [[Empathy]], [[Hiring]]

@@ -1,16 +1,19 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 11
 ---
 # Agency
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Eigen verantwoordelijkheid nemen, niet voor wat er gebeurd is, maar voor hoe je de wereld vanaf nu interpreteert en welke beslissingen je neemt over je gezondheid. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]]
 - Zelf de regie nemen: niemand anders haalt je uit de situatie, je moet het zelf doen, ook met schaarse middelen. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]]
 - Het geloof dat je invloed hebt op je leven en toekomst; het tegenovergestelde van hulpeloosheid. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]]
 - Een gevoel van controle en zelfstandigheid; Carr denkt dat jongeren te weinig agency krijgen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Super agency: als veel mensen toegang krijgen tot AI neemt ieders handelingsvermogen toe, ook van mensen die er zelf niet direct van profiteren. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]]
+- Het vermogen om invloed uit te oefenen op wat je voelt en doet; groter dan mensen denken, maar moeilijker te gebruiken dan gewenst. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
+- Vermogen om te kiezen wat je moment tot moment doet; Perry ziet het als persoonlijkheidstrek, Frances-White als iets wat de revolutie vrouwen gaf. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]]
 - Het gevoel zelf verantwoordelijk te zijn voor je leven, zonder de schuld bij je verleden te leggen; voor hem een reden om af te zien van therapie. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Het vermogen en de keuzevrijheid van een individu om zelf waarde te creeren en zijn pad te kiezen; volgens Friedberg is dat de motor van succes en wordt het door overheidsafhankelijkheid ondermijnd. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]]
 - De ruimte tussen gebeurtenis en reactie waarin je zelf kiest. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -22,6 +25,11 @@ afleveringen: 8
 - **Gebruik je tijd in beperkte omstandigheden constructief: studeer en ontwikkel vaardigheden.** — Wie alleen naar de tralies kijkt verandert niets; wie de tijd gebruikt kan de persoon veranderen die hem in de cel bracht. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]] `55:01`
 - **Neem zelf de regie in plaats van op een ander te wachten.** — Niemand kan iedereen redden; zelfbeschikking is de bron van hoop. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]] `58:09`
 - **Luister naar ervaren, wijze mensen die al een soortgelijke strijd hebben gewonnen.** — Rowe's geweldadige aanpak werkte niet; ervaren gevangenen en mensen met gewonnen zaken wezen hem de weg. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]] `1:00:43`
+- **Creëer nu nieuwe ervaringen om toekomstige voorspellingen te veranderen.** — Wat je nu ervaart en oefent wordt de basis van automatische voorspellingen later. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `40:39`
+- **Begin met kleine stappen bij verandering en plan ze vast in de dag.** — Radicaal alles tegelijk veranderen werkt zelden; je moet jezelf dwingen in plaats van wachten tot je zin hebt, en nieuwe gewoonten vragen veranderde context en oefening. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:03:33`
+- **Verminder sociale media om sociale onzekerheid en stress te beperken.** — Op sociale media zijn weinig signalen en veel ambiguïteit, waardoor je met eigen gissingen invult en je keuzes bepalen wat je brein onthoudt. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `58:51`
+- **Laat je kind meebeslissen over de aanpak in plaats van het te dwingen.** — Verandering vraagt de eigen keuze; zonder die keuze werkt het niet. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:34:59`
+- **Leer jonge mensen hun eigen verlangens, lichaam en grenzen te herkennen en praat met oudere vertrouwenspersonen.** — Dan kunnen jongeren zelf kiezen in plaats van mee te gaan met de groep. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `46:17`
 - **Zoek een eigen manier om inkomen te maken met een vaardigheid die iemand anders waardeert, in plaats van op de overheid te rekenen.** — De overheid gaat individuen niet redden; agency en waarde leveren geven een pad. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `33:37`
 
 ## Inzichten
@@ -39,6 +47,16 @@ afleveringen: 8
 - Echte macht begint met jezelf managen (emoties, geluk, commitment), niet met de buitenwereld veranderen; daar zit de hoop. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `14:56`
 - Onbeheersbare dingen zijn vrijwel allemaal buiten jezelf; richt je aandacht op wat je wel kunt beïnvloeden, wat agency en rust geeft. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:26:36`
 - Jongeren missen agency; serial entrepreneurs slagen vaak pas bij hun tweede of derde bedrijf. Leren om zelfstarter te zijn is te weinig onderwezen. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `38:48`
+- AI is volgens Hoffman 'amplification intelligence': een superkracht, en bij brede toegang groeit ieders 'agency' (bijv. de dokter met auto of AI helpt ook de patiënt). — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `1:39:30`
+- Therapie bij trauma probeert het verhaal om te keren zodat mensen de gebeurtenissen op een andere manier beleven. Verantwoordelijkheid voor verandering is niet hetzelfde als schuld: soms ben je verantwoordelijk omdat jij de enige bent die kan veranderen. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `30:14`
+- Zintuiglijke signalen hebben geen inherente betekenis; jouw herinneringen geven ze betekenis. Betekenis zit niet in het object en niet alleen in je hoofd maar in de relatie ertussen, zelfs de ervaring dat iets solide is. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `37:01`
+- Je hebt geen vaste identiteit: je bent wie je bent in de handeling van het moment, opgebouwd uit herinnerd verleden en zintuiglijk heden. Daarom heb je twee routes om te veranderen: de betekenis van het verleden herschrijven (therapie, gesprekken) of nu nieuwe ervaringen creëren die toekomstige voorspellingen worden. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `40:08`
+- Op sociale media zijn er weinig signalen en veel onzekerheid; mensen vullen die met eigen gissingen in en laten zich bewust of onbewust leiden en beïnvloeden, wat hun voorspellingen voor later vormt. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `58:20`
+- Frances-White: de revolutie gaf vrouwen agency, autonomie en emotionele vrijheid; ze komt uit een sekte en weet hoe het is zonder. Emotionele vrijheid is nog niet bereikt vanwege schuld. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `07:45`
+- Frances-White: een 32-jarige vrouw die weet wat ze wil heeft geen spijt van hookups, een eerstejaars vaak wel omdat ze zichzelf nog niet kent en jongens niet beter weten; dit is verkenning. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `24:20`
+- Perry: agency is een persoonlijkheidstrek; de meeste mensen volgen hun omgeving. Het seksuele-bevrijdingsverhaal neemt aan dat iedereen sterk agentisch is, maar vooral jonge vrouwen zijn mimetisch, dus alleen 'je kunt kiezen' werkt niet; ze pleit voor meer sturing. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `43:09`
+- Frances-White: het antwoord is educatie en leren luisteren naar eigen lichaam en verlangens, niet regels; seksuele voorlichting mist vaak plezier. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `45:45`
+- Frances-White: ongelukkigheid van jongeren is correlatie, geen causatie; klimaat, oorlog, kosten van leven en geen huis kopen spelen mee; mensen vinden altijd iets om ontevreden over te zijn. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `51:33`
 - Hij vond therapie niet fijn omdat het te zelfreferentieel aanvoelde en uitnodigde om anderen, het verleden of zijn moeder de schuld te geven, wat hem het gevoel gaf regie op zijn leven weg te geven. Hij zegt zelf dat dit geen kritiek op therapie in het algemeen is. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `15:24`
 - De beste maatstaf voor het succes van een land is hoeveel mensen per jaar van arbeid naar kapitaal overstappen; dat is volgens hem de echte Amerikaanse droom, vrij zijn van de noodzaak om elke maand loon te verdienen, niet het bezit van een huis. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `12:59`
 - De overheid belemmert menselijke agency: vergunningen, licenties, inspecties maken starten moeilijk (denk aan een kapsalon). De internet-economie liet zien dat mensen via eigen initiatief nieuwe wegen vonden (podcasts, influencers, Etsy). — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `31:03`
@@ -54,4 +72,4 @@ afleveringen: 8
 - **Rowe's route uit een onterechte veroordeling**: Stop met geweld en confrontatie; die werken niet. → Leer het recht kennen en schrijf zelf je aanvragen (200 pagina's voor het Europees Hof, getypt). → Studeer journalistiek om de pers te begrijpen en plaats verhalen over onderliggende kwesties. → Zoek een geloofwaardig platform (BBC Rough Justice) dat de zaak onderzoekt. → Zorg dat bewijs van valse getuigen of nieuw bewijs (geheime opname) bij het Europees Hof of Hof van Beroep terechtkomt. → Houd vol, desnoods met acties zoals hongerstaking, tot de veroordeling vernietigd wordt. — [[0194 - The Man Wrongfully Convicted Of A Murder He Didn’t Commit Raphael Rowe]] `57:38`
 
 ## Verwant
-[[Resilience]], [[Gratitude]], [[Mindfulness]], [[Purpose]], [[Grief]], [[Exercise]], [[Creativity]], [[Leadership]], [[Happiness]], [[Identity]], [[Dopamine]], [[Addiction]], [[Parenting]], [[Meaning]], [[Artificial intelligence]]
+[[Resilience]], [[Gratitude]], [[Identity]], [[Happiness]], [[Mindfulness]], [[Leadership]], [[Addiction]], [[Dopamine]], [[Parenting]], [[Meaning]], [[Artificial intelligence]], [[Exercise]], [[Creativity]], [[Grief]], [[Purpose]]

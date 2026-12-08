@@ -12,4 +12,4 @@ afleveringen: 1
 - Vrouwen werden pas eind jaren 80 in medisch onderzoek opgenomen en vaak werd alleen postmenopauzale vrouwen getest; hormoongezondheid kreeg weinig aandacht. ⚠️ — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `1:22:06`
 
 ## Verwant
-[[Inner compass]], [[Jealousy]], [[Motivation]], [[Rock bottom]], [[Boundaries]], [[Courage]], [[Narcissism]], [[Self-awareness]], [[Gender differences]], [[Hope]], [[Estrogen]], [[Career]], [[Behavior first approach]], [[Self-talk]], [[Habit]]
+[[Control]], [[Family]], [[Addiction]], [[Behavior first approach]], [[Expectations]], [[Nervous system]], [[Hope]], [[Habit]], [[ADHD]], [[Therapy]], [[Responsibility]], [[Longevity]], [[Jealousy]], [[Goal setting]], [[Relationship patterns]]

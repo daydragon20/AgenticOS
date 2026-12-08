@@ -16,4 +16,4 @@ afleveringen: 1
 - Meditatie versterkt de frontale kwab, en zwakke frontale kwabben zijn vruchtbare grond voor verslaving. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:02:22`
 
 ## Verwant
-[[Emotional regulation]], [[Mental health]], [[Non-judgmental listening]], [[Motivational interviewing]], [[Suicide]], [[Ego]], [[Loneliness]], [[Anger]], [[Introspection]], [[25% rule]], [[Acceptance]], [[Trataka]], [[Motivation]], [[Cognitive distortion]], [[Body dysmorphia]]
+[[Pornography addiction]], [[Introspection]], [[25% rule]], [[Thwarted belongingness]], [[Mental health]], [[Impulse control]], [[Addiction]], [[Cognitive distortion]], [[Motivational interviewing]], [[Ambivalence]], [[ADHD]], [[Social media]], [[Goal setting]], [[Enabling]], [[Trataka]]

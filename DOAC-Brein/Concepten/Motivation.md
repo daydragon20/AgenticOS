@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 39
+afleveringen: 48
 ---
 # Motivation
 
-*Komt voor in 39 aflevering(en).*
+*Komt voor in 48 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Steven valt motivatie weg als de reden extern en tijdgebonden is. Hij herdefinieert zijn eigen verlies van motivatie als een doel- en zingevingsprobleem. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -25,6 +25,9 @@ afleveringen: 39
 - Mensen laten doen wat ze zelf willen; even waardevol als manipulatie. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
 - Een kort gevoel van enkele minuten tot een uur; volgens Heaton onbetrouwbaar vergeleken met discipline. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
 - Iedereen wordt door iets anders gedreven (geld, missie, status); als je dat motivatieprofiel kent, kun je gericht overtuigen, zoals bij de Russische fraudeur die op geld reageerde. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
+- Je echte, ook ego-gedreven motivatie moet worden erkend en afgevinkt om te verdwijnen. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
+- Steven spiegelt: ondernemers worden vaak gedreven door een wond, zoals een ouder die niet genoeg liefde gaf. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]]
+- Een chip op de schouder, bewijsdrang en betekenis houden hem gaande, ook na veel geld. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
 - Waarom mensen verraden: geld (±90% volgens John), ideologie, spanning, wraak, legacy. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
 
 ## Advies
@@ -54,6 +57,10 @@ afleveringen: 39
 - **Kies discipline boven motivatie.** — Motivatie duurt 2 minuten of een uur; discipline werkt over jaren. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:24:12`
 - **Koppel zelfzorg aan directe beloning en zelfwaarde.** — We weten wat te doen maar niet de motivatie. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:13:15`
 - **Verwijder wrijving en versterk je waarom bij het opbouwen van een gewoonte.** — Gewoonten blijven plakken als de reden sterk is en de drempel laag. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `2:02:58`
+- **Concurreer met jezelf en zoek vooruitgang in plaats van een vijand.** — Subjectief gevoel van vooruitgang geeft motivatie. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:50:58`
+- **Gebruik 'shower thoughts' om je echte drijfveren te vinden.** — Een onaangevinkt vakje blijft en leidt tot spijt. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `34:39`
+- **Beperk porn en kijk eerlijk naar het effect.** — Frictieloze porn neemt de drive weg om mensen te ontmoeten. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:03:18`
+- **Blijf trainen en toegewijd na een groot bedrag verdienen.** — Veel vechters verliezen honger zodra ze rijk zijn. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `56:43`
 
 ## Inzichten
 - Steven verloor elk jaar na de zomer zijn motivatie om te sporten omdat zijn doel was 'er goed uitzien voor de zomer': extrinsiek (oordeel van anderen) en gebonden aan een tijdsframe. Zodra de zomer en de complimenten voorbij waren, was het doel bereikt en verdween de motivatie. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]] `06:14`
@@ -129,6 +136,25 @@ afleveringen: 39
 - Het gevecht zit tussen de oren, niet bij de halter; zelfwaarde speelt mee: je moet geloven dat je de dagelijkse investering waard bent. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:13:47`
 - Zie zelfzorg niet als comfort maar als tijdelijk ongemak met beloning achteraf; let op hoe goed je je na training voelt. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:34:25`
 - Een eigen langetermijndoel (levend zijn voor haar dochter tot 97) geeft Wright een sterke reden om dagelijks te investeren; discipline = sterkte van het waarom plus plezier minus wrijving. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:57:46`
+- Doelen aan mensen vertellen werkt als je er verantwoordelijkheid of angst door voelt, maar kan gevaarlijk zijn omdat sociale goedkeuring al een beloning geeft zodat je het niet meer doet. Of tegenstand motiveert is onduidelijk; je hebt waarschijnlijk zowel angst of competitie als plezier in het vak nodig. ⚠️ — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:03:46`
+- Je gedrag kan 'gedreven' of 'gesleept' zijn: bij bepaalde obsessie (zoals een niet-aflatende drang naar succes) is het moeilijk te zien welke van de twee het is. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:39:07`
+- Een gevoel van subjectieve vooruitgang motiveert: Harvard Business Review-onderzoek met werkdagboeken toonde dat de beste werkdagen een gevoel van vooruitgang bevatten, zelfs klein; ook David Brailsford zei dat vooruitgang het team motiveerde (genoemd door Steven). — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:51:30`
+- Wie weinig te verliezen heeft en zichzelf iets wil bewijzen houdt het vol; je moet 'er willen zijn' met iets in je hoofd dat de pijn overschrijft. Anderen plezieren of verwachtingen waarmaken is meestal niet sterk genoeg. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `25:52`
+- Vraag je af wat je echt belangrijk vindt tijdens 'shower thoughts', ongefilterd en zonder wat de maatschappij of familie vindt; ook roem of rijkdom zijn echte motivaties en vakjes die je moet afvinken. ⚠️ — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `34:39`
+- Zijn eerlijke motivatie voor SEAL: dat mensen zouden zeggen 'dat is John Allen de Navy SEAL' om de zwarte schaap-rol te doorbreken, naast dienen en een moeilijk doel. SEAL-instructeurs zeggen dat je dit niet zo hoort te doen. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `35:41`
+- Mensen zijn 'driven or dragged': gedreven door bewuste motivatie, of gesleept door onzekerheid of schaamte; het gaat erom dat je je echte drijfveer kent (Stevens kader). — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `39:18`
+- Motivatie is nooit één reden; iemands drijfveer reduceren tot alleen geld is te simpel, mensen hebben meerdere redenen tegelijk. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `11:27`
+- Steven brengt de hypothese in dat hoge-dopamine-activiteiten zoals porno dopaminereceptoren desensitiseren en de motivatie verlagen; Greene antwoordt breder dat we fysieke, sociale dieren zijn die in hun lichaam moeten handelen en dat porno en sociale media ons ontlichamen. ⚠️ — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:17:55`
+- Twijfel en neurotische energie kunnen nuttig zijn: had Greene als 20- of 34-jarige geweten dat het goed zou komen, dan was hij misschien lui geworden. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `2:39:16`
+- Galloway: porn en schermen ondermijnen de 'mojo', de drijfveer om mensen te ontmoeten, om je best te doen en afwijzing te dragen; de grootste bedrijven proberen jonge mensen ervan te overtuigen dat een leven op het scherm volstaat. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:03:18`
+- Steven spiegelt zichzelf: een vriend zei dat hij miljonair of crimineel zou worden. Wanhoop om te slagen kan je over morele grenzen duwen; ondernemerschap is vaak zelfstraf en komt vaak voort uit een onvervulde behoefte (ouder die onvoldoende liefde gaf, gepest worden). — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `1:31:05`
+- Zijn vader kwam de avond voor het gevecht onverwacht terug, zonder iets te vragen; dat het niet om geld ging bevestigde dat zijn vader er uit liefde was en gaf hem extra mentale kracht. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `21:13`
+- Veel vechters verliezen honger en toewijding na een groot bedrag (feesten, auto's, 'morgen train ik'). Boksen is een levensstijl; Floyd Mayweather is voorbeeld van iemand wiens toewijding nooit veranderde. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `56:43`
+- Hij voelt een plicht aan fans en sport: wie veel verdient mag geen halfslachtig optreden geven. Verdienen is een verantwoordelijkheid. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `54:06`
+- Een vechter moet 'anders bedraad' zijn: waar de meeste mensen pijn willen vermijden, zoekt hij de grens op om te zien hoe ver hij kan gaan. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `1:22:21`
+- Zijn vader zei dat hij niet hard genoeg zou zijn omdat hij uit een beschermd, welvarend milieu kwam; Eubank geeft hem gelijk dat kinderen uit armoede meer honger hebben, omdat ze geen andere deuren hebben. Hij koos zelf bewust de moeilijkste deur ondanks alle alternatieven. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `1:37:34`
+- De scepsis van zijn vader werkte als een chip op de schouder en dreef hem om hem te bewijzen dat hij ongelijk had; hij vraagt zich af of dat bluf was om hem harder te laten werken. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `1:40:40`
+- Hij is gedreven, niet gesleept: zijn onzekerheid als kind in een overwegend witte omgeving vormde een wilskracht om zichzelf te bewijzen. Hij vindt dyslexie een superkracht. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:41:31`
 - De poster 'Poverty sucks' hing in elk huis van Cuban; de drijfveer was armoede ontlopen. Hij schreef soms 25-26 uur achter elkaar software en leerde alles zelf. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:13:30`
 - Motieven om te verraden: in ±90% van de gevallen geld; verder ideologie, spanning, wraak (gepasseerd voor promotie) en de wens een legacy na te laten. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:02:54`
 - Een Russische diplomaat verdiende volgens het gesprek ±100 dollar per maand; Alya kreeg zelf ongeveer 100 dollar per maand en werd gemotiveerd door patriottisme en het idee dat sterven op missie een eer is. ⚠️ — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `33:48`
@@ -138,6 +164,7 @@ afleveringen: 39
 - **Bottom-up motivatie via emoties**: Roep dankbaarheid, compassie of gezonde trots op voor iets dat er niet mee te maken heeft → Doe dan de taak of kies tussen nu en later → Verwacht langer doorzetten en meer waarde voor je toekomstige zelf — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]] `1:16:38`
 - **Commitment in plaats van motivatie**: Zet emotie opzij → Plan wat er moet gebeuren → Zeg tegen je chimp dat hij mee mag, maar je begint nu → Begin; motivatie volgt de actie → Stop als je lichaam het vraagt — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:55:00`
 - **Limitless-model**: Kies een gebied waar je vastzit en noteer het doel → Mindset: wat geloof je mogelijk, wat kun jij, wat verdien je → Motivatie: purpose x energy x small simple steps → Methoden: kies of upgrade de aanpak die nu werkt — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:24:22`
+- **Doel kiezen bij onzekerheid**: Neem eigenaarschap: erken dat jouw gedrag je situatie heeft veroorzaakt. → Stel jezelf de 'shower thought'-vraag: wat wil ik echt, zonder wat anderen vinden? → Kies iets dat genoeg vakjes afvinkt, geen perfect idee. → Begin meteen; een 80%-oplossing nu is beter dan 100% morgen. → Leer van wat mislukt en pas aan. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `32:05`
 
 ## Verwant
-[[Resilience]], [[Anxiety]], [[Parenting]], [[Communication]], [[Leadership]], [[Happiness]], [[Mental health]], [[Self-awareness]], [[Exercise]], [[Trauma]], [[Relationships]], [[Entrepreneurship]], [[Purpose]], [[Discipline]], [[Imposter syndrome]]
+[[Resilience]], [[Happiness]], [[Parenting]], [[Anxiety]], [[Communication]], [[Self-awareness]], [[Mental health]], [[Leadership]], [[Exercise]], [[Trauma]], [[Relationships]], [[Entrepreneurship]], [[Purpose]], [[Gratitude]], [[Social media]]

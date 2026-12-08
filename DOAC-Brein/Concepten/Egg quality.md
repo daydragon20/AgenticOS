@@ -16,4 +16,4 @@ afleveringen: 1
 - Rekenvoorbeeld op 30 met 20 eicellen: ~18 overleven, ~14 bevruchten, ~7 worden blastocyst, ~4 normaal; het aandeel normale embryo's is 60-70% op 30, ~50% op 35, ~33% op 38 en 20-25% op 40. ⚠️ — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:52:33`
 
 ## Verwant
-[[Smoking]], [[Alcohol]], [[Fertility]], [[Vaping]], [[Infertility]], [[PCOS]], [[Exercise]], [[Grief]], [[Loneliness]], [[Progesterone]], [[Endometriosis]], [[Cannabis]], [[Ovarian reserve]], [[Embryo banking]], [[Ovulation]]
+[[Embryo banking]], [[Sleep]], [[Fertility]], [[IVF]], [[Family planning]], [[Progesterone]], [[Birth control pill]], [[Vaping]], [[Endometriosis]], [[Estrogen]], [[Miscarriage]], [[Third-party reproduction]], [[Regret]], [[Ovarian reserve]], [[Sperm health]]

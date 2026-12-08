@@ -13,4 +13,4 @@ afleveringen: 1
 - Een PEMF-mat (ongeveer 5000 dollar) zou diepe slaap bevorderen, elektrosmog verdrijven en het bloed alkalischer maken; alkalisch water verandert de bloed-pH volgens hem niet. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `58:10`
 
 ## Verwant
-[[Cortisol]], [[Glycemic profile]], [[Mineral deficiency]], [[Circadian rhythm]], [[Mental health]], [[Hypertension]], [[Water filtration]], [[Vitamin D3]], [[Homocysteine]], [[Purpose]], [[Obesity]], [[Loneliness]], [[Insurance]], [[Aging]], [[LDL]]
+[[Photobiomodulation]], [[Strength training]], [[Cholesterol]], [[Mental health]], [[Life expectancy]], [[Routine]], [[Neurotransmitter]], [[Inflammation]], [[Mineral deficiency]], [[Sleep]], [[Immune system]], [[Omega-3]], [[Amino acids]], [[Longevity]], [[Habit]]

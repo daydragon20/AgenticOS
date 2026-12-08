@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Hustle culture
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - De boodschap dat je moet strijden en offeren; Jake wil die niet meer uitdragen omdat strijd tot meer strijd leidt. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -13,6 +13,7 @@ afleveringen: 7
 - Hard werken is een waardevolle vaardigheid, maar je moet ook de uitknop leren vinden. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]]
 - Cultuur van constant doorjakkeren op het werk, die samen met intensief ouderschap werkende vrouwen dubbel belast. — [[0149 - How I Taught Millions Of Women The Most Important Skill Girls Who Code Fo]]
 - Cultuur van keihard werken en doorgaan die stress als succesteken ziet. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]]
+- Iedereen is moe van burn-out; toch zegt Emma dat succes veel denken en werken buiten kantooruren kost. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
 
 ## Advies
 - **Kies een middenweg tussen altijd werken en self-care als cultus.** — Beide uitersten zijn schadelijk. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `45:20`
@@ -34,6 +35,7 @@ afleveringen: 7
 - Hustle-cultuur: ondernemers praten over een exit voordat ze gestart zijn; hij zegt dat zonder vreugde en zelfbegrip je leven verspild is en dat dit het doel van bestaan moet zijn. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:17:08`
 - Echte veerkracht is een aangeboren biologisch vermogen om je aan te passen, te herstellen en te groeien, en heeft stress nodig om zich te tonen. Toxische veerkracht is productiviteit koste wat het kost en door bedrijven misbruikt ('je bent veerkrachtig, neem nog een project'). Echte veerkracht is grenzen respecteren, rust nemen en zelfcompassie. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `17:11`
 - Mensen zijn betekenis-zoekende wezens; 'live a lifetime in a day' (zes levensgebieden in een dag) is het tegengif voor hustle: je voelt voldoening wanneer je hoofd op het kussen ligt. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:40:28`
+- Voor een gewone baan hoef je geen zeven dagen te werken, maar wie aan de top wil moet meer werken; Emma zegt eerlijk te zijn dat succesvolle mensen vaak elke dag werk doen en snel reageren. Wie zegt dat het zonder 150 procent kan, is niet eerlijk. ⚠️ — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `33:01`
 
 ## Verwant
-[[Leadership]], [[Mental health]], [[Communication]], [[Resilience]], [[Success]], [[Burnout]], [[Identity]], [[Social media]], [[Focus]], [[Hiring]], [[Sleep]], [[Competition]], [[Mindfulness]], [[Relationships]], [[Intrinsic motivation]]
+[[Leadership]], [[Focus]], [[Hiring]], [[Mental health]], [[Empathy]], [[Social media]], [[Identity]], [[Communication]], [[Success]], [[Burnout]], [[Resilience]], [[Work-life balance]], [[Career]], [[Sleep]], [[Social comparison]]

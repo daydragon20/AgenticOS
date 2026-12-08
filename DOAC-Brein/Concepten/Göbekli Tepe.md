@@ -13,4 +13,4 @@ afleveringen: 1
 - Göbekli Tepe (circa 11.600 jaar oud, T-vormige pilaren tot 20 ton, astronomische uitlijning, honderden pilaren nog onder de grond) werd gebouwd door jager-verzamelaars. Dat weerlegt het model dat landbouw eerst nodig was voor specialisatie; binnen duizend jaar verschijnt er landbouw in het gebied, dus de oorsprong ervan is ouder dan gedacht. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `20:12`
 
 ## Verwant
-[[Hubris]], [[Flood myth]], [[Psychedelics]], [[Grief]], [[Great Pyramid of Giza]], [[Shamanism]], [[Ayahuasca]], [[Nationalism]], [[DMT]], [[Precession of the equinoxes]], [[Ancient maps]], [[Lost civilization]], [[Younger Dryas impact hypothesis]], [[Mortality]], [[Terra preta]]
+[[Lost civilization]], [[Precession of the equinoxes]], [[Nationalism]], [[Outsider]], [[Science]], [[Ancient maps]], [[Consciousness]], [[Younger Dryas]], [[Mortality]], [[Ayahuasca]], [[Hubris]], [[Great Pyramid of Giza]], [[Existential risk]], [[Shamanism]], [[Marriage]]

@@ -10,4 +10,4 @@ afleveringen: 1
 - Zijn ouders sloegen hem tussen 5 en 12 jaar structureel en zwaar; hij beschrijft het als mishandeling die hij toen al zo herkende. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Verwant
-[[Forgiveness]], [[Purpose]], [[Sales]], [[Risk]], [[Time]], [[Storytelling]], [[Leadership]], [[Independence]], [[Resilience]], [[Reading]], [[Mentorship]], [[Decision making]], [[Fear of failure]], [[Rejection]], [[Deliberate practice]]
+[[Persistence]], [[Addiction]], [[Independence]], [[Self-worth]], [[Risk]], [[Storytelling]], [[Intellectual property]], [[Forgiveness]], [[Reading]], [[Time]], [[Homelessness]], [[Sales]], [[Faith]], [[Decision making]], [[Humor]]

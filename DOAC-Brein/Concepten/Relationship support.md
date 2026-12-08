@@ -12,4 +12,4 @@ afleveringen: 1
 - Zijn vrouw Jolie was een anker; hij denkt dat hij zonder haar niet zo ver was gekomen. Teleurstellen van gezin voelt het ergst. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `36:30`
 
 ## Verwant
-[[Purpose]], [[Philanthropy]], [[CTE]], [[Athlete retirement]], [[Identity loss]], [[Absent father]], [[Childhood trauma]], [[Resilience]], [[Humility]], [[Impulsivity]], [[Gambling]], [[Accountability]], [[Alcohol addiction]], [[Therapy]], [[Public shame]]
+[[Philanthropy]], [[Gambling]], [[Absent father]], [[Therapy]], [[Legacy]], [[Humility]], [[Accountability]], [[CTE]], [[Sobriety]], [[Impulsivity]], [[Financial planning]], [[Childhood trauma]], [[Public shame]], [[Identity loss]], [[Codependency]]

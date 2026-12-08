@@ -16,4 +16,4 @@ afleveringen: 1
 - Een lotto-winnaar moet de helft aan zijn echtgenoot afstaan: juridisch ben je een eenheid, dus wat een partner ontvangt tijdens het huwelijk wordt gedeeld. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:52:17`
 
 ## Verwant
-[[Prenuptial agreement]], [[Mindfulness]], [[Grief]], [[Fidelity clause]], [[Social comparison]], [[Communication]], [[Postnuptial agreement]], [[Money and power]], [[Gender differences]], [[Infidelity]], [[Hit send now]], [[Tradition]], [[Love]], [[Open relationship]], [[Divorce]]
+[[Hit send now]], [[Commitment]], [[Impermanence]], [[Social comparison]], [[Tradition]], [[Infidelity]], [[Communication]], [[Divorce]], [[Gender differences]], [[Marriage]], [[Sex in relationships]], [[Money and power]], [[Postnuptial agreement]], [[Prenuptial agreement]], [[Domestic violence]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Taal telt: 'commit suicide' impliceert een misdrijf en stigmatiseert nabestaanden; gebruik 'zijn/haar eigen leven nemen'. Kemp vergelijkt de schaarste aan campagnes met de talloze kankercampagnes terwijl zelfdoding de grootste doodsoorzaak bij mannen zijn leeftijd is. — [[0123 - Roman Kemp Why Communication Is More Important Than Ever]] `55:49`
 
 ## Verwant
-[[Fame]], [[Mental health education]], [[Grief]], [[Career growth]], [[Preparation]], [[Communication]], [[Creativity]], [[Friendship]], [[Anxiety]], [[Trauma]], [[Romantic relationships]], [[Imposter syndrome]], [[Work-life balance]], [[Male mental health]], [[Happiness]]
+[[Toxic masculinity]], [[Mental health education]], [[Suicide prevention]], [[Communication]], [[Imposter syndrome]], [[Trauma]], [[Friendship]], [[Anxiety]], [[Male mental health]], [[Career growth]], [[Work-life balance]], [[Happiness]], [[Creativity]], [[Grief]], [[Grounding]]

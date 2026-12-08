@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Timing
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het idee uit 2008 was onhaalbaar tot smartphones, tablets en app-ecosystemen bestonden; technologische voorwaarden bepalen wanneer een bedrijf kan. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]]
 - Surf-analogie: iets te vroeg is beter dan te laat, maar te vroeg kost je je energie en geld in de kou. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]]
 - Veel mensen schrijven goede timing toe aan inzicht terwijl het geluk was; eerste zijn is overschat. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]]
+- Macrofactoren zoals internet en de opkomst van de dvd maakten Netflix pas mogelijk. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
 - Wat anderen geluk noemen noemt White timing; een bruiloft bijwonen bracht hem Lorenzo Fertitta. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
 
 ## Advies
@@ -28,7 +29,12 @@ afleveringen: 6
 - Steve Jobs was nooit een pionier en altijd laat in elke markt die hij won (smartphone, Macintosh uit Xerox PARC); zijn genialiteit was begrijpen dat eerst zijn overschat is en dat consumenten een volwassen ervaring willen, dus tweaken (zoals Palm Pilot) en commercieel naar de massamarkt brengen. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `44:55`
 - Hij zegt dat hij nog niet klaar was om het grote vast te houden; hij moest eerst rennen (feesten, MMA, verkennen) voordat succes kon komen. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `26:38`
 - Voor een goede relatie moest hij eerst rennen: zichzelf gereflecteerd zien in veel mensen die hij liefhad, om te weten welke impact hij op harten heeft; niet voor trofeeën maar voor zelfkennis. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `01:12:22`
+- Video per post was eerst afgeschoten omdat vhs-banden te groot, zwaar en duur waren. Het verschijnen van de dvd, dun en licht, was de ontgrendeling die het oude idee mogelijk maakte. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `13:33`
+- Het oorspronkelijke probleem was simpel: videoverhuur in de VS was $8 miljard per jaar en de grootste speler deed dingen die klanten haatten. Oplossen voor de klant én er een bedrijf van maken is allesverslindend; niemand dacht aan streaming-oorlogen. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `28:12`
+- De innovatie van Netflix in het begin was niet het businessmodel maar één centrale winkel voor het hele land met perfecte voorraad, tegenover Blockbuster met 9.000 winkels en 60.000 medewerkers; Netflix deed het met 12 tot 15 mensen. Ook kon een film op internet in 30 categorieën staan. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `30:49`
+- De dvd was een gok: als de dvd-speler geen volledige huishoudpenetratie had bereikt, had het nooit gewerkt. Bij de lancering waren er minder dan 250.000 dvd-spelers verkocht tegenover 130 miljoen Amerikaanse huishoudens. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `32:54`
+- Het Amazon-bezoek (Seattle) werd voor Randolph en Hastings eerder een 'commitment ceremony' dan een verkoopbeslissing; het bod zou rond de laag achtcijferige bedragen (denk $10-15 miljoen) liggen en ze besloten door te gaan omdat ze de grote problemen al hadden opgelost. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `36:33`
 - Geluk noemt hij timing: door op de bruiloft van een oud-klasgenoot te gaan ontmoette hij Lorenzo Fertitta, met wie hij de UFC kocht. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:07:24`
 
 ## Verwant
-[[Product-market fit]], [[Communication]], [[Parenting]], [[Focus]], [[Marketing]], [[Alcohol]], [[Relationships]], [[Sleep]], [[Creativity]], [[Leadership]], [[Work-life balance]], [[Remote work]], [[Entrepreneurship]], [[Competition]], [[Company culture]]
+[[Product-market fit]], [[Communication]], [[Work-life balance]], [[Creativity]], [[Parenting]], [[Happiness]], [[Company culture]], [[Focus]], [[Marketing]], [[Sleep]], [[Relationships]], [[Remote work]], [[Entrepreneurship]], [[Ego]], [[Alcohol]]

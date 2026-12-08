@@ -1,16 +1,18 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 10
 ---
 # Strength training
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Weerstandstraining wordt met het ouder worden belangrijker voor functionele capaciteit. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]]
 - Krachttraining behoudt spiermassa, die longevity, insulinegevoeligheid en botdichtheid bepaalt. — [[0308 - The No.1 Menopause Doctor They’re Lying To You About Menopause! Brand New]]
 - Krachttraining, met beenkracht als sterke voorspeller van mortaliteit en zelfstandigheid op latere leeftijd. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]]
 - Krachttraining als niet-onderhandelbare basis: spier is de 'valuta van metabole gezondheid' en bepaalt insulinegevoeligheid. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]]
+- Beste manier om glucose af te voeren en spiermassa te behouden, ook tegen verlies van spier en toename van buikvet na 40. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
+- Krachttraining met reps dicht bij falen en voldoende sets per week. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
 - Krachttraining 3-4 dagen per week met voldoende intensiteit is voor de gast de basis voor spier, bot en gewrichten van vrouwen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
 ## Advies
@@ -22,6 +24,10 @@ afleveringen: 7
 - **Bescherm spier met krachttraining en eiwit zolang je GLP-1 gebruikt of afvalt.** — Spier is de basis van insulinegevoeligheid en zonder deze twee niet-onderhandelbaren eet je gewoon 'minder slecht voedsel'. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `50:24`
 - **Neem bij PCOS eerst eiwit, minder chemicaliën, wandelen, licht, slaap en krachttraining.** — PCOS is volgens Moore metabole disfunctie met hoge androgenen en laag progesteron; ze zegt zo veel PCOS omgedraaid te hebben. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:07:00`
 - **Pak het met één gewoonte tegelijk aan en bouw daarna uit.** — Je hoeft niet alles tegelijk; volharding bouwt de rest. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:50:52`
+- **Train kracht en cardio om glucose af te voeren en spiermassa te behouden.** — Spiermassa verbetert de stofwisseling; na 40 verliezen vrouwen spier en winnen vet. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `57:02`
+- **Krachttrain 3x per week en train elke spiergroep ongeveer 1x per week zwaar.** — Hij combineert dit met cardio op de andere dagen. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `31:54`
+- **Train 8-12 herhalingen met 1-2 reps in reserve.** — Goede groei en kracht tegen lager blessurerisico dan 1-5 herhalingen. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `30:51`
+- **Train minimaal 10, bij voorkeur ± 20 sets per week per spiergroep dicht bij falen.** — Anders is er geen trainingsprikkel. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:25:02`
 - **Gebruik krachttraining plus calorietekort om vet te verliezen; zoek het tekort vooral in meer beweging.** — Makkelijker volhouden en je blijft genoeg substraat houden voor spier, bot en collageen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `15:36`
 - **Train 3-4 dagen per week kracht, afwisselend boven- en onderlichaam.** — Basis voor spier, bot en zandloperfiguur. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `34:23`
 - **Probeer een bredere squatstand met uitgedraaide voeten als de standaardstand niet werkt.** — Vrouwelijk dijbeen is vaker naar binnen gedraaid; zo kom je dieper. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `42:44`
@@ -42,6 +48,15 @@ afleveringen: 7
 - Veel patiënten op hoge doses eten dezelfde slechte voeding, maar minder volume; Moore noemt krachttraining en eiwit de twee niet-onderhandelbare voorwaarden die artsen en patiënten vaak overslaan. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `50:24`
 - Spier is de valuta van metabole gezondheid: cellen zijn alleen optimaal insulinegevoelig als er spier is, glucose wordt in spier opgenomen en mitochondriën worden daar hernieuwd; krachttraining werkt ook op hoge leeftijd. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:40:36`
 - Bij 186 mensen met type 2 diabetes die in drie groepen trainden (kracht, matige cardio, combinatie) won de krachtgroep het meest aan vetverlies, kracht en lean body mass en kreeg de grootste daling van insulineresistentie (volgens een Women's Health-artikel). — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:42:41`
+- Fitness is vaak een eenzame bezigheid; krachttraining helpt sommigen. Bij slachtoffers van priesters werkte het opbouwen van kracht als agency, maar het was niet genoeg zonder contact maken met de hulpeloosheid. ⚠️ — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:31:11`
+- Na 40 worden vrouwen vaak insulineresistent en winnen ze per decennium ongeveer vijf pond vet en verliezen vijf pond spier; vet verschuift van borsten, heupen en billen naar de buik. Dit is volgens Szal niet onvermijdelijk. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `54:55`
+- Naar eigen zeggen krijgt 73-75% van de vrouwen niet de behandeling voor perimenopauze en menopauze die ze verdient, zoals hormoontherapie. Daarnaast zijn krachttraining, cardio en voeding nodig om glucose af te voeren (input-outputvergelijking). ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `56:00`
+- Trap aflopen vraagt excentrische quadricepskracht (afremmen), omhoog lopen concentrische kracht en uithouding; dat zijn twee aparte trainingssystemen. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `07:21`
+- Zijn rugblessure op 27 kwam door jaren van te zware axiale belasting, slordige techniek en trainen onder vermoeidheid; zware lasten hoor je niet vermoeid te tillen. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `16:13`
+- Je kunt niet te sterk of te fit zijn voor je gezondheid; matig alleen als het ten koste gaat van iets anders of het blessurerisico te hoog wordt. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `28:44`
+- Voor pure kracht werk je met 1-5 herhalingen, voor spiergroei met ± 7-12 en voor spieruithouding met 15+; Attia traint inmiddels niet meer in het 1-5 gebied vanwege het blessurerisico bij zware samengestelde oefeningen. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `29:14`
+- Botten reageren op vervorming (strain): zware weerstandstraining is nodig; hardlopen helpt maar weinig, zwemmers en wielrenners hebben gemiddeld lagere botdichtheid; grappling en krachttraining helpen. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:16:12`
+- Voor spieropbouw zijn minimaal 10 en bij voorkeur ± 20 sets per week per spiergroep nodig, met 1-2 reps in reserve; drie sets van 10 terwijl je er nog drie kunt geven is geen stimulus. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:25:02`
 - Het najagen van slank-zijn ten koste van al het andere maakt het onwaarschijnlijk dat je zwaar genoeg traint, genoeg eet en voldoende botdichtheid bouwt; op je 65e kun je osteoporose hebben ondanks een kleine kledingmaat. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `05:12`
 - Je kunt niet op één plek vet verliezen (spot reduce). Algemeen vet verlies vraagt krachttraining plus een calorietekort via minder eten of meer output. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `14:32`
 - Krachttraining traint ook je veerkracht: je zet jezelf vrijwillig in ongemak, wat grit en mentale weerbaarheid bouwt. Training hielp haar door een scheiding heen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `19:14`
@@ -56,7 +71,9 @@ afleveringen: 7
 ## Protocollen
 - **Moore's PCOS-aanpak**: 30 g eiwit per maaltijd, drie maaltijden per dag, bij voorkeur dierlijk → Chemicaliën uit beauty-routines schrappen (haar, nagels, botox, huidverzorging) → Drie keer per dag 10 minuten buiten wandelen, met ochtend- en late-middagzon → Blauw licht blokkeren, schermen stoppen rond 22:00 → Krachttraining opbouwen → Progesteron toevoegen onder begeleiding → Zo volwaardig mogelijk eten — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:07:00`
 - **Metabole basis voor wie wil afvallen met GLP-1**: Krachttraining een paar keer per week (water jugs, squats, push-ups) → Eiwit prioriteit geven → Voedingsdicht, kleurrijk, onbewerkt eten → Drie wandelingen per dag → Slaap beschermen → Stress verminderen en meditatie — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:40:05`
+- **Attia's wekelijkse trainingsschema**: Ma: onderlichaam, ± 90 minuten zwaar → Wo: armen en schouders → Vr: borst en rug (4 oefeningen elk, supersets, ± 5 werksets) → 3 dagen zone 2 op de fiets (± 140 slagen/min) → 1 dag zware VO2 max-sessie → Warm-up van 20 minuten vóór krachttraining → In de zomer erbij: 3 dagen zwemmen — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `31:54`
+- **Spieropbouw volgens Attia**: Minimaal 10, liefst ± 20 sets per week per spiergroep → 1-2 herhalingen in reserve per set → Reeksen van 7-12 herhalingen → Intensiteit, frequentie, oefeningkeuze en techniek controleren → 1 gram eiwit per pond lichaamsgewicht — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:25:02`
 - **Spieropbouw per week**: Kies spiergroepen (schouders, lats, bil, adductoren, kern). → Doe ongeveer 10 sets per spiergroep per week. → Eindig 1-3 herhalingen voor falen. → Train 3-4 dagen, wissel boven- en onderlichaam. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `36:28`
 
 ## Verwant
-[[Sleep]], [[Protein]], [[Insulin resistance]], [[Sarcopenia]], [[Inflammation]], [[Muscle mass]], [[Intermittent fasting]], [[Aging]], [[Creatine]], [[Testosterone]], [[Vitamin D]], [[Circadian rhythm]], [[Longevity]], [[GLP-1]], [[Hypertension]]
+[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Protein]], [[Muscle mass]], [[Testosterone]], [[Sarcopenia]], [[Inflammation]], [[Vitamin D]], [[Circadian rhythm]], [[Aging]], [[Dopamine]], [[Insulin]], [[Gut microbiome]], [[Estrogen]]

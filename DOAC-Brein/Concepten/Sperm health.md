@@ -27,4 +27,4 @@ afleveringen: 1
 - Elke dag of om de dag seks is ideaal; veel mensen sparen zaad op, wat averechts werkt. — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:16:33`
 
 ## Verwant
-[[Smoking]], [[Alcohol]], [[Fertility]], [[Vaping]], [[Infertility]], [[PCOS]], [[Exercise]], [[Grief]], [[Loneliness]], [[Progesterone]], [[Endometriosis]], [[Cannabis]], [[Ovarian reserve]], [[Embryo banking]], [[Ovulation]]
+[[Egg quality]], [[Embryo banking]], [[Sleep]], [[Fertility]], [[IVF]], [[Family planning]], [[Progesterone]], [[Birth control pill]], [[Vaping]], [[Endometriosis]], [[Estrogen]], [[Miscarriage]], [[Third-party reproduction]], [[Regret]], [[Ovarian reserve]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Grootste risico volgens Greg Stanwood: unknown unknowns. Voorbeeld: antipsychotica bleken pas na decennia dementierisico te geven. Over zwangerschap is weinig bekend (dierstudies tonen meer geboorteafwijkingen) en de middelen werken op hersengebieden voor geheugen, smaak en darmbeweging. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:28:12`
 
 ## Verwant
-[[Suicide risk]], [[Sarcopenia]], [[Obesity]], [[Addiction transfer]], [[Set point theory]], [[Exercise]], [[Comfort eating]], [[Diet culture]], [[Pancreatitis]], [[Semaglutide]], [[Gut health]], [[Bariatric surgery]], [[Trauma]], [[Satiety]], [[Public health policy]]
+[[Gut health]], [[Comfort eating]], [[Addiction]], [[Adverse childhood experiences]], [[Yo-yo dieting]], [[Diet culture]], [[Longevity]], [[Pancreatitis]], [[Muscle mass]], [[Addiction transfer]], [[Stigma]], [[Trauma]], [[Exercise]], [[Public health policy]], [[Thyroid cancer]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Kessler-syndroom: boven een drempeldichtheid veroorzaakt één vernietigde satelliet een kettingreactie. Orbitale snelheid is ± 17.000-17.500 mijl per uur, dus zelfs een verfvlok werkt als kogel of granaat; de film Gravity toont het scenario. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `57:29`
 
 ## Verwant
-[[Psychedelics]], [[Exponential growth]], [[Meaning of life]], [[Tidal force]], [[Space law]], [[Multiverse]], [[Time dilation]], [[Extraterrestrial life]], [[Exoplanet]], [[Event horizon]], [[Escape velocity]], [[Scaling laws]], [[Simulation hypothesis]], [[Surface tension]], [[Photosynthesis]]
+[[Scientific method]], [[Belief system]], [[Time dilation]], [[Pay it forward]], [[Meaning of life]], [[Scaling laws]], [[Dark matter]], [[Curiosity]], [[Space debris]], [[Multiverse]], [[Agnosticism]], [[Big Bang]], [[Black hole]], [[Cognitive bias]], [[Simulation hypothesis]]

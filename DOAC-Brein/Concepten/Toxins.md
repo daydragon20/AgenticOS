@@ -26,4 +26,4 @@ afleveringen: 3
 - Je kunt het lichaam laten filteren of de omgeving filteren: kraanwater kan fluoride, chloor, microplastics en medicijnresten bevatten, dus filter je water vooraf (het onzichtbare hek). ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `52:30`
 
 ## Verwant
-[[Cortisol]], [[Circadian rhythm]], [[Testosterone]], [[Insulin resistance]], [[Vitamin D]], [[Dopamine]], [[Obesity]], [[Loneliness]], [[Sleep]], [[Inflammation]], [[ADHD]], [[Omega-3]], [[Calorie set point]], [[mTOR]], [[Continuous glucose monitor]]
+[[Cortisol]], [[Vitamin D]], [[Circadian rhythm]], [[Insulin resistance]], [[Testosterone]], [[Dopamine]], [[Sleep]], [[Omega-3]], [[ADHD]], [[Loneliness]], [[Obesity]], [[Inflammation]], [[Microbiome]], [[Continuous glucose monitor]], [[Gut health]]

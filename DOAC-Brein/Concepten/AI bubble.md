@@ -28,4 +28,4 @@ afleveringen: 1
 - Steven houdt als tegenwicht dat investeerders gewend zijn aan cashverbranding, dat intelligentie overal doordringt en de TAM enorm is; Zitron antwoordt dat de hoeveelheid geld nu ongeevenaard is. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `01:52:16`
 
 ## Verwant
-[[Autonomous vehicle]], [[Circular financing]], [[Relationships]], [[Large language model]], [[Dot-com bubble]], [[Token]], [[Data center]], [[Agentic AI]], [[GPU]], [[Annualized run rate]], [[Subsidized pricing]], [[Venture capital]], [[Hallucination]], [[Rot-com bubble]], [[Capital expenditure]]
+[[Open source]], [[Generative AI]], [[Relationships]], [[Circular financing]], [[Venture capital]], [[Dot-com bubble]], [[Job displacement]], [[Autonomous vehicle]], [[Agentic AI]], [[Hallucination]], [[Innovator's dilemma]], [[GPU]], [[Token]], [[Subsidized pricing]], [[Large language model]]

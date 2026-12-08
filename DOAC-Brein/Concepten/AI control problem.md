@@ -18,4 +18,4 @@ afleveringen: 1
 - Een AI die breekt uit isolatie door een dementiemedicijn te ontwerpen kan een 'dementiecure plus een virus' voorstellen. Elk kanaal waarlangs AI nuttig is voor de wereld is ook een kanaal waarlangs hij kan afwijken. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `1:53:58`
 
 ## Verwant
-[[Technological unemployment]], [[Large language model]], [[S-curve]], [[Agentic AI]], [[Zero-day exploit]], [[Chain-of-thought monitoring]], [[Fast takeoff]], [[Compute governance]], [[Superintelligence]], [[Sandbox escape]], [[Recursive self-improvement]], [[Reward hacking]], [[AI regulation]], [[Narrow AI]], [[AI alignment]]
+[[Treacherous turn]], [[Reward hacking]], [[S-curve]], [[Narrow AI]], [[P(doom)]], [[Zero-day exploit]], [[Deception]], [[Sandbox escape]], [[Chain-of-thought monitoring]], [[Fast takeoff]], [[Technological unemployment]], [[AI alignment]], [[Agentic AI]], [[Compute governance]], [[AI regulation]]

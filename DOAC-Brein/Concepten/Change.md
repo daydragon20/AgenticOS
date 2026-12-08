@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Change
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Verandering omarmen in plaats van op de automatische piloot leven. — [[0075 - Ant Middleton Opens Up About His Personal Demons, Being Cancelled & His S]]
@@ -23,6 +23,7 @@ afleveringen: 4
 - Echte verandering is saai, pijnlijk en eenzaam en gaat centimeter voor centimeter; wie echt gaat veranderen haast zich de deur uit in plaats van veel te praten. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `17:42`
 - Je moet beginnen met wensen dat het beter wordt voor jezelf; je hoeft nog niet te geloven dat je het verdient. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `22:29`
 - Narcisme is niet te genezen omdat het een persoonlijkheid betreft; ze ziet hoogstens micro-veranderingen (op tijd komen, betalen, één keer insicht tonen) die voor de beschadigde omgeving niet genoeg zijn. ⚠️ — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `15:35`
+- Een andere omgeving (zoals een semester in het buitenland) maakt verandering makkelijker omdat vrienden en familie je gedragsverandering vaak niet waarderen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `10:47`
 
 ## Verwant
-[[Leadership]], [[Trauma]], [[Happiness]], [[Courage]], [[Authenticity]], [[Resilience]], [[Longevity]], [[Addiction]], [[Meaning]], [[Motivation]], [[Anxiety]], [[Attraction]], [[Emotion]], [[Boundaries]], [[Narcissism]]
+[[Trauma]], [[Leadership]], [[Authenticity]], [[Happiness]], [[Resilience]], [[Attraction]], [[Narcissism]], [[Career]], [[Self-awareness]], [[Boundaries]], [[Addiction]], [[Longevity]], [[Courage]], [[Communication]], [[Meaning]]
