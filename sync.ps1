@@ -6,7 +6,7 @@ $ErrorActionPreference = "Continue"
 $Repo = $PSScriptRoot
 if (-not $Repo) { $Repo = Split-Path -Parent $MyInvocation.MyCommand.Path }
 Set-Location $Repo
-$log = Join-Path $Repo "sync.log"
+$log = Join-Path $Repo "sync-$env:COMPUTERNAME.log"   # eigen log per pc (niet in git): twee pc's in één log botst bij elke sync
 function Log($m) { "$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')  $m" | Add-Content -Path $log -Encoding utf8 }
 $git = @('-c', 'user.name=Nathan', '-c', 'user.email=nathan@charut.be')
 

@@ -1,0 +1,7 @@
+
+# Logs en lijsten die alleen aangroeien: bij een merge beide kanten houden (08-12-2026, twee pc's schrijven erin)
+log.md merge=union
+memory/log.md merge=union
+wiki/Bronnen/**/_log.md merge=union
+wiki/Bronnen/**/_gezien.txt merge=union
+wiki/Bronnen/**/_lessen.md merge=union
