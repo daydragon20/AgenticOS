@@ -136,3 +136,6 @@ Pape stelt dat de VS-Iran-oorlog zich afspeelt volgens een voorspelbare 'escalat
 
 ## Concepten
 [[Escalation trap]], [[Balance of power]], [[Regional hegemon]], [[Strait of Hormuz]], [[Air power]], [[Suicide terrorism]], [[Military occupation]], [[Strategic Petroleum Reserve]], [[Oil supply shock]], [[Refining capacity]], [[Asymmetric warfare]], [[Midterm elections]], [[War powers]], [[Domestic political violence]], [[Geopolitics]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Escalatiefuik en escalatieladder]] *(3 afl.)*

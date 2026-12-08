@@ -219,3 +219,22 @@ Volgens Marisa Peer komt bijna alle pijn voort uit de overtuiging 'ik ben niet g
 
 ## Concepten
 [[Limiting belief]], [[Self-esteem]], [[Rapid Transformational Therapy]], [[Subconscious mind]], [[Cognitive reframing]], [[Self-talk]], [[Depression]], [[Connection]], [[Emotional regulation]], [[Emotional eating]], [[Addiction]], [[Parenting]], [[Responsibility]], [[Active listening]], [[Perfectionism]], [[Attachment style]], [[Habit]], [[Hardwired behavior]], [[Curiosity]], [[Visualization]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Nervositeit herlabelen als opwinding]] *(4 afl.)*
+- [[Luisteren zonder oordeel]] *(4 afl.)*
+- [[Perfectie bestaat niet]] *(4 afl.)*
+- [[Denken-voelen-handelen als lus]] *(3 afl.)*
+- [[Kinderen gevoelens laten voelen]] *(3 afl.)*
+- [[Gedachten observeren]] *(2 afl.)*
+- [[Behoefte achter een klacht]] *(2 afl.)*
+- [[Veilige plek zonder oordeel]] *(3 afl.)*
+- [[Keten omdraaien via gedrag]] *(2 afl.)*
+- [[Niet schreeuwen of onderdrukken]] *(3 afl.)*
+- [[Zelfstraf en wegstoppen werken averechts]] *(2 afl.)*
+- [[Verliefdheid is geen bewijs]] *(2 afl.)*
+- [[Vraag en oplossing, geen aanname]] *(2 afl.)*
+- [[Verander je denkbeeld]] *(2 afl.)*
+- [[Wetten van de geest]] *(2 afl.)*
+- [[Gevoelens niet wegpraten]] *(2 afl.)*
+- [[Geloofwaardig voor je kind]] *(2 afl.)*

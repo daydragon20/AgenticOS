@@ -16,4 +16,4 @@ afleveringen: 1
 - Achteraf herverdelen van AI-winst werkt volgens hem niet, want het maakt arme mensen afhankelijk. Hij pleit voor 'pre-distributie': arbeiders een stem aan tafel geven, bijvoorbeeld via vakbonden, en een aandeel van de staat in AI-bedrijven (Trump vindt dat een goed idee). ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:35:44`
 
 ## Verwant
-[[Attachment style]], [[Iraq War]], [[Fatherhood]], [[Surveillance]], [[Meaning]], [[Trust]], [[Gratitude]], [[Childhood trauma]], [[Guilt]], [[Leadership]], [[Christianity]], [[Mystical experience]], [[Automation]], [[Ambition]], [[Humility]]
+[[Parenting]], [[Surveillance]], [[Ambition]], [[Mystical experience]], [[Meaning]], [[Attachment style]], [[Immigration]], [[Trust]], [[Leadership]], [[Self-awareness]], [[Childhood trauma]], [[Christianity]], [[Geopolitics]], [[Fatherhood]], [[Inequality]]

@@ -203,3 +203,19 @@ Allen vertelt hoe hij van een mislukte student in zijn moeders kelder via eigen 
 
 ## Concepten
 [[Responsibility]], [[Self-awareness]], [[Goal setting]], [[Rock bottom]], [[Paralysis by analysis]], [[Bias for action]], [[Unchecked box]], [[Fear]], [[Failure]], [[Motivation]], [[PTSD]], [[Therapy]], [[Demons]], [[Vulnerability]], [[Storytelling]], [[Identity]], [[Burnout]], [[Reputation]], [[Content creation]], [[Luck]], [[Purpose]], [[Fatherhood]], [[Resilience]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*
+- [[Doen wat je vreest]] *(5 afl.)*
+- [[Open praten over problemen]] *(7 afl.)*
+- [[Gedreven versus gesleept]] *(7 afl.)*
+- [[Delen hoe je je echt voelt]] *(5 afl.)*
+- [[Demonen erkennen en oefenen]] *(2 afl.)*
+- [[Hard werken voor zinvol doel]] *(4 afl.)*
+- [[Vertellen met verhaal eerst]] *(3 afl.)*
+- [[Richting boven perfect plan]] *(2 afl.)*
+- [[Inspanning en fouten openlijk tonen]] *(2 afl.)*
+- [[Zwijgen kweekt wantrouwen]] *(2 afl.)*
+- [[Falen is feedback]] *(2 afl.)*
+- [[Probeer iets anders bij falen]] *(2 afl.)*
+- [[Gaven niet onderdrukken]] *(2 afl.)*

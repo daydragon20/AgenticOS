@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 14
 ---
 # Opportunity cost
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Elke kans die je aanneemt kost tijd die je niet aan iets anders besteedt; vandaar de noodzaak om goede kansen te weigeren. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -17,6 +17,8 @@ afleveringen: 12
 - Vergelijk jaar 4 van wat je doet met jaar 0 van iets nieuws, niet jaar 0 met jaar 0. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
 - Elke dag niet filmen of een afgebroken project kost een video; dat maakt stoppen of rusten duur. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
 - Elke euro die je uitgeeft kun je niet ergens anders gebruiken; je ziet het zichtbare, niet wat je mist. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
+- Kapitaal dat in een huis zit kan niet elders groeien. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]]
+- Rendement dat je misloopt door geld ergens anders te stoppen, zoals eigen vermogen in een huis in plaats van aandelen. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]]
 - Wat je niet doet als je geld aan oorlog besteedt, zoals spoorlijnen in Rusland voor WO I. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]]
 
 ## Advies
@@ -28,6 +30,8 @@ afleveringen: 12
 - **Koop een huis alleen als je de aanbetaling, de maandlasten en de verhuiskosten kunt betalen.** — Een huis dat je niet kunt betalen houdt je geld af van sparen en beleggen. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `28:00`
 - **Plan voor een tienjaarshorizon en herstart de klok niet als je moe wordt.** — Gekke doelen zijn 'gek' door gekke tijdlijnen. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:48:22`
 - **Stel een vast bedrag voor plezier in en verdeel de rest naar de toekomst.** — Zo geniet je zonder spijt. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `47:23`
+- **Koop geen huis als je jong bent en snel financieel onafhankelijk wilt worden, tenzij je het makkelijk kunt betalen.** — Een huis blokkeert kapitaal, brengt variabele kosten en vermindert flexibiliteit. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `16:10`
+- **Neem voldoende beleggingsrisico via aandelen, niet via gokken.** — Het gemiste verschil van 5 procent per jaar met cash compoundeert; veel riskante keuzes hebben negatieve verwachting. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `21:42`
 
 ## Inzichten
 - Een van de moeilijkste dingen is een goede kans af te wijzen om tijd te hebben voor geweldige kansen. Dat vraagt geloof in jezelf en een sterke band met wie je wilt worden en je langetermijndoelen. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]] `40:10`
@@ -51,6 +55,10 @@ afleveringen: 12
 - Er is geen verkeerd pad (Ferrari of vroeg pensioen), maar beide vragen trade-offs; de fout is niet weten wat je wilt en je geld er niet op afstemmen. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `21:34`
 - Opportunity cost maakt zichtbaar wat elke uitgave kost: 100 dollar uitgegeven nu is bij 10% rendement in 40 jaar bijna 5.000 dollar waard. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `46:21`
 - Een auto koop je met emoties; dealers manipuleren maandbedragen zodat je meer auto koopt dan je kunt betalen; dat is een snelle manier om vermogen te vernietigen. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `1:01:49`
+- Een huis drijft je kosten op: mensen kopen het grootste huis dat de bank toestaat, plus renovatie, meubels, belasting en onderhoud. Het kapitaal ligt stil en de kosten zijn variabel (een dak of septic kost plots 20-25 duizend), anders dan vaste huur. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `16:10`
+- Niet genoeg beleggingsrisico nemen is een grote fout: de gemiste 5 procent verschil tussen verwachte aandelenrendementen (7 procent) en cash (2 procent) compoundeert enorm. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `21:42`
+- 10.000 belegd tegen 7 procent per jaar groeit in 40 jaar tot ongeveer 150.000; uitgeven is dus theoretisch duurder dan het lijkt, maar je moet ook de waarde van nu meetellen. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `23:14`
+- Huizenprijzen stijgen ongeveer met inflatie, aandelen veel sneller; eigen vermogen in een huis kost dus opportuniteitskosten, een van de grootste kosten van bezit. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `27:27`
 - Tsaar Nicolaas II verloor de Russisch-Japanse oorlog van 1904-05 en miste daardoor geld voor spoorwegen; in WO I kon hij niet goed mobiliseren en leverden de havens niet, wat uitliep op voedselrellen in Sint-Petersburg; een illustratie van opportunity cost. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `39:22`
 
 ## Protocollen
@@ -58,4 +66,4 @@ afleveringen: 12
 - **Regret-keuze maken**: Erken dat spijt onvermijdelijk is door opportunity cost → Zet de opties naast elkaar → Vraag: met welke spijt kan ik leven, welke kan ik niet missen? → Kies de optie waarvan je de spijt kunt dragen — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:39:32`
 
 ## Verwant
-[[Relationships]], [[Motivation]], [[Focus]], [[Happiness]], [[Compound interest]], [[Index fund]], [[Purpose]], [[Marriage]], [[Loneliness]], [[Self-awareness]], [[Burnout]], [[Productivity]], [[Time management]], [[Status]], [[Communication]]
+[[Compound interest]], [[Index fund]], [[Happiness]], [[Relationships]], [[Motivation]], [[Focus]], [[Self-awareness]], [[Loneliness]], [[Purpose]], [[Burnout]], [[Marriage]], [[Productivity]], [[Time management]], [[Status]], [[Communication]]

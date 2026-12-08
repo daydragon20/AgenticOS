@@ -167,3 +167,20 @@ Slaap wordt vooral een probleem door angst voor slecht slapen en door het gedrag
 
 ## Concepten
 [[Sleep]], [[Insomnia]], [[Sleep drive]], [[Sleep opportunity]], [[Sleep restriction therapy]], [[CBT for insomnia]], [[Sleep debt]], [[Fatigue vs sleepiness]], [[Circadian rhythm]], [[Wake time]], [[Sleep hygiene]], [[Caffeine]], [[REM sleep]], [[Lucid dreaming]], [[Sleeping pills]], [[Mental health]], [[Anxiety]], [[Routine]], [[Sleep tracking]], [[Melatonin and cortisol]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Slaap als eerste prioriteit]] *(22 afl.)*
+- [[Late cafeïne verstoort slaap]] *(13 afl.)*
+- [[Zeven tot negen uur slaap]] *(13 afl.)*
+- [[Vaste eettijden en vroeg stoppen]] *(9 afl.)*
+- [[Elke dag zelfde opstaantijd]] *(9 afl.)*
+- [[CBT-I als eerste keuze]] *(4 afl.)*
+- [[Slaap als hefboom]] *(5 afl.)*
+- [[Pas naar bed als slaperig]] *(3 afl.)*
+- [[Slaaprestrictie]] *(2 afl.)*
+- [[Slaapdruk en klok]] *(4 afl.)*
+- [[Opstaan als slapen niet lukt]] *(3 afl.)*
+- [[Weer slapen na nachtwaken]] *(3 afl.)*
+- [[Geen stealth en geen snooze]] *(2 afl.)*
+- [[Niet uitslapen als compensatie]] *(2 afl.)*
+- [[Vaste chemische krukken werken niet]] *(2 afl.)*

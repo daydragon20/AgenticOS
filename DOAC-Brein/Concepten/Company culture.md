@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 32
+afleveringen: 33
 ---
 # Company culture
 
-*Komt voor in 32 aflevering(en).*
+*Komt voor in 33 aflevering(en).*
 
 ## Hoe gasten het zien
 - Cultuur, waarden en doelen van een bedrijf zijn niet onderhandelbaar; wie er niet bij past vertrekt of moet gaan. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -29,6 +29,7 @@ afleveringen: 32
 - Een paar middelmatige mensen tussen toppers trekken de cultuur omlaag; goede mensen moeten met goede mensen werken. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
 - Volgens Spiegel simpelweg het geheel van gedragingen dat in een bedrijf normaal is, bepaald door incentives. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
 - Cultuur en cohesie breken boven 75 tot 100 mensen; je moet dorpjes bouwen en ze verbinden. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
+- Cultuur komt van de juiste mensen en voorbeeldgedrag van leiders; waarden werken slecht als ze generiek zijn of worden misbruikt. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]]
 - Loyaliteit naar twee kanten: wie loyaal is wordt behandeld als familie en nooit opgeofferd voor cijfers. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
 - Cultuur en teamfit zijn belangrijker dan talent; de Mavs veranderden door cultuurkeuzes. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
@@ -78,6 +79,7 @@ afleveringen: 32
 - **Bouw een cultuur van radicale eerlijkheid en transparantie.** — Zonder openheid over wat mensen slecht kunnen kun je geen A-team bouwen en blijven mensen niet eerlijk. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:08:26`
 - **Verdeel een groeiend bedrijf in dorpjes met onderlinge cohesie.** — Boven die grootte kennen mensen elkaar niet meer en gaan relaties en innovatie verloren. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:12:01`
 - **Geef een nieuwe medewerker ongeveer 18 maanden voor cultuurfit en 18 maanden tot 2 jaar voor sterktes en zwaktes.** — Dan kun je pas goed beslissen of iemand blijft. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:16:11`
+- **Bij een cultuuromslag: vervang waar nodig de mensen en belichaam zelf de waarden.** — Waarden alleen opschrijven werkt niet; mensen en voorbeeldgedrag wel. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `47:48`
 - **Laat je mensen in crisis niet vallen.** — Loyaliteit bouwt een team dat voor je door het vuur gaat. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `24:15`
 - **Neem langzaam aan en ontsla snel.** — Verkeerde mensen kosten veel; cultuur bepaalt resultaat. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:16:05`
 
@@ -203,6 +205,13 @@ afleveringen: 32
 - Een idea meritocracy wil dat het beste idee wint. Grote bedrijven worden minder innovatief doordat ze bureaucratischer en gefragmenteerder worden; groepen boven 75 tot 100 mensen kennen elkaar niet meer en verliezen de relaties. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:11:00`
 - Bouw dorpjes in een stad: aparte afdelingen met eigen cohesie en daarna overkoepelende cohesie, bijvoorbeeld een feest in een arena waar afdelingen eerst apart komen en dan mengen. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:12:33`
 - Of iemand bij de cultuur past duurt ongeveer 18 maanden om te zien; sterktes en zwaktes leren kennen 18 maanden tot 2 jaar. Daarna kun je beslissen, mits je dagelijks open blijft praten. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:16:11`
+- Een bedrijf is een machine plus organisme gerund door mensen; de CEO-taak is engineering: de juiste doelen kiezen en het bedrijf zo inrichten dat ze gehaald worden. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `16:46`
+- Een snelle manier om cultuur te veranderen is de mensen wisselen: bij Expedia verving hij vrijwel het hele team door hongerige, missiegedreven mensen. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `47:18`
+- Bij Uber is hij expliciet over harde verwachtingen: je werkt je rot, presteert niet dan hoor je het en wordt je weggeduwd, maar je krijgt veel eigen verantwoordelijkheid en impact. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `48:50`
+- Eerlijk zijn over wat een bedrijf eist laat mensen zelf kiezen; giftig is als je iets zegt en bij aankomst wat anders blijkt. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `53:32`
+- Uber heeft een chip on the shoulder (taxivakbonden, ontslag van Travis, COVID, moeilijke IPO); dat voedt een hongerige cultuur, al sluipt soms zelfgenoegzaamheid binnen die het leiderschap bestrijdt. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `58:10`
+- Hij viert liever te weinig dan te veel: succes in een concurrerende markt voelt al als feest. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `59:44`
+- Cultuur is niet genoeg: je hebt ook een hoge talentdrempel en gedreven mensen nodig die op zoek zijn naar waarheid, plus een leiderschap dat tegenspraak toestaat. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:07:57`
 - Een bedrijf bouwen vanuit huis noemt hij onmogelijk; spontane gesprekken en ideeën ontstaan doordat het team samen op kantoor is. ⚠️ — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `12:21`
 - Tijdens COVID ontsloeg hij niemand; hij stelde dat de taak van de CEO is het bedrijf draaiend te houden en voor mensen te zorgen. Hij boekte wekelijkse FaceTime-calls en bood hulp aan met boodschappen en zorg. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `24:15`
 - Hij verwerpt de slogan 'wij zijn een familie' als transactioneel praatje, maar behandelt wie loyaal is als familie en kiest nooit geld boven mensen. Loyaliteit werkt twee kanten op. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `25:18`
@@ -221,4 +230,4 @@ afleveringen: 32
 - **Waarden in de organisatie inbedden**: Formuleer de waarden en concrete gedragingen (liefst onderzocht op prestatie) → Neem ze op in aanname en prestatiebeoordeling → Gebruik ze bij promotie → Wees consequent: wie er niet naar leeft krijgt het advies dat het bedrijf niet past, ook bij een superster — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:01:56`
 
 ## Verwant
-[[Leadership]], [[Work-life balance]], [[Hiring]], [[Entrepreneurship]], [[Parenting]], [[Remote work]], [[Resilience]], [[Product-market fit]], [[Loneliness]], [[Happiness]], [[Career]], [[Relationships]], [[Self-awareness]], [[Focus]], [[Gratitude]]
+[[Leadership]], [[Work-life balance]], [[Hiring]], [[Entrepreneurship]], [[Parenting]], [[Resilience]], [[Remote work]], [[Product-market fit]], [[Loneliness]], [[Happiness]], [[Relationships]], [[Career]], [[Self-awareness]], [[Focus]], [[Social media]]

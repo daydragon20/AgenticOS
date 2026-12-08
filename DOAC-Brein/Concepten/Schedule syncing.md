@@ -19,4 +19,4 @@ afleveringen: 1
 - **Manager bijsturen (schedule syncing)**: Plan 15 minuten met je baas → Laat je tijdkalender voor de week zien → Toon een tweede lijst met verzoeken die niet passen → Vraag welke prioriteit heeft en laat ruilen — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `25:48`
 
 ## Verwant
-[[Emotion regulation]], [[Dopamine]], [[Willpower]], [[Locus of control]], [[Trauma]], [[Procrastination]], [[Pre-commitment]], [[Timeboxing]], [[Psychological reactance]], [[Traction]], [[Ten-minute rule]], [[Reframing the trigger]], [[ADHD]], [[Prioritization]], [[Loneliness]]
+[[Exposure therapy]], [[Learned helplessness]], [[Loneliness]], [[Prioritization]], [[Internal triggers]], [[Chronic pain]], [[Burnout]], [[Distraction]], [[Confidence]], [[Sunk cost fallacy]], [[Timeboxing]], [[Trauma]], [[Ego depletion]], [[ADHD]], [[Traction]]

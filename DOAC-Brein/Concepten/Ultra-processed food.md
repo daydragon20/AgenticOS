@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 22
+afleveringen: 23
 ---
 # Ultra-processed food
 
-*Komt voor in 22 aflevering(en).*
+*Komt voor in 23 aflevering(en).*
 
 ## Hoe gasten het zien
 - Sterk bewerkt eten dat volgens Hari de aandacht schaadt door pieken en dalen in glucose en additieven. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]]
@@ -26,6 +26,7 @@ afleveringen: 22
 - Voedsel vol zout, olie en suiker dat dient als drager voor chemicaliën die overeten uitlokken. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
 - Producten met toegevoegd zout, suiker en vet die ontworpen zijn om meer te laten eten. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
 - Industrieel voedsel met te veel suiker, te weinig vezel en omega-3, emulgatoren en kleurstoffen; gekoppeld aan vrijwel elke chronische ziekte. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
+- Voedsel met additieven (emulgatoren, conserveermiddelen, gommen, kleurstoffen, zoetstoffen) dat microben schaadt en tot overeten leidt. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
 - Sterk bewerkte koolhydraten en suikers die de glucose omhoog jagen en de GKI in de risicozone brengen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 - Bewerkt voedsel zonder polyfenolen maar met toegevoegde suikers; levert in de VS 60% van de calorieën van volwassenen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -62,6 +63,9 @@ afleveringen: 22
 - **Bij prediabetes: haal twee weken lang alle ultrabewerkt voedsel uit je dieet.** — Weg met suiker en UPF is de eerste hefboom voor metabole gezondheid. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:37:31`
 - **Eet echt voedsel om je vagus en darm gezond te houden.** — De vagus brengt darmsignalen (serotonine) naar het brein. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:08:00`
 - **Eet geen voedsel dat met televisiereclame wordt verkocht.** — Echt voedsel zoals komkommer heeft geen marge voor reclamebudget. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:40:38`
+- **Kies echte yoghurt met vet en mijd 'zero fat'-producten.** — Vet is nodig en de USDA heeft zijn advies voor vetvrij gewijzigd. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `50:36`
+- **Beoordeel eten op kwaliteit, niet op calorieën.** — Caloriebeperking verhoogt honger en gewicht komt terug. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `57:22`
+- **Vermijd ultrabewerkt voedsel met hoog risico.** — Het schaadt microben en laat je ongeveer 25% meer eten. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `58:27`
 - **Streef naar de preventie- of groene zone van de GKI en bezoek de rode zone alleen af en toe.** — In de zone met lage glucose en hogere ketonen blijven de mitochondrien gezond en is het volgens de gast moeilijk om chronische ziekte of kanker te krijgen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `52:42`
 - **Vermijd sterk bewerkte koolhydraten, maisstroop met hoge fructose en snacken de hele dag.** — Ze jagen bloedsuiker en insuline omhoog en beschadigen chronisch de mitochondrien. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:16:41`
 - **Drink geen sap en wees alert op suiker.** — Hoge bloedsuiker verschuift microglia naar destructief. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `41:50`
@@ -160,6 +164,10 @@ afleveringen: 22
 - Serotonine wordt gemaakt uit tryptofaan (eieren, kip, vis), dat schaars is in ultrabewerkt eten. Serotonine voelt als 'goed, ik hoef niet meer'; dopamine als 'goed, ik wil meer'. Mensen met veel UPF zijn dus eerder prikkelbaar en eenzaam. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:06:26`
 - Als je gestrest bent (geld, tijd) is het moeilijk om UPF te laten staan; verwacht niet dat gewicht verbetert zolang je dieet niet verandert. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:18:55`
 - Individuele wilskracht is niet genoeg omdat de industrie suiker onvermijdelijk maakt; beleid moet toegang tot echt eten mogelijk maken, bijvoorbeeld frisdrank van SNAP af en het bespaarde geld besteden aan groenten, vezels en water. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:25:06`
+- Calorieën zijn een slechte maat: caloriebeperking werkt voor de meeste mensen niet omdat honger stijgt (zoals GLP-1-medicijnen laten zien) en gewicht terugkomt. Kies hele voedingsmiddelen met de oorspronkelijke structuur. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `57:22`
+- Additieven (emulgatoren, conserveermiddelen, gommen, kleurstoffen, smaakstoffen, kunstmatige zoetstoffen) zijn gemaakt om je te misleiden en schaden microben die dat nooit eerder in de natuur tegenkwamen. Zoe gebruikt nu een schaal nul/mild/matig/hoog risico. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `58:27`
+- Ultrabewerkt voedsel is hyperpalatabel en vraagt weinig kauwen (wit brood, chips lossen op); studies laten zien dat je er ongeveer 25% meer van eet. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:00:28`
+- Ongeveer 30% denkt gluten niet te verdragen maar slechts 1% moet het strikt mijden; klachten komen vaak door emulgatoren, kleurstoffen en andere toevoegingen in goedkope sandwiches. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:03:35`
 - Moderne leefomgeving (veel bewerkte koolhydraten, inactiviteit, stress, slechte slaap, blootstelling aan carcinogenen) beschadigt chronisch de mitochondrien bij mensen die genetisch nog paleolithisch zijn; dat verklaart hogere kankerpercentages in rijke landen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `30:27`
 - Besluitvorming hangt af van de prefrontale cortex (de volwassene in de kamer) die de impulsieve amygdala remt; ontsteking verzwakt die controle. Het wereldwijde ultrabewerkte dieet verhoogt ontsteking en dus mogelijk impulsief, eigenbelang-gedreven gedrag. ⚠️ — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `38:15`
 - Verborgen suiker: barbecuesaus en balsamicoglazuur 40 tot 50% suiker, een vetvrije Franse dressing 35%; 'vetvrij' of 'glutenvrij' op het etiket zegt niets over gezondheid. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `47:31`
@@ -172,4 +180,4 @@ afleveringen: 22
 - **Supermarktprotocol Jenny en Dave**: Ga niet hongerig naar binnen → Blijf aan de buitenrand (groente, vlees, zuivel, koelvak) → Beschouw alles met etiket als waarschuwing → Suiker in de eerste drie ingrediënten betekent dessert → Vermijd de middengangen en eindschappen — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:19:26`
 
 ## Verwant
-[[Exercise]], [[Sleep]], [[Gut microbiome]], [[Insulin resistance]], [[Intermittent fasting]], [[Ketogenic diet]], [[Dopamine]], [[Cortisol]], [[Satiety]], [[Fiber]], [[Addiction]], [[GLP-1]], [[Fasting]], [[Insulin]], [[Mitochondria]]
+[[Exercise]], [[Sleep]], [[Gut microbiome]], [[Insulin resistance]], [[Ketogenic diet]], [[Intermittent fasting]], [[Dopamine]], [[Cortisol]], [[Fiber]], [[Depression]], [[Satiety]], [[Addiction]], [[GLP-1]], [[Fasting]], [[Insulin]]

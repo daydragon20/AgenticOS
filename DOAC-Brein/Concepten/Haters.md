@@ -17,4 +17,4 @@ afleveringen: 1
 - Voor een people pleaser is haat het ergste. Je kunt niet iedereen aanspreken; veranderen voor haters laat de oorspronkelijke fans haken en leidt tot zelfhaat. Hij citeert de Beastie Boys: wees jezelf en je valt nooit. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:04:09`
 
 ## Verwant
-[[Mental health]], [[Authenticity]], [[Parenting]], [[Work ethic]], [[Grief]], [[Creativity]], [[Money]], [[Goal setting]], [[Parental support]], [[Resilience]], [[Longevity]], [[Communication]], [[Persistence]], [[Rejection]], [[Obsession]]
+[[Parenting]], [[Money]], [[Rejection]], [[Self-belief]], [[Obsession]], [[People pleasing]], [[Grief]], [[Mental health]], [[Parental support]], [[Authenticity]], [[Work ethic]], [[Longevity]], [[Persistence]], [[Resilience]], [[Communication]]

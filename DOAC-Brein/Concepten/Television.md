@@ -12,4 +12,4 @@ afleveringen: 1
 - Vertrouw op je gevoel en doe onconventionele dingen; tv bleek een krachtig middel om vraag te creeren. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `56:59`
 
 ## Verwant
-[[Responsibility]], [[Creativity]], [[Depression]], [[Persuasion]], [[Courage]], [[Rehabilitation]], [[Negotiation]], [[Sunk cost]], [[Authenticity]], [[Fame]], [[Workaholism]], [[Curiosity]], [[Mentorship]], [[Teamwork]], [[Debt]]
+[[Parenting]], [[Consumer perspective]], [[Courage]], [[Talent scouting]], [[Passion]], [[Emotions]], [[Mentorship]], [[Patience]], [[Curiosity]], [[Teamwork]], [[Persistence]], [[Differentiation]], [[Music industry]], [[Politeness]], [[Work-life balance]]

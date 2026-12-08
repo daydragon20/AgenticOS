@@ -21,4 +21,4 @@ afleveringen: 2
 - Steven ziet bij drukke ondernemers vaak 'acts of service' als liefdestaal (kleine hulp als je het druk hebt); Brady's man toont liefde door elke dag koffie te brengen na het uitlaten van de hond. ⚠️ — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `1:04:27`
 
 ## Verwant
-[[Independence]], [[Work-life balance]], [[Resilience]], [[Generational trauma]], [[Online harassment]], [[Trust]], [[Codependency]], [[Contentment]], [[Workaholism]], [[Parenting]], [[Stereotyping]], [[Anxiety]], [[Ego]], [[Failure]], [[Social media]]
+[[Independence]], [[Work-life balance]], [[Resilience]], [[Parenting]], [[Money]], [[Trust]], [[Stereotyping]], [[Self-awareness]], [[Imposter syndrome]], [[Online harassment]], [[Failure]], [[Workaholism]], [[Contentment]], [[Anxiety]], [[Social media]]

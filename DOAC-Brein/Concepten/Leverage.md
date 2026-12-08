@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 16
 ---
 # Leverage
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het verschil tussen wat je erin stopt en wat eruit komt; vormen zijn arbeid, media, kapitaal en technologie. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]]
@@ -12,11 +12,15 @@ afleveringen: 12
 - Lenen om meer te kopen; versterkt winst en verlies en is de oorzaak van veel verliezen. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]]
 - Het profiel van wat iemand motiveert, ergert of nodig heeft, waarmee je invloed kunt uitoefenen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
 - Het verschil tussen wat je erin stopt en wat eruit komt: arbeid, media, kapitaal en technologie. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
+- Faam, kapitaal, databases, distributie, partnerschappen of ondernemen in plaats van een baan: wat je op de power law zet. — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]]
 - Hoe meer output per tijdseenheid; het logo van Acquisition.com is een hefboom met supply en demand. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
 - Je vaardigheid of gereedschap vergroten (sneeuwblazer, flebotomist) zodat je per uur meer verdient. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]]
 - Schulden zijn volgens Pabrai de grootste enkele oorzaak waarom bedrijven omvallen. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]]
 - Meer bereiken per minuut door de juiste mensen te kiezen en te orkestreren, niet door harder te werken. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
 - Lenen om een groter bezit te kopen, wat rendement vergroot maar ook risico. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
+- Een sterke reden waardoor verandering een must wordt in plaats van een should. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]]
+- Met 20% eigen inbreng profiteer je van de waardestijging van het hele huis, wat het rendement op je inleg vergroot. — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]]
+- Lenen om te beleggen verbetert op papier de verwachte uitkomst maar kan alles kosten en is stressvol. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]]
 - Lenen tegen gestegen vermogen als onderpand; stuwt de opgang en versnelt de val. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 
 ## Advies
@@ -26,10 +30,13 @@ afleveringen: 12
 - **Gebruik geen leverage in crypto.** — Hefboom is hoe mensen alles verliezen; alleen houden en bijkopen levert al een goed resultaat op. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:32:12`
 - **Bouw een profiel van de ander: wat drijft hem, wat zijn zijn problemen en grieven.** — Zonder motivatie en zwaktes kun je niemand overtuigen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `17:27`
 - **Maak een lijst van je vaardigheden en koppel die aan de meest winstgevende sectoren.** — Dezelfde vaardigheid levert veel meer op bij een klant met hoge marges. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `26:06`
+- **Kies power-law kansen met leverage boven bell-curve kansen.** — Wie binnen de bell curve blijft, verschuift alleen incrementeel. — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `1:00:29`
+- **Definieer je officiele capaciteit en rek terug naar het aantal benodigde leads.** — Je speelt je eigen spel en bent niet afhankelijk van andermans regels. — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `1:03:35`
 - **Investeer in leverage op je actieve inkomen.** — Voor mensen onder 10-25 duizend dollar is dat het hoogste rendement. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `36:41`
 - **Neem geen schulden voor je bedrijf en bouw uit eigen kasstroom.** — Leverage is de belangrijkste faalreden bij bedrijven. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:33:11`
 - **Leverage jezelf via anderen.** — Je hebt een capaciteitslimiet; het gaat om meer uit een minuut halen, niet om harder werken. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:05:18`
 - **Leen nooit zwaar tegen volatiele crypto.** — Bij een daling van 70 procent volgt liquidatie. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `30:10`
+- **Zoek een hefboom die verandering een must maakt.** — Verandering is geen kwestie van kunnen maar van sterke redenen. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:16:58`
 - **Vermijd risicovolle gehefelde producten als onervaren belegger.** — Zwakke handen met schuld zijn teken van een zeepbel. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `14:39`
 
 ## Inzichten
@@ -49,6 +56,15 @@ afleveringen: 12
 - Vier soorten hefboom (arbeid, media, kapitaal, technologie) kun je stapelen; de grote bedrijven maxen ze allemaal. Het gaat ook om hoeveel van elk. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `24:32`
 - Kapitaal heeft zelf ook niveaus: eerst familie en vrienden, dan institutionele geldschieters, dan publiek geld (beurs). Hetzelfde werk, meer nullen. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `25:04`
 - Een lening tegen aandelen wordt niet belast; als de koers daalt verkoopt de bank een deel. Slimme mensen gaan failliet door te veel te lenen, dus het is risicovol. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `41:34`
+- Technologie bepaalt de economische basis: na de financiele crisis van 2009 zag Priestley dat de macht van instituties naar individuen verschoof, omdat iedereen nu met een telefoon kan publiceren en bouwen zonder bureaucratie. — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `14:24`
+- Onderscheid bell-curve kansen (iedereen verdient ongeveer hetzelfde, zoals NHS-artsen) van power-law kansen (geen plafond, zoals spreker, YouTuber of vriend van een miljardair); onderzoek vooral kansen met hefboom. — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `59:23`
+- Het aandeel van de wereld met snel internet steeg volgens hem van 28% in 2010 naar 70% in 2025; je hebt dus miljarden potentiele klanten maar ook miljarden concurrenten, en wie de nieuwe regels volgt kantelt dat naar de klantenkant. ⚠️ — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `1:02:02`
+- Verdedig je tegen concurrentie door je eigen spelregels te stellen: bepaal je officiele capaciteit (bijv. 600 klanten per jaar), je conversie (1 op 66) en dus je doel (49.000 betrokken mensen). — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `1:03:35`
+- Priestley pleit voor lage belastingen als weg naar de hoogste belastingopbrengst in een wereld waarin mensen kunnen verhuizen; de top 1% betaalt volgens hem 30% van de belasting. ⚠️ — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `1:21:14`
+- Het afschaffen of verlagen van ondernemersaftrek (Entrepreneurs' Relief: 10% op eerste 10 miljoen, nu op eerste 1 miljoen) maakt starten en investeren onaantrekkelijk; hij noemt dat de reden voor een exodus van 10.000 miljonairs uit het VK. ⚠️ — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `1:22:15`
+- Vermogensongelijkheid komt deels door technologie: twee lopers, een op de fiets (met technologie) en een te voet, werken even hard maar de eerste is veel sneller; zo ontstaan twee systemen naast elkaar, zoals Dickens bij de industrialisatie beschreef. — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `1:27:00`
+- Maak onderscheid tussen rijken en armen die waarde creeren en die die waarde onttrekken (rent seekers); belast bijvoorbeeld het stapelen van dure activa om te verhuren, en maak investeren in startups makkelijk. ⚠️ — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `1:29:05`
+- De VS is volgens hem de sterkste positie: energie- en voedselonafhankelijk, natuurlijke grenzen, eigen buren die vriendelijk zijn, de meeste technologie en universiteiten. ⚠️ — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `1:33:46`
 - Iedereen ruilt tijd voor geld; het gaat erom de hoogste return op tijd te halen. Een bedrijf heeft drie niveaus: aandacht trekken, aandacht converteren, leveren, en op elk niveau wil je zoveel mogelijk leverage. Supply en demand plus leverage zijn de basis van Acquisition.com. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `20:34`
 - Passief inkomen is een continuum; beginners zonder kapitaal krijgen meer rendement door actief inkomen te vergroten, en rijke mensen met enorm actief inkomen kijken pas later naar passief. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `35:07`
 - Beste investering met minder dan 10-25 duizend dollar is leverage op actief inkomen: nieuwe vaardigheden (flebotomist: ongeveer 25 dollar per uur) of een machine (sneeuwblazer) die inkomen verdubbelt of verdrievoudigt. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `36:41`
@@ -58,6 +74,13 @@ afleveringen: 12
 - Een hypotheek is front-geladen: bij 500.000, 20 procent aanbetaling, 6,5 procent en 30 jaar (2.500 per maand) gaat de eerste 20 jaar meer dan de helft naar rente; herfinancieren herstart dat. Behandel een huis als uitgave, niet als investering. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:15:14`
 - Goede schuld bestaat maar leverage brengt veel risico; een 20 procent aanbetaling met een 80 procent hypotheek is leverage waarbij een verdubbeling van de woning een veelvoud van je inleg oplevert. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:19:21`
 - Staken van Ethereum geeft ongeveer 4 procent per jaar rente, maar het risico zit in de prijs van het token en in duurmismatches bij staking-bedrijven; een lening tegen crypto kan binnen minuten maar vergroot het liquidatierisico. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:21:25`
+- Verandering vraagt hefboom: iets dat je belangrijker vindt dan je huidige gedrag. Verandering is nooit een kwestie van vermogen maar van sterke genoeg redenen. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:16:58`
+- Bij een cliente die niet wilde veranderen werkte alleen de consequentie die haar het diepst raakte; je moet per persoon ontdekken wat verandering een must maakt. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:18:30`
+- Blijvende verandering vraagt veranderde drijfveren en waarden, gebeurt in een veranderde bewustzijnstoestand (hypnose-achtig) en moet daarna getraind worden zoals een gewoonte. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:20:34`
+- Met een hypotheek van 80% krijg je hefboom: een woning van 200k die verdubbelt levert 200k winst op 40k inleg, dus vijf keer rendement; in de VS is winst op de eigen woning deels belastingvrij. Volgens Bach is een vergelijking met aandelenrendement daardoor niet appels met appels. ⚠️ — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `28:24`
+- Succesverhalen over huizen die 6x in waarde stegen komen door leverage, dalende rente, immigratie en schaarste; in Canada zijn prijzen sinds 2021 sterk gedaald en dat is niet wat je elke keer moet verwachten. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `41:51`
+- Rijken lenen tegen hun aandelen zonder belasting, maar dat is risicovol door margin calls als de koers daalt. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `46:05`
+- Lenen om te beleggen verbetert op papier de verwachte uitkomst maar is stressvol en kan alles kosten; het hangt af van doelen en situatie. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `01:24:12`
 - Een zeepbel ontstaat als een revolutionaire technologie investeerders aantrekt die de prijs vergeten en lenen om mee te doen; bij het springen werkt de collateral in omgekeerde richting. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `04:06`
 - Een teken van een zeepbel is dat aandelen in zwakke handen zijn: onervaren beleggers met schuld of gehefelde ETF's. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `14:39`
 - Zoals een professor vroeger 200 studenten per jaar bereikte (4.000 in 20 jaar) en nu 4.000 per seconde, versterkt technologie intellect en creativiteit; 'niet harder werken tegen de robots maar de technologie gebruiken'. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `58:52`
@@ -66,6 +89,8 @@ afleveringen: 12
 - **Gym Launch licentie-verkoop (hoe het ontstond)**: Neem je interne trainings- en sales-materiaal → Maak een white-label landingspagina voor de gym → Licentieer geteste advertenties (video's en teksten) en leer ze die te draaien → Verkoop het pakket (6.000 tot 12.000 dollar in het begin) → Laat de gym zelf de verkoper en consulten doen, zodat hun marge hoog is — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `28:39`
 - **Crypto beginnen en veilig houden (Pal's route)**: Open een account bij een grote aanbieder (Coinbase, Kraken, Gemini, crypto.com) of via je digitale bank/PayPal. → Begin met Bitcoin, met een bedrag waarvan je een daling van 60-70% kunt verdragen. → Stort elke maand een vast bedrag ongeacht de prijs. → Verplaats later naar een hardwarewallet; bewaar de seed phrase van 24 woorden op meerdere plaatsen, ook in verschillende landen. → Houd 80-90% in Bitcoin/Ethereum/Solana, geen hefboom, hooguit 10% speculatie. → Haal om de ~4 jaar (bij pieken) een deel eruit voor je lifestyle bank. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:22:50`
 - **De werving van een bron (recruitment cycle)**: Bepaal welke informatie nodig is en waar die zit → Spot en richt je op iemand met toegang → Ontwikkel de relatie door te luisteren en mee te bewegen met zijn interesses → Zoek zijn motivatie en zwaktes (geld, erkenning, noodsituatie) → Werf hem en run de relatie, besef dat er een klok tikt — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `06:21`
+- **Officiele capaciteit rekenen**: Bepaal hoeveel klanten dit jaar een fantastisch jaar zijn (bijv. 600) → Bepaal conversie van lead naar klant (1 op 66) → Reken terug: aantal te betrekken mensen (ca. 49.000) → Vier het jaar als je dit haalt — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `1:03:35`
+- **Verandering in volgorde: state, story, strategy**: Zet jezelf in een sterke toestand → Herschrijf het verhaal dat je tegenhoudt → Kies daarna de strategie → Zoek hefboom zodat verandering een must is en conditioneer het — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `47:20`
 
 ## Verwant
-[[Artificial intelligence]], [[Compound interest]], [[Diversification]], [[Hiring]], [[Inflation]], [[Dollar cost averaging]], [[Bitcoin]], [[Entrepreneurship]], [[Index fund]], [[Sales]], [[Skill stacking]], [[Resilience]], [[Networking]], [[Mentorship]], [[Passive income]]
+[[Compound interest]], [[Artificial intelligence]], [[Diversification]], [[Index fund]], [[Hiring]], [[Inflation]], [[Resilience]], [[Product-market fit]], [[Cryptocurrency]], [[Asset allocation]], [[Entrepreneurship]], [[Bitcoin]], [[Dollar cost averaging]], [[Skill stacking]], [[Sales]]

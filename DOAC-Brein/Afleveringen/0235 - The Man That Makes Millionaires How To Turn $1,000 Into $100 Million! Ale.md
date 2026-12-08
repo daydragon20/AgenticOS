@@ -223,3 +223,17 @@ Hormozi vertelt hoe hij van een baan waar hij niet meer wakker wilde worden, via
 
 ## Concepten
 [[Value equation]], [[Offer]], [[Leverage]], [[Skill stacking]], [[Sales]], [[Deliberate practice]], [[Negative motivation]], [[Input-output thinking]], [[Impulse control]], [[Finite and infinite games]], [[Expectation]], [[Hedonic adaptation]], [[Niche]], [[Market selection]], [[Scarcity and urgency]], [[Flow]], [[Capital]], [[Autonomy]], [[Resilience]], [[Empathy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Ga door pijn heen]] *(4 afl.)*
+- [[Boosheid als brandstof]] *(3 afl.)*
+- [[Kies bewust voor verandering]] *(2 afl.)*
+- [[Markt waar je vaardigheid schaars is]] *(3 afl.)*
+- [[Eindig versus oneindig spel]] *(3 afl.)*
+- [[Succesfactoren van ondernemers]] *(2 afl.)*
+- [[Verwachtingen beheren]] *(2 afl.)*
+- [[Richting boven perfect plan]] *(2 afl.)*
+- [[Verwachtingen expliciet maken]] *(2 afl.)*
+- [[Ambachtsman of ondernemer kiezen]] *(2 afl.)*
+- [[Waardevergelijking]] *(2 afl.)*
+- [[Vier soorten hefboom]] *(2 afl.)*

@@ -13,4 +13,4 @@ afleveringen: 1
 - Niveau 3, zelfnarratief: het verhaal dat je over jezelf vertelt, creëert je ervaring. Redemption-narratieven (ik overwin alles met grit) tegenover contamination-narratieven (ik ben slachtoffer van pech). Het gaat meer om het kader dan om de feiten, en het is te veranderen via veilig gesprek. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `1:19:23`
 
 ## Verwant
-[[Dopamine]], [[Small talk]], [[Vulnerability]], [[Luck]], [[Locus of control]], [[Archetype]], [[Dream building]], [[Curiosity]], [[Loneliness]], [[Introversion]], [[Behavioral interviewing]], [[Warmth and competence]], [[Information gap]], [[Boundaries]], [[Redemption narrative]]
+[[Conversation]], [[Self-narrative]], [[Redemption narrative]], [[Warmth and competence]], [[Boundaries]], [[Introversion]], [[Curiosity]], [[Loneliness]], [[Vulnerability]], [[Luck]], [[Charisma]], [[Growth mindset]], [[Eye contact]], [[Active listening]], [[Dream killing]]

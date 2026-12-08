@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 65
+afleveringen: 67
 ---
 # Therapy
 
-*Komt voor in 65 aflevering(en).*
+*Komt voor in 67 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een neutrale buitenstaander kan helderheid geven; Joe noemt sport zijn therapie en deed een sessie. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
@@ -59,6 +59,7 @@ afleveringen: 65
 - Therapie helpt hem prioriteiten te herordenen, minder te piekeren en opgekropte zaken kwijt te raken; geen zwakte maar kracht. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - Noah zag therapie als een manier om zichzelf te leren kennen en ziet gesprekken met ouderen, vrienden of een partner als verwante vormen. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]]
 - Geeft perspectief, geen vergetelheid; hardop vertellen aan een neutrale derde helpt. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
+- Een hulpmiddel om je innerlijk te inventariseren; niet te lang blijven hangen maar vooruit. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]]
 - Hij vond therapie te zelfreferentieel en vreesde dat het stimuleert om anderen of het verleden de schuld te geven, waardoor je regie over je eigen leven opgeeft. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Therapie is geen eenmalige oplossing maar werk dat je altijd moet blijven doen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 - Een neutrale luisteraar die met een paar vragen helpt je eigen problemen op te lossen en je verantwoordelijk houdt. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
@@ -137,6 +138,8 @@ afleveringen: 65
 - **Leer je gevoelens te voelen en te benoemen, niet alleen te analyseren.** — Intellectueel begrijpen is niet genoeg; voelen bepaalt hoe je reageert. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:57:42`
 - **Praat over wat je dwarszit, met een therapeut of vertrouwde persoon, en zeg het hardop.** — Demonen kun je niet wegpraten; hardop zeggen geeft perspectief. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:39:55`
 - **Praat met een vertrouwd persoon als je het moeilijk hebt, ook al voelt het ontmannend.** — Wie zwijgt wordt eenzaam; emotie leren voelen helpt je zelf. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:59:25`
+- **Zoek hulp (coaching, therapie) om pantser af te leggen.** — Het pantser is soms overlevingsstrategie en lastig alleen af te leggen. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:39:00`
+- **Pak gevoelens uit en verwerk ze zo snel mogelijk.** — Wat je in een doos stopt neemt later het stuur over. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `1:16:50`
 - **Stop niet met therapie en mentale routines zodra je je beter voelt.** — Mentale gezondheid is dagelijks werk, geen eenmalige genezing. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `18:16`
 - **Zoek hulp en praat erover, ook als het zwak voelt.** — Wat eerst zwak voelde bleek achteraf kracht. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `20:18`
 - **Zoek hulp via therapie als je vastzit, zeker als je een ander wilt helpen.** — Mensen lossen veel problemen zelf op door ze uit te spreken. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `50:08`
@@ -274,6 +277,8 @@ afleveringen: 65
 - Hardop zeggen wat je jezelf niet kon geloven te zeggen (in therapie) is verlichtend; een goede therapeut luistert en geeft perspectief zonder te oordelen. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:40:27`
 - Hij interpreteerde zijn vaders bezorgdheid over zijn SEAL-plan als ongeloof in hem; dat werd jarenlang een motivatie ('wil niet horen dat ik het niet gehaald heb') en pas via therapie ontdekte hij dat zijn vader bezorgd was en dacht dat zijn zoon hem niet mocht; ze hebben zich hersteld. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:44:36`
 - Emotie leren voelen is niet alleen voor je partner maar voor jezelf: iemand die zijn verdriet niet voelt, laat het als woede naar buiten komen (verhaal over Kumail Nanjiani en een T-shirt na een autoongeluk van zijn vader). — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:02:03`
+- Ze ziet therapie als een nuttig hulpmiddel, bij de juiste therapeut, naast meditatie als manier om innerlijke inventaris te maken. Niet te lang blijven hangen: je moet vooruit. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `1:14:43`
+- Dingen wegstoppen werkt niet: wat je voor jezelf verbergt beïnvloedt je beslissingen onbewust, dus pak het uit en liefst zo dicht mogelijk bij het moment zelf. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `1:16:50`
 - Hij vond therapie niet fijn omdat het te zelfreferentieel aanvoelde en uitnodigde om anderen, het verleden of zijn moeder de schuld te geven, wat hem het gevoel gaf regie op zijn leven weg te geven. Hij zegt zelf dat dit geen kritiek op therapie in het algemeen is. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `15:24`
 - Toen hij zich beter ging voelen stopte hij met de dingen die hij in therapie leerde, waarna het gevoel terugkwam; hij beseft nu dat therapie geen oplossing is maar continu werk. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `12:00`
 - De eerste duidelijke klachten (emotioneel, wisselende dagen) begonnen drie à vier jaar geleden na een verloren titelgevecht; dat bracht hem naar therapie. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `17:15`
@@ -295,4 +300,4 @@ afleveringen: 65
 - **Ochtendroutine voor mentaal herstel**: Sta vroeg op → Lees iets → Schrijf in je dagboek → Drink koffie en zit rustig → Doe iets moeilijks in de ochtend — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `18:16`
 
 ## Verwant
-[[Resilience]], [[Social media]], [[Parenting]], [[Grief]], [[Trauma]], [[Authenticity]], [[Anxiety]], [[Creativity]], [[Addiction]], [[Relationships]], [[Vulnerability]], [[Boundaries]], [[Self-awareness]], [[Happiness]], [[Depression]]
+[[Resilience]], [[Parenting]], [[Social media]], [[Grief]], [[Authenticity]], [[Trauma]], [[Relationships]], [[Anxiety]], [[Vulnerability]], [[Creativity]], [[Boundaries]], [[Self-awareness]], [[Addiction]], [[Happiness]], [[Depression]]

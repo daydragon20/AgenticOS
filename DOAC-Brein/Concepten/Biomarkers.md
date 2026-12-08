@@ -22,4 +22,4 @@ afleveringen: 2
 - **Basis-labtest en gentest**: Laat een glycemisch profiel (glucose, HbA1c, insuline) doen. → Laat een hormoonpanel doen met DHEA en SHBG. → Laat nutriënten testen: D3, magnesium, kalium, B12. → Doe eenmalig een methyleringstest op MTHFR, MTR, MTRR, AHCY en COMT. → Supplementeer op de gevonden tekorten en test opnieuw. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `11:57`
 
 ## Verwant
-[[Strength training]], [[Purpose]], [[Insulin resistance]], [[Loneliness]], [[Longevity]], [[Cholesterol]], [[Mitochondria]], [[Sleep]], [[GLP-1]], [[Attachment style]], [[Psychedelics]], [[Artificial sweeteners]], [[Sarcopenia]], [[AMPK]], [[Willpower]]
+[[Loneliness]], [[Insulin resistance]], [[Purpose]], [[GLP-1]], [[Mitochondria]], [[Cholesterol]], [[Sleep]], [[Longevity]], [[Strength training]], [[Artificial sweeteners]], [[Psychedelics]], [[Meditation]], [[Cooking]], [[Stress]], [[Attachment style]]

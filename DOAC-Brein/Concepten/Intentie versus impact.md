@@ -16,4 +16,4 @@ afleveringen: 1
 - Zijn publieke uitspraak die de Joodse gemeenschap kwetste, leerde hem dat intenties niets betekenen als je mensen pijn doet. Hij moest erin blijven zitten, moeilijke gesprekken voeren en leren, wat zijn kennis en relaties verbeterde. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `32:13`
 
 ## Verwant
-[[Teambuilding]], [[Vooroordeel]], [[Identiteit]], [[Veiligheid]], [[Therapie]], [[Roem]], [[Carrière]], [[Shadow work]], [[Mentorschap]], [[Relatie]], [[Geld]], [[Zelfvertrouwen]], [[Hechting]], [[Manifesteren]], [[Geluk]]
+[[Geld]], [[Controle]], [[Ouderlijke invloed]], [[Geluk]], [[Mentale gezondheid]], [[Impostersyndroom]], [[Trigger]], [[Empathie en begrip]], [[Vergeving]], [[Teambuilding]], [[Zelfkennis]], [[Luisteren]], [[Shadow work]], [[Manifesteren]], [[Cancel culture]]

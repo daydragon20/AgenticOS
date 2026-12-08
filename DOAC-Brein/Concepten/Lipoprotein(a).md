@@ -1,19 +1,20 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Lipoprotein(a)
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - Genetische lipide-risicomarker; ongeveer 1 op 10 mensen heeft een verhoogd niveau. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]]
 
 ## Advies
 - **Laat vroeg je lipidenmarkers meten (Lp(a) en ApoB) en kijk naar familiegeschiedenis.** — Het levenslange risico op hartziekte is veel hoger dan het 10-jaarsrisico doet vermoeden. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `13:06`
+- **Laat Alzheimer-markers in bloed testen (p-tau 217, amyloid beta) en meet lipoproteïne(a).** — Vroege opsporing. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:26:55`
 
 ## Inzichten
 - Ongeveer 1 op 10 mensen heeft een verhoogde Lp(a) (en ApoB is ook eenvoudig te meten); vroege meting laat zien of je levenslang risico hoog is, ook als het 10-jaarsrisico bijna nul is. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `13:06`
 
 ## Verwant
-[[Alcohol]], [[Sarcopenia]], [[Trauma]], [[Lifespan]], [[ApoB]], [[Zone 2 training]], [[Insulin resistance]], [[Muscle mass]], [[Beweging & sport]], [[Hazard ratio]], [[Eiwit]], [[Stability]], [[Compound interest]], [[Muscle strength]], [[Healthspan]]
+[[Zone 2 training]], [[VO2 max]], [[Compound interest]], [[Beweging & sport]], [[Healthspan]], [[Rucking]], [[Atherosclerosis]], [[ApoB]], [[Insulin resistance]], [[Muscle mass]], [[Eiwit]], [[Cardiorespiratory fitness]], [[Eulogy virtues]], [[Muscle strength]], [[Calorierestrictie]]

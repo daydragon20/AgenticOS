@@ -1,18 +1,21 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # AI regulation
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Regels die bedrijven dwingen maatschappelijk nuttig te zijn voor winst; Europese regels sluiten militair gebruik uit. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
+- Overheidsingrijpen zoals verplichte risico-evaluaties en aansprakelijkheidsverzekering. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]]
 - Overheidsregels voor AI-ontwikkeling; de gast wil transparantie en tijdelijke stop op training. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - Wetgeving en toezicht op AI-bedrijven; Zitron wil aansprakelijkheid en rechtszaken, Soares chiptoezicht en een verdrag. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]]
 
 ## Advies
 - **Oefen druk uit op je overheid om AI-bedrijven te dwingen aan veiligheid te werken.** — Individuele acties hebben weinig effect, net als plastic scheiden bij klimaat; wetgeving beslist. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:19:09`
+- **Verspreid je kennis over AI-risico's naar je omgeving en overweeg politieke actie.** — Regeringen luisteren deels naar publieke opinie en dat is de factor die de race kan veranderen. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `1:20:01`
+- **Voer bij overheden verplichte AI-aansprakelijkheidsverzekering en risico-evaluaties in.** — Prikkelt eerlijke risicoschatting en veiligheidsinvesteringen. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `1:12:14`
 - **Neem AI-risico's serieus en praat erover met anderen.** — Het kernprobleem is dat mensen het nog niet serieus nemen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `1:49:47`
 - **Vraag politieke kandidaten naar hun mening over AI en stem op wie het beste standpunt heeft.** — Het is volgens de gast het belangrijkste dat er in ons leven gebeurt. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `1:51:19`
 - **Informeer jezelf in plaats van je kop in het zand te steken, en lees de aanbevolen bronnen.** — AI wordt overal, ook in carriere en leven. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `1:58:08`
@@ -29,6 +32,11 @@ afleveringen: 3
 - Regulering is er juist om bedrijven te beletten winst te maken ten koste van de samenleving; het aanbevelen van steeds extremere inhoud is een bekend probleem waar politici op kunnen ingrijpen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `22:16`
 - Vertragen van AI is onrealistisch: concurrentie tussen landen en bedrijven versnelt alles, en als de VS vertraagt doet China dat niet. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `38:15`
 - Gewone mensen kunnen weinig doen, vergelijkbaar met plastic scheiden bij klimaatverandering; wat telt is druk op overheden om bedrijven te dwingen AI-veiligheid serieus te nemen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:18:37`
+- Landen die niet VS of China zijn kunnen toch invloed uitoefenen: samen investeren in technisch onderzoek (zoals LawZero) en voorbereiden op verificatiemechanismen in software en hardware zodat verdragen op controle in plaats van vertrouwen rusten. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `31:28`
+- Een verplichte aansprakelijkheidsverzekering geeft een derde partij een belang om risico eerlijk te schatten (te hoog prijzen verliest klanten, te laag kost geld bij rechtszaken) en prikkelt bedrijven tot veiligheid. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `1:12:14`
+- Nationale veiligheid kan de race remmen: AI wordt een strategisch bezit en CBRN-risico's groeien, waardoor overheden meer zeggenschap zullen eisen; een VS-China-verdrag vereist dan vooral wederzijdse verificatie. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `1:13:47`
+- Risico-evaluaties van modellen (bijvoorbeeld cyber, CBRN en modelautonomie) moeten in de tijd worden bijgehouden; GPT-5 scoorde hoger dan o1 en de EU dwingt eigen evaluaties af. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `1:20:33`
+- Het aantal Amerikanen dat overheidsingrijpen wil is volgens Bengio (zonder bron gezien) 95%, en het gevoel van zorg steeg van circa 70% twee jaar geleden; het wordt een tweepartijen-onderwerp. ⚠️ — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `1:36:25`
 - De gast wijst er op dat overheden sneller en harder ingrepen dan verwacht, onder meer exportcontroles op Mythos en een bedreiging van Anthropic met de Defense Production Act; ook is Anthropic van tweede naar eerste plaats gestegen, waarschijnlijk door talent en strategie, niet door meer middelen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `37:38`
 - Anthropic zegt en doet volgens de gast eerder dingen die hun omzet en macht kosten (bijvoorbeeld het conflict met het Department of War), maar niemand van deze CEO's zou zoveel macht mogen hebben. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `43:52`
 - Twee stralen van hoop: als de wereld wakker wordt kunnen regels en internationale verdragen de prikkels veranderen; en CEO's kunnen vrijwillig stoppen als ze duidelijk bewijs zien dat hun AI niet te vertrouwen is (zoals in het keuzepunt van AI 2027). — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `45:24`
@@ -52,5 +60,9 @@ afleveringen: 3
 - Alle AI-labs bestaan volgens Soares omdat de oprichters elkaar niet vertrouwen: Musk stapte in omdat hij Google niet vertrouwde, vertrok bij OpenAI omdat hij het bestuur niet vertrouwde, Dario vertrok om Anthropic te beginnen. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `2:16:14`
 - Zitron: de echte regulering nu is compute afknijpen en mensen aansprakelijk stellen voor 'felony hacking'; als de industrie vertraagt is er het probleem van 1,3 biljoen dollar aan compute-verplichtingen, dat in het gesprek niet aan bod kwam. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `2:18:52`
 
+## Protocollen
+- **Risico-evaluatie van frontier AI volgen**: Laat bedrijven per risicocategorie (cyber, CBRN, modelautonomie) zelf evalueren → Huur externe onafhankelijke organisaties in voor evaluaties → Volg de uitkomsten per modelgeneratie (bijvoorbeeld o1 naar GPT-5) in de tijd → Maak de trend zichtbaar voor het publiek en beleidsmakers — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `1:20:33`
+- **Verdragen op basis van wederzijdse verificatie**: Bereid technische maatregelen in software en hardware voor die verifieerbaar maken wat de ander ontwikkelt → Laat andere rijke landen onderzoek en voorbereiding financieren → Wacht tot publieke opinie in VS en China verschoven is → Teken dan snel een verdrag dat op controle rust in plaats van vertrouwen — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `33:34`
+
 ## Verwant
-[[Superintelligence]], [[Neural network]], [[Existential risk]], [[AI alignment]], [[Technological unemployment]], [[Recursive self-improvement]], [[Job displacement]], [[Creativity]], [[Echo chamber]], [[Purpose]], [[Lethal autonomous weapons]], [[Knowledge distillation]], [[Cyber attack]], [[Universal basic income]], [[Work-life balance]]
+[[Superintelligence]], [[AI alignment]], [[Neural network]], [[Existential risk]], [[AI safety]], [[Race dynamics]], [[Concentration of power]], [[Technological unemployment]], [[Recursive self-improvement]], [[Lethal autonomous weapons]], [[Subjective experience]], [[Purpose]], [[Capitalism]], [[Cyber attack]], [[Work-life balance]]

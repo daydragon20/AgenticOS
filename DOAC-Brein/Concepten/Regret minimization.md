@@ -22,4 +22,4 @@ afleveringen: 1
 - **Regret minimization**: Stel je voor dat je 90 bent op je sterfbed → Vraag: zal ik spijt hebben van doen of niet doen? → Kies de optie met de minste verwachte spijt — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:28:24`
 
 ## Verwant
-[[Attachment style]], [[Dopamine]], [[Financial independence]], [[Trade-offs]], [[Reasonable versus rational]], [[Purpose]], [[Gratitude]], [[Expectations]], [[Contentment]], [[Compound interest]], [[Signaling]], [[Social comparison]], [[Passive income]], [[Social media]], [[Status]]
+[[Compound interest]], [[Status]], [[Attachment style]], [[Financial independence]], [[Self-awareness]], [[Future self]], [[Social comparison]], [[Passive income]], [[Purpose]], [[Savings]], [[Index fund]], [[Contentment]], [[Reasonable versus rational]], [[Social media]], [[Inequality]]

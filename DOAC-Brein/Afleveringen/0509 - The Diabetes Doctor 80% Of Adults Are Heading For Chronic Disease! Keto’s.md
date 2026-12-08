@@ -200,3 +200,19 @@ Koutnik stelt dat hoge en wisselende bloedsuikers de krachtigste voorspeller van
 
 ## Concepten
 [[Ketogenic diet]], [[Ketone bodies]], [[Exogenous ketones]], [[Insulin]], [[Insulin resistance]], [[Glucose]], [[HbA1c]], [[Type 1 diabetes]], [[Type 2 diabetes]], [[Continuous glucose monitor]], [[Metabolic health]], [[Glycemic index]], [[Ultra-processed food]], [[Dopamine]], [[GLP-1]], [[Fat oxidation]], [[Muscle mass]], [[Cardiovascular disease]], [[Alzheimer's disease]], [[Cognition]], [[Cancer]], [[Fasting]], [[Sleep]], [[Exercise]], [[Obesity]], [[Individual variability]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Vier pijlers in balans]] *(5 afl.)*
+- [[Geen zware maaltijd voor bed]] *(7 afl.)*
+- [[Geen sap en suikerig ontbijt]] *(8 afl.)*
+- [[Eten en training voor spiermassa]] *(8 afl.)*
+- [[Keto aanpassen aan gewicht en prestatie]] *(4 afl.)*
+- [[Diabetes en koolhydraten verlagen]] *(3 afl.)*
+- [[Hoe lang ketose volhouden]] *(4 afl.)*
+- [[Suiker en zetmeel verbreken je vast]] *(3 afl.)*
+- [[Vloeibare calorieën verhogen insuline]] *(3 afl.)*
+- [[Etiketten kritisch lezen]] *(3 afl.)*
+- [[Experimenteer met voedingspatronen]] *(2 afl.)*
+- [[Insuline en gewichtsthermostaat]] *(2 afl.)*
+- [[Diabetes vroeg aanpakken]] *(2 afl.)*

@@ -185,3 +185,15 @@ Fearne Cotton vertelt hoe jarenlang een rol spelen en iemand anders' verwachting
 
 ## Concepten
 [[Self-compassion]], [[Impostor syndrome]], [[Authenticity]], [[Depression]], [[Panic attack]], [[Ego]], [[Meditation]], [[Prayer]], [[Journaling]], [[Social comparison]], [[Gender bias]], [[Introversion]], [[Meaning]], [[Gratitude]], [[Law of attraction]], [[Workaholism]], [[Connection]], [[Working mother]], [[Mental health stigma]], [[Naivety]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Meditatietechnieken in de praktijk]] *(8 afl.)*
+- [[Focus op wat je kunt controleren]] *(5 afl.)*
+- [[Kleine doses blootstelling]] *(6 afl.)*
+- [[Dagboek voor patronen]] *(3 afl.)*
+- [[Nee zeggen tegen verkeerd werk]] *(3 afl.)*
+- [[Rituelen die betekenis geven]] *(3 afl.)*
+- [[Dagelijks blijven verschijnen]] *(3 afl.)*
+- [[Eerst luisteren om te overtuigen]] *(3 afl.)*
+- [[Twee stemmen in jezelf]] *(3 afl.)*
+- [[Kijk naar de sterrenhemel]] *(2 afl.)*

@@ -14,4 +14,4 @@ afleveringen: 1
 - Over de slap: het ging volgens haar niet alleen over haar maar over veel meer, zoals de geschiedenis tussen Will en Chris; ze wist dat ze de schuld zou krijgen. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:36:07`
 
 ## Verwant
-[[Psychedelics]], [[Self-hatred]], [[Creativity]], [[Vulnerability]], [[Surrender]], [[Friendship]], [[Depression]], [[Love languages]], [[Childhood trauma]], [[Mental health stigma]], [[Codependency]], [[Authenticity]], [[Healing]], [[Validation]], [[Spirituality]]
+[[Mental health stigma]], [[Psychedelics]], [[Intimacy]], [[Suicide]], [[Vulnerability]], [[Healing]], [[Survival mode]], [[Childhood trauma]], [[Validation]], [[Relationships]], [[Authenticity]], [[Surrender]], [[Defense mechanisms]], [[Conflict resolution]], [[Therapy]]

@@ -22,4 +22,4 @@ afleveringen: 2
 - **Zes vragen voor gridlock**: Wat zijn je overtuigingen, waarden en ethiek bij dit standpunt? → Heb je achtergrond of kindertijd die hierbij past? → Waarom is dit zo belangrijk voor je? → Wat voel je bij je standpunt? → Wat is je ideale droom hierover? → Welk levensdoel of doel zit hierin? → Wissel om en vraag dezelfde dingen aan de ander, daarna compromis. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `49:26`
 
 ## Verwant
-[[Trust]], [[Communication]], [[Attachment style]], [[Gender roles]], [[Physical touch]], [[Shared meaning]], [[Love maps]], [[Oxytocin]], [[Social epidemiology]], [[Attunement]], [[Contempt]], [[Conflict management]], [[Bid for connection]], [[Loneliness]], [[Accepting influence]]
+[[Trust]], [[Communication]], [[Love maps]], [[Attachment style]], [[Loneliness]], [[Gender roles]], [[Physical touch]], [[Accepting influence]], [[Shared meaning]], [[Repair attempt]], [[Oxytocin]], [[Social epidemiology]], [[Flooding]], [[Compromise]], [[Active listening]]

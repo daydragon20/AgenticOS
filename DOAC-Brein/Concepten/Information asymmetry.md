@@ -14,4 +14,4 @@ afleveringen: 2
 - De duurste schuld is onwetendheid: wie niet weet hoe hij meer kan verdienen betaalt jaarlijks het verschil. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `18:53`
 
 ## Verwant
-[[Storytelling]], [[Sales]], [[Creativity]], [[Autonomy]], [[Purpose]], [[Experimentation]], [[Perspective taking]], [[Social connection]], [[Chronotype]], [[Leadership]], [[Birth lottery]], [[Choice architecture]], [[If-then reward]], [[Regret]], [[Pitching]]
+[[Birth lottery]], [[Mimicry]], [[Counterfactual thinking]], [[Pitching]], [[Bias for action]], [[Leadership]], [[Persistence]], [[Social connection]], [[Social comparison]], [[Self-distancing]], [[Purpose]], [[Perspective taking]], [[Interrogative self-talk]], [[Chronotype]], [[If-then reward]]

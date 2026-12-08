@@ -15,4 +15,4 @@ afleveringen: 1
 - Hij vroeg Rogan welk supplement hij het liefst zou willen en maakte op die vraag een natuurlijke nootropic (Alpha BRAIN); de eerste versie was te sterk en werd teruggeschroefd. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `31:21`
 
 ## Verwant
-[[Attachment style]], [[Psychedelics]], [[Equity sharing]], [[Breathwork]], [[Anger]], [[Psychonautics]], [[Friendship]], [[Purpose]], [[Priorities]], [[Networking]], [[Trust]], [[Apology]], [[Gratitude]], [[Emotional regulation]], [[Delegation]]
+[[Parenting]], [[Jealousy]], [[Accountability]], [[Psychedelics]], [[Approval seeking]], [[Internal Family Systems]], [[Infidelity]], [[Intimacy]], [[Delegation]], [[Vision]], [[Attachment style]], [[Politics]], [[Trust]], [[Role models]], [[Radical ownership]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Het 'rijk van de mogelijkheden' voordat je feedback krijgt voelt prettig en levert zelfs krediet op, maar het is een verslavend narcoticum: zonder grenzen en weerstand ontwikkel je geen kracht. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `17:14`
 
 ## Verwant
-[[Groupthink]], [[Dopamine]], [[Manipulation]], [[Creativity]], [[Vulnerability]], [[Purpose]], [[Career change]], [[Human stupidity]], [[Health]], [[Testosterone]], [[Fear of success]], [[Adventure]], [[Revenge]], [[Career]], [[Skill acquisition]]
+[[Compound interest]], [[Appearance]], [[Parenting]], [[Skill acquisition]], [[Authoritarianism]], [[Groupthink]], [[Acting]], [[Career]], [[Life's task]], [[Embodiment]], [[Human stupidity]], [[Tribalism]], [[Motivation]], [[Social skills]], [[Emulation]]

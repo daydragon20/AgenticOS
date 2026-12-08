@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 89
+afleveringen: 94
 ---
 # Authenticity
 
-*Komt voor in 89 aflevering(en).*
+*Komt voor in 94 aflevering(en).*
 
 ## Hoe gasten het zien
 - Eerlijk, ongescript en onopgesmukt je verhaal vertellen werkt harder dan een gepolijst product. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -82,6 +82,11 @@ afleveringen: 89
 - Poumpouras ziet het 'authentieke zelf' op het werk als zelfgericht; ze wil het professionele, genuine zelf dat om de missie en het team gaat. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
 - Hij schrijft alleen over wat hij echt beleeft; fictief schrijven lukt hem niet. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
 - Dezelfde persoon zijn op en buiten de camera; gedefinieerd door Hyel en anderen die hem kenden. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
+- Eerlijk en echt zijn, ook over je struggles; perfectie is niet herkenbaar en authentieke mensen worden meer vertrouwd. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]]
+- Het doel van een goede relatie: de ander helpen de meest authentieke versie van zichzelf te worden, niet wie jij wilt dat hij of zij wordt. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]]
+- Volgens hem authenticiteit plus het loslaten van ego en bereidheid sociale schade te accepteren, niet het kinderpatroon herhalen. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]]
+- Zijn ouders leerden hem jezelf te zijn en littekens niet te verbergen. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]]
+- Jezelf zijn; imiteren betekent verliezen. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]]
 - Godin noemt authenticiteit een valkuil; professionals zijn consistent en houden hun belofte. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
 ## Advies
@@ -179,6 +184,12 @@ afleveringen: 89
 - **Streef naar diepte en rauwheid in je content.** — Diepe parasociale relaties geven loyaliteit en vertrouwen in een wereld van AI-content. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:14:19`
 - **Neem op het werk je professionele, genuine zelf mee en niet je ongefilterde zelf.** — Teams presteren door focus op het collectief; 'authentiek' wordt vaak 'ik, ik, ik'. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `40:27`
 - **Omring je met mensen die je durven vertellen dat je je als een eikel gedraagt.** — Wie alleen door succes wordt omringd, gaat een vreemd verhaal over zichzelf geloven; eerlijke mensen houden je gegrond. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `07:16`
+- **Loop een ruimte binnen alsof je er al eerder was.** — Het verlaagt je angst en straalt vertrouwen en geloofwaardigheid uit. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `12:00`
+- **Noem je eigen toestand openlijk.** — Perfectie is niet herkenbaar, worstelen wel; het schept vertrouwen. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `54:36`
+- **Wees een bron in plaats van een waterval: stop met overuitleggen.** — Wie veel praat wordt weggefilterd; stilte als cliffhanger trekt aandacht en straalt zelfvertrouwen uit. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:04:55`
+- **Ga na welke vorm van autoriteit bij je past.** — Het verkeerde autoriteitskanaal voelt inauthentiek en kost invloed en geluk. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `36:38`
+- **Wees jezelf en verberg je littekens niet.** — Wie zich er niet voor schaamt, merkt dat anderen het snel vergeten ('scars are the trophies of survival'). — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `29:04`
+- **Wees jezelf en imiteer niemand.** — Wie kopieert verliest; authenticiteit maakt je onvergelijkbaar (verwijst naar Naval). — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `1:33:27`
 - **Kies een belofte die je gelukkig consistent kunt volhouden.** — Professionals zijn consistent, niet authentiek. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:33:39`
 
 ## Inzichten
@@ -450,6 +461,23 @@ afleveringen: 89
 - Bij sollicitanten tellen mensen die naar de missie of taak toe willen, niet de 'ik wil leren' of 'ik wil mezelf testen' types; de zelfgerichte kandidaten haalden de opleiding van de Secret Service niet. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:31:03`
 - Zichzelf kennen bepaalt de beste muziek: wie nog uitzoekt wie hij als volwassene is, kan moeilijk bepalen wie hij als artiest wil zijn. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `52:14`
 - Zijn nieuwe album klinkt kleurrijker en is bedoeld om goed te voelen, omdat hij nu gelukkiger en verliefd is; hij schrijft alleen over wat hij echt meemaakt. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:46:03`
+- In de rechtszaal draait alles om geloofwaardigheid; een jury leest je reactie op tegenslag (zuchten, ogen rollen) als signaal dat informatie slecht voor je is. Maar een objectie per proces voorkomt dat je lijkt iets te verbergen. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `13:02`
+- Aura of 'in the pocket' zijn betekent handelen in overeenstemming met je waarden, zonder haast, zonder iets te bewijzen; onzekere mensen noemen namen, vragen om directe vriendschap en bewijzen hun rijkdom. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `20:18`
+- Je identiteit is geen 'paars shirt': wat iemand zegt over iets dat jij niet bent, raakt je niet; discussieer daar niet over. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `49:28`
+- Perfectie is niet herkenbaar, worstelen wel; je staat eerlijk over je stemming (zoals 'ik ben een beetje chagrijnig') en wekt meer vertrouwen. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `54:36`
+- Veel mannen vertellen wat ze doen maar niet hoe ze zich voelen; delen van struggles brengt authenticiteit. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `55:42`
+- Eigen hobby's en vrienden verdedigen is gezond en vaak aantrekkelijk; huwelijk, kinderen en werk zijn niet genoeg, je moet jezelf bijvullen. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:13:34`
+- Nep herken je aan drie dingen: 'bestie bombing' (meteen beste vrienden), overdreven complimenten zonder echte aandacht, en geen interesse in jou. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:33:18`
+- Het uiteindelijke doel van communicatietraining is zelfwaarde ('ben ik genoeg?'). — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:54:00`
+- Mensen die onveilig opgroeiden vinden authenticiteit moeilijk omdat ze altijd gespannen en alert zijn. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:56:03`
+- Zeggen dat je het niet weet of tijd nemen geeft aura; echte zekerheid is weten dat je niet alles weet. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:07:32`
+- Elk huwelijk eindigt in dood of scheiding. Sexton wenst dat het eindigt in de dood, met als beste uitkomst dat beiden zeggen dat de ander hen hielp de meest authentieke versie van zichzelf te worden en nog steeds hun favoriete mens is. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `05:12`
+- Schijnbare tegenstellingen in jezelf (een keiharde advocaat en een gevoelig, huilend mens) zijn geen vijanden maar twee authentieke kanten die elkaar versterken. Het verminderen van de zachte kant maakte hem niet beter; erkennen maakte hem beter in beide. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:03:53`
+- Het doel van een huwelijk is dat je de ander helpt de meest authentieke versie van zichzelf te worden en niet wie jij wilt dat die wordt; je ziet elkaars blinde vlekken. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:56:10`
+- Authenticiteit is volgens Hughes vaak een kostuum van kindertijdovertuigingen; echte authenticiteit is die plus het loslaten van ego en bereidheid sociale schade te accepteren. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `38:41`
+- Hij leerde van zijn moeder, met brandwonden aan haar handen, dat je littekens niet moet verbergen; ook zijn vader leefde zijn identiteit zonder excuses nadat hij later uitkwam als homo. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `28:32`
+- Macht maakt mensen meer van wat ze al zijn, net als geld; en leiders blijken gewoon mensen, wat de intimidatie wegneemt. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `58:19`
+- Publiek hoeft niet alles open te zijn; bescherm jezelf en je gezin. Het risico is dat je het masker ook privé niet meer af kunt zetten en jezelf verliest in je relaties. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `1:19:23`
 - Authenticiteit is voor amateurs: vrienden willen het, niemand anders. Professionals zijn consistent: ze beloven iets en leveren het steeds. Kies een belofte die je gelukkig kunt volhouden. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:30:32`
 - Je authentieke zelf verandert door de beloftes die je maakt en de mensen om je heen; Godin accepteerde jaren lagere status om te worden wie hij wilde zijn; maak van een hobby geen werk, wel van je werk een hobby. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:34:11`
 
@@ -460,4 +488,4 @@ afleveringen: 89
 - **Vier vragen om nee te leren zeggen**: Vraag je af: waar in mijn leven zeg ik geen nee terwijl nee gezegd wil worden? → Welk geloof zit achter het niet nee zeggen (bijv. ik wil de ander niet teleurstellen, ik ben afhankelijk van zijn liking)? → Waar heb ik dit geloof geleerd (als kind afhankelijk van ouders)? → Wie zou ik zijn zonder dit geloof? → Herhaal dit regelmatig en oefen. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `53:35`
 
 ## Verwant
-[[Resilience]], [[Social media]], [[Leadership]], [[Communication]], [[Work-life balance]], [[Purpose]], [[Parenting]], [[Happiness]], [[Relationships]], [[Creativity]], [[Anxiety]], [[Grief]], [[Therapy]], [[Entrepreneurship]], [[Mental health]]
+[[Resilience]], [[Social media]], [[Leadership]], [[Communication]], [[Parenting]], [[Work-life balance]], [[Purpose]], [[Relationships]], [[Happiness]], [[Grief]], [[Creativity]], [[Anxiety]], [[Therapy]], [[Entrepreneurship]], [[Mental health]]

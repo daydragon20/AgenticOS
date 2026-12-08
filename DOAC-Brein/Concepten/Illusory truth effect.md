@@ -16,4 +16,4 @@ afleveringen: 1
 - Illusory truth effect: wat je meer dan een keer hoort, geloof je eerder, omdat het brein het minder moeite kost te verwerken en dat als vertrouwd en dus waar wordt geinterpreteerd. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `50:58`
 
 ## Verwant
-[[Novelty]], [[Hedonic treadmill]], [[Processing fluency]], [[Dopamine]], [[Commitment device]], [[Creativity]], [[Comfort zone]], [[Autonomy]], [[Depression]], [[Meaning]], [[Progress]], [[Explore-exploit]], [[Risk habituation]], [[Social media]], [[Learning]]
+[[Meaning]], [[Hedonic treadmill]], [[Habituation]], [[Explore-exploit]], [[Novelty]], [[Commitment device]], [[Comfort zone]], [[Relationships]], [[Autonomy]], [[Risk habituation]], [[Anticipation]], [[Social media]], [[Dishabituation]], [[Expectation]], [[Dopamine]]

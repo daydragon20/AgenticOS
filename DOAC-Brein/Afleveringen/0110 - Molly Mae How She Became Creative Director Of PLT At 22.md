@@ -181,3 +181,15 @@ Molly-Mae vertelt hoe ze vanuit een gewone gezinssituatie in Hitchin zonder plan
 
 ## Concepten
 [[Personal brand]], [[Audience trust]], [[Authenticity]], [[Influencer marketing]], [[Hedonic adaptation]], [[Ambition]], [[Gratitude]], [[Imposter syndrome]], [[Cyberbullying]], [[Privacy]], [[Safety]], [[Cosmetic filler]], [[Social comparison]], [[Mentorship]], [[Goal setting]], [[Trust in relationships]], [[Long-distance relationship]], [[Friendship]], [[Financial literacy]], [[Investing]], [[Creative direction]], [[Home]], [[Social media]], [[Fame]], [[Generosity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Online reacties niet lezen]] *(4 afl.)*
+- [[Jezelf blijven online]] *(3 afl.)*
+- [[Verkoop alleen wat je gelooft]] *(3 afl.)*
+- [[Vrienden vallen af door carrière]] *(3 afl.)*
+- [[Rust en vertrouwen uit relatie]] *(2 afl.)*
+- [[Gevoelige ideeën met zorg delen]] *(2 afl.)*
+- [[Niet iedereen plezieren]] *(2 afl.)*
+- [[Voorzichtig met wat je openbaar deelt]] *(2 afl.)*
+- [[Verschuivende mijlpalen]] *(2 afl.)*
+- [[Verkeerde mensen in je leven]] *(2 afl.)*

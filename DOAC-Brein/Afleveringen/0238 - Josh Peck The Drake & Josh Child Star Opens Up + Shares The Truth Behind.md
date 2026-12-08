@@ -159,3 +159,14 @@ Peck groeide op bij een alleenstaande moeder zonder vader, gebruikte eten en lat
 
 ## Concepten
 [[Emotional eating]], [[Addiction]], [[Numbing]], [[Cause and effect]], [[Self-esteem]], [[Absent father]], [[Alcoholics Anonymous]], [[Sobriety]], [[Therapy]], [[Action]], [[Service]], [[Humor]], [[Rejection]], [[Attachment style]], [[Fatherhood]], [[Grief]], [[Forgiveness]], [[Gradual change]], [[Imperfection]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Omring je met supporters]] *(6 afl.)*
+- [[Gedachten niet onderdrukken]] *(4 afl.)*
+- [[Verander in kleine stappen]] *(2 afl.)*
+- [[Direct handelen in een crisis]] *(2 afl.)*
+- [[Twaalfstappen en audit]] *(2 afl.)*
+- [[Therapie normaliseren]] *(2 afl.)*
+- [[In het conflict blijven]] *(2 afl.)*
+- [[Verdoving en geld lossen niets op]] *(2 afl.)*
+- [[Waarschuwingsmoment negeren kost jaren]] *(2 afl.)*

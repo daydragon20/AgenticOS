@@ -14,4 +14,4 @@ afleveringen: 1
 - Moderne Russische beïnvloeding wil niet één kandidaat laten winnen maar een kakofonie van leugens creëren zodat mensen niet meer weten wat ze moeten geloven; het amplificeert bestaande splijtende krachten in plaats van mensen om te kopen. Het Tenet Media-geval wordt als voorbeeld genoemd. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `49:15`
 
 ## Verwant
-[[Ideology]], [[Responsibility]], [[Nuclear power]], [[Climate change]], [[Western civilization]], [[Stereotype threat]], [[Perception]], [[Tradeoff denialism]], [[Loneliness]], [[National debt]], [[Marxism]], [[Political correctness]], [[Parenting]], [[Trade-off]], [[Social media]]
+[[Parenting]], [[Western civilization]], [[National debt]], [[Nuclear power]], [[Tribalism]], [[Free speech]], [[Perception]], [[Loneliness]], [[Tradeoff denialism]], [[Capitalism]], [[Stereotype threat]], [[Responsibility]], [[Ideology]], [[Freedom of reach]], [[Victim mindset]]

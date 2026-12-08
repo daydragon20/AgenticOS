@@ -243,3 +243,20 @@ James Smith betoogt dat zelfvertrouwen geen eigenschap of superkracht is maar ee
 
 ## Concepten
 [[Confidence]], [[Pain point]], [[Inaction]], [[Expectation effect]], [[Placebo effect]], [[Manifestation]], [[Audacity]], [[Imposter syndrome]], [[Sunk cost fallacy]], [[Hot-cold empathy gap]], [[Monogamy]], [[Utility of deprivation]], [[Availability bias]], [[Growth mindset]], [[Failure]], [[Social comparison]], [[Comfort zone]], [[Spotlight effect]], [[Boredom]], [[Infinite game]], [[Habit]], [[Alcohol]], [[Dating]], [[Mental health]], [[Motivation]], [[Compound effect]], [[Trauma]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerste stap belachelijk klein]] *(8 afl.)*
+- [[Situaties waarin je niet drinkt]] *(5 afl.)*
+- [[Bewijs boven positief denken]] *(4 afl.)*
+- [[Sta steeds weer op]] *(4 afl.)*
+- [[Optimistisch interpreteren]] *(3 afl.)*
+- [[Vragen om opslag]] *(3 afl.)*
+- [[Haal takers uit je leven]] *(3 afl.)*
+- [[Eerste date kort en nuchter]] *(2 afl.)*
+- [[Reflectie en actie nodig]] *(2 afl.)*
+- [[Sunk cost in relaties]] *(2 afl.)*
+- [[Niet snel oordelen of pushen]] *(2 afl.)*
+- [[Afwijzing als cijferspel]] *(2 afl.)*
+- [[Kleine eerste stap en contact]] *(2 afl.)*
+- [[Angst en tegen-affirmatie]] *(2 afl.)*
+- [[Apps verzwakken ontmoetingsvaardigheid]] *(2 afl.)*

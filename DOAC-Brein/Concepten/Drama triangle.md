@@ -16,4 +16,4 @@ afleveringen: 1
 - Het drama triangle: iemand die zich als slachtoffer opstelt lokt je het beschermer-advies uit; geef je advies, dan wordt hij vervolger en valt hij je aan, en daarna weer slachtoffer. Wees daarom een klankbord in plaats van adviseur. — [[0147 - FBI’s Top Hostage Negotiator The Art Of Negotiating To Get Whatever You W]] `09:17`
 
 ## Verwant
-[[Emotion regulation]], [[Tactical empathy]], [[Trauma]], [[Oxytocin]], [[Relationship]], [[Negotiation]], [[Voice tone]], [[Reputation]], [[Collaboration]], [[Labeling]], [[Post-traumatic growth]], [[Loss aversion]], [[Active listening]], [[Mirroring]], [[Guided discovery]]
+[[Collaboration]], [[Guided discovery]], [[That's right]], [[Oxytocin]], [[Perspective]], [[Mentor advice]], [[Active listening]], [[Reputation]], [[Mirroring]], [[Trauma]], [[Voice tone]], [[Decision making]], [[Loss aversion]], [[Empathy]], [[Post-traumatic growth]]

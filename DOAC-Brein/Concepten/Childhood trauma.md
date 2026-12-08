@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 33
+afleveringen: 35
 ---
 # Childhood trauma
 
-*Komt voor in 33 aflevering(en).*
+*Komt voor in 35 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bij veel hoogpresteerders ligt een jeugdervaring of onzekerheid onder hun obsessie. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -34,6 +34,8 @@ afleveringen: 33
 - Vroege ervaringen als misbruik en pesten vormen volwassen gedrag zoals pleasen en onzekerheid. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 - Gemeten met de ACE-score (0-10); hoge score activeert het limbisch systeem en verhoogt risico op angst, depressie en vroege dood. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
 - Een afwezige vader, een moeder met zware schulden en pesten vormden hem. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
+- Vroege misbruik- of stresservaringen die op latere leeftijd veel problemen tegelijk kunnen voeden, zoals hypervigilantie en wantrouwen. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]]
+- Communicatiepatronen en triggers komen uit wat je als kind modelleerde en heeft ooit nut gehad. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]]
 - Een jeugd vol relatiechaos, huiselijke ruzies en een verslaafde moeder, waarin 'gekte normaal' leek totdat hij het in andermans wereld naast de zijne zag. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Geweld thuis, een alcoholistische vader en gescheiden ouders kunnen onbewust doorwerken bij volwassenen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 - Geweld thuis maakte hem hypervigilant en vormde zijn humor als coping; zijn broer ontwikkelde schizofrenie en bipolaire stoornis. — [[0618 - Druski They're Lying To You About Overnight Success!]]
@@ -53,6 +55,9 @@ afleveringen: 33
 - **Graaf je pijn uit en erken wat je hebt meegemaakt, ook de leugens en gaslighting.** — Je moet het uitgraven en eren om de oorzaken van angst, depressie en verslaving te begrijpen. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `06:44`
 - **Bedank je jongere zelf voor de beschermstrategie en kies een nieuwe.** — Oude verdedigingen verpesten later relaties. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `29:03`
 - **Zoek hulp voor trauma als darmklachten niet verbeteren.** — Genezing van trauma geneest volgens de gast ook de darm. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:31:41`
+- **Ga niet meer dan nodig in het verleden graven als dat je niet helpt.** — Terugblikken kan ontmoedigend zijn omdat je het verleden niet kunt veranderen. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `28:00`
+- **Maak van je pijn iets wat je de wereld biedt, zonder jezelf op te offeren.** — Dit gaf Ferriss betekenis maar kan omslaan in een redderscomplex. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `14:26`
+- **Zoek de oorzaak achter een terugkerende ergernis in je verleden.** — 'If it's hysterical, it's historical': de trigger zegt iets over jouw verhaal, niet alleen over de ander. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:26:01`
 - **Zoek of wees voor een kind in een moeilijke thuissituatie één stabiele volwassen anker.** — Volgens de literatuur die een kinderpsycholoog aan Vance noemde is dat het verschil bij kinderen die zich uit chaos omhoog werken. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `08:43`
 
 ## Inzichten
@@ -166,6 +171,18 @@ afleveringen: 33
 - Het brein dat je in een trauma meeneemt bepaalt vaak hoe je ermee omgaat: wie gezond start, herstelt beter. Daarom eerst het brein gezond maken (geen alcohol, bewegen, eten, supplementen). — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `43:07`
 - Zijn moeder zei dat het 'okay is om gemiddeld te zijn' toen hij opgaf met lezen; dat bleef een leven lang hangen en dreef hem tot overcompensatie. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `09:13`
 - Zijn moeder wilde niet dat hij de politiek in ging omdat zijn vader politiek volgde, verloor, in schulden raakte en wegging; ze had er spijt van op haar sterfbed. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `32:24`
+- Een redderscomplex kan ontstaan uit eigen pijn: een gevoel van morele plicht om anderen te helpen ten koste van eigen mentale en fysieke gezondheid. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `14:26`
+- Ferriss werd van 2 tot 4 jaar wekelijks misbruikt; dit voedde hypervigilantie, wantrouwen en verlies van regie, gecombineerd met een genetische aanleg voor depressie. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `15:27`
+- Veel van zijn zeven mentale uitdagingen bleken één wortel te hebben in het misbruik; het loont om te zoeken naar de dominosteen die de rest laat vallen in plaats van symptomen te behandelen. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `21:42`
+- Een foto-achtig geheugen betekent dat je als kind opgeslagen scenes later kunt herinterpreteren als misbruik; hertolking met meer inzicht kan symptomen laten ontstaan. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `24:20`
+- Niet iedereen hoeft het verleden uit te graven; vooruitkijken zonder te dwalen is een legitieme strategie en bijtijds terugkijken kan ook ontmoedigen. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `28:00`
+- Het wegwerken van symptomen met pleisters is als gaten in de zijkant van de boot dichten zonder te vragen waarom hij vol water loopt; hij nam daarom 6 maanden om het misbruik centraal te stellen. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `30:04`
+- Het openbaar maken van zijn misbruik leidde ertoe dat een kwart tot een derde van zijn nauwe vrienden voor het eerst eigen soortgelijke ervaringen deelde; de prevalentie is hoger dan statistiek doet vermoeden. ⚠️ — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `20:40`
+- People pleasing is een overlevingspatroon uit de kindertijd; het probleem is dat je je waarde laat afhangen van het plezier van anderen. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:19:48`
+- Als iets heel erg raakt, is het vaak 'historisch': 'if it's hysterical, it's historical'; zoek de oorzaak in het verleden (bijvoorbeeld iemand die als oudste kind geen mooie spullen kreeg). — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:26:01`
+- Communicatiestijlen en conflictgewoonten komen uit hoe je opgroeide; ze hadden ooit nut, zoals liegen om gezin te beschermen, maar halen je later in. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:30:08`
+- De ouder die de meeste aandacht aan je geeft, bepaalt vaak welke communicatiestijl je overneemt. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:32:14`
+- Mensen die onveilig opgroeiden vinden authenticiteit moeilijk omdat ze altijd gespannen en alert zijn. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:56:03`
 - Vance groeide op met meerdere vaderfiguren in korte tijd en met een moeder in verslaving, waardoor relatiechaos normaal voelde en hechten moeilijk was omdat hij verwachtte dat mensen zouden verdwijnen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `06:08`
 - Kinderen uit chaotische of traumatische omgevingen die het toch goed doen hebben volgens een kinderpsycholoog bijna altijd één anker: een leraar, maatschappelijk werker, grootouder of oom/tante. Voor Vance was dat zijn grootmoeder. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `08:43`
 - Zijn vader is zijn hele leven alcoholist en heeft huwelijken, vriendschappen en gezinsrelaties verwoest; hij is nu dakloos. Poirier kon niet stoppen met aan hem te denken, wat de uitbarsting voedde. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `10:25`
@@ -179,4 +196,4 @@ afleveringen: 33
 - **Trauma-erkenning in vijf minuten (Kaiser-experiment)**: Neem de patiënt of persoon die een traumageschiedenis heeft tijdens een normaal consult apart. → Zeg dat je hebt gezien wat er is gebeurd (bijvoorbeeld misbruik) en dat het je spijt. → Zeg dat het nooit had mogen gebeuren en dat de persoon beschermd had moeten worden. → Vraag of de persoon erover wil praten; ongeveer 60 procent wil, gemiddeld vijf minuten. → Bied doorverwijzing naar een therapeut aan; die groep verbeterde nog meer. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `57:03`
 
 ## Verwant
-[[Resilience]], [[Therapy]], [[Parenting]], [[Authenticity]], [[Relationships]], [[Happiness]], [[Purpose]], [[Social media]], [[Grief]], [[Anxiety]], [[Depression]], [[Addiction]], [[Identity]], [[Empathy]], [[Mental health]]
+[[Resilience]], [[Therapy]], [[Authenticity]], [[Parenting]], [[Relationships]], [[Happiness]], [[Purpose]], [[Social media]], [[Grief]], [[Anxiety]], [[Addiction]], [[Depression]], [[Identity]], [[Leadership]], [[Empathy]]

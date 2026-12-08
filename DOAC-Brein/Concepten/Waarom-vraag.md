@@ -24,4 +24,4 @@ afleveringen: 1
 - **Eerlijk jezelf bevragen**: Stel de vraag: waarom wil ik dit (baan, spreekbeurt, nieuwsbrief, volgers)? → Probeer meerdere antwoorden, ook het antwoord dat je niet wilt horen. → Merk hoe elk antwoord voelt en of het waar lijkt. → Bespreek het met een eerlijke klankbord zoals een partner. — [[0111 - The Subtle Art Of Not Giving A Fck Mark Manson]] `58:29`
 
 ## Verwant
-[[Hedonic adaptation]], [[Anxiety]], [[Kantiaanse ethiek]], [[Self-esteem]], [[Expectations]], [[Vulnerability]], [[Identity]], [[Status]], [[Community]], [[Hustle culture]], [[Existential crisis]], [[Victimhood]], [[Geluk]], [[Personal responsibility]], [[Generosity]]
+[[Vulnerability]], [[Anxiety]], [[Existential crisis]], [[Hedonic adaptation]], [[Boundaries]], [[Generosity]], [[Hustle culture]], [[Status]], [[Kantiaanse ethiek]], [[Identity]], [[Personal responsibility]], [[Community]], [[Geluk]], [[Honesty]], [[Self-esteem]]

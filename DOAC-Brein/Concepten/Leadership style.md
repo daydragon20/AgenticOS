@@ -17,4 +17,4 @@ afleveringen: 1
 - Bij de Mavs was cultuur eerst: hij liet spelers weten dat winst verwacht werd en bood middelen, en investeerde in ontwikkeling door oud-Mavs een speler te laten coachen, een eigen vliegtuig, voeding. Het team ging van 9-23 naar 31-19 in de rest van dat seizoen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:17:08`
 
 ## Verwant
-[[Sales]], [[Profitability]], [[People skills]], [[Productivity]], [[Autonomy]], [[Wealth]], [[Company culture]], [[Career]], [[Private credit]], [[Critical thinking]], [[Debt bubble]], [[Fame]], [[Insecurity]], [[Cash reserve]], [[Analytics]]
+[[Compound interest]], [[Meme stock]], [[Parenting]], [[Skill development]], [[Wealth]], [[Career]], [[Motivation]], [[Diversification]], [[Market bubble]], [[Self-awareness]], [[Interest rate]], [[Innovation]], [[Latency]], [[Intelligence]], [[Healthcare]]

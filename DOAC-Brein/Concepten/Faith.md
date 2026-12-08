@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 13
 ---
 # Faith
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een stille, persoonlijke overtuiging dat je niet alleen bent en geliefd, met twijfel en geloof als twee kanten van een munt. — [[0155 - Bear Grylls Man VS Failure, Anxiety & Imposter Syndrome]]
@@ -16,6 +16,7 @@ afleveringen: 12
 - Vertrouwen in een ondersteunende God of gemeenschap hangt samen met minder angst en depressie, maar is vooral associatief bewijs. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
 - Geloof is een werkwoord, geen bewijs; ook zonder zekerheid over God geeft het hoop, ethiek en richting. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
 - Zijn geloof is gericht op samenleven en tolerantie, niet alleen op eigen welzijn. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
+- In zijn gebruik: vertrouwen in Jezus dat leidt tot onderwerping en gedragsverandering, niet alleen mentale instemming. — [[0561 - Christianity Expert The Historical Case for Jesus]]
 - Geloof in God als bron van orde, hoop en verplichting om de waarheid te spreken en te handelen. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]]
 - Vertaald als vertrouwen in plaats van geloof in concepten: een lichamelijke ontspanning, vergeleken met niet vechten tegen het water bij zwemmen. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]]
 - Hij scheidt een persoonlijke relatie met God van georganiseerde religie en baseert zijn zelfvertrouwen op die relatie. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
@@ -28,6 +29,10 @@ afleveringen: 12
 - **Wees bereid om met de vraag naar God te worstelen in plaats van haar af te doen of blind te omarmen.** — Wie zijn kinderlijke antwoorden accepteert of afwijst, blijft stilstaan; Einstein stelde juist de lastige vragen. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `37:17`
 - **Zoek een onsterfelijke uitdaging die zin geeft.** — Het geeft betekenis naast wat je dagelijks doet en helpt in tijden van misère. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:21:21`
 - **Vind principes en ethiek om te leven, ook als je niet in God gelooft.** — Hoop en een richting houden je in beweging en verbeteren je leven nu. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:25:35`
+- **Onderzoek zelf wie Jezus is door de evangeliën te lezen.** — Huff vindt dat Jezus meer is dan een historische figuur en dat kennis van hem je leven verandert. — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:06:25`
+- **Zoek waarheid boven loyaliteit aan een groep of overtuiging.** — Een gemakkelijke leugen blijft een leugen en je wilt je leven niet aan een leugen wijden. — [[0561 - Christianity Expert The Historical Case for Jesus]] `1:38:49`
+- **Ga voorzichtig om met mediums en 'tekens' van overledenen.** — Huff acht de lijn tussen oplichters en echte bovennatuurlijke betrokkenheid vaag en gevaarlijk. — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:17:25`
+- **Verwerp een overtuiging niet alleen omdat de gevolgen pijnlijk zijn.** — Een emotioneel onwenselijke conclusie is geen bewijs tegen de waarheid ervan. — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:19:26`
 - **Geloof in God en richt je op je gezin.** — Volgens Jiang bracht materialisme hem in zijn 20-40er jaren boosheid en depressie; geloof geeft hoop en orde in chaos. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:35:39`
 - **Spreek de waarheid en neem actie.** — Geloof zonder actie is volgens hem niet voldoende; je moet deelnemen aan de wereld. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:37:15`
 - **Zie crisis als kans om te onderzoeken wat echt belangrijk voor je is.** — In een wereld in crisis komen mensen volgens Jiang uit bij liefde voor de mensen om hen heen. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:39:51`
@@ -70,6 +75,19 @@ afleveringen: 12
 - Praktisch argument: of er een hemel is of niet, hoop en geloof houden je in beweging en verbeteren je leven nu. Zonder hoop blijf je waar je bent. Hij pleit niet voor bekeren maar voor het volgen van principes en ethiek. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:24:29`
 - Wie een hoger doel heeft (God of het beter zelf) heeft meer rust, moed en nederigheid; risico's nemen wordt makkelijker omdat je minder bang bent voor de dood. Steven ziet dat mensen die niet 'opladderen' van zelf naar familie naar het transcendente verloren lijken. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:33:24`
 - Zijn geloof draait om samenleven en tolerantie: alleen in een goede positie zijn helpt niet; religie moet mensen op een goede plek houden. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `2:15:03`
+- Een deel van de terugkeer van jongeren naar religie kan een rebellie zijn tegen ouders die religie juist losliet. — [[0561 - Christianity Expert The Historical Case for Jesus]] `06:46`
+- Huff noemt het christelijke leerbegrip 'verbale plenaire inspiratie': de boeken hebben menselijke auteurs maar zijn door de Heilige Geest geïnspireerd. — [[0561 - Christianity Expert The Historical Case for Jesus]] `18:10`
+- Twijfel hoort bij het geloof: een derde van de Psalmen zijn klaag- of klachtpsalmen (zoals Psalm 22), en Johannes de Doper twijfelt in de gevangenis of Jezus de Messias is, terwijl Jezus hem de grootste noemt. — [[0561 - Christianity Expert The Historical Case for Jesus]] `42:37`
+- Het doel van het leven is God kennen en eren: met alles wat je hebt God liefhebben en je naaste als jezelf. Huff zegt dat we vaak een grootse roeping willen, terwijl trouw leven volstaat. — [[0561 - Christianity Expert The Historical Case for Jesus]] `1:15:31`
+- God had ons niet nodig; Hij schiep uit overvloed van liefde, ook wetende dat we zouden rebelleren. — [[0561 - Christianity Expert The Historical Case for Jesus]] `1:18:07`
+- Geloven dat God bestaat is niet genoeg (ook demonen geloven dat); redding houdt onderwerping aan Jezus als Heer en bekering in. Bekering (metanoia) is je denken veranderen, zodat je niet meer wilt wat schaadt. — [[0561 - Christianity Expert The Historical Case for Jesus]] `1:25:54`
+- Waarom schiep God mensen als Hij wist dat ze zouden vallen? Huff erkent dat het als valstrik gelezen kan worden, maar zegt dat het kruis het plan was en geen noodoplossing, en dat God misschien redenen heeft die wij niet kunnen overzien. — [[0561 - Christianity Expert The Historical Case for Jesus]] `1:29:31`
+- Het christelijke 'verdedig je geloof' (1 Petrus 3:15) betekent 'reden geven voor de hoop die je hebt', met zachtheid en respect; het Griekse woord apologia is de oorsprong van apologetiek, en God moet ook met het verstand worden liefgehad. — [[0561 - Christianity Expert The Historical Case for Jesus]] `1:34:13`
+- Elke religie kan voor een netto positief effect op samenleving en individu zorgen door identiteit en gemeenschap, maar dat bewijst niet dat ze waar is; 'waarom geloof je dat het waar is' beantwoord je niet met je bekeringsverhaal. — [[0561 - Christianity Expert The Historical Case for Jesus]] `1:36:47`
+- Huff stelt waarheid met hoofdletter boven zijn loyaliteit aan Jezus, omdat hij meent dat die samenvallen: een gemakkelijke leugen blijft een leugen. — [[0561 - Christianity Expert The Historical Case for Jesus]] `1:38:49`
+- 'God is liefde' betekent in het Grieks dat God liefde is, maar liefde niet God; liefde vergoddelijken klopt dus niet. Geliefd zijn zonder gekend te worden is onvoldoende, gekend zijn zonder geliefd te worden is wat we vrezen; God doet beide. — [[0561 - Christianity Expert The Historical Case for Jesus]] `1:58:03`
+- Huff acht contact met de doden niet aannemelijk ('als mensen dood zijn, zijn ze dood'), maar het bovennatuurlijke bestaat en mediums kunnen gevaarlijk zijn; mensen in rouw zijn kwetsbaar voor misleiding. ⚠️ — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:16:50`
+- Een leer verwerpen omdat de gevolgen pijnlijk zijn (een overleden geliefde in de hel) is geen argument voor onwaarheid; wat tussen een stervende en God gebeurt kan Huff niet beoordelen. — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:19:26`
 - Zijn grootste zorg over AI is dat het de menselijke ervaring ontwaardt: als we vooral op computers focussen, leiden we af van onze eigenlijke taak, namelijk liefhebben, verbeelden en vriendelijk zijn. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:42:27`
 - Jiang ziet crisis als middel voor spiritueel ontwaken: rijkdom, roem en macht verhinderen empathie en liefde, en een wereld in crisis dwingt mensen te vragen wat echt belangrijk is, wat volgens hem een spirituele ontwaking van de mensheid kan inluiden. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:39:19`
 - Geloof is in de oorspronkelijke talen vertaalbaar als vertrouwen; voor hem is het een lichamelijke ontspanning, vergeleken met niet vechten tegen het water in zwemles, waardoor het water jou draagt. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `1:27:58`
@@ -83,6 +101,7 @@ afleveringen: 12
 
 ## Protocollen
 - **Waarom-keten (kinderen en wetenschap)**: Neem een verschijnsel, bv. een regenboog. → Leg uit hoe waterdruppels licht breken en welke golflengtes kleuren geven. → Vraag steeds 'waar komt dat vandaan' tot het antwoord 'ik weet het niet' is. → Gebruik de overgebleven onbekende pas als plek voor vragen over God. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `40:22`
+- **Zelf onderzoek doen naar Jezus**: Open het Evangelie van Matteüs en lees het. → Open het Evangelie van Johannes en lees het. → Onderzoek wie Jezus is en waarom dat ertoe doet. → Ga na wat zijn persoon betekent voor wie jij bent. — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:06:25`
 
 ## Verwant
-[[Resilience]], [[Gratitude]], [[Authenticity]], [[Grief]], [[Social media]], [[Fatherhood]], [[Parenting]], [[Forgiveness]], [[Trauma]], [[Leadership]], [[Work-life balance]], [[Confidence]], [[Communication]], [[Comfort zone]], [[Cold exposure]]
+[[Resilience]], [[Gratitude]], [[Authenticity]], [[Grief]], [[Fatherhood]], [[Social media]], [[Parenting]], [[Forgiveness]], [[Leadership]], [[Work-life balance]], [[Confidence]], [[Trauma]], [[Identity]], [[Communication]], [[Artificial intelligence]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - De taak van een leider is het stellen van de missie en richting, en daarna het laten uitwerken van het plan door experts; je lift hun blik naar de grote afwegingen, zoals hoe vrij versus hoe veilig het internet moet zijn. — [[0121 - Matt Hancock Opens Up About His Affair, Mistakes & The Pandemic]] `22:18`
 
 ## Verwant
-[[Authenticity]], [[Vaccine development]], [[Leadership]], [[Decision-making under uncertainty]], [[Public communication]], [[Psychological safety]], [[Hindsight bias]], [[Accountability]], [[Stress]], [[Misinformation]], [[Empathy]], [[Dyslexia]], [[Herd immunity]], [[Elitism]]
+[[Misinformation]], [[Accountability]], [[Public communication]], [[Vaccine development]], [[Empathy]], [[Stress]], [[Psychological safety]], [[Elitism]], [[Hindsight bias]], [[Authenticity]], [[Dyslexia]], [[Leadership]], [[Herd immunity]], [[Decision-making under uncertainty]]

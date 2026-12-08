@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 36
+afleveringen: 38
 ---
 # Failure
 
-*Komt voor in 36 aflevering(en).*
+*Komt voor in 38 aflevering(en).*
 
 ## Hoe gasten het zien
 - Falen softer maken door succes te herdefiniëren als groei en leren, en door het te laten onderzoeken met een bedrijfspsycholoog. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -38,6 +38,8 @@ afleveringen: 36
 - Falen is volgens Francis niet mislukken, maar niet proberen uit angst. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]]
 - Een mislukking is feedback en kan je een betere versie van jezelf maken. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
 - Een nederlaag is pas echt een nederlaag als je er niet van leert. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
+- Mislukking hoort bij succes en levert lessen en aanpassingen op waardoor je scherper wordt. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
+- Het Eaten Alive-fiasco zette zijn carrière jaren terug maar stuurde hem terug naar het veld en bracht hem tot Jungle Keepers. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]]
 - Het merendeel van de experimenten mislukt; sleutel is blijven bijsturen en snel doden wat niet werkt. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]]
 
 ## Advies
@@ -84,6 +86,7 @@ afleveringen: 36
 - **Eigen je fouten publiekelijk en toon dat je bereid bent te blijven werken.** — De reactie op de fout is je tweede kans en toont karakter. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `14:32`
 - **Neem de feedback van mislukkingen mee naar de volgende poging.** — Falen is feedback, feedback is kennis. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:07:45`
 - **Leer van elke nederlaag en probeer opnieuw en harder.** — Een nederlaag is informatie als je ervan leert. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `41:08`
+- **Log je uren als beginner om meester te worden.** — De meester heeft vaker gefaald dan de beginner heeft geprobeerd. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `1:47:15`
 - **Kill wat een matig succes is en ga door.** — Voorkomt verspreiding en afleiding. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:10:51`
 - **Houd minstens enkele jaren vol met een onderneming.** — Pas na jaren focus en bijsturen werkt een nieuwe technologie. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:03:33`
 
@@ -184,9 +187,12 @@ afleveringen: 36
 - Leren verliezen is cruciaal: de promotie met Mainz kwam na twee jaar van near-misses en voelde als pure opluchting; een nederlaag is informatie als je ervan leert. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `40:38`
 - Klopp ziet zichzelf als een constante proberer en niet als constante winnaar; hij weet dat hij er is om alles te geven, niet om alles te krijgen. Als het niet lukt: probeer opnieuw en harder. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `43:13`
 - Na een verloren finale liet hij het team toch feesten en zei dat dit pas de eerste finale was; geen tijd verspillen aan verdriet omdat de weg ernaartoe een prestatie was. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:10:24`
+- Een carrière heeft vlakke periodes waarin je alleen met eten of 20 tot 25 dollar per optreden wordt betaald; de stagnatie hoort erbij. Vooruitgang kwam in sprongen: comedyfestival, holdingdeal, clubs, theaters, arena's en films. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `23:14`
+- Zijn tv-optreden Eaten Alive werd door producers veranderd naar een stunt; het werd een publiek en wetenschappelijk fiasco dat zijn carrière ongeveer 10 jaar terugzette. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `1:24:58`
+- Falen was het beste dat hem overkwam: het stuurde hem terug het bos in voor jaren meer ervaring en dwong hem een systeem (Jungle Keepers) te ontwikkelen. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `1:27:02`
 - Het plan was er niet: ze vonden iets, committeerden zich 'come hell or high water', kregen honderd keer klappen en stelden elke keer bij. Succes ontstaat door dat wat mensen willen (een bankrekening die 10% betaalt) te geven met technologie die drie jaar eerder niet bestond. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `55:10`
 - Wie vooroploopt neemt de pijlen: bij de vertaalexperiment van de host bleek Spaans langer (3u10 versus 3u) en moesten thumbnails en titels in 20 talen; 90% van experimenten mislukt, ~5 van 60 zijn 'meh', 2 zijn gamechangers. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:08:15`
 - Wat mislukt (gematigd succes maar niet genoeg): doden en doorgaan. Jonge mensen die na 9 maanden naar het volgende modeding (zoals CBD) swingen 'van tak naar tak' maken geen opwaartse beweging. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:10:21`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Mental health]], [[Entrepreneurship]], [[Imposter syndrome]], [[Happiness]], [[Purpose]], [[Social media]], [[Communication]], [[Anxiety]], [[Authenticity]], [[Work-life balance]], [[Parenting]], [[Hiring]], [[Identity]]
+[[Resilience]], [[Leadership]], [[Mental health]], [[Entrepreneurship]], [[Imposter syndrome]], [[Purpose]], [[Happiness]], [[Social media]], [[Communication]], [[Parenting]], [[Anxiety]], [[Authenticity]], [[Work-life balance]], [[Hiring]], [[Identity]]

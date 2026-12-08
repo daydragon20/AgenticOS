@@ -13,4 +13,4 @@ afleveringen: 1
 - Idiote compassie bevestigt een vriend altijd; wijze compassie houdt een spiegel voor over hun eigen aandeel. Er zijn altijd meerdere versies van een verhaal die allemaal waar zijn. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:19:34`
 
 ## Verwant
-[[Gender roles]], [[Vulnerability]], [[Dating apps]], [[Equality in relationships]], [[Vitality]], [[Stages of change]], [[Satisficer vs maximizer]], [[Repetition compulsion]], [[Flexibility]], [[Loneliness]], [[Emotional maturity]], [[Heartbreak]], [[Regret]], [[Self-worth]], [[Emotional generosity]]
+[[Menopause]], [[Relationship expectations]], [[Rumination]], [[Flexibility]], [[Loneliness]], [[Vitality]], [[Gender roles]], [[Vulnerability]], [[Repetition compulsion]], [[Defense mechanism]], [[Heartbreak]], [[Satisficer vs maximizer]], [[Dating apps]], [[Social media]], [[Marriage age]]

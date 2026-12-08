@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 11
 ---
 # Connection
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - De tegenhanger van verslaving en depressie: echt contact en tijd samen, niet cadeaus. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
@@ -15,6 +15,8 @@ afleveringen: 9
 - Het diepste verlangen van mensen is echte verbinding, en een diep gesprek levert daarom meer op dan een snelle selfie. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]]
 - Banden met andere mensen maken het leven en verdriet de moeite waard. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]]
 - Mensen leven langer door verbinding, niet door biohacks; het is vitaal. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
+- Echte verbondenheid met jezelf, anderen en iets groters; diep, niet transactioneel, altruistisch. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]]
+- Een relatie waarin je kunt geven en ontvangen en je gezien, gehoord, geloofd en gewaardeerd voelt; mensen zijn neurobiologisch bedraad voor verbondenheid. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]]
 
 ## Advies
 - **Benader een verslaafde ouder met verbinding, niet met afwijzing.** — De tegenhanger van verslaving is verbinding. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `28:30`
@@ -68,10 +70,17 @@ afleveringen: 9
 - Perels motto: de kwaliteit van je relaties bepaalt de kwaliteit van je leven. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `58:06`
 - Retraites met vissenkom-gesprekken, waarbij mannen praten en vrouwen zonder oordeel luisteren, maken zichtbaar hoeveel projecties tussen mannen en vrouwen staan en dat menselijkheid groter is dan gender. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `55:58`
 - Leven zit in de details: kleine, authentieke berichtjes die laten weten dat je aan iemand denkt, brengen energie in een relatie. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:25:07`
+- Volgens haar boek verhoogt kunst (neuroaesthetics) de novelty salience, nature levert tekenen en gemeenschap versterkt openheid; als Steven haar had afgekapt, had dat haar anders geraakt. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `41:25`
+- Voor Swart is het geen religie of god, maar spiritualiteit, zorg voor de mensheid en mensen laten voelen dat ze gezien en gehoord worden; ze noemt dat 85% wereldwijd in religie en een god gelooft. ⚠️ — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `45:01`
+- Zaken die als luxe of frivool gelden (dansen, verhalen, kunst) zijn fundamenteel, zoals ons voorouders in het Paleolithicum deden. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `1:06:23`
+- Een samenleving van individualisme en vrijheid heeft lagen van familie, stad en gemeenschap laten wegvallen en veroorzaakt een crisis van zin; Swart voorspelde in maart 2020 een geestelijke gezondheidscrisis die ook een spirituele revolutie kon worden. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `1:10:33`
+- De weg uit de ontkoppeling is een terugkeer naar oude wijsheid en echte verbondenheid met jezelf, anderen en iets groters, diep, niet transactioneel, altruistisch en bijdragend. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `1:11:34`
+- Brown beschrijft een spirituele crisis als emotioneel ontregeld, wantrouwend naar elkaar en onszelf en losgekoppeld. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `29:02`
+- Mensen zijn neurobiologisch bedraad voor verbinding en zonder verbondenheid is er altijd lijden; verbondenheid is een relatie waarin je geeft en ontvangt en gezien, gehoord, geloofd en gewaardeerd wordt. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `42:02`
 
 ## Protocollen
 - **Psychedelisch kompas met integratie**: Gebruik psilocybine alleen in een medisch begeleide of goed voorbereide context (in het onderzoek ongeveer drie doses). → Laat de ervaring van verbondenheid je richting aanwijzen. → Bouw na afloop gewoontes en relaties die die verbondenheid in je dagelijks leven brengen (diepe meditatie, openstellen, wegnemen van muren). — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `1:12:28`
 - **Emotional buttons maken**: Merk wanneer je een positieve emotie voelt (vrede, liefde, verbinding) en pauzeer. → Vraag wat er gebeurt: welke gedachten, mensen en handelingen leidden hierheen. → Schrijf de formule op in je telefoon of computer. → Koppel er een prikkel aan (video, zin, muziek, persoon). → Lees de lijst elke ochtend, schrijf hem soms opnieuw uit en speel instrumentale muziek. → Gebruik de knop bij weerstand (bijvoorbeeld om naar training te gaan). — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `14:37`
 
 ## Verwant
-[[Depression]], [[Trauma]], [[Emotional regulation]], [[Authenticity]], [[Parenting]], [[Social media]], [[Therapy]], [[Communication]], [[Identity]], [[Meaning]], [[Trust]], [[Ego]], [[Addiction]], [[Relationships]], [[Empathy]]
+[[Parenting]], [[Trauma]], [[Therapy]], [[Communication]], [[Trust]], [[Relationships]], [[Authenticity]], [[Emotional regulation]], [[Social media]], [[Empathy]], [[Depression]], [[Identity]], [[Resilience]], [[Gratitude]], [[Meaning]]

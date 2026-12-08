@@ -13,4 +13,4 @@ afleveringen: 1
 - Het gevoel van macht (expansief zijn) activeert het approach-systeem: uitdagingen worden kansen, anderen worden bondgenoten, je bent creatiever, minder defensief, vertrouwt meer en onderneemt eerder actie. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `13:02`
 
 ## Verwant
-[[Facial feedback]], [[Habit]], [[Depression]], [[Trust]], [[Embodied cognition]], [[Negotiation]], [[Bystander intervention]], [[Relaxation response]], [[Nudge]], [[Authenticity]], [[Culture]], [[Leadership]], [[Self-perception theory]], [[Longevity]], [[Public speaking]]
+[[Surge capacity]], [[Upward spiral]], [[Habit]], [[Status]], [[Attraction]], [[Self-perception theory]], [[Stress]], [[Workplace]], [[Trust]], [[Leadership]], [[Public speaking]], [[Sense of power]], [[Imposter syndrome]], [[Posttraumatic stress disorder]], [[Bullying]]

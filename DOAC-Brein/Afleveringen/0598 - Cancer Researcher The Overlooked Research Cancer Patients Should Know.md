@@ -195,3 +195,17 @@ Seyfried stelt dat kanker en andere chronische ziekten voortkomen uit chronische
 
 ## Concepten
 [[Mitochondria]], [[Cancer]], [[Warburg effect]], [[Fermentation]], [[Glutamine]], [[Glucose]], [[Ketone bodies]], [[Ketosis]], [[Glucose ketone index]], [[Metabolic therapy]], [[Press-pulse strategy]], [[Somatic mutation theory]], [[Metastasis]], [[Reactive oxygen species]], [[Chronic inflammation]], [[Sleep]], [[Chronic stress]], [[Ultra-processed food]], [[Exercise]], [[Fasting]], [[Chemotherapy]], [[Hyperbaric oxygen therapy]], [[Forever chemicals]], [[Microplastics]], [[GLP-1]], [[Cachexia]], [[Insulin]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Slaap als eerste prioriteit]] *(22 afl.)*
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Continue glucosemeter gebruiken]] *(9 afl.)*
+- [[Keto onder medische begeleiding]] *(5 afl.)*
+- [[Ketonen en glucose meten]] *(4 afl.)*
+- [[Drinkwater filteren]] *(3 afl.)*
+- [[Tumor uithongeren via glucose en glutamine]] *(2 afl.)*
+- [[Geen vervanging voor medisch advies]] *(2 afl.)*
+- [[Keto en medicatie gevaarlijk]] *(2 afl.)*
+- [[Medisch toezicht blijft nodig]] *(2 afl.)*
+- [[Chronische en emotionele stress verlagen]] *(2 afl.)*

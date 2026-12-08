@@ -21,4 +21,4 @@ afleveringen: 2
 - Fruit is door mensen eeuwenlang zoeter, sappiger en makkelijker eetbaar gekweekt (vroegere bananen waren klein, zaadrijk en zuur), maar blijft de beste keuze als je iets zoets wilt door de vezels. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `16:10`
 
 ## Verwant
-[[Soleus muscle]], [[Cravings]], [[Glucose spike]], [[Acetic acid]], [[Mitochondria]], [[Calorie counting]], [[Inflammation]], [[PCOS]], [[Fiber]], [[Insulin]], [[Dopamine]], [[Carbohydrate]], [[Fat loss]], [[Breakfast]], [[Depersonalization]]
+[[Calorie counting]], [[Cravings]], [[Inflammation]], [[PCOS]], [[Mitochondria]], [[Acetic acid]], [[Soleus muscle]], [[Glucose spike]], [[Fiber]], [[Insulin]], [[Blood sugar]], [[Carbohydrate]], [[Insulin resistance]], [[Lang leven & veroudering]], [[Glycation]]

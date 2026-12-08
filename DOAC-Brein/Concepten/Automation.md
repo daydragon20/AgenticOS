@@ -1,14 +1,16 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 9
 ---
 # Automation
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Alle 'informatie erin, informatie eruit' banen zijn het eerst te automatiseren; banen met sociale en motorische vaardigheden zijn moeilijker. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
 - Overboekingen naar sparen, beleggen en rekeningen automatisch laten lopen zodat je er niet aan hoeft te denken. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
+- Automatisering en globalisering hollen de middenklasse uit; industriële productie stijgt met veel minder mensen. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]]
+- Zelfrijdende auto's en humanoïde robots (Tesla Optimus) bedreigen chauffeurs en andere grote beroepsgroepen. — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]]
 - Technologie, outsourcing en robots verlagen de waarde van arbeid voor veel werknemers. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 - Technologie die het werk van mensen overneemt of versterkt; historisch leidde het tot meer productiviteit, hogere inkomens en meer banen. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]]
 - Robots en AI die werk van mensen overnemen, zoals zelfrijdende vrachtwagens en geautomatiseerde fabrieken. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]]
@@ -30,6 +32,12 @@ afleveringen: 7
 - Het grote probleem is niet dat er geen nieuwe banen komen maar de steeds herhaalde omscholing, ook psychologisch: mensen moeten zich vier, vijf of zes keer opnieuw uitvinden, wat enorme psychische stress geeft. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:00:53`
 - Menselijke verbinding is moeilijk te automatiseren: mensen kijken niet naar robots die tegen elkaar rennen omdat menselijke zwakheden en het omgaan daarmee sport interessant maken; een priester zou technisch makkelijk te vervangen zijn, maar mensen willen iemand van vlees en bloed die pijn en liefde kent. Dit geldt ook voor retraites. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:02:59`
 - Een beleggingsrekening is een plek om vermogen op te bouwen en geen betaalrekening; wie er geld uit haalt voor rekeningen verliest het compounding-effect. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `09:27`
+- Humanoïde robots zijn volgens Russell een slechte technische keuze (ze vallen om); vierpotig met twee armen is praktischer. De vorm is gekozen uit sciencefiction en uitstraling. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `48:46`
+- Banen waar je mensen bij het honderdtal aanneemt en waar ze uitwisselbaar zijn, verdwijnen eerst: het is werk waarin mensen als robots worden gebruikt. Kantoor- en fabrieksarbeid was zelf een vreemd experiment van de laatste eeuwen. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `58:11`
+- Elk land buiten de VS (en China) dreigt een afhankelijke staat van Amerikaanse AI-bedrijven te worden: goedkope producten van Amerikaanse robots verdringen lokale productie, ook in India en het VK. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:21:41`
+- Industriële productie stijgt terwijl het aantal banen daalt: automatisering en globalisering samen hollen de middenklasse uit. Ook grote AI-bedrijven en Amazon vervangen hun eigen personeel. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:20:07`
+- De robotica-explosie komt doordat de dure 'hersenen' (intelligentie) nu bijna niets meer kosten: van 20.000-30.000 dollar voor een robotarm naar ongeveer 2 cent, volgens een vriend die een innovatieversneller in San Francisco leidt. ⚠️ — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `28:17`
+- Kisin relativeert Musks claim (Optimus beter dan de beste chirurgen binnen 3-4 jaar) vanwege diens verkoopbelang, maar denkt dat het hooguit 10 jaar duurt. ⚠️ — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `36:31`
 - Technologie heeft tussenpersonen weggesneden (videotheek naar Netflix, cd-winkel naar Spotify) en de waarde van arbeid verlaagd doordat werk makkelijk te outsourcen of te automatiseren is. Met AI en robots daalt die waarde verder; de oplossing is volgens Priestley bezit, niet alleen betere arbeidsvoorwaarden. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `23:21`
 - In de Engels' pause (ongeveer 1790-1840) gingen vrijwel alle mensen behalve eigenaren van kapitaal 50-75 jaar achteruit door technologie (stoommachine, weefgetouw, tractor). Pas na vakbonden en arbeidsnormen kregen werkenden iets terug. Hanauer en Priestley zien daar een parallel met de huidige K-shaped economie. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `45:10`
 - AI kan banen vervangen, maar bedrijven concurreren via goedkoper of beter. Hanauer: één persoon met goede AI-tools kan het werk van vijf doen en je kunt die persoon houden en concurrenten verslaan; zo gingen computers en rekenmachines ook niet over banenverlies maar over méér werk. ⚠️ — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:03:12`
@@ -48,4 +56,4 @@ afleveringen: 7
 - **Beginnen met beleggen**: Kies een goedkoop brokerage (Vanguard, Fidelity, Schwab of lokaal) → Open een account en kies één target date fund voor je pensioenjaar → Stel een maandelijkse automatische overboeking in → Controleer elke 3 tot 6 maanden op desktop en pas niets aan — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `03:06`
 
 ## Verwant
-[[Artificial intelligence]], [[Compound interest]], [[Inequality]], [[Lifelong learning]], [[Hiring]], [[Attention]], [[Trust]], [[Democracy]], [[Ownership]], [[Tax avoidance]], [[Minimum wage]], [[Leadership]], [[Agency]], [[Wealth tax]], [[Desirable difficulties]]
+[[Artificial intelligence]], [[Compound interest]], [[Universal basic income]], [[Leadership]], [[Inequality]], [[Lifelong learning]], [[Attention]], [[Hiring]], [[Trust]], [[Democracy]], [[Ownership]], [[Tax avoidance]], [[Accelerationism]], [[Parenting]], [[Socialism]]

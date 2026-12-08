@@ -19,4 +19,4 @@ afleveringen: 1
 - Goedkoop gezond eten kan door Aziatisch te eten: linzen, bonen, wortelgroenten en kruiden langzaam zelf koken; kant-en-klare Indiase maaltijden bevatten vaak te veel vet. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `2:02:04`
 
 ## Verwant
-[[Herbal medicine]], [[Echinacea]], [[Neurovascular unit]], [[Garlic]], [[Curcumin]], [[Cocoa]], [[Insulin resistance]], [[Ginger]], [[Acid reflux]], [[Rosemary]], [[Vitamin D]], [[Gut microbiome]], [[Chronic inflammation]], [[Probiotics]], [[Cholesterol]]
+[[Echinacea]], [[Green tea]], [[Antibiotic resistance]], [[PCOS]], [[Inflammation]], [[Cardiovascular disease]], [[Insulin resistance]], [[Cocoa]], [[Probiotics]], [[Herbal medicine]], [[Fasting]], [[Statin]], [[Chronic inflammation]], [[Bitters]], [[Vitamin D]]

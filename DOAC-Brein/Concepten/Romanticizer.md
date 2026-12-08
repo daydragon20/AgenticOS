@@ -17,4 +17,4 @@ afleveringen: 1
 - De 'happily ever after fallacy': denken dat iemand vinden het moeilijke deel is en daarna alles makkelijk gaat. Hoe je elkaar ontmoette is volgens Logan slechts 0,0055% van een relatie van vijftig jaar. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `1:31:21`
 
 ## Verwant
-[[Attachment style]], [[Hedonic adaptation]], [[Dopamine]], [[Alcohol]], [[Storytelling]], [[Vulnerability]], [[Dating like a scientist]], [[Dating apps]], [[Pet peeve vs deal breaker]], [[Gratitude]], [[Maximizer]], [[Decide, don't slide]], [[Protest behavior]], [[Authenticity]], [[Secure attachment]]
+[[Intimacy]], [[Protest behavior]], [[Attachment style]], [[Relationshopping]], [[Psychologie]], [[Ick]], [[Negativity bias]], [[Post-date eight]], [[Dating environment]], [[Vulnerability]], [[Distraction]], [[Storytelling]], [[Authenticity]], [[Flooding]], [[Slow burn]]

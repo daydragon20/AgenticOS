@@ -17,4 +17,4 @@ afleveringen: 1
 - Bedrijven met grote kasreserves verliezen koopkracht; Pal vindt dat zelfs Microsoft met cash en 3,5 procent rendement dom handelt omdat overnames, vastgoed en terugkopen door geldontwaarding duurder worden. Houd wel liquiditeit voor noodgevallen. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:49:25`
 
 ## Verwant
-[[Financial independence]], [[Sales]], [[Bankruptcy]], [[Dividend]], [[Inflation]], [[Dollar cost averaging]], [[Mortgage]], [[Networking]], [[Active vs passive investing]], [[Debt payoff]], [[Risk-adjusted return]], [[Diversification]], [[Geographic arbitrage]], [[Expense tracking]], [[Compound interest]]
+[[Compound interest]], [[Risk-adjusted return]], [[Cryptocurrency]], [[Inflation]], [[Diversification]], [[Financial independence]], [[Real estate]], [[Bankruptcy]], [[Passive income]], [[Index fund]], [[Leverage]], [[Mortgage]], [[Sales]], [[Delayed gratification]], [[Artificial intelligence]]

@@ -26,4 +26,4 @@ afleveringen: 2
 - **Sollicitatie: warming-up en slotvraag**: Praat met chauffeur, bewaker, secretaresse en andere kandidaten → Laat technische voorbereiding 15-30 minuten voor het gesprek los → Sluit af met: 'wat moest ik over een jaar hebben gedaan om dit een goede beslissing te maken?' — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:36:00`
 
 ## Verwant
-[[Vulnerability]], [[Authenticity]], [[Leadership]], [[Communication]], [[Resilience]], [[Entrepreneurship]], [[Remote work]], [[Inflation]], [[Habit]], [[Company culture]], [[Disagreeableness]], [[Media literacy]], [[Co-founder]], [[Delegation]], [[Security]]
+[[Leadership]], [[Vulnerability]], [[Authenticity]], [[Entrepreneurship]], [[Resilience]], [[Communication]], [[Parenting]], [[Resource allocation]], [[Habit]], [[Delegation]], [[Cryptocurrency]], [[Inflation]], [[Security]], [[Motivation]], [[Introversion]]

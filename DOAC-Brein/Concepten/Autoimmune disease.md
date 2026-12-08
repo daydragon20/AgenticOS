@@ -22,4 +22,4 @@ afleveringen: 5
 - Zonder vertering komt energie vrij voor herstel; bij auto-immuunziekten helpt het volgens de theorie omdat een lekkende darm kan helen als je tijdelijk niet eet. ⚠️ — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `37:56`
 
 ## Verwant
-[[Stress]], [[Intermittent fasting]], [[Breathwork]], [[Nasal breathing]], [[Carbon dioxide]], [[Longevity]], [[Sleep apnea]], [[Trauma]], [[Mindfulness]], [[Visceral fat]], [[Insulin resistance]], [[Autonomic nervous system]], [[Hormesis]], [[Diaphragm]], [[Asthma]]
+[[Stress]], [[Intermittent fasting]], [[Sleep apnea]], [[Nasal breathing]], [[Breathwork]], [[Carbon dioxide]], [[Longevity]], [[Mindfulness]], [[Trauma]], [[Insulin resistance]], [[Visceral fat]], [[Autonomic nervous system]], [[Hormesis]], [[Respiratory sinus arrhythmia]], [[BOLT score]]

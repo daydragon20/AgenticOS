@@ -14,4 +14,4 @@ afleveringen: 1
 - Steven vermoedt dat moderne omstandigheden zoals eenzaamheid, overstimulatie, schermen, bezorgd eten en online daten bijdragen aan mentale problemen en dat in de VS het aantal mensen waarop je kunt rekenen in een crisis is gedaald van drie naar nul. ⚠️ — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]] `29:01`
 
 ## Verwant
-[[Post-traumatic amnesia]], [[Purpose]], [[Luck]], [[Career]], [[Compensation]], [[Procrastination]], [[Avoidance]], [[Authenticity]], [[Mindfulness]], [[Loneliness]], [[Driven versus dragged]], [[Regret]], [[Work addiction]], [[Parenting]], [[Survivor guilt]]
+[[Parenting]], [[Career]], [[Traumatic brain injury]], [[Work addiction]], [[Loneliness]], [[Imposter syndrome]], [[Masking]], [[Luck]], [[Purpose]], [[Survivor guilt]], [[Post-traumatic amnesia]], [[Authenticity]], [[Avoidance]], [[Mindfulness]], [[Health anxiety]]

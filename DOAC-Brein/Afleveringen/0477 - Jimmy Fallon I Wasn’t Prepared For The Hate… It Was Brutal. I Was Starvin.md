@@ -145,3 +145,15 @@ Fallon vertelt hoe een extreem specifiek, vroeg gekozen doel (Saturday Night Liv
 
 ## Concepten
 [[Goal setting]], [[Obsession]], [[Persistence]], [[Rejection]], [[People pleasing]], [[Haters]], [[Self-belief]], [[Parental support]], [[Grief]], [[Resilience]], [[Mental health]], [[Authenticity]], [[Work ethic]], [[Longevity]], [[Parenting]], [[Creativity]], [[Money]], [[Communication]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verdriet onder ogen zien]] *(5 afl.)*
+- [[Rolmodel voor je kind]] *(5 afl.)*
+- [[Praten met het innerlijke kind]] *(3 afl.)*
+- [[Dagelijks blijven verschijnen]] *(3 afl.)*
+- [[Haters versus je eigen identiteit]] *(3 afl.)*
+- [[Specifiek doel met waarom]] *(3 afl.)*
+- [[Compromis met vaste grenzen]] *(2 afl.)*
+- [[Terugvechten en doorgaan]] *(3 afl.)*
+- [[Afleiding door het grappige]] *(2 afl.)*
+- [[Specifiek doel achterwaarts plannen]] *(2 afl.)*

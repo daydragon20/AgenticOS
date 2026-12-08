@@ -176,3 +176,10 @@ Gary Neville legt uit dat veerkracht, werkethiek en doorzettingsvermogen aangele
 
 ## Concepten
 [[Work ethic]], [[Resilience]], [[Culture]], [[Leadership]], [[Role model]], [[Coping mechanism]], [[Mental health]], [[Burnout]], [[Perspective]], [[Insecurity]], [[Presence]], [[Exercise]], [[Boundaries with technology]], [[Rules]], [[Startup]], [[Grief]], [[Mortality]], [[Social media]], [[Ownership]], [[Sleep]], [[Habit]], [[Trust]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Kritiek niet laten bepalen]] *(6 afl.)*
+- [[Respect in kleine details]] *(3 afl.)*
+- [[Hard diëten eindigt in terugval]] *(3 afl.)*
+- [[Kinderen begeleiden online]] *(2 afl.)*
+- [[Vaste dagelijkse belofte]] *(2 afl.)*

@@ -15,4 +15,4 @@ afleveringen: 1
 - Het afnemen van lust in een lange relatie heeft een evolutionair doel: stellen kalmeren zodat ze kinderen opvoeden en andere dingen doen. ⚠️ — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `01:31:41`
 
 ## Verwant
-[[Compliment sandwich]], [[Monogamy]], [[Dopamine]], [[Spontaneous desire]], [[Consent]], [[Relationship]], [[Body image]], [[Sexual confidence]], [[Otherness]], [[Porn]], [[Sex drive]], [[Dating]], [[Performance anxiety]], [[Parenting]], [[Vibrator]]
+[[Parenting]], [[Infidelity]], [[Performance anxiety]], [[Childhood experiences]], [[Menopause]], [[Sensate focus]], [[Otherness]], [[Initiation]], [[Vibrator]], [[Consent]], [[Sexual confidence]], [[Sexless relationship]], [[Spontaneous desire]], [[Foreplay]], [[Body image]]

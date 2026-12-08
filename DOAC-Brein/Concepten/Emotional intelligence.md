@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 14
 ---
 # Emotional intelligence
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen individueel kennen en per persoon kiezen tussen schreeuwen of een arm om de schouder; Ferguson kende details over ieders familie. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]]
@@ -16,6 +16,8 @@ afleveringen: 12
 - Wie zijn gedachten laat dicteren door sociale media heeft een lage emotionele IQ, ook als hij hoogopgeleid is. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 - Je eigen triggers en die van anderen herkennen en niet je knoppen laten indrukken. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
 - Ury: de nieuwe valuta in dating; mannen zijn vaak niet opgevoed om emotionele steun te geven. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]]
+- Reageren op de behoefte onder de reactie. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]]
+- Honnold ziet zichzelf als minder emotioneel expressief en vult zijn blinde vlek aan met een partner die dat beter kan. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]]
 
 ## Advies
 - **Ken je mensen individueel en pas je aanpak aan.** — Iedereen neemt kritiek anders op; kleine gebaren tonen oprechte zorg en maken stevige druk mogelijk. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `33:55`
@@ -26,6 +28,9 @@ afleveringen: 12
 - **Selecteer partners op de vijf kernkwaliteiten.** — Deze kwaliteiten voorspellen een sterke relatie meer dan inkomen of lengte. — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:42:13`
 - **Benoem hardop wat je voelt in het gesprek.** — Je claimt het gevoel in plaats van erdoor geclaimd te worden. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:16:08`
 - **Behandel iemand die je niet mag alsof jullie elkaar mogen.** — Je geeft hem geen vijand, je bewaart je integriteit en voelt je beter. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:38:17`
+- **Reageer op de behoefte onder een verzoek in plaats van op de reactie.** — Het verzoek was een symptoom van behoefte aan verbinding. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:09:21`
+- **Wees voor een partner die liefde via woorden nodig heeft ook af en toe in woorden duidelijk.** — Partners spreken verschillende liefdestalen; woorden zijn voor haar belangrijk. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:00:25`
+- **Zoek een partner of teamleden die je blinde vlekken aanvullen.** — Zo bouw je een rijk leven. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:01:27`
 
 ## Inzichten
 - Achteraf onthouden we vooral het goede van mensen; maar Ferguson maakte fouten en herstelde ze steeds. Toen Rio weigerde een antiracisme-shirt te dragen werd Ferguson woedend, maar de volgende dag zei hij dat hij het begreep en dat hij spijt had van zijn reactie. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `28:47`
@@ -57,10 +62,14 @@ afleveringen: 12
 - Eerste datingparadox (Ury): vrouwen willen emotionele steun nu ze zelf voor hun inkomen zorgen, maar mannen zijn daar niet voor opgeleid ('vrouwen zitten op de universiteit, mannen in groep 5'); en als mannen zich openen, worden ze soms afgewezen. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `42:04`
 - Emotie leren voelen is niet alleen voor je partner maar voor jezelf: iemand die zijn verdriet niet voelt, laat het als woede naar buiten komen (verhaal over Kumail Nanjiani en een T-shirt na een autoongeluk van zijn vader). — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:02:03`
 - De host noemt dat als CEO leren gevoelloos te blijven niet helpt bij het oplossen van problemen, en dat gokken en andere verslaving dan een uitlaatklep worden zonder ander ventiel. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:04:06`
+- Als je reageert op andermans emotionele reactie mis je de behoefte eronder; reageren op de behoefte werkt. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `54:06`
+- Een verzoek als 'geen telefoon in bed' gaat vaak over verbinding; reageer op de behoefte en zoek een plan dat beiden werkt. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:08:51`
+- Honnold toont liefde via daden (praktisch, aandachtig) en vindt woorden niet nodig; zijn vrouw wil ook woorden. Het verschil in liefdestaal is een terugkerend conflict. Hij accepteert dat soms ook het juiste gezegd moet worden. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `59:54`
+- Honnold is minder emotioneel expressief en zijn vrouw is emotioneel intelligenter; zijn blinde vlek wordt zo aangevuld, zoals je een team met complementaire sterktes samenstelt. Zijn progressie is traag, maar vooruitgang maken is zijn levensproject. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:01:27`
 
 ## Protocollen
 - **Emoties lezen leren met kinderen**: Kies een goed geacteerde romcom → Zet het geluid uit → Vraag wat de personages denken, voelen en gaan doen → Zet het geluid aan en controleer samen — [[0205 - Neil deGrasse Tyson DO THIS Every Morning To Find Happiness & Meaning In]] `1:08:04`
 - **Vijf kernkwaliteiten van een partner**: Beoordeel of de ander emotioneel fit is (stabiel, lage neuroticisme, emotioneel intelligent) → Zoek een moedige visie: iemand die ergens naartoe werkt → Zoek veerkrachtige vindingrijkheid: terugveren na tegenslag → Zoek open-mindedness en nieuwsgierigheid: echte interesse in jou → Zoek meelevende ondersteuning: iemand die er is als jij valt → Controleer ook fysieke aantrekking, gedeelde relatiedoelen en conflictoplossing — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:42:13`
 
 ## Verwant
-[[Relationships]], [[Parenting]], [[Resilience]], [[Active listening]], [[Leadership]], [[Conflict resolution]], [[Trust]], [[Identity]], [[Social media]], [[Motivation]], [[Gratitude]], [[Trauma]], [[Addiction]], [[Therapy]], [[Vulnerability]]
+[[Relationships]], [[Parenting]], [[Active listening]], [[Resilience]], [[Leadership]], [[Conflict resolution]], [[Motivation]], [[Trust]], [[Social media]], [[Identity]], [[Communication]], [[Gratitude]], [[Trauma]], [[Addiction]], [[Therapy]]

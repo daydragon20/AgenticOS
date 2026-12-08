@@ -20,4 +20,4 @@ afleveringen: 1
 - Les uit een laag punt: besteed wijsheid niet uit, vertrouw je instinct en ga naar binnen in plaats van naar buiten; dat verdiept de relatie met jezelf. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `01:26:46`
 
 ## Verwant
-[[Attachment style]], [[Quitting]], [[Can't vs won't]], [[Imago therapy]], [[Creativity]], [[Consumption vs creation]], [[Priorities]], [[Procrastination]], [[Childhood trauma]], [[Time stress]], [[Authenticity]], [[Multi-passionate]], [[Workaholism]], [[Expansive vs contracted]], [[Wanting to want]]
+[[Imago therapy]], [[Attachment style]], [[Ten-year test]], [[Imposter syndrome]], [[Multi-passionate]], [[Burnout]], [[Consumption vs creation]], [[Action]], [[Childhood trauma]], [[Risk aversion]], [[Workaholism]], [[Authenticity]], [[Social media]], [[Can't vs won't]], [[Quitting]]

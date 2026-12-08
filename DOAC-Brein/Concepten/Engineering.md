@@ -12,4 +12,4 @@ afleveringen: 1
 - Bouw geen nieuwe iPhone; kies de volgende interface (slimme bril met camera, microfoon en AI, polsband, misschien implantaat/Neuralink). Studeer technologieën die je ouders 'magie' zouden noemen; engineers optimaliseren vaak het onderdeel dat niet zou moeten bestaan (Elon: laat onderdelen verdwijnen). — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `43:07`
 
 ## Verwant
-[[Keeping promises]], [[Creativity]], [[Inflation]], [[Abundance]], [[Purpose]], [[Moat]], [[Education]], [[Exercise]], [[Credibility]], [[Applied statistics]], [[Domain expertise]], [[Preferred stock]], [[Diversification]], [[Fiat currency]], [[Scarcity]]
+[[Compound interest]], [[Status hierarchy]], [[First-mover advantage]], [[Credibility]], [[Inflation]], [[Diversification]], [[Scarcity]], [[Digital transformation]], [[Capital asset]], [[Real estate]], [[Purpose]], [[Product-market fit]], [[Failure]], [[Index fund]], [[Convertible bond]]

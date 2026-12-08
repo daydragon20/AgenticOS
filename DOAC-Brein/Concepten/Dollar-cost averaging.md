@@ -19,4 +19,4 @@ afleveringen: 2
 - **Eismans basisplan voor gewone beleggers**: Neem de euro's of dollars die je kunt missen → Koop een S&P 500-indexfonds → Koop elke 1-3 maanden bij wat je kunt sparen → Verkoop niet en probeer niet te timen → Doe geen opties en trade niet → Kijk er niet naar — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `59:19`
 
 ## Verwant
-[[Artificial intelligence]], [[Humanoid robot]], [[Initiative]], [[Productivity]], [[ETF]], [[Career]], [[Vibe coding]], [[Innovation platform]], [[Leadership]], [[Robotaxi]], [[Tariffs]], [[Asset class]], [[Wright's Law]], [[Gene editing]], [[Passive investing]]
+[[Artificial intelligence]], [[Career]], [[Conviction]], [[Leadership]], [[Tariffs]], [[ETF]], [[Gene editing]], [[Convergence]], [[Productivity]], [[Passive investing]], [[Disruptive innovation]], [[Asset class]], [[Mentor]], [[Initiative]], [[Wright's Law]]

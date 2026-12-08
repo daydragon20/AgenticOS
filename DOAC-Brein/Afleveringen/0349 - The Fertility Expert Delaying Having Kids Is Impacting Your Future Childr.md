@@ -232,3 +232,20 @@ Mannelijke vruchtbaarheid is een venster op de algemene gezondheid: zaadkwalitei
 
 ## Concepten
 [[Male fertility]], [[Sperm count]], [[Testosterone]], [[Testosterone replacement therapy]], [[Endocrine disruptor]], [[Microplastics]], [[Heat exposure]], [[Paternal age]], [[Obesity]], [[Erectile dysfunction]], [[Prostate cancer]], [[Testicular cancer]], [[Varicocele]], [[Sleep]], [[Alcohol]], [[GLP-1]], [[Peyronie's disease]], [[Replacement rate]], [[Antioxidants]], [[Pelvic floor]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Afvallen via voeding, sport als aanvulling]] *(15 afl.)*
+- [[Zeven tot negen uur slaap]] *(13 afl.)*
+- [[Alcohol minimaliseren of laten]] *(14 afl.)*
+- [[Testosteron legt eigen productie stil]] *(4 afl.)*
+- [[Bloeddruk behandelen en bewaken]] *(4 afl.)*
+- [[Overtraining verlaagt hormonen]] *(4 afl.)*
+- [[Stappenaantal per dag]] *(4 afl.)*
+- [[Geen plastic drinkflessen]] *(4 afl.)*
+- [[Geen testosteron bij kinderwens]] *(4 afl.)*
+- [[Behandelstappen bij klachten]] *(2 afl.)*
+- [[Basis multivitamine]] *(3 afl.)*
+- [[Ondergoed dat comfortabel zit]] *(2 afl.)*
+- [[Warmte en vruchtbaarheid]] *(2 afl.)*
+- [[Fysieke en emotionele hulp]] *(2 afl.)*

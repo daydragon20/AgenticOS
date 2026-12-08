@@ -33,4 +33,4 @@ afleveringen: 1
 - Steven stelt een ethische benchmark voor die modellen moeten halen voordat ze legaal gelanceerd mogen worden; Gawdat noemt het prachtig en zegt dat zoiets al bestaat. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:43:39`
 
 ## Verwant
-[[Job displacement]], [[Minimum energy principle]], [[Prisoner's dilemma]], [[Sycophancy]], [[Autonomous weapons]], [[Universal basic income]], [[Fourth inevitable]], [[Labor arbitrage]], [[Kin selection]], [[Artificial general intelligence]], [[Mutually assured destruction]], [[Geopolitics]], [[Artificial superintelligence]], [[Alignment problem]], [[Stoicism]]
+[[Sycophancy]], [[Artificial general intelligence]], [[Mutually assured destruction]], [[Misinformation]], [[Prisoner's dilemma]], [[Stoicism]], [[Autonomous weapons]], [[Minimum energy principle]], [[Fourth inevitable]], [[Geopolitics]], [[Alignment problem]], [[Universal basic income]], [[Job displacement]], [[Happiness]], [[Human connection]]

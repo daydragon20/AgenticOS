@@ -16,4 +16,4 @@ afleveringen: 1
 - Bewust luisteren leidt tot begrip; zonder luisteren raken we verstrikt in gelijk hebben en polarisatie, en luisteren is 'het geluid van democratie'. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `1:30:41`
 
 ## Verwant
-[[Judgment]], [[Storytelling]], [[Acceptance]], [[Echo chamber]], [[Open-plan office]], [[Breathing practice]], [[Gratitude]], [[Vocal toolbox]], [[Authenticity]], [[Validation]], [[Prosody]], [[Empathy]], [[Marketing]], [[Public speaking]], [[Parenting]]
+[[Parenting]], [[Listening]], [[Sound design]], [[Judgment]], [[Public speaking]], [[Confidence]], [[Validation]], [[Storytelling]], [[Authenticity]], [[Prosody]], [[Active listening]], [[Echo chamber]], [[Conflict avoidance]], [[Empathy]], [[Acceptance]]

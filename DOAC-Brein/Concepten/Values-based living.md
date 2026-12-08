@@ -20,4 +20,4 @@ afleveringen: 1
 - Holmes concurreert niet: bij haar team in Princeton noemden ze tegenstanders niet eens bij naam; je concentreert je op eigen kwaliteit in plaats van op een externe maatstaf. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:44:47`
 
 ## Verwant
-[[Alcohol]], [[Dopamine]], [[Morning light]], [[Oxytocin]], [[Gratitude]], [[Social jet lag]], [[Zone 2 training]], [[Insulin resistance]], [[Protein]], [[Circadian disruption]], [[Chronotype]], [[Leadership]], [[Physiological sigh]], [[Non-neutrality]], [[Polarized training]]
+[[Circadian disruption]], [[Melatonin]], [[Discipline equation]], [[Intimacy]], [[Sleep debt]], [[Motivation]], [[Polarized training]], [[Zone 2 training]], [[Parasympathetic nervous system]], [[Leadership]], [[Non-neutrality]], [[Insulin resistance]], [[Growth hormone]], [[Oxytocin]], [[Chronotype]]

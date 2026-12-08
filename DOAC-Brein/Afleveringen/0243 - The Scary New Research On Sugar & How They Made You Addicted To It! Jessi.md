@@ -185,3 +185,18 @@ Glucosepieken (snelle stijgingen van bloedsuiker) liggen volgens Inchauspé onde
 
 ## Concepten
 [[Glucose spike]], [[Blood sugar]], [[Insulin]], [[Insulin resistance]], [[Type 2 diabetes]], [[Glycation]], [[Mitochondria]], [[Inflammation]], [[Dopamine]], [[Sugar addiction]], [[Cravings]], [[Fiber]], [[Acetic acid]], [[Calorie counting]], [[Breakfast]], [[Whole fruit]], [[Exercise]], [[Soleus muscle]], [[PCOS]], [[Depersonalization]], [[Mental health]], [[Sleep]], [[Fertility]], [[Alzheimer's disease]], [[Carbohydrate]], [[Protein]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Eet fruit, drink geen sap]] *(12 afl.)*
+- [[Maaltijdvolgorde en hartig ontbijt]] *(5 afl.)*
+- [[Geen sap en suikerig ontbijt]] *(8 afl.)*
+- [[Beweegsnacks tijdens zitten]] *(5 afl.)*
+- [[Zoet ontbijt als achtbaan]] *(3 afl.)*
+- [[Hartig ontbijt]] *(3 afl.)*
+- [[Azijn voor de maaltijd]] *(2 afl.)*
+- [[Glucose-hacks in plaats van calorieën]] *(2 afl.)*
+- [[Suiker put mitochondriën uit]] *(3 afl.)*
+- [[Groentestarter vóór brood]] *(2 afl.)*
+- [[Kies zelf je hacks]] *(2 afl.)*
+- [[Geen brood op lege maag]] *(2 afl.)*

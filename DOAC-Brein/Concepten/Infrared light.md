@@ -28,4 +28,4 @@ afleveringen: 2
 - Infrarood zit in zonlicht, vuur en gloeilampen en dringt enkele centimeters door en voedt mitochondrien; LED en halogeen geven dit niet. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:41:08`
 
 ## Verwant
-[[Vitamin D]], [[Sleep]], [[Circadian rhythm]], [[Cold exposure]], [[NEWSTART]], [[Forgiveness]], [[Phytoncides]], [[Green space]], [[Longevity]], [[Mitochondria]], [[Melatonin]], [[Seasonal affective disorder]], [[Oxidative stress]], [[Faith]], [[Sauna]]
+[[Vitamin D]], [[Sleep]], [[Circadian rhythm]], [[Melanoma]], [[Melatonin]], [[Sauna]], [[Air quality]], [[Sunlight]], [[Fever]], [[Photobiomodulation]], [[Blue light]], [[Phytoncides]], [[Faith]], [[Mitochondria]], [[Oxidative stress]]

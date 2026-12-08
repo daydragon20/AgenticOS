@@ -158,3 +158,11 @@ Richard vertelt hoe onzekerheid over zijn lengte en de behoefte aan erkenning he
 
 ## Concepten
 [[Compensation]], [[Validation seeking]], [[Driven versus dragged]], [[Luck]], [[Survivor guilt]], [[Imposter syndrome]], [[Traumatic brain injury]], [[Post-traumatic amnesia]], [[Mind-body connection]], [[Mortality]], [[Health anxiety]], [[Procrastination]], [[Avoidance]], [[Work addiction]], [[Masking]], [[Masculinity]], [[Loneliness]], [[Technology and brain]], [[Authenticity]], [[Regret]], [[Mindfulness]], [[Parenting]], [[Career]], [[Purpose]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gedreven versus gesleept]] *(7 afl.)*
+- [[Succes als drug]] *(4 afl.)*
+- [[Luck als voorbereiding plus kans]] *(2 afl.)*
+- [[Laat je gezondheid onderzoeken]] *(3 afl.)*
+- [[Geen inhoud zonder inzicht]] *(2 afl.)*
+- [[Sterfelijkheid maakt bewust]] *(2 afl.)*

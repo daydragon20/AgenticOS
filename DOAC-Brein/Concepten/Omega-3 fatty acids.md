@@ -22,4 +22,4 @@ afleveringen: 2
 - Omega-3 vetzuren verlagen ontsteking en vormen 25% van de celmembranen van de hersenen; Amerikanen zijn er dramatisch laag in. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:18:48`
 
 ## Verwant
-[[Alzheimer's disease]], [[Sleep]], [[Alcohol]], [[Endocrine disruptor]], [[Hormone replacement therapy]], [[Neuroendocrine system]], [[Glucose metabolism]], [[Zone 2 training]], [[Estrogen]], [[Women's Health Initiative]], [[Brain fog]], [[Amygdala]], [[Mitochondria]], [[Hydration]], [[Mediterranean diet]]
+[[Alzheimer's disease]], [[Sleep]], [[Mediterranean diet]], [[Menopause]], [[Selective estrogen receptor modulator]], [[Amyloid plaque]], [[Women's Health Initiative]], [[Zone 2 training]], [[Cardiorespiratory fitness]], [[Hydration]], [[Glucose metabolism]], [[Hormone replacement therapy]], [[Mitochondria]], [[Amygdala]], [[Antioxidant]]

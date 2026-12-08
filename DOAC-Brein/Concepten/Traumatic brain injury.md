@@ -27,4 +27,4 @@ afleveringen: 3
 - Voor APOE4-dragers is er volgens Patrick geen veilige hoeveelheid alcohol met het oog op dementie. Ook hoofdletsel (voetbal, MMA, boxen) is riskant omdat dragers hersenschade slechter herstellen; het risico kan tot 10x oplopen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `52:21`
 
 ## Verwant
-[[Loneliness]], [[Mortality]], [[Alcohol]], [[Depression]], [[Vitamin D]], [[Inflammation]], [[Sauna]], [[Glymphatic system]], [[Omega-3]], [[Post-traumatic amnesia]], [[Purpose]], [[Luck]], [[Technology and brain]], [[Career]], [[Compensation]]
+[[Loneliness]], [[Mortality]], [[Omega-3]], [[Sauna]], [[Inflammation]], [[Vitamin D]], [[Glymphatic system]], [[Alcohol]], [[Depression]], [[Parenting]], [[Career]], [[Work addiction]], [[Imposter syndrome]], [[Masking]], [[Technology and brain]]

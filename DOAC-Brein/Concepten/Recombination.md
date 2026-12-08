@@ -19,4 +19,4 @@ afleveringen: 1
 - **Ideeënbestand en recombinatie**: Maak meerdere documenten per domein → Noteer elk interessant idee met link en korte beschrijving → Kies willekeurig twee ideeën en combineer ze → Doe het eerst alleen, voeg in teamverband later samen — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `1:21:12`
 
 ## Verwant
-[[Hedonic adaptation]], [[Quitting]], [[Name fluency]], [[Creativity]], [[Acceptance]], [[Well-being]], [[Social facilitation]], [[Luck]], [[Habit]], [[Experimentation]], [[Meaning]], [[Career]], [[Compound effect]], [[Weather]], [[Symbols]]
+[[Weather]], [[Attraction]], [[Habit]], [[Career]], [[Meaning]], [[Exploration and exploitation]], [[Nostalgia]], [[Grit]], [[Leadership]], [[Curiosity]], [[Social facilitation]], [[Loneliness]], [[Luck]], [[Friction audit]], [[Pivot]]

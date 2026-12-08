@@ -90,4 +90,4 @@ afleveringen: 18
 - **Gedaan met gut: perspectief oefenen**: Merk de emotie op (nerveus, angstig, twijfelend). → Laat haar even gebeuren zonder te handelen. → Vraag je af wat de meest waarschijnlijke werkelijkheid is met meerdere datapunten. → Kies de grootste kans. → Zie dat je zorg niet uitkomt en herhaal. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:03:15`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Social media]], [[Entrepreneurship]], [[Grief]], [[Identity]], [[Relationships]], [[Gratitude]], [[Work-life balance]], [[Parenting]], [[Purpose]], [[Procrastination]], [[Authenticity]], [[Ego]], [[Failure]]
+[[Resilience]], [[Leadership]], [[Social media]], [[Entrepreneurship]], [[Grief]], [[Relationships]], [[Identity]], [[Work-life balance]], [[Gratitude]], [[Parenting]], [[Motivation]], [[Self-awareness]], [[Purpose]], [[Failure]], [[Authenticity]]

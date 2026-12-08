@@ -234,3 +234,16 @@ Saylor stelt dat fiatgeld structureel waarde verliest en dat je vermogen moet pa
 
 ## Concepten
 [[Bitcoin]], [[Inflation]], [[Fiat currency]], [[Store of value]], [[Capital asset]], [[Scarcity]], [[Real estate]], [[Index fund]], [[Artificial intelligence]], [[S-curve]], [[Diminishing returns]], [[First-mover advantage]], [[Focus]], [[Long-termism]], [[Moat]], [[Convertible bond]], [[Preferred stock]], [[Digital transformation]], [[Abundance]], [[Status hierarchy]], [[Applied statistics]], [[Sovereignty]], [[Failure]], [[Think for yourself]], [[Keeping promises]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[AI leren en bouwen]] *(12 afl.)*
+- [[Kleine beloftes aan jezelf]] *(7 afl.)*
+- [[Aandacht bewust sturen]] *(4 afl.)*
+- [[Houd huislasten onder een derde]] *(3 afl.)*
+- [[Vrienden bewust kiezen]] *(3 afl.)*
+- [[Betere vragen aan AI]] *(3 afl.)*
+- [[Zelf gokken en concluderen]] *(3 afl.)*
+- [[Niet tegen robots racen]] *(2 afl.)*
+- [[Riskante beleggingen vermijden]] *(2 afl.)*
+- [[S&P 500 als conventionele basis]] *(2 afl.)*

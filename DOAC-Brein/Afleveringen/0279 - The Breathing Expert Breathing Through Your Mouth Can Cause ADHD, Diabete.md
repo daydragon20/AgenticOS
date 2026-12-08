@@ -237,3 +237,16 @@ Volgens Nestor zijn we als soort slechter gaan ademen: de moderne omgeving (zitt
 
 ## Concepten
 [[Nasal breathing]], [[Mouth breathing]], [[Nitric oxide]], [[Diaphragm]], [[Diaphragmatic breathing]], [[Sleep apnea]], [[Sleep]], [[ADHD]], [[Asthma]], [[Diabetes]], [[Autoimmune disease]], [[Sympathetic nervous system]], [[Parasympathetic nervous system]], [[Vagus nerve]], [[Heart rate variability]], [[Respiratory sinus arrhythmia]], [[Carbon dioxide]], [[CO2 tolerance]], [[BOLT score]], [[Lung capacity]], [[Longevity]], [[Posture]], [[Email apnea]], [[Breathwork]], [[Hyperventilation]], [[Stress]], [[Industrial food]], [[Facial development]], [[Indoor air quality]], [[Cognitive performance]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vier pijlers in balans]] *(5 afl.)*
+- [[Ademen tegen acute stress]] *(7 afl.)*
+- [[Ademwerk tegen hypervigilantie]] *(6 afl.)*
+- [[Beginnen met korte ademwerkroutine]] *(5 afl.)*
+- [[Sympathisch versus parasympathisch]] *(5 afl.)*
+- [[Zachte natuurlijke ademhaling]] *(3 afl.)*
+- [[Neus- en laagademen]] *(2 afl.)*
+- [[CO2 meten en ventileren]] *(3 afl.)*
+- [[Handhouding en laag-naar-hoog ademen]] *(2 afl.)*
+- [[Korte kalmerende ademhaling]] *(2 afl.)*
+- [[Mondademhaling bij kinderen opsporen]] *(2 afl.)*

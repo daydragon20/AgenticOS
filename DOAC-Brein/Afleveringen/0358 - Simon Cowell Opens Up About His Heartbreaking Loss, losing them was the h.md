@@ -235,3 +235,14 @@ Cowell beschrijft hoe hij van een schoolverlater zonder diploma een ondernemer w
 
 ## Concepten
 [[Curiosity]], [[Patience]], [[Mentorship]], [[Intuition]], [[Consumer perspective]], [[Differentiation]], [[First principles thinking]], [[Entrepreneurship]], [[Risk]], [[Debt]], [[Grief]], [[Depression]], [[Workaholism]], [[Work-life balance]], [[Digital detox]], [[Sleep]], [[Therapy]], [[Couples therapy]], [[Walking]], [[Rehabilitation]], [[Loyalty]], [[Passion]], [[Hard work]], [[Talent scouting]], [[Authenticity]], [[Legacy]], [[Artificial intelligence]], [[Intellectual property]], [[Customer insight]], [[Politeness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Beter dan jij aannemen (2)]] *(8 afl.)*
+- [[Werk kiezen op leren en liefde]] *(6 afl.)*
+- [[Een mentor kiezen en winnen]] *(4 afl.)*
+- [[Afstand van internet en e-mail]] *(3 afl.)*
+- [[Therapie proberen en tweede mening]] *(2 afl.)*
+- [[Verkeerde mensen in je leven]] *(2 afl.)*
+- [[Vierdaagse werkweek]] *(2 afl.)*
+- [[Val op door anders te zijn]] *(2 afl.)*
+- [[Kies je eigen route]] *(2 afl.)*

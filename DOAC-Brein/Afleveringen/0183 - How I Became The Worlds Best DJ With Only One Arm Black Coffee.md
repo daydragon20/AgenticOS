@@ -142,3 +142,12 @@ Black Coffee groeide op bij zijn grootmoeder zonder vader, zonder elektriciteit 
 
 ## Concepten
 [[Acceptance]], [[Resilience]], [[Work ethic]], [[Deliberate practice]], [[Childhood trauma]], [[Brachial plexus injury]], [[Music]], [[Intention]], [[Quality over popularity]], [[Authenticity]], [[Therapy]], [[Identity]], [[Happiness]], [[Loneliness]], [[Legacy]], [[Parenting]], [[Public speaking]], [[Role model]], [[Ambition]], [[Divorce]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Begin voordat je klaar bent]] *(3 afl.)*
+- [[Droom volgen ondanks twijfel]] *(2 afl.)*
+- [[Werk waar je trots op bent]] *(2 afl.)*
+- [[Elke avond knuffelen]] *(2 afl.)*
+- [[Accepteer wat niet te veranderen is]] *(2 afl.)*
+- [[Ambitie hardop met tijdshorizon]] *(2 afl.)*
+- [[Herstel na conflict]] *(2 afl.)*

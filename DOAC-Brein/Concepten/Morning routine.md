@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Morning routine
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een eigen ochtendritueel (mindfulness, beweging, mindset) dat stress verlaagt en veerkracht geeft. — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]]
@@ -21,6 +21,7 @@ afleveringen: 5
 - **Begin de ochtend met de vier elementen.** — Het bootst de natuur na en geeft een gevoel van geaardheid; de ochtendroutine zet je ritme. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `56:31`
 - **Begin je dag niet met je telefoon maar met stilte en bewuste intentie.** — De ochtend is een moment waarop de deur naar het onderbewuste openstaat en je kunt kiezen wie je die dag bent. — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `1:13:49`
 - **Gebruik een denkfase en een speelfase in je meditatie.** — Zo heb je denkwerk gedaan voordat je meditatie ingaat. — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `1:21:06`
+- **Begin je dag met de moeilijke dingen voordat je koffie of schermen pakt.** — Anders start je vanuit een come-down; moeilijke dingen eerst geven competentie. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:04:51`
 
 ## Inzichten
 - Gezondheid en geluk zijn niet voorbehouden aan de middenklasse of rijken: ook in een arme wijk helpt 10 minuten per ochtend ademhaling of journaling de stressbelasting verlagen. — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]] `1:09:23`
@@ -36,6 +37,7 @@ afleveringen: 5
 - **Ochtend met vier elementen**: Aarde: voeten op het gras → Lucht: diepe ademhaling of Wim Hof → Water: drinken of koude douche → Vuur: zonlicht als eerste — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `56:31`
 - **Ochtendroutine van Dispenza**: Sta vroeg op (hij rond 4:30) voordat mails of berichten je bereiken → Doe een think box: bedenk wat je niet gaat denken, doen of voelen en wat wel → Ga in de play box: meditatie om je staat te veranderen, voorbij lichaam, tijd en ruimte, tot ongeveer twee uur → Stel een intentie (bijv. ontspannen en wakker zijn, in je hart blijven) → Houd dat de dag vast en evalueer 's avonds — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `1:20:35`
 - **Ochtendexperiment tegen autopilot**: Pak niet je telefoon maar ga zitten en neem bewust de tijd → Laat de buitenwereld los en val in het huidige moment → Vraag wat de beste versie van jezelf vandaag is → Schrijf twee gedachten, twee gedragingen en twee emoties op om bewust te blijven → Bedenk hoe grootsheid zou denken en handelen en repeteer het → Voel dankbaarheid, liefde en vriendelijkheid met je hart tot je dat met ogen open kunt → Beslis pas op te staan als je dat gevoel hebt en probeer dat de dag door te houden — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `1:13:49`
+- **Ochtendroutine met pijn eerst**: Doe moeilijke dingen direct na het opstaan: sporten, bed opmaken, ontbijten, tanden poetsen, dag plannen → Pas dan koffie of schermen — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:04:51`
 
 ## Verwant
-[[Loneliness]], [[Stress]], [[Sleep]], [[Creativity]], [[Exercise]], [[Mindfulness]], [[Meditation]], [[Self-worth]], [[Nutrition]], [[Identity]], [[Communication]], [[Relationships]], [[Empathy]], [[Trauma]], [[Vitamin D]]
+[[Stress]], [[Loneliness]], [[Sleep]], [[Relationships]], [[Exercise]], [[Habit stacking]], [[Trauma]], [[Habit]], [[Neuroplasticity]], [[Meditation]], [[Mindfulness]], [[Nutrition]], [[Social media]], [[Empathy]], [[Self-worth]]

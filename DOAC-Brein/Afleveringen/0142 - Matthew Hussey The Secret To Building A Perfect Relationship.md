@@ -228,3 +228,23 @@ Succes en ego-gedreven ambitie laten je ontkoppeld en altijd onvoldaan achter; w
 
 ## Concepten
 [[Ego]], [[Emotional buttons]], [[Connection]], [[Hedonic adaptation]], [[Intrinsic motivation]], [[Locus of control]], [[Personal responsibility]], [[Victim mindset]], [[Comparison]], [[Confidence]], [[Growth mindset]], [[Resilience]], [[Chronic pain]], [[Self-compassion]], [[Stress]], [[Daily criteria]], [[Vulnerability]], [[Authenticity]], [[Attachment style]], [[Commitment]], [[The one]], [[Settling]], [[Curiosity]], [[Trauma]], [[Trust]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Partner die je aanvult]] *(9 afl.)*
+- [[Vriendelijk voor jezelf en anderen]] *(5 afl.)*
+- [[Kwetsbaar en alert op de eerste date]] *(3 afl.)*
+- [[Nieuwsgierig naar je partner]] *(4 afl.)*
+- [[Ego-gedreven leven]] *(3 afl.)*
+- [[Eerlijk over jezelf bij de start]] *(4 afl.)*
+- [[Verantwoordelijkheid is geen schuld]] *(3 afl.)*
+- [[Uitstel verlengt de pijn]] *(3 afl.)*
+- [[Eigen criteria voor een goede dag]] *(2 afl.)*
+- [[Kies en investeer erin]] *(2 afl.)*
+- [[Pijn die je vasthoudt]] *(2 afl.)*
+- [[Echte versus performatieve kwetsbaarheid]] *(3 afl.)*
+- [[Nepkarakter bouwt wrok]] *(2 afl.)*
+- [[Emotionele knoppen en terugkeer]] *(2 afl.)*
+- [[Jouw rol in je reactie]] *(2 afl.)*
+- [[Passie binnen huidig werk zoeken]] *(2 afl.)*
+- [[Eén ding dat vandaag telt]] *(2 afl.)*
+- [[Niet snel oordelen of pushen]] *(2 afl.)*

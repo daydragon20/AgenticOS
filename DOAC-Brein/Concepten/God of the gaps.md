@@ -17,4 +17,4 @@ afleveringen: 1
 - Tyson noemt zijn citaat over God als een steeds kleiner wordende zak van wetenschappelijke onwetendheid een als-dan-uitspraak die alleen geldt als iemands God de plek is waar de wetenschap nog niet is; mensen halen de tweede helft eruit voor T-shirts. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:44:24`
 
 ## Verwant
-[[Creativity]], [[Meaning]], [[Critical thinking]], [[Longevity escape velocity]], [[Curiosity]], [[Stardust]], [[Objective truth]], [[Regret]], [[Parenting]], [[Extraterrestrial life]], [[Astrology]], [[Grief]], [[Social media]], [[Mortality]], [[Community]]
+[[Parenting]], [[Meaning]], [[Astrology]], [[Curiosity]], [[Black hole]], [[Free will]], [[Space exploration]], [[Extraterrestrial life]], [[Stardust]], [[Simulation hypothesis]], [[Longevity escape velocity]], [[Cosmic perspective]], [[Social media]], [[Artificial intelligence]], [[Mortality]]

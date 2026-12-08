@@ -269,3 +269,27 @@ De gast wil vrouwen weghalen bij 'kleiner worden' als doel en richting 'winnen' 
 
 ## Concepten
 [[Strength training]], [[Progressive overload]], [[Muscle mass]], [[Bone density]], [[Caloric deficit]], [[Carbohydrates]], [[Low-carb diet]], [[Intermittent fasting]], [[Menstrual cycle]], [[Thyroid]], [[Protein]], [[Muscle protein synthesis]], [[Ketones]], [[Magnesium]], [[Omega-3]], [[Vitamin D]], [[Creatine]], [[Collagen]], [[Electrolytes]], [[Sprint training]], [[VO2 max]], [[HIIT]], [[Zone 2 training]], [[PCOS]], [[Cortisol]], [[Insulin resistance]], [[Pelvic floor]], [[ACL injury]], [[Deceleration training]], [[Tendon and ligament strength]], [[Fall prevention]], [[Menopause]], [[Hormone replacement therapy]], [[Recovery]], [[Sleep]], [[Sauna]], [[Habit stacking]], [[Body composition]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Basis weekbeweging]] *(16 afl.)*
+- [[Afvallen via voeding, sport als aanvulling]] *(15 afl.)*
+- [[Gevarieerde mix van beweging]] *(10 afl.)*
+- [[Laatste maaltijd ruim voor bed]] *(8 afl.)*
+- [[Te weinig eten stopt menstruatie]] *(8 afl.)*
+- [[Eiwit rond training]] *(7 afl.)*
+- [[Creatine hoger doseren voor brein]] *(5 afl.)*
+- [[Mobiliteit testen in het lichaam]] *(2 afl.)*
+- [[Stappenaantal per dag]] *(4 afl.)*
+- [[Noorse 4x4]] *(4 afl.)*
+- [[Kegels kunnen schaden]] *(3 afl.)*
+- [[Lage energiebeschikbaarheid en schildklier]] *(3 afl.)*
+- [[Magnesium aanvullen]] *(3 afl.)*
+- [[Sprintintervallen boven duur]] *(2 afl.)*
+- [[Omega-3 vers bewaren en doseren]] *(3 afl.)*
+- [[Gewrichten en botten opbouwen]] *(2 afl.)*
+- [[Botten en spieren niet verwaarlozen]] *(2 afl.)*
+- [[Pre-workout met mate]] *(2 afl.)*
+- [[Osteoporose door overtraining]] *(2 afl.)*
+- [[Supplementenstapel van de gast]] *(2 afl.)*
+- [[Moe let op knie en heup]] *(2 afl.)*

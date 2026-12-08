@@ -26,4 +26,4 @@ afleveringen: 2
 - **Menu van kleine aanbiedingen (heropbouw intimiteit)**: Erken samen dat dit een fase met kinderen is en dat je intimiteit wilt. → Stel een kleine, drukvrije afspraak voor (bv. donderdagavond). → Verdeel de taken: kinderen in bad en naar bed. → Bouw een nest: kaars, handdoeken, glijmiddel, playlist. → Zeg expliciet: geen druk en geen verplichte gemeenschap. → Hou haar vast, masseer wat pijn doet, zeg wat je van haar houdt en kijk wat ze zelf wil. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `47:41`
 
 ## Verwant
-[[Sex education]], [[Communication]], [[Pornography]], [[Novelty]], [[Social support]], [[Vaginismus]], [[Health]], [[Trauma]], [[Asexuality]], [[Relationship]], [[Avoidance]], [[Fight-or-flight response]], [[Attachment]], [[Expectations]], [[Technology distraction]]
+[[Pornography]], [[Communication]], [[Sex education]], [[Asexuality]], [[Performance anxiety]], [[Sexual motivation]], [[Sex therapy]], [[Intimacy]], [[Sexual self-confidence]], [[Independence]], [[Fight-or-flight response]], [[Sexual frequency]], [[Self-awareness]], [[Health]], [[Attachment]]

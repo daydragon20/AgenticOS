@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 20
 ---
 # Narcissism
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Lingard en Bartlett beschrijven hoe narcistische partners mensen met laag zelfbeeld aantrekken en controleren. — [[0214 - Jesse Lingard Reveals The Dark Reality Of Being A World Class Football Pl]]
@@ -23,6 +23,8 @@ afleveringen: 18
 - Volgens Vanessa herken je het minder aan scores dan aan de houding: een narcist beschouwt zijn eigen persoonlijkheidstrekken als perfect en wil niet compromitteren. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]]
 - Kwaadaardige narcist overschat zichzelf en devalueert anderen, eist loyaliteit zonder die te geven en liegt. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]]
 - Komisar: zelfgerichte samenleving en narcistische stoornissen ontstaan door verwaarlozing van kinderen. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]]
+- Een label dat het blamen makkelijk maakt maar begrip in de weg zit; empathie is situationeel en subjectief. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]]
+- Mensen die nooit blij zijn voor een ander, een slachtofferrol hebben, geen empathie tonen en alles op de perceptie van anderen baseren. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]]
 - Aanspraakmakend en bereid anderen uit te buiten om te krijgen wat men denkt te verdienen; onderscheid tussen grandioos en kwetsbaar type. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 
 ## Advies
@@ -39,6 +41,9 @@ afleveringen: 18
 - **Speel beide kanten tegenover een narcistische baas: laat hem winnen, maar bewaar innerlijk je waardigheid.** — Anders voel je je werkelijk inferieur en gaat dat je blijven achtervolgen. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:27:19`
 - **Herken een kwaadaardige narcist en probeer niet te winnen: stel een deadline en ga weg.** — De trajectoire gaat jou kosten (fysiek, mentaal, financieel) en narcisten hebben geen inzicht; er is geen pil om ze te genezen. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `2:05:05`
 - **Vraag jezelf bij een organisatie of leider af: waardeert deze persoon mij of devalueert hij anderen?** — Dat bepaalt of je voor iemand wilt werken. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `2:09:46`
+- **Stop met labelen (narcist, gaslighter) voordat je een moeilijk gesprek ingaat.** — Labels maken beschuldigen makkelijk en blokkeren begrip. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `08:47`
+- **Beperk contact met een narcist en gebruik neutrale zinnen.** — Ze willen lof of een ruzie; zonder aanknopingspunt verdwijnt het spel. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `37:29`
+- **Achtervolg hun woorden niet; leg de schep neer.** — Wie elk gat dichtgooit raakt uitgeput; zodra het spel mislukt zoeken ze iemand anders. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `44:15`
 - **Benadruk wat jullie gemeen hebben voordat je kritiek geeft.** — Narcistische mensen reageren minder boos op feedback van iemand die ze als één van henzelf zien. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:30:54`
 - **Verpak kritiek als vraag.** — Vragen zijn minder een ego-bedreiging en houden iemand ontvankelijk; botsende taal zoals 'ik ben het oneens' schaadt overtuigingskracht. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:33:28`
 - **Voed warm en responsief op en prijs niet 'je bent beter dan anderen'.** — Dat bouwt gezond zelfvertrouwen zonder narcisme. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `39:27`
@@ -107,6 +112,11 @@ afleveringen: 18
 - Narcisme is toegenomen in de samenleving sinds de jaren vijftig; we gebruiken me en ik vaker dan wij en ons. Een echte narcist ziet zichzelf als onfeilbaar en als enige met de antwoorden. ⚠️ — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `2:08:43`
 - Psychopathie is het ontbreken van wroeging, empathie en geweten; persoonlijkheidskenmerken kunnen overlappen (narcistisch, paranoïde, psychopathisch), zoals bij Hitler. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `2:07:09`
 - Komisar: schuld is gezond in kleine hoeveelheid, het wijst op een functionerend ego; een samenleving is narcistisch geworden, narcistische stoornissen zouden voortkomen uit verwaarlozing van kinderen. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `1:32:37`
+- Het label 'narcist' (of 'gaslighter') maakt het te makkelijk om te beschuldigen, waardoor je niet meer begrijpt wie iemand is en waarom hij zo is. Neem labels weg voordat je een moeilijk gesprek ingaat. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `08:47`
+- Empathie is situationeel en subjectief: ook jij mist die soms. Wie een ander als laag-empathisch labelt vergeet dat over zichzelf. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `09:19`
+- Narcisten spelen een spel van 'praise or provoke': krijgen ze geen lof, dan kiezen ze provocatie voor dezelfde controle; ze verwachten dat je een gat dat ze graven opvult. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `37:29`
+- Kenmerken van narcistisch gedrag: nooit blij kunnen zijn voor een ander, slachtoffermentaliteit, geen emotie voelen, gevoelig voor perceptie, meer praten dan anderen en meepraten met het publiek. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `39:02`
+- Niet elke onzekere persoon is een narcist, maar alle narcisten zijn onzeker; het verschil is interesse in groei: narcisten denken uitgeleerd te zijn. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `43:13`
 - Alle trekken liggen op een continuüm; 'hij is een narcist' is te binair en het is nauwkeuriger te zeggen dat iemand hoge niveaus heeft. Alleen de extreme top krijgt een diagnose. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `24:55`
 - Er zijn twee soorten narcisme: grandioos (reageert met woede op falen in prestatie) en kwetsbaar (reageert met woede op sociale afwijzing of kritiek, heeft constante bevestiging nodig). Beide eisen en buiten anderen om hun gelijk te halen; louter onzekerheid is geen narcisme. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `26:29`
 - Zelfpromotie in een sollicitatiegesprek is vaak de situatie, niet persoonlijkheid; we maken te snel de fundamental attribution error. Kijk of iemand ook buiten dat gesprek zo is, met vrienden of familie. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `31:10`
@@ -119,7 +129,8 @@ afleveringen: 18
 - Kritiek als vraag brengen ('wat denk je als we drie formulieren tot één maken?') is minder bedreigend voor een groot ego dan 'dit is stom'; je komt zo verder in het gesprek. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:33:28`
 
 ## Protocollen
+- **Omgaan met een narcist of gaslighter**: Beperk contact en blootstelling → Begrijp het spel 'praise or provoke' en speel het niet mee → Gebruik neutrale zinnen (genoteerd, begrepen, goed om te weten) → Achtervolg hun woorden niet en vul hun gaten niet — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `37:29`
 - **Vroege signalen bij een date of in een relatie**: Onderbreekt vaak maar tolereert jouw onderbreking niet → Negeert herhaaldelijk persoonlijke of professionele grenzen → Lijkt vreemd kalm zonder angst of verdriet → Treedt op als autoriteit over alles → Geeft impulsieve antwoorden → Komt hard, vijandig of wreed over → Maakt intens oogcontact alsof hij in je ziel kijkt → Mist schaamte of schuld → Praat veel over zichzelf en weinig interesse in jou → Vindt andermans moeite leuk, vervelend of saai — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:11:04`
 
 ## Verwant
-[[Communication]], [[Parenting]], [[Resilience]], [[Boundaries]], [[Body language]], [[Confidence]], [[Loneliness]], [[Attachment style]], [[Leadership]], [[Social media]], [[Authenticity]], [[Self-awareness]], [[Trauma]], [[Emotional regulation]], [[Therapy]]
+[[Communication]], [[Leadership]], [[Boundaries]], [[Parenting]], [[Attachment style]], [[Resilience]], [[Authenticity]], [[Emotional regulation]], [[Confidence]], [[Body language]], [[Loneliness]], [[Social media]], [[Self-awareness]], [[Active listening]], [[Gaslighting]]

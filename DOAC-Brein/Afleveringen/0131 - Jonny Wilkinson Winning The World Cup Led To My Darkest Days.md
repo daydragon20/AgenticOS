@@ -169,3 +169,17 @@ Wilkinson vertelt hoe een allesoverheersende angst en de drang om perfect te zij
 
 ## Concepten
 [[Identity]], [[Fear]], [[Perfectionism]], [[Flow state]], [[Present moment]], [[Acceptance]], [[Survival mode]], [[Passion]], [[Creativity]], [[Meditation]], [[Vulnerability]], [[Humiliation]], [[Challenge]], [[Health]], [[Fitness]], [[Gut microbiome]], [[Self-worth]], [[Regret]], [[Gratitude]], [[Relationship]], [[Burnout]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Trauma niet als excuus gebruiken]] *(4 afl.)*
+- [[Geluk niet bij partner zoeken]] *(3 afl.)*
+- [[Doel bereikt, leegte volgt]] *(4 afl.)*
+- [[Luisteren zonder oordeel]] *(4 afl.)*
+- [[Kicks en eenzijdige fitheid]] *(3 afl.)*
+- [[Angst niet verergeren]] *(2 afl.)*
+- [[Twee stemmen in jezelf]] *(3 afl.)*
+- [[Accepteer eerst wat er is]] *(3 afl.)*
+- [[Gezondheid eerst, toevoegen niet ontzeggen]] *(2 afl.)*
+- [[Beweeglijk blijven]] *(2 afl.)*
+- [[Verwerk mislukking en ga door]] *(2 afl.)*
+- [[Gewoontes als levensstijl]] *(2 afl.)*

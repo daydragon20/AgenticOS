@@ -15,4 +15,4 @@ afleveringen: 1
 - Britse tieners zitten 24/7 onder marketing (bustickets, bonnetjes, muziekapps, sociale media, sms'jes van bedrijven); 25% van de Britse kinderen leeft met obesitas, niet alleen overgewicht. ⚠️ — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:04:54`
 
 ## Verwant
-[[Calorie deficit]], [[Food industry]], [[Willpower]], [[Food environment]], [[Nagging]], [[Depression]], [[Dietary supplement]], [[Gene-environment interaction]], [[Poverty]], [[Energy density]], [[Obesity]], [[Gut microbiome]], [[Ultra-processed food]], [[Food addiction]], [[Parenting]]
+[[Parenting]], [[Satiety]], [[Food industry]], [[Energy density]], [[Calorie deficit]], [[Food addiction]], [[Artificial sweetener]], [[Poverty]], [[Whole food]], [[Willpower]], [[Gut microbiome]], [[Exercise]], [[Constrained energy expenditure]], [[Dietary supplement]], [[Nagging]]

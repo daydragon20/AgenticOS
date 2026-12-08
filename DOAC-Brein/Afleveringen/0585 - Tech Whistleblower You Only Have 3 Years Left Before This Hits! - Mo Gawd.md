@@ -179,3 +179,13 @@ Gawdat stelt dat AI zelf niet de vijand is maar dat mensen AI inzetten tegen and
 
 ## Concepten
 [[Artificial general intelligence]], [[Artificial superintelligence]], [[Job displacement]], [[Labor arbitrage]], [[Fourth inevitable]], [[Prisoner's dilemma]], [[Autonomous weapons]], [[Alignment problem]], [[Mutually assured destruction]], [[Minimum energy principle]], [[Kin selection]], [[Universal basic income]], [[Human connection]], [[Ethical AI]], [[Entrepreneurship]], [[Geopolitics]], [[Happiness]], [[Stoicism]], [[Misinformation]], [[Sycophancy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[AI leren en bouwen]] *(12 afl.)*
+- [[AI als gereedschap]] *(7 afl.)*
+- [[Focus op wat je kunt controleren]] *(5 afl.)*
+- [[Ethische AI steunen]] *(2 afl.)*
+- [[Agents niet blind vertrouwen]] *(2 afl.)*
+- [[Volgorde van banenvervanging]] *(3 afl.)*
+- [[MAP- en MAD-spectrum]] *(2 afl.)*
+- [[Beloftes van techbedrijven wantrouwen]] *(2 afl.)*

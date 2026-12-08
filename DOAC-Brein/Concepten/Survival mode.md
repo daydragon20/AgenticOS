@@ -30,4 +30,4 @@ afleveringen: 3
 - In overleven is het geen tijd om te creeren of te mediteren; daarom is regulatie van emotionele toestanden zo belangrijk. Reageren is normaal; het gaat om hoelang, want maanden of jaren reageren wordt je persoonlijkheid. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:00:25`
 
 ## Verwant
-[[Creativity]], [[Vulnerability]], [[Meditation]], [[Identity]], [[Perfectionism]], [[Psychedelics]], [[Spirituality]], [[Acceptance]], [[Health]], [[Fitness]], [[Relationship]], [[Gratitude]], [[Challenge]], [[Flow state]], [[Gut microbiome]]
+[[Meditation]], [[Vulnerability]], [[Identity]], [[Perfectionism]], [[Creativity]], [[Psychedelics]], [[Spirituality]], [[Passion]], [[Present moment]], [[Humiliation]], [[Fitness]], [[Health]], [[Burnout]], [[Challenge]], [[Flow state]]

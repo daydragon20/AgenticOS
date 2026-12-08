@@ -148,3 +148,17 @@ Volgens de gast bepaalt niet het aantal calorieën maar de glucosecurve hoe je j
 
 ## Concepten
 [[Glucose spike]], [[Glucose]], [[Insulin]], [[Fiber]], [[Food order]], [[Vegetable starter]], [[Calorie]], [[Calorie counting]], [[Savory breakfast]], [[Whole fruit]], [[Fruit juice]], [[Sugar]], [[Starch]], [[Vinegar]], [[Acetic acid]], [[Post-meal walk]], [[Soleus muscle]], [[Mitochondria]], [[PCOS]], [[Inflammation]], [[Cravings]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eet fruit, drink geen sap]] *(12 afl.)*
+- [[Maaltijdvolgorde en hartig ontbijt]] *(5 afl.)*
+- [[Geen sap en suikerig ontbijt]] *(8 afl.)*
+- [[Vezels en groentevariatie]] *(7 afl.)*
+- [[Beweegsnacks tijdens zitten]] *(5 afl.)*
+- [[Zoet ontbijt als achtbaan]] *(3 afl.)*
+- [[Hartig ontbijt]] *(3 afl.)*
+- [[Azijn voor de maaltijd]] *(2 afl.)*
+- [[Glucose-hacks in plaats van calorieën]] *(2 afl.)*
+- [[Groentestarter vóór brood]] *(2 afl.)*
+- [[Kies zelf je hacks]] *(2 afl.)*
+- [[Geen brood op lege maag]] *(2 afl.)*

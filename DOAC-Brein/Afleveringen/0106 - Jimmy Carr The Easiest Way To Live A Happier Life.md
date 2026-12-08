@@ -179,3 +179,18 @@ Carr stapte in zijn midden-twintiger jaren weg uit een veilige baan bij Shell om
 
 ## Concepten
 [[Purpose]], [[Beliefs]], [[Identity]], [[Flow]], [[Gratitude]], [[Envy]], [[Depression]], [[Anxiety]], [[Panic attack]], [[Cancel culture]], [[Imposter syndrome]], [[Hard work]], [[Specialisation]], [[Comparison]], [[Neuro-linguistic programming]], [[Failure]], [[Enough]], [[Mental health]], [[Loneliness]], [[Happiness]], [[Entrepreneurship]], [[Money]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Bouwen op je sterktes]] *(5 afl.)*
+- [[Open praten over problemen]] *(7 afl.)*
+- [[Geluksvergelijking werkelijkheid min verwachting]] *(6 afl.)*
+- [[Telefoon uitzetten en grijstinten]] *(4 afl.)*
+- [[Innerlijke criticus en eigen kritiek]] *(3 afl.)*
+- [[Rituelen die betekenis geven]] *(3 afl.)*
+- [[Werk hard en slim]] *(2 afl.)*
+- [[Vraag steeds wat je wilt]] *(2 afl.)*
+- [[Jezelf onderzoeken met tests]] *(2 afl.)*
+- [[Verlaag verwachtingen]] *(2 afl.)*
+- [[Alcohol bij depressie]] *(2 afl.)*
+- [[Geld najagen loopt slecht af]] *(2 afl.)*

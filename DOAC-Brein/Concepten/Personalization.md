@@ -21,4 +21,4 @@ afleveringen: 3
 - Bij de Apple Music-lancering zag Spotify dat het enige echte verschil distributie was; het product bevatte niets onverwachts. Voor de rest had Spotify betere personalisatie en werkte op Windows plus iPhone. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `01:06:05`
 
 ## Verwant
-[[Entrepreneurship]], [[Career]], [[Delegation]], [[Fear of failure]], [[Leadership]], [[Work-life balance]], [[Hiring]], [[Focus]], [[Learning]], [[Competition]], [[Education]], [[Innovation]], [[Self-awareness]], [[Product focus]], [[Self-delusion]]
+[[Entrepreneurship]], [[Fear of failure]], [[Career]], [[Delegation]], [[Leadership]], [[Competition]], [[Work-life balance]], [[Focus]], [[Learning]], [[Hiring]], [[Self-awareness]], [[Innovation]], [[Education]], [[Margin]], [[Investing]]

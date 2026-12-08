@@ -163,3 +163,13 @@ Tim Grover stelt dat topprestatie voortkomt uit het bewust omarmen van je donker
 
 ## Concepten
 [[Dark side]], [[Obsession]], [[Marginal gains]], [[Attention to detail]], [[Focus]], [[Work-life balance]], [[Accountability]], [[Adversity]], [[Mindset]], [[Insecurity]], [[Trauma]], [[Decision making]], [[Success]], [[Happiness]], [[Mental health]], [[Sacrifice]], [[Regret]], [[Personal brand]], [[Mentorship]], [[Leadership]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Omring je met supporters]] *(6 afl.)*
+- [[Eigen verhaal bezitten]] *(4 afl.)*
+- [[Aanwezig bij je gezin]] *(5 afl.)*
+- [[Geluk niet najagen]] *(3 afl.)*
+- [[Aandacht bewust sturen]] *(4 afl.)*
+- [[Onzekerheid versus wat je wilt]] *(4 afl.)*
+- [[Merk bouwen via prestatie]] *(2 afl.)*
+- [[Jezelf verantwoordelijk houden bij succes]] *(2 afl.)*

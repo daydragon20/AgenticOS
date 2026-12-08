@@ -225,3 +225,15 @@ Elk huwelijk eindigt in dood of scheiding, en de meeste scheidingen komen niet d
 
 ## Concepten
 [[Slippage]], [[Divorce]], [[Prenuptial agreement]], [[Acceptance]], [[Memento mori]], [[Grief]], [[Infidelity]], [[Sexual intimacy]], [[Communication]], [[Social comparison]], [[Substance use]], [[Child support]], [[Alimony]], [[Parenting]], [[Hospice care]], [[Marriage]], [[Wedding]], [[Uncertainty]], [[Identity]], [[Resilience]], [[Wealth structuring]], [[Gaslighting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Jezelf blijven online]] *(3 afl.)*
+- [[Koerscorrecties en routine benoemen]] *(2 afl.)*
+- [[Prenup voor je trouwt]] *(2 afl.)*
+- [[Zonder verwijt beginnen]] *(2 afl.)*
+- [[Waarom wil je trouwen]] *(2 afl.)*
+- [[Voorzichtig na scheiding]] *(2 afl.)*
+- [[Sterfelijkheid als focus]] *(2 afl.)*
+- [[Drie perspectieven in de relatie]] *(2 afl.)*
+- [[Gesprek netjes afsluiten]] *(2 afl.)*
+- [[Surfen op golven]] *(2 afl.)*

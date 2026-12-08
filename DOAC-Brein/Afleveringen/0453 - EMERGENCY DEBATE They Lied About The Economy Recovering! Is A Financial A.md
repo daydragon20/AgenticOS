@@ -170,3 +170,11 @@ Een debat over waarom het Westen en vooral het VK armer lijkt te worden. Stevens
 
 ## Concepten
 [[Wealth inequality]], [[Economic freedom]], [[Wealth tax]], [[Inheritance tax]], [[Capital flight]], [[Profit shifting]], [[Remote work]], [[Entrepreneurship]], [[Wealth creation]], [[Baby boomers]], [[Housing affordability]], [[Monetary policy]], [[Inflation]], [[Meritocracy]], [[Personal agency]], [[Technology disruption]], [[Monopoly]], [[Education system]], [[Social mobility]], [[Middle class]], [[Government spending]], [[Austerity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Ondernemersleerplek vóór zelf starten]] *(3 afl.)*
+- [[Speel de kaarten die je kreeg]] *(2 afl.)*
+- [[Belasting jaagt talent weg]] *(3 afl.)*
+- [[Persoonlijk merk en verdienmodel]] *(2 afl.)*
+- [[Waardevolle technische vaardigheden]] *(2 afl.)*
+- [[Ga stemmen]] *(2 afl.)*

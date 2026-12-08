@@ -20,4 +20,4 @@ afleveringen: 1
 - **Nachtelijke-erectiemeting en shockwave**: Draag het apparaatje 3-5 nachten per week gedurende een periode (bijv. een tot twee maanden) → Noteer aantal, duur en kracht van de erecties → Combineer eventueel met gefocuste shockwave-therapie met een staafje; pijn ongeveer 7/10, aan de top 9/10 → Meet opnieuw en vergelijk met je leeftijdsdoel — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `53:23`
 
 ## Verwant
-[[Measurement]], [[Psychedelics]], [[Hair loss]], [[Oxidized LDL]], [[Extra virgin olive oil]], [[Priming]], [[Longevity]], [[Superintelligence]], [[NAD]], [[Parenting]], [[Discipline]], [[Social norms]], [[Heart rate variability]], [[Sleep]], [[People pleasing]]
+[[Parenting]], [[Psychedelics]], [[Self-deception]], [[Discipline]], [[Air quality]], [[Polyphenol]], [[Biological age]], [[VO2 max]], [[Follistatin]], [[Social norms]], [[People pleasing]], [[Measurement]], [[Heart rate variability]], [[Superintelligence]], [[Extra virgin olive oil]]

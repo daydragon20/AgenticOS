@@ -1,16 +1,20 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Socialism
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
+- De opkomst onder jongeren verklaart Kisin uit onbetaalbare huisvesting, gevoelde gestolen toekomst, schulden en AI-angst. — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]]
 - O'Leary: elke 17-20 jaar een flirt met socialisme die niet werkt; Uygur: definieer het, bijna alle landen zijn gemengd. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
 - Bij Friedberg: steeds meer overheidsdiensten, overheidsbanen en uitkeringen, wat volgens hem het gevolg is van onbetaalbaarheid en schuld, en wat de overstap van arbeid naar kapitaal blokkeert. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]]
 
 ## Inzichten
+- Jongeren grijpen naar socialisme omdat ze de toekomst als gestolen ervaren: onbetaalbare huizen, gebroken gezinsvorming, schulden van vorige generaties. Daarnaast speelt 'elite-overproductie': veel afgestudeerden, te weinig passende banen, zeker door AI. ⚠️ — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `25:12`
+- Chaos en cultuurschokken veroorzaken tegelijk een roep om orde (rechts) en om gelijkheid (links); gezinnen raken verdeeld tussen beide polen. — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `24:42`
+- AI-angst alleen al kan mensen naar socialisme duwen: het voelt alsof er aliens naderen die je baan komen halen. Bedrijfscommunicatie als de 'stop hiring humans'-billboard maakt dat erger. — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `33:24`
 - O'Leary: mensen bij hun eerste salaris worden ineens kapitalist als ze belasting zien; hij ziet socialisme als terugkerende golf (elke 17-20 jaar) die uitdooft. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:31:59`
 - Uygur: bijna alle landen hebben een gemengde economie; 'socialisme' is onbepaald (Cuba of Nederland?). Hij pleit voor democratisch kapitalisme, waarbij markten door democratie worden gecontroleerd, zoals in Noord-Europa. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:37:12`
 - Positieve opinie over kapitalisme bij Amerikanen is volgens Steven (Gallup) op een dieptepunt: bijna 70% van de Democraten positief over socialisme, ca. 62% van jonge Amerikanen; hij ziet oorlog, AI en ongelijkheid als drijfveren. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:29:22`
@@ -22,4 +26,4 @@ afleveringen: 2
 - Voorspelling 2028: AOC wint de presidentsverkiezing, omdat mensen wanhopig zijn over rekeningen, zorg en kinderopvang en minder om vrijheid geven; dit is zijn meningsvoorspelling. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:54:40`
 
 ## Verwant
-[[Artificial intelligence]], [[Wealth tax]], [[Humanoid robot]], [[Consumer demand]], [[Energy grid]], [[Middle-out economics]], [[Universal basic income]], [[Mixed economy]], [[Oil price]], [[Campaign finance]], [[Populism]], [[Income inequality]], [[Interregnum]], [[Hiring]], [[Strait of Hormuz]]
+[[Artificial intelligence]], [[Universal basic income]], [[Automation]], [[Wealth tax]], [[Parenting]], [[Consequences over feelings]], [[GDP per capita]], [[Chaos and order]], [[Capital flight]], [[Net zero]], [[Leadership]], [[Nuclear proliferation]], [[Sphere of influence]], [[Welfare state]], [[Rules-based order]]

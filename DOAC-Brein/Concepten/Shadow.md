@@ -25,4 +25,4 @@ afleveringen: 3
 - Wilson heeft een donkere schaduw (verslaafd, zelfingenomen, rechtvaardig, recht hebbend) die je niet kwijtraakt door hem op afstand te houden; je moet hem leren kennen, omarmen en liefhebben, zoals je een buikspreekpop op schoot neemt. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `1:04:54`
 
 ## Verwant
-[[Gratitude]], [[Meaning]], [[Anxiety]], [[Relationships]], [[Meditation]], [[Narrative]], [[Law of attraction]], [[Skepticism]], [[Craft mastery]], [[Goal setting]], [[Locus of control]], [[Hypnosis]], [[Trauma]], [[Authenticity]], [[Pride]]
+[[Gratitude]], [[Meaning]], [[Relationships]], [[Anxiety]], [[Meditation]], [[Motivation]], [[Introversion]], [[Narrative]], [[Skepticism]], [[Compassion]], [[Stoicism]], [[Authenticity]], [[Embarrassment]], [[Craft mastery]], [[Trauma]]

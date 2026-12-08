@@ -14,4 +14,4 @@ afleveringen: 1
 - Zonde is oorspronkelijk een boogschuttersterm voor 'het doel missen'. Hij stopte met zichzelf vergeven op zondag en herhalen op maandag; hij nam zelf het stuur en verantwoordelijkheid. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `39:43`
 
 ## Verwant
-[[Creativity]], [[Habit]], [[Cynicism]], [[Meaning]], [[Involvement]], [[Career]], [[Courage]], [[Intent]], [[Hope]], [[Gratitude]], [[Forgiveness]], [[Independence]], [[Risk-taking]], [[Optionality]], [[Sin]]
+[[Parenting]], [[Courage]], [[Habit]], [[Career]], [[Positivity]], [[Meaning]], [[Sin]], [[Cynicism]], [[Resistance]], [[Independence]], [[Self-awareness]], [[Talent]], [[Ownership mindset]], [[Intent]], [[Ethics]]

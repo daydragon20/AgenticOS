@@ -13,4 +13,4 @@ afleveringen: 1
 - Corona kwam daarbovenop: restaurants sloten voor delivery, de gebruikers verdwenen en de groei stortte in. Hij moest een groot aantal mensen ontslaan en noemt dat het zwaarste wat hij deed, ook omdat het om vrienden en collega's ging. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `55:49`
 
 ## Verwant
-[[Rider welzijn]], [[Identiteit en werk]], [[Beursgang]], [[Onzekerheid]], [[Ambitie]], [[Veerkracht]], [[Geld en geluk]], [[Concurrentie]], [[Rust nemen]], [[Marketing]], [[Emotieregulatie]], [[Dogfooding]], [[Relaties]], [[Verantwoordelijkheid]], [[Hiring]]
+[[Dogfooding]], [[Beperking als voordeel]], [[Rust nemen]], [[Emotionele connectie met eten]], [[Geld en geluk]], [[Iteratie]], [[Ambitie]], [[Gig economy]], [[Identiteit en werk]], [[Mentale gezondheid]], [[Klantinzicht]], [[Doorzettingsvermogen]], [[Timing]], [[Respect]], [[Antitrust-onderzoek]]

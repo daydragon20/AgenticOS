@@ -22,4 +22,4 @@ afleveringen: 1
 - Een slechte beheerder, aannemer en huurder kostte hem fouten en een rechtszaak (huurder claimde een uitglijdbad); goede documentatie van een nieuwe beheerder redde het, de verzekeraar schikte voor 14.000 dollar. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `1:30:47`
 
 ## Verwant
-[[Dopamine]], [[Taxes]], [[Inflation]], [[Liability]], [[Mortgage]], [[Retirement]], [[Financial education]], [[Stereotype threat]], [[75-15-10 rule]], [[Cash-on-cash return]], [[Paycheck to paycheck]], [[Debt]], [[Opportunity cost]], [[Financial fitness]], [[Compound interest]]
+[[Compound interest]], [[Limiting belief]], [[Inflation]], [[Financial fitness]], [[Financial education]], [[Stereotype threat]], [[Cash-on-cash return]], [[Speculative assets]], [[Index fund]], [[75-15-10 rule]], [[Taxes]], [[Mortgage]], [[Gold]], [[Asset]], [[Delayed gratification]]

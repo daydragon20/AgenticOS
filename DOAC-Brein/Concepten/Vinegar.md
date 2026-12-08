@@ -19,4 +19,4 @@ afleveringen: 1
 - **Azijndrank voor de maaltijd**: Meng 1 eetlepel azijn met een hoog glas water → Drink het vóór de maaltijd — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `22:52`
 
 ## Verwant
-[[Fruit juice]], [[Starch]], [[Sugar]], [[Soleus muscle]], [[Food order]], [[Post-meal walk]], [[Cravings]], [[Glucose spike]], [[Acetic acid]], [[Mitochondria]], [[Calorie counting]], [[Inflammation]], [[PCOS]], [[Vegetable starter]], [[Savory breakfast]]
+[[Calorie counting]], [[Fruit juice]], [[Cravings]], [[Inflammation]], [[PCOS]], [[Starch]], [[Whole fruit]], [[Mitochondria]], [[Acetic acid]], [[Vegetable starter]], [[Soleus muscle]], [[Glucose spike]], [[Fiber]], [[Insulin]], [[Calorie]]

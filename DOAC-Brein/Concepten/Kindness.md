@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Kindness
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - In een mensenbedrijf is vriendelijkheid en respect een kracht die je nooit mag onderschatten. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]]
@@ -13,6 +13,7 @@ afleveringen: 7
 - Vriendelijk zijn is iets anders dan aardig zijn: ook een moeilijk gesprek of ontslag kan vriendelijk zijn als de bedoeling is de ander te helpen. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]]
 - Vriendelijkheid wint uiteindelijk: aardige mensen worden gekozen als partner en jachtmaat. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
 - Volgens Galloway het 'geheime wapen' voor mannen: goede manieren, vriendelijk voor personeel en ouders. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]]
+- Respectvolle taal, namen correct gebruiken, geven wat de ander nodig heeft; kan ook terugkomen als voordeel. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]]
 
 ## Advies
 - **Wees vriendelijk en respectvol tegen mensen.** — Kindness is een kracht die je in een mensenbedrijf niet mag onderschatten. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `30:42`
@@ -23,6 +24,8 @@ afleveringen: 7
 - **Wees vriendelijk in plaats van alleen aardig tegen collega's die slecht presteren.** — Aardig zijn is oppervlakkig; vriendelijk zijn betekent dat je de ander echt probeert te helpen, ook als het pijn doet. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `28:38`
 - **Toon vriendelijkheid en manieren als man.** — Vrouwen zien vriendelijkheid als teken dat je hen zult steunen als zij kwetsbaar is. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `49:19`
 - **Zeg nooit iets onaardigs of kritisch over anderen of over wat belangrijk is voor je date.** — Vriendelijkheid is wat mensen in een langetermijnpartner zoeken; het ontkrachtbaar de onbewuste aantrekking. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `26:19`
+- **Gebruik respectvolle taal, correcte naam en passende formaliteit.** — Taalrespect verbetert uitkomsten en vermindert conflicten. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:14:01`
+- **Zeg eerlijk als je weinig energie hebt.** — Vraagt grace en helpt het ander te begrijpen; vereist sterke relaties. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:16:36`
 
 ## Inzichten
 - Mensen managen betekent mensen begrijpen, respecteren, waarderen en tijd geven, maar vooral aan hun zijde staan wanneer het misgaat, meer dan wanneer het goed gaat. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `30:42`
@@ -39,6 +42,10 @@ afleveringen: 7
 - Evolutie koos bij ons voor samenwerking in moeilijke tijden (anders dan de vogel waarvan oudere kuikens het derde kuiken doodpikken), maar dezelfde samenwerking maakte ons de dodelijkste soort en tribaal richting andere groepen. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:10:05`
 - Vrouwen willen vooral: bronnen signaleren (plan, discipline, werk), intellect (humor communiceert dat snel) en vriendelijkheid. Het 'geheime wapen' van mannen is volgens Galloway vriendelijkheid: manieren, goed zijn voor personeel en ouders. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `47:45`
 - Wat telt voor langdurige compatibiliteit zijn persoonlijkheid en waarden; vriendelijkheid is wat mensen in een langetermijnpartner willen. Het brein is volgens Machin het sexyste orgaan. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `25:47`
+- De beste manier om een opslag te krijgen is waardevol zijn; wie de behoeften van de ander voorop stelt, krijgt uiteindelijk zelf wat hij wil. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `22:05`
+- Gebruik van de naam en juiste respectvolle taal is belangrijk; in een studie van politiecontroles in Oakland liepen interacties met meer respectvolle taal beter af (minder conflict, geen verdere overtredingen). — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:13:28`
+- In dezelfde studie gebruikten agenten minder respectvolle taal tegenover zwarte dan witte burgers; kleine taalkeuzes zijn hoe systemische vooroordelen doorsijpelen. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:14:01`
+- Gesprek kost veel energie; zelfs goede communicators vallen terug als ze moe zijn. Vraag grace als je op laag energieniveau zit, zoals Brené Brown die zegt dat ze op 10% zit. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:15:34`
 
 ## Verwant
-[[Company culture]], [[Loneliness]], [[Social media]], [[Relationships]], [[Mental health]], [[Marriage]], [[Leadership]], [[Work-life balance]], [[Resilience]], [[Depression]], [[Parenting]], [[Attraction]], [[Happiness]], [[Regret]], [[Hiring]]
+[[Loneliness]], [[Company culture]], [[Relationships]], [[Social media]], [[Mental health]], [[Marriage]], [[Listening]], [[Leadership]], [[Work-life balance]], [[Resilience]], [[Parenting]], [[Attraction]], [[Depression]], [[Happiness]], [[Gender pay gap]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Hydration
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Er is geen hard bewijs voor acht glazen water per dag; het lichaam stuurt dorst aan en overhydratatie is gevaarlijker bij marathons. — [[0287 - The Food Doctor Extra Protein Is Making You Fatter! The 6 Food Lies Every]]
@@ -16,6 +16,7 @@ afleveringen: 5
 - **Beperk alcohol tijdens de overgang.** — Het is een trigger en droogt het brein uit. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:18:09`
 - **Drink genoeg water met elektrolyten; filter het kraanwater in plaats van gedistilleerd water.** — Het brein is 80 procent water en reageert op 2-4 procent tekort. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:20:15`
 - **Drink 's ochtends 16 tot 32 oz water.** — Hydratatie heeft een groot effect op energie. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:44:26`
+- **Drink bij het opstaan water en voeg een prebiotische vezelsupplement toe, voordat je koffie neemt.** — Voedt de microben en zet de darm aan. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:11:05`
 - **Drink direct na het opstaan water.** — Scherpt de geest en verhoogt ochtendcortisol; vroege dagrituelen zorgen voor meer energie overdag en minder 's avonds. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `07:11`
 
 ## Inzichten
@@ -31,4 +32,4 @@ afleveringen: 5
 - **Ochtendroutine voor energie en dopamine**: Slaap genoeg voor jou (6 tot 8 uur); word je niet uitgerust wakker, doe 10 tot 20 minuten NSDR of yoga nidra → Drink 16 tot 32 oz water → Ga naar buiten voor helder zonlicht (ook bij bewolking, bril of lenzen mogen; zonnebril af) → Beweeg: 5 minuten touwtjespringen of wandelen tot een volledige workout, zo mogelijk voor 9 uur → Cafeine pas daarna, of eerst als je dat prettiger vindt — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:41:17`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Mitochondria]], [[Cortisol]], [[Alcohol]], [[Protein]], [[Fermented food]], [[Purpose]], [[Obesity]], [[Loneliness]], [[GLP-1]], [[Omega-3]], [[Glymphatic system]], [[Caffeine]], [[Neuroplasticity]]
+[[Sleep]], [[Circadian rhythm]], [[Cortisol]], [[Protein]], [[Alcohol]], [[Fermented food]], [[Omega-3]], [[Loneliness]], [[Mitochondria]], [[Exercise]], [[Fiber]], [[Gut microbiome]], [[Immune system]], [[Purpose]], [[GLP-1]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Het grotere AI-idee is een matchmakermodel: de app leert wie je bent en wat er speelt, stelt dates met veel hogere slagingskans voor en volgt na de date op, in plaats van dat gebruikers zelf een persoonlijke advertentie maken en door profielen heen werken. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `1:16:26`
 
 ## Verwant
-[[Marketplace liquidity]], [[Vulnerability]], [[Company culture]], [[Authenticity]], [[Loneliness]], [[Hiring]], [[Word of mouth]], [[Mental model]], [[Failure]], [[Social media]], [[Gen Z]], [[First principles thinking]], [[Product-market fit]], [[North Star metric]], [[Decision-making]]
+[[Gen Z]], [[Marketplace liquidity]], [[Loneliness]], [[Vulnerability]], [[Product-market fit]], [[Addiction recovery]], [[Decision-making]], [[Word of mouth]], [[Failure]], [[Authenticity]], [[Mental model]], [[Social media]], [[Empathy]], [[Artificial intelligence]], [[Company culture]]

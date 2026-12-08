@@ -44,4 +44,4 @@ afleveringen: 8
 - Veel zwaar getraumatiseerde mensen worden creatief en succesvol omdat ze nieuwe opties moeten ontdekken, maar dit is selectiebias: wie geen oplossing vindt komt niet in therapie terecht. ⚠️ — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `37:49`
 
 ## Verwant
-[[Imposter syndrome]], [[Relationship]], [[Work-life balance]], [[Work ethic]], [[Mental health]], [[Parenting]], [[Gold medal depression]], [[Career]], [[Mentorship]], [[Social media]], [[Resilience]], [[Exercise]], [[Trauma]], [[Authenticity]], [[ADHD]]
+[[Imposter syndrome]], [[Work-life balance]], [[Relationship]], [[Work ethic]], [[Mental health]], [[Parenting]], [[Career]], [[Gold medal depression]], [[Mentorship]], [[Social media]], [[Exercise]], [[Resilience]], [[Trauma]], [[Self-awareness]], [[Authenticity]]

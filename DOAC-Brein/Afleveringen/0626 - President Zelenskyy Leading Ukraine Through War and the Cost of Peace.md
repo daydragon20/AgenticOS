@@ -151,3 +151,8 @@ Zelenskyy vertelt hoe hij de invasie van 2022 beleefde, waarom Kyiv standhield (
 
 ## Concepten
 [[Crisis management]], [[Leadership under pressure]], [[Grief]], [[Forgiveness]], [[Justice]], [[Ceasefire]], [[Empire]], [[Disinformation]], [[Deterrence]], [[Sanctions]], [[Information warfare]], [[Mobilization]], [[Security guarantees]], [[Energy ceasefire]], [[Air defense]], [[Family]], [[Resilience]], [[Identity]], [[Nuclear deterrence]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Rolmodel voor je kind]] *(5 afl.)*
+- [[Gezin even belangrijk als werk]] *(2 afl.)*
+- [[Direct handelen in een crisis]] *(2 afl.)*

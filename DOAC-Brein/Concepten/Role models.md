@@ -36,4 +36,4 @@ afleveringen: 8
 - **Reeves' formule voor jonge mannen in dating**: Moed: neem het risico om iemand uit te vragen → Gratie: accepteer 'nee' zonder aanspraak of ongemak → Verantwoordelijkheid: zorg dat ze veilig thuiskomt — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:50:53`
 
 ## Verwant
-[[Alcohol]], [[Creativity]], [[Parenting]], [[Purpose]], [[Loneliness]], [[Therapy]], [[Happiness]], [[Relationships]], [[Mental health]], [[Authenticity]], [[Community]], [[Gratitude]], [[Communication]], [[Identity]], [[Masculinity]]
+[[Parenting]], [[Alcohol]], [[Creativity]], [[Loneliness]], [[Purpose]], [[Relationships]], [[Therapy]], [[Happiness]], [[Mental health]], [[Authenticity]], [[Community]], [[Communication]], [[Gratitude]], [[Identity]], [[Resilience]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - **Supplement-set tegen slapeloosheid en angst (Dans geval)**: Raadpleeg een diëtist en bespreek eten en gewoontes. → Neem omega-3 (DHA) in hoge, medische dosis. → Neem B-vitamines met langzame afgifte. → Neem bosbessenextract als antioxidant. → Resultaat bij Dan: binnen twee weken weer slapen en geen angst. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `57:53`
 
 ## Verwant
-[[Psychedelics]], [[Default mode network]], [[Depression]], [[Gratitude]], [[Company values]], [[Nutrition]], [[Anxiety]], [[Fear of death]], [[Habit formation]], [[Failure]], [[Walking]], [[OKR]], [[Imposter syndrome]], [[Supplement]], [[Personal branding]]
+[[Ikigai]], [[Psychedelics]], [[Omega-3]], [[Imposter syndrome]], [[OKR]], [[Burnout]], [[Company values]], [[Failure]], [[Relationships]], [[Walking]], [[Nutrition]], [[Antioxidant]], [[Anxiety]], [[Default mode network]], [[Insomnia]]

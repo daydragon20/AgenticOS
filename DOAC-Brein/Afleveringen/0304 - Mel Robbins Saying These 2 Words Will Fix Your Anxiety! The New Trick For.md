@@ -207,3 +207,20 @@ Mel Robbins zegt dat motivatie waardeloos is en dat verandering begint met een b
 
 ## Concepten
 [[Let Them theory]], [[Inner compass]], [[Motivation]], [[Behavior first approach]], [[Emotion]], [[Self-talk]], [[Trauma]], [[Nervous system]], [[Hope]], [[Rock bottom]], [[Jealousy]], [[Dreams]], [[Goal setting]], [[Temporal landmark]], [[ADHD]], [[Executive function]], [[Anxiety]], [[Menopause]], [[Estrogen]], [[Boundaries]], [[Narcissism]], [[Drive]], [[Habit]], [[Therapy]], [[Responsibility]], [[Identity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Omgaan met ADHD]] *(10 afl.)*
+- [[Gezinstijd bewust inplannen]] *(9 afl.)*
+- [[Gedreven versus gesleept]] *(7 afl.)*
+- [[Droom scheiden van targets]] *(3 afl.)*
+- [[Waarheid spreken ondanks kosten]] *(4 afl.)*
+- [[Denken-voelen-handelen als lus]] *(3 afl.)*
+- [[Doelen uit je prioriteiten]] *(2 afl.)*
+- [[Keten omdraaien via gedrag]] *(2 afl.)*
+- [[Kies bewust voor verandering]] *(2 afl.)*
+- [[Vaste dagelijkse kernacties]] *(3 afl.)*
+- [[Wacht niet op motivatie]] *(2 afl.)*
+- [[Terugwerken vanuit je ideale zelf]] *(2 afl.)*
+- [[Eerst ingrijpen, dan loslaten]] *(2 afl.)*
+- [[Bloedonderzoek bij menopauzeklachten]] *(2 afl.)*
+- [[Discriminatie aanpakken met inzicht]] *(2 afl.)*

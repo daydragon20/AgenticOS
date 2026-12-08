@@ -22,4 +22,4 @@ afleveringen: 2
 - Het lichaam onderscheidt geen suiker uit fruit en suiker uit cola; de moleculen in appelsap en in een blikje cola zijn hetzelfde, en vruchtensap bevat bijna net zoveel suiker als cola. Vruchtensap is dus genot, geen gezondheid. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]] `18:45`
 
 ## Verwant
-[[Fiber]], [[Calorie]], [[Resistance training]], [[MC4R]], [[Food environment]], [[Muscle mass]], [[Protein]], [[Added sugar]], [[Weight stigma]], [[Caloric availability]], [[Veganism]], [[Obesity]], [[Metabolism]], [[Leptin]], [[Alkaline diet]]
+[[Fiber]], [[Calorie]], [[Body positivity]], [[Satiety]], [[Added sugar]], [[Veganism]], [[Gluten intolerance]], [[Leptin]], [[Muscle mass]], [[Set point]], [[MC4R]], [[Weight stigma]], [[Safe fat carrying capacity]], [[Resistance training]], [[Protein]]

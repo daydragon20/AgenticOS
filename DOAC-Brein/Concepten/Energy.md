@@ -20,4 +20,4 @@ afleveringen: 4
 - Vijf charisma-types: hoge overtuiging (McGregor, Jobs, Trump), authentiek (Rogan), grappig, empathisch (Oprah) en energiek (Will Smith, Jack Black). Je kunt er meerdere zijn; overtuiging en empathie gaan zelden samen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:26:13`
 
 ## Verwant
-[[Artificial intelligence]], [[Entrepreneurship]], [[Communication]], [[Career]], [[Public speaking]], [[Resilience]], [[Friendship]], [[Purpose]], [[Trauma]], [[Self-esteem]], [[Loneliness]], [[Education]], [[Confidence]], [[Integrity]], [[Authenticity]]
+[[Artificial intelligence]], [[Communication]], [[Entrepreneurship]], [[Career]], [[Purpose]], [[Authenticity]], [[Public speaking]], [[Loneliness]], [[Confidence]], [[Trauma]], [[Education]], [[Parenting]], [[Masculinity]], [[Friendship]], [[Free speech]]

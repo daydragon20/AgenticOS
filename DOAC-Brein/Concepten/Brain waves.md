@@ -28,4 +28,4 @@ afleveringen: 2
 - **Van beta naar coherente alfa en theta**: Verbreed je aandacht en voel de ruimte → Stop met analyseren zodat hersengolven vertragen → Houd aandacht op het hart tot brein en hart coherent worden → Gebruik de theta-staat om een nieuw script te repeteren — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:09:16`
 
 ## Verwant
-[[Metacognition]], [[Trauma]], [[Epigenetics]], [[Neuroplasticity]], [[Meditation]], [[Belief]], [[Stress response]], [[Subconscious mind]], [[Heart coherence]], [[Mental rehearsal]], [[Placebo and mind-body]], [[Habit]], [[Personality]], [[Collective consciousness]], [[Morning routine]]
+[[Meditation]], [[Metacognition]], [[Mental rehearsal]], [[Subconscious mind]], [[Trauma]], [[Neuroplasticity]], [[Belief]], [[Epigenetics]], [[Heart coherence]], [[Stress response]], [[Habit]], [[Collective consciousness]], [[Personality]], [[Free will]], [[Fight or flight]]

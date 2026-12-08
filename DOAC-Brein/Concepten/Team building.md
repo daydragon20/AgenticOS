@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Team building
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een team van acht mensen voor producer, booker, pr, video, social, sponsors en assistent. — [[0094 - How I Make $1.2 Million A Year From This Podcast]]
@@ -12,6 +12,7 @@ afleveringen: 10
 - De eerste mensen waarmee je start bepalen veel; zoek de beste, niet gewoon een vriend die tijd heeft. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]]
 - Een team dat je waarden zo goed kent dat het beslissingen kan nemen zoals jij zou doen. — [[0199 - Charlie Sloth From Homeless, To Fire In The Booth, To An £800 Million Bus]]
 - Door het grote gezin kon ze mensen snel inschatten en zo een strak team samenstellen. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]]
+- Bedrijven zijn teamwerk; opschalen via 2-4-8-30 uit het Britse leger. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]]
 - Zijn superkracht is de juiste mensen kiezen: getalenteerd, hardwerkend, aligned met de visie; wie niet past wordt snel weggehaald. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
 
 ## Advies
@@ -25,6 +26,8 @@ afleveringen: 10
 - **Omring je met mensen die goed zijn in wat jij niet kunt.** — Je hoeft niet alles te kunnen; je moet weten wat je nodig hebt. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `28:34`
 - **Maak plezier maken met je team een hoofdprioriteit.** — Het breekt barrières tussen concurrerende verkopers, levert ideeën op, en bindt mensen aan het bedrijf. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `36:15`
 - **Stel een team samen met tegengestelde types en een sceptische stem.** — Een team zonder naysayers mist balans. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `54:41`
+- **Bouw een kernteam op volgens 2-4-8-30.** — Teams verbeteren de resultaten; het leger heeft eeuwen aan experimenten. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:08:26`
+- **Neem mensen aan die beter zijn dan jij.** — Een dirigent is groot door wie hij binnenhaalt. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:29:09`
 - **Kies mensen die talent, drive en afstemming op de visie hebben en ontsla snel wie niet past.** — Het team bepaalt het succes meer dan je eigen inzet. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `20:40`
 
 ## Inzichten
@@ -48,11 +51,22 @@ afleveringen: 10
 - Ze is slecht in wiskunde, juridisch werk, vergaderingen en wijdlopige verhalen, en ongeduldig; ze compenseerde met een partner die sterk was in cijfers en recht. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `26:00`
 - Plezier met je mensen zette ze boven alles: lachen samen is een groot gelijkmakend middel dat concurrerende verkopers dichter bij elkaar brengt en ideeën oplevert. — [[0204 - Barbara Corcoran Turning $1,000 to $1 Billion!]] `36:15`
 - Omring je niet alleen met jaknikkers of optimisten; je hebt de sceptici nodig. Een sceptische CFO met een luchtige verkoper (of omgekeerd) kan een goede combinatie zijn. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `54:10`
+- Zonder zulke overeenstemming (een bedrijf alleen gekozen om geld, zoals crypto pompen of flippen) trek je geen team aan; talent keert zich af van wat afstoot en komt af op een verhaal dat klopt. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `15:02`
+- Bedrijven zijn teamsport; eenmansbedrijven bestaan volgens de gast niet. Hij gebruikt de militaire schaalstappen 2, 4, 8, 30: twee mensen op een nieuw idee, vier als het bewezen is, acht als het draait, dertig bij zelfstandige waarde. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:07:56`
+- Zoek complementaire energieen: wolken (visionair), schoppen (uitvoerder), harten (verbinder) en ruiten (geld/data). Visionairs zonder uitvoerder en verbinders zonder geldbewaker houden niets over. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:09:31`
+- De moeilijkste sprong is van 12 naar 30 mensen: te groot om klein te zijn, te klein om groot te zijn; rebellen en generalisten moeten plaatsmaken voor professionele specialisten via recruiters, onboarding en een uitvoerend team. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:24:06`
+- Generalisten (zwitsers zakmes) passen bij nul-naar-een, specialisten bij bedrijven van 50-100 mensen; weten waar je goed in bent bepaalt of je in startups of grote bedrijven hoort. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:25:50`
+- Neem 'overlings', geen 'underlings': iedereen in zijn organisaties is beter dan hij in zijn taak; een dirigent speelt niet alle instrumenten. Winnen is belangrijker dan gelijk hebben. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:29:09`
+- Vermogen ontstaat op elk niveau: ook wie bedrijven van 2 naar 20 of 20 naar 200 miljoen brengt, bouwt grote waarde. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:29:42`
+- Eenpersoons-AI-miljardenbedrijven kunnen bestaan, maar teams van vijf met AI zullen vaker winnen: AI is goed in content, mensen in context; zonder context weet AI geen doel. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:42:51`
 - Over tientallen jaren en alle sectoren zijn de meeste succesvolle vroege investeringen na 5-7 jaar bedrijven onder leiding van vrouwen. Verklaring: zij stellen haalbare groeidoelen (15-16% tegenover vaak 30% bij mannen) en halen die in 90%+ van de gevallen tegenover 65%, waardoor het team stabiel blijft. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `18:03`
 - Hij neemt mensen eerst 4-6 maanden aan als contractor tegen hoger loon zonder opties en voordelen. Zo test hij of iemand echt kan uitvoeren in zijn team, en dat is beter dan afgaan op het cv. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `29:52`
 - Zijn superkracht is de juiste mensen kiezen; hij ontsloeg mensen die niet pasten direct. Talent, werkethiek, drive en akkoord zijn met de visie zijn de eisen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `20:40`
 - Met een goed team wordt een organisatie een goed geoliede machine; hij raadpleegt zijn PR-hoofd bij bijna elke stap. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `22:44`
 - Zijn levensstijl is niet voor iedereen; wie dicht bij hem werkt moet een killer zijn, maar een organisatie heeft ook 9-tot-5-mensen nodig. Wie ondernemer wil worden moet weten wat het echt kost. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:19:20`
 
+## Protocollen
+- **CAOS naar tien miljoen**: Concept valideren met experimenten → Audience bouwen met wachtlijsten, dinners, scorecards, groepen → Offer verpakken zodat het koopbaar is → Sales voorspelbaar maken met wekelijkse leads, afspraken, presentaties, verkopen → Sleutelfiguur plus acht personen (GM, marketing en sales, financien, admin, IT, media, operaties) → Digitaliseer alles van waarde (CRM, IP, merk, cultuur, investeerdersrelaties, online systemen) → Verhoog omzet per persoon, voeg dan mensen toe → Van 12 naar 30: professionele recruitment en onboarding, vijfpersoons directieteam plus niet-uitvoerend directeur en adviseur → Doel: circa 10 miljoen omzet en 3 miljoen winst — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:21:23`
+
 ## Verwant
-[[Resilience]], [[Self-awareness]], [[Entrepreneurship]], [[Work-life balance]], [[Authenticity]], [[Leadership]], [[Imposter syndrome]], [[Product-market fit]], [[Vulnerability]], [[Networking]], [[Anxiety]], [[Burnout]], [[Company culture]], [[Negotiation]], [[Marketing]]
+[[Resilience]], [[Work-life balance]], [[Self-awareness]], [[Product-market fit]], [[Entrepreneurship]], [[Authenticity]], [[Leadership]], [[Imposter syndrome]], [[Vulnerability]], [[Networking]], [[Burnout]], [[Anxiety]], [[Motivation]], [[Strategy]], [[Happiness]]

@@ -206,3 +206,19 @@ Wij denken dat geluk van buiten komt en jagen steeds het volgende na, waardoor w
 
 ## Concepten
 [[Meditation]], [[Mindfulness]], [[Non-attachment]], [[Emptiness]], [[Compassion]], [[Self-compassion]], [[Acceptance]], [[Desire]], [[Dopamine]], [[Suffering]], [[Cortisol]], [[Forgiveness]], [[Grief]], [[Trauma]], [[Burnout]], [[Inner critic]], [[Purpose]], [[Attention]], [[Fear]], [[Reaction vs response]], [[Addiction]], [[Celibacy]], [[Retreat]], [[Neuroplasticity]], [[Micro-meditation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Meditatietechnieken in de praktijk]] *(8 afl.)*
+- [[Dagelijks mediteren]] *(7 afl.)*
+- [[Blijven mediteren bij een drukke geest]] *(6 afl.)*
+- [[Beslissen met helderheid]] *(3 afl.)*
+- [[Meditatie voor diep inzicht]] *(5 afl.)*
+- [[Respons kiezen in plaats van reflex]] *(3 afl.)*
+- [[Ruis dempen met meditatie]] *(4 afl.)*
+- [[Empathie voor tegenstanders]] *(3 afl.)*
+- [[Tijd voor stilte]] *(4 afl.)*
+- [[Zachte natuurlijke ademhaling]] *(3 afl.)*
+- [[Perspectief wisselen bij lijden]] *(2 afl.)*
+- [[Bewust media kiezen]] *(2 afl.)*
+- [[Wolkenmodel van creativiteit]] *(2 afl.)*
+- [[Meditatie in drie stappen]] *(2 afl.)*

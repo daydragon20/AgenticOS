@@ -256,3 +256,19 @@ Bulsiewicz stelt dat het darmmicrobioom (38 biljoen microben in de dikke darm) d
 
 ## Concepten
 [[Gut microbiome]], [[Short-chain fatty acids]], [[Fiber]], [[Prebiotics]], [[Probiotics]], [[Postbiotics]], [[Fermented food]], [[Gut barrier]], [[Chronic inflammation]], [[Plant diversity]], [[Gut transit time]], [[Bristol stool chart]], [[Calorie balance]], [[GLP-1]], [[Ultra-processed food]], [[Semaglutide]], [[Fecal microbiota transplant]], [[Gut-brain axis]], [[Serotonin]], [[Legumes]], [[Alcohol]], [[Lipopolysaccharide]], [[Childhood trauma]], [[Estrobolome]], [[Colorectal cancer]], [[Social connection]], [[F-goals]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Dertig planten per week]] *(7 afl.)*
+- [[Gefermenteerd voedsel en fermenteerbare vezel]] *(5 afl.)*
+- [[Zelf groente fermenteren]] *(2 afl.)*
+- [[Crashdiëten geven jojo]] *(4 afl.)*
+- [[Zeewier, paddenstoelen en visolie]] *(2 afl.)*
+- [[Prebiotica, probiotica en postbiotica]] *(3 afl.)*
+- [[Darmschade door alcohol]] *(2 afl.)*
+- [[Alcohol bewust overwegen]] *(2 afl.)*
+- [[Kiemen en kruisbloemigen]] *(2 afl.)*
+- [[Biotica niet blind gebruiken]] *(2 afl.)*
+- [[Ozempic en terugkerend gewicht]] *(2 afl.)*
+- [[Ultrabewerkt maakt hongerig]] *(2 afl.)*
+- [[Antibiotica en microbioom van baby's]] *(2 afl.)*

@@ -17,4 +17,4 @@ afleveringen: 1
 - Een tempered radical maakt een extreme visie vertrouwder en aannemelijker voor anderen en smokkelt zo de visie binnen als een Trojaans paard. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `50:50`
 
 ## Verwant
-[[Risk taking]], [[Execution]], [[Challenge network]], [[Brainwriting]], [[Procrastination]], [[Birth order]], [[Givers and takers]], [[Learned industriousness]], [[Regret]], [[Disagreeable giver]], [[Idea promotion]], [[Growth mindset]], [[Habit formation]], [[Psychological safety]], [[Child prodigy]]
+[[Execution]], [[Feedback vs advice]], [[Givers and takers]], [[Risk taking]], [[Learned industriousness]], [[Birth order]], [[Idea promotion]], [[Originality]], [[Team culture]], [[Growth mindset]], [[Brainwriting]], [[Delayed gratification]], [[Psychological safety]], [[Impostor syndrome]], [[Perfectionism]]

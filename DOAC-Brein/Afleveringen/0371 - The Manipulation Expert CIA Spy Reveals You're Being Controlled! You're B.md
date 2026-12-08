@@ -253,3 +253,18 @@ Bustamante zegt dat de meeste mensen de wereld zien door een 'beslagen raam' van
 
 ## Concepten
 [[Perception vs perspective]], [[Information-knowledge-experience flywheel]], [[Sense making]], [[Know-like-trust]], [[Polarization]], [[Persuasion]], [[Influence]], [[RICE framework]], [[Four Cs of influence]], [[Social capital]], [[Perfection paradox]], [[Excellence through execution]], [[Open-ended question]], [[Windows and doors]], [[Get quiet]], [[Conspiracy theory]], [[Courage]], [[Entrepreneurship]], [[Leadership]], [[Labeling theory]], [[Negotiation]], [[Reciprocity]], [[Sales]], [[Marketing]], [[Trauma]], [[Geopolitics]], [[Proxy war]], [[Transactional relationships]], [[Mortality]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Doen wat je vreest]] *(5 afl.)*
+- [[Ongemakkelijke gesprekken goed ingaan]] *(7 afl.)*
+- [[Vertrouwen als bewijs]] *(4 afl.)*
+- [[Perspectief van de ander innemen]] *(2 afl.)*
+- [[Stilte gebruiken]] *(3 afl.)*
+- [[RICE-kader voor beïnvloeding]] *(4 afl.)*
+- [[Gesprek openen met een open vraag]] *(4 afl.)*
+- [[Uitvoeren boven perfectioneren]] *(3 afl.)*
+- [[Polariteit zonder midden]] *(2 afl.)*
+- [[Perfectieparadox en imperfectionist]] *(2 afl.)*
+- [[Perceptie versus perspectief]] *(2 afl.)*
+- [[Dwang en chantage zijn duur]] *(2 afl.)*
+- [[Invloed versus manipulatie]] *(2 afl.)*

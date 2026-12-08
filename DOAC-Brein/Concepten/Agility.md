@@ -13,4 +13,4 @@ afleveringen: 1
 - In een vroege startup is de collaboratie en de snelheid van beslissen (dezelfde tafel, WhatsApp-groepen) goud waard; dat wordt moeilijker naarmate er meer teams komen. — [[0253 - A Billion dollar NIGHTMARE! The Disturbing Drama Behind The Scenes Of A B]] `23:21`
 
 ## Verwant
-[[Psychedelics]], [[Company culture]], [[Delegation]], [[Authenticity]], [[Startup]], [[Leadership]], [[Diversity]], [[Innovation]], [[Marketing]], [[Work-life balance]], [[Family business]], [[Grief]], [[Imposter syndrome]], [[Belonging]], [[Corporate career]]
+[[Psychedelics]], [[Delegation]], [[Leadership]], [[Innovation]], [[Imposter syndrome]], [[Strategy]], [[Product quality]], [[Work-life balance]], [[Authenticity]], [[Startup]], [[Family business]], [[Corporate career]], [[Kindness]], [[Belonging]], [[Diversity]]

@@ -38,4 +38,4 @@ afleveringen: 3
 - Soares gebruikt de paard-en-auto-analogie: eerst vulden auto's paarden aan, tot de auto beter werd en veel paarden naar de lijmfabriek gingen. Zo kan AI een grens van 'beter dan mensen' overschrijden, in sommige velden wel en in andere niet; het wordt chaos. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `1:05:09`
 
 ## Verwant
-[[AI alignment]], [[Superintelligence]], [[Narrow AI]], [[Existential risk]], [[AI regulation]], [[Recursive self-improvement]], [[Humanoid robot]], [[Universal basic income]], [[Longevity escape velocity]], [[Loyalty]], [[Longevity]], [[Technological singularity]], [[AI safety]], [[Geluk & welzijn]], [[Artificial general intelligence]]
+[[AI alignment]], [[Superintelligence]], [[Narrow AI]], [[Existential risk]], [[Recursive self-improvement]], [[AI regulation]], [[Artificial general intelligence]], [[Informed consent]], [[Loyalty]], [[Simulation hypothesis]], [[Longevity escape velocity]], [[Universal basic income]], [[Bitcoin]], [[Black box]], [[Religion]]

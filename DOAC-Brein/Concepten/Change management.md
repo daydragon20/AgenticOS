@@ -23,4 +23,4 @@ afleveringen: 2
 - Doe niets zoals een ander het doet: een kwantumsprong vooruit is nodig. Verander niet voor de verandering zelf, want dat is destructief en kost omscholing; maar als je niet verandert faal je. Als je twijfelt aan de grote winst, is het risico de moeite niet. — [[0124 - Phones 4u Founder The Pain Of Becoming A Billionaire John Caudwell]] `14:08`
 
 ## Verwant
-[[Purpose]], [[Leadership]], [[Resilience]], [[Responsibility]], [[Creativity]], [[Comfort zone]], [[Lifelong learning]], [[Procrastination]], [[Reframing]], [[Innovation]], [[Focus]], [[Circle of influence]], [[Vision]], [[Consistency]], [[Strengths]]
+[[Leadership]], [[Purpose]], [[Resilience]], [[Reframing]], [[Marginal gains]], [[Multitasking]], [[Consistency]], [[Vision]], [[Innovation]], [[Circle of influence]], [[Perspective]], [[Failure]], [[Responsibility]], [[Comfort zone]], [[Decision making]]

@@ -145,4 +145,4 @@ afleveringen: 32
 - **Brief aan je partner**: Schrijf 's avonds na een gesprek over relaties een brief aan je partner. → Vertel waar je aan dacht en hoe je eerst kennismaakte met haar werk. → Erken dat je lang niet meer bent gaan kijken en wil laten zien dat je nog interesse hebt. → Noem de nieuwigheid die je zocht en het onderhoudsmoment, bijvoorbeeld de douche. → Zeg dat je waardeert, koestert en niet genoeg aandacht gaf en het als vanzelfsprekend nam. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `18:40`
 
 ## Verwant
-[[Trauma]], [[Anxiety]], [[Social media]], [[Resilience]], [[Mental health]], [[Parenting]], [[Burnout]], [[Self-awareness]], [[Work-life balance]], [[Imposter syndrome]], [[Communication]], [[Loneliness]], [[Perfectionism]], [[Depression]], [[Exercise]]
+[[Trauma]], [[Anxiety]], [[Social media]], [[Resilience]], [[Mental health]], [[Parenting]], [[Burnout]], [[Self-awareness]], [[Imposter syndrome]], [[Work-life balance]], [[Communication]], [[Loneliness]], [[Perfectionism]], [[Exercise]], [[Depression]]

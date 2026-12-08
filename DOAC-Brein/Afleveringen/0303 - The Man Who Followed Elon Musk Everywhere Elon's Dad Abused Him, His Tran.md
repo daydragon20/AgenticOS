@@ -212,3 +212,11 @@ Isaacson laat zien wat disruptieve makers als Elon Musk en Steve Jobs drijft: ee
 
 ## Concepten
 [[First principles thinking]], [[The Algorithm]], [[Reality distortion field]], [[Forcing function]], [[Surge]], [[Know thyself]], [[Mission]], [[Trauma]], [[Childhood]], [[Leadership team]], [[Psychological safety]], [[Risk taking]], [[Iteration]], [[Attention to detail]], [[Hiring]], [[Delegation]], [[Work-life balance]], [[Empathy]], [[Disruption]], [[Cannibalization]], [[Happiness]], [[Autism spectrum]], [[Parenting]], [[Storytelling]], [[Dark side]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Je eigen leiderschapsstijl kennen]] *(4 afl.)*
+- [[Controle over werk en balans]] *(4 afl.)*
+- [[Eigen doel in dienst stellen]] *(2 afl.)*
+- [[Andere cultuur uitproberen]] *(2 afl.)*
+- [[Niet impulsief reageren online]] *(2 afl.)*
+- [[Aannemen op attitude]] *(2 afl.)*

@@ -23,4 +23,4 @@ afleveringen: 2
 - Signaling is waardevol (diploma, uiterlijk voor de juiste vrienden of partner); het verkeerde signaal is een auto kopen die je haat om vreemden te imponeren. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:50:11`
 
 ## Verwant
-[[Self-awareness]], [[Novelty]], [[Storytelling]], [[Customer service]], [[Remote work]], [[Habit]], [[Price elasticity]], [[Education]], [[Career]], [[Brand building]], [[Friction]], [[Counter-signaling]], [[Uncertainty]], [[Perceived value]], [[Innovation]]
+[[Self-awareness]], [[Habit]], [[Career]], [[Experience good]], [[Uncertainty]], [[Scarcity]], [[Data]], [[Friction]], [[Psychological moonshot]], [[Innovation]], [[Curiosity]], [[Customer service]], [[Customer need]], [[Remote work]], [[Perceived value]]

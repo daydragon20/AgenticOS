@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Bitcoin
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens hem een store of value en de pop-cultuurversie van goud voor jongere generaties. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -13,6 +13,8 @@ afleveringen: 8
 - Voor O'Leary een soort digitaal goud waarbij je door de volatiliteit heen moet leven. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
 - Door de gast gezien als het enige echt schaarse bezit, omdat het totaal vastligt. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
 - Volgens Pal het best presterende bezit ooit, met een netwerkadoptiemodel; volgens Singh en Yang een risicovolle speculatieve positie. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
+- Volgens Collins speculatie, geen valuta wegens volatiliteit; hij beveelt het niet aan. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]]
+- De gast verwacht dat Bitcoin naar nul gaat omdat de beveiliging een enorm energieverbruik vraagt. — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]]
 - Door Dalio voor ± 1% van zijn portefeuille gebruikt; hij geeft de voorkeur aan goud vanwege privacy, controle en overheidsingrijpen. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 - Digitaal, versleuteld kapitaal dat met een privésleutel aan een persoon, bedrijf of land is gebonden en dat sterkere partijen niet kunnen afpakken; schaars (21 miljoen). — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]]
 
@@ -20,6 +22,7 @@ afleveringen: 8
 - **Behoud tactisch cash maar vermijd strategisch cash.** — Hij verwacht dat alle grote valuta's worden gedevalueerd. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `1:37:40`
 - **Investeer in Bitcoin als je in schaarste gelooft; de gast doet dat zelf.** — Het aantal is vast en bekend, anders dan goud of andere grondstoffen. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `1:12:19`
 - **Leen nooit zwaar tegen volatiele crypto.** — Bij een daling van 70 procent volgt liquidatie. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `30:10`
+- **Vermijd cryptovaluta als lange-termijnbelegging, aldus de gast.** — De veiligheid hangt af van energie-intensieve berekeningen die de aarde niet kan blijven dragen. — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `1:21:51`
 - **Neem 5-15% hard money (vooral goud) in je portefeuille.** — Goud doet het goed als andere activa slecht doen en kan niet geprint worden. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `28:43`
 - **Overweeg Bitcoin alleen met geld dat je 4 tot 10 jaar niet nodig hebt.** — Volatiliteit; Saylor verwacht 1,5-2x de S&P-prestatie maar dat is een mening. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:31:37`
 
@@ -41,6 +44,8 @@ afleveringen: 8
 - Pal stelt dat Bitcoin sinds 2012 ongeveer 145 procent per jaar opleverde (tien keer de aandelenmarkt) ondanks drie dalingen van 70 procent, en dat er 650 miljoen crypto-brokerageaccounts zijn, meer dan alle aandelenbrokers. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `18:42`
 - Singh en Pal verschillen: Pal zit volledig in crypto, Singh houdt crypto als speculatief deel naast eigen bedrijf, vastgoed, aandelen en 2 procent goud. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `23:22`
 - Lenen tegen Bitcoin is gevaarlijk: bij 50 procent lening en een daling van 70 procent volgt liquidatie of margin call. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `30:10`
+- Bitcoin is nu speculatie: te volatiel voor een valuta en zonder onderliggende winstmotor. Hij kan nog functioneel worden, maar dat weet niemand; achteraf zijn de winnaars geluk. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `36:20`
+- Bitcoin gaat volgens de gast naar nul omdat de beveiliging van het openbare grootboek enorme energie vergt, en cryptovaluta en internationaal reizen de eerste dingen zijn die we moeten schrappen als we energie moeten besparen. ⚠️ — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `1:22:22`
 - Hard money (goud) is geld dat niet geprint kan worden; bitcoin kan door quantum computing of overheidsingrijpen worden bedreigd of belast, en centrale banken willen goud, geen bitcoin. ⚠️ — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `28:43`
 - Cash is permissiegeld: je kunt het niet vrij over grenzen brengen (luchthaven), de bank beslist of je het terugkrijgt en rapporteert grote opnames aan de overheid; internationale overschrijvingen hebben toestemming van meerdere banken nodig. Bitcoin kan met een privésleutel in seconden overal heen zonder tussenpartij. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `05:08`
 - De kern van Bitcoin volgens Saylor: economische energie omzetten naar digitale vorm en strak binden aan persoon, gezin, bedrijf of land, zodat een machtiger partij het niet kan afnemen; dat beschermt de kleine en zwakke. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `04:06`
@@ -55,4 +60,4 @@ afleveringen: 8
 - Kapitaal dat je overal mee naartoe kunt nemen heeft voordeel boven Airbnb/vastgoed (aan een stad gebonden, onderhoud, risico) en afzonderlijke aandelen (angst, veel mislukkingen). — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:33:12`
 
 ## Verwant
-[[Artificial intelligence]], [[Inflation]], [[Entrepreneurship]], [[Compound interest]], [[Leverage]], [[Diversification]], [[Longevity]], [[Career]], [[Time horizon]], [[Real estate]], [[Index fund]], [[Purpose]], [[Work-life balance]], [[Nature]], [[Community]]
+[[Artificial intelligence]], [[Inflation]], [[Entrepreneurship]], [[Compound interest]], [[Leverage]], [[Time horizon]], [[Diversification]], [[Index fund]], [[Longevity]], [[Career]], [[Asset allocation]], [[Debt]], [[Happiness]], [[Real estate]], [[Mortgage]]

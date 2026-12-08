@@ -23,4 +23,4 @@ afleveringen: 1
 - **Risicoprofiel in kaart brengen**: Teken een spiderchart met 0 in het midden en 10 aan de rand → Score sociaal, emotioneel, financieel, fysiek, intellectueel en politiek risico → Verbind de punten → Vergelijk met anderen → Bepaal welk risico je moet oprekken voor je doel — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `30:33`
 
 ## Verwant
-[[Incentives]], [[Narrative identity]], [[Luck]], [[Experimentation]], [[Networking]], [[Gratitude]], [[Experience design]], [[Reputation]], [[Constraints]], [[AI]], [[Reciprocity]], [[Framing]], [[Values]], [[Attention]], [[Agency]]
+[[Five-minute favor]], [[Constraints]], [[Positive labeling]], [[Luck]], [[Experience design]], [[Flaring and focusing]], [[Reputation]], [[Goal setting]], [[Narrative identity]], [[Conflict resolution]], [[Experimentation]], [[Failure resume]], [[Attention]], [[Networking]], [[Resilience]]

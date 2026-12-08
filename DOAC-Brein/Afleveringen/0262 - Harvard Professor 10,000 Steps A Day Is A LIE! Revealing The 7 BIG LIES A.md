@@ -198,3 +198,19 @@ Lieberman gebruikt evolutionaire biologie om mythen over beweging, zitten, slaap
 
 ## Concepten
 [[Evolutionary medicine]], [[Mismatch disease]], [[Dysevolution]], [[Physical activity]], [[Exercise]], [[Sedentary behavior]], [[Sleep]], [[Sarcopenia]], [[Strength training]], [[Senescence]], [[Inflammation]], [[Insulin]], [[Cancer]], [[Prevention]], [[Weight loss]], [[Running]], [[Barefoot running]], [[Dopamine]], [[Commitment contract]], [[Habit formation]], [[Social support]], [[Hyperbolic discounting]], [[Muscle mass]], [[Aging]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Gevarieerde mix van beweging]] *(10 afl.)*
+- [[Suiker weglaten]] *(9 afl.)*
+- [[Wekelijkse bewegingsdosis]] *(9 afl.)*
+- [[Sterke voeten, minimale schoenen]] *(3 afl.)*
+- [[Evenwicht en loopstijl trainen]] *(3 afl.)*
+- [[Plantaire fasciitis voorkomen]] *(2 afl.)*
+- [[Genen laden, leefstijl vuurt]] *(3 afl.)*
+- [[Geleidelijk overstappen op barefoot]] *(3 afl.)*
+- [[Bouw overstappen geleidelijk op]] *(2 afl.)*
+- [[Actief blijven na pensioen]] *(2 afl.)*
+- [[Bewegen blijven na dieet]] *(2 afl.)*
+- [[Rustiger bewegen]] *(2 afl.)*
+- [[Mismatchziekten]] *(2 afl.)*

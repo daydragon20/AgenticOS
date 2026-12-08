@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Sleep hygiene
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Lijst van adviezen (warm bad, geen cafeine) die goede slapers vaak niet volgen; slecht slapen komt meestal door brein-training en patronen. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]]
@@ -13,6 +13,7 @@ afleveringen: 7
 - Regelmaat, donkerte, koele kamer, 30-minutenregel en geen alcohol. — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]]
 - Gedragsregels rond slaap; Leschziner haat de term maar gebruikt hem. Slechte hygiene kan insomnie veroorzaken maar slecht genezen. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
 - Omgeving en gewoonten rond slaap: donker, stil, koel, afbouwroutine, geen scherm of werk in bed. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
+- Slaapomgeving: licht, geluid, temperatuur, geur en kussen. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]]
 - Goede slaapgewoonten vóór de geboorte beschermen slaap als de baby er is. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 
 ## Advies
@@ -37,6 +38,14 @@ afleveringen: 7
 - **Neem je hete douche of bad 1 tot 2 uur voor bedtijd, niet vlak ervoor.** — Kerntemperatuur stijgt door heet water en moet dalen bij inslapen; eerder douchen versterkt die daling en kan de inslaaptijd verkorten en diepe slaap verbeteren (kleine studies). — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `25:33`
 - **Houd bed voor slapen en seks, en haal werk, telefoon en computer eruit.** — Wakker zijn in bed versterkt de associatie tussen bed en wakker zijn. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:15:59`
 - **Bouw een afbouwroutine van minimaal 5 minuten.** — Tijdgebrek is geen geldig excuus; kleine aanpassingen hebben grote impact. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:22:47`
+- **Gebruik de 'last hour'-routine voor bed.** — Je hebt tijd nodig om te landen; inslapen duurt 12-15 minuten. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `40:21`
+- **Leer kinderen waarom slaap telt en geef vaste bedtijd en wektijd.** — Kinderen weten niet dat ze het gezin ontregelen. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `32:08`
+- **Koop enkelvoudige supplementen met een bewezen dosis.** — Mixen bevatten vaak te weinig. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:35:01`
+- **Gebruik een slaapmasker, vooral op reis.** — Blokkeert licht en helpt tegen first night effect. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:59:51`
+- **Zet een luchtreiniger in de slaapkamer.** — Frisse lucht verbetert slaap. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `02:01:26`
+- **Kies een kussen dat je neus op één lijn met je borstbeen houdt.** — Voorkomt nekbelasting. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `02:08:39`
+- **Slaap bij voorkeur op je linkerzij.** — Minder reflux en rugbelasting. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `02:12:45`
+- **Gebruik lavendel- of ylang-ylang-geur via diffuser of kussenspray, geen kaarsen.** — Twee rigoureuze studies tonen effect. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `02:18:24`
 - **Bescherm je slaap als nieuwe ouder en leg al vóór de geboorte een goede slaaproutine vast.** — Slaap is het eerste dat sneuvelt; goede gewoonten vooraf helpen daarna. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:12:17`
 - **Bereid je voor als op een marathon: wees gezond en fit voordat de baby komt.** — Stress en slaaptekort drijven naar ongezonde, dopamine-rijke voedselkeuzes; voorbereiding doorbreekt de vicieuze cirkel. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:12:48`
 - **Bescherm slaap, beweging en sociaal contact in plaats van testosteron te willen optimaliseren.** — Dat verlaagt het risico op problemen veel beter dan jagen op een hormoonwaarde. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `15:03`
@@ -57,6 +66,14 @@ afleveringen: 7
 - Houd bed voor slaap en seks: werken of scrollen in bed versterkt de associatie dat je in bed wakker bent. Afbouwen en verwerken gebeurt buiten bed. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:15:59`
 - Over seks en slaap bestaat weinig goede literatuur; anekdotisch zeggen mensen beter te slapen. Een bedpartner kan de slaap verstoren door beweging of snurken. ⚠️ — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:17:01`
 - Het excuus 'ik heb geen tijd' klopt volgens Mah niet: iedereen heeft 5 minuten voor een afbouwroutine en kan de omgeving optimaliseren. 'Ik slaap wel in het laagseizoen' is achterstevoren: wie in het seizoen een schuld meesleept begint op achterstand, wie in het laagseizoen schuld inloste begint op nul. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:22:16`
+- In slaap vallen is een afbouwproces van 12-15 minuten, geen schakelaar; je hebt 'een landingsbaan' nodig. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `40:21`
+- Met de tv aan slapen is niet per se slecht; slaap is flexibel en wat voor jou werkt hoeft niet voor je partner te werken. Gebruik de timer van de tv. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `52:14`
+- Apart slapen schaadt de relatie niet; velen slapen doordeweeks apart en samen in het weekend en hebben dan meer energie voor intimiteit. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:06:13`
+- First night effect: in een nieuwe omgeving slaap je de eerste nacht slechter door nieuwe geluiden, licht en geuren; een slaapmasker helpt. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `02:00:23`
+- Een luchtreiniger in de slaapkamer en af en toe ramen openen verbetert luchtkwaliteit; onder het dekbed wegkruipen beperkt zuurstof. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `02:01:26`
+- Kussen: houd je neus in lijn met je borstbeen (sternum); een scheef kussen veroorzaakt pijnsignalen en verstoort diepe slaap. Kies squishy of stevig, met gusset (zijband) voor nekondersteuning. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `02:08:09`
+- Slaaphouding: ± 75% slaapt op zijn zij, 20% op de rug, 5% op de buik. Buik geeft rugbelasting; linkerzij is beter dan rechterzij omdat rechts maagzuurreflux (GERD) in de hand werkt. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `02:12:15`
+- Alle vijf zintuigen tellen: dimmen 30 min voor bed, geluid dempen, koel en comfortabel, en geur (lavendel, ylang-ylang; vanille mogelijk). Geen kaarsen. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `02:16:22`
 - Er is geen bekende ideale dosis ouderlijke betrokkenheid om testosteron optimaal te krijgen; het is beter te focussen op slaap, beweging en sociale contacten dan op een hormoonwaarde. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `15:03`
 
 ## Protocollen
@@ -66,7 +83,9 @@ afleveringen: 7
 - **Slaaphygiëne volgens Walker**: Vaste bed- en opstaantijd, ook weekends → Laatste uur: dim de lichten tot 25-50% → Slaapkamer 18-18,5 °C → Na 30 minuten wakker: opstaan en iets anders doen → Geen alcohol als slaapmiddel, minder cafeïne — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `27:43`
 - **Slechtste slaaphygiene (wat je moet vermijden)**: Werkplek en tv in de slaapkamer. → Veel apparaten rond het bed. → Veel koffie en alcohol laat op de avond. → Geen afbouwperiode: tot laat werken of handelen op de beurs en dan direct slapen. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `40:46`
 - **Afbouwroutine voor het slapen (Iguodala-model)**: Verwerk gedachten buiten bed in gedimd licht: 10 minuten stretchen, diepe ademhaling, dagboek of to-do-lijst. → Lees een boek in plaats van scherm of tv om te ontspannen. → Houd de slaapkamer donker, stil en rond 67 graden Fahrenheit (circa 19 graden Celsius), zonder technologie. → Eet eventueel een licht snackje met koolhydraat en eiwit. → Gebruik dutjes van maximaal 20 tot 30 minuten, later op de dag richting avondwedstrijden. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `33:22`
+- **Het laatste uur voor bed in drie blokken**: Zet een wekker op een uur voor bedtijd. → 20 min: klusjes en voorbereiding voor morgen. → 20 min: hygiëne. → 20 min: meditatie, ontspanning of gebed. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `40:21`
+- **Ochtendroutine van Breus**: Wakker 6:10-6:25. → 15 min rode-lichttherapie met meditatie. → 15 min wandeling zonder muziek of telefoon. → Sportschool 8:00-9:30. → Sauna. → Ontbijt om 10:30: ± 150 g kalkoengehakt, 3 eieren, broccoli. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:45:55`
 - **Voorbereiding op vaderschap**: Voor de geboorte: bespreek wie welke babytaken doet, en praat over familie, religie en onderwijs → Bouw een steunnetwerk op met vrienden, familie, buren en andere aanstaande ouders; zoek vaderspecifieke groepen → Leg goede slaapgewoonten vast: schermen uit, licht dimmen, kamertemperatuur regelen → Wees gezond en fit voordat de baby komt → Na de geboorte: pak alle bindingsmomenten, ook luiers → Geef jezelf en je partner genade; het is hard maar tijdelijk → Houd de relatie warm: valideer elkaar en ga uit zolang de baby draagbaar is — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:08:42`
 
 ## Verwant
-[[Circadian rhythm]], [[Sleep]], [[REM sleep]], [[Sleep debt]], [[Insomnia]], [[Caffeine]], [[Blue light]], [[Alcohol]], [[Chronotype]], [[Melatonin]], [[Longevity]], [[Anxiety]], [[Monogamy]], [[Cold exposure]], [[Parenting]]
+[[Circadian rhythm]], [[Sleep]], [[REM sleep]], [[Insomnia]], [[Caffeine]], [[Melatonin]], [[Chronotype]], [[Alcohol]], [[Sleep debt]], [[Blue light]], [[Cognitive behavioral therapy for insomnia]], [[Glymphatic system]], [[Sleep deprivation]], [[Cortisol]], [[Sleep apnea]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Het hoofdstuk over liefde: laat je verdediging los, ga vallen en voel je ego oplossen bij een ander. Wie geen pijn wil, snijdt de rijkste ervaringen af. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:25:48`
 
 ## Verwant
-[[Amor fati]], [[Sense of urgency]], [[Purpose]], [[Death ground strategy]], [[Reinvention]], [[Frenemy]], [[Emotional contagion]], [[Emotional regulation]], [[Critical thinking]], [[Envy]], [[Micro-expression]], [[Body language]], [[Narcissism]], [[Confidence]], [[Mortality]]
+[[Politics]], [[Self-awareness]], [[Strategy]], [[Purpose]], [[Reinvention]], [[Confidence]], [[Shadow self]], [[Stoicism]], [[Emotional regulation]], [[Emotional contagion]], [[Envy]], [[Mastery]], [[Micro-expression]], [[Schadenfreude]], [[Mortality]]

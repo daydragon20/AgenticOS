@@ -3,10 +3,10 @@ type: thema
 ---
 # Carrière & werk
 
-134 afleveringen.
+154 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Authenticity]], [[Imposter syndrome]], [[Work-life balance]], [[Purpose]], [[Parenting]], [[Grief]], [[Social media]], [[Entrepreneurship]], [[Mentorship]], [[Burnout]], [[Creativity]], [[Mental health]], [[Artificial intelligence]], [[Loneliness]], [[Therapy]], [[Gratitude]], [[Failure]], [[Anxiety]], [[Leadership]], [[Self-awareness]], [[Happiness]], [[Empathy]], [[Depression]], [[Fame]], [[Intuition]], [[Storytelling]], [[Risk taking]], [[Perfectionism]], [[Goal setting]], [[Luck]], [[Meditation]], [[Work ethic]], [[Compound interest]], [[Hiring]], [[Focus]], [[Sleep]], [[Vulnerability]], [[Confidence]], [[Marriage]]
+[[Resilience]], [[Imposter syndrome]], [[Authenticity]], [[Work-life balance]], [[Purpose]], [[Mentorship]], [[Social media]], [[Parenting]], [[Grief]], [[Entrepreneurship]], [[Artificial intelligence]], [[Burnout]], [[Loneliness]], [[Creativity]], [[Mental health]], [[Failure]], [[Therapy]], [[Leadership]], [[Self-awareness]], [[Gratitude]], [[Anxiety]], [[Happiness]], [[Goal setting]], [[Compound interest]], [[Empathy]], [[Storytelling]], [[Hiring]], [[Depression]], [[Perfectionism]], [[Fame]], [[Intuition]], [[Product-market fit]], [[Risk taking]], [[Index fund]], [[Delegation]], [[Focus]], [[Sales]], [[Luck]], [[Meditation]], [[Work ethic]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -27,6 +27,24 @@ type: thema
 - [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]]
+- [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]]
+- [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]]
+- [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]]
+- [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]]
+- [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]]
+- [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]]
+- [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]]
+- [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]]
+- [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]]
+- [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]]
+- [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]]
+- [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]]
+- [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]]
+- [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
+- [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]]
+- [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]]
+- [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]]
 - [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 - [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
 - [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
@@ -46,6 +64,7 @@ type: thema
 - [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
 - [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
 - [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
+- [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]]
 - [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
 - [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]]
 - [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
@@ -58,6 +77,7 @@ type: thema
 - [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]]
 - [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
 - [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
+- [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]]
 - [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
 - [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
@@ -143,3 +163,7 @@ type: thema
 - [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]]
 - [[0067 - The Secret To Loving Your Work with Bruce Daisley]]
 - [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
+
+## ↓ Onderwerpen
+- [[Carrièrefouten en adviesbronnen]]
+- [[Werk kiezen en jezelf inzetten]]

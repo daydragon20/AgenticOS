@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 40
+afleveringen: 42
 ---
 # Attachment style
 
-*Komt voor in 40 aflevering(en).*
+*Komt voor in 42 aflevering(en).*
 
 ## Hoe gasten het zien
 - James herkende zichzelf in een avoidant relatiestijl na het lezen van Attached. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]]
@@ -37,6 +37,8 @@ afleveringen: 40
 - Vier hechtingsstijlen (secure, preoccupied, fearful avoidant, dismissing avoidant) op basis van angst voor verlating en behoefte aan nabijheid; vormt zich vroeg en kan veranderen. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
 - Vroege hechting bepaalt of iemand liefde kan geven en ontvangen, wat standaard datingadvies kan blokkeren. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
 - Steven noemt zijn relatie met geld een vermijdende hechting uit zijn jeugd. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
+- Angstige gehechtheid maakt gevoeliger voor manipulatie. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]]
+- Patronen van binding uit je jeugd; Sexton vindt ze herkenbaar maar benadrukt dat we ons gedrag kunnen veranderen als sporten waarbij je door het ongemak moet. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]]
 - Vance herkent in zijn gedrag als jonge man een vermijdende hechtingsstijl: hij dreigde met breuken, verdween dagenlang en verwachtte dat mensen weer zouden verdwijnen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 
 ## Advies
@@ -151,6 +153,7 @@ afleveringen: 40
 - Vrouwen die 'commitment-schuwe' mannen kiezen vrezen soms zelf commitment; wanneer de man het overwint trekt de vrouw zich terug. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `44:31`
 - Kinderen leren geld door je gedrag: hoe je uitgeeft, spaart en over anderen praat; je kunt waarden er niet in lezen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:52:18`
 - Als je jong bent en weinig anders te bieden hebt, zoek je aandacht via status; wie grappig of sterk is heeft de auto niet nodig. Lessen over geld uit je jeugd moet je afleren. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:53:54`
+- Volgens Fisher zijn mensen met angstige gehechtheid, die co-regulatie nodig hebben, het vatbaarst voor gaslighting. ⚠️ — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `30:40`
 - Vance groeide op met meerdere vaderfiguren in korte tijd en met een moeder in verslaving, waardoor relatiechaos normaal voelde en hechten moeilijk was omdat hij verwachtte dat mensen zouden verdwijnen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `06:08`
 - Zijn vroege relatie was chaotisch (breken bij ruzie, geen rationele gesprekken); door zelfbewustzijn en haar stabiele, gezonde relatiegewoonten is het sterk verbeterd. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `13:51`
 - Vroege traumata maken mensen vaak vermijdend voor liefde; liefdesmodellen uit de jeugd bepalen later gedrag. Bij het sterven helen die wonden soms: iemand met één arm hoort in een visioen dat hij de beste collega was, een moeder van een gevangen zoon hoort van haar ouders dat ze een goede ouder was. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `46:30`
@@ -161,4 +164,4 @@ afleveringen: 40
 - **Hechtingsstijl veranderen**: Kom te weten welke stijl je hebt en merk herhalende patronen op → Bespreek het met je partner en laat anderen je attenderen op je patroon → Zoek steun bij vrienden of familie → Zoek een hechtingscounselor bij ernstige patronen → Zoek, indien mogelijk, een secure partner die bewijs levert dat je angst niet klopt — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:47:19`
 
 ## Verwant
-[[Trauma]], [[Resilience]], [[Gratitude]], [[Happiness]], [[Communication]], [[Therapy]], [[Relationships]], [[Parenting]], [[Loneliness]], [[Sleep]], [[Purpose]], [[Grief]], [[Self-awareness]], [[Conflict resolution]], [[Addiction]]
+[[Trauma]], [[Resilience]], [[Communication]], [[Gratitude]], [[Happiness]], [[Therapy]], [[Relationships]], [[Parenting]], [[Self-awareness]], [[Addiction]], [[Loneliness]], [[Sleep]], [[Authenticity]], [[Purpose]], [[Conflict resolution]]

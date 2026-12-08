@@ -23,4 +23,4 @@ afleveringen: 3
 - Tom Peters' 'The Pursuit of Wow' vormde zijn bedrijfsideologie: leg ownership bij frontliniemedewerkers (zoals Ritz-Carlton met cash voor probleemoplossing) en zie diversiteit als bedrijfsnoodzaak. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `21:01`
 
 ## Verwant
-[[Leadership]], [[Grief]], [[Purpose]], [[Trust]], [[Innovation]], [[Passion]], [[Self-belief]], [[Community]], [[Product-market fit]], [[Team culture]], [[Resilience]], [[Relationships]], [[Childhood trauma]], [[Risk taking]], [[Sales]]
+[[Leadership]], [[Grief]], [[Passion]], [[Trust]], [[Innovation]], [[Purpose]], [[Product-market fit]], [[Team culture]], [[Relationships]], [[Self-belief]], [[Resilience]], [[Community]], [[Childhood trauma]], [[Delegation]], [[Discipline]]

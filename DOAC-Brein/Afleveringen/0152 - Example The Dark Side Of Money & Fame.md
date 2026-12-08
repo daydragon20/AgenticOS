@@ -165,3 +165,14 @@ Example vertelt hoe roem, geld en een enorme werkdruk hem in zijn twintiger jare
 
 ## Concepten
 [[Fame]], [[Addiction]], [[Infidelity]], [[Loneliness]], [[Burnout]], [[Running]], [[Breathwork]], [[Meditation]], [[Sauna and ice bath]], [[ADHD]], [[Resilience]], [[Validation]], [[Miscarriage]], [[Men's mental health]], [[Parenting]], [[Pregnancy exercise]], [[Breastfeeding]], [[Spirituality]], [[Music industry]], [[Mentorship]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Regelmatig sauna gebruiken]] *(9 afl.)*
+- [[Bewust rust nemen]] *(9 afl.)*
+- [[Pillen verbergen oorzaak]] *(4 afl.)*
+- [[Gevoelens delen met naasten]] *(4 afl.)*
+- [[Wim Hof-ademwerk]] *(2 afl.)*
+- [[Beweeg om je hoofd leeg te maken]] *(2 afl.)*
+- [[Externe vergelijking]] *(2 afl.)*
+- [[Rust en gemeenschap]] *(2 afl.)*
+- [[Roem maakt je los van jezelf]] *(2 afl.)*

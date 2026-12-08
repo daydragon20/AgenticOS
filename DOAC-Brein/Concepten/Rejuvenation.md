@@ -14,4 +14,4 @@ afleveringen: 1
 - Een veel langer leven kan niet zonder verjonging: je kunt de levensduur niet fors verlengen zonder rejuvenation, dus het scenario van mensen van 150 die kwetsbaar zijn is volgens hem niet wat er gebeurt. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `1:05:50`
 
 ## Verwant
-[[Psychedelics]], [[Alcohol]], [[Law of attraction]], [[Purpose]], [[Inflation]], [[Positive thinking]], [[Technological change]], [[Personal responsibility]], [[Spirituality]], [[Aging]], [[Longevity]], [[Work-life balance]], [[Nature]], [[Self-knowledge]], [[Scaling]]
+[[Psychedelics]], [[Inflation]], [[Psilocybin]], [[Purpose]], [[Ibogaine]], [[Work-life balance]], [[Scaling]], [[Risk and return]], [[Visualization]], [[Positive thinking]], [[Nature]], [[Aging]], [[Social media]], [[Bitcoin]], [[Law of attraction]]

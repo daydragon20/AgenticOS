@@ -169,3 +169,12 @@ Hun ouders gaven hen onvoorwaardelijke liefde, empathie en een eigen waardegevoe
 
 ## Concepten
 [[Empathy]], [[Unconditional love]], [[Box checking]], [[Purpose]], [[Imposter syndrome]], [[Boundaries]], [[People pleasing]], [[Marriage]], [[Fertility]], [[IVF]], [[Miscarriage]], [[Couples therapy]], [[Mentorship]], [[Racism]], [[Resilience]], [[Grief]], [[Parenting]], [[Public scrutiny]], [[Career change]], [[Gender roles]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Er zijn voor je kind]] *(4 afl.)*
+- [[Neem bedenktijd]] *(4 afl.)*
+- [[Vruchtbaarheid vroeg laten onderzoeken]] *(3 afl.)*
+- [[Hulp bij relatiepatronen]] *(3 afl.)*
+- [[Openlijk praten over IVF en miskraam]] *(3 afl.)*
+- [[Minstens één stabiele volwassene]] *(3 afl.)*
+- [[Vriendelijk en vastberaden oefenen]] *(2 afl.)*

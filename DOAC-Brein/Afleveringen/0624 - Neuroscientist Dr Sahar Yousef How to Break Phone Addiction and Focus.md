@@ -226,3 +226,18 @@ Yousef stelt dat de standaardinstellingen van telefoons, apps en e-mail ontworpe
 
 ## Concepten
 [[Attention]], [[Multitasking]], [[Switch cost]], [[Attentional residue]], [[Digital hygiene]], [[Default settings]], [[VIP notifications]], [[Variable reward]], [[Infinite scroll]], [[Grayscale]], [[Short-form content]], [[Social connection]], [[Focus sprint]], [[Most important tasks]], [[Dopamine]], [[Progress principle]], [[Chronotype]], [[Circadian rhythm]], [[Parkinson's law]], [[Brain break]], [[Insight]], [[Rumination]], [[Neuroplasticity]], [[Strategic automaticity]], [[Cognitive bias]], [[Signal versus noise]], [[Emotional avoidance]], [[Artificial intelligence]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Zeven tot negen uur slaap]] *(13 afl.)*
+- [[Telefoon weg bij gezin en werk]] *(8 afl.)*
+- [[Denkwerk niet uitbesteden]] *(5 afl.)*
+- [[Bewust rust nemen]] *(9 afl.)*
+- [[Meer menselijke verbondenheid]] *(7 afl.)*
+- [[Gevolgen van slaaptekort]] *(7 afl.)*
+- [[Aandacht bewust sturen]] *(4 afl.)*
+- [[Telefoon uitzetten en grijstinten]] *(4 afl.)*
+- [[Multitasken kost fouten]] *(3 afl.)*
+- [[Opladen naast veeleisend werk]] *(2 afl.)*
+- [[Dagelijks één stap naar doel]] *(2 afl.)*
+- [[Telefoon als gereedschap]] *(2 afl.)*
+- [[Stap weg van het probleem]] *(2 afl.)*

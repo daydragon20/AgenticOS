@@ -14,4 +14,4 @@ afleveringen: 2
 - Mensen in blue zones worden oud doordat ze samen eten, praten en onderdeel zijn van een gemeenschap; de olijfolie doet er volgens Carr niet toe. Podcasts voeden dezelfde behoefte aan connectie en lange gesprekken. ⚠️ — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:20:04`
 
 ## Verwant
-[[Purpose]], [[Trauma]], [[Lifespan]], [[Loneliness]], [[Grief]], [[Community]], [[Happiness]], [[Attachment style]], [[Psychedelics]], [[Artificial sweeteners]], [[Sarcopenia]], [[AMPK]], [[Strength training]], [[Biomarkers]], [[Willpower]]
+[[Loneliness]], [[Purpose]], [[Trauma]], [[Lifespan]], [[Happiness]], [[Community]], [[Grief]], [[Artificial sweeteners]], [[Psychedelics]], [[Meditation]], [[Cooking]], [[Stress]], [[Attachment style]], [[Insulin resistance]], [[Biomarkers]]

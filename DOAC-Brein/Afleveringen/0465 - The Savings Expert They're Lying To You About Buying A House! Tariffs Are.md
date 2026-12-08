@@ -227,3 +227,16 @@ Morgan Housel stelt dat geld vooral een kwestie van psychologie is: geduld, uith
 
 ## Concepten
 [[Tariff]], [[Recession]], [[Compound interest]], [[Index fund]], [[Independence]], [[Savings]], [[Debt]], [[Margin of safety]], [[Endurance]], [[Contentment]], [[Status]], [[Social comparison]], [[Artificial intelligence]], [[Housing]], [[Cryptocurrency]], [[Risk]], [[Specialization of labor]], [[Regret]], [[Parenting]], [[Rapid growth]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Risico afwegen tegen rendement]] *(7 afl.)*
+- [[Indexfondsen plus cash]] *(6 afl.)*
+- [[Huis is uitgave, geen belegging]] *(4 afl.)*
+- [[Speculeren op huizenprijzen vermijden]] *(3 afl.)*
+- [[Toekomstige spijt voorspellen]] *(2 afl.)*
+- [[Zonder genoeg groeien risico's]] *(2 afl.)*
+- [[Plots stoppen met productief zijn]] *(2 afl.)*
+- [[Drie-dollar- versus dertigduizend-dollarvragen]] *(2 afl.)*
+- [[Elk bedrag sparen]] *(2 afl.)*
+- [[Omgaan met anderen]] *(2 afl.)*
+- [[Hypergroei breekt cultuur en kwaliteit]] *(2 afl.)*

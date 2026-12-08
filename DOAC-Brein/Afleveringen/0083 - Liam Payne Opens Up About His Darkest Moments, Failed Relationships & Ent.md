@@ -237,3 +237,21 @@ Liam Payne vertelt hoe jong beroemd worden hem een mensen-pleaser met weinig eig
 
 ## Concepten
 [[Fame]], [[Alcohol]], [[Sobriety]], [[Addiction]], [[Therapy]], [[Small wins]], [[Routine]], [[Gym]], [[Perfectionism]], [[People pleasing]], [[Relationships]], [[Loneliness]], [[Mental health]], [[Self-respect]], [[Purpose]], [[Money]], [[Investing]], [[Social media]], [[Cryptocurrency]], [[NFT]], [[Inner child]], [[Parenting]], [[Meditation]], [[Intrinsic motivation]], [[Burnout]], [[Role models]], [[Happiness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Redenen om in therapie te gaan]] *(8 afl.)*
+- [[Eerst aan jezelf werken]] *(8 afl.)*
+- [[Blijven mediteren bij een drukke geest]] *(6 afl.)*
+- [[Elke dag één klein ding]] *(4 afl.)*
+- [[Sociale media actief leren]] *(3 afl.)*
+- [[Therapie en geloof zonder schuld]] *(2 afl.)*
+- [[Wat je niet moet doen]] *(2 afl.)*
+- [[Niet impulsief publiek reageren]] *(2 afl.)*
+- [[Kritiek en uitspraken toetsen]] *(2 afl.)*
+- [[Betaal jezelf eerst]] *(2 afl.)*
+- [[Groot doel boven berusting]] *(2 afl.)*
+- [[Voel simpele momenten]] *(2 afl.)*
+- [[Brief als je gesprek faalt]] *(2 afl.)*
+- [[Gewoonten die relatie uithollen]] *(2 afl.)*
+- [[Nepkarakter bouwt wrok]] *(2 afl.)*
+- [[Instagram-leven vergelijken]] *(2 afl.)*

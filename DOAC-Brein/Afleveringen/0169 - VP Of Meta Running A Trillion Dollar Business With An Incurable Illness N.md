@@ -235,3 +235,19 @@ Nicola Mendelsohn vertelt hoe nieuwsgierigheid, een steunend gezin en bewuste ke
 
 ## Concepten
 [[Imposter syndrome]], [[Intentionality]], [[Vision writing]], [[Catastrophizing]], [[Resilience]], [[Locus of control]], [[Chronic illness]], [[Cancer]], [[Peer support]], [[Psychological safety]], [[Leadership]], [[Empathy]], [[Vision]], [[Feedback]], [[Mentorship]], [[Salary negotiation]], [[Gender bias]], [[Diversity]], [[Individual contributor]], [[Parental leave]], [[Work-life balance]], [[Metaverse]], [[Social media]], [[Personalized advertising]], [[Entrepreneurship]], [[Adaptability]], [[Data-driven decision making]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Grote besluiten delen]] *(4 afl.)*
+- [[Leren van en met anderen]] *(3 afl.)*
+- [[Telefoon uitzetten en grijstinten]] *(4 afl.)*
+- [[Open ogen en blijven vragen]] *(3 afl.)*
+- [[Spreek en geef in meetings]] *(3 afl.)*
+- [[Vaste gesprekken met medewerkers]] *(3 afl.)*
+- [[Koffie als sociaal moment]] *(3 afl.)*
+- [[Nieuwe baan grondig onderzoeken]] *(3 afl.)*
+- [[Cultuur waarin falen mag]] *(3 afl.)*
+- [[Als eerste het voorbeeld geven]] *(2 afl.)*
+- [[Eerlijk over ziekte en strijd]] *(2 afl.)*
+- [[Stuur je verwachting bij]] *(2 afl.)*
+- [[Meetbare doelen met datum]] *(2 afl.)*
+- [[Je hele zelf meenemen]] *(2 afl.)*

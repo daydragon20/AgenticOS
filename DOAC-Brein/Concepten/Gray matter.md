@@ -16,4 +16,4 @@ afleveringen: 1
 - Moeders verliezen ongeveer 2,5% hersenvolume, vaders ongeveer 1%; zelfde patroon, andere grootte, en bij vaders meer variatie. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `20:51`
 
 ## Verwant
-[[Social support]], [[Monogamy]], [[Testosterone]], [[Oxytocin]], [[Neuroplasticity]], [[Alloparenting]], [[Matrescence]], [[Postpartum depression]], [[Validation]], [[Brain age]], [[Relationship satisfaction]], [[Mentalizing network]], [[Fertility rate]], [[Sleep hygiene]], [[Weaponized incompetence]]
+[[Alloparenting]], [[Weaponized incompetence]], [[Maternal gatekeeping]], [[Fertility rate]], [[Testosterone]], [[Sleep hygiene]], [[Oxytocin]], [[Validation]], [[Brain age]], [[Parental leave]], [[Fatherhood]], [[Neuroplasticity]], [[Facultative adaptation]], [[Conflict resolution]], [[Matrescence]]

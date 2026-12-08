@@ -15,4 +15,4 @@ afleveringen: 1
 - De NASDAQ daalde in 2000 met 78 procent en pas in 2015 weer op het oude niveau, tegen 40 procent daling voor de S&P: hoog rendement vraagt het uithouden van zware dalingen. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `43:34`
 
 ## Verwant
-[[Financial independence]], [[Sales]], [[Bankruptcy]], [[Dividend]], [[Inflation]], [[Dollar cost averaging]], [[Mortgage]], [[Networking]], [[Active vs passive investing]], [[Currency debasement]], [[Debt payoff]], [[Risk-adjusted return]], [[Diversification]], [[Geographic arbitrage]], [[Expense tracking]]
+[[Compound interest]], [[Risk-adjusted return]], [[Cryptocurrency]], [[Inflation]], [[Diversification]], [[Financial independence]], [[Real estate]], [[Bankruptcy]], [[Passive income]], [[Currency debasement]], [[Index fund]], [[Leverage]], [[Mortgage]], [[Sales]], [[Delayed gratification]]

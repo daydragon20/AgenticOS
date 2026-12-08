@@ -224,3 +224,13 @@ De nieuwe GLP-1-afslankmiddelen (Ozempic, Wegovy, Mounjaro) laten mensen grote h
 
 ## Concepten
 [[GLP-1]], [[Semaglutide]], [[Satiety]], [[Reward system]], [[Set point theory]], [[Obesogenic environment]], [[Ultra-processed food]], [[Comfort eating]], [[Addiction transfer]], [[Eating disorder]], [[Sarcopenia]], [[Muscle mass]], [[Pancreatitis]], [[Thyroid cancer]], [[Obesity]], [[Type 2 diabetes]], [[Bariatric surgery]], [[Yo-yo dieting]], [[Unknown unknowns]], [[Addiction]], [[Stigma]], [[Adverse childhood experiences]], [[Public health policy]], [[Diet culture]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Wat je bij vetverlies laat]] *(4 afl.)*
+- [[Kicks en eenzijdige fitheid]] *(3 afl.)*
+- [[Langzaam eten en invoeren]] *(2 afl.)*
+- [[Eetstoornis alleen met begeleiding]] *(2 afl.)*
+- [[Bewegen blijven na dieet]] *(2 afl.)*
+- [[Emotioneel eten aanpakken]] *(2 afl.)*
+- [[Voeding op behoefte en begeleid vasten]] *(2 afl.)*

@@ -15,4 +15,4 @@ afleveringen: 1
 - Franchise is een manier om te betalen voor een bewezen systeem; Codie vindt het nu waardevol voor wie nog nooit een bedrijf runde (90% van startups faalt, volgens Codie). ⚠️ — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `02:04:51`
 
 ## Verwant
-[[Positioning]], [[Supply and demand]], [[Market positioning]], [[Sales]], [[P&L]], [[MOAT framework]], [[Offer]], [[Parasocial relationship]], [[Outreach]], [[Email marketing]], [[Networking]], [[Frameworks]], [[Financial engineering]], [[Proof]], [[Net margin]]
+[[First impression]], [[Arbitrage]], [[Status]], [[Mentorship]], [[Motivation]], [[Positioning]], [[Unfair advantage]], [[Pitching]], [[Total addressable market]], [[Friction]], [[Content creation]], [[Passive income]], [[Targeting]], [[Partnerships]], [[Confidence]]

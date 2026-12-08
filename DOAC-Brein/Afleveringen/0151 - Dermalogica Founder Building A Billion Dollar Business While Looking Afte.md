@@ -187,3 +187,16 @@ Jane Wurwand vertelt hoe een vroeg vaderverlies, een gewelddadig kort huwelijk e
 
 ## Concepten
 [[Decision making]], [[Brand positioning]], [[Community]], [[Self-funding]], [[Long-term thinking]], [[Attention to detail]], [[Self-awareness]], [[Feedback]], [[Work-life balance]], [[Entrepreneurship]], [[Exit strategy]], [[Therapy]], [[Grief]], [[Insomnia]], [[Anxiety]], [[Attention]], [[Empathy]], [[Wealth and children]], [[Self-love]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Pillen verbergen oorzaak]] *(4 afl.)*
+- [[Een echt ambacht leren]] *(4 afl.)*
+- [[Details en basislijn opmerken]] *(3 afl.)*
+- [[Spreek en geef in meetings]] *(3 afl.)*
+- [[Even een minuut pauze]] *(2 afl.)*
+- [[Proberen wat bij je past]] *(3 afl.)*
+- [[Beslissen bij 70 procent]] *(2 afl.)*
+- [[Twee soorten ondernemers]] *(2 afl.)*
+- [[Succes zonder afstand nemen]] *(2 afl.)*
+- [[Jaknikkers en verdraaide woorden]] *(2 afl.)*
+- [[Bezit maakt niet gelukkig]] *(2 afl.)*

@@ -13,4 +13,4 @@ afleveringen: 1
 - Sommige hersentrainingsspellen verbeteren stukjes cognitie, maar de studies zijn niet allemaal van hoge kwaliteit en de claims lopen voor op de wetenschap. Het effect is mogelijk klein, maar de gast zou het zelf toch doen bij kans op minder dementie. ⚠️ — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `43:22`
 
 ## Verwant
-[[Alcohol]], [[Cognitively challenging exercise]], [[Hunter-gatherer lifestyle]], [[Depression]], [[Exercise snacks]], [[Social connection]], [[Physical activity]], [[Hippocampus]], [[Neurogenesis]], [[BDNF]], [[Air pollution]], [[Alzheimer's disease]], [[Habit formation]], [[Mediterranean diet]], [[Dementia]]
+[[Hippocampus]], [[Mediterranean diet]], [[Air pollution]], [[Physical activity]], [[Social connection]], [[Cognitive reserve]], [[Exercise snacks]], [[Myokines]], [[Neurogenesis]], [[Endocannabinoid system]], [[Alzheimer's disease]], [[Alcohol]], [[Cognitively challenging exercise]], [[Sedentary behavior]], [[Habit formation]]

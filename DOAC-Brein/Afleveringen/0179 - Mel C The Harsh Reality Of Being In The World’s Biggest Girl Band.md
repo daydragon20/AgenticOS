@@ -125,3 +125,12 @@ Mel C vertelt hoe de scheiding van haar ouders en een onveilige oppas haar het g
 
 ## Concepten
 [[Eating disorder]], [[Binge eating]], [[Depression]], [[Body image]], [[Perfectionism]], [[Self-worth]], [[Childhood trauma]], [[Divorce]], [[Therapy]], [[Emotional suppression]], [[Control]], [[Exercise]], [[Guilt]], [[Fame]], [[Social comparison]], [[Intuition]], [[Resilience]], [[Authenticity]], [[Working-class background]], [[Parenting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Te weinig eten stopt menstruatie]] *(8 afl.)*
+- [[Vergelijk jezelf niet met anderen]] *(7 afl.)*
+- [[Intuitie volgen]] *(6 afl.)*
+- [[Bewegen tegen somberheid en stress]] *(4 afl.)*
+- [[Sociale media schaden kinderen]] *(3 afl.)*
+- [[Selectief je verhaal delen]] *(2 afl.)*
+- [[Opmerkingen en vasten voeden eetstoornissen]] *(2 afl.)*

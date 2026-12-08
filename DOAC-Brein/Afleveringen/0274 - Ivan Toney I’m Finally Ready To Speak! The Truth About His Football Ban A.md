@@ -173,3 +173,19 @@ Ivan vertelt over zijn weg omhoog via afwijzingen (Leicester, Wolves, Newcastle)
 
 ## Concepten
 [[Rejection]], [[Resilience]], [[Mindset]], [[Hard work]], [[Complacency]], [[Team culture]], [[Gambling addiction]], [[Financial literacy]], [[Accountability]], [[Mental health]], [[Emotional suppression]], [[Social support]], [[Self-belief]], [[Pressure]], [[Fatherhood]], [[Defense mechanism]], [[Racism]], [[Sanctions and deterrence]], [[Reputation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Emoties toelaten zonder te worden]] *(7 afl.)*
+- [[Persoonlijke geldregels]] *(5 afl.)*
+- [[Niet meedoen aan algoritme-woede]] *(3 afl.)*
+- [[Eerlijke klankborden zoeken]] *(3 afl.)*
+- [[Excuses en gemiste kansen]] *(2 afl.)*
+- [[Opgekropte emoties vergiftigen]] *(3 afl.)*
+- [[Geld trekt verkeerde mensen aan]] *(2 afl.)*
+- [[Visualiseren en succes najagen]] *(2 afl.)*
+- [[Afwijzing als informatie]] *(2 afl.)*
+- [[Eerste stap zonder stappenplan]] *(2 afl.)*
+- [[Financiële educatie en adviseurs]] *(2 afl.)*
+- [[Honger en lichaam kennen]] *(2 afl.)*
+- [[Niet impulsief reageren online]] *(2 afl.)*

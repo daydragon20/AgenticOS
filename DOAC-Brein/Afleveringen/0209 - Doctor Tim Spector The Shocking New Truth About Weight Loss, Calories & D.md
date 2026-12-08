@@ -211,3 +211,22 @@ Spector stelt dat voeding draait om kwaliteit en darmgezondheid, niet om calorie
 
 ## Concepten
 [[Gut microbiome]], [[Plant diversity]], [[Ultra-processed food]], [[Calorie counting]], [[Time restricted eating]], [[Intermittent fasting]], [[Polyphenols]], [[Fermented food]], [[Probiotics]], [[Personalized nutrition]], [[Glucose spike]], [[Vitamin supplement]], [[Ketogenic diet]], [[Artificial sweetener]], [[Coffee]], [[Gluten intolerance]], [[Gut-brain axis]], [[Depression]], [[ADHD]], [[Exercise]], [[Food industry lobbying]], [[Circadian rhythm]], [[Blastocystis]], [[Olive oil]], [[Sugar]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eet fruit, drink geen sap]] *(12 afl.)*
+- [[Wachten met ontbijt]] *(11 afl.)*
+- [[Bloedsuiker stabiel houden]] *(8 afl.)*
+- [[Time restricted eating]] *(5 afl.)*
+- [[Dertig planten per week]] *(7 afl.)*
+- [[Gefermenteerd voedsel en fermenteerbare vezel]] *(5 afl.)*
+- [[Betere dranken kiezen]] *(5 afl.)*
+- [[Sporten voor gezondheid en stemming]] *(3 afl.)*
+- [[Kwaliteit boven calorieën]] *(3 afl.)*
+- [[Geen supplementen zonder reden]] *(2 afl.)*
+- [[Darmvriendelijke eetregels]] *(2 afl.)*
+- [[Ultrabewerkt herkennen aan claims]] *(2 afl.)*
+- [[Supermarkt en bewerkt voedsel]] *(2 afl.)*
+- [[Polyfenolrijk voedsel]] *(2 afl.)*
+- [[Eten waar je plezier aan beleeft]] *(2 afl.)*
+- [[Gluten pas schrappen na onderzoek]] *(2 afl.)*
+- [[Calciumsupplementen en het hart]] *(2 afl.)*

@@ -168,3 +168,17 @@ Duurzame gedragsverandering lukt niet met harde zelfkritiek, tough love of een d
 
 ## Concepten
 [[Self-compassion]], [[Self-talk]], [[Habit change]], [[Friction]], [[Binge eating]], [[Dieting]], [[All-or-nothing thinking]], [[Imposter syndrome]], [[Self-worth]], [[Self-efficacy]], [[Trigger and response]], [[Craving]], [[Shame]], [[Anxiety]], [[Addiction]], [[Motivation]], [[Boundaries]], [[Trauma response]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vaste eettijden en vroeg stoppen]] *(9 afl.)*
+- [[Praten met het innerlijke kind]] *(3 afl.)*
+- [[Motivatie niet aan één doel hangen]] *(3 afl.)*
+- [[Plannen lopen nooit zoals gepland]] *(2 afl.)*
+- [[Moeilijk mag moeilijk zijn]] *(2 afl.)*
+- [[Geduldig ouderschap]] *(2 afl.)*
+- [[Frictie omhoog en omlaag]] *(2 afl.)*
+- [[Jouw rol in je reactie]] *(2 afl.)*
+- [[Jezelf terugluisteren]] *(2 afl.)*
+- [[Innerlijke stem opschrijven]] *(2 afl.)*
+- [[Keuzes tussen nu en later]] *(2 afl.)*
+- [[Vriendelijk en vastberaden oefenen]] *(2 afl.)*

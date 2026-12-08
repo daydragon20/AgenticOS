@@ -13,4 +13,4 @@ afleveringen: 1
 - Bij ambivalentie duwen mensen terug als je een kant kiest; steun elke stap in de goede richting maar laat de motivatie van hen komen. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:17:13`
 
 ## Verwant
-[[Anger]], [[Impulse control]], [[Dopamine]], [[Acceptance]], [[Pornography addiction]], [[Meaning]], [[Trauma]], [[Thwarted belongingness]], [[Emotional regulation]], [[ADHD]], [[Meditation]], [[Loneliness]], [[Trataka]], [[Cognitive distortion]], [[Motivational interviewing]]
+[[Meditation]], [[Non-judgmental listening]], [[Meaning]], [[Suicide]], [[Externalized attention]], [[Motivation]], [[Loneliness]], [[Motivational interviewing]], [[Anger]], [[Introspection]], [[Pornography addiction]], [[Emotional regulation]], [[Impulse control]], [[Trauma]], [[Goal setting]]

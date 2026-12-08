@@ -16,4 +16,4 @@ afleveringen: 1
 - Een gevoel van controle vergroot optimisme. Wie zelf een optie kiest (ook als je hem subtiel stuurt) wordt meer betrokken: na een keuze waardeer je het gekozene hoger en het andere lager. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `13:56`
 
 ## Verwant
-[[Hedonic adaptation]], [[Confirmation bias]], [[Parenthood]], [[Storytelling]], [[Self-fulfilling prophecy]], [[Ageing]], [[Depression]], [[Meaning]], [[Divorce]], [[Emotional contagion]], [[Persuasion]], [[Gratitude]], [[Stereotype threat]], [[Exercise]], [[Common ground]]
+[[Self-fulfilling prophecy]], [[Attraction]], [[Meaning]], [[U-shape of happiness]], [[Theory of mind]], [[Go and no-go response]], [[Stress]], [[Investing]], [[Motivation]], [[Uncertainty]], [[Optimism bias]], [[Leadership]], [[Parenthood]], [[Surprise]], [[Divorce]]

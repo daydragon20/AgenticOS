@@ -200,3 +200,17 @@ Overgewicht is geen kwestie van wilskracht: de hersenen verdedigen een bepaald g
 
 ## Concepten
 [[Obesity]], [[Leptin]], [[MC4R]], [[Set point]], [[Metabolism]], [[Calorie]], [[Caloric availability]], [[Protein]], [[Fiber]], [[Added sugar]], [[Ketogenic diet]], [[Intermittent fasting]], [[Orthorexia]], [[Gluten intolerance]], [[Lactose intolerance]], [[Veganism]], [[Alkaline diet]], [[Muscle mass]], [[Resistance training]], [[Satiety]], [[Fruit juice]], [[Weight stigma]], [[Body positivity]], [[BMI]], [[Safe fat carrying capacity]], [[Genetics]], [[Food environment]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Afvallen via voeding, sport als aanvulling]] *(15 afl.)*
+- [[Eet fruit, drink geen sap]] *(12 afl.)*
+- [[Geen zware maaltijd voor bed]] *(7 afl.)*
+- [[Drie voedingsgetallen]] *(2 afl.)*
+- [[Een dieet dat je volhoudt]] *(3 afl.)*
+- [[Kwaliteit boven calorieën]] *(3 afl.)*
+- [[Tekorten aanvullen bij je dieet]] *(2 afl.)*
+- [[Minder vlees en minder eetmomenten]] *(2 afl.)*
+- [[Veel eiwit zonder training]] *(2 afl.)*
+- [[Geen schuld of schaamte]] *(2 afl.)*

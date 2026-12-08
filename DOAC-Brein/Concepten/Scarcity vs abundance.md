@@ -13,4 +13,4 @@ afleveringen: 1
 - Schaarste vs overvloed: met commodity-intelligentie (Mo: 'je steekt de stekker in en krijgt 400 IQ-punten erbij') kunnen producten bijna gratis worden en honger of kanker worden opgelost, maar het kapitalistische systeem geeft dat voordeel aan de bouwer. Het verschil is of je 400.000 volgers nodig hebt of vijf vrienden. ⚠️ — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:58:39`
 
 ## Verwant
-[[Attachment style]], [[Scripts]], [[Comfort zone]], [[Creativity]], [[Productivity]], [[Friendship]], [[Purpose]], [[Four modalities of stress]], [[Priorities]], [[Career change]], [[Trauma]], [[Social connection]], [[Gratitude]], [[Workaholism]], [[Wellbeing]]
+[[Parenting]], [[Four modalities of stress]], [[Status]], [[Boundaries]], [[Stress]], [[Scripts]], [[Money]], [[Attachment style]], [[Parasympathetic nervous system]], [[Journaling]], [[Social connection]], [[Purpose]], [[Economic growth]], [[Burnout]], [[Body scan]]

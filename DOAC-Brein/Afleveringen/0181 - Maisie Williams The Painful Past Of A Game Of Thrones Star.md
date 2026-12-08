@@ -181,3 +181,18 @@ Maisie vertelt voor het eerst open over haar jeugd met een controlerende, mishan
 
 ## Concepten
 [[Trauma]], [[Trigger]], [[Self-awareness]], [[Anxiety]], [[Identity]], [[Self-worth]], [[Self-sabotage]], [[Meditation]], [[Therapy]], [[Escapism]], [[Money]], [[Survivor guilt]], [[Impostor syndrome]], [[People pleasing]], [[Creativity]], [[ADHD]], [[Gratitude]], [[Time management]], [[Alcohol]], [[Cult]], [[Happiness]], [[Attachment style]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Succes breed definiëren]] *(7 afl.)*
+- [[Vrije tijd vrijmaken]] *(3 afl.)*
+- [[Sta steeds weer op]] *(4 afl.)*
+- [[Bron van boosheid onderzoeken]] *(3 afl.)*
+- [[Verdoving werkt tot het niet meer werkt]] *(3 afl.)*
+- [[Open staan voor spiritualiteit]] *(2 afl.)*
+- [[Uitvoeren boven perfectioneren]] *(3 afl.)*
+- [[Een trigger terugtraceren]] *(2 afl.)*
+- [[Wegduwpatroon laten benoemen]] *(2 afl.)*
+- [[Kalmeren voor een gesprek]] *(2 afl.)*
+- [[Terugval als leerkans]] *(2 afl.)*
+- [[Nieuw bewijs verzamelen]] *(2 afl.)*
+- [[Jezelf niet afbreken]] *(2 afl.)*

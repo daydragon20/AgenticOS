@@ -207,3 +207,28 @@ Na 85 jaar onderzoek bij 724 families is de belangrijkste bevinding dat goede re
 
 ## Concepten
 [[Harvard Study of Adult Development]], [[Relationships]], [[Loneliness]], [[Social isolation]], [[Secure attachment]], [[Stress]], [[Inflammation]], [[Social fitness]], [[Weak ties]], [[Gratitude]], [[Mind wandering]], [[Multitasking]], [[Flow]], [[Meditation]], [[Social comparison]], [[Status and wealth]], [[Autonomy]], [[Workplace friendship]], [[Remote work]], [[Self-criticism]], [[Kindness]], [[Zen]], [[Marriage]], [[Social media]], [[Early childhood investment]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Nieuwsgierig in plaats van oordelen]] *(7 afl.)*
+- [[Praten met vertrouwden]] *(7 afl.)*
+- [[Prettig om mee te werken]] *(7 afl.)*
+- [[Eigen aandeel in een conflict]] *(5 afl.)*
+- [[Omgeving en vervanging boven wilskracht]] *(5 afl.)*
+- [[Investeer actief in relaties]] *(4 afl.)*
+- [[Praten met vreemden]] *(5 afl.)*
+- [[Veilig gehechte partner]] *(4 afl.)*
+- [[Chronische stress zet lichaam in noodstand]] *(4 afl.)*
+- [[Partnerbeeld en -waarde bijstellen]] *(4 afl.)*
+- [[Dankbaarheid voor je partner]] *(3 afl.)*
+- [[Verdediging die zelf schaadt]] *(3 afl.)*
+- [[Multitasken kost fouten]] *(3 afl.)*
+- [[Wees aanwezig in het moment]] *(3 afl.)*
+- [[Ongemak toelaten]] *(2 afl.)*
+- [[Adaptieve stressrespons en herstel]] *(3 afl.)*
+- [[Huwelijk is geen garantie]] *(2 afl.)*
+- [[Wat de cultuur belooft]] *(2 afl.)*
+- [[Elkaar opvangen als team]] *(2 afl.)*
+- [[Eén ding tegelijk]] *(2 afl.)*
+- [[Gemeenschap op het werk]] *(2 afl.)*
+- [[Bewust met schermtijd]] *(2 afl.)*
+- [[Echt contact boven digitaal]] *(2 afl.)*

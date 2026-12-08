@@ -16,4 +16,4 @@ afleveringen: 1
 - Communisme blijft opduiken omdat een meritocratie zonder plan voor verliezers mensen produceert die het systeem willen omverwerpen; communisme zelf werkt niet omdat het bijdragers straft en niet-bijdragers beloont. ⚠️ — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `1:52:20`
 
 ## Verwant
-[[Confirmation bias]], [[Generalist skills]], [[Sycophantic AI]], [[Seed oil]], [[AI alignment]], [[Prepping]], [[Universal basic income]], [[Event horizon]], [[Adaptive landscape]], [[Vitamin D]], [[Insider information]], [[Collective intelligence]], [[Cartesian crisis]], [[Power grid resilience]], [[Parenting]]
+[[Parenting]], [[Insider information]], [[AI alignment]], [[Solar storm]], [[Collective intelligence]], [[Confirmation bias]], [[Existential risk]], [[Seed oil]], [[Adaptive landscape]], [[Vitamin D]], [[Nuclear safety]], [[Universal basic income]], [[Mating strategy]], [[Artificial intelligence]], [[Power grid resilience]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Johnson zegt dat hij door eerdere paniekgolven (salmonella-in-eieren, gekkekoeienziekte, vogelgriep, SARS, Ebola) dacht dat nieuwe zoönotische ziekten zichzelf oplossen en dat de preventie erger zou zijn dan de ziekte; hij erkent dit als een misrekening in zijn mindset. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:16:15`
 
 ## Verwant
-[[Humor]], [[Education policy]], [[Purpose]], [[Brexit]], [[Apology]], [[Infrastructure]], [[Democracy]], [[Self-esteem]], [[Leadership]], [[Political leadership]], [[Forgiveness]], [[Crisis management]], [[Cognitive bias]], [[Levelling up]], [[Coping mechanism]]
+[[Infrastructure]], [[Levelling up]], [[Accountability]], [[Education policy]], [[Equality of opportunity]], [[Leadership]], [[Humor]], [[Divorce]], [[Lockdown]], [[Coping mechanism]], [[Sibling rivalry]], [[Purpose]], [[Economic growth]], [[Crisis management]], [[Evidence-based policy]]

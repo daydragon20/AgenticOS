@@ -28,4 +28,4 @@ afleveringen: 3
 - Wat mensen onderschatten: vriendelijkheid, loyaliteit, emotionele stabiliteit, het samen kunnen nemen van moeilijke beslissingen, goed kunnen vechten, en vooral welke kant van jou de ander bovenhaalt. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `1:28:18`
 
 ## Verwant
-[[Vulnerability]], [[Authenticity]], [[Gratitude]], [[Relationships]], [[Negativity bias]], [[Social fitness]], [[Social isolation]], [[Weak ties]], [[Autonomy]], [[Remote work]], [[Purpose]], [[Depression]], [[Company culture]], [[Career]], [[Conflict]]
+[[Vulnerability]], [[Authenticity]], [[Relationships]], [[Gratitude]], [[Negativity bias]], [[Meditation]], [[Career]], [[Multitasking]], [[Stress]], [[Discipline]], [[Social fitness]], [[Harvard Study of Adult Development]], [[Status and wealth]], [[Loneliness]], [[Conflict]]

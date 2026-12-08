@@ -38,4 +38,4 @@ afleveringen: 7
 - **Normaliseer aantrekking in vier stappen**: Erken dat aantrekking tot anderen menselijk is (fysiek, seksueel, emotioneel) → Praat eerst over beroemdheden → Maak er een grap van → Bespreek het dan dieper en onderzoek je angsten — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `46:34`
 
 ## Verwant
-[[Anxiety]], [[Communication]], [[Conflict resolution]], [[Purpose]], [[Happiness]], [[Honesty]], [[Leadership]], [[Attachment style]], [[Parenting]], [[Addiction]], [[Infidelity]], [[Relationships]], [[Longevity]], [[Mindfulness]], [[Altruism]]
+[[Anxiety]], [[Communication]], [[Purpose]], [[Honesty]], [[Happiness]], [[Conflict resolution]], [[Leadership]], [[Parenting]], [[Infidelity]], [[Attachment style]], [[Relationships]], [[Addiction]], [[Longevity]], [[Social connection]], [[Social media]]

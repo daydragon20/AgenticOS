@@ -141,3 +141,8 @@ Dynamo vertelt waarom hij jarenlang verdween: een zware Crohn-ziekte met reactie
 
 ## Concepten
 [[Suicidality]], [[Shame]], [[Identity]], [[Therapy]], [[Crohn's disease]], [[Reactive arthritis]], [[Grief]], [[Bullying]], [[Attachment style]], [[Twelve-step program]], [[Sound therapy]], [[Purpose]], [[Imposter syndrome]], [[Resentment]], [[Asking for help]], [[Self-harm]], [[Gratitude and connection]], [[Trauma]], [[Sleep]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Impact op naasten onderschat]] *(2 afl.)*
+- [[Professionele hulp bij crisis]] *(2 afl.)*
+- [[Luisteren zonder advies]] *(2 afl.)*

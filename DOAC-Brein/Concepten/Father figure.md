@@ -20,4 +20,4 @@ afleveringen: 1
 - Een kind zonder vaderfiguur loopt meer risico, zoals het Britse 'Lost Boys'-rapport van het Centre for Social Justice laat zien. Je hoeft niet samen te wonen: het gaat om aanwezigheid in het leven van het kind. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:12:10`
 
 ## Verwant
-[[Attachment style]], [[Postnatal depression]], [[Dopamine]], [[Monogamy]], [[Social isolation]], [[Transition to parenthood]], [[Conflict resolution]], [[Parasocial relationship]], [[Autism]], [[Testosterone]], [[Oxytocin]], [[Neuroplasticity]], [[Social connection]], [[Emotional regulation]], [[Attachment]]
+[[Parenting]], [[Attraction]], [[Infidelity]], [[Jealousy]], [[Transition to parenthood]], [[Menopause]], [[Love drugs]], [[Attachment style]], [[Scaffolding]], [[Prolactin]], [[Mentalizing]], [[Ick]], [[Polyamory]], [[Social connection]], [[Divorce]]

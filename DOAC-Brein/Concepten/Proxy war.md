@@ -28,4 +28,4 @@ afleveringen: 4
 - We zitten nu niet in Wereldoorlog III: proxy-oorlogen waren er bijna elk jaar tijdens de Koude Oorlog; WO III betekent dat de grootste machten elkaars thuisland aanvallen. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `1:15:06`
 
 ## Verwant
-[[Polarization]], [[Geopolitics]], [[Decision making]], [[Nuclear deterrence]], [[Sense making]], [[Sales]], [[Windows and doors]], [[Know-like-trust]], [[Conspiracy theory]], [[Social capital]], [[Trauma]], [[Courage]], [[Persuasion]], [[Negotiation]], [[Leadership]]
+[[Polarization]], [[Geopolitics]], [[Decision making]], [[Nuclear deterrence]], [[Courage]], [[Sense making]], [[Know-like-trust]], [[Leadership]], [[Perception vs perspective]], [[Get quiet]], [[Trauma]], [[Windows and doors]], [[RICE framework]], [[Sales]], [[Four Cs of influence]]

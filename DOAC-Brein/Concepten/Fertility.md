@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 18
 ---
 # Fertility
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Onvruchtbaarheid en miskraam zijn een tragedie waar mensen geen controle over hebben, geen 'mishap' die je uitbuit. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]]
@@ -36,6 +36,7 @@ afleveringen: 17
 - **Plan het krijgen van kinderen als je ze wilt en praat erover met vriendinnen en een arts.** — De beslissing is niet helemaal van jou en de weg is moeilijker dan gedacht. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:53:58`
 - **Praat open over onvruchtbaarheid en zwangerschapsverlies met vrienden.** — Het doorbreekt het laatste taboe en maakt het minder isolerend. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:50:52`
 - **Overweeg vroeg je vruchtbaarheid veilig te stellen (eicellen of embryo's invriezen).** — Patrick en Bartlett wijzen op spijt bij mensen die de optie niet meer hebben. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:51:39`
+- **Neem bij een kinderwens foliumzuur.** — Bewezen tegen neuralebuisdefecten. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `2:05:05`
 - **Gebruik als zwangere vrouw geen cosmetica en eet biologisch fruit.** — Het ongeboren kind is veel kwetsbaarder en dit kan volgens hem tot de helft van het probleem oplossen. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:27:32`
 - **Eet minder gespoten fruit en groente als je zwanger wilt worden.** — Studies in een fertiliteitskliniek toonden betere zaadtelling en meer levendgeboren kinderen. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:16:44`
 - **Overweeg vooraf eicellen of embryos in te vriezen als je kinderen wilt.** — Vruchtbaarheid daalt ook bij 33-35 jaar en kost vaak jaren om te lukken. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:30:10`
@@ -81,6 +82,7 @@ afleveringen: 17
 - Vruchtbaarheid: het venster is smal en de beslissing is niet helemaal van jou; eicellen invriezen is niet zoals embryo's invriezen. Plan als je kinderen wilt, want het is moeilijk en anders dan je denkt. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:53:28`
 - Emma kreeg haar eerste twee kinderen makkelijk, maar daarna kwam onverklaarde onvruchtbaarheid met meerdere IVF-rondes en drie miskramen (9, 11 en 16 weken) op haar 38e, wat ze de zwaarste periode van haar leven noemt; het isoleerde tijdens covid. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:46:11`
 - Over fertility wordt te weinig gepraat, ook onder vriendinnen; open gesprekken zouden rijk en nuttig zijn en het laatste taboe doorbreken. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:50:52`
+- Foliumzuur is de enige bewezen supplement tegen neuralebuisdefecten; ook vitamine D, omega-3, magnesium en voor infertiliteit co-enzym Q10 (eikwaliteit, mitochondriën) worden genoemd. De eicel stuurt de eerste drie dagen van de embryo-ontwikkeling. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `2:05:05`
 - De zaadtelling daalt versneld, circa 2,5% per jaar volgens hem; schattingen: 118 miljoen/ml bij jager-verzamelaars, ongeveer 100 in 1970, 35 nu. Ongeveer 45 miljoen is nodig voor probleemloze conceptie, en de WHO schat dat ongeveer 17% van de jonge koppels nu hulp nodig heeft. ⚠️ — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:10:30`
 - Volgens Grantham en Shanna Swan heeft de gemiddelde jonge koppel over 20 tot 25 jaar hulp nodig om zwanger te worden als de trend doorzet; de hosts noemden een projectie van nul in 2045. ⚠️ — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:13:10`
 - Hormoonverstorende stoffen zoals plastics, ftalaten (cosmetica, verpakking), BPA, PFAS en microplastics (gevonden in placenta, moedermelk en 100% van onderzochte teelballen volgens de host) verlagen de vruchtbaarheid; ook warmte, obesitas en roken spelen mee. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:14:12`
@@ -90,4 +92,4 @@ afleveringen: 17
 - **Persoonlijke herstelroute van de gast**: Ontstekingsbevorderend voedsel weglaten (klachten verdwenen in ca. 2 weken) → Eigen maaltijden koken met kwaliteitsvoeding → Make-up, parfum en geurstoffen verwijderen → Kwikamalgaamvullingen laten vervangen → Testen na elke verandering; menstruatie kwam terug na ca. 3 maanden, zwanger binnen 9 maanden — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `25:29`
 
 ## Verwant
-[[Resilience]], [[Exercise]], [[Loneliness]], [[Grief]], [[Insulin resistance]], [[Sleep]], [[Parenting]], [[Self-worth]], [[Social media]], [[Communication]], [[Relationships]], [[Dopamine]], [[Protein]], [[Miscarriage]], [[IVF]]
+[[Exercise]], [[Resilience]], [[Insulin resistance]], [[Sleep]], [[Loneliness]], [[Grief]], [[Parenting]], [[Relationships]], [[Social media]], [[Self-worth]], [[Communication]], [[Inflammation]], [[Dopamine]], [[Protein]], [[Miscarriage]]

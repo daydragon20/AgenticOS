@@ -13,4 +13,4 @@ afleveringen: 1
 - Oestrogen remt TNF (ontstekingsstof). Zonder oestrogen krijg je gewrichtspijn zonder oorzaak (artralgie) en bevroren schouder; de eerste beweging die verdwijnt is intern roteren (bh sluiten). — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:39:07`
 
 ## Verwant
-[[Balance training]], [[Sarcopenia]], [[Temporal disconnect]], [[Musculoskeletal syndrome of menopause]], [[Habit]], [[Blood glucose]], [[Sugar]], [[Zone 2 training]], [[Sarcobesity]], [[Klotho]], [[Muscle mass]], [[Insulin resistance]], [[Mobility]], [[Protein]], [[Estrogen]]
+[[Stem cells]], [[Habit]], [[Temporal disconnect]], [[Osteoporosis]], [[Menopause]], [[Body recomposition]], [[Motivation]], [[Zone 2 training]], [[Healthspan]], [[Balance training]], [[Bone density]], [[Insulin resistance]], [[Muscle mass]], [[VO2 max]], [[Cognitive function]]

@@ -215,3 +215,14 @@ Gladwell praat over wat een kind gevormd heeft (buitenstaander zijn, goedaardige
 
 ## Concepten
 [[Outsider]], [[Benign neglect]], [[Humility]], [[Migration for opportunity]], [[Happiness]], [[Contribution]], [[Insecurity as motivation]], [[Innovation]], [[Timing]], [[Steve Jobs]], [[Serendipity]], [[Curiosity]], [[Writing]], [[Public speaking]], [[Peak-end rule]], [[Storytelling]], [[Grief]], [[Contempt]], [[Neglect]], [[Belonging]], [[Remote work]], [[Decision making]], [[Focus]], [[Alcohol]], [[Cannabis]], [[Gratitude]], [[Emotion]], [[Anger]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Nieuwsgierig in plaats van oordelen]] *(7 afl.)*
+- [[Verhalen als hefboom]] *(6 afl.)*
+- [[Verwarring tussen ouder en kind]] *(4 afl.)*
+- [[Minder kleine beslissingen]] *(2 afl.)*
+- [[Intuïtie en logica combineren]] *(2 afl.)*
+- [[Weinig dingen kiezen]] *(2 afl.)*
+- [[Aannemen dat de ander meer weet]] *(2 afl.)*
+- [[Beperkte selectiecriteria]] *(2 afl.)*
+- [[Wrok en minachting onderscheiden]] *(2 afl.)*

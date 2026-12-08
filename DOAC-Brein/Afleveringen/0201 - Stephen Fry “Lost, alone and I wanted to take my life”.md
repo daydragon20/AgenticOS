@@ -177,3 +177,13 @@ Stephen Fry vertelt over een ontwricht en eenzaam begin (internaat, uitsluiting,
 
 ## Concepten
 [[Bipolar disorder]], [[Depression]], [[Mania]], [[Suicidal ideation]], [[Chronic illness]], [[Medication]], [[Exercise]], [[Gold medal depression]], [[Happiness]], [[Friendship]], [[Meaning]], [[Free will]], [[Self-identity]], [[Art]], [[Craft]], [[Flow state]], [[Social media]], [[Prosopagnosia]], [[Free speech]], [[Therapy]], [[Addiction]], [[Acting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Sociale media beperken als suiker]] *(10 afl.)*
+- [[Elke dag in beweging]] *(8 afl.)*
+- [[Creatieve drang een uitlaatklep geven]] *(4 afl.)*
+- [[Investeer in vriendschappen]] *(4 afl.)*
+- [[Medicatie onder begeleiding]] *(3 afl.)*
+- [[Gold medal syndrome]] *(2 afl.)*
+- [[Trollen en haat op Twitter]] *(2 afl.)*
+- [[Professionele hulp bij crisis]] *(2 afl.)*

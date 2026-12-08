@@ -19,4 +19,4 @@ afleveringen: 2
 - Een maatstaf voor volwassen mannelijkheid is 'surplus value': meer waarde (belastingen, zorg, bescherming) geven dan je opneemt, niet een bepaalde leeftijd of ritueel; goede relaties zijn er ook één waarin je niet telt wat je ontvangt. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:56:16`
 
 ## Verwant
-[[Education]], [[Loneliness]], [[Parenting]], [[Social media]], [[Masculinity]], [[Communication]], [[Inequality]], [[Echo chamber]], [[Inflation]], [[Net zero]], [[Age verification]], [[Young men]], [[Bots]], [[Society]], [[DEI]]
+[[Parenting]], [[Loneliness]], [[Social media]], [[Inequality]], [[Masculinity]], [[Education]], [[Communication]], [[Inflation]], [[Free speech]], [[Net zero]], [[Young men]], [[Section 230]], [[Age verification]], [[Meritocracy]], [[Tax]]

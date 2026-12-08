@@ -13,4 +13,4 @@ afleveringen: 1
 - Viscerale vet is vooral 'fuel partitioning': waar het lichaam overtollige energie opslaat; genetica speelt mee, maar slaap, stress en insulineresistentie bepalen veel, en meer spier verbruikt meer energie. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:30:11`
 
 ## Verwant
-[[Alcohol]], [[Strength training]], [[Visceral fat]], [[Marginal decade]], [[Dunning-Kruger effect]], [[Testosterone]], [[Insulin resistance]], [[Muscle mass]], [[Grip strength]], [[Estrogen]], [[Protein]], [[Bone density]], [[Dynamic neuromuscular stabilization]], [[Injury prevention]], [[Osteoporosis]]
+[[Osteoporosis]], [[Injury prevention]], [[Healthspan]], [[Bone density]], [[Heart rate recovery]], [[Testosterone]], [[Insulin resistance]], [[Zone 2]], [[Muscle mass]], [[Centenarian decathlon]], [[VO2 max]], [[Marginal decade]], [[Electrolytes]], [[Aromatization]], [[Grip strength]]

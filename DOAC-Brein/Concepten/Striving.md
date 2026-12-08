@@ -19,4 +19,4 @@ afleveringen: 2
 - Bilyeu heeft in 46 jaar nooit het gevoel gehad de beste in iets te zijn, maar de jacht erop is een van de spannendste ritten van zijn leven; business is het enige spel dat je tot je dood kunt spelen. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `1:08:16`
 
 ## Verwant
-[[Resilience]], [[Role model]], [[Courage]], [[Emotional regulation]], [[Childhood trauma]], [[Excellence]], [[Running]], [[Validation]], [[Core values]], [[Trauma & rouw]], [[Decompression]], [[PTSD]], [[Sense of purpose]], [[Entitlement]], [[Identity]]
+[[Resilience]], [[Courage]], [[Role model]], [[Marginal gains]], [[Trauma & rouw]], [[Entitlement]], [[PTSD]], [[Integrity]], [[Childhood trauma]], [[Validation]], [[Emotional regulation]], [[Running]], [[Suicidal ideation]], [[Decompression]], [[Cheerfulness]]

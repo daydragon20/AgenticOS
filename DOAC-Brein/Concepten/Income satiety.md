@@ -16,4 +16,4 @@ afleveringen: 1
 - Inkomen en geluk vlakken af (James noemt 75k per huishouden); wie tien jaar werkt voor een toekomstig geluk dat er misschien niet komt, riskeert tien jaar te verliezen. ⚠️ — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `08:16`
 
 ## Verwant
-[[Calorie deficit]], [[Attachment style]], [[Dopamine]], [[Mental prison]], [[Luck]], [[Education]], [[Personal responsibility]], [[Personal training]], [[Validation]], [[Compound growth]], [[Adoption]], [[Anxiety]], [[Confidence]], [[Consistency]], [[Weight loss]]
+[[Consistency]], [[Attachment style]], [[Imposter syndrome]], [[Luck]], [[Weight loss]], [[Calorie deficit]], [[Confidence]], [[Validation]], [[Pleasure]], [[Sunk cost fallacy]], [[Cancel culture]], [[Goal setting]], [[Fatherhood]], [[Polarization]], [[Compound growth]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Pregnancy
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Tandvleesziekte tijdens zwangerschap verhoogt kans op vroeggeboorte, laag geboortegewicht en pre-eclampsie. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]]
@@ -21,6 +21,7 @@ afleveringen: 4
 - In Malawi (ongeveer 10.000 vrouwen, hoogste vroeggeboortecijfer ter wereld, bijna 20%) kreeg de helft suikervrije kauwgom, tandenborstel en tandpasta; zij hadden 20% minder vroeggeboorten. Mechanisme: kauwgom stimuleert speeksel en xylitol is antibacterieel; orale bacterien kunnen de placenta bereiken. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `1:05:14`
 - Eicellen zijn bij de geboorte aangelegd; een jaar of meer goede voeding voor de zwangerschap helpt, en het brein van het kind ontwikkelt zich al op dag 21 zonder dat je het weet. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `2:13:19`
 - Zwangere vrouwen die ± 930 mg choline per dag kregen in plaats van ± 480 mg kregen kinderen die beter scoorden op IQ-tests. Choline zit vooral in eidooier en is nodig voor acetylcholine, methylering en celmembranen. ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:43:15`
+- Het microbioom van de moeder tijdens de zwangerschap voorspelt allergie bij het kind, en meer vezels tijdens de zwangerschap verlaagt de kans op allergische ziekte. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:20:25`
 
 ## Verwant
-[[Alcohol]], [[Exercise]], [[Insulin resistance]], [[Inflammation]], [[Sleep]], [[Fertility]], [[Nutrition]], [[Grief]], [[Smoking]], [[Family planning]], [[Endocrine disruptors]], [[Stress]], [[Alzheimer's disease]], [[Cardiovascular disease]], [[Omega-3]]
+[[Alcohol]], [[Exercise]], [[Sleep]], [[Inflammation]], [[Insulin resistance]], [[Fertility]], [[Omega-3]], [[Vitamin D]], [[Stress]], [[Loneliness]], [[Smoking]], [[Endocrine disruptors]], [[Nutrition]], [[Family planning]], [[Grief]]

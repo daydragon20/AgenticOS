@@ -15,4 +15,4 @@ afleveringen: 1
 - Mitochondria hebben een veto op celleven of -dood; kankercellen ontsnappen aan dit veto door mitochondria te negeren. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `28:25`
 
 ## Verwant
-[[Alcohol]], [[Warburg effect]], [[Mitoception]], [[Visceral fat]], [[Energy budget]], [[Purpose]], [[Depression]], [[Blood glucose]], [[Chronic fatigue syndrome]], [[Insulin resistance]], [[GDF15]], [[Ketones]], [[NAD+]], [[Amyloid hypothesis]], [[Urolithin A]]
+[[Energy resistance]], [[Red light therapy]], [[Nature exposure]], [[Chronic fatigue syndrome]], [[Gray hair]], [[Insulin resistance]], [[Mitophagy]], [[Purpose]], [[Burnout]], [[Hierarchy of energy needs]], [[Amyloid hypothesis]], [[Ketones]], [[Mitochondria]], [[Sickness behavior]], [[Coherence]]

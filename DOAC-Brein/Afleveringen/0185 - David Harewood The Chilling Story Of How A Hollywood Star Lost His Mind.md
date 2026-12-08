@@ -163,3 +163,14 @@ Harewood vertelt hoe een jeugd vol racisme, een identiteit die hij nooit had ver
 
 ## Concepten
 [[Psychosis]], [[Sectioning]], [[Identity]], [[Racism]], [[Trauma]], [[Adverse childhood experiences]], [[Stress]], [[Sleep deprivation]], [[Alcohol]], [[Self-medication]], [[Mental health stigma]], [[Vulnerability]], [[Therapy]], [[Labeling theory]], [[Masculinity]], [[Locus of control]], [[Resentment]], [[Acceptance]], [[Escapism]], [[Assimilation]], [[Male emotional expression]], [[Authenticity]], [[Resilience]], [[Role models]], [[Entrepreneurship]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Open praten over problemen]] *(7 afl.)*
+- [[Beheersbaar van onbeheersbaar scheiden]] *(5 afl.)*
+- [[Alarmsignalen bij slecht slapen]] *(3 afl.)*
+- [[Leer van falen, niet persoonlijk]] *(4 afl.)*
+- [[Leiden door voorbeeld]] *(2 afl.)*
+- [[Zorg voor je jongere zelf]] *(2 afl.)*
+- [[Therapeut met gedeelde achtergrond]] *(2 afl.)*
+- [[Veranderd gedrag van een geliefde]] *(2 afl.)*
+- [[Zelfmedicatie met alcohol]] *(2 afl.)*

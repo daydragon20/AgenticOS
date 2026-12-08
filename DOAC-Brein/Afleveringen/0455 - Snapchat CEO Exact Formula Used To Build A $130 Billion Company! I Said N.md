@@ -269,3 +269,18 @@ Spiegel legt uit hoe Snapchat ontstond uit snel prototypen, vroege feedback en h
 
 ## Concepten
 [[Product-market fit]], [[Rapid prototyping]], [[Product design]], [[Feedback]], [[Iteration]], [[Company culture]], [[Core values]], [[Psychological safety]], [[Radical candor]], [[T-shaped leadership]], [[Hiring]], [[Hierarchy]], [[Innovation]], [[Creativity]], [[Platform strategy]], [[Competition]], [[Network effect]], [[Venture capital]], [[Focus]], [[Self-awareness]], [[Imposter syndrome]], [[Remote work]], [[Content moderation]], [[Artificial intelligence]], [[Parenting]], [[Social media]], [[Founder liquidity]], [[Public company]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vaste tijd voor partner]] *(7 afl.)*
+- [[Eerlijke directe feedback]] *(5 afl.)*
+- [[Toon en stem die gezag geven]] *(3 afl.)*
+- [[Veel ideeën genereren]] *(2 afl.)*
+- [[Vaste gesprekken met medewerkers]] *(3 afl.)*
+- [[Vier successen samen]] *(3 afl.)*
+- [[Teamleden laten groeien]] *(3 afl.)*
+- [[Thuis landen na intensieve periode]] *(2 afl.)*
+- [[Zet in op waar je goed in bent]] *(2 afl.)*
+- [[Focus op klanten, niet op cool]] *(2 afl.)*
+- [[Alle feedback wegen]] *(2 afl.)*
+- [[Stijl per persoon, een ding tegelijk]] *(2 afl.)*
+- [[Gesprekken niet uitstellen]] *(2 afl.)*

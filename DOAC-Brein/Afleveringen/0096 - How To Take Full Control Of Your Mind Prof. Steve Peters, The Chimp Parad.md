@@ -220,3 +220,18 @@ Peters legt zijn Chimp-model uit: het brein heeft een emotioneel, impulsief deel
 
 ## Concepten
 [[Chimp model]], [[Emotional regulation]], [[Grief]], [[Heartbreak]], [[Self-image]], [[Drives]], [[Belonging]], [[Social media]], [[Stress]], [[Cortisol]], [[Anxiety]], [[Uncertainty]], [[Trust]], [[Habit]], [[Beliefs]], [[Alcohol]], [[Addiction]], [[Fear of failure]], [[Gratitude]], [[Self-talk]], [[Mindset]], [[Resilience]], [[Psychiatry]], [[Loneliness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Je chimp in de hand houden]] *(2 afl.)*
+- [[Het chimp-model leren]] *(5 afl.)*
+- [[Angst serieus nemen en herkaderen]] *(3 afl.)*
+- [[Herschrijf overtuigingen achter gewoonten]] *(3 afl.)*
+- [[Chimp niet misleiden]] *(3 afl.)*
+- [[Gedachten uitspreken zonder oordeel]] *(3 afl.)*
+- [[Chimp, mens en computer]] *(3 afl.)*
+- [[Onherkende stress wordt chronisch]] *(2 afl.)*
+- [[Drie maanden rouwen]] *(2 afl.)*
+- [[Valse gedachten vervangen door feiten]] *(2 afl.)*
+- [[Eigen partnerkeuze onderzoeken]] *(2 afl.)*
+- [[Toets je gewoonten aan je toekomst]] *(2 afl.)*

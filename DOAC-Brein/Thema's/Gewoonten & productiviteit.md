@@ -3,16 +3,26 @@ type: thema
 ---
 # Gewoonten & productiviteit
 
-43 afleveringen.
+53 afleveringen.
 
 ## Kernconcepten
-[[Loneliness]], [[Motivation]], [[Sleep]], [[Habit]], [[Gratitude]], [[Stress]], [[Addiction]], [[Resilience]], [[Trauma]], [[Dopamine]], [[Circadian rhythm]], [[Intrinsic motivation]], [[Burnout]], [[Anxiety]], [[Exercise]], [[Procrastination]], [[Neuroplasticity]], [[Self-awareness]], [[Comfort zone]], [[Identity]], [[Values]], [[Social media]], [[Cortisol]], [[Self-compassion]], [[Psychological safety]], [[Habit formation]], [[Imposter syndrome]], [[Discipline]], [[Melatonin]], [[Consistency]], [[Social connection]], [[Opportunity cost]], [[Purpose]], [[Mindset]], [[Creativity]], [[Fear of failure]], [[Grief]], [[Emotional regulation]], [[Alcohol]], [[Attention]]
+[[Motivation]], [[Loneliness]], [[Sleep]], [[Habit]], [[Circadian rhythm]], [[Procrastination]], [[Gratitude]], [[Stress]], [[Addiction]], [[Resilience]], [[Trauma]], [[Dopamine]], [[Intrinsic motivation]], [[Exercise]], [[Goal setting]], [[Neuroplasticity]], [[Burnout]], [[Anxiety]], [[Compound interest]], [[Social media]], [[Cortisol]], [[Alcohol]], [[Self-compassion]], [[Habit formation]], [[Caffeine]], [[Confidence]], [[Imposter syndrome]], [[Melatonin]], [[Consistency]], [[Self-awareness]], [[Opportunity cost]], [[Purpose]], [[Comfort zone]], [[Identity]], [[Values]], [[Psychological safety]], [[Vitamin D]], [[Discipline]], [[Artificial intelligence]], [[Social connection]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
 - [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]]
 - [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
+- [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]]
+- [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]]
+- [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]]
+- [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]]
+- [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]]
+- [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]]
+- [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]]
+- [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]]
+- [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]]
+- [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]]
 - [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
 - [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
 - [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]]

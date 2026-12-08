@@ -16,4 +16,4 @@ afleveringen: 1
 - Seksuele bevrediging verschilt per persoon (erotic blueprint): sommigen hebben context of romantiek nodig, anderen kink; uitzoeken welke 'taal' je partner spreekt kan problemen oplossen die op onverenigbaarheid lijken. — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]] `1:18:16`
 
 ## Verwant
-[[Attachment style]], [[Sexual communication]], [[Alcohol]], [[Weak ties]], [[Friendship]], [[Dating apps]], [[Networking]], [[Love languages]], [[Endorphins]], [[Social connection]], [[Gratitude]], [[Relationship modeling]], [[Expectations]], [[Quality time]], [[Planning]]
+[[Parenting]], [[Decide versus slide]], [[Attention to detail]], [[Boundaries]], [[Listening]], [[Attachment style]], [[Politics]], [[Presence]], [[Patience]], [[Loneliness]], [[Social connection]], [[Compounding effort]], [[Customer avatar]], [[Social comparison]], [[Physical attraction]]

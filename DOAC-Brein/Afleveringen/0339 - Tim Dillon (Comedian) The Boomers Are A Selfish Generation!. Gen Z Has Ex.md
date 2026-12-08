@@ -163,3 +163,15 @@ Tim vertelt hoe een chaotische jeugd met een schizofrene moeder, onverwerkt trau
 
 ## Concepten
 [[Addiction]], [[Rock bottom]], [[Sobriety]], [[Alcoholics Anonymous]], [[Honesty]], [[Unprocessed trauma]], [[Schizophrenia]], [[Mental health]], [[Hope]], [[Comedy]], [[Cancel culture]], [[Improvisation]], [[Generational differences]], [[Quiet quitting]], [[Remote work]], [[Artificial intelligence]], [[Social media]], [[Feedback]], [[Spirituality]], [[Grief]], [[Masculinity]], [[Loneliness]], [[American dream]], [[Therapy]], [[Fulfilment]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Anderen helpen en toelaten]] *(5 afl.)*
+- [[Gedupeerden compenseren]] *(4 afl.)*
+- [[Therapie proberen en tweede mening]] *(2 afl.)*
+- [[Carrièreladder geeft geen geluk]] *(2 afl.)*
+- [[Beweging, voeding en gesprek]] *(2 afl.)*
+- [[Eerlijk in therapie en herstel]] *(2 afl.)*
+- [[Eerste stap zonder stappenplan]] *(2 afl.)*
+- [[Affirmaties zonder handelen]] *(2 afl.)*
+- [[Leven in persoon]] *(2 afl.)*
+- [[Feedback bij creatief werk]] *(2 afl.)*

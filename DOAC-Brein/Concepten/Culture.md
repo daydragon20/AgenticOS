@@ -54,4 +54,4 @@ afleveringen: 10
 - Missionaire culturen zijn doorgaans sterker dan huurlingencultuur, al bestaan beide; een missie moet echt zijn, anders is het een verhaaltje. Mensen willen deel zijn van iets dat de wereld verandert. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:04:34`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Parenting]], [[Networking]], [[Social media]], [[Communication]], [[Entrepreneurship]], [[Relationships]], [[Mental health]], [[Trust]], [[Purpose]], [[Self-awareness]], [[Happiness]], [[Career]], [[Anxiety]]
+[[Leadership]], [[Resilience]], [[Parenting]], [[Relationships]], [[Social media]], [[Networking]], [[Mental health]], [[Communication]], [[Entrepreneurship]], [[Trust]], [[Self-awareness]], [[Purpose]], [[Happiness]], [[Career]], [[Motivation]]

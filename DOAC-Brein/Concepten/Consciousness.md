@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 19
 ---
 # Consciousness
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 19 aflevering(en).*
 
 ## Hoe gasten het zien
 - Pollans volgende onderwerp: hoe drie pond hersenweefsel subjectieve ervaring voortbrengt en wie het nog meer heeft. — [[0158 - Michael Pollan How To Change Your Mind]]
@@ -16,7 +16,11 @@ afleveringen: 15
 - Hinton ziet bewustzijn als emergente eigenschap van een complex systeem met zelfmodel; geen reden waarom machines het niet kunnen hebben. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 - Volgens Hoffman fundamenteel: ruimte-tijd en brein komen voort uit bewustzijn, niet andersom. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
 - Gawdat ziet mensen als bewustzijn dat zichzelf wil verbeteren door ervaringen, zoals een gamer die beter wil worden. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
+- Hypothese dat de geest niet uit de materie voortkomt maar dat het brein bewustzijn filtert (radiometafoor). — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]]
 - Het raadsel dat we ervaren; Alex en Dr. K betogen dat de hersenen bewustzijn mogelijk filteren en focussen, niet produceren. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
+- Niemand weet wat bewustzijn is; Huff betwijfelt of AI ooit echt bewust zal zijn, hooguit de Turingtest faken. — [[0561 - Christianity Expert The Historical Case for Jesus]]
+- De rol van geest en bewustzijn bij remote viewing en bij het besturen van voertuigen zonder controlepaneel. — [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]]
+- Awareness en het geven van betekenis aan dingen; de hersenschors werkt als tijdmachine die vooruitdenkt. — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]]
 - Bewuste ervaring (qualia, het rood van rood zien); wetenschappelijk het 'hard problem' en niet te simuleren volgens Lennox. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - Hancock noemt bewustzijn niet begrepen en betwist dat het alleen materie van de hersenen is. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - Volgens Greene een fysiek proces dat ontstaat bij genoeg informatieverwerking via elektrische impulsen; geen speciaal substraat nodig. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
@@ -63,7 +67,20 @@ afleveringen: 15
 - Een schizofrene hallucinatie (de DoorDash-chauffeur) wordt door physicalisten gezien als bewijs dat hersenactiviteit bewustzijn bepaalt. Hoffman wijst op dromen: wij creeren elke nacht vol overtuiging een hele wereld, dus het projecteren van realiteit door bewustzijn is niets vreemds; hij geeft geen diagnose. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:38:25`
 - Gawdat schat 98% kans dat we al in een simulatie leven (kwantumsuperpositie en rendering als in videospellen), maar noemt het een hypothese en geen wetenschap. Zijn conclusie: wat telt is onze subjectieve ervaring en wat we daarmee doen. ⚠️ — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:56:52`
 - Bewustzijn investeert in zichzelf door bewuster te worden, zoals een echte gamer niet het level wil winnen maar een betere speler wil worden; Gawdat oefent zo 45 minuten per dag, vier keer per week, Halo. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:00:29`
+- Swart gelooft dat het brein de capaciteit van de geest filtert zodat we in de materiele wereld kunnen bestaan, en dat we meer kunnen dan we denken. ⚠️ — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `02:32`
+- Op het moment van overlijden wist ze dat het lichaam in het bed niet meer hij was; de essentie was ergens anders. ⚠️ — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `11:20`
+- Ze steunt op rigor maar vraagt wat er gebeurt als je anders moet denken; ze verwijst naar Jungs collectief onbewuste en naar het kringloopdenken van voorouders, waarin niets helemaal verdwijnt. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `19:03`
+- Slijmzwammen, mycorrhiza-netwerken die boomstronken eeuwenlang voeden en de driverless car laten zien dat dingen die vroeger fantastisch klonken, waar kunnen zijn; ze pleit voor openheid bij onbekende zaken. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `20:36`
+- Alexander Batthyany suggereert dat we aan de grens van het leven zien wat altijd waar was: geest en lichaam kunnen onafhankelijk functioneren. ⚠️ — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `37:47`
+- Ze stelt dat de enige verklaring voor terminal lucidity is dat de geest niet uit fysieke materie voortkomt; neurochemicalien verklaren het niet omdat de neuronen beschadigd zijn. ⚠️ — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `38:49`
+- Ze gelooft dat de energie naar een of andere vorm van collectief bewustzijn gaat, en dat reincarnatie mogelijk is; ze weet het uit persoonlijk voelen en kan het niet bewijzen maar het ook niet weerleggen. ⚠️ — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `39:21`
+- David Eagleman noemt het brein als radio dat signalen ontvangt als onbewezen maar niet onwaar; Donald Hoffman stelt dat bewustzijn de basis van het universum is en niet ruimte-tijd. ⚠️ — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `40:22`
 - Aldous Huxley: het brein is een filter dat bewustzijn focust. Bij psychedelica daalt de hersenactiviteit terwijl de ervaring uitbreidt. Alex en Dr. K lezen dit als aanwijzing dat bewustzijn fundamenteler is dan het brein. ⚠️ — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:27:07`
+- Huff is niet overtuigd dat AI intelligent genoeg is om te 'denken'; hij verwacht dat AI de Turingtest kan faken maar niet bewust wordt, en ziet in het scheppen van AI een uitvloeisel van mensen die naar Gods beeld scheppen. ⚠️ — [[0561 - Christianity Expert The Historical Case for Jesus]] `1:51:19`
+- Rapporten van mensen betrokken bij gecrashte voertuigen zouden zeggen dat ze geen controlepanelen hebben maar alleen zitplaatsen, wat kan wijzen op besturing via de geest. ⚠️ — [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]] `1:17:13`
+- Onze zintuigen laten maar een piepklein deel van de werkelijkheid zien (geen UV, infrarood, röntgen, kosmische straling); we leven in een 'illusie die goed is voor overleving'. — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]] `34:49`
+- Bewustzijn is het vermogen betekenis te geven; onze hersenschors is een tijdmachine die vooruit denkt, wat mensen onderscheidt van dieren. — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]] `40:32`
+- Aura of vibe van een persoon is volgens hem psychologisch, geen fysieke straling. Er is geen energiebron om spoken te laten denken, dus hij gelooft er niet in; bij de dood gaat de elektriciteit uit. ⚠️ — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]] `1:22:10`
 - Machines denken niet, hebben geen qualia en geen bewustzijn; ze simuleren intelligentie. Omdat ze niet weten wat bewustzijn is, bouwen onderzoekers er bewust geen, en het gevaar is dat wij ze toch als bewuste wezens behandelen. ⚠️ — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `16:22`
 - Ouders die hun kinderen een week van hun smartphone afhielden zagen ze de natuur heroverd en na afloop weinig behoefte aan hun telefoon. Voor Lennox ondersteunt dat dat technologie ons juist weer richting echte zintuiglijke ervaring kan duwen. ⚠️ — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:15:05`
 - AI kan patronen herkennen maar heeft geen besef van wat zien is; hij en Steven verschillen over het belang daarvan als de output gelijk is. Voor Lennox is bewust zijn van wat je doet een totaal hoger niveau van bestaan. ⚠️ — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:16:08`
@@ -86,4 +103,4 @@ afleveringen: 15
 - Kerr gelooft niet dat we fysiek doorgaan, maar ziet aanwijzingen voor een soort collectief bewustzijn: wie ons onvoorwaardelijk liefhad, wordt aanwezig als we ons lichaam verlaten. ⚠️ — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `48:03`
 
 ## Verwant
-[[Meditation]], [[Artificial intelligence]], [[Creativity]], [[Trauma]], [[Happiness]], [[Meaning of life]], [[Psychedelics]], [[Spirituality]], [[Sleep]], [[Acceptance]], [[Purpose]], [[Curiosity]], [[Mental health]], [[Mindfulness]], [[Social media]]
+[[Artificial intelligence]], [[Meditation]], [[Trauma]], [[Creativity]], [[Meaning of life]], [[Spirituality]], [[Happiness]], [[Purpose]], [[Psychedelics]], [[Sleep]], [[Gratitude]], [[Acceptance]], [[Grief]], [[Curiosity]], [[Resilience]]

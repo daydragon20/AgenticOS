@@ -20,4 +20,4 @@ afleveringen: 1
 - Albumine stijgt bij uitdroging en daalt bij ontsteking; bij een beetje van allebei lijkt de waarde normaal. Zo kan je bloeduitslag 'goed' ogen terwijl je je slecht voelt, en is ingrijpen op albumine zelf zinloos: je moet drinken en ontsteking verlagen. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `29:57`
 
 ## Verwant
-[[Nervous system]], [[Strength training]], [[Carbohydrate]], [[Assessment]], [[Blood glucose]], [[Testosterone]], [[First night effect]], [[SAID principle]], [[Sympathetic nervous system]], [[Grip strength]], [[Protein]], [[Bone health]], [[Intermittent fasting]], [[Hazard ratio]], [[Stress management]]
+[[Melatonin]], [[Respiratory rate]], [[Sympathetic nervous system]], [[Sleep debt]], [[Body recomposition]], [[Red light therapy]], [[Creatine]], [[Conditioning]], [[SAID principle]], [[Inflammation]], [[Carbohydrate]], [[Testosterone]], [[Adherence]], [[Stress management]], [[Assessment]]

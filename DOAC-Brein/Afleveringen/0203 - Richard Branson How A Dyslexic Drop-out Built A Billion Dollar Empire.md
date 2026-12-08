@@ -160,3 +160,8 @@ Branson vertelt dat zijn bedrijven telkens ontstonden uit persoonlijke frustrati
 
 ## Concepten
 [[Entrepreneurship]], [[Dyslexia]], [[Delegation]], [[Diversification]], [[Focus]], [[Instinct]], [[Brand]], [[Personal branding]], [[Customer experience]], [[Innovation]], [[Competition]], [[Leadership]], [[Listening]], [[Risk management]], [[Crisis management]], [[Resilience]], [[Depression]], [[Parenting]], [[Failure]], [[Risk taking]], [[Brand extension]], [[Marketing]], [[Pride]], [[Family]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Kind eigen wil laten volgen]] *(4 afl.)*
+- [[Zelf snel ter plaatse zijn]] *(2 afl.)*
+- [[Neerwaarts risico beperken, upside zoeken]] *(2 afl.)*

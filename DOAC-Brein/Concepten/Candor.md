@@ -23,4 +23,4 @@ afleveringen: 1
 - Een gezonde relatie vraagt eigen ruimte en vrienden en gedeelde respect, vertrouwen en eerlijkheid; je hoeft elk detail niet te bediscussiëren en je maakt je niet druk om kleinigheden zoals rondslingerende sokken. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `1:01:50`
 
 ## Verwant
-[[Love language]], [[Sales]], [[Company culture]], [[Persuasion]], [[Relationship]], [[Leadership]], [[Independence]], [[Core values]], [[Difficult decisions]], [[Work-life balance]], [[Ambition]], [[Regret]], [[Rejection]], [[Hiring]], [[Listening]]
+[[Independence]], [[Listening]], [[Leadership]], [[Gender pay gap]], [[Equality]], [[Feminism]], [[Work-life balance]], [[Rejection]], [[Management]], [[Entrepreneurship]], [[Sales]], [[Kindness]], [[Resilience]], [[Love language]], [[Company culture]]

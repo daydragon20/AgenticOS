@@ -20,4 +20,4 @@ afleveringen: 5
 - Prejudice is echt maar je weet zelden of het jou overkomt; Emma voelde haar achtergrond als voordeel omdat ze de enige met een ander perspectief was en altijd om haar mening werd gevraagd. Het hoeft jouw probleem niet te zijn. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:37:56`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Persuasion]], [[Exercise]], [[Anxiety]], [[Confidence]], [[Learning]], [[Risk]], [[Entrepreneurship]], [[Motivation]], [[Fear]], [[Resilience]], [[Relationships]], [[Stress]], [[Responsibility]]
+[[Leadership]], [[Parenting]], [[Stress]], [[Motivation]], [[Confidence]], [[Relationships]], [[Anxiety]], [[Exercise]], [[Resilience]], [[Fear]], [[Learning]], [[Persuasion]], [[Entrepreneurship]], [[Risk]], [[Compound interest]]

@@ -44,4 +44,4 @@ afleveringen: 7
 - Als productie vrijwel gratis is, kunnen miljardairs elk jacht krijgen en toch stoppen met schade doen; het is een kwestie van de elite overtuigen, niet van schaarste. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:54:14`
 
 ## Verwant
-[[Creativity]], [[Gratitude]], [[Loneliness]], [[Empathy]], [[Vulnerability]], [[Body language]], [[Narcissism]], [[Confidence]], [[Mastery]], [[Resilience]], [[Communication]], [[Self-awareness]], [[Happiness]], [[Meaning]], [[Social connection]]
+[[Loneliness]], [[Empathy]], [[Creativity]], [[Gratitude]], [[Vulnerability]], [[Confidence]], [[Mastery]], [[Resilience]], [[Narcissism]], [[Body language]], [[Self-awareness]], [[Communication]], [[Happiness]], [[Meaning]], [[Social connection]]

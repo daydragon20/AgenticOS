@@ -18,4 +18,4 @@ afleveringen: 1
 - Beck verliet haar kerk, huwelijk en gemeenschap omdat ze haar waarheid volgde: haar man was homo, zij ook, en later werd ze verliefd op twee mensen tegelijk; ze zag dat als vreugde, niet angst. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:47:25`
 
 ## Verwant
-[[Awakening]], [[Quitting]], [[Creativity]], [[Purpose]], [[Expressive writing]], [[Trauma]], [[Career]], [[Relationship]], [[Rites of passage]], [[Forgiveness]], [[Ubuntu]], [[Socialization]], [[Amygdala]], [[Nature]], [[Near-death experience]]
+[[Career]], [[Suicide]], [[Negativity bias]], [[Expressive writing]], [[Purpose]], [[Socialization]], [[Integrity]], [[Suffering]], [[Sensory imagination]], [[Ubuntu]], [[One degree turns]], [[Trauma]], [[Nature]], [[Amygdala]], [[Rites of passage]]

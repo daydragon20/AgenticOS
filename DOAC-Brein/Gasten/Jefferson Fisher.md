@@ -7,6 +7,7 @@ Board-certified trial attorney uit Texas, vijfde generatie advocaat, auteur van 
 
 ## Afleveringen
 - [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] — Je kunt beter nooit een discussie willen winnen, want wie wint verliest vaak de relatie
+- [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] — Goede communicatie draait niet om winnen maar om controle, rust en verbinding
 
 ## Belangrijkste concepten
-[[Conflict resolution]], [[Active listening]], [[Fight or flight]], [[Physiological sigh]], [[Assertiveness]], [[Self-confidence]], [[People pleasing]], [[Boundaries]], [[Emotional intelligence]], [[Trigger]], [[Silence]], [[Conversational frame]], [[Open-ended question]], [[Deception detection]], [[Body language]]
+[[Active listening]], [[People pleasing]], [[Boundaries]], [[Emotional intelligence]], [[Conflict resolution]], [[Fight or flight]], [[Physiological sigh]], [[Assertiveness]], [[Self-confidence]], [[Trigger]], [[Silence]], [[Conversational frame]], [[Open-ended question]], [[Deception detection]], [[Body language]]

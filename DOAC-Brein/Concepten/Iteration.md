@@ -25,4 +25,4 @@ afleveringen: 2
 - Het advies aan zijn jongere zelf: alles komt goed. Mensen hebben te veel aandacht voor de juiste beslissing en te weinig voor hoe snel je bijstuurt als je het verkeerd hebt; de meeste beslissingen zijn niet existentieel. Wel niet continu van mening veranderen en het team laten thrashen. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `56:44`
 
 ## Verwant
-[[Career]], [[Leadership]], [[Hiring]], [[Parenting]], [[Psychological safety]], [[Surge]], [[Risk taking]], [[Storytelling]], [[The Algorithm]], [[Health]], [[Trauma]], [[Deadline]], [[Childhood]], [[Delegation]], [[Mission]]
+[[Parenting]], [[Career]], [[Leadership]], [[Psychological safety]], [[Hiring]], [[Accountability]], [[Childhood]], [[Attention to detail]], [[Relationship patterns]], [[Delegation]], [[Disruption]], [[Mission]], [[Autism spectrum]], [[Reality distortion field]], [[Curiosity]]

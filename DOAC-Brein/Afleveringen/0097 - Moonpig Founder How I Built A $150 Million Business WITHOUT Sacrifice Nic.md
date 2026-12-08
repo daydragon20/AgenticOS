@@ -218,3 +218,15 @@ Nick laat zien dat ondernemen niet om zelfopoffering hoeft te draaien. Hij bouwd
 
 ## Concepten
 [[Entrepreneurship]], [[Decision making]], [[Risk tolerance]], [[Fear of failure]], [[Lean startup]], [[Hypothesis testing]], [[Customer acquisition cost]], [[Competition]], [[Market research]], [[Viral marketing]], [[Customer retention]], [[Conversion]], [[Product focus]], [[Personalization]], [[Business model]], [[Self-delusion]], [[Delegation]], [[Hiring]], [[Persuasion]], [[Sales]], [[Public speaking]], [[Work-life balance]], [[Hustle culture]], [[Focus]], [[Intrinsic motivation]], [[Success]], [[Money and happiness]], [[Exit]], [[Identity]], [[Expectation management]], [[Learning]], [[Philanthropy]], [[Communication]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Succes breed definiëren]] *(7 afl.)*
+- [[Geld en geluk uit elkaar]] *(4 afl.)*
+- [[Doe je best, laat verwachting los]] *(2 afl.)*
+- [[Podcast als verbinding]] *(2 afl.)*
+- [[Pitch met bewezen bewijs]] *(2 afl.)*
+- [[Onderzoek het probleem diep]] *(2 afl.)*
+- [[Startbudget bewust verdelen]] *(2 afl.)*
+- [[Delegeren en je beste zelf bewaren]] *(2 afl.)*
+- [[Overtuigingskracht oefenen]] *(2 afl.)*
+- [[Groeitempo en risicospreiding van oprichters]] *(2 afl.)*

@@ -322,3 +322,24 @@ Succesvolle mensen spreken een verborgen taal van cues: lichaamstaal, stem, woor
 
 ## Concepten
 [[Warmth and competence]], [[Nonverbal communication]], [[Charisma]], [[Ambiversion]], [[Resting face]], [[Micro-expression]], [[Facial feedback]], [[Emotional contagion]], [[Cue cycle]], [[Affect labeling]], [[Hand gestures]], [[Vocal variety]], [[Question inflection]], [[Proxemics]], [[Eye contact]], [[Lower lid flex]], [[Self-narrative]], [[Levels of intimacy]], [[Signal amplification bias]], [[Weak ties]], [[Ambivalent relationship]], [[Personal branding]], [[Imperfection]], [[Friendship]], [[Lie detection]], [[Public speaking]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Oogcontact dat bij jou past]] *(4 afl.)*
+- [[Betere begroetingsvragen]] *(3 afl.)*
+- [[Leugens lezen met baseline]] *(3 afl.)*
+- [[Warmte plus competentie]] *(3 afl.)*
+- [[Verbinding via activiteit]] *(3 afl.)*
+- [[Open handen en gebaren]] *(2 afl.)*
+- [[Niveaus van intimiteit en gesprek]] *(2 afl.)*
+- [[Geen geveinsde zelfverzekerdheid]] *(3 afl.)*
+- [[Gedachten en opener simpel houden]] *(2 afl.)*
+- [[Time-blocken en activiteitsdates]] *(2 afl.)*
+- [[Verwachtingen en standaardgezicht]] *(2 afl.)*
+- [[Audit van relaties en leven]] *(2 afl.)*
+- [[Foto's tonen wie je bent]] *(2 afl.)*
+- [[Kus- en knuffelduur]] *(2 afl.)*
+- [[Niet blijven hangen]] *(2 afl.)*
+- [[Videobel-opstelling verbeteren]] *(2 afl.)*
+- [[Houding en manieren verzorgen]] *(2 afl.)*
+- [[Narratieven en hints lezen]] *(2 afl.)*
+- [[Geen poker face]] *(2 afl.)*

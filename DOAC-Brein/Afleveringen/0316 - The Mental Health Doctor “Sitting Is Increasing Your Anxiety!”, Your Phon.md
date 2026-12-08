@@ -254,3 +254,21 @@ Stress en burnout zijn hoger dan ooit, en burnout ziet er tegenwoordig vaak ande
 
 ## Concepten
 [[Stress]], [[Burnout]], [[Atypical burnout]], [[Delayed stress reaction]], [[Amygdala]], [[Prefrontal cortex]], [[Fight or flight]], [[HPA axis]], [[Cortisol]], [[Resilience]], [[Toxic resilience]], [[Hustle culture]], [[Resilience rule of two]], [[MOST goal]], [[Self-efficacy]], [[Popcorn brain]], [[Doomscrolling]], [[Media diet]], [[Brain drain]], [[Multitasking]], [[Time blocking]], [[Diaphragmatic breathing]], [[Parasympathetic nervous system]], [[Expressive writing]], [[Loneliness]], [[Gut-brain axis]], [[Microbiome]], [[Exercise]], [[Therapeutic presence]], [[Emotional eating]], [[Yerkes-Dodson (Goldilocks principle)]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Bloedsuiker stabiel houden]] *(8 afl.)*
+- [[Meer menselijke verbondenheid]] *(7 afl.)*
+- [[Prettig om mee te werken]] *(7 afl.)*
+- [[Overzicht ademtechnieken]] *(5 afl.)*
+- [[Regel van twee]] *(2 afl.)*
+- [[Niet mailen onder stress]] *(2 afl.)*
+- [[Expressief schrijven bij stress]] *(4 afl.)*
+- [[Onherkende stress wordt chronisch]] *(2 afl.)*
+- [[Telefoon uit de slaapkamer]] *(3 afl.)*
+- [[Beginnen met wandelen]] *(3 afl.)*
+- [[Een leven in een dag]] *(2 afl.)*
+- [[Levensstress versus ziekte]] *(2 afl.)*
+- [[Schermen uit de slaapkamer]] *(2 afl.)*
+- [[Darmen met pre- en probiotica]] *(2 afl.)*
+- [[Acute tegenover chronische stress]] *(2 afl.)*
+- [[Omgeving verhoogt traumarisico]] *(2 afl.)*

@@ -21,4 +21,4 @@ afleveringen: 2
 - Seksuele positiviteit neemt toe in media en socials maar is nog niet doorgedrongen tot de therapiekamer; de eerste seksuele ervaring beïnvloedt seksuele tevredenheid levenslang. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:23:30`
 
 ## Verwant
-[[Attachment style]], [[Metacognition]], [[Dating apps]], [[Emotional intelligence]], [[Limerence]], [[Contempt]], [[Self-acceptance]], [[Marriage]], [[Self-esteem]], [[Golden mean]], [[Authenticity]], [[Psychological well-being]], [[Neuroticism]], [[Hypergamy]], [[Chronic stress]]
+[[Chronic stress]], [[Psychological well-being]], [[Self-actualization]], [[Metacognition]], [[Assortative mating]], [[Attachment style]], [[Emotional intelligence]], [[Fertility rate]], [[Intergenerational trauma]], [[Self-acceptance]], [[Arranged marriage]], [[Gottman four horsemen]], [[Limerence]], [[Marriage]], [[Authenticity]]

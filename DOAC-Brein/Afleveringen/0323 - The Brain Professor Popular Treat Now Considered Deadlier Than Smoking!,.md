@@ -186,3 +186,22 @@ Onze lichamen en hersenen zijn gevormd door een leven vol beweging; inactiviteit
 
 ## Concepten
 [[Neurogenesis]], [[Hippocampus]], [[BDNF]], [[Myokines]], [[Dementia]], [[Alzheimer's disease]], [[Physical activity]], [[Sedentary behavior]], [[Exercise snacks]], [[Cognitive reserve]], [[Cognitively challenging exercise]], [[Green exercise]], [[Endocannabinoid system]], [[Sleep]], [[Air pollution]], [[Social connection]], [[Mediterranean diet]], [[Alcohol]], [[Hunter-gatherer lifestyle]], [[Depression]], [[Brain training]], [[Habit formation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Zeven tot negen uur slaap]] *(13 afl.)*
+- [[Alcohol minimaliseren of laten]] *(14 afl.)*
+- [[Mediterraan eten]] *(7 afl.)*
+- [[Beweegsnacks tijdens zitten]] *(5 afl.)*
+- [[Racketsporten voor coördinatie]] *(3 afl.)*
+- [[Aerobe en krachtige training combineren]] *(3 afl.)*
+- [[Stappenaantal per dag]] *(4 afl.)*
+- [[Beweeglijk blijven]] *(2 afl.)*
+- [[Beginnen met wandelen]] *(3 afl.)*
+- [[Onderbreek lang zitten]] *(3 afl.)*
+- [[Beweging en leren combineren]] *(2 afl.)*
+- [[Groen en natuur opzoeken]] *(2 afl.)*
+- [[Kies wat je leuk vindt en volhoudt]] *(2 afl.)*
+- [[Kort meten, dan schatten]] *(2 afl.)*
+- [[Leren terwijl je beweegt]] *(2 afl.)*
+- [[Cognitieve reserve als buffer]] *(2 afl.)*
+- [[Alcohol boven één glas]] *(2 afl.)*

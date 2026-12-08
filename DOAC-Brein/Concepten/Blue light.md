@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Blue light
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kunstlicht na zonsondergang verstoort slaap; blokkeer met bril of vervang door kaarslicht. — [[0171 - Making $100 Million A Year Eating Raw Liver Liver King]]
@@ -25,6 +25,7 @@ afleveringen: 7
 - **Maak je nachten donker en je dagen helder.** — Licht 's avonds remt melatonine en verschuift je klok. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:14:33`
 - **Gebruik blauwlichtfilters of rode instellingen 's avonds, maar zet liever het licht uit.** — Het oog is gevoelig voor meer dan blauw. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:16:08`
 - **Vermijd nachtlampjes en gebruik zo mogelijk gloeilampen binnen.** — LED mist rood en infrarood. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:03:44`
+- **Dim de lichten bij zonsondergang en gebruik 2 uur voor bedtijd minder schermen of blauwlichtfilterbrillen.** — Huislicht kan melatonine met 30% verlagen. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:36:00`
 
 ## Inzichten
 - Blauw licht van schermen houdt de hersenen wakker. Een bril met rode tint maakt je slaperig en is volgens Ahmed het ene dat zijn REM en diepe slaap op Whoop het meest verbeterde. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `52:45`
@@ -48,4 +49,4 @@ afleveringen: 7
 - **Donkere slaapomgeving**: Zet schermen weg voor het slapen → Haal nachtlampjes en LED-displays uit de slaapkamer → Gebruik een slaapmasker als er toch licht is → Gebruik zo nodig kaarslicht of licht zonder blauw — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:17:10`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Alcohol]], [[Longevity]], [[Melatonin]], [[Cold exposure]], [[Sleep hygiene]], [[Stress]], [[REM sleep]], [[Insulin resistance]], [[Chronotype]], [[Leadership]], [[Screen time]], [[Parenting]], [[Resilience]]
+[[Sleep]], [[Circadian rhythm]], [[Alcohol]], [[Longevity]], [[Melatonin]], [[Stress]], [[Sleep hygiene]], [[Cold exposure]], [[REM sleep]], [[Insulin resistance]], [[Chronotype]], [[Trauma]], [[Parenting]], [[Screen time]], [[Leadership]]

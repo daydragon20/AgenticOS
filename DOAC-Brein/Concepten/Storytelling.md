@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 25
+afleveringen: 28
 ---
 # Storytelling
 
-*Komt voor in 25 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - Videos als delen van een universum met doorlopende grappen, zodat kijkers meer willen zien. — [[0095 - How To Build A Following Of 10 Million + Mrwhosetheboss]]
@@ -23,10 +23,13 @@ afleveringen: 25
 - Het beste verhaal wint, niet het juiste antwoord; verhalen worden onthouden en overtuigen. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
 - Het oudste en meest waardevolle middel om waarden door te geven. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
 - Verhaal eerst, uitleg later; mensen onthouden verhalen, niet uitleg of data. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- De kerncompetentie voor invloed: een narratief maken waarin anderen willen meedoen. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]]
 - Emotionele anekdotes winnen het van statistieken, ook bij mensen die weten dat de anekdote niet klopt. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
 - Goed vertellen draait om commitment en delivery en een payoff aan het eind. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
 - Een persoonlijk verhaal over pijn is overtuigender dan logische voordelen; het raakt emotie. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
 - Een verhaal herbeleven in plaats van rapporteren, gevolgd door een concrete toepassing. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]]
+- Verhalen worden onthouden; het verhaal dat anderen over jou doorvertellen bepaalt hoe je herinnerd wordt. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]]
+- Data omzetten in een verhaal met een boog en dat overtuigend brengen; blijvende vaardigheid en proxy voor verkoop en overtuigen. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]]
 - Hij ziet elke moeilijke situatie als een scene in een verhaal met een boog, wat wanhoop en slachtofferschap voorkomt. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -44,12 +47,15 @@ afleveringen: 25
 - **Gebruik verhalen, anekdotes en emotie om je boodschap over te brengen, naast data.** — Emotie en nieuwheid trekken aandacht en onthouden; mensen leren van verhalen. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `30:31`
 - **Vertel verhalen in plaats van alleen feiten en cijfers.** — Het beste verhaal wint en wordt onthouden. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:41:57`
 - **Vertel eerst een verhaal, geef daarna de uitleg en cijfers.** — Verhalen blijven hangen en wekken emotie. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:46:30`
+- **Word een top-1% verteller in een gekozen medium.** — Storytelling is de blijvende kerncompetentie. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:10:17`
 - **Laat de potentiële klant het product zo snel mogelijk ervaren of zich erin verbeelden, en gebruik verhalen.** — Mensen overtuigen zichzelf via mentale simulatie. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:08:51`
 - **Vertel verhalen met volle commitment en zonder script.** — Delivery doet meer dan perfecte woorden. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:53:53`
 - **Bouw je verhaal op naar een payoff en onthul het resultaat niet vooraf.** — Anders verlies je de spanning, zoals bij een nieuwskop. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:54:24`
 - **Vertel waarom jij dit probleem belangrijk vindt en wees geobsedeerd.** — Obsessie en verhaal raken de emotie en overtuigen investeerders en klanten. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `30:26`
 - **Lees je kinderen voor met veel emotie.** — Veilige plek om te oefenen en je ziet direct het effect. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `47:28`
 - **Vertel verhalen met VAKS-details en sluit af met een toepasbare les.** — Verhalen blijven hangen en bouwen rapport. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `44:50`
+- **Wikkel wat je wilt dat mensen onthouden in een verhaal.** — Verhalen worden onthouden en weven het beeld dat anderen van je hebben. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `57:55`
+- **Leer storytelling en schrijf goed.** — Grote CEO's zijn vaak vooral storytellers; het is een blijvende vaardigheid. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `31:12`
 - **Zie je moeilijke situatie als scene in een verhaal.** — Het geeft een boog en voorkomt wanhoop en slachtofferschap. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:33:40`
 
 ## Inzichten
@@ -89,6 +95,10 @@ afleveringen: 25
 - Specificiteit is universeel (comedieregel): 'ik kan niet fietsen' of 'ik wil debatteren over parallel parkeren in Boston' trekt meer reacties dan clichés. Vermijd selfies, sportschoolselfies en rooksfoto's. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `1:42:44`
 - Het beste verhaal wint, niet het juiste antwoord. Ken Burns en comedians nemen bekende informatie en vertellen die goed. Verhalen worden onthouden en verminderen onzekerheid, dus mensen geloven ze zelfs als ze overduidelijk onwaar zijn (Trump's naaldenverhaal over vaccins; zelfs neurowetenschapper Tali Sharot voelde de aantrekkingskracht). — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `1:41:57`
 - Mensen onthouden verhalen en niet uitleg; begin met het verhaal en geef daarna de feiten. Data meet data, emotie meet emotie. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:46:30`
+- Storytelling is de kerncompetentie die blijft: een verhaal over technologie, markt en waarom de samenleving dit nodig heeft overtuigt; het helpt ook in relaties. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:08:44`
+- Kies een medium, bepaal wat top 1% daar betekent en word dat in een semester; kleine dagelijkse iteraties met feedback maken je beter (Mr Beast-aanpak). — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:10:17`
+- Er zijn 1,7 miljard TikTok-gebruikers waarvan 850 miljoen makers; als 1% uitstekend is, dat zijn 8,5 miljoen nieuwe verhalenvertellers die de traditionele media concurrentie geven. ⚠️ — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:11:51`
+- Raak mensen emotioneel en bezet een niche; specifiek verdringt algemeen. Hij bezet de ruimte van een witte man in zijn vijftig die openhartig over emoties praat. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:13:23`
 - Voor een aankoop simuleren mensen mentaal hoe hun leven eruitziet met het product. Verhalen laten dat deel van de hersenen werken; bij autoverkoop is regel nummer één de klant zo snel mogelijk achter het stuur te krijgen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:08:17`
 - Emotie wint van feiten: een neurowetenschapper zei dat zelfs zij minder geneigd was haar dochter te laten vaccineren na Trumps anekdote over een kind met autisme, hoewel ze wist dat hij niet de waarheid sprak. Verhalen verslaan data. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:03:33`
 - Na mislukte pogingen (sketchcomedy, autotune-trend) schreef hij een document met de Dyatlov Pass; een TikTok van 60 seconden daarover kreeg meer dan 5 miljoen views, tegenover 100.000 voor al zijn eerdere content. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `59:58`
@@ -99,6 +109,11 @@ afleveringen: 25
 - Mensen onthouden verhalen beter dan lijstjes tips. De meesten rapporteren een verhaal als een nieuwsverslaggever; je moet het herbeleven met details. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `41:12`
 - Naast wie, wat, waar en wanneer maken visuele, auditieve, kinesthetische en geurdetails (VAKS) en dialoog van rapporteren een herbeleving. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `44:20`
 - Eerst een verhaal delen en daarna pas de tips geven bouwt rapport, ontspant het publiek en laat de les beter beklijven. Vinh stelt dat dit in de social-mediatijd van snelle tips verloren is gegaan. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `44:50`
+- Pearlmans doel is niet misleiden maar memorabele momenten scheppen; een geweldig moment dat vergeten wordt, is mislukt. Apathie is de dood van zijn werk. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `49:42`
+- Verhalen blijven hangen en bepalen wie je bent voor anderen; herinnering is kneedbaar, dus jij vormt het verhaal dat ze over je doorvertellen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `57:55`
+- Dual reality: mensen die een gebeurtenis anders ervaren dan een toeschouwer die midden in het gesprek binnenkomt; het verhaal dat later verteld wordt, is anders dan wat er echt gebeurde. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:02:00`
+- De rol van tech-CEO is verschoven van onderbelovenen en overleveren naar overbelovenen en onderleveren om goedkoop kapitaal aan te trekken en de toekomst naar voren te halen; Musk is hier voorbeeld van (autonome auto beloofd voor 2017). — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `19:08`
+- Niemand weet welke vaardigheid blijft: tien jaar geleden waren computerkunde en Mandarijn de grote investering op privéscholen. Blijvend zijn volgens Galloway storytelling, relaties opbouwen, schrijven, oogcontact, competitiviteit en basiskennis van wetenschap. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `31:12`
 - Hij las de gebeurtenissen als bewijs van betekenis: als iets zo zwaar was, moest het wel voor iets groots dienen, naar het model van Assepoester waar eerst slechte dingen gebeuren voor het goede komt. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `08:22`
 - Hij hield zijn persoonlijke verhaal bewust achter omdat het verhaal van iemand die 35 keer gearresteerd is pas goed eindigt als je er iets groots mee bereikt; iedereen laat een verhaal na. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:33:08`
 - Iemand die een zware situatie ziet als bestemming valt in wanhoop; wie het ziet als deel van een verhaal met een boog kan eruit werken. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:35:14`
@@ -109,4 +124,4 @@ afleveringen: 25
 - **Verhalen vertellen zoals MrBallen**: Leer het verhaal en internaliseer het; geen script. → Bewoon het verhaal en vertel het met commitment, gebaren en nadruk op de details die jou boeien. → Houd de afloop voor het einde; bouw spanning op. → Zorg voor een payoff die de samenhang en vraag aan het eind bij elkaar brengt. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:53:22`
 
 ## Verwant
-[[Leadership]], [[Marketing]], [[Resilience]], [[Career]], [[Relationships]], [[Creativity]], [[Curiosity]], [[Work-life balance]], [[Communication]], [[Parenting]], [[Authenticity]], [[Loneliness]], [[Empathy]], [[Mental health]], [[Hiring]]
+[[Leadership]], [[Loneliness]], [[Relationships]], [[Curiosity]], [[Marketing]], [[Resilience]], [[Career]], [[Work-life balance]], [[Creativity]], [[Communication]], [[Parenting]], [[Purpose]], [[Authenticity]], [[Social media]], [[Empathy]]

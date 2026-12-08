@@ -14,4 +14,4 @@ afleveringen: 1
 - Als je tijd en ruimte omwisselt (drie tijddimensies, één ruimtedimensie) bestaat er geen eenduidige pijl van de tijd; vergelijkbaar met een grammofoonnaald die je opzij tilt in plaats van terug te spoelen. Weinstein erkent dat hij niet weet wat dit betekent. ⚠️ — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `01:47:59`
 
 ## Verwant
-[[Space colonisation]], [[Career]], [[Optimization]], [[Physics]], [[Hybrid warfare]], [[Peer review]], [[Negotiation]], [[Creativiteit]], [[Epstein]], [[Lagrangian]], [[Elon Musk]], [[Family]], [[Restricted data]], [[Covert influence operation]], [[Nuclear weapons]]
+[[Covert influence operation]], [[Career]], [[Epstein]], [[Restricted data]], [[Elon Musk]], [[Optimization]], [[Hybrid warfare]], [[Meaning in life]], [[Lagrangian]], [[Creativiteit]], [[Space colonisation]], [[Artificial intelligence]], [[AI complementarity]], [[Negotiation]], [[Large language model]]

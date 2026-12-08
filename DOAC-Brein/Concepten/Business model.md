@@ -36,4 +36,4 @@ afleveringen: 5
 - Hij bouwde een conglomeraat omdat hij alles in eigen beheer wilde (platenlabel, tv, film, consumentenproducten). Incredible Entertainment haalde in 2009 volgens een bron die Bartlett las meer dan 100 miljoen dollar omzet, grotendeels uit goedkope headphones. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `1:00:37`
 
 ## Verwant
-[[Creativity]], [[Entrepreneurship]], [[Leadership]], [[Work-life balance]], [[Public speaking]], [[Success]], [[Identity]], [[Communication]], [[Mindfulness]], [[Nutrition]], [[Social media]], [[Sleep]], [[Attention]], [[Exercise]], [[Emotional regulation]]
+[[Creativity]], [[Entrepreneurship]], [[Leadership]], [[Public speaking]], [[Success]], [[Work-life balance]], [[Identity]], [[Communication]], [[Mindfulness]], [[Nutrition]], [[Social media]], [[Attention]], [[Exercise]], [[Sleep]], [[Stress]]

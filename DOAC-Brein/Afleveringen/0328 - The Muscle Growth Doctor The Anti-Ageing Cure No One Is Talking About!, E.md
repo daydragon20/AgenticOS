@@ -277,3 +277,30 @@ Galpin wil menselijke prestatie verbeteren op drie vlakken: hoe je eruitziet, je
 
 ## Concepten
 [[Performance anchor]], [[Allostatic load]], [[Hidden stressors]], [[Sleep]], [[Sleep consistency]], [[Circadian rhythm]], [[Sleep restriction]], [[Sleep extension]], [[Sleep debt]], [[Carbon dioxide]], [[Respiratory rate]], [[Heart rate variability]], [[Sympathetic nervous system]], [[Reference range]], [[Vitamin D]], [[Grip strength]], [[VO2 max]], [[Strength training]], [[Progressive overload]], [[Body recomposition]], [[Protein]], [[Intermittent fasting]], [[Creatine]], [[Adherence]], [[Red light therapy]], [[Stress management]], [[Testosterone]], [[Digital twin]], [[Fall prevention]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Basis weekbeweging]] *(16 afl.)*
+- [[Afvallen via voeding, sport als aanvulling]] *(15 afl.)*
+- [[Late cafeïne verstoort slaap]] *(13 afl.)*
+- [[Koele donkere stille slaapkamer]] *(11 afl.)*
+- [[Zeven tot negen uur slaap]] *(13 afl.)*
+- [[Ontspanningsroutines voor slaap]] *(4 afl.)*
+- [[Eten en training voor spiermassa]] *(8 afl.)*
+- [[Zone 2 en sprints]] *(5 afl.)*
+- [[Slaap als hefboom]] *(5 afl.)*
+- [[Alarmsignalen bij slecht slapen]] *(3 afl.)*
+- [[Vaste bed- en opstaantijd]] *(5 afl.)*
+- [[Jetlag en reizen]] *(3 afl.)*
+- [[Slaaptrackers met mate]] *(4 afl.)*
+- [[Opstaan als slapen niet lukt]] *(3 afl.)*
+- [[Ochtend zonder telefoon]] *(3 afl.)*
+- [[Vaste dagelijkse kernacties]] *(3 afl.)*
+- [[Testosteron natuurlijk verhogen]] *(2 afl.)*
+- [[Niet uitslapen als compensatie]] *(2 afl.)*
+- [[Slaapmiddelen als laatste optie]] *(2 afl.)*
+- [[Train niet laat op de avond]] *(2 afl.)*
+- [[Creatine nemen zonder laden]] *(2 afl.)*
+- [[Zichtbare en verborgen stressoren]] *(2 afl.)*
+- [[Componenten van slaap]] *(2 afl.)*
+- [[Slaapkamerlucht en lichtlekken]] *(2 afl.)*

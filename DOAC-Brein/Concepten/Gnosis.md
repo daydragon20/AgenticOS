@@ -17,4 +17,4 @@ afleveringen: 1
 - De religieuze ervaring is niet overdraagbaar; Pascal ('vuur') en Thomas van Aquino (liet de Summa onvoltooid na een ervaring) beschreven iets wat je niet kunt opschrijven. Het proces er naartoe kun je wel beschrijven. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:34:21`
 
 ## Verwant
-[[Psychedelics]], [[Default mode network]], [[Genetic fallacy]], [[Acceptance]], [[Purpose]], [[Logotherapy]], [[Problem of suffering]], [[Dharma]], [[Meditation]], [[Death denial]], [[Moral intuition]], [[Active vs passive challenges]], [[Prayer]], [[Ego]], [[Alexithymia]]
+[[Genetic fallacy]], [[The Fall]], [[Prayer]], [[Problem of suffering]], [[Psychedelics]], [[Meditation]], [[Naturalism]], [[Active vs passive challenges]], [[Panpsychism]], [[Purpose]], [[Meaning-making]], [[Alexithymia]], [[Meaning in life]], [[Death denial]], [[Default mode network]]

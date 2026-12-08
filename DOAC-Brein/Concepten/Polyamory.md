@@ -20,4 +20,4 @@ afleveringen: 2
 - Tevredenheid in polyamoreuze en monogame relaties is gelijk op dezelfde schalen; verschillen tussen mannen en vrouwen in comfort met monogamie zijn klein, terwijl gehechtheidsstijl, persoonlijkheid, ervaring en genetica meer verklaren. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `42:17`
 
 ## Verwant
-[[Attachment style]], [[Emotional regulation]], [[Parenting]], [[Jealousy]], [[Infidelity]], [[Relationships]], [[Conflict resolution]], [[Psychedelics]], [[Equity sharing]], [[Breathwork]], [[Anger]], [[Psychonautics]], [[Friendship]], [[Purpose]], [[Priorities]]
+[[Parenting]], [[Jealousy]], [[Infidelity]], [[Attachment style]], [[Relationships]], [[Emotional regulation]], [[Conflict resolution]], [[Accountability]], [[Psychedelics]], [[Approval seeking]], [[Internal Family Systems]], [[Intimacy]], [[Delegation]], [[Vision]], [[Customer development]]

@@ -21,4 +21,4 @@ afleveringen: 1
 - **Drie ingrediënten van zelfdeterminatietheorie voor een gevoel van doel**: Zelfsturing: maak keuzes, het gaat om kiezen en niet om de juiste keuze → Competentie: word uitgedaagd en groei → Verbondenheid: laat anderen een deel van je kennen en zien wie je bent — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `1:20:26`
 
 ## Verwant
-[[Psychedelics]], [[Default mode network]], [[Genetic fallacy]], [[Gnosis]], [[Acceptance]], [[Purpose]], [[Logotherapy]], [[Problem of suffering]], [[Dharma]], [[Meditation]], [[Death denial]], [[Moral intuition]], [[Active vs passive challenges]], [[Prayer]], [[Ego]]
+[[Genetic fallacy]], [[The Fall]], [[Prayer]], [[Problem of suffering]], [[Psychedelics]], [[Meditation]], [[Naturalism]], [[Active vs passive challenges]], [[Panpsychism]], [[Purpose]], [[Meaning-making]], [[Gnosis]], [[Alexithymia]], [[Meaning in life]], [[Death denial]]

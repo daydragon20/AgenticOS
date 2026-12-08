@@ -206,3 +206,24 @@ Elizabeth Day definieert falen als wat gebeurt als het leven niet volgens plan l
 
 ## Concepten
 [[Failure]], [[Social expectations]], [[People pleasing]], [[Vulnerability]], [[Oversharing]], [[External validation]], [[Social media]], [[Comparison]], [[Scarcity mindset]], [[Self-worth]], [[Ambition]], [[Soulmate]], [[Heartbreak]], [[Communication]], [[Love languages]], [[Loneliness]], [[Personal responsibility]], [[Thought observation]], [[Grief]], [[Exercise]], [[Therapy]], [[Cancel culture]], [[Resilience]], [[Fertility]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Sociale media als je huis]] *(6 afl.)*
+- [[Eerlijke kwetsbaarheid als leider]] *(5 afl.)*
+- [[Geluksvergelijking werkelijkheid min verwachting]] *(6 afl.)*
+- [[Negatieve gedachte herformuleren]] *(3 afl.)*
+- [[Succeservaringen en plan voor succes]] *(4 afl.)*
+- [[Algoritmes belonen woede]] *(4 afl.)*
+- [[Falen accepteren en doorgaan]] *(3 afl.)*
+- [[Loslaten voor iets nieuws]] *(3 afl.)*
+- [[Plannen lopen nooit zoals gepland]] *(2 afl.)*
+- [[Extrinsiek versus intrinsiek doel]] *(2 afl.)*
+- [[Kleine gezonde vergelijkingscontext]] *(2 afl.)*
+- [[Kalm bij een aanval]] *(2 afl.)*
+- [[Eerlijk nee zeggen]] *(2 afl.)*
+- [[Gezondheids- en liefdestaaltests]] *(2 afl.)*
+- [[Beweeg om uit je hoofd te komen]] *(2 afl.)*
+- [[Kwetsbaarheid veilig delen]] *(2 afl.)*
+- [[Faalprincipes]] *(2 afl.)*
+- [[Liefde in vijf of drie]] *(2 afl.)*
+- [[Controle en vermijding voeden angst]] *(2 afl.)*

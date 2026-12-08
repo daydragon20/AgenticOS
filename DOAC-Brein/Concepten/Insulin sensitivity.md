@@ -15,4 +15,4 @@ afleveringen: 1
 - Direct na het wakker worden eten is volgens de circadiane biologie minder gunstig, omdat melatonine nog niet volledig is gezakt en dat de insulinegevoeligheid kan verlagen, vooral bij een standaard ontbijt van bran muffin en sinaasappelsap. Cortisol is 's ochtends het hoogst en helpt opgeslagen brandstof vrij te maken, dus je wordt wakker in een vetverbrandende staat. ⚠️ — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `1:12:25`
 
 ## Verwant
-[[Attachment style]], [[Dopamine]], [[Visceral fat]], [[Depression]], [[Neuroplasticity]], [[Bliss point]], [[Childhood trauma]], [[Insulin resistance]], [[Protein]], [[Added sugar]], [[Chronic stress]], [[Gut microbiome]], [[Norepinephrine]], [[Ultra-processed food]], [[Dietary fiber]]
+[[Nutritional psychiatry]], [[Mediterranean diet]], [[Chronic stress]], [[Satiety]], [[Melatonin]], [[Sauna]], [[Habituation]], [[Attachment style]], [[Added sugar]], [[Healthspan]], [[Healthy user bias]], [[Insulin resistance]], [[Childhood trauma]], [[Iron]], [[Nutrition]]

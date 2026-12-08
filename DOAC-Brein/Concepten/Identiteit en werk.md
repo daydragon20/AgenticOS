@@ -13,4 +13,4 @@ afleveringen: 1
 - Een bedrijf krijgt een eigen zwaartekracht en trekt je mee als een golf; Will wil begrijpen welke delen van zijn leven zijn eigen keuzes zijn en wat hij zelf wil, los van het bedrijf. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `1:19:39`
 
 ## Verwant
-[[Rider welzijn]], [[Beursgang]], [[Ontslag]], [[Onzekerheid]], [[Ambitie]], [[Veerkracht]], [[Geld en geluk]], [[Concurrentie]], [[Rust nemen]], [[Marketing]], [[Emotieregulatie]], [[Dogfooding]], [[Relaties]], [[Verantwoordelijkheid]], [[Hiring]]
+[[Dogfooding]], [[Beperking als voordeel]], [[Rust nemen]], [[Emotionele connectie met eten]], [[Geld en geluk]], [[Iteratie]], [[Ambitie]], [[Gig economy]], [[Mentale gezondheid]], [[Klantinzicht]], [[Doorzettingsvermogen]], [[Timing]], [[Respect]], [[Antitrust-onderzoek]], [[Product-market fit]]

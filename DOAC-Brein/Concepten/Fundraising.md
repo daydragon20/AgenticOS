@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 13
 ---
 # Fundraising
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Seed van 2,7 miljoen pond van Index Ventures, later grote rondes; een toegezegde ronde viel drie dagen voor sluiting weg. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]]
@@ -14,6 +14,7 @@ afleveringen: 12
 - Kapitaal ophalen moet aansluiten bij het doel van het bedrijf; reference checks en bordbeheer zijn cruciaal. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]]
 - Investeerders vragen aan vrouwelijke oprichters vaker naar risico (downside) en aan mannen naar groei (upside); wees daarop voorbereid. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]]
 - Codie's vier hefbomen om geld op te halen: profit, growth, history, story (de Midas Touch). — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]]
+- Pas na 15 jaar kwam de eerste grote donor (Dax Silva) na zijn video op social media. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]]
 - Geld ophalen is een misvatting als noodzaak; je hoeft niet te raisen om te slagen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
 ## Advies
@@ -61,6 +62,8 @@ afleveringen: 12
 - Investeerders vragen vrouwen vaker hoe je je downside beschermt en mannen hoe je je upside maximaliseert; Trinny leerde dit voor te zijn door drie risico-antwoorden kort te noemen en dan op groei in te gaan. ⚠️ — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `42:01`
 - Toen een investeerder zei dat het alleen voor millennials werkte omdat vrouwen van haar leeftijd niet online make-up kopen, vertrok ze en wist ze dat ze die investeerder niet wilde. Je bepaalt ook of zij bij jou passen: vraag wat ze bijdragen aan andere bedrijven. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `43:34`
 - Kapitaal ophalen kan op vier manieren: winst, groei, track record, of een goed verhaal; wie niets heeft, begint met het verhaal. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:28:22`
+- Als je 15 jaar lang geen steun had maar wel doorging en op het punt van opgeven bent, kan de wending net daarna komen: een week na zijn stopbelletje kwam de eerste grote donor. ⚠️ — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `1:52:29`
+- Jungle Keepers gebruikt social media en podcasts voor fondsenwerving; kleine maandelijkse donaties beschermen land en geven werk aan locals. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:27:20`
 - De misvatting bij jonge ondernemers is dat je geld moet ophalen en dat grote omzet het einddoel is. Winstgevend zijn is belangrijker; MicroSolutions was in acht jaar elke maand winstgevend. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `10:01`
 
 ## Protocollen
@@ -70,4 +73,4 @@ afleveringen: 12
 - **Geld ophalen: Midas Touch (Codie)**: Profit: gebruik huidige winst. → Growth: gebruik groei als er geen winst is. → History: gebruik eerdere successen. → Story: gebruik een overtuigend verhaal als je niets hebt. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:28:22`
 
 ## Verwant
-[[Entrepreneurship]], [[Work-life balance]], [[Hiring]], [[Leadership]], [[Resilience]], [[Product-market fit]], [[Focus]], [[Delegation]], [[Authenticity]], [[Parenting]], [[Communication]], [[Motivation]], [[Purpose]], [[Co-founder]], [[Marketing]]
+[[Entrepreneurship]], [[Work-life balance]], [[Resilience]], [[Hiring]], [[Leadership]], [[Product-market fit]], [[Focus]], [[Delegation]], [[Parenting]], [[Purpose]], [[Relationships]], [[Authenticity]], [[Communication]], [[Mentorship]], [[Motivation]]

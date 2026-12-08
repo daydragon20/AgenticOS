@@ -23,4 +23,4 @@ afleveringen: 1
 - **ARA: accept, remove, adapt**: Accept: erken dat de situatie gebeurd is of gebeurt; blijf niet hangen in schuld, bitterheid of slachtofferschap. → Remove: zet de ongewenste emotie (boosheid, verdriet) opzij zodat je helder kunt denken; je gaat haar later wel verwerken. → Adapt: bepaal welke rol of taak weggevallen is en hoe je die nu vult; handel proactief en blijf optimistisch. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `1:39:15`
 
 ## Verwant
-[[Role model]], [[Striving]], [[Courage]], [[Emotional regulation]], [[Childhood trauma]], [[Excellence]], [[Running]], [[Validation]], [[Core values]], [[Trauma & rouw]], [[Decompression]], [[PTSD]], [[Sense of purpose]], [[Entitlement]], [[Identity]]
+[[Courage]], [[Role model]], [[Marginal gains]], [[Trauma & rouw]], [[Entitlement]], [[PTSD]], [[Integrity]], [[Childhood trauma]], [[Validation]], [[Emotional regulation]], [[Running]], [[Suicidal ideation]], [[Decompression]], [[Cheerfulness]], [[Identity]]

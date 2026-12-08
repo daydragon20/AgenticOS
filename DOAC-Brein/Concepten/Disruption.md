@@ -29,4 +29,4 @@ afleveringen: 5
 - Jobs was ook rusteloos: na de computer wilde hij duizend liedjes in je zak, en liet hij de iPhone zijn eigen iPod kannibaliseren om niet opgegeten te worden. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:15:01`
 
 ## Verwant
-[[Leadership]], [[Empathy]], [[Career]], [[Parenting]], [[Entrepreneurship]], [[Mental health]], [[Work-life balance]], [[Ego]], [[Social media]], [[Psychological safety]], [[Communication]], [[Feedback]], [[Cancel culture]], [[Happiness]], [[Resilience]]
+[[Leadership]], [[Empathy]], [[Parenting]], [[Career]], [[Mental health]], [[Entrepreneurship]], [[Work-life balance]], [[Feedback]], [[Cancel culture]], [[Social media]], [[Psychological safety]], [[Ego]], [[Resilience]], [[Happiness]], [[Communication]]

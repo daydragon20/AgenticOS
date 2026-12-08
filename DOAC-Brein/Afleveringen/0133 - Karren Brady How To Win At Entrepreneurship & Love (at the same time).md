@@ -213,3 +213,21 @@ Brady laat zien dat ondernemen en leiderschap draaien om een paar vaste kernwaar
 
 ## Concepten
 [[Core values]], [[Resilience]], [[Sales]], [[Persuasion]], [[Rejection]], [[Leadership]], [[Management]], [[Company culture]], [[Candor]], [[Listening]], [[Intuition]], [[Hiring]], [[Difficult decisions]], [[Kindness]], [[Ambition]], [[Independence]], [[Equality]], [[Feminism]], [[Work-life balance]], [[Gender pay gap]], [[Love language]], [[Entrepreneurship]], [[Regret]], [[Relationship]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Beter dan jij aannemen (2)]] *(8 afl.)*
+- [[Prettig om mee te werken]] *(7 afl.)*
+- [[Kernwaarden als kompas]] *(5 afl.)*
+- [[Pauze nemen bij opwinding]] *(4 afl.)*
+- [[Rust en plezier plannen]] *(3 afl.)*
+- [[Leiderschap versus management]] *(3 afl.)*
+- [[Adviezen van buitenstaanders negeren]] *(3 afl.)*
+- [[Ambitie zonder schaamte]] *(3 afl.)*
+- [[Falen durven en doorzetten]] *(3 afl.)*
+- [[Open besluitvorming]] *(2 afl.)*
+- [[Eerlijk nee zeggen]] *(2 afl.)*
+- [[Ruzie bijleggen zonder winnen]] *(2 afl.)*
+- [[Open en eerlijke cultuur bouwen]] *(2 afl.)*
+- [[Besluiten met minder emotie]] *(2 afl.)*
+- [[Je kunt niet overal zijn]] *(2 afl.)*
+- [[Kleine praktische gebaren]] *(2 afl.)*

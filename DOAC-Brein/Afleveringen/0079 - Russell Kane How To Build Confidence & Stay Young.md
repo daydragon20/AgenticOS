@@ -231,3 +231,15 @@ Russell Kane vertelt hoe een dominante, bittere vader hem klein hield en hoe hij
 
 ## Concepten
 [[Father-child relationship]], [[Upward social comparison]], [[Genetics]], [[Mental health]], [[Black box thinking]], [[Self-awareness]], [[Objectivity]], [[Deliberate practice]], [[Luck]], [[Personal responsibility]], [[Obesity]], [[Inequality]], [[Insight]], [[Addiction]], [[Performance anxiety]], [[Comfort zone]], [[Infidelity]], [[Social connection]], [[Biohacking]], [[Longevity]], [[Intermittent fasting]], [[Autophagy]], [[Low-carb diet]], [[NAD]], [[Hair loss]], [[Cholesterol]], [[Cancel culture]], [[Age discrimination]], [[Relative age effect]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Eerlijk praten over seks]] *(12 afl.)*
+- [[Vaste vriendengroep]] *(5 afl.)*
+- [[Train je geluk]] *(3 afl.)*
+- [[Eetschema's van gasten]] *(3 afl.)*
+- [[Mentale gezondheid als spectrum]] *(3 afl.)*
+- [[Kritiek objectief behandelen]] *(2 afl.)*
+- [[Kritiek vragen en verpakken]] *(2 afl.)*
+- [[Inzicht aanwakkeren bij vriend]] *(2 afl.)*
+- [[Wachten met reageren]] *(2 afl.)*

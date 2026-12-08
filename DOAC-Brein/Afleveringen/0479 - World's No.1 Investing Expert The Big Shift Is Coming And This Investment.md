@@ -186,3 +186,10 @@ Wood stelt dat vijf innovatieplatformen (robotica, energieopslag, AI, blockchain
 
 ## Concepten
 [[Disruptive innovation]], [[Wright's Law]], [[Innovation platform]], [[Convergence]], [[Artificial intelligence]], [[Robotaxi]], [[Humanoid robot]], [[Bitcoin]], [[Stablecoin]], [[Asset class]], [[ETF]], [[Dollar-cost averaging]], [[Passive investing]], [[Vibe coding]], [[Digital assets]], [[Productivity]], [[Real GDP growth]], [[Demographics]], [[Gene editing]], [[Conviction]], [[Initiative]], [[Leadership]], [[Tariffs]], [[Career]], [[Mentor]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[AI leren en bouwen]] *(12 afl.)*
+- [[Eerst zelf onderzoeken]] *(4 afl.)*
+- [[Behandel verandering als proces]] *(3 afl.)*
+- [[Relaties als vaardigheid]] *(4 afl.)*
+- [[Gespreid en na pauze]] *(3 afl.)*

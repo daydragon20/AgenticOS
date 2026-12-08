@@ -175,3 +175,13 @@ Peter Crouch vertelt hoe pesterijen om zijn lengte en uiterlijk hem als tiener b
 
 ## Concepten
 [[Self-deprecating humor]], [[Defense mechanism]], [[Bullying]], [[Resilience]], [[Support network]], [[Confidence]], [[Pressure]], [[Social media]], [[Mentality]], [[Elite performance]], [[Locker room culture]], [[Leadership]], [[Management style]], [[Belief]], [[Accountability]], [[Retirement]], [[Structure]], [[Work-life balance]], [[Men's mental health]], [[Authenticity]], [[Anxiety]], [[Sleep]], [[Purpose]], [[Family]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Je eigen leiderschapsstijl kennen]] *(4 afl.)*
+- [[Lachen om moeilijkheden]] *(6 afl.)*
+- [[Gevoelens delen met naasten]] *(4 afl.)*
+- [[Hybride leiderschap vertrouwen en kritiek]] *(3 afl.)*
+- [[Leunen op naasten]] *(2 afl.)*
+- [[Praten in plaats van isoleren]] *(2 afl.)*
+- [[Stop als leren of plezier stopt]] *(2 afl.)*
+- [[Moeilijke periode zonder werk]] *(2 afl.)*

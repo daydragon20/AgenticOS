@@ -18,4 +18,4 @@ afleveringen: 2
 - Gaming is een snelgroeiend gebruik: spelitems (een zwaard, een Messi-kaart) kunnen op ethereum buiten het spel verhandeld worden, wat de items waardevol maakt. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `1:01:52`
 
 ## Verwant
-[[Dopamine]], [[Dollar cost averaging]], [[Compound interest]], [[Self-custody]], [[Cryptocurrency]], [[Leverage]], [[Comfort zone]], [[Wealth]], [[Investing mistakes]], [[Inflation]], [[Lifestyle bank]], [[Secular trend]], [[Niche market]], [[Conflict of interest]], [[Meaning]]
+[[Compound interest]], [[Cryptocurrency]], [[Leverage]], [[Self-custody]], [[Dopamine]], [[Dollar cost averaging]], [[Saving]], [[Wealth]], [[Smart contract]], [[Career]], [[Exponential growth]], [[Fractional reserve banking]], [[Investing]], [[Niche market]], [[Inflation]]

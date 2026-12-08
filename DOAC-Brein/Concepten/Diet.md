@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Diet
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Bilyeu de grootste verandering voor angst; suikervrije energydrank veroorzaakte volgens hem angst via zijn microbioom. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]]
@@ -27,6 +27,8 @@ afleveringen: 6
 - Voedsel wordt aantrekkelijker naarmate je het vaker eet, en onbewerkt voedsel leert je brein de relatie tussen smaak, calorieen en voedingsstoffen. Vrienden die alleen vlees, vis, eieren, kip, fruit en groente aten, verloren 30 tot 60 pond, en cake smaakte hen daarna vies; Huberman erkent dat het calorietekort ook meespeelt. ⚠️ — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:56:25`
 - GLP-1-medicijnen (Ozempic, Mounjaro) hebben aangetoond dat obesitas vooral komt door te veel calorieen in verhouding tot activiteit; Amerikanen eten gemiddeld ongeveer 3.500 calorieen per dag. ⚠️ — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `2:02:41`
 - Zwavelrijke voeding (bladgroente, broccoli en kruisbloemigen, vlees, eieren, zuivel) en wei-eiwit leveren cysteïne voor glutathion; matcha levert ook bouwstenen. Zuivel in matcha kan door caseïne de opname van matchaverbindingen verminderen. ⚠️ — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:47:41`
+- Dieettrends wisselen hevig (vegan in 2020, carnivoor in 2023) terwijl de biologie en wetenschap niet veranderen. Hoe restrictiever, hoe verder van 'heel voedsel in balans'; zowel een 100% vlees- als een fruitdieet is onverstandig. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `48:17`
+- Het beste dieet is het dieet dat je werkelijk volhoudt; geen eenheidsworst en niet 100% plantaardig. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:55:04`
 
 ## Verwant
-[[Exercise]], [[Resilience]], [[Dopamine]], [[Cancer]], [[Neuroplasticity]], [[Meditation]], [[Parenting]], [[Anxiety]], [[Focus]], [[Social media]], [[Motivation]], [[Mental health]], [[Mismatch disease]], [[Depression]], [[Physical activity]]
+[[Exercise]], [[Cancer]], [[Resilience]], [[Aging]], [[Dopamine]], [[Sleep]], [[Allergy]], [[Cortisol]], [[Loneliness]], [[Parenting]], [[Meditation]], [[Motivation]], [[Neuroplasticity]], [[Anxiety]], [[Social media]]

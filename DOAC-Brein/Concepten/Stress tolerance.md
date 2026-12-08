@@ -15,4 +15,4 @@ afleveringen: 1
 - De prestatiecurve is een omgekeerde U: te weinig alert of te alert werkt niet. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `46:57`
 
 ## Verwant
-[[Long-wavelength light]], [[Starch]], [[Top-down inhibition]], [[Purpose]], [[Peptides]], [[Neuroplasticity]], [[Gratitude]], [[Exercise]], [[Protein]], [[Meditation]], [[Spirituality]], [[Morning sunlight]], [[Vitamin D]], [[Physiological sigh]], [[Anterior midcingulate cortex]]
+[[Prayer]], [[Meditation]], [[Omega-3]], [[Melatonin]], [[Top-down inhibition]], [[Creatine]], [[Self-testing]], [[Long-wavelength light]], [[NEAT]], [[Alpha-GPC]], [[Starch]], [[Muscle]], [[Purpose]], [[Vagus nerve]], [[GLP-1]]

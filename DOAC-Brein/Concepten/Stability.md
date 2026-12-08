@@ -23,4 +23,4 @@ afleveringen: 2
 - Nu is de clubstructuur onder INEOS duidelijker: spelers weten bij wie ze moeten zijn (Jason, Omar, Sir Jim). Wat de club nodig heeft is stabiliteit in het managerschap. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `1:28:26`
 
 ## Verwant
-[[Alcohol]], [[Sarcopenia]], [[Trauma]], [[Lifespan]], [[ApoB]], [[Zone 2 training]], [[Insulin resistance]], [[Muscle mass]], [[Beweging & sport]], [[Hazard ratio]], [[Eiwit]], [[Compound interest]], [[Muscle strength]], [[Healthspan]], [[Maladaptive behavior]]
+[[Compound interest]], [[Zone 2 training]], [[Beweging & sport]], [[Healthspan]], [[Rucking]], [[Atherosclerosis]], [[ApoB]], [[Insulin resistance]], [[Muscle mass]], [[Eiwit]], [[Cardiorespiratory fitness]], [[VO2 max]], [[Eulogy virtues]], [[Muscle strength]], [[Calorierestrictie]]

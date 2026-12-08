@@ -20,4 +20,4 @@ afleveringen: 1
 - Handdoek- of knikker-scrunches zijn alleen zinvol als eerste wakker-maakfase; in de loopcyclus grijpen de tenen nooit, en tenengrijpen is juist een compensatie bij zwakke voeten. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `1:16:34`
 
 ## Verwant
-[[Step count]], [[Micro walk]], [[Depression]], [[Zero drop]], [[Soleus]], [[Cushioning]], [[Progressive overload]], [[Proprioception]], [[Orthotics]], [[Foot strength]], [[Hallux rigidus]], [[Morton's neuroma]], [[Walking]], [[Plyometrics]], [[Dementia]]
+[[Ankle mobility]], [[Cushioning]], [[Morton's neuroma]], [[Soleus]], [[Big toe mobility]], [[Zero drop]], [[Kinetic chain]], [[Plantar fasciitis]], [[Micro walk]], [[Step count]], [[Walking]], [[Foot strength]], [[Bunion]], [[Hallux rigidus]], [[Toe box]]

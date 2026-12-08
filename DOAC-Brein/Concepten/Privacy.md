@@ -45,4 +45,4 @@ afleveringen: 11
 - Naast banen zijn er zorgen over privacy (alles wat je belt, typt en waar je heen gaat kan gevolgd worden), over jongeren die bots als gezelschap gebruiken en moeite krijgen met bellen en echt contact, en over oorlog op afstand die politiek goedkoper maakt. — [[0634 - Senator Bernie Sanders Iran Wasn't Trump's Idea. Someone Else Pushed Him]] `39:12`
 
 ## Verwant
-[[Authenticity]], [[Happiness]], [[Grief]], [[Personal branding]], [[Resilience]], [[Mental health]], [[Gratitude]], [[Purpose]], [[Leadership]], [[Empathy]], [[Boundaries]], [[Parenting]], [[Communication]], [[Exercise]], [[Goal setting]]
+[[Authenticity]], [[Happiness]], [[Resilience]], [[Mental health]], [[Grief]], [[Personal branding]], [[Gratitude]], [[Parenting]], [[Boundaries]], [[Leadership]], [[Purpose]], [[Empathy]], [[Exercise]], [[Communication]], [[Habit]]

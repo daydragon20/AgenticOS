@@ -15,4 +15,4 @@ afleveringen: 2
 - De groei van Hinge versnelt volgens McLeod omdat Gen Z weg wil van snel, oppervlakkig swipen en meer open is over zichzelf, vergelijkbaar met TikTok boven Instagram. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `49:42`
 
 ## Verwant
-[[Company culture]], [[Authenticity]], [[Loneliness]], [[Social media]], [[Anger]], [[Creativity]], [[Acceptance]], [[Remote work]], [[Social infrastructure]], [[Purpose]], [[Productivity]], [[Feminine energy]], [[Government]], [[High street]], [[Suppression]]
+[[Loneliness]], [[Authenticity]], [[Social media]], [[Company culture]], [[Parenting]], [[Meditation]], [[Boundaries]], [[Stress]], [[Somatic]], [[Presence]], [[Leadership]], [[Patience]], [[Kindness economy]], [[Divorce]], [[Innovation]]

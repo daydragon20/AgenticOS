@@ -36,4 +36,4 @@ afleveringen: 6
 - **Een sit-down houden**: Breng de beslisser (baas) erbij → Laat elke kant zijn kant uitleggen met respect, zonder de ander leugenaar te noemen → Laat de beslisser het eindoordeel vellen zonder beroep → Schud de hand en ga weg — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `19:17`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Authenticity]], [[Focus]], [[Communication]], [[Punctuality]], [[Criticism]], [[Anxiety]], [[Character]], [[Failure]], [[Social media]], [[Discipline]], [[Identity]], [[Self-awareness]], [[Habits]]
+[[Leadership]], [[Resilience]], [[Authenticity]], [[Focus]], [[Communication]], [[Discipline]], [[Self-awareness]], [[Character]], [[Burnout]], [[Failure]], [[Relationships]], [[Punctuality]], [[Decision making]], [[Anxiety]], [[Social media]]

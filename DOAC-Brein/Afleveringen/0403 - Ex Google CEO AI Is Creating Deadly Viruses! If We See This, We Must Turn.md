@@ -220,3 +220,13 @@ Schmidt ziet AI als de grootste verschuiving sinds de komst van de mens als 'int
 
 ## Concepten
 [[Artificial intelligence]], [[Critical thinking]], [[Misinformation]], [[Recommendation algorithm]], [[Social media]], [[Moore's law]], [[Founder mode]], [[Company culture]], [[Fail fast]], [[70-20-10 rule]], [[OKR]], [[Scale]], [[Product-market fit]], [[Intrapreneurship]], [[Remote work]], [[Large language model]], [[Reinforcement learning from human feedback]], [[Emergent behavior]], [[AI agent]], [[Cybersecurity]], [[Biosecurity]], [[Warfare]], [[Proliferation]], [[Future of work]], [[Universal basic income]], [[Education]], [[Healthcare]], [[Leadership]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Beter dan jij aannemen (2)]] *(8 afl.)*
+- [[Soorten AI-risico]] *(7 afl.)*
+- [[Algoritmes belonen woede]] *(4 afl.)*
+- [[AI in elk deel van je bedrijf]] *(2 afl.)*
+- [[Menselijke controle over AI]] *(3 afl.)*
+- [[Zeg ja tegen kansen]] *(3 afl.)*
+- [[Kinderen begeleiden online]] *(2 afl.)*
+- [[Herhaling is geen waarheid]] *(2 afl.)*

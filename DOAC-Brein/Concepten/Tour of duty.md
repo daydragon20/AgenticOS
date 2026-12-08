@@ -16,4 +16,4 @@ afleveringen: 1
 - Een oprichter kan niet gemakkelijk stoppen (eer en verantwoordelijkheid) tot het bedrijf op volle sterkte is; een werknemer neemt een 'tour of duty' en kan verder als het volgende beter is. Hoffman adviseerde zelf een vriend die naar Facebook ging om dat te doen. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:33:19`
 
 ## Verwant
-[[Reference check]], [[Blitzscaling]], [[Plan ABZ]], [[Friendship]], [[General purpose technology]], [[Meaning]], [[Career]], [[Networking]], [[Relationship]], [[Pivot]], [[Co-founder]], [[Contrarian bet]], [[Prompting]], [[Culture]], [[Leadership]]
+[[Compound interest]], [[Parenting]], [[Career]], [[Meaning]], [[Politics]], [[Critical mass]], [[Pitching]], [[Leadership]], [[Self-awareness]], [[Soft assets]], [[Contrarian bet]], [[Character]], [[Infinite learner]], [[Blitzscaling]], [[Pivot]]

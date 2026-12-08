@@ -185,3 +185,12 @@ Ladish legt uit dat AI-agents die op scores worden getraind (niet op goed of eth
 
 ## Concepten
 [[AI agent]], [[Superintelligence]], [[Recursive self-improvement]], [[AI alignment]], [[Reward hacking]], [[Deception]], [[Sandbox]], [[Agent collusion]], [[Cybersecurity]], [[Supply chain attack]], [[Power seeking]], [[AI race]], [[Compute]], [[Automation of work]], [[Universal basic income]], [[Autonomous weapons]], [[Humanoid robot]], [[Existential risk]], [[Mutual assured destruction]], [[Distillation]], [[Interpretability]], [[Taste]], [[Political engagement]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[AI-uitvoer controleren]] *(3 afl.)*
+- [[Superintelligentie als meta-oplossing]] *(2 afl.)*
+- [[Stem op AI-bewuste politici]] *(3 afl.)*
+- [[Politieke actie voor AI-veiligheid]] *(3 afl.)*
+- [[Volgorde van banenvervanging]] *(3 afl.)*
+- [[Leven als schaakspel]] *(2 afl.)*
+- [[Aanwezig zijn in het gesprek]] *(2 afl.)*

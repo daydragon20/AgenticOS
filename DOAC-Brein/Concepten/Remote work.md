@@ -94,4 +94,4 @@ afleveringen: 24
 - **Weekstart met een persoonlijk moment (Vivek Murthy)**: Plan een wekelijkse teamvergadering → Wijs aan het begin 5 tot 10 minuten toe aan één teamlid → Laat die persoon iets persoonlijks delen (hobby, achtergrond) → Wissel elke week van persoon — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:01:50`
 
 ## Verwant
-[[Company culture]], [[Leadership]], [[Loneliness]], [[Parenting]], [[Career]], [[Resilience]], [[Social media]], [[Work-life balance]], [[Relationships]], [[Entrepreneurship]], [[Self-awareness]], [[Product-market fit]], [[Communication]], [[Creativity]], [[Happiness]]
+[[Leadership]], [[Company culture]], [[Loneliness]], [[Parenting]], [[Career]], [[Resilience]], [[Social media]], [[Work-life balance]], [[Relationships]], [[Entrepreneurship]], [[Self-awareness]], [[Product-market fit]], [[Communication]], [[Happiness]], [[Creativity]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Leucine activeert de mTOR-spieropbouwroute het sterkst; whey bevat ongeveer 10%, dierlijk eiwit ongeveer 8%, plantaardig ongeveer 6,5%. Plantaardig kan, maar je moet meer eten. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:54:09`
 
 ## Verwant
-[[Balance training]], [[Sarcopenia]], [[Temporal disconnect]], [[Musculoskeletal syndrome of menopause]], [[Habit]], [[Blood glucose]], [[Sugar]], [[Zone 2 training]], [[Sarcobesity]], [[Klotho]], [[Muscle mass]], [[Insulin resistance]], [[Mobility]], [[Protein]], [[Estrogen]]
+[[Stem cells]], [[Habit]], [[Temporal disconnect]], [[Osteoporosis]], [[Menopause]], [[Body recomposition]], [[Motivation]], [[Zone 2 training]], [[Healthspan]], [[Balance training]], [[Bone density]], [[Insulin resistance]], [[Muscle mass]], [[VO2 max]], [[Cognitive function]]

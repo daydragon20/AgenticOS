@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 70
+afleveringen: 72
 ---
 # Depression
 
-*Komt voor in 70 aflevering(en).*
+*Komt voor in 72 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens hetzelfde gezegde leven in het verleden. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -60,6 +60,7 @@ afleveringen: 70
 - Beschreven als een toestand van kostenbesparing en verhoogde kosten in het body budget (vermoeidheid, ontsteking, cortisolontregeling), niet als een simpele chemische disbalans. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
 - Stappen verlagen symptomen en prevalentie van depressie. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]]
 - Geen enkele aandoening maar een verzameling hersenpatronen; vergroot bij vrouwen het alzheimerrisico twee- en bij mannen viervoudig. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- Spector ziet depressie deels als een immuunreactie in stressmodus in plaats van enkel een chemische onbalans. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
 - Creatine toegevoegd aan antidepressiva (niet als losse behandeling) kan remissie verhogen; bij depressie zijn hersencreatine-niveaus lager. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Volgens Picard deels een verlies van coherentie en een energetische stoornis; metabolische psychiatrie. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Poirier beschrijft het als een wolk in het hoofd waar je niet onderuit komt en waarin alles naar het negatieve trekt. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
@@ -99,6 +100,7 @@ afleveringen: 70
 - **Laat je kind meebeslissen over de aanpak in plaats van het te dwingen.** — Verandering vraagt de eigen keuze; zonder die keuze werkt het niet. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:34:59`
 - **Bepaal je stappenbasislijn en verhoog die met 500 tot 1000 stappen.** — Stapverhogingen verlagen de sterfte en depressie. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `12:24`
 - **Voeg een dagelijkse reflectie 'drie goede dingen' toe naast bewegen bij pijn en somberheid.** — Conley deed dit met een gedeprimeerde patiënt; stap voor stap kwam er verandering in humeur. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `17:35`
+- **Stop met zelfmedelijden en onderneem actie.** — Zelfmedelijden hield hem in bed; actie zorgde voor een goed leven. — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]] `1:41:49`
 - **Neem 5 g creatine met je dagelijkse antidepressiva alleen na overleg met je arts.** — De toevoeging verdubbelde de remissie in een studie; als losse behandeling nog niet bewezen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `43:19`
 - **Stop niet met therapie en mentale routines zodra je je beter voelt.** — Mentale gezondheid is dagelijks werk, geen eenmalige genezing. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `18:16`
 
@@ -279,6 +281,9 @@ afleveringen: 70
 - Depressie is zoals pijn op de borst: niet één ding. Op hersenscans is soms de frontale kwab te actief, soms te weinig, soms het limbische systeem te actief; Amen onderscheidt zeven typen. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:12:08`
 - Depressie verdubbelt bij vrouwen en verviervoudigt bij mannen het risico op alzheimer; tijdens COVID verdubbelde depressie bij vrouwen en bleef hoog. COVID veroorzaakt ontsteking in het limbische deel van het brein (Amens scans voor en na). ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:16:45`
 - Depressie ziet hij als ontsteking in de hersenen en niet als iets psychologisch; mentale mist, vergeetachtigheid en slaapproblemen duiden op ontsteking en verbeteren soms door anti-inflammatoir eten. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:47:09`
+- Het brein is geen apart orgaan achter een 'ijzeren gordijn' maar reageert op de rest van het lichaam. Stemmingsproblemen en vermoeidheid zijn deels een verkeerde reactie van het brein op signalen uit lichaam en darm. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `10:24`
+- Vaccinaties veroorzaakten in Zoe-data van een miljoen mensen ongeveer 24 uur depressieve gevoelens, door immuunactivatie. Zijn theorie: chronische depressie kan voortkomen uit een constant geactiveerd immuunsysteem dat ziekte-gedrag aanhoudt. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `16:05`
+- Genetica verklaart weinig van hersenziekten: een Zweedse studie met miljoenen broers/zussen vond geen enkel gen, alleen een algemene gevoeligheid ('P-factor') voor elke hersenziekte. Ook risicofactoren overlappen. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `19:14`
 - Bij Alzheimer, depressie en hersenschudding is hersencreatine verlaagd; supplementatie kan helpen als veiligheidsnet, maar creatine is geen wondermiddel voor het brein en wordt volgens hem overhyped. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `37:02`
 - Bij depressie en angst is creatine alleen als aanvulling op SSRI's of CGT onderzocht, niet als losse behandeling; de groep in Utah (Perry Renshaw) zag in een studie met vrouwen dat 5 g/dag de remissie verdubbelde na 8 weken. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `42:48`
 - Mitochondriale inefficiëntie voelt als vermoeidheid, burnout, verlies van enthousiasme en pessimisme; Picard denkt dat veel depressie een verlies van coherentie is. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:45:24`
@@ -303,4 +308,4 @@ afleveringen: 70
 - **Ochtendroutine voor mentaal herstel**: Sta vroeg op → Lees iets → Schrijf in je dagboek → Drink koffie en zit rustig → Doe iets moeilijks in de ochtend — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `18:16`
 
 ## Verwant
-[[Resilience]], [[Anxiety]], [[Social media]], [[Parenting]], [[Sleep]], [[Exercise]], [[Happiness]], [[Trauma]], [[Authenticity]], [[Purpose]], [[Entrepreneurship]], [[Relationships]], [[Gratitude]], [[Therapy]], [[Loneliness]]
+[[Resilience]], [[Anxiety]], [[Social media]], [[Parenting]], [[Sleep]], [[Exercise]], [[Happiness]], [[Trauma]], [[Authenticity]], [[Purpose]], [[Relationships]], [[Entrepreneurship]], [[Gratitude]], [[Therapy]], [[Loneliness]]

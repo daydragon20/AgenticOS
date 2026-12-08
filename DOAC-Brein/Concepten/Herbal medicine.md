@@ -21,4 +21,4 @@ afleveringen: 1
 - Mills noemt ongeveer 13 'kruidenbaby's': baby's van vrouwen met moeite met zwanger worden, bereikt door stabilisatie van de cyclus en een productievere vruchtbare fase. Noord-Amerika kent sterke vrouwenremedies met plantaardige steroïde-achtige stoffen. ⚠️ — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:24:29`
 
 ## Verwant
-[[Echinacea]], [[Neurovascular unit]], [[Garlic]], [[Curcumin]], [[Cocoa]], [[Insulin resistance]], [[Ginger]], [[Acid reflux]], [[Rosemary]], [[Vitamin D]], [[Gut microbiome]], [[Chronic inflammation]], [[Probiotics]], [[Cholesterol]], [[Inflammation]]
+[[Echinacea]], [[Green tea]], [[Antibiotic resistance]], [[PCOS]], [[Inflammation]], [[Cardiovascular disease]], [[Insulin resistance]], [[Cocoa]], [[Probiotics]], [[Dietary diversity]], [[Fasting]], [[Statin]], [[Chronic inflammation]], [[Bitters]], [[Vitamin D]]

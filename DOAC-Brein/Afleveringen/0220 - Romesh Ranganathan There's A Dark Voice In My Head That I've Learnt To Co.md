@@ -177,3 +177,17 @@ Romesh groeit op in comfort, maar binnen 12 tot 18 maanden verliest het gezin al
 
 ## Concepten
 [[Imposter syndrome]], [[Inner critic]], [[Mindfulness]], [[Perspective taking]], [[Locus of control]], [[Flow state]], [[Childhood trauma]], [[Shame]], [[Suicidal ideation]], [[Therapie]], [[Resilience]], [[Mentorship]], [[Luck]], [[Risk taking]], [[Purpose]], [[Parenting]], [[Goal setting]], [[Marginal gains]], [[Passion]], [[Mental health stigma]], [[Career]], [[Happiness]], [[Relationships]], [[Mental health]], [[Grief]], [[Sleep]], [[Creativity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Werk kiezen op leren en liefde]] *(6 afl.)*
+- [[Doelen binnen eigen controle]] *(4 afl.)*
+- [[Wat is het ergste dat kan gebeuren]] *(4 afl.)*
+- [[Zeg wat mensen betekenen]] *(4 afl.)*
+- [[Stappen en eindwens in balans]] *(2 afl.)*
+- [[Het draait niet om jou]] *(2 afl.)*
+- [[Vreugde buiten je werk]] *(2 afl.)*
+- [[Test nieuw materiaal klein]] *(2 afl.)*
+- [[Highs zijn geen geluk]] *(2 afl.)*
+- [[Controleerbaar versus niet controleerbaar]] *(2 afl.)*
+- [[Vak dagelijks oefenen]] *(2 afl.)*
+- [[Grenzen en nee zeggen]] *(2 afl.)*

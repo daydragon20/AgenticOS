@@ -259,3 +259,23 @@ Seksuele gezondheid is een graadmeter voor je algehele gezondheid: erectieproble
 
 ## Concepten
 [[Sex span]], [[Erectile dysfunction]], [[Libido]], [[Testosterone]], [[Testosterone replacement therapy]], [[Psychogenic erectile dysfunction]], [[Performance anxiety]], [[Endothelium]], [[Dopamine]], [[Serotonin]], [[Premature ejaculation]], [[Female sexual dysfunction]], [[Obesity]], [[Diabetes]], [[Mediterranean diet]], [[Sleep]], [[Exercise]], [[Stress]], [[Pornography]], [[Male infertility]], [[Semen analysis]], [[Sex therapy]], [[Menopause]], [[Communication]], [[Shockwave therapy]], [[Penile prosthesis]], [[Cardiovascular disease]], [[Hormone replacement therapy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Afvallen via voeding, sport als aanvulling]] *(15 afl.)*
+- [[Zeven tot negen uur slaap]] *(13 afl.)*
+- [[Eerlijk praten over seks]] *(12 afl.)*
+- [[Professionele hulp bij seksuele problemen]] *(7 afl.)*
+- [[Mediterraan eten]] *(7 afl.)*
+- [[Vaginaal estrogeen bij klachten]] *(4 afl.)*
+- [[Geen testosteron bij kinderwens]] *(4 afl.)*
+- [[Pleziers die leeg achterlaten]] *(3 afl.)*
+- [[Hormonale hiërarchie]] *(3 afl.)*
+- [[Indelingen van seksuele klachten]] *(3 afl.)*
+- [[Testosteron meten bij klachten]] *(3 afl.)*
+- [[Een seksloze periode doorbreken]] *(2 afl.)*
+- [[Nieuwigheid in de slaapkamer]] *(2 afl.)*
+- [[Ongelijk libido en hechting]] *(2 afl.)*
+- [[Spermakwaliteit verbeteren]] *(2 afl.)*
+- [[Libido en de pil]] *(2 afl.)*
+- [[Libidoverlies uitzoeken]] *(2 afl.)*
+- [[Vier pijlers van seksuele gezondheid]] *(2 afl.)*

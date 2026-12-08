@@ -212,3 +212,18 @@ Spreken en luisteren zijn vaardigheden die niemand op school leert, terwijl ze o
 
 ## Concepten
 [[Public speaking]], [[Active listening]], [[Validation]], [[Prosody]], [[Vocal toolbox]], [[Breathing practice]], [[Storytelling]], [[Authenticity]], [[Values]], [[Gratitude]], [[Acceptance]], [[Judgment]], [[Need to be right]], [[Echo chamber]], [[Confidence]], [[Sound design]], [[Audio branding]], [[Open-plan office]], [[Conflict avoidance]], [[Empathy]], [[Listening]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Luister meer dan je praat]] *(7 afl.)*
+- [[Overzicht ademtechnieken]] *(5 afl.)*
+- [[Geen ongevraagd advies]] *(3 afl.)*
+- [[Luisteren met kaders]] *(3 afl.)*
+- [[Resonante ademhaling voor stem en zenuwen]] *(2 afl.)*
+- [[Jezelf terugluisteren]] *(2 afl.)*
+- [[Stemcoach inschakelen]] *(2 afl.)*
+- [[Eigen waarden als maatstaf]] *(2 afl.)*
+- [[Dankbaarheid bij somberheid]] *(2 afl.)*
+- [[Presentatie met verhalen]] *(2 afl.)*
+- [[Toestemming en onderbrekingen]] *(2 afl.)*
+- [[Vocale basisprincipes]] *(2 afl.)*
+- [[Pijlers van goede communicatie]] *(2 afl.)*

@@ -208,3 +208,20 @@ De gast stelt dat de moderne mens ziek, eenzaam en zacht is geworden doordat we 
 
 ## Concepten
 [[Ancestral health]], [[Organ meat]], [[Rite of passage]], [[Accountability]], [[Extreme ownership]], [[Circadian rhythm]], [[Sleep hygiene]], [[Blue light]], [[EMF]], [[Grounding]], [[Cold exposure]], [[Fasting]], [[Carnivore diet]], [[PANDAS]], [[Seed oil]], [[Loneliness]], [[Screen time]], [[Masculinity]], [[Parenting]], [[Monogamy]], [[Public speaking anxiety]], [[Fear of rejection]], [[Entrepreneurship]], [[Resilience]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*
+- [[Doen wat je vreest]] *(5 afl.)*
+- [[Altijd de waarheid vertellen]] *(8 afl.)*
+- [[Basisregels slaaphygiëne]] *(3 afl.)*
+- [[Terugvechten en doorgaan]] *(3 afl.)*
+- [[Internet 's nachts afsluiten]] *(2 afl.)*
+- [[Synthetische kleding en geurproducten mijden]] *(2 afl.)*
+- [[Slaaphouding en ondergrond]] *(2 afl.)*
+- [[Buiten op ruw terrein bewegen]] *(2 afl.)*
+- [[Praten in plaats van schermen]] *(2 afl.)*
+- [[Investeer in jezelf]] *(2 afl.)*
+- [[Aantrekkelijk blijven voor elkaar]] *(2 afl.)*
+- [[Elke avond knuffelen]] *(2 afl.)*
+- [[Eerst jezelf leiden]] *(2 afl.)*

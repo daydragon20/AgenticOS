@@ -14,4 +14,4 @@ afleveringen: 1
 - Bij een marge van 10-15% levert een verdubbeling van de prijs een zes- tot zevenvoudige winst op. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `18:03`
 
 ## Verwant
-[[Positioning]], [[Supply and demand]], [[Market positioning]], [[Sales]], [[P&L]], [[MOAT framework]], [[Offer]], [[Parasocial relationship]], [[Outreach]], [[Email marketing]], [[Networking]], [[Frameworks]], [[Financial engineering]], [[Franchise]], [[Proof]]
+[[First impression]], [[Arbitrage]], [[Status]], [[Mentorship]], [[Motivation]], [[Positioning]], [[Unfair advantage]], [[Pitching]], [[Total addressable market]], [[Friction]], [[Content creation]], [[Passive income]], [[Targeting]], [[Partnerships]], [[Confidence]]

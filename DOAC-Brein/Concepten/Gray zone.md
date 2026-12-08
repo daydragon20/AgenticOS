@@ -14,4 +14,4 @@ afleveringen: 1
 - De gray zone verschuift: 30 jaar geleden vetverbranders en afslankdiëten, nu anti-aging en genetische tests. Eerlijk 'ik weet het niet' zeggen is niet sexy maar nodig. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `14:33`
 
 ## Verwant
-[[Supplements]], [[Homeostasis]], [[Burden of proof]], [[Shared decision making]], [[Depression]], [[Trauma]], [[Medication side effects]], [[Advance care planning]], [[Relationship]], [[Mental health stigma]], [[Loneliness]], [[Gut microbiome]], [[End-of-life care]], [[Evidence-based medicine]], [[Empathy]]
+[[Mental health stigma]], [[Parenting]], [[Behavioral activation]], [[Anaphylaxis]], [[Calorie balance]], [[Loneliness]], [[Nicotine]], [[Cognitive behavioral therapy]], [[Misinformation]], [[Lifestyle medicine]], [[Animal studies]], [[Probiotics]], [[Trust in science]], [[Gender bias]], [[Burden of proof]]

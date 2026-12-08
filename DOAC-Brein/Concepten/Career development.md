@@ -31,4 +31,4 @@ afleveringen: 2
 - **Vragen om opslag of een nieuwe rol**: Verken de markt en bepaal je waarde. → Noem je prestaties en de KPI's die je baas aan jou stelde. → Stel een bedrag of voorwaarden voor en bereid je op een onderhandeling voor. → Bij een 'nee': beslis of je blijft, een traject met criteria vraagt (bijvoorbeeld heroverweging over zes maanden), of elders kijkt. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `1:34:09`
 
 ## Verwant
-[[Psychological safety]], [[Sleep]], [[Entrepreneurship]], [[Inclusion]], [[Vision writing]], [[Preparation]], [[Catastrophizing]], [[Vulnerability]], [[Habit]], [[Locus of control]], [[Education]], [[Adaptability]], [[Networking]], [[Individual contributor]], [[Authenticity]]
+[[Psychological safety]], [[Sleep]], [[Entrepreneurship]], [[Parenting]], [[Habit]], [[Vision]], [[Mentorship]], [[Intentionality]], [[Adaptability]], [[Leadership]], [[Curiosity]], [[Workplace culture]], [[Inflammation]], [[Imposter syndrome]], [[Vulnerability]]

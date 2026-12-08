@@ -14,4 +14,4 @@ afleveringen: 1
 - Zijn mede-oprichter Greg vertrok eind 2015/begin 2016 omdat hij niet naar Londen wilde verhuizen. Will wilde geen half bedrijf in de VS en mist sindsdien iemand op zijn niveau om mee te praten. Voor een bedrijf dat digitaal én fysiek is, vindt hij een tech-team dat het product op straat nooit ziet problematisch. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `34:57`
 
 ## Verwant
-[[Rider welzijn]], [[Identiteit en werk]], [[Beursgang]], [[Ontslag]], [[Onzekerheid]], [[Ambitie]], [[Veerkracht]], [[Geld en geluk]], [[Concurrentie]], [[Rust nemen]], [[Marketing]], [[Emotieregulatie]], [[Dogfooding]], [[Relaties]], [[Verantwoordelijkheid]]
+[[Dogfooding]], [[Beperking als voordeel]], [[Rust nemen]], [[Emotionele connectie met eten]], [[Geld en geluk]], [[Iteratie]], [[Ambitie]], [[Gig economy]], [[Identiteit en werk]], [[Mentale gezondheid]], [[Klantinzicht]], [[Doorzettingsvermogen]], [[Timing]], [[Respect]], [[Antitrust-onderzoek]]

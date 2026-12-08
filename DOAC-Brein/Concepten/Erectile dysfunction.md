@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 10
 ---
 # Erectile dysfunction
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Peer zijn erectieproblemen vaak gedachtegestuurd: angst en prestatiedruk blokkeren, andere gedachten kunnen helpen. — [[0282 - The No.1 Celebrity Therapist The WEIRD Trick To Get Your Sex Life Back, F]]
@@ -14,6 +14,9 @@ afleveringen: 7
 - Door slechtere bloedvatverwijding bij tandvleesziekte kan minder bloed naar de penis stromen. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]]
 - Niet kunnen krijgen of vasthouden van een erectie tot orgasme of genot; vaak het eerste teken van onderliggende hart- en vaatziekte of diabetes. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]]
 - Volgens de gast het eerste teken van NO-tekort, de 'kanarie in de kolenmijn' voor hart- en vaatziekten. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
+- Kan een vroeg teken zijn van insulineresistentie van de bloedvaten, die niet meer uitzetten. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]]
+- Vaak einde-stadium van vasculaire en metabole ziekte; pillen falen bij een deel van de mannen, daarna volgt injectie of een penisprothese. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]]
+- Het niet kunnen behouden van een erectie die voldoende is voor gemeenschap; verschilt van voortijdige zaadlozing. Vaak een vroeg waarschuwingssignaal voor hart- en vaatziekten. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]]
 
 ## Advies
 - **Begin erectiestoornis met een pil (Viagra/Cialis) en schaal zo nodig op.** — Er zijn bijna altijd werkende opties. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `58:33`
@@ -55,6 +58,13 @@ afleveringen: 7
 - Regeneratieve therapieen zoals schokgolftherapie (sinds 2010, bevordert nieuwe bloedvaten), stamcellen, PRP, radiofrequentie en hyperbare zuurstof zijn volgens Khera veelbelovend voor genezing van ED in plaats van pleisters. Bewijs is nog in ontwikkeling. ⚠️ — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:25:20`
 - Een penisprothese (uitgevonden 1973 door Brantley Scott, Baylor) vult cilinders met zout water via een pomp in het scrotum en reservoir achter het schaambeen. Tevredenheid van patient en partner ligt boven 92 procent en zaadlozing blijft mogelijk. Het is de laatste optie, want na verwijdering werkt geen andere behandeling meer; probeer eerst pillen en injecties. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:27:58`
 - Erectiestoornis is volgens de gast het eerste symptoom van NO-tekort, omdat een erectie bloedvatverwijding vraagt; hij noemt het de 'kanarie in de kolenmijn' en een vorm van versnelde hart- en vaatziekte. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `05:25`
+- Erectiestoornis kan het eerste teken zijn van insulineresistentie: insuline moet de bloedvaten laten uitzetten en doet dat bij resistentie niet meer. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `12:31`
+- Bij erectiestoornissen door langdurige metabole en vasculaire schade falen de bloedvaten en kan er zelfs atrofie van de penis optreden. Als Viagra en Cialis niet werken, is een penisprothese (cilinders in de natuurlijke zwellichamen, pomp in het scrotum, reservoir in de buik) de beste optie op tevredenheid en duurzaamheid; het gevoel blijft behouden. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `1:22:27`
+- Voor een erectie moet je in de parasympathische stand zijn; een erectie is een gevolg van een verhaal of prikkel in je hoofd, niet alleen van aanraking. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `10:13`
+- Als je seks overslaat omdat je partner niet wil, is dat een rode vlag: goede seksuele functie betekent dat bloedvaten, zenuwen en hormonen werken, en seks is ook een manier van verbinding. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `15:21`
+- Erectiele disfunctie begint soms jong, maar boven de 50 heeft 52 procent van de mannen het en dat stijgt ongeveer 10 procent per decennium door verouderende bloedvaten en comorbiditeiten. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `28:52`
+- Erectieproblemen zijn een kanarie in de kolenmijn: bij een organische oorzaak volgen binnen 3-5 jaar hartproblemen, omdat kleine bloedvaten in penis of clitoris eerder falen dan die van hart of hersenen. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `29:22`
+- Een erectie die je met porn wel krijgt maar niet met een partner heeft meerdere oorzaken: geen prestatiedruk, en gewenning aan één stimulus (bijv. stevige vuistgreep) die een partner niet kan nabootsen. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `31:26`
 
 ## Protocollen
 - **Trapsgewijze behandeling van erectiestoornis**: Pil (Viagra/Cialis) 30-60 min van tevoren → Gel of zetpil in het tipje van de penis → Zelf-injectie in de penis → Vacuümpomp met band aan de basis → Schokgolftherapie (experimenteel) bij mildere klachten → Penisimplantaat (buigbaar of opblaasbaar) → Bij psychische oorzaak: seksuoloog of therapeut erbij — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `59:05`
@@ -62,4 +72,4 @@ afleveringen: 7
 - **Trapsgewijze behandeling van erectiestoornis**: Leefstijl (voeding, beweging, slaap, stress) en screening op hart en diabetes → Pillen (PDE5-remmers, eventueel dagelijks) → Penisinjecties en vacuumpomp → Regeneratieve therapie (schokgolf, stamcellen) in onderzoek → Penisprothese als laatste optie — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:30:35`
 
 ## Verwant
-[[Sleep]], [[Pornography]], [[Dopamine]], [[Testosterone]], [[Sperm count]], [[Sex education]], [[Pelvic floor]], [[Sex therapy]], [[Stress]], [[Obesity]], [[Testosterone replacement therapy]], [[Exercise]], [[Oral microbiome]], [[Sugar]], [[Alzheimer's disease]]
+[[Sleep]], [[Testosterone]], [[Pornography]], [[Dopamine]], [[Stress]], [[Pelvic floor]], [[GLP-1]], [[Testosterone replacement therapy]], [[Alzheimer's disease]], [[Insulin resistance]], [[Sex therapy]], [[Endocrine disruptors]], [[Sperm count]], [[Sex education]], [[Responsive desire]]

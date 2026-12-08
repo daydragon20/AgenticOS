@@ -15,4 +15,4 @@ afleveringen: 1
 - Porno vervangt relaties deels: delen van het brein reageren, maar andere (voeding, relatie) niet, net als calorierijk voedsel zonder voedingsstoffen. — [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]] `1:37:42`
 
 ## Verwant
-[[Celibacy]], [[Emotion regulation]], [[Dopamine]], [[Pornography addiction]], [[Purpose]], [[Parasocial relationship]], [[NoFap]], [[Social and emotional learning]], [[Erectile dysfunction]], [[Moral incongruence]], [[Sex education]], [[Body image]], [[Kindling effect]], [[Variable reward]], [[Desensitization]]
+[[Parenting]], [[Moral incongruence]], [[OnlyFans]], [[Purpose]], [[Death grip syndrome]], [[Pornography addiction]], [[Parasocial relationship]], [[Desensitization]], [[Gaming addiction]], [[Social and emotional learning]], [[White-knuckling]], [[Body image]], [[Delayed gratification]], [[Dopamine]], [[Erotic film]]

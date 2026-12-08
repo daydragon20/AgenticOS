@@ -19,4 +19,4 @@ afleveringen: 1
 - **Negatieve werving**: Beschrijf de baan als zwaar en niet voor iedereen. → Wacht tot kandidaten reageren die dat toch willen. → Toets vakkennis eerder; laat de bestuurder het gesprek puur over cultuur voeren. → Train de vijf waarden na aanname. — [[0168 - Building A Business Empire WITHOUT ANY Marketing Five Guys CEO John Eckbe]] `34:46`
 
 ## Verwant
-[[Joint venture]], [[Vulnerability]], [[Operational leadership]], [[Company culture]], [[Career]], [[Trauma]], [[Incentive compensation]], [[Internal promotion]], [[Delivery]], [[Leadership]], [[Location strategy]], [[Marketing]], [[Long-term thinking]], [[Hiring]], [[Word of mouth]]
+[[Career]], [[Location strategy]], [[Mystery shopping]], [[Leadership]], [[Long-term thinking]], [[Firing]], [[Self-awareness]], [[Divorce]], [[Vulnerability]], [[Emotional connection]], [[Word of mouth]], [[Incentive compensation]], [[Shadow self]], [[Relationships]], [[Circle of control]]

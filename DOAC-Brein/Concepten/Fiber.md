@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 17
 ---
 # Fiber
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vezels vertragen opname, verhogen verzadiging en zijn een van de drie getallen die Yeo adviseert. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -17,6 +17,9 @@ afleveringen: 14
 - Vezel uit groenten en hele vruchten die in de dunne darm een beschermend viskeus netwerk vormt en zo de opname van glucose vertraagt. — [[0386 - Glucose Goddess The Scary New Research On Sugar!]]
 - Voedsel voor het microbioom; de meeste mensen halen te weinig. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
 - Vermindert opnamesnelheid van suiker, voedt de darmflora en onderdrukt ontsteking; verloren in sap en smoothies. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
+- Hoofdvoedsel voor goede darmbacterien en voorloper van korteketenvetzuren; 95% van de Amerikanen en 90% van de Britten krijgt te weinig. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]]
+- Volgens Spector heeft 90% van de mensen te weinig; het is het hoofdvoedsel van darmbacteriën. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
+- Vezels worden in de darm omgezet in korte-keten-vetzuren die bloedvaten beschermen en zo de metabole en erectiele gezondheid verbeteren. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]]
 - Bindt cholesterol en verlaagt het mee; ook handig onderweg als groente schaars is. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 
 ## Advies
@@ -48,6 +51,10 @@ afleveringen: 14
 - **Eet veel oplosbare, fermenteerbare vezel.** — Dierstudies tonen dat vezel microplastics inkapselt; ook goed voor het microbioom. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:28:44`
 - **Eet fruit, drink geen sap en maak geen smoothie ervan.** — Vezel vertraagt de opname en voedt de darm; blender of pers vernietigt dat. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:29:16`
 - **Zorg voor genoeg omega-3, vezels en B-vitamines (B6, B12, folaat).** — Tekorten verhogen ROS en dementierisico; vezels onderdrukken ontsteking. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `27:42`
+- **Eet ontbijt met veel vezels en matig eiwit en weinig of geen suiker en geraffineerde koolhydraten.** — Het metabolisme is 's ochtends het sterkst; vezel plus eiwit geeft verzadiging en voedt de darm. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:17:50`
+- **Bouw vezels langzaam op als je veel meer wilt gaan eten (fiber maxing).** — Anders haak je af en denk je dat vezel niets voor je is. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:51:54`
+- **Kies andere eiwitbronnen dan vlees en eieren.** — Je krijgt eiwit én vezels; zonder vezels laat een eiwitshake je microben verhongeren. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `55:50`
+- **Eet mediterraan, rijk aan vezels, noten en kleurrijk fruit.** — Minder erectiele disfunctie, betere bloedvaten en minder vet dat testosteron omzet in oestrogeen. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `18:27`
 - **Probeer meer vezels en minder stress als eerste stap bij verhoogd cholesterol, onder begeleiding van je arts.** — Vezels binden cholesterol; stress en CRP drukken markers omhoog. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 - **Splits correctie van tekorten van prestatieverbeteraars in je supplementenbeleid.** — Verschillende doelen, verschillende rol. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:41:43`
 
@@ -94,6 +101,13 @@ afleveringen: 14
 - Ultrabewerkt voedsel heeft vijf problemen: te veel suiker, te weinig vezel, te weinig omega-3, te veel emulgatoren (darmontsteking) en kleur-/hulpstoffen die petroleum-gebaseerd en mutageen zouden zijn. Het is gekoppeld aan elke psychische aandoening, vooral dementie. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `32:52`
 - Sap is geen gezond voedsel; fruit wel. Vezel vertraagt opname, verlaagt insuline- en glucoserespons, beschermt de lever, voedt de darm en maakt korteketenvetzuren; sap is suikerwater. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:28:45`
 - Een smoothie is geen oplossing: de messen van de blender hakken de vezels zo klein dat ze de opname niet meer vertragen. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:29:47`
+- 60% van het gewicht van ontlasting is microbieel. Oplosbare vezel in je drinken geeft een grotere, gezondere stoelgang omdat je de microben voedt en ze zich vermenigvuldigen. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `27:01`
+- Vezels zijn de belangrijkste voeding voor goede bacterien en de voorloper van korteketenvetzuren (acetaat, propionaat, butyraat), de meest ontstekingsremmende stoffen die de gast kent. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `52:26`
+- Alleen olie bevat geen vezels; alles wat van een plant komt (fruit, groente, volkoren, zaden, noten, peulvruchten, paddenstoelen) wel. Vlees heeft geen vezel. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `55:01`
+- Fibers helpen niet altijd alleen: bij ernstige verstopping is vezel plus magnesium nodig; magnesium trekt water in de darm en maakt de ontlasting zacht maar gevormd. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:53:32`
+- Het meest ontbrekende in ons dieet zijn vier dingen die in alle gezonde patronen terugkomen: vezels, polyfenolen, gezonde vetten en gefermenteerd voedsel. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:55:35`
+- Voeg eiwit uit bonen, peulvruchten, paddenstoelen en volle granen toe; daardoor krijg je tegelijk vezels, waarvan 90% van de mensen te weinig eet. Eiwitshakes alleen laten de microben uithongeren. Volgens hem krijgt 90% genoeg eiwit. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `55:50`
+- Vezels worden korte-keten-vetzuren die bloedvaten beschermen en metabole gezondheid verbeteren, wat erecties helpt; overgewicht verhoogt het risico op seksuele disfunctie. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `19:59`
 - Een cliënt met totaal cholesterol 347 ging naar 223 met meer vezels en forse stressreductie, en CRP van 2 naar 0,2; van 223 naar 163 kwam er een statine van zijn medisch team bij. Leefstijl én geneeskunde samen werkten beter dan één van beide. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
 ## Protocollen
@@ -106,7 +120,8 @@ afleveringen: 14
 - **Vezels opbouwen (start laag, ga langzaam)**: Begin met een kleine extra hoeveelheid vezels → Verhoog over weken tot maanden → Varieer planten zodat microben leren — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `41:30`
 - **Metabolic Matrix: voedsel beoordelen**: Beschermt het de lever (weinig fructose/geraffineerde koolhydraten)? → Voedt het de darm (voldoende vezels)? → Ondersteunt het de hersenen (tryptofaan, omega-3, weinig fructose)? → Doet het alle drie: gezond, ook als bewerkt; doet het geen van drie: gif — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:38:02`
 - **Thuisproef: wat vriezen met vezels doet**: Leg een appel een nacht in de vriezer → Haal hem 's ochtends eruit en laat dooien → Probeer hem te eten: hij is een mus — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:25:54`
+- **Vier ontbrekende voedingsmiddelen toevoegen**: Voeg vezels toe (fruit, groente, volkoren, zaden, noten, peulvruchten) → Voeg polyfenolen toe via kleurrijke groente, fruit en kruiden → Voeg gezonde vetten toe (extra vierge olijfolie, avocado, noten, zaden, vette vis) → Voeg gefermenteerd voedsel toe — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:55:35`
 - **Cholesterol-aanpak van een cliënt (voorbeeld)**: Meer vezels eten. → Forse stressreductie. → Controleer CRP en cholesterol (347 naar 223; CRP 2 naar 0,2). → Daarna via zijn medisch team een statine (naar 163). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
 ## Verwant
-[[Mitochondria]], [[Protein]], [[Sleep]], [[Insulin resistance]], [[Inflammation]], [[Ultra-processed food]], [[Muscle mass]], [[Intermittent fasting]], [[Exercise]], [[Insulin]], [[Gut microbiome]], [[Circadian rhythm]], [[Vitamin D]], [[Omega-3]], [[Dopamine]]
+[[Sleep]], [[Protein]], [[Mitochondria]], [[Inflammation]], [[Gut microbiome]], [[Ultra-processed food]], [[Insulin resistance]], [[Exercise]], [[Circadian rhythm]], [[Vitamin D]], [[Omega-3]], [[Muscle mass]], [[Intermittent fasting]], [[Dopamine]], [[Insulin]]

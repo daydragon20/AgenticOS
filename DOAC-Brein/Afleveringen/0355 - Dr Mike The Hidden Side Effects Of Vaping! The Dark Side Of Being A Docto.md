@@ -205,3 +205,22 @@ Dr. Mike wil in een zee van desinformatie eerlijke, genuanceerde en boeiende gez
 
 ## Concepten
 [[Calorie balance]], [[Nutrition]], [[Exercise]], [[Misinformation]], [[Gray zone]], [[Supplements]], [[Gut microbiome]], [[Probiotics]], [[Perfectionism]], [[Homeostasis]], [[Vaping]], [[Nicotine]], [[Behavioral activation]], [[Grief]], [[Cognitive behavioral therapy]], [[Social media]], [[Anxiety]], [[CPR]], [[Evidence-based medicine]], [[Trust in science]], [[Loneliness]], [[Animal studies]], [[Medication side effects]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Afvallen via voeding, sport als aanvulling]] *(15 afl.)*
+- [[Telefoon weg bij gezin en werk]] *(8 afl.)*
+- [[Wekelijkse bewegingsdosis]] *(9 afl.)*
+- [[Een dieet dat je volhoudt]] *(3 afl.)*
+- [[Voeding voor een gezond microbioom]] *(5 afl.)*
+- [[Hulp na groot verlies]] *(4 afl.)*
+- [[Sociale media actief leren]] *(3 afl.)*
+- [[Vertrouw bewijs boven stemmen]] *(2 afl.)*
+- [[Restrictieve diëten houd je niet vol]] *(2 afl.)*
+- [[Opgekropte emoties vergiftigen]] *(3 afl.)*
+- [[Supplementen alleen bijvullen]] *(3 afl.)*
+- [[Luisteren en doorverwijzen]] *(2 afl.)*
+- [[Ouderdom en levenseinde bespreken]] *(2 afl.)*
+- [[Perfectionisme geeft burn-outrisico]] *(2 afl.)*
+- [[Kleine actie voor motivatie]] *(2 afl.)*
+- [[Stoppen met roken en vapen]] *(2 afl.)*
+- [[Supplementen zijn ongereguleerd]] *(2 afl.)*

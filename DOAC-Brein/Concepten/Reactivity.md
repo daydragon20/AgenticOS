@@ -19,4 +19,4 @@ afleveringen: 1
 - **Reageren in plaats van reageren-uit-reflex**: Merk de prikkel op (iemand snijdt je af, partner maakt een passief-agressieve opmerking) → Neem een pauze van een fractie van een seconde → Laat je bewustzijn ingrijpen → Kies een bewuste reactie in plaats van de impuls — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `54:33`
 
 ## Verwant
-[[Social support]], [[Psychedelics]], [[Alcohol]], [[Subconscious]], [[Storytelling]], [[Creativity]], [[Nuance]], [[Remote work]], [[Pivot]], [[Avoidance]], [[Emotional regulation]], [[Exercise]], [[Friction]], [[Idea validation]], [[Pain]]
+[[Sleep story]], [[Basics]], [[Meditation]], [[Psychedelics]], [[Branding]], [[Stress]], [[Disruption]], [[Presence]], [[Business model]], [[Leadership]], [[Curiosity]], [[Friction]], [[Loneliness]], [[Timing]], [[Subscription pricing]]

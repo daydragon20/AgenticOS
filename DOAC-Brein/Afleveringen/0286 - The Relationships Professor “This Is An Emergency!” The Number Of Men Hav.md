@@ -228,3 +228,20 @@ Galloway stelt dat jonge mannen sneller en dieper zijn afgegleden dan enige ande
 
 ## Concepten
 [[Loneliness]], [[Male role model]], [[Masculinity]], [[Online dating]], [[Pornography]], [[Rejection]], [[Compound interest]], [[Index fund]], [[Diversification]], [[Frugality]], [[Status signaling]], [[Hypergamy]], [[Social media]], [[Artificial intelligence]], [[Sex robots]], [[Addiction]], [[Alcohol]], [[Remote work]], [[Workplace relationships]], [[Third places]], [[Minimum wage]], [[Intergenerational inequality]], [[Education system]], [[Suicide]], [[Deaths of despair]], [[Vocational training]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Pornogebruik beperken of stoppen]] *(8 afl.)*
+- [[Praten met vreemden]] *(5 afl.)*
+- [[Goedkope gespreide indexfondsen]] *(4 afl.)*
+- [[Drie dingen die vrouwen willen]] *(3 afl.)*
+- [[AI-partners en seksrobots mijden]] *(3 afl.)*
+- [[Pijlers van mannelijkheid]] *(3 afl.)*
+- [[Klein en lokaal beginnen]] *(2 afl.)*
+- [[Weerstand en mislukken]] *(2 afl.)*
+- [[Twaalfstappen en audit]] *(2 afl.)*
+- [[Concreet en levendig plannen]] *(2 afl.)*
+- [[Rolmodel zijn voor jongens]] *(2 afl.)*
+- [[Leven in persoon]] *(2 afl.)*
+- [[Loyaliteit en cultuur op werk]] *(2 afl.)*
+- [[High heels effect]] *(2 afl.)*
+- [[Goedkope dopamine online]] *(2 afl.)*

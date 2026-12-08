@@ -20,4 +20,4 @@ afleveringen: 3
 - Galloway: er is te weinig drinken; alcohol was een sociaal smeermiddel dat de eerste drempels voor een romantische relatie verlaagt; Gen Z geeft ongeveer 2 miljard uit tegen 30 miljard door millennials, en neemt minder risico's. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:17:43`
 
 ## Verwant
-[[Depression]], [[Loneliness]], [[Parenting]], [[Social media]], [[Company culture]], [[Trauma]], [[Education]], [[Leadership]], [[Habit formation]], [[Community]], [[Communication]], [[Feedback]], [[Self-awareness]], [[Technology]], [[Stress]]
+[[Parenting]], [[Loneliness]], [[Social media]], [[Depression]], [[Stress]], [[Leadership]], [[Self-awareness]], [[Feedback]], [[Trauma]], [[Empathy]], [[Company culture]], [[Technology]], [[Habit formation]], [[Education]], [[Community]]

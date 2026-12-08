@@ -16,4 +16,4 @@ afleveringen: 1
 - **Noorse 4x4**: Warm op. → 4 minuten zo hard als je kunt volhouden (niet echt kunnen praten); fiets, roeier of assault bike, of rennen. → 4 minuten heel rustig herstel (wandelen of langzaam fietsen) zodat de hartslag zakt. → Herhaal tot je vier intervallen hebt gedaan. → Bouw als beginner over weken tot maanden op naar de volledige intensiteit. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `30:27`
 
 ## Verwant
-[[Vitamin K]], [[Lifespan]], [[DNA damage]], [[Sulforaphane]], [[Muscle protein synthesis]], [[Amyloid]], [[Veganism]], [[BDNF]], [[Growth hormone]], [[Mitochondria]], [[Lactate]], [[Cognition]], [[Multivitamin]], [[Glutathione]], [[Ketosis]]
+[[APOE4]], [[Sauna]], [[Veganism]], [[Traumatic brain injury]], [[Mitophagy]], [[DNA damage]], [[Bisphenol A]], [[Folate]], [[Causation]], [[Mitochondria]], [[Pregnancy]], [[Pesticides]], [[Neuroplasticity]], [[Beta-hydroxybutyrate]], [[Resistance training]]

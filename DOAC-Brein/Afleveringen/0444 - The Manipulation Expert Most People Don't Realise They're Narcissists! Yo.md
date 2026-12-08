@@ -308,3 +308,25 @@ Iedereen is een manipulator, een acteur en een narcist, maar niemand geeft het t
 
 ## Concepten
 [[Life's task]], [[Mastery]], [[Learning by doing]], [[Fear of success]], [[Realm of possibility]], [[Skill acquisition]], [[Focus]], [[Envy]], [[Emulation]], [[Mudita]], [[As-if principle]], [[Loneliness]], [[Solitude]], [[Social skills]], [[Pornography]], [[Dopamine]], [[Narcissism]], [[Manipulation]], [[Self-control]], [[Self-awareness]], [[Revenge]], [[Deterrence]], [[Office politics]], [[Appearance]], [[Confidence]], [[Boldness]], [[Negotiation]], [[Multiple intelligences]], [[Tribalism]], [[Human stupidity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Porno verslaat en vervormt]] *(8 afl.)*
+- [[Eigen narcisme erkennen]] *(4 afl.)*
+- [[Elke dag in beweging]] *(8 afl.)*
+- [[Stap buiten je comfortzone]] *(6 afl.)*
+- [[Leef niet naar andermans beeld]] *(3 afl.)*
+- [[Gezondheid niet voor lief nemen]] *(4 afl.)*
+- [[Innerlijke criticus en eigen kritiek]] *(3 afl.)*
+- [[Per decennium andere taak]] *(4 afl.)*
+- [[Nee zeggen tegen goede ideeën]] *(3 afl.)*
+- [[Stappen van leerlingschap]] *(3 afl.)*
+- [[Typen narcisme]] *(3 afl.)*
+- [[Zeg ja tegen kansen]] *(3 afl.)*
+- [[Begin nu met je podcast]] *(2 afl.)*
+- [[Passie en levenstaak zoeken]] *(2 afl.)*
+- [[Houd je leven open]] *(2 afl.)*
+- [[Bewust kiezen waarop je focust]] *(2 afl.)*
+- [[Vertrouwen via echte prestaties]] *(2 afl.)*
+- [[Hoog vragen met overtuiging]] *(2 afl.)*
+- [[Loopbaan en intelligentie]] *(2 afl.)*
+- [[Kiezen voor passie en eigen niche]] *(2 afl.)*

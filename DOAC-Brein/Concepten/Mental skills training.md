@@ -18,4 +18,4 @@ afleveringen: 1
 - Mentale vaardigheden train je zoals een spier: overbelasten, tijd geven om te adapteren. Het belangrijkste is inzicht dat je een emotionele hersenhelft, logische hersenhelft en geheugen-'computer' hebt. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `44:04`
 
 ## Verwant
-[[Fear of failure]], [[Choking under pressure]], [[Process vs outcome]], [[Ownership]], [[Core values]], [[Compound interest]], [[Success and complacency]], [[Habit formation]], [[First principles thinking]], [[Emotional hijack]], [[Mortality awareness]], [[Team culture]], [[Marginal gains]], [[Performance]], [[Self-awareness]]
+[[Compound interest]], [[Fear of failure]], [[Marginal gains]], [[Choking under pressure]], [[Self-awareness]], [[Mortality awareness]], [[Ownership]], [[Team culture]], [[Performance]], [[Success and complacency]], [[Decision making]], [[Empathy]], [[Resilience]], [[Process vs outcome]], [[Emotional hijack]]

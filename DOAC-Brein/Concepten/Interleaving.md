@@ -17,4 +17,4 @@ afleveringen: 1
 - Futsal (kleine bal, kleine ruimte) levert een groot deel van de beste voetballers (ongeveer 90% volgens Epstein) omdat meer variatie en meer aanrakingen leiden tot flexibele mentale sjablonen. ⚠️ — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `44:27`
 
 ## Verwant
-[[Desirable difficulties]], [[Zeigarnik effect]], [[Task switching]], [[Generation effect]], [[Match quality]], [[Creativity]], [[Forecasting]], [[Lifelong learning]], [[Self-regulated learning]], [[Constraints]], [[Hot streak]], [[Einstellung effect]], [[Hypercorrection effect]], [[ADHD]], [[Prioritization]]
+[[Zeigarnik effect]], [[Generation effect]], [[Constraints]], [[Match quality]], [[Task switching]], [[Grit]], [[Geluk]], [[Career development]], [[Transfer]], [[Openness to experience]], [[Prioritization]], [[Desirable difficulties]], [[Forecasting]], [[Product-market fit]], [[ADHD]]

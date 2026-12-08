@@ -214,3 +214,14 @@ Elk idee is slecht totdat de werkelijkheid het tegendeel bewijst, dus de taak va
 
 ## Concepten
 [[Validation hack]], [[Product-market fit]], [[Sunk cost fallacy]], [[Experimentation]], [[Subscription model]], [[Loss aversion]], [[Peak-end rule]], [[Direct response marketing]], [[Founder-CEO transition]], [[Ego]], [[Radical candor]], [[Company culture]], [[Freedom and responsibility]], [[Hard work]], [[Work-life balance]], [[Innovator's dilemma]], [[Timing]], [[Layoffs]], [[Mentorship]], [[Creativity]], [[Empathy]], [[Customer acquisition cost]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vaste avond voor je partner]] *(3 afl.)*
+- [[Consistent gedrag boven strikte regels]] *(2 afl.)*
+- [[Ben jij de juiste persoon]] *(2 afl.)*
+- [[Besluiten met minder emotie]] *(2 afl.)*
+- [[Twee soorten ondernemers]] *(2 afl.)*
+- [[Aannemen op cultuurfit]] *(2 afl.)*
+- [[Slechtste idee eerst]] *(2 afl.)*
+- [[Goedkope rommelige test]] *(2 afl.)*
+- [[Vrijheid met structuur]] *(2 afl.)*

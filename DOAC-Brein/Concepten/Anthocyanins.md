@@ -16,4 +16,4 @@ afleveringen: 1
 - Veel groenten waren oorspronkelijk paars; die kleur is weggekweekt omdat hij minder aantrekkelijk oogde. Mills denkt dat we 'paars-deficiënt' zijn: anthocyanen helpen de bloedtoevoer, ogen, hersenen en bloeddruk. ⚠️ — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:14:36`
 
 ## Verwant
-[[Herbal medicine]], [[Echinacea]], [[Neurovascular unit]], [[Garlic]], [[Curcumin]], [[Cocoa]], [[Insulin resistance]], [[Ginger]], [[Acid reflux]], [[Rosemary]], [[Vitamin D]], [[Gut microbiome]], [[Chronic inflammation]], [[Probiotics]], [[Cholesterol]]
+[[Echinacea]], [[Green tea]], [[Antibiotic resistance]], [[PCOS]], [[Inflammation]], [[Cardiovascular disease]], [[Insulin resistance]], [[Cocoa]], [[Probiotics]], [[Dietary diversity]], [[Herbal medicine]], [[Fasting]], [[Statin]], [[Chronic inflammation]], [[Bitters]]

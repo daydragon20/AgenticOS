@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 18
 ---
 # Legacy
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij hecht waarde aan wat vader en zoon samen hebben opgebouwd, als verhaal. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]]
@@ -19,6 +19,8 @@ afleveringen: 15
 - Wat je doorgeeft aan mensen telt voor Henry zwaarder dan trofeeën. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
 - Hij wil dat zijn zoon zich herinnert dat hij mensen goed behandelde en zonder voorsprong succes had. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - Zorgen om hoe je over meerdere generaties herinnerd wordt, motiveert om een toekomst te bouwen. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
+- Motieven van een leider die draaien om persoonlijk merk en nalatenschap in plaats van het land. — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]]
+- De zorg hoe men herinnerd wordt drijft zowel Trump als de Iraanse leiders, ook in het Witte Huis. — [[0562 - Are We Trapped In An Unwinnable War With Iran]]
 - De wereld beter achterlaten dan je hem aantrof. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 
 ## Advies
@@ -49,7 +51,12 @@ afleveringen: 15
 - Later zag hij dat telt hoe je inspireert en wat je overdraagt, niet alleen titels. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `52:05`
 - Een fan vertelde hem dat hij zijn leven veranderde; dat toonde hem dat overdragen en inspireren zwaarder weegt dan titels, en dat zijn vaders missie zo toch zin kreeg. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:50:01`
 - Hij zegt nooit nee tegen een foto of handtekening omdat hij het als compliment ziet en weet hoe het voelt afgewezen te worden. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:49:18`
+- Invloed heeft niveaus: iemands staat veranderen, dat doen terwijl je er niet bent, en dat met velen; nalatenschap is wat je achterlaat. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:52:59`
+- Andrew: Trump is de eerste president die meer om zijn persoonlijke nalatenschap en merk geeft dan om land of partij; Benjamin zegt dat Trump liever een diplomatiek akkoord had gehad. ⚠️ — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]] `33:17`
+- Legacy drijft ook de beslissers: Trump wil niet dat de VS over vijf of tien jaar opnieuw moeten ingrijpen, en ook leiders in Iran (de oudere opperste leider met kanker) willen niet als lafaard herinnerd worden. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `54:11`
+- Na fase 3 loopt terugtrekking meestal slecht af voor de nalatenschap: Johnson in Vietnam, Biden na de Afghanistan-terugtrekking, waarvan Trump de deal had onderhandeld maar niet uitvoerde. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `1:06:14`
+- Trump is volgens Pape een 'chaos kid' die opbloeit in chaos en media; maar in politiek geweld zijn er meer spelers (Israël, Iran) die hem kunnen vastzetten. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `1:09:52`
 - Poirier wil de wereld beter achterlaten; zijn stichting begon spontaan toen hij vechtspullen verkocht voor het gezin van een gedode agent en groeide uit tot de Good Fight Foundation. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:29:09`
 
 ## Verwant
-[[Parenting]], [[Therapy]], [[Resilience]], [[Work-life balance]], [[Depression]], [[Social media]], [[Purpose]], [[Childhood trauma]], [[Authenticity]], [[Communication]], [[Entrepreneurship]], [[People pleasing]], [[Mentorship]], [[Mental health]], [[Trauma]]
+[[Parenting]], [[Resilience]], [[Therapy]], [[Work-life balance]], [[Social media]], [[Depression]], [[Purpose]], [[Childhood trauma]], [[Authenticity]], [[Entrepreneurship]], [[Communication]], [[People pleasing]], [[Mentorship]], [[Creativity]], [[Mental health]]

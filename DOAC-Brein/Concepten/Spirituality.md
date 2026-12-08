@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 21
+afleveringen: 25
 ---
 # Spirituality
 
-*Komt voor in 21 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Faith als noodzakelijke bron van rust over de dood; hij gelooft in een eeuwige ziel en een cyclus van ervaringen. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -19,6 +19,9 @@ afleveringen: 21
 - Geloof dat het goddelijke in ieder mens leeft. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
 - Het idee dat er iets is voorbij wetenschap; wetenschap begrijpt volgens hem altijd 0% van de werkelijkheid. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
 - Zien dat je deel bent van een groter geheel en karma: wat je geeft komt terug. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
+- Onlosmakelijk verbonden zijn met anderen door iets groters dan wij, zoals liefde, God of vissen. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]]
+- Rosolie gelooft in God; de natuur is zijn kerk en wetenschap de taal van God. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]]
+- Beide gasten zijn gelovig en zien geen strijdigheid tussen buitenaards leven en religie; de Katholieke Kerk reageerde positief. — [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]]
 - Rubin ziet maken als een geschenk aan God en zingeving als zelfexpressie; hij noemt dat zijn overtuiging, niet een eis. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 - Zijn praktijk (kabbala, sjabbat, meditatie) geeft hem kader, zin en een manier om tegenslag te herinterpreteren. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
 - Stervenden zoeken vrede met iets groters, meestal los van een specifiek geloof; religieus zijn verandert hun ervaringen niet. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
@@ -31,6 +34,7 @@ afleveringen: 21
 - **Richt je op liefde als je met spiritualiteit worstelt.** — Iedereen wil meer liefde; meer liefde is hetzelfde als meer spiritualiteit. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]] `42:38`
 - **Luister naar je innerlijke stem en volg je gave.** — Het kan de hele richting van je leven veranderen. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `54:02`
 - **Gebruik lange wandelingen, gesprekken en mensen helpen als mentale gezondheidsmechanismen.** — Dit zijn de dingen die Tim zelf doet om mentaal gezond te blijven. — [[0339 - Tim Dillon (Comedian) The Boomers Are A Selfish Generation!. Gen Z Has Ex]] `1:05:21`
+- **Doe een dagelijkse devotie of gebed voor innerlijke rust.** — Het levert fundament op voor moeilijke dagen. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:47:12`
 - **Heb een meditatiepraktijk om ruis te dempen.** — Het helpt je in een situatie met veel meningen signaal te vinden. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:15:45`
 
 ## Inzichten
@@ -67,6 +71,11 @@ afleveringen: 21
 - Identiteit uitbreiden van Egyptenaar naar mens naar deel van universeel bewustzijn verkleint conflict; het leven is simpel: liefhebben, compassie, geluk zoeken in plaats van succes. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:26:39`
 - Dalio is spiritueel, niet religieus. Religie is volgens de Dalai Lama een mengsel van bijgeloof en spiritualiteit; de kern is karma en de gouden regel, en je deel zijn van een groter geheel dat je kunt liefhebben. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `55:23`
 - Dalio is opgewonden over de technologie maar zegt dat menselijke natuur belangrijker is dan wat de technologie brengt; de vraag is of mensen zich boven hebzucht kunnen verheffen en aan het collectieve goed denken, waarbij karma de win-winrelatie verklaart. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:26:00`
+- Brown beschrijft een spirituele crisis als emotioneel ontregeld, wantrouwend naar elkaar en onszelf en losgekoppeld. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `29:02`
+- Verantwoordelijkheid en betekenis hangen samen: hoe meer verantwoordelijkheid je neemt, hoe meer betekenis; voor Rosolie is de natuur de kerk en zijn religie. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:06:32`
+- Wetenschap is de taal van God volgens Rosolie; hij gelooft in evolutie en God, en vindt dat atheïsme zonder verwondering te weinig onder de indruk is van het wonder van het leven. ⚠️ — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:08:37`
+- Ayahuasca is volgens inheemse overtuiging een gave van de goden en verbindt de geestenwereld met de onze; Rosolies ervaring door een overgekookte dosis was extreem en hij raadt het niemand aan. ⚠️ — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:23:07`
+- Als het bewijs openbaar wordt, verwacht Farah een technologieboom (antizwaartekracht, nieuwe energiebronnen, interstellair reizen) en een psychologisch effect doordat we weten dat het heelal vol leven zit. Religieus: de Katholieke Kerk heeft al positief gereageerd; beide gasten zijn gelovig en zien geen conflict. — [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]] `1:02:16`
 - Menselijke biologie is gecompartimenteerde chemie en mechanica; toch ervaart Huberman dat geloof en gebed iets bieden wat psychologie en biologie niet kunnen: minder drang tot controle en meer betekenis. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:15:01`
 - Lessen uit de Tao Te Ching: 'het zachte overwint het harde' en niet handelen is vaak de beste actie. Het boek leest elke keer als een ander boek. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:19:27`
 - Wat er daarna gebeurt met het werk is 'niet jouw zaak': nadenken over singles of verkoop tijdens het maken ondermijnt het proces. Hij maakt 'het beste dat we kunnen' en ziet het als een offer aan God. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:47:31`
@@ -77,4 +86,4 @@ afleveringen: 21
 - Kerr gelooft niet dat we fysiek doorgaan, maar ziet aanwijzingen voor een soort collectief bewustzijn: wie ons onvoorwaardelijk liefhad, wordt aanwezig als we ons lichaam verlaten. ⚠️ — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `48:03`
 
 ## Verwant
-[[Addiction]], [[Meditation]], [[Mental health]], [[Creativity]], [[Leadership]], [[Happiness]], [[Resilience]], [[Loneliness]], [[Parenting]], [[Grief]], [[Relationships]], [[Sleep]], [[Gratitude]], [[Psychedelics]], [[Purpose]]
+[[Addiction]], [[Meditation]], [[Mental health]], [[Resilience]], [[Relationships]], [[Creativity]], [[Leadership]], [[Parenting]], [[Grief]], [[Happiness]], [[Loneliness]], [[Gratitude]], [[Purpose]], [[Sleep]], [[Therapy]]

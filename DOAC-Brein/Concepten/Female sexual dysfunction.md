@@ -22,4 +22,4 @@ afleveringen: 1
 - Na de menopauze verdwijnt oestrogeen in de vagina: slechte bacterien nemen toe, urineweginfecties stijgen, de wand wordt dun en kwetsbaar en seks doet pijn. Lokaal oestrogeen (zetpil of crème) herstelt dit, in ongeveer drie maanden, en verlaagt het risico op urineweginfecties. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:16:28`
 
 ## Verwant
-[[Dopamine]], [[Serotonin]], [[Hormone replacement therapy]], [[Testosterone]], [[Erectile dysfunction]], [[Endothelium]], [[Exercise]], [[Obesity]], [[Libido]], [[Performance anxiety]], [[Testosterone replacement therapy]], [[Mediterranean diet]], [[Menopause]], [[Pornography]], [[Communication]]
+[[Mediterranean diet]], [[Sex therapy]], [[Performance anxiety]], [[Premature ejaculation]], [[Stress]], [[Menopause]], [[Cardiovascular disease]], [[Testosterone]], [[Male infertility]], [[Testosterone replacement therapy]], [[Hormone replacement therapy]], [[Dopamine]], [[Endothelium]], [[Semen analysis]], [[Exercise]]

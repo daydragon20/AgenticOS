@@ -237,3 +237,18 @@ De grootste relatiedoder is jezelf verlaten om vrede of liefde te behouden, en d
 
 ## Concepten
 [[Inner child]], [[Emotional regulation]], [[People pleasing]], [[Authentic power]], [[Self-abandonment]], [[Codependency]], [[Trauma]], [[Therapy]], [[Shame]], [[Vulnerability]], [[Masculinity]], [[Values, vision and lifestyle]], [[Priorities]], [[Mission]], [[Personal responsibility]], [[Fear]], [[Public speaking]], [[Boundaries]], [[Communication]], [[Mortality]], [[Legacy]], [[Inner peace]], [[Preventive therapy]], [[Reframing risk]], [[Trust]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vertrouwen zorgvuldig delen]] *(5 afl.)*
+- [[Prioriteiten en waarden gelijk]] *(4 afl.)*
+- [[Geen impulsieve reactie]] *(3 afl.)*
+- [[Tijd met je ouders]] *(3 afl.)*
+- [[Giftige drijfveren en faken]] *(3 afl.)*
+- [[Therapie als preventie]] *(2 afl.)*
+- [[Preventieve relatietherapie]] *(2 afl.)*
+- [[Toastmasters oefenen]] *(2 afl.)*
+- [[Kernwaarden niet verhandelen]] *(2 afl.)*
+- [[Moeilijke gesprekken als spier]] *(2 afl.)*
+- [[Coach inhuren voor emoties]] *(2 afl.)*
+- [[Missie als ja-nee-filter]] *(2 afl.)*
+- [[Eerlijkheid en herstel in relaties]] *(2 afl.)*

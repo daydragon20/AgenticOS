@@ -35,4 +35,4 @@ afleveringen: 2
 - **Ergernis-diner**: Plan een diner met je partner → Spreek af dat jullie elkaar vragen hoe je elkaar geërgerd hebt → Laat ook kleine, 'belachelijke' ergernissen toe → Reageer zacht, niet met 'ben je gek?' — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `44:03`
 
 ## Verwant
-[[Compliment sandwich]], [[Monogamy]], [[Dopamine]], [[Spontaneous desire]], [[Consent]], [[Relationship]], [[Body image]], [[Honeymoon phase]], [[Sexual confidence]], [[Otherness]], [[Porn]], [[Sex drive]], [[Dating]], [[Performance anxiety]], [[Parenting]]
+[[Parenting]], [[Infidelity]], [[Performance anxiety]], [[Childhood experiences]], [[Menopause]], [[Sensate focus]], [[Otherness]], [[Honeymoon phase]], [[Initiation]], [[Vibrator]], [[Consent]], [[Sexual confidence]], [[Spontaneous desire]], [[Foreplay]], [[Body image]]

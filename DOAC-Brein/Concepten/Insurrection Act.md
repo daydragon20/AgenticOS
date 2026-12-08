@@ -14,4 +14,4 @@ afleveringen: 1
 - Tijdens een oorlog zouden rechtbanken minder gemakkelijk kunnen ingrijpen tegen het inroepen van noodmacht. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `1:10:26`
 
 ## Verwant
-[[Cyber warfare]], [[Suicide terrorism]], [[Ukraine war]], [[Firebreak]], [[Instant Thunder]], [[Inspired terrorism]], [[Emergency preparedness]], [[Escalation trap]], [[Media and government]], [[Proxy war]], [[Strait of Hormuz]], [[Political violence]], [[Sunk cost fallacy]], [[Air power]], [[Violent populism]]
+[[Air power]], [[Escalation trap]], [[World War III]], [[Violent populism]], [[Midterm elections]], [[Lame duck Congress]], [[Transfer of power]], [[Sunk cost fallacy]], [[Checks and balances]], [[Instant Thunder]], [[Suicide terrorism]], [[Decision making]], [[Ukraine war]], [[Political violence]], [[Strait of Hormuz]]

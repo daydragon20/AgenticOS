@@ -247,3 +247,22 @@ Picard stelt dat gezondheid, veroudering en veel ziekten te begrijpen zijn via e
 
 ## Concepten
 [[Mitochondria]], [[Energy resistance]], [[Energy budget]], [[Hierarchy of energy needs]], [[Stress response]], [[Cortisol]], [[Gray hair]], [[Insulin resistance]], [[Diabetes]], [[Cancer metabolism]], [[Warburg effect]], [[Alzheimer's disease]], [[Amyloid hypothesis]], [[Ketones]], [[Ketogenic diet]], [[Intermittent fasting]], [[Mitophagy]], [[Exercise]], [[Recovery]], [[Alcohol]], [[Sickness behavior]], [[GDF15]], [[Purpose]], [[Burnout]], [[Depression]], [[Chronic fatigue syndrome]], [[NAD+]], [[Urolithin A]], [[Red light therapy]], [[Mitoception]], [[Coherence]], [[Blood glucose]], [[Visceral fat]], [[Nature exposure]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Slaap als eerste prioriteit]] *(22 afl.)*
+- [[Vaste eettijden en vroeg stoppen]] *(9 afl.)*
+- [[Wachten met ontbijt]] *(11 afl.)*
+- [[Bloedsuiker stabiel houden]] *(8 afl.)*
+- [[Ademwerk tegen hypervigilantie]] *(6 afl.)*
+- [[Keto onder medische begeleiding]] *(5 afl.)*
+- [[Overzicht ademtechnieken]] *(5 afl.)*
+- [[Chronische stress actief aanpakken]] *(4 afl.)*
+- [[Nee zeggen tegen goede ideeën]] *(3 afl.)*
+- [[Expressief schrijven bij stress]] *(4 afl.)*
+- [[Ontbijt niet automatisch]] *(3 afl.)*
+- [[Suiker put mitochondriën uit]] *(3 afl.)*
+- [[Risico's van rood licht]] *(2 afl.)*
+- [[Kort en zwaar trainen]] *(2 afl.)*
+- [[Signaal versus ruis]] *(2 afl.)*
+- [[Rood licht met mate]] *(2 afl.)*
+- [[Bewust eten]] *(2 afl.)*

@@ -177,3 +177,15 @@ Cooper vertelt hoe pesten op school haar tot extreem mensen-pleasen, zelfhaat en
 
 ## Concepten
 [[Bullying]], [[People pleasing]], [[Therapy]], [[Compartmentalization]], [[Co-dependency]], [[Boundaries]], [[Business partnership]], [[Intellectual property]], [[Think big]], [[Audience connection]], [[Content creation]], [[Burnout]], [[Authenticity]], [[Leadership]], [[Relationships]], [[Confidence]], [[Asking for help]], [[Vulnerability]], [[Imposter feelings]], [[Public perception]], [[Fame]], [[Money]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Partner die je ambitie steunt]] *(4 afl.)*
+- [[Groot denken en vooraf regelen]] *(3 afl.)*
+- [[Kompas voor gesprekken]] *(2 afl.)*
+- [[Aanbiedingen die niet kloppen weigeren]] *(2 afl.)*
+- [[Kwetsbaarheid veilig delen]] *(2 afl.)*
+- [[Alles opofferen is te duur]] *(2 afl.)*
+- [[Nuchter gesprek met zakenpartner]] *(2 afl.)*
+- [[Verleiding uit de omgeving halen]] *(2 afl.)*
+- [[Eerlijk in therapie en herstel]] *(2 afl.)*
+- [[IP en rechten niet weggeven]] *(2 afl.)*

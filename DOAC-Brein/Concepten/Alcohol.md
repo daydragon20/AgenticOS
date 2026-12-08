@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 49
+afleveringen: 55
 ---
 # Alcohol
 
-*Komt voor in 49 aflevering(en).*
+*Komt voor in 55 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens de bekende schadeschaal van David Nutt de schadelijkste drug voor jou en anderen; Angermayer heeft nooit gedronken. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -44,6 +44,11 @@ afleveringen: 49
 - Een universeel gif voor brein, lever en hart; niet het alcohol maar de polyphenolen in rode wijn zijn mogelijk nuttig. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
 - Alcohol als zelfmedicatie, met een familiegeschiedenis van alcoholisme. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - Hij dronk veel in de bandjaren en had een zware nacht na het nieuws over zijn moeders ziekte, maar gebruikt het niet als vaste uitweg. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
+- Onttrekt volgens Taylor water aan cellen, tast het celmembraan aan en kan cellen laten afsterven. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]]
+- Beschadigt de hersenen op andere manieren dan Alzheimer of CTE en kan symptomen verergeren. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]]
+- Een alcoholpauze van minimaal 90 dagen, bij voorkeur 6 maanden, maakt verborgen kosten zichtbaar. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]]
+- Verwoest diepe slaap (stadium 3-4) en kost water en magnesium. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]]
+- Sinclair is gestopt met dagelijkse rode wijn; ook een glas per dag hangt samen met minder grijze stof. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]]
 - Ethanol is een toxine dat energie kost om af te breken en geeft dus geen energie. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Neurotoxisch; elke consumptie is waarschijnlijk niet goed voor de hersenen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -87,6 +92,12 @@ afleveringen: 49
 - **Stop met alcohol of beperk het om je HRV te verbeteren.** — Het zien van je eigen data motiveert blijvende gedragsverandering. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:52:18`
 - **Beperk alcohol bewust.** — Ethanol is niet gezond, maar bij zeer lage hoeveelheden nauwelijks toxisch. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:35:31`
 - **Beperk zout, toegevoegde suiker en alcohol, en eet bewerkte vleeswaren hooguit af en toe.** — Deze nemen je verdediging naar beneden. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `17:43`
+- **Vermijd alcohol.** — Het droogt cellen uit en tast het membraan aan. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:30:32`
+- **Beperk alcohol.** — Alcohol beschadigt hersendelen die tot cognitieve problemen leiden en kan symptomen verergeren; een directe link met Alzheimer is niet vastgesteld. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `47:59`
+- **Stop minstens 90 dagen, bij voorkeur 6 maanden, met alcohol.** — Je ontdekt de verborgen kosten; als je alleen met alcohol bij vrienden kunt zijn is dat een signaal. Veel mensen willen daarna niet terug. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `38:23`
+- **Beperk alcohol sterk.** — Alcohol laat de darmbarriere lekken en veroorzaakt ontsteking. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:02:13`
+- **Drink alcohol zo dat je slaap beperkt lijdt.** — Water voorkomt extra drank, spoelt en hydrateert; alcohol vernietigt diepe slaap. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `35:14`
+- **Beperk alcohol sterk of drink niet.** — UK Biobank-scans tonen kleiner brein/grijze stof bij zelfs een glas per dag; alcohol breekt DNA. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `1:32:07`
 - **Vermijd of beperk alcohol en andere toxines als je energie wilt.** — Het kost energie om af te breken; je voelt je er de volgende dag minder energiek door. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `55:50`
 - **Laat alcohol weg of beperk het sterk.** — Alcohol is een neurotoxine en polariseert microglia naar destructief. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:05:41`
 
@@ -171,6 +182,14 @@ afleveringen: 49
 - Alcohol is een universeel gif voor brein, lever en hart. De mogelijke voordelen van rode wijn komen van de polyphenolen (resveratrol), niet van de alcohol. Incidenteel drinken is herstelbaar, chronisch drinken breekt de verdediging. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `21:24`
 - Als jonge burgemeester ontbrak emotionele volwassenheid: scheiding, verlies van zijn moeder, drinken en een buitenechtelijke relatie. Een vriendin dwong hem de rol van burgemeester ook echt te spelen. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `43:25`
 - Voor APOE4-dragers is er volgens Patrick geen veilige hoeveelheid alcohol met het oog op dementie. Ook hoofdletsel (voetbal, MMA, boxen) is riskant omdat dragers hersenschade slechter herstellen; het risico kan tot 10x oplopen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `52:21`
+- Alcohol onttrekt water aan cellen en beschadigt het celmembraan; herhaalde schade kan cellen laten afsterven. ⚠️ — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:30:32`
+- Wie alcohol gebruikt om te slapen, slaapt niet maar verdooft zich. Vaak blijkt het probleem (moe, trek in zout, wazig) onderaan het glas te zitten. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `43:04`
+- Williamson stopte op zijn 30e met drinken. Een proef later met twee of drie glazen wijn ruïneerde drie dagen: slechtere slaap, slechter eten, slechter presteren, geen sport, wat hij in zijn gewicht kon zien. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `39:26`
+- Alcohol veroorzaakt leaky gut: in een studie steeg lipopolysaccharide (LPS) in het bloed parallel met het bloedalcoholgehalte en daalde pas tot normaal toen alcohol op nul was. Hieruit leidt de gast af dat geen enkele hoeveelheid veilig is. ⚠️ — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:00:42`
+- Voor alcoholische levercirrose lijkt het verstoren van het darmmicrobioom een noodzakelijke stap te zijn; cirrose is een ontstekingsziekte waarbij de zachte lever hard wordt als plastic. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:03:49`
+- Alcohol vernietigt stadium 3-4 slaap, waarin het glymfatische systeem eiwitten opruimt; dat die eiwitten ophopen is gelinkt aan Alzheimer. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `34:43`
+- Alcoholenzym alcoholdehydrogenase werkt per chronotype op een eigen tijd; het lichaam is het efficiëntst tussen 16:00 en 20:00 (happy hour). — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `36:46`
+- Sinclair gelooft niet meer dat een glas rode wijn per dag gezond is; een UK Biobank-hersenscanstudie liet kleinere grijze stof zien bij zelfs een glas per dag. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `1:32:07`
 - Alcohol geeft geen energie maar kost energie, want de lever moet het afbreken; in een stofwisselingskamer stijgt het energieverbruik na drinken. Ook pesticiden, parasieten en infecties kosten energie. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `55:50`
 - Hij stopte met drinken op zijn 21e omdat hij vond dat hij zijn ambities niet kon halen met alcohol en zag hoe drank familieleden beperkte. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `04:07`
 - Het idee van een gezonde U-curve voor alcohol (één tot twee glazen) is achterhaald: elke alcohol is waarschijnlijk niet goed voor de hersenen; het is direct toxisch voor neuronen en polariseert microglia naar destructief. Polyfenolen kun je beter uit koffie en olijfolie halen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:05:11`
@@ -179,6 +198,9 @@ afleveringen: 49
 ## Protocollen
 - **80/20-basis voor gezond ouder worden**: Slaap genoeg en liefst zonder wekker wakker worden. → Eet gezond en vermijd suiker en junk. → Beweeg elke dag 20 tot 30 minuten mild tot gemiddeld. → Gebruik geen alcohol, sigaretten of andere drugs. → Pas intermittent fasting toe: 16 tot 18 uur per dag niet eten. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `1:35:31`
 - **Eerste date zonder drank**: Stel voor om iets te doen met beweging of kort: zwemmen, wandelen, ijs of koffie. → Houd het op 20 tot 30 minuten. → Zie meerdere mensen per week in plaats van één avond zwaar drinken. → Gebruik de activiteit om gesprekken minder op een interview te laten lijken (lopen of in de auto). — [[0174 - James Smith Become Confident In 100 Minutes]] `47:27`
+- **Alcoholpauze**: Kies een einddatum (bij voorkeur 6 maanden, minimaal 90 dagen) → Doe het met een partner of maatje → Houd bij wat je merkt aan slaap, energie, gewoonten en sociale situaties → Besluit na afloop of je terug wilt — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `40:27`
+- **Alcohol met minder slaapschade**: Diner om 18:30, eerste glas wijn. → Glas water. → Tweede glas wijn rond 19:00. → Tweede glas water. → Stop om 19:30. → Wacht 3 uur. → Ga naar bed om 22:30. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `35:45`
+- **Sinclairs lijst om tot 14 jaar langer te leven**: Niet roken. → Weinig of geen alcohol. → Gezond eten, niet overeten en geen ultra-bewerkt voedsel. → Regelmatig sporten. → Betrouwbare partner of huisdier. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `36:06`
 
 ## Verwant
-[[Sleep]], [[Trauma]], [[Exercise]], [[Parenting]], [[Happiness]], [[Resilience]], [[Anxiety]], [[Loneliness]], [[Insulin resistance]], [[Mental health]], [[Depression]], [[Purpose]], [[Grief]], [[Communication]], [[Social media]]
+[[Sleep]], [[Trauma]], [[Exercise]], [[Parenting]], [[Happiness]], [[Loneliness]], [[Anxiety]], [[Resilience]], [[Insulin resistance]], [[Mental health]], [[Depression]], [[Purpose]], [[Intermittent fasting]], [[Grief]], [[Communication]]

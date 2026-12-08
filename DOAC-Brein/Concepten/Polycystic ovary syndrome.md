@@ -17,4 +17,4 @@ afleveringen: 1
 - Testosteron balanceren begint bij cortisol: wie veel cortisol maakt, maakt minder testosteron. Bij PCOS is voeding de belangrijkste factor en kan een koolhydraatarmer dieet testosteron binnen zeven dagen sterk verlagen. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `50:13`
 
 ## Verwant
-[[Attachment style]], [[Alcohol]], [[Breathwork]], [[Strength training]], [[Cancer risk]], [[Detoxification]], [[Endocrine disruptor]], [[Morning light]], [[Hormone replacement therapy]], [[Behavior change]], [[Testosterone]], [[Trauma]], [[Sugar]], [[Women's health gap]], [[Insulin resistance]]
+[[Sexual response]], [[Meditation]], [[Menopause]], [[Stress]], [[Women's health gap]], [[Attachment style]], [[Autonomic nervous system]], [[Precision medicine]], [[Homocysteine]], [[Testosterone]], [[Insulin resistance]], [[Methylation]], [[Emotional connection]], [[Lifestyle medicine]], [[Sexual desire]]

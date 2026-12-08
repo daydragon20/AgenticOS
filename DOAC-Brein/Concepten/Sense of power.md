@@ -21,4 +21,4 @@ afleveringen: 1
 - Rechtop zitten kun je kinderen beter leren als teken van respect voor zichzelf dan voor anderen: het maakt minder defensief en geeft de moed om jezelf onder ogen te zien. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `1:01:08`
 
 ## Verwant
-[[Facial feedback]], [[Habit]], [[Depression]], [[Trust]], [[Embodied cognition]], [[Negotiation]], [[Bystander intervention]], [[Relaxation response]], [[Nudge]], [[Authenticity]], [[Culture]], [[Leadership]], [[Self-perception theory]], [[Behavioral approach system]], [[Longevity]]
+[[Surge capacity]], [[Behavioral approach system]], [[Upward spiral]], [[Habit]], [[Status]], [[Attraction]], [[Self-perception theory]], [[Stress]], [[Workplace]], [[Trust]], [[Leadership]], [[Public speaking]], [[Imposter syndrome]], [[Posttraumatic stress disorder]], [[Bullying]]

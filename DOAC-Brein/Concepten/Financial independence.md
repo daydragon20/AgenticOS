@@ -1,21 +1,24 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Financial independence
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ze zocht vanaf 15 financiële onafhankelijkheid als ontsnapping. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]]
 - Genoeg vermogen en inkomen om niet meer te hoeven werken voor geld; vaak gerelateerd aan FIRE. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
 - Een spectrum: elke bespaarde dollar geeft meer keuzevrijheid, van volledig afhankelijk tot niet meer hoeven werken. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
+- Je beleggingen leveren meer op dan je uitgeeft, zodat werk optioneel wordt. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]]
 
 ## Advies
 - **Leer een vaardigheid waarmee je altijd zelf je brood kunt verdienen.** — Zo ben je niet afhankelijk van andermans inkomen of succes. — [[0151 - Dermalogica Founder Building A Billion Dollar Business While Looking Afte]] `03:44`
 - **Bepaal je Coastfire-getal en werk daar naartoe.** — Je kunt dan de baan kiezen die bij je past zonder te sparen voor pensioen. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:35:27`
 - **Spaar elk bedrag, hoe klein ook, als aankoop van onafhankelijkheid.** — Het geeft buffer bij baanverlies of een kapotte auto en geeft vertrouwen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `26:24`
 - **Zoek een doel naast onafhankelijkheid bij vroeg pensioen.** — Vroeg gepensioneerden raken verveeld en gaan terug aan het werk. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `54:20`
+- **Volg de drie regels: vermijd schuld, leef van minder dan je verdient, belegg het overschot.** — Zo bouw je bezit dat voor je werkt en koop je vrijheid. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `00:30`
+- **Spaar een hoog deel van je inkomen, bij voorkeur ongeveer 50%.** — Op die manier bereik je financiële onafhankelijkheid in ongeveer 10 tot 15 jaar, afhankelijk van de markt. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `1:10:00`
 
 ## Inzichten
 - De vroege jaren (scheiding op haar 12e, misbruik van 12 tot 15 door de vriend van haar moeder, een overbeschermende moeder) vormden haar drive om hard te werken en financiële onafhankelijkheid te zoeken als ontsnapping. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `02:36`
@@ -34,9 +37,14 @@ afleveringen: 5
 - Een vriend sloeg sparen over omdat 100 dollar per maand niets kon betekenen; Housel zegt dat 1.200 dollar per jaar precies de onafhankelijkheid is die je mist als je auto kapotgaat of je je baan verliest. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `34:43`
 - Wie vroeg met pensioen gaat, raakt na zes maanden verveeld: je wint onafhankelijkheid maar verliest doel, en vrienden werken nog. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `54:20`
 - Status kan inkomen opleveren en inkomen kan onafhankelijkheid geven, maar de fout is stoppen met wat je leuk vindt; beide mannen willen doorgaan met wat ze graag doen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `2:02:43`
+- De meeste mensen zien geld alleen als iets om mee te kopen. Het kan ook voor je werken: wie een deel van zijn inkomen belegt, koopt zijn vrijheid en hoeft zijn tijd niet meer te ruilen voor loon. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `03:36`
+- Zolang je afhankelijk bent van loon, ben je afhankelijk van wie je betaalt; werk dat optioneel is geeft echte keuzevrijheid. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `05:10`
+- Collins spaarde vanaf het begin de helft van zijn inkomen en ervoer dat niet als ontbering: hij gaf de andere helft uit en vond vrijheid belangrijker dan alles wat hij kon kopen. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `27:31`
+- Financiële onafhankelijkheid check: jaarlijkse uitgaven maal 25 is het benodigde vermogen (4%-richtlijn van Bill Bengen, bevestigd door de Trinity-studie); het is een richtlijn, geen harde regel. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `56:31`
 
 ## Protocollen
 - **Zes maanden buffer opbouwen**: Bepaal je maandelijkse uitgaven → Spaar elke maand wat kan, ook klein → Streef naar zes maanden levensonderhoud → Gebruik het om een goede baan te zoeken als je ontslagen wordt — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `30:30`
+- **Is hij financieel onafhankelijk?**: Bereken je jaarlijkse uitgaven → Vermenigvuldig met 25 → Vergelijk met je belegd vermogen (4% van dat vermogen is wat je kunt opnemen) — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `56:31`
 
 ## Verwant
-[[Purpose]], [[Compound interest]], [[Index fund]], [[Trauma]], [[Courage]], [[Networking]], [[Leadership]], [[Parenting]], [[Cash flow]], [[Grief]], [[Community]], [[Resilience]], [[Relationships]], [[Attachment style]], [[Self-awareness]]
+[[Compound interest]], [[Index fund]], [[Purpose]], [[Mortgage]], [[Happiness]], [[Parenting]], [[Courage]], [[Leadership]], [[Cash flow]], [[Relationships]], [[Trauma]], [[Networking]], [[Resilience]], [[Community]], [[Grief]]

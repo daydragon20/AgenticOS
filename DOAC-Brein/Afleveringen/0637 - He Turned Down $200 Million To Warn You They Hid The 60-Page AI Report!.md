@@ -171,3 +171,9 @@ Soares stelt dat de kans dat superintelligente AI de mensheid uitroeit boven de 
 
 ## Concepten
 [[Superintelligence]], [[AI alignment]], [[Existential risk]], [[Recursive self-improvement]], [[Hyperbolic growth]], [[Black box]], [[Reinforcement learning]], [[Reward hacking]], [[AI containment]], [[Hallucination]], [[Sycophancy]], [[Mathematics]], [[Robotics]], [[Self-sufficiency]], [[Biosecurity]], [[AI arms race]], [[AI governance]], [[Compute]], [[Distillation]], [[AI safety]], [[Collective action]], [[Superintelligence race with China]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Informeer je over AI-risico's]] *(3 afl.)*
+- [[Niet te laat regelen]] *(2 afl.)*
+- [[Belangen van AI-bedrijven doorzien]] *(2 afl.)*
+- [[AI-companions en kwetsbare mensen]] *(2 afl.)*

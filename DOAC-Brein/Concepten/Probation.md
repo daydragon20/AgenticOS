@@ -13,4 +13,4 @@ afleveringen: 1
 - Zijn ervaring in eenzame opsluiting gaf hem een soort PTSD-achtige paranoia: hij weet dat iemand kan beslissen hem terug te sturen en hij niets kan doen. Daardoor is hij nu 'trigger shy', ook voor goede beslissingen. — [[0202 - (EXCLUSIVE) Billy McFarland The Man Behind The Infamous Fyre Festival Dis]] `1:16:41`
 
 ## Verwant
-[[Influencer marketing]], [[Community building]], [[Shortcut]], [[Trauma]], [[Lying]], [[Fraud]], [[Trust]], [[Remorse]], [[Apology]], [[Delegation]], [[Timeline]], [[Team building]], [[Second chance]], [[Powerlessness]], [[Insecurity]]
+[[Accountability]], [[Status]], [[Stress]], [[Delegation]], [[Uncertainty]], [[Lying]], [[Trust]], [[Honesty]], [[Long-term thinking]], [[Self-awareness]], [[Prison]], [[Imposter syndrome]], [[PTSD]], [[Misinformation]], [[Burnout]]

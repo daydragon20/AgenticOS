@@ -247,3 +247,31 @@ De rode draad: rijk worden is vooral saai, automatisch en langdurig. Beleg elke 
 
 ## Concepten
 [[Index fund]], [[Target date fund]], [[Diversification]], [[Dollar cost averaging]], [[Compound interest]], [[Endurance]], [[Automation]], [[Conscious spending plan]], [[Leverage]], [[Deal structuring]], [[Tax avoidance]], [[Buy borrow die]], [[Qualified small business stock]], [[Ownership]], [[Capital allocation]], [[Real estate]], [[Blockchain]], [[Cryptocurrency]], [[Self-custody]], [[Paycheck to paycheck]], [[Financial danger zone]], [[Skill stacking]], [[Niche specialization]], [[Delayed gratification]], [[Dopamine]], [[Lifestyle inflation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eigenaar zijn, niet huurder]] *(5 afl.)*
+- [[Conscious spending plan]] *(3 afl.)*
+- [[Indexfondsen plus cash]] *(6 afl.)*
+- [[Koop geen huis dat je niet draagt]] *(3 afl.)*
+- [[Eén target date fund]] *(2 afl.)*
+- [[Geen status op krediet kopen]] *(3 afl.)*
+- [[Compound-interestcalculator]] *(2 afl.)*
+- [[Beleggingsrekening niet aanspreken]] *(2 afl.)*
+- [[Geld trekt verkeerde mensen aan]] *(2 afl.)*
+- [[Goed belastingadvies inwinnen]] *(3 afl.)*
+- [[Klein beginnen met crypto]] *(2 afl.)*
+- [[Beperkte periode constructief gebruiken]] *(2 afl.)*
+- [[Vier soorten hefboom]] *(2 afl.)*
+- [[Beleggingen zelden controleren]] *(2 afl.)*
+- [[Geautomatiseerde rekeningstructuur]] *(2 afl.)*
+- [[Conservatief rendement]] *(2 afl.)*
+- [[Geldstroom automatiseren (2)]] *(2 afl.)*
+- [[Geen rendement najagen]] *(2 afl.)*
+- [[Leverage maakt slimme mensen failliet]] *(2 afl.)*
+- [[Beloning als deel van opbrengst]] *(2 afl.)*
+- [[Whiteboard van je unfair bet]] *(2 afl.)*
+- [[Skills plus geld]] *(2 afl.)*
+- [[Hardwarewallet voor bewaring]] *(2 afl.)*
+- [[Uit loon-tot-loon komen]] *(2 afl.)*
+- [[Automatisch maandelijks beleggen]] *(2 afl.)*
+- [[Deals maken en verkopen leren]] *(2 afl.)*

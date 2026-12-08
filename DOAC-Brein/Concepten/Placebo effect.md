@@ -26,4 +26,4 @@ afleveringen: 4
 - Evangelische genezingsshows hebben een lelijke kant: afhankelijke mensen met ernstige aandoeningen komen terug zonder echte hulp, er is geen nazorg, wel een infrastructuur voor donaties. — [[0212 - Derren Brown UNLOCK The Secret Power Of Your Mind!]] `59:02`
 
 ## Verwant
-[[Habit]], [[Anxiety]], [[Gratitude]], [[Curiosity]], [[Mental health]], [[Trauma]], [[Motivation]], [[Psychedelics]], [[Breathwork]], [[Default mode network]], [[Depression]], [[Neuroplasticity]], [[Immersive journalism]], [[Awe]], [[Meditation]]
+[[Habit]], [[Anxiety]], [[Curiosity]], [[Mental health]], [[Gratitude]], [[Motivation]], [[Trauma]], [[Systems thinking]], [[Psychedelics]], [[Meditation]], [[Rumination]], [[Psilocybin]], [[Social change]], [[Adenosine]], [[Neuroplasticity]]

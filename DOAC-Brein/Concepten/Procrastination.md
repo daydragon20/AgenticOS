@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 20
 ---
 # Procrastination
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Overdenken en alle antwoorden willen voor je begint is het grootste risico bij starten. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -18,6 +18,8 @@ afleveringen: 18
 - Uitstellen is een manier om psychologisch ongemak van een taak te ontlopen, geen tijdbeheersprobleem. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]]
 - Gematigd uitstellen kan creativiteit verhogen via incubatie en afstand, maar alleen als je intrinsiek gemotiveerd bent; vaak ontwijk je negatieve emoties, niet de moeite zelf. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 - Uitstelgedrag komt door een mentale barrière; los het op door klein te beginnen (20 minuten). — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- Uitstellen van onprettige taken uit voorkennis van dreiging; verminderen door je gevoel van morgen te voorspellen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]]
+- Uitstelgedrag, volgens Williamson meestal door een slecht omschreven volgende actie of een ontbrekende vaardigheid. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]]
 - Bij artiesten vooral angst om te publiceren; hoe langer je wacht, hoe zwaarder de verwachting wordt. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -44,6 +46,9 @@ afleveringen: 18
 - **Gebruik gematigd uitstel voor creatief werk.** — Incubatie en afstand verhogen creativiteit. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `15:04`
 - **Beperk onderzoek en begin snel met gerichte oefening.** — De vaardigheid ontstaat in oefening. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:49:38`
 - **Begin uitstelwerk met 20 minuten.** — Je overwint de energiebarrière en je brein werkt 's nachts door. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `48:19`
+- **Voorspel hoe je je morgen over een gevreesde taak voelt en doe het nu.** — Het breekt uitstelgedrag en bouwt zelfvertrouwen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `34:04`
+- **Vraag bij de start van elke dag: als ik maar één ding kon bereiken, wat zou het zijn?** — Je doet anders alles wat niet hoeft om die ene taak te vermijden. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `52:20`
+- **Bij uitstellen: definieer de volgende fysieke actie, en als je niet weet hoe, zoek hulp.** — Uitstellen komt door een onduidelijke actie of ontbrekende vaardigheid. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `54:24`
 
 ## Inzichten
 - Steven: het grootste risico bij een bedrijf of podcast is dat je nooit begint en denkt dat je alle antwoorden vooraf nodig hebt. Hij begon op zijn 18e zonder geld en googelde drie maanden hoe je een website bouwt. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `1:05:40`
@@ -88,6 +93,10 @@ afleveringen: 18
 - Doe slechts genoeg onderzoek voor context en begin dan met gerichte oefening; de vaardigheid ontstaat in oefenen, niet in onderzoeken. Veel mensen blijven in onderzoek hangen uit ongemak. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:49:06`
 - Uitstelgedrag komt door een energiebarrière; omzeil die door 20 minuten te beginnen met een timer. Slaap erop: je brein werkt de lijst onbewust door en je bouwt de volgende dag voort. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `48:19`
 - Onwetendheid kan helpen: had Bartlett op zijn 18e geweten hoe zwaar ondernemen zou zijn, dan was hij misschien nooit begonnen. Uitstelgedrag is het vermijden van psychologisch ongemak. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `57:26`
+- Uitstelgedrag komt doordat je de gevreesde taak nu veel erger inschat dan je morgen zult voelen; de dag erna is het gevoel meestal 2-3 op 10. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `34:35`
+- Mensen doen alles wat niet hoeft om de ene grote, enge taak te vermijden en nemen jaren ongemak voor lief om een paar dagen pijn te ontlopen. Uitstel is vermijding van ongemak. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `52:20`
+- Uitstellen heeft twee hoofdoorzaken: je weet niet wat je moet doen (slecht gedefinieerde volgende actie) of je weet het wel maar niet hoe (vaardigheidsprobleem). Beide zijn simpel op te lossen. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `53:52`
+- Uitstellen kan ook voortkomen uit angst wat je over jezelf leert. Nooit proberen betekent nooit falen; cynisme is een comfortabele vorm van vermijding en wordt 'pragmatisme' genoemd. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `59:34`
 - Perfectionisten werken door omdat het beter moet worden (Tom Petty werkte 2,5 jaar aan Wildflowers); uitstellers wachten uit angst om te publiceren en hoe langer ze wachten, hoe zwaarder de verwachting. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:27:29`
 
 ## Protocollen
@@ -96,6 +105,8 @@ afleveringen: 18
 - **51%-besluitregel**: Verzamel de beste informatie die je kunt krijgen → Wacht niet op 100% zekerheid → Besluit bij ongeveer 51% → Wees in vrede met het beste dat je deed → Draai het besluit eventueel terug als je binnen enkele maanden ziet dat het fout was — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]] `01:29:03`
 - **Zorgtijd**: Schrijf de zorg of sensatie op een briefje → Ga direct terug naar de taak → Plan zorgtijd in je agenda → Bekijk de briefjes en besluit wat echt aandacht nodig heeft — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `20:37`
 - **20-minuten-methode tegen uitstelgedrag**: Zet een timer op 20 minuten. → Begin klein, bijvoorbeeld door een lijst te maken. → Stop als de timer afgaat. → Slaap erover; ga de volgende dag opnieuw 20 minuten verder. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `48:19`
+- **Fast-forward je gevoel (uitstel overwinnen)**: Kies de taak die je uitstelt (bijv. een slecht nieuws-telefoontje). → Zet een wekker over 24 uur en schrijf op hoe bang je er nu voor bent (1-10). → Doe de taak nu. → Beoordeel de volgende dag hoe je je voelt; meestal 2-3, wat je brein leert dat het meevalt. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `34:04`
+- **Uitstelstoring oplossen**: Bepaal de ene grote taak van vandaag → Definieer de volgende fysieke actie → Weet je niet hoe: zoek hulp (tool, expert, vriend) → Vier de kleine stap als overwinning — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `52:20`
 
 ## Verwant
-[[Purpose]], [[Authenticity]], [[Social media]], [[Decision making]], [[Creativity]], [[Regret]], [[Communication]], [[Perspective]], [[Resilience]], [[Sleep]], [[Perfectionism]], [[Mindfulness]], [[Leadership]], [[Anxiety]], [[Burnout]]
+[[Purpose]], [[Authenticity]], [[Decision making]], [[Social media]], [[Creativity]], [[Sleep]], [[Perspective]], [[Resilience]], [[Communication]], [[Regret]], [[Perfectionism]], [[Imposter syndrome]], [[Leadership]], [[Burnout]], [[Relationships]]

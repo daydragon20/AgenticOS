@@ -36,4 +36,4 @@ afleveringen: 4
 - **Tweede gesprek met iemand die getriggerd raakt**: Stop het eerste gesprek met 'we laten het, we praten er later over' → Kies een rustig moment → Open met een frame: 'ik wil het hebben over wat we maandag bespraken; ik wil niets oplossen maar begrijpen waar je vandaan komt' → Vraag toestemming ('kunnen we dat doen?') — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `56:29`
 
 ## Verwant
-[[Trauma]], [[Carrière]], [[Attachment style]], [[Gratitude]], [[ADHD]], [[People pleasing]], [[Dopamine]], [[Amygdala]], [[Parenting]], [[Teambuilding]], [[Vooroordeel]], [[Identiteit]], [[Veiligheid]], [[Therapie]], [[Intentie versus impact]]
+[[Trauma]], [[Carrière]], [[Attachment style]], [[ADHD]], [[People pleasing]], [[Gratitude]], [[Parenting]], [[Amygdala]], [[Dopamine]], [[Geld]], [[Controle]], [[Ouderlijke invloed]], [[Geluk]], [[Mentale gezondheid]], [[Impostersyndroom]]

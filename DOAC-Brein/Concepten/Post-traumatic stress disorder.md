@@ -13,4 +13,4 @@ afleveringen: 1
 - Haar partner had hypervigilantie en onbehandelde PTSS uit zijn tijd als paramedicus in het Israëlische leger (pas 20 jaar later gediagnosticeerd); zijn zorg om zijn kinderen draaide om in de overtuiging dat de kinderen beter af waren zonder hem. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `27:59`
 
 ## Verwant
-[[Hedonic adaptation]], [[Ageism]], [[Creativity]], [[Career]], [[Persuasion]], [[Delegation]], [[Skincare]], [[Authenticity]], [[Meditation]], [[Work-life balance]], [[Personalisation]], [[Lymphatic drainage]], [[Grief]], [[Success]], [[Customer retention]]
+[[Meditation]], [[Career]], [[Suicide]], [[Delegation]], [[Personalisation]], [[Sunscreen]], [[Relapse]], [[Imposter syndrome]], [[Success]], [[Ageism]], [[Work-life balance]], [[Fundraising]], [[Perseverance]], [[Authenticity]], [[Brand mission]]

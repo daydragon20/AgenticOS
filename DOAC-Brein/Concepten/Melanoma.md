@@ -13,4 +13,4 @@ afleveringen: 1
 - Richard Weller's UK Biobank-studie (ruim 300 duizend mensen) vond geen hoger melanoomrisico bij meer zon, wel lagere sterfte buiten huidkanker; zijn opinie in het Journal of Investigative Dermatology heet 'Sunlight: Time for a Rethink'. ⚠️ — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `50:15`
 
 ## Verwant
-[[Cold exposure]], [[NEWSTART]], [[Forgiveness]], [[Infrared light]], [[Vitamin D]], [[Phytoncides]], [[Green space]], [[Longevity]], [[Mitochondria]], [[Melatonin]], [[Seasonal affective disorder]], [[Oxidative stress]], [[Faith]], [[Sauna]], [[Dementia]]
+[[Melatonin]], [[Sauna]], [[Air quality]], [[Sunlight]], [[Fever]], [[Photobiomodulation]], [[Infrared light]], [[Blue light]], [[Phytoncides]], [[Faith]], [[Mitochondria]], [[Oxidative stress]], [[Vitamin D]], [[Seasonal affective disorder]], [[Interferon]]

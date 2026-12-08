@@ -17,4 +17,4 @@ afleveringen: 1
 - Er zijn ongeveer 27 fysieke vereisten waarmee de meeste dingen waar mensen van houden mogelijk zijn; wensen worden uitgesplitst in specifieke bewegingspatronen. ⚠️ — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `09:56`
 
 ## Verwant
-[[Alcohol]], [[Strength training]], [[Visceral fat]], [[Marginal decade]], [[Dunning-Kruger effect]], [[Testosterone]], [[Insulin resistance]], [[Muscle mass]], [[Grip strength]], [[Estrogen]], [[Protein]], [[Bone density]], [[Dynamic neuromuscular stabilization]], [[Injury prevention]], [[Osteoporosis]]
+[[Osteoporosis]], [[Injury prevention]], [[Healthspan]], [[Bone density]], [[Heart rate recovery]], [[Testosterone]], [[Insulin resistance]], [[Zone 2]], [[Muscle mass]], [[Fuel partitioning]], [[VO2 max]], [[Marginal decade]], [[Electrolytes]], [[Aromatization]], [[Grip strength]]

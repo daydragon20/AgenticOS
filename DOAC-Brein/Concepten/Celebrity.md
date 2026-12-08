@@ -14,4 +14,4 @@ afleveringen: 2
 - Haar bekendheid hielp haar de kamer in te komen bij retailers, maar werkte ook tegen: men dacht aan 'weer een celebrity-lijn' en sommige retailers zagen geen noodzaak in producten voor krullend en afrohaar. Boots snapte het meteen. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]] `35:54`
 
 ## Verwant
-[[Self-acceptance]], [[Work-life balance]], [[Passion]], [[Parenting]], [[Social media]], [[Deathbed regret]], [[Short-term focus]], [[Fear of failure]], [[Competitiveness]], [[Relentlessness]], [[Family business]], [[Anxiety]], [[Post-achievement emptiness]], [[Success]], [[Boxing business]]
+[[Parenting]], [[Passion]], [[Self-acceptance]], [[Work-life balance]], [[Social media]], [[Fear of failure]], [[Competitiveness]], [[Short-term focus]], [[Relentlessness]], [[Self-awareness]], [[Success]], [[Chaos as stability]], [[Family business]], [[Anxiety]], [[Boxing business]]

@@ -94,4 +94,4 @@ afleveringen: 22
 - **Een drukke persoon goed benaderen**: Doe onderzoek naar de persoon → Maak je vraag specifiek en passiegedreven → Erken dat de persoon weinig tijd heeft → Overweeg een spraakbericht → Neem het voordeel van de twijfel als iets onhandig overkomt — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `1:17:00`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Communication]], [[Entrepreneurship]], [[Parenting]], [[Purpose]], [[Relationships]], [[Mentorship]], [[Self-awareness]], [[Gratitude]], [[Motivation]], [[Mental health]], [[Product-market fit]], [[Authenticity]], [[Culture]]
+[[Resilience]], [[Leadership]], [[Communication]], [[Entrepreneurship]], [[Parenting]], [[Purpose]], [[Relationships]], [[Mentorship]], [[Self-awareness]], [[Gratitude]], [[Motivation]], [[Mental health]], [[Product-market fit]], [[Competition]], [[Culture]]

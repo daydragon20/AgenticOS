@@ -185,3 +185,19 @@ Lewis Capaldi vertelt hoe zijn succes hem juist onzekerder maakte: zijn angst en
 
 ## Concepten
 [[Health anxiety]], [[Panic attack]], [[Anticipatory anxiety]], [[Anxiety]], [[Cognitive behavioural therapy]], [[Catastrophizing]], [[Therapy]], [[Impostor syndrome]], [[Fame]], [[Self-deprecation]], [[Tourette syndrome]], [[Deliberate practice]], [[Authenticity]], [[Songwriting]], [[Overjustification effect]], [[Social media]], [[Hedonic adaptation]], [[Alcohol]], [[Emotional avoidance]], [[Dating]], [[Boundaries]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Onvoltooibaar doel kiezen]] *(3 afl.)*
+- [[Therapie volhouden]] *(5 afl.)*
+- [[Hoe angst werkt]] *(3 afl.)*
+- [[Angst serieus nemen en herkaderen]] *(3 afl.)*
+- [[Wat is het ergste dat kan gebeuren]] *(4 afl.)*
+- [[Jezelf blijven online]] *(3 afl.)*
+- [[Stel geluk niet uit]] *(4 afl.)*
+- [[Per decennium andere taak]] *(4 afl.)*
+- [[Niet wachten op crisis]] *(3 afl.)*
+- [[Hobby professionaliseren]] *(3 afl.)*
+- [[Veel oefenen voor publiek]] *(3 afl.)*
+- [[Eerlijk en authentiek daten]] *(3 afl.)*
+- [[Kalm bij een aanval]] *(2 afl.)*
+- [[Nee zeggen en op tijd sorry]] *(2 afl.)*

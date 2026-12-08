@@ -14,4 +14,4 @@ afleveringen: 1
 - Als je alles onder ogen ziet (conflicterende waarheden) is dat een vorm van wijsheid; alleen met eerlijkheid over risico's krijg je de energie en betrokkenheid van iedereen. Niemand heeft de antwoorden; hij schreef het boek om te zeggen 'bewijs dat ik ongelijk heb'. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `44:25`
 
 ## Verwant
-[[Open source]], [[Autonomous weapons]], [[Race condition]], [[Choke points]], [[Universal basic income]], [[Precautionary principle]], [[Public benefit corporation]], [[Transhumanism]], [[Proliferation]], [[Cybersecurity]], [[Superintelligence]], [[Containment]], [[Scaling laws]], [[Energy]], [[Quantum computing]]
+[[Mutually assured destruction]], [[Radical abundance]], [[Unemployment]], [[Precautionary principle]], [[Race condition]], [[Synthetic pathogens]], [[Public benefit corporation]], [[Quantum computing]], [[Containment]], [[Existential risk]], [[Autonomous weapons]], [[Transhumanism]], [[Regulation]], [[Proliferation]], [[Omni-use technology]]

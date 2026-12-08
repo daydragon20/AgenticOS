@@ -156,3 +156,12 @@ Carragher legt uit dat zijn succes minder uit talent dan uit karakter, mentale k
 
 ## Concepten
 [[Winner mindset]], [[Mental toughness]], [[Character]], [[Perfectionism]], [[Rumination]], [[Sports psychology]], [[Fear of failure]], [[Complacency]], [[Accountability]], [[Excuses]], [[Resilience]], [[Leadership]], [[Management style]], [[Delegation]], [[Halo effect]], [[Team culture]], [[High performance low maintenance]], [[Imposter feelings]], [[Fatherhood]], [[Emotional expression]], [[Compartmentalization]], [[Deliberate practice]], [[Communication]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Leiderschap versus management]] *(3 afl.)*
+- [[Excuses en gemiste kansen]] *(2 afl.)*
+- [[Sterktes benutten, rest delegeren]] *(2 afl.)*
+- [[Elegant vertrekken en leiden]] *(2 afl.)*
+- [[Gezonde angst en gevaarcheck]] *(2 afl.)*
+- [[Erbij zijn bij de baby]] *(2 afl.)*
+- [[Zelfgenoegzaamheid doodt succes]] *(2 afl.)*

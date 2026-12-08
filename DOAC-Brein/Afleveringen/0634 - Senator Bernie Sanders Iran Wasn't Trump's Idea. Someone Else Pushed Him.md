@@ -156,3 +156,9 @@ Sanders stelt dat de VS een rijk land is waar 60% van de mensen van loon naar lo
 
 ## Concepten
 [[Wealth tax]], [[Medicare for All]], [[Campaign finance]], [[Income inequality]], [[Oligarchy]], [[Artificial intelligence]], [[Superintelligence]], [[Automation]], [[Minimum wage]], [[Corporate media]], [[Populism]], [[Scandinavian model]], [[Democracy]], [[Presidential veto]], [[Privacy]], [[Healthcare]], [[Lobbying]], [[Billionaire]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Beoordeel op inhoud, niet uitstraling]] *(2 afl.)*
+- [[Houding tegenover AI-bedrijven]] *(2 afl.)*
+- [[Macht en miljardairs in de AI-race]] *(2 afl.)*
+- [[Voorzichtig met nieuwe technologie]] *(2 afl.)*

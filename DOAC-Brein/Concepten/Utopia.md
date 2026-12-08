@@ -15,4 +15,4 @@ afleveringen: 1
 - Als productie vrijwel gratis is, kunnen miljardairs elk jacht krijgen en toch stoppen met schade doen; het is een kwestie van de elite overtuigen, niet van schaarste. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:54:14`
 
 ## Verwant
-[[Prosperity]], [[AI governance]], [[Minimum energy principle]], [[AI jobs]], [[Intelligence explosion]], [[Surveillance]], [[Truth]], [[Meaning]], [[Mutually assured prosperity]], [[Autonomous weapons]], [[Critical thinking]], [[Universal basic income]], [[Leadership]], [[Mindfulness]], [[Self-evolving AI]]
+[[AI platforms]], [[Invention of more]], [[Surveillance]], [[Accountability]], [[Meditation]], [[Meaning]], [[Robotics]], [[Leadership]], [[Entropy]], [[Self-awareness]], [[Journaling]], [[AGI]], [[Future]], [[Mutually assured prosperity]], [[Intelligence explosion]]

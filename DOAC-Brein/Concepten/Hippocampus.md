@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 7
 ---
 # Hippocampus
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zeepaardvormig hersengebied in de temporaalkwab voor geheugen en navigatie; een van de eerste gebieden die bij Alzheimer aftakelen. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]]
@@ -12,6 +12,8 @@ afleveringen: 5
 - Hersengebied voor geheugen, stemming en ruimtelijk inzicht dat dagelijks nieuwe stamcellen aanmaakt; krimpt door alcohol, marihuana en cortisol. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
 - De 'uitschakelaar' van de stressreactie; bij gestreste kinderen is die volgens haar klein terwijl de amygdala groot is. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
 - Hersengebied voor leren en geheugen dat vanaf ± 50 jaar met 1-2% per jaar krimpt, maar met aerobe training kan groeien. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
+- Hersendeel (één per hemisfeer) voor leren en geheugen; werkt goed als de amygdala kalm is. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]]
+- Geheugencentrum dat als eerste krimpt bij Alzheimer; kan groeien door consequent trainen. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
 
 ## Advies
 - **Combineer beweging met een cognitieve uitdaging.** — Beweging plus denkwerk geeft een groter effect op het brein dan elk afzonderlijk; evolutionair hoort navigatie bij bewegen. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `20:47`
@@ -34,6 +36,8 @@ afleveringen: 5
 - Bij gestreste kinderen groeit de amygdala (aan-schakelaar) te groot terwijl de hippocampus (uit-schakelaar) klein blijft: gas zonder rem, wat gedragsproblemen en agressie op school oplevert. ⚠️ — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `05:22`
 - In een studie bij ± 60-plussers zorgde een jaar aerobe training (3x per week 30 min op 70-75% maximale hartslag) dat de hippocampus 1-2% groeide, terwijl de rekoefeningen-controlegroep 1-2% kromp. Het is dus nooit te laat om te beginnen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `42:57`
 - Mensen met een hoge-normale bloedglucose hadden meer hippocampusatrofie dan mensen met een lage-normale glucose. Zelfs binnen het normale bereik doet glucose dus hersenschade. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:15:40`
+- De amygdala scant constant of je veilig bent; zijn ze kalm, dan kunnen hippocampus en gyrus cinguli leren en focussen. Elke vaardigheid bestaat doordat er hersencellen zijn die die functie uitvoeren. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `46:04`
+- Spieren geven bij samentrekking myokines af. Irisine helpt BDNF zich uit te drukken en nieuwe neuronen in de hippocampus te laten groeien; IL-6 werkt bij training ontstekingsremmend en remt tumorgroei. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `18:09`
 
 ## Verwant
-[[Alcohol]], [[Depression]], [[Alzheimer's disease]], [[Dementia]], [[Sleep]], [[Anxiety]], [[Exercise]], [[Social connection]], [[Neurogenesis]], [[BDNF]], [[Mediterranean diet]], [[Sedentary behavior]], [[Dopamine]], [[Neuroplasticity]], [[Meditation]]
+[[Sleep]], [[Alzheimer's disease]], [[Alcohol]], [[Sedentary behavior]], [[BDNF]], [[Depression]], [[Dementia]], [[Amygdala]], [[Neuroplasticity]], [[Anxiety]], [[Dopamine]], [[Exercise]], [[Omega-3]], [[Trauma]], [[Vitamin D]]

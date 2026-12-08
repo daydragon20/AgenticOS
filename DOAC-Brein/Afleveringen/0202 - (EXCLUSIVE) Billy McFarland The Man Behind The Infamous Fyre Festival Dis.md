@@ -163,3 +163,10 @@ Billy McFarland vertelt hoe een obsessieve drang om zichzelf en zijn investeerde
 
 ## Concepten
 [[Need for validation]], [[Lying]], [[Fraud]], [[Trust]], [[Anxiety]], [[Stress]], [[Impatience]], [[Insecurity]], [[Imposter syndrome]], [[Solitary confinement]], [[PTSD]], [[Prison]], [[Probation]], [[Restitution]], [[Second chance]], [[Delegation]], [[Self-awareness]], [[Marketing]], [[Influencer marketing]], [[Crisis management]], [[Shortcut]], [[Mental health]], [[Honesty]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gedupeerden compenseren]] *(4 afl.)*
+- [[Stresssignalen serieus nemen]] *(3 afl.)*
+- [[Niet direct op crisis reageren]] *(3 afl.)*
+- [[Vertrouwen via trots]] *(2 afl.)*
+- [[Liegen en reptielmodus vergroten schade]] *(2 afl.)*

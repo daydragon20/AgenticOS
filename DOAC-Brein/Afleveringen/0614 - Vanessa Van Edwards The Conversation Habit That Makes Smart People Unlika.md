@@ -224,3 +224,19 @@ Gesprekken volgen een blauwdruk van drie niveaus (Dan McAdams): algemene feiten,
 
 ## Concepten
 [[Conversation]], [[Small talk]], [[Conversation levels]], [[Information gap]], [[Dream building]], [[Dream killing]], [[Self-narrative]], [[Redemption narrative]], [[Contamination narrative]], [[Locus of control]], [[Archetype]], [[Luck]], [[Curiosity]], [[Warmth and competence]], [[Charisma]], [[Introversion]], [[Loneliness]], [[Active listening]], [[Eye contact]], [[Peak-end effect]], [[Behavioral interviewing]], [[Vulnerability]], [[Artificial intelligence]], [[Vocal tone]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Betere begroetingsvragen]] *(3 afl.)*
+- [[Signalen van de ander lezen]] *(2 afl.)*
+- [[Niveaus van intimiteit en gesprek]] *(2 afl.)*
+- [[Geen geveinsde zelfverzekerdheid]] *(3 afl.)*
+- [[Niet te snel of te diep]] *(3 afl.)*
+- [[Dankbaarheid niet afdwingen]] *(2 afl.)*
+- [[Narratieven en hints lezen]] *(2 afl.)*
+- [[Luistercues tonen]] *(2 afl.)*
+- [[Zestig tot zeventig procent oogcontact]] *(2 afl.)*
+- [[Waardering hardop uitspreken]] *(2 afl.)*
+- [[Voorbereiding op belangrijke ontmoetingen]] *(2 afl.)*
+- [[Kwetsbaarheid en zekerheid doseren]] *(2 afl.)*
+- [[Vragen stellen en antwoorden voorbereiden]] *(2 afl.)*
+- [[Warmte en competentie]] *(2 afl.)*

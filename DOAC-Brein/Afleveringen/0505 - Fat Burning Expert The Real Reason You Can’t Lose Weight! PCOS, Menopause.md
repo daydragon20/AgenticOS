@@ -264,3 +264,19 @@ Aragon pleit voor evidence-based eten en trainen: wie vet kwijt wil of spier wil
 
 ## Concepten
 [[Protein]], [[Protein distribution]], [[Muscle protein synthesis]], [[Hypertrophy]], [[Resistance training]], [[Caloric deficit]], [[NEAT]], [[Metabolic adaptation]], [[Diet break]], [[Weight loss plateau]], [[Collateral fattening]], [[Intermittent fasting]], [[Autophagy]], [[Ketogenic diet]], [[Carnivore diet]], [[Creatine]], [[PCOS]], [[Insulin resistance]], [[Visceral fat]], [[Menopause]], [[Hormone replacement therapy]], [[Muscle memory]], [[Artificial sweeteners]], [[Glycemic index]], [[Added sugar]], [[Discretionary calories]], [[GLP-1 agonist]], [[Priority]], [[Alcohol addiction]], [[Training to failure]], [[Microbiome]], [[Happiness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Basis weekbeweging]] *(16 afl.)*
+- [[Afvallen via voeding, sport als aanvulling]] *(15 afl.)*
+- [[Eiwit bij elke maaltijd]] *(10 afl.)*
+- [[Te weinig eten stopt menstruatie]] *(8 afl.)*
+- [[Eten en training voor spiermassa]] *(8 afl.)*
+- [[Dagelijkse limiet toegevoegde suiker]] *(6 afl.)*
+- [[Calorieën beperken als hulpmiddel]] *(5 afl.)*
+- [[Aanpak bij PCOS]] *(4 afl.)*
+- [[Fruitkeuze op glucosepiek]] *(2 afl.)*
+- [[Dieetpauzes en cycli]] *(2 afl.)*
+- [[Geleidelijk stoppen met GLP-1]] *(3 afl.)*
+- [[Creatine laden en onderhoud]] *(3 afl.)*
+- [[Energiebalans in en uit]] *(2 afl.)*
+- [[Osteoporose door overtraining]] *(2 afl.)*

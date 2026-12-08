@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 35
+afleveringen: 37
 ---
 # Focus
 
-*Komt voor in 35 aflevering(en).*
+*Komt voor in 37 aflevering(en).*
 
 ## Hoe gasten het zien
 - Minder projecten goed uitvoeren in plaats van steeds nieuwe starten: meer is niet altijd meer. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]]
@@ -23,6 +23,8 @@ afleveringen: 35
 - Leer nee zeggen; een vroege investeerder adviseerde dat bij vier mensen en weinig middelen. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
 - Het in het hier en nu verenigen van geest en lichaam, zoals bij het breken van een steen. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]]
 - Een krachtvermenigvuldiger: dubbel inzetten op een klein aantal dingen en de ruis van anderen en van binnen negeren. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
+- Eén ding kiezen en 100 procent afmaken in plaats van 17 dingen half doen; dat ene ding opent de deuren naar de rest. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
+- Je ervaart het leven waar je aandacht aan geeft; wie zijn focus niet stuurt, reageert. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]]
 - Samen met geduld de blijvende concurrentievoordelen omdat ze anti-menselijk zijn. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - Maak één ding twee keer zo goed in plaats van tien dingen 10% beter; spreiding verdunt. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]]
 - Neumann zegt dat focus zijn zwakte is; hij is een creator en heeft mensen nodig die nee zeggen. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
@@ -68,6 +70,7 @@ afleveringen: 35
 - **Zeg nee en blijf gefocust op je klanten.** — Focus was een kernles van een vroege investeerder. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:49:00`
 - **Raak niet aan wat je aantrekt of afstoot terwijl je naar je doel gaat.** — Elke golf trekt energie van je doel. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:09:29`
 - **Doe weinig dingen heel goed en huur experts in voor de rest.** — Niemand is overal goed in. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:29:05`
+- **Maak af wat je begint voor je iets nieuws start.** — Wie steeds stopt voor een nieuw idee, maakt nooit iets af en bouwt niets op. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `44:33`
 - **Wees uitzonderlijk in één gebied en blijf in je baan.** — Iedereen heeft de beste ter wereld direct beschikbaar; middelmatig verliest. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:07:11`
 - **Concentreer je energie en bewaak je tijd.** — Verspreiding is de hoofdoorzaak van het mislukken van succesvolle bedrijven; onderhoud wordt altijd onderschat. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:09:17`
 - **Kill wat een matig succes is en ga door.** — Voorkomt verspreiding en afleiding. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:10:51`
@@ -154,6 +157,10 @@ afleveringen: 35
 - Ideeën blijven waardeloos als ze alleen in je hoofd bestaan; Emma belde honderden keren, stuurde brieven en bracht ze persoonlijk rond bij PR-bureaus in de West End. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `12:12`
 - Crises komen door duizend sneetjes; het probleem is dat je zo diep in het werk zit dat je niet kunt uitzoomen. Wees je bewust en zorg voor mensen en een gewoonte die perspectief geven. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `47:04`
 - Emma zegt dat ze maar weinig dingen doet: ze is geobsedeerd door de klant en een set producten en brengt ze snel bij hen. Doe weinig dingen heel goed en zoek experts voor de rest door veel vragen te stellen. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:29:05`
+- Veel dingen tegelijk doen vergroot de kans op succes niet; het is andersom. Wie 17 projecten noemt waarvan er geen werkt, stopt steeds voor iets nieuws en maakt niets af. Eén ding afmaken geeft je iets om te analyseren, te verbeteren of te verlaten. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `44:03`
+- Diepe expertise in één ding fungeert als sleutel tot andere kamers (Steven noemt het T-shaped). Voor Hart was die sleutel zichzelf als ster; die opende investeren, productie en merken. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `45:34`
+- Wie een tegenslag meemaakt, maakt per moment drie keuzes: waar je op focust, welke betekenis je geeft en wat je doet. Robbins en zijn vader beleefden dezelfde Thanksgiving-gift totaal anders door andere focus en betekenis. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `06:12`
+- Mensen deleten, vervormen en generaliseren; als je je focus niet stuurt, reageer je alleen. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `06:42`
 - Hij laat zijn agent pas contact opnemen wanneer een club 95% zeker wil tekenen, om zijn focus niet te verliezen aan iets dat hij niet kan beheersen. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `15:00`
 - Focus en geduld zijn blijvende concurrentievoordelen precies omdat ze anti-menselijk en anti-Instagram zijn. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `12:51`
 - Consistentie en geduld zijn onzichtbaar voor anderen: je moet ze zelf meemaken; mensen zien alleen de gemaakte keuzes, niet de opties die je had. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:01:26`
@@ -176,4 +183,4 @@ afleveringen: 35
 - **Beslissen met beperkte focus**: Lijst wat je afweegt. → Bepaal hoeveel belangrijker elk criterium is en weeg ze niet gelijk. → Kies weinig prioriteiten (twee lijnen, geen vijf). → Verwijder overbodige informatie en trivialiteiten. — [[0162 - Malcolm Gladwell Working From Home Is Destroying Us!]] `1:27:32`
 
 ## Verwant
-[[Parenting]], [[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Mental health]], [[Hiring]], [[Self-awareness]], [[Motivation]], [[Happiness]], [[Career]], [[Product-market fit]], [[Purpose]], [[Relationships]], [[Creativity]], [[Innovation]]
+[[Parenting]], [[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Hiring]], [[Mental health]], [[Self-awareness]], [[Motivation]], [[Happiness]], [[Career]], [[Creativity]], [[Product-market fit]], [[Purpose]], [[Relationships]], [[Identity]]

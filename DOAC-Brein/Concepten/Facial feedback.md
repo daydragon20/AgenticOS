@@ -19,4 +19,4 @@ afleveringen: 2
 - Studie van Barbara Wild: foto's van echt blije mensen verbeterden de stemming van de kijker, foto's van nepglimlachen niet. Eerlijk neutraal is beter dan nepglimlachen. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `17:33`
 
 ## Verwant
-[[Habit]], [[Public speaking]], [[Body language]], [[Confidence]], [[Eye contact]], [[Stress]], [[Attraction]], [[Depression]], [[Trust]], [[Embodied cognition]], [[Negotiation]], [[Bystander intervention]], [[Relaxation response]], [[Nudge]], [[Authenticity]]
+[[Habit]], [[Attraction]], [[Stress]], [[Public speaking]], [[Confidence]], [[Eye contact]], [[Body language]], [[Surge capacity]], [[Behavioral approach system]], [[Upward spiral]], [[Status]], [[Self-perception theory]], [[Workplace]], [[Trust]], [[Leadership]]

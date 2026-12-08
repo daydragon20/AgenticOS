@@ -1,18 +1,38 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 9
 ---
 # Strait of Hormuz
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
+- Smalle zeeweg voor olietransport; een enkele droneaanval maakt tankers terughoudend en drijft de prijzen op. — [[0562 - Are We Trapped In An Unwinnable War With Iran]]
+- Het ongeveer 21 km brede knelpunt in de Perzische Golf waar olie, LNG, kunstmest, helium en zwavel doorheen moeten; wie het controleert kan landen toelaten of weigeren. — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]]
+- Vernauwing waardoor 80 tot 90% van de olie naar Azie gaat; Iran gebruikt een selectieve blokkade als politiek machtsmiddel. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]]
+- Scheepvaartroute waarover Iran invloed heeft en tol kan heffen; een deal waarin Iran dit privilege houdt acht Bremmer waarschijnlijk. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]]
+- Zeer smalle zeestraat (circa 33 km) waardoor een groot deel van de wereldenergie en kunstmestproducten gaat; Iran kan die sluiten door verzekeraars af te schrikken. — [[0578 - WW3 Expert This Could Trigger Global Starvation]]
 - Zeestraat waardoor volgens O'Leary 48% van Chinas energie loopt; blokkade drijft olieprijzen op. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
 - Smalle zee-engte waar ± 20% van de wereldolie doorheen gaat; wie hem controleert heeft geld en militaire macht. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]]
 - Chokepoint dat de Iran-oorlog laat zien als kwetsbaarheid van de Amerikaanse macht. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 - Iran controleert deze zeestraat, goed voor ongeveer 20% van de wereldolie, wat de olieprijzen opdrijft. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]]
 
 ## Inzichten
+- Straat van Hormuz: één droneaanval op een tanker volstaat, omdat bemanningen voor een salaris werken en niet willen sterven; de gevolgen zijn hogere benzineprijzen, inflatie en problemen met betaalbaarheid, wat de binnenlandse politiek raakt. — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `35:29`
+- Olie, kunstmest en helium moeten allemaal door de Straat van Hormuz, een engte van ongeveer 21 km, die binnen bereik van Iraanse wapens ligt. Iran kan zo per land bepalen wie doorgang krijgt. — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `12:56`
+- Olie is geen homogeen product: Venezolaanse olie is bijna teer, olie uit de Golf stroomt als water. Verlies van de ene soort is niet zomaar te vervangen door de andere. — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `20:07`
+- Een aanval van Iran op een Golfstaat veroorzaakt enorme kosten: één Golfautoriteit wordt aangehaald met een verlies van een miljoen per minuut (1,4 miljard per dag) bij sluiting van de luchthaven van Dubai, en Dubai's BBP hangt voor ongeveer 30% af van luchtvaart en toerisme. ⚠️ — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `35:45`
+- De gast verwacht dat de oorlog het Midden-Oosten verenigt in een moslimblok tegen Amerikaanse bases, omdat Soennitische staten hun deal met de VS als mislukt zien na het vernietigen van bases. Dat zou volgens hem stabiliteit geven. ⚠️ — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `56:36`
+- Alles wat bovengronds staat (launchers, schepen) kan de VS binnen dagen vernietigen. Iran heeft zijn drones en raketten diep begraven, waardoor de laatste 10-20% of meer niet te raken is en de aanvallen op schepen in Hormuz doorgaan. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `10:57`
+- De selectieve blokkade van Hormuz geeft Iran politieke macht: India en Japan, die afhankelijk zijn van deze olie, weigeren zich aan Trump te conformeren en distantieren zich van de VS. Verlies van fysieke olietoevoer weegt zwaarder dan hogere prijs. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `17:41`
+- Een grondoorlog zou beginnen aan Irans kust bij de Straat van Hormuz met Marines (amfibisch, Ospreys), met een bruggenhoofd van circa 160 bij 30 kilometer (100 bij 20 mijl) om achter het gebergte te komen en de olievelden te pakken. Pakistan, Afghanistan en Azerbeidzjan vallen als route af. ⚠️ — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `32:25`
+- Nummer een zijn betekent regels dicteren: Iran wil de regels in de Perzische Golf dicteren; de tien punten van Iran (o.a. tol van circa 2 miljoen dollar per schip, opheffing sancties, recht op verrijking, herstelbetalingen) tellen op tot erkenning van Iran als topmacht in de regio. ⚠️ — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `56:48`
+- Er is toch een centrale structuur: Iran gaat van een verklaring van het ministerie naar actie van lokale commandanten, heft tol in de Straat op bevel van de overheid, en stuurde een volledige delegatie met experts naar Islamabad voor 21 uur onderhandelen. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `20:55`
+- Iran is geen winnaar maar een overlever: militair en economisch zwaar beschadigd, al voor de oorlog economisch kapot, met invloed op de Straat als enige troef. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `35:00`
+- Meest waarschijnlijke uitkomst (meer dan 50%): het staakt-het-vuren wordt verlengd, er komen substantiele gesprekken, Iran geeft deels toe op verrijking in ruil voor een bevoorrechte positie in de Straat (tol, noem het herstelbetalingen), en later escorteren Europa en India schepen. Het kernwapenprobleem was volgens Bremmer nooit zo dichtbij: Iran was twee weken van een bom als het materiaal had en ongestoord was. ⚠️ — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `38:41`
+- Alternatief scenario: Trump neemt Kharg-eiland (circa half Manhattan, 90% van Iraanse olie-export, door Centcom ingeschat op 12-15.000 man) om Iran's inkomsten direct af te knijpen; de kans dat hij dit beveelt acht Bremmer ruim onder 50%. ⚠️ — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `41:15`
+- Iran kan de Straat van Hormuz sluiten door te dreigen schepen aan te vallen; verzekeraars weigeren dan dekking. De Golfstaten voeren 20% van de wereldenergie uit plus kunstmestproducten, en importeren 89% van hun voedsel en zijn afhankelijk van ontziltingsinstallaties, dus kwetsbaar voor drones en raketten. ⚠️ — [[0578 - WW3 Expert This Could Trigger Global Starvation]] `15:39`
+- Zijn spelmodel van een Amerikaanse driepuntsstrategie tegen Iran: (1) economisch wurgen via olieblokkade (90% van Irans olie gaat via Kharg-eiland naar China) en tolheffing op Hormuz (circa 2 miljoen per schip), (2) chaos zaaien door etnische minderheden (Baluchis, Koerden) te bewapenen vanuit voorwaartse bases, (3) Teheran uithongeren van water, stroom en voedsel. ⚠️ — [[0578 - WW3 Expert This Could Trigger Global Starvation]] `31:20`
 - O'Leary ziet de oorlog met Iran als beheersbaar: Iran verliest ca. 210 miljoen dollar per dag door de blokkade en China zou onder druk staan omdat 48% van zijn energie door de Straat van Hormuz komt. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:03:47`
 - O'Leary: een toekomstig beheer van de Straat van Hormuz door buurlanden (met tol, zoals Suez/Panama) zou stabiel en goedkoop zijn; hij verwacht dat de olieprijs terug naar ca. 70 gaat. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:02:14`
 - Uygur: de Amerikaanse belangen (open Hormuz, lagere prijzen) zijn te bereiken met een deal zonder atoomwapens, maar hij stelt dat Israël elke vredeskans blokkeert door Libanon te blijven aanvallen. Dit is een sterk politiek standpunt dat O'Leary niet deelt. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:08:32`
@@ -27,4 +47,4 @@ afleveringen: 4
 - Een escalatiefuik ontstaat wanneer een sterke staat een zwakkere aanvalt, tactisch scoort, maar de zwakkere gaat controle krijgen over iets dat hem macht geeft (Iran en de Straat van Hormuz). — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `15:40`
 
 ## Verwant
-[[Geopolitics]], [[Midterm elections]], [[Capitalism]], [[Unemployment]], [[Artificial intelligence]], [[Wealth tax]], [[Suicide terrorism]], [[Air power]], [[Escalation trap]], [[Humanoid robot]], [[Consumer demand]], [[Energy grid]], [[Middle-out economics]], [[Universal basic income]], [[Mixed economy]]
+[[Escalation trap]], [[Artificial intelligence]], [[Midterm elections]], [[Geopolitics]], [[Air power]], [[Suicide terrorism]], [[Capitalism]], [[Universal basic income]], [[Inflation]], [[Balance of power]], [[Unemployment]], [[Horizontal escalation]], [[Sunk cost]], [[Decapitation strike]], [[Political violence]]

@@ -13,4 +13,4 @@ afleveringen: 2
 - Na een aardbeving in Nieuw-Zeeland gaf juist het verhaal van een God die zelf geleden heeft en Jezus uit de dood opwekte de meeste hoop aan mensen die geliefden verloren. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `55:21`
 
 ## Verwant
-[[Role model]], [[Striving]], [[Courage]], [[Emotional regulation]], [[Childhood trauma]], [[Excellence]], [[Running]], [[Validation]], [[Core values]], [[Decompression]], [[PTSD]], [[Sense of purpose]], [[Entitlement]], [[Identity]], [[Masculinity]]
+[[Courage]], [[Role model]], [[Marginal gains]], [[Entitlement]], [[PTSD]], [[Integrity]], [[Childhood trauma]], [[Validation]], [[Emotional regulation]], [[Running]], [[Suicidal ideation]], [[Decompression]], [[Cheerfulness]], [[Identity]], [[Resilience]]

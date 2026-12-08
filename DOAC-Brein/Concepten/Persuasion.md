@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 13
 ---
 # Persuasion
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen overtuigen met woorden, schrijven en cijfers is volgens Nick en Steven de kernvaardigheid in werk en leven. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]]
@@ -14,6 +14,7 @@ afleveringen: 12
 - Actief energie steken in het veranderen van iemands gedrag, via een emotionele boodschap waaromheen de ander zelf een rationele redenering bouwt. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - Uitnodigen in plaats van overtuigen; filter in plaats van dwingen. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
 - Overtuigen werkt via vragen, nieuwsgierigheid en vertrouwen, niet via drukken; mensen veranderen niet van mening in één gesprek. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
+- Mensen beïnvloeden door hen de ster te maken en hun gedachten te anticiperen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]]
 - Plus-plus, plus-min, min-plus, min-min: meer goeds en minder slechts als je het doet, minder goeds en meer slechts als je het niet doet. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 
 ## Advies
@@ -32,6 +33,8 @@ afleveringen: 12
 - **Systematiseer en meet je boodschappen voordat je je advertentiebudget opschaalt.** — Veel bureaus gooien 'spaghetti tegen de muur' zonder systeem. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:00:22`
 - **Nodig mensen uit in plaats van ze te overtuigen.** — Overtuigen toont een tekort; filteren maakt relaties en verkoop duurzaam. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:17:53`
 - **Stel nieuwsgierige vragen over hoe iemand tot zijn overtuiging kwam voordat je je eigen mening deelt.** — Je maakt ruimte in het 'glas' van de ander; pas dan kan nieuwe informatie erbij. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `46:05`
+- **Bereid je voor op alle scenario's (plan A tot Z) voor een belangrijk gesprek, pitch of loonsonderhandeling.** — Als je weet wat de ander denkt, heb je een groot tactisch voordeel. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `07:13`
+- **Pas elke presentatie of pitch aan op de ontvanger en spreek in voordelen voor hem.** — Het gaat altijd over hen, niet over jou. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `16:32`
 - **Gebruik plus-plus, plus-min, min-plus, min-min bij het schrijven van overtuigende tekst.** — Meer goeds en minder slechts maakt actie aantrekkelijker. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:19:25`
 
 ## Inzichten
@@ -66,6 +69,13 @@ afleveringen: 12
 - Iemand overtuigen werkt niet door je kennis in hun glas te gieten: dat loopt over. Door nieuwsgierige vragen (hoe kwam je hierbij, waar leerde je dat) maak je ruimte; pas dan staat de ander open. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `46:05`
 - Meningen veranderen niet in één gesprek maar na honderden gesprekken; jouw boodschap botst met iemands hele opvoeding en identiteit. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `47:40`
 - Je bereikt meer door voor te stellen dat je cliënt fouten heeft gemaakt dan door 100% perfectie te claimen: de jury gelooft de pleiter die imperfectie erkent. Eenmaal waarheidsvertellende wordt je moeilijk te negeren, bijvoorbeeld rechters die weten dat je ook ongunstige jurisprudentie aanlevert. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:33:40`
+- Pearlman leest geen gedachten maar mensen: hij beperkt opties en leest wat je afgeeft. Zijn vaardigheden (mensen lezen, de kamer overnemen, beïnvloeden) werken ook buiten het podium. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `02:36`
+- Een open, positieve vraag zonder ja/nee-uitweg ('Heb je gehoord wat er vanavond gaat gebeuren? Het is je geluksavond') geeft de ander geen punt om nee te zeggen en wekt nieuwsgierigheid; dit lijkt op de hook van MrBeast-video's. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `07:44`
+- Verkopen werkt als je het over de ander maakt: pas je presentatie aan op de luisteraar (financiële zenders kregen een financiële act, voetballers een voetbalact) en luister naar wat de klant tegenhoudt. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `16:32`
+- Bij een pitch hoort benefit-gerichte taal: wat bezwaart de klant, wat is de weerstand, en bereid per bezwaar een antwoord voor. Je raadt niet kaarten maar de gedachten die de koop blokkeren. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `17:33`
+- Aandacht is de valuta van deze tijd: een telefoon kan iemand tot wereldwijde ster of een bedrijf tot succes maken, dus het gaat erom te weten wat je publiek wil. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `09:18`
+- Het publiek liegt nooit: let continu op signalen van interesse (naar voren leunen) of verveling (horloge, gapen) en schakel mee, ook al kun je niet iedereen lezen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `36:40`
+- Het succes van Pearlman zit niet in de trucs maar in dat hij zich richt op hen: wie anderen de ster maakt en nadenkt over wat zij denken, wordt als eerste gekozen bij een aanbeveling of loonsverhoging. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `40:48`
 - Overtuiging: laat zien dat doen meer goeds en minder slechts oplevert, en dat niet doen minder goeds en meer slechts betekent ('playing the don't'). — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:19:25`
 - We willen alleen wat we niet hebben: straf vervaagt, beloning blijft (kater, ex-vriendin, zwangerschap). — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:49:54`
 - Ronda Rousey overtuigde hem in 15 minuten om vrouwen toe te laten in de UFC terwijl hij dat eerst niet wilde omdat hij mannen aan netwerken en sponsors probeerde te verkopen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `47:10`
@@ -76,4 +86,4 @@ afleveringen: 12
 - **Persuasion in vier stappen**: Kies een doelgroep → Schrijf drie tot vijf emotionele boodschappen die bij hen passen → Laat hen daaromheen zelf een rationele conclusie trekken → Meet de respons (klikken, open rates, kijktijd) en systematiseer → Schaal pas daarna je budget op — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:57:16`
 
 ## Verwant
-[[Leadership]], [[Entrepreneurship]], [[Communication]], [[Resilience]], [[Parenting]], [[Sales]], [[Work-life balance]], [[Trauma]], [[Creativity]], [[Marketing]], [[Happiness]], [[Relationships]], [[Self-awareness]], [[Negotiation]], [[Career]]
+[[Leadership]], [[Entrepreneurship]], [[Communication]], [[Resilience]], [[Parenting]], [[Work-life balance]], [[Sales]], [[Trauma]], [[Creativity]], [[Confidence]], [[Relationships]], [[Happiness]], [[Marketing]], [[Self-awareness]], [[Active listening]]

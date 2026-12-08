@@ -244,3 +244,15 @@ Geld gaat volgens Nisha Shah evenveel over emotie en gedrag als over wiskunde. Z
 
 ## Concepten
 [[Emergency fund]], [[Peace of mind fund]], [[Debt repayment]], [[Index fund]], [[Target date fund]], [[Compound interest]], [[Tax-advantaged account]], [[Employer match]], [[652015 rule]], [[Opportunity cost]], [[Lifestyle inflation]], [[Hedonic treadmill]], [[Diminishing returns]], [[Ostrich effect]], [[Money mindset]], [[Behavioral finance]], [[Credit score]], [[Passive income]], [[Income growth]], [[Renting vs buying]], [[Joint finances]], [[Decision reversibility]], [[Identity]], [[Time management]], [[Artificial intelligence]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Crypto vermijden of klein houden]] *(7 afl.)*
+- [[AI-uitvoer controleren]] *(3 afl.)*
+- [[Indexfondsen plus cash]] *(6 afl.)*
+- [[Vragen om opslag]] *(3 afl.)*
+- [[Koop en houd bij dalingen]] *(2 afl.)*
+- [[Innerlijke stem opschrijven]] *(2 afl.)*
+- [[Voorbereiden voor de crisis]] *(2 afl.)*
+- [[Wisselen voor meer groei of loon]] *(2 afl.)*
+- [[ChatGPT-advies controleren]] *(2 afl.)*
+- [[Kan ik terug-test]] *(2 afl.)*

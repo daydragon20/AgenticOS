@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 27
+afleveringen: 28
 ---
 # Fear
 
-*Komt voor in 27 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - Angst gebruiken als signaal waar je nieuwsgierig naar kijkt, in plaats van erdoor geleid of geblokkeerd te worden. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]]
@@ -27,6 +27,7 @@ afleveringen: 27
 - Angst en piekeren verminder je door perspectief: de meeste zorgen komen niet uit en de rest kun je niet veranderen. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]]
 - Angst wordt in media, politiek en consumptie constant gebruikt om gedrag te sturen; meditatie leert je angst onder ogen te zien. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 - Aspinall ziet angst als brandstof die hij accepteert en gebruikt; wie geen angst voelt voor een gevecht liegt of is een idioot. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
+- Honnold is als klimmer constant laag-niveau bang; hij heeft geleerd dit te beheersen, niet het te elimineren. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]]
 - Angst bestaat in het vage, nooit in het specifieke; maak 'falen' concreet. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 
 ## Advies
@@ -53,6 +54,8 @@ afleveringen: 27
 - **Doe mentale 'drills': beleef belangrijke momenten vele malen in gedachten.** — Als het zover is voelt het normaal en kost het minder angst. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `35:18`
 - **Accepteer angst en gebruik het als brandstof.** — Wie angst wegduwt vecht twee gevechten; angst geeft kracht zoals bij vluchten of een kind redden. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `2:02:20`
 - **Neem een kalme lichaamshouding aan, ook als je je niet zo voelt.** — Je geest volgt je lichaam; het werkte voor GSP en voor hem, al weet hij niet of er wetenschap achter zit. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `2:05:30`
+- **Check bij angst rationeel of je echt in gevaar bent en adem rustig in.** — Vaak is angst je geest die op hol slaat zonder echt gevaar. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:25:34`
+- **Stel je opnieuw en vaak bloot aan wat je beangstigt.** — Er is geen hack; herhaalde blootstelling verandert je reactie. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `26:23`
 - **Begin met de vier eerste stappen om ondernemer te worden.** — Daarna ben je geen 'wantrepreneur' meer en pak je het vormeloze eenvoudig aan. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `24:36`
 - **Maak je angst en falen specifiek.** — Angst bestaat in het vage, niet in het specifieke. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `28:41`
 - **Geef de stem die je vreest een naam.** — Dan zie je dat je hun oordeel laat bepalen en kun je een beslissing nemen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `32:45`
@@ -134,6 +137,10 @@ afleveringen: 27
 - Vroeger vocht hij twee gevechten (tegen de tegenstander en tegen zichzelf, door angst weg te duwen); door angst te accepteren hielp het hem juist. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `2:02:20`
 - Als je lichaamstaal van kalmte en vertrouwen aanneemt (glimlach, schouders terug, hoofd omhoog), volgt je geest vroeg of laat; hij noemt het zelf 'bro science' maar het werkt voor hem en voor GSP. ⚠️ — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `2:04:58`
 - Op fight-dag fake-glimlachen en rustig lopen werkt voor hem als ontspanning; de angst wordt zo gebruikt en de tegenstander ziet een rustige man. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `2:06:01`
+- Een klimmer is altijd een beetje bang, ook met touw, omdat er altijd gevolgen zijn; na jaren leer je dat laag-niveau angst te beheersen. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `22:15`
+- Honnold overwon zijn angst voor publiek spreken door het veel te doen na de Free Solo-tour; het voelt nu bijna makkelijk. Mensen kunnen enorm leren. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `25:19`
+- Er is geen hack voor angst: je wordt zo vaak en zo lang echt bang dat het niet meer eng is. Trucs zoals harde muziek werken kort, vooral bij sporten waar je kunt springen, maar niet bij langzaam klimmen. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `26:23`
+- Zijn scariest momenten waren met touw, niet free solo: met touw ga je sneller in het onbekende, terwijl je bij free solo binnen een veilige marge blijft; zonder goede bescherming is een val van 400 ft bijna zeker dodelijk. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:24:02`
 - Beginnen voelt vormeloos; breek het op: een LLC, een bankrekening, het kunnen ontvangen van geld en een vreemde om geld vragen. Daarmee ben je al ondernemer en voorbij 95% die alleen erover praten. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `24:36`
 - De eerste ondernemersadvies: beslis of je meer geeft om jouw toekomst dan wat anderen daarvan vinden; er moet een versie van jou 'sterven'. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `26:07`
 - Je hoeft niet de hele weg naar boven te kennen; zoals bij mist op een berg zie je steeds de eerstvolgende stappen, en wie zekerheid wil van een wereld die die niet geeft, past niet bij ondernemen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `27:08`
@@ -149,4 +156,4 @@ afleveringen: 27
 - **Eerste stappen om ondernemer te worden**: Richt een LLC of entiteit op → Open een bankrekening → Zorg voor een betaalverwerker (kaartbetalingen) → Vraag een vreemde of die iets voor je kan doen in ruil voor geld — [[0599 - Why Are You Still Letting Fear Control Your Future]] `24:36`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Leadership]], [[Grief]], [[Trauma]], [[Meditation]], [[Therapy]], [[Anxiety]], [[Purpose]], [[Boundaries]], [[Social media]], [[Identity]], [[Relationships]], [[Communication]], [[Career]]
+[[Parenting]], [[Resilience]], [[Leadership]], [[Grief]], [[Trauma]], [[Meditation]], [[Purpose]], [[Therapy]], [[Anxiety]], [[Boundaries]], [[Relationships]], [[Social media]], [[Identity]], [[Communication]], [[Career]]

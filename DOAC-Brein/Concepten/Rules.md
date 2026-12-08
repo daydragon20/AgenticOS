@@ -21,4 +21,4 @@ afleveringen: 2
 - Hij leidt zonder starre regels: geen vaste vakantiedagen, vrije werkplek, vertrouwen. Roy Hodgson waarschuwde hem dat het altijd de verkeerde mensen zijn die regels breken en dat regels en straffen leiden tot compliance in plaats van motivatie. — [[0170 - Gary Neville From Football Legend To Building A Business Empire]] `39:09`
 
 ## Verwant
-[[Immigrant entrepreneurship]], [[Media scrutiny]], [[Money and happiness]], [[Alcoholism]], [[Remote work]], [[Co-founder alignment]], [[Company culture]], [[Self-confidence]], [[Challenge]], [[Forgiveness]], [[Crisis management]], [[Founder commitment]], [[Advisors]], [[Work-life balance]], [[Contracts]]
+[[Parenting]], [[Positive spiral]], [[Boundaries]], [[Stress]], [[Alcoholism]], [[Inheritance]], [[Competition]], [[Learning by doing]], [[Benchmarking]], [[Remote work]], [[Co-founder alignment]], [[CTO]], [[Media scrutiny]], [[Work-life balance]], [[Challenge]]

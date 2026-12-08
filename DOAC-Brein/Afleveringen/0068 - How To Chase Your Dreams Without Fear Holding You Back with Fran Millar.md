@@ -196,3 +196,20 @@ Fran vertelt hoe de sport haar broer David Millar brak via het dopingschandaal e
 
 ## Concepten
 [[Radical candor]], [[Compassionate honesty]], [[Chimp model]], [[Emotional regulation]], [[Identity]], [[Career change]], [[Comfort zone]], [[Winning behaviours]], [[Team culture]], [[Disagree and commit]], [[Compassionate ruthlessness]], [[Hard work]], [[Work-life balance]], [[Gender bias]], [[Authenticity]], [[Quitting]], [[Self-trust]], [[Social connection]], [[Societal pressure]], [[Anxiety]], [[Foreboding joy]], [[Mortality]], [[Marginal gains]], [[Onboarding]], [[Retail]], [[Milgram experiment]], [[Doping]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Emoties toelaten zonder te worden]] *(7 afl.)*
+- [[Het chimp-model leren]] *(5 afl.)*
+- [[Eerlijke directe feedback]] *(5 afl.)*
+- [[Geld uitgeven aan anderen]] *(4 afl.)*
+- [[Geniet van mooie momenten]] *(4 afl.)*
+- [[Eerlijk met compassie]] *(3 afl.)*
+- [[Sterfbed-vraag voor keuzes]] *(2 afl.)*
+- [[Baan als hele identiteit]] *(3 afl.)*
+- [[Identiteit los van je baan]] *(2 afl.)*
+- [[Comfortzone en harde buitenkant]] *(2 afl.)*
+- [[Teamnormen en platte organisatie]] *(2 afl.)*
+- [[Hoge standaard, satisficer]] *(2 afl.)*
+- [[Doe je best, laat verwachting los]] *(2 afl.)*
+- [[Neem eng kansen op eigen weg]] *(2 afl.)*
+- [[Open besluitvorming]] *(2 afl.)*

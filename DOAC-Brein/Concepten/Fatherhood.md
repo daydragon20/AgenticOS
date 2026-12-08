@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 28
+afleveringen: 30
 ---
 # Fatherhood
 
-*Komt voor in 28 aflevering(en).*
+*Komt voor in 30 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij herhaalde met zijn eerste zoon de fout van zijn vader (niet huilen) en doet het nu zachter met zijn tweede kind. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]]
@@ -31,6 +31,8 @@ afleveringen: 28
 - Vaderschap als levensdoel sinds zijn achtste: succesvol zijn betekent vader worden. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
 - Hij werd vader op 24, voelde zich zeker en wil kindness en respect meegeven. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
 - Op 20 vader worden was voor hem het moment van volwassen worden. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
+- Investeer tijd in je kinderen; je kunt de rest niet beheersen. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]]
+- Vaderschap als bron van doel; leunen in de interesses van je kind en een competente partner hebben. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]]
 - Zijn gevoel dat hij zijn oudste zoon zonder toestemming in een publiek leven duwde, en hoe hij dat verwerkt. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Vaderschap is volgens de gast flexibel en situatieafhankelijk; mannen stemmen hun investering af op cultuur en context en leren het door te doen. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 - Shawn voelt schuld dat hij zijn kinderen niet nog meer ziet en wil dichter bij ze staan. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
@@ -58,6 +60,9 @@ afleveringen: 28
 - **Ga als vader die thuisblijft bewust leren de baby te spiegelen, te troosten en huid-op-huid te geven.** — Het komt volgens Komisar niet vanzelf bij mannen. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `31:24`
 - **Scheid scherp wie je op werk bent en wie je thuis bent.** — Het beschermt tegen het opgaan in je werkidentiteit en maakt je aanwezig voor je gezin. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `53:47`
 - **Bereid een kind voor op je beroemdheid en leg uit waarom je soms nee zegt tegen foto's.** — Een kind kan een botsing zien tussen wat je zegt en doet, wat zijn beeld van je beïnvloedt. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:42:29`
+- **Investeer tijd in je kinderen en in echte gesprekken.** — Tijd is het wat je kunt geven; sommige gesprekken kun je later niet meer inhalen. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `11:31`
+- **Als je kinderen hebt: leun in hun interesses.** — Dat maakt je een betere vader en brengt rust. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:52:41`
+- **Zorg voor financiële stabiliteit en een competente partner voordat je kinderen krijgt.** — Zijn grootste stress kwam toen hij in 2008 kinderen had en failliet ging. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:49:07`
 - **Leg een kind dat lijdt onder jouw keuzes niet uit dat het onzin is, maar erken het offer én benoem de voordelen.** — Zo adopteerde zijn zoon uiteindelijk de situatie; in een jaar tijd ging hij van 'absoluut ongelukkig' naar 'het is eigenlijk wel goed'. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:17:11`
 - **Pak zoveel mogelijk babyzorgmomenten, ook luiers verschonen.** — Meer bindingsmomenten leiden tot meer vertrouwen en kennis van je baby. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:13:18`
 - **Wacht niet op het perfecte moment om kinderen te krijgen.** — Biologie wacht niet en ouderschap geeft een impuls om zaken op orde te krijgen; wel is een basis van veiligheid nodig. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `28:33`
@@ -137,6 +142,9 @@ afleveringen: 28
 - Het overlijden van zijn vader (1992, vijf dagen in zijn eerste film) verankerde hem juist dieper. Hij besefte dat niemand meer zijn rug dekte, werd volwassener en zette zijn inzet op het spel. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `43:17`
 - Als vader worstelde hij met foto's: hij weigert fans altijd als hij bij zijn zoon is, maar dat botste met de kindness die hij Freddy wil leren, dus hij moest het uitleggen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:41:59`
 - Vader worden op zijn twintigste maakte hem 'in één nacht volwassen' en gaf hem discipline: terwijl leeftijdgenoten feesten en op vakantie gingen speelde hij derde-divisievoetbal met twee bijbanen. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `8:48`
+- Ouderschap is vooral tijd investeren: je voert ongeveer 80% van je plan uit, kinderen worden hun eigen persoon, en de verbinding is wat je kunt beïnvloeden. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `10:29`
+- Doel vind je door iets te vinden waar je nooit positief rendement op krijgt (kinderen, goed doel, veteranen): overinvesteren zonder te meten. Zijn transactionele levenshouding maakte hem ongelukkig. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:46:35`
+- Een goede vader leunt in de interesses van het kind (Pokemon-kaarten) in plaats van zijn eigen interesses op te leggen; kinderen 'komen naar je toe' en je bent herder, geen ingenieur. Twee kinderen laten zien hoe sterk aanleg meespeelt. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:52:11`
 - Het was zwaar voor zijn oudste zoon: hij haatte de aandacht en wilde een normale jongen zijn, en Vance voelde zich schuldig dat hij hem zonder toestemming in dit leven duwde. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:14:38`
 - Aanpak voor zijn zoon: het offer niet ontkennen, maar contextualiseren en de voordelen benoemen; na ongeveer een jaar zei zijn zoon dat het eigenlijk wel goed is. Het schuldgevoel zette Vance aan tot bewuste keuzes (school, afgeschermde gemeenschap). — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:17:11`
 - Bij nieuwe vaders verliest de hersenschors grijze stof (ongeveer 1%), vooral in het mentalizing-netwerk en in visuele gebieden; dit past bij efficiëntere verwerking van sociale informatie en het lezen van gezichten van baby's. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `02:36`
@@ -159,4 +167,4 @@ afleveringen: 28
 - **Voorbereiding op vaderschap**: Voor de geboorte: bespreek wie welke babytaken doet, en praat over familie, religie en onderwijs → Bouw een steunnetwerk op met vrienden, familie, buren en andere aanstaande ouders; zoek vaderspecifieke groepen → Leg goede slaapgewoonten vast: schermen uit, licht dimmen, kamertemperatuur regelen → Wees gezond en fit voordat de baby komt → Na de geboorte: pak alle bindingsmomenten, ook luiers → Geef jezelf en je partner genade; het is hard maar tijdelijk → Houd de relatie warm: valideer elkaar en ga uit zolang de baby draagbaar is — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:08:42`
 
 ## Verwant
-[[Resilience]], [[Grief]], [[Social media]], [[Parenting]], [[Mental health]], [[Therapy]], [[Imposter syndrome]], [[Leadership]], [[Forgiveness]], [[Anxiety]], [[Authenticity]], [[Work-life balance]], [[Communication]], [[Addiction]], [[Purpose]]
+[[Resilience]], [[Grief]], [[Social media]], [[Parenting]], [[Mental health]], [[Therapy]], [[Leadership]], [[Imposter syndrome]], [[Purpose]], [[Work-life balance]], [[Forgiveness]], [[Anxiety]], [[Authenticity]], [[Communication]], [[Artificial intelligence]]

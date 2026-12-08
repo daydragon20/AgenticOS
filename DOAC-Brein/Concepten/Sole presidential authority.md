@@ -20,4 +20,4 @@ afleveringen: 1
 - Een bevel bestaat uit een vast aantal wapens (bijvoorbeeld 82); om meer te lanceren is een nieuwe, trage procedure nodig. Er is een 'universal unlock code' waarmee de president het STRATCOM-commando toestemming geeft voor verdere lanceringen als hij sterft. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `52:05`
 
 ## Verwant
-[[Disarmament]], [[Artificial intelligence]], [[Missile defense]], [[Investigative journalism]], [[Conspiracy theory]], [[Nuclear war]], [[Military-industrial complex]], [[Trust vs suspicion]], [[Mutually assured destruction]], [[Electromagnetic pulse]], [[Nuclear deterrence]], [[Strategic deception]], [[Continuity of government]], [[Mad king logic]], [[Empathy]]
+[[Disarmament]], [[Mutually assured destruction]], [[Artificial intelligence]], [[Nuclear war]], [[Continuity of government]], [[Military-industrial complex]], [[Conspiracy theory]], [[Empathy]], [[Electromagnetic pulse]], [[Nuclear winter]], [[Strategic deception]], [[Investigative journalism]], [[Nuclear deterrence]], [[Missile defense]], [[Nuclear triad]]

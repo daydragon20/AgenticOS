@@ -19,4 +19,4 @@ afleveringen: 1
 - **Uit loon-tot-loon komen**: Check of je in de financial danger zone zit (geen 2.000 dollar noodfonds, wel creditcardschuld) → Schrap restaurants, vakanties en streaming → Verkoop spullen en verhuis eventueel goedkoper → Gebruik de vrijgekomen tijd om te leren en extra te verdienen — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `1:09:40`
 
 ## Verwant
-[[Dopamine]], [[Dollar cost averaging]], [[Behavioural finance]], [[Ownership]], [[Paycheck to paycheck]], [[Diversification]], [[Automation]], [[Skill stacking]], [[Blockchain]], [[Compound interest]], [[Self-custody]], [[Information asymmetry]], [[Target date fund]], [[Buy borrow die]], [[Conscious spending plan]]
+[[Compound interest]], [[Cryptocurrency]], [[Diversification]], [[Skill stacking]], [[Real estate]], [[Ownership]], [[Blockchain]], [[Index fund]], [[Leverage]], [[Target date fund]], [[Capital allocation]], [[Niche specialization]], [[Self-custody]], [[Deal structuring]], [[Buy borrow die]]

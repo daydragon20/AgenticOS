@@ -224,3 +224,20 @@ Moore stelt dat GLP-1-agonisten (semaglutide/Ozempic) veel meer doen dan eetlust
 
 ## Concepten
 [[GLP-1]], [[Semaglutide]], [[Microdosing]], [[Metabolic dysfunction]], [[Insulin resistance]], [[Neuroinflammation]], [[Gut microbiome]], [[Peptide]], [[Psoriatic arthritis]], [[Sarcopenia]], [[Strength training]], [[Protein]], [[Circadian rhythm]], [[Dopamine]], [[Food noise]], [[Addiction]], [[PCOS]], [[Fertility]], [[Epigenetics]], [[Bioidentical hormone replacement]], [[Compounding pharmacy]], [[Heat shock proteins]], [[Leptin resistance]], [[Risk-reward ratio]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Regelmatig sauna gebruiken]] *(9 afl.)*
+- [[Eiwit bij elke maaltijd]] *(10 afl.)*
+- [[Telefoon buiten de slaapkamer]] *(7 afl.)*
+- [[Spier beschermen tijdens GLP-1]] *(6 afl.)*
+- [[GLP-1 alleen met begeleiding]] *(6 afl.)*
+- [[Dagelijks wandelen]] *(5 afl.)*
+- [[Leefstijl aanpassen tijdens GLP-1]] *(4 afl.)*
+- [[Aanpak bij PCOS]] *(4 afl.)*
+- [[Licht in de ogen en wandelingen]] *(3 afl.)*
+- [[Medicatie onder begeleiding]] *(3 afl.)*
+- [[Genen laden, leefstijl vuurt]] *(3 afl.)*
+- [[Risico's van snel afvallen en vasten]] *(2 afl.)*
+- [[Monitoring bij GLP-1]] *(2 afl.)*
+- [[Bronnen controleren en variëren]] *(2 afl.)*
+- [[Hormoontherapie bewust kiezen]] *(2 afl.)*

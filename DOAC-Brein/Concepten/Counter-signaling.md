@@ -21,4 +21,4 @@ afleveringen: 2
 - Mode en merken werken via signalering en tegensignalering: coole mensen dragen iets, volgers sluiten aan, het wordt massamarkt, en de trendsetters keren het signaal om; zo begint de cyclus opnieuw. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `53:41`
 
 ## Verwant
-[[Storytelling]], [[Habit]], [[Friction]], [[Entrepreneurship]], [[Novelty]], [[Customer service]], [[Remote work]], [[Price elasticity]], [[Education]], [[Career]], [[Brand building]], [[Uncertainty]], [[Perceived value]], [[Innovation]], [[Placebo effect]]
+[[Habit]], [[Friction]], [[Storytelling]], [[Entrepreneurship]], [[Career]], [[Experience good]], [[Uncertainty]], [[Scarcity]], [[Data]], [[Psychological moonshot]], [[Self-awareness]], [[Innovation]], [[Curiosity]], [[Customer service]], [[Customer need]]

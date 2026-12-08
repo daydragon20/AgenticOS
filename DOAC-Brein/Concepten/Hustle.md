@@ -17,4 +17,4 @@ afleveringen: 1
 - Als je niet weet wat je wilt doen, doe iets wat je haat: door vijftig uur per week pannen te schrobben in een visrestaurant ontdekte hij dat hij filmmaker wilde worden. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:09:23`
 
 ## Verwant
-[[Fearlessness]], [[Creativity]], [[Luck]], [[Privilege]], [[High agency]], [[Authenticity]], [[Fame]], [[Parenting]], [[Compounding]], [[Failure]], [[Social media]], [[Plan B]], [[Persistence]], [[Self-efficacy]], [[Patience]]
+[[Parenting]], [[Self-efficacy]], [[Privilege]], [[Patience]], [[Daily vlog]], [[Persistence]], [[Fearlessness]], [[Luck]], [[Compounding]], [[Burnout]], [[Originality]], [[Failure]], [[Management]], [[Authenticity]], [[Fame]]

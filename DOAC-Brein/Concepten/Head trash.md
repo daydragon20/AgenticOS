@@ -16,4 +16,4 @@ afleveringen: 1
 - Head trash zijn subjectieve negatieve gedachten zonder objectieve basis; de CIA leert ze neutraliseren tijdens operaties, maar houdt officieren loyaal door ze afhankelijk te laten blijven van externe bevestiging. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:31:49`
 
 ## Verwant
-[[Counterintelligence]], [[Elicitation]], [[Cell model]], [[Trust]], [[Box breathing]], [[Ownership]], [[Stress management]], [[Espionage]], [[Risk assessment]], [[Rationalization]], [[Nationalism]], [[Hiring]], [[Political polarization]], [[Tradecraft]], [[Surveillance detection]]
+[[Risk assessment]], [[Living in the present]], [[Compartmentalization]], [[Need to know]], [[Double agent]], [[Trust]], [[Stress management]], [[Nationalism]], [[Ownership]], [[Rationalization]], [[Elicitation]], [[Espionage]], [[Counterintelligence]], [[Hiring]], [[Geopolitics]]

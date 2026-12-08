@@ -16,4 +16,4 @@ afleveringen: 1
 - Inlegzolen zijn bij acute plantar fasciitis zinvol om te ontlasten, maar wie ze permanent draagt, verliest functie. Het gesprek moet 'en' zijn: insert dragen en voet versterken, met een exit-strategie. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `28:31`
 
 ## Verwant
-[[Step count]], [[Micro walk]], [[Depression]], [[Zero drop]], [[Soleus]], [[Cushioning]], [[Progressive overload]], [[Proprioception]], [[Foot strength]], [[Hallux rigidus]], [[Morton's neuroma]], [[Walking]], [[Plyometrics]], [[Dementia]], [[Plantar fasciitis]]
+[[Ankle mobility]], [[Cushioning]], [[Morton's neuroma]], [[Soleus]], [[Big toe mobility]], [[Zero drop]], [[Kinetic chain]], [[Plantar fasciitis]], [[Micro walk]], [[Step count]], [[Walking]], [[Foot strength]], [[Bunion]], [[Hallux rigidus]], [[Toe box]]

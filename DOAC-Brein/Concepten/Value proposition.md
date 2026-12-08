@@ -12,4 +12,4 @@ afleveringen: 1
 - Mensen betalen om een getal te verschuiven; bepaal dus of er een meetbare pijn is die jij kunt wegnemen. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `05:38`
 
 ## Verwant
-[[Positioning]], [[Supply and demand]], [[Market positioning]], [[Sales]], [[P&L]], [[MOAT framework]], [[Offer]], [[Parasocial relationship]], [[Outreach]], [[Email marketing]], [[Networking]], [[Frameworks]], [[Financial engineering]], [[Franchise]], [[Proof]]
+[[First impression]], [[Arbitrage]], [[Status]], [[Mentorship]], [[Motivation]], [[Positioning]], [[Unfair advantage]], [[Pitching]], [[Total addressable market]], [[Friction]], [[Content creation]], [[Passive income]], [[Targeting]], [[Partnerships]], [[Confidence]]

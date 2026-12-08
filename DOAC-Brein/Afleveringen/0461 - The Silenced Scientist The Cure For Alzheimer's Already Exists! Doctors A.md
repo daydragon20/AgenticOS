@@ -211,3 +211,14 @@ Bryan stelt dat stikstofmonoxide (nitric oxide, NO) een cruciaal signaalmolecuul
 
 ## Concepten
 [[Nitric oxide]], [[Endothelium]], [[Oral microbiome]], [[Nitrate]], [[Hypertension]], [[Erectile dysfunction]], [[Insulin resistance]], [[Alzheimer's disease]], [[Stem cell]], [[Telomere]], [[Mitochondria]], [[Healthspan]], [[Fluoride]], [[Mouthwash]], [[Tongue scraping]], [[Proton pump inhibitor]], [[Nasal breathing]], [[Mouth taping]], [[Sugar]], [[Glycation]], [[Beetroot]], [[Sunlight]], [[Hormone replacement therapy]], [[Hygiene hypothesis]], [[Pharmaceutical industry]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Wekelijkse bewegingsdosis]] *(9 afl.)*
+- [[Bloedsuiker stabiel houden]] *(8 afl.)*
+- [[Daglicht kort na opstaan]] *(6 afl.)*
+- [[Voeding voor een gezond microbioom]] *(5 afl.)*
+- [[Geen mondwater of maagzuurremmers]] *(2 afl.)*
+- [[Neus- en laagademen]] *(2 afl.)*
+- [[Tong schrapen, niet naspoelen]] *(2 afl.)*
+- [[Stadia en symptoomschalen]] *(2 afl.)*
+- [[Tandvleesproblemen laten behandelen]] *(2 afl.)*

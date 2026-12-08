@@ -13,4 +13,4 @@ afleveringen: 1
 - Elke algemene technologie roept dezelfde angst op (de boekdrukkunst gaf bijna een eeuw religieuze oorlog), en de overgang is pijnlijk. Pauzeren werkt niet: technologie wordt wereldwijd concurrerend ontwikkeld, en wie zich zorgen maakt om mensheid moet zelf meebouwen. ⚠️ — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `1:41:04`
 
 ## Verwant
-[[Reference check]], [[Blitzscaling]], [[Plan ABZ]], [[Friendship]], [[Meaning]], [[Career]], [[Networking]], [[Relationship]], [[Pivot]], [[Co-founder]], [[Contrarian bet]], [[Prompting]], [[Culture]], [[Leadership]], [[Marriage counseling]]
+[[Compound interest]], [[Parenting]], [[Career]], [[Meaning]], [[Politics]], [[Critical mass]], [[Pitching]], [[Leadership]], [[Self-awareness]], [[Soft assets]], [[Contrarian bet]], [[Character]], [[Infinite learner]], [[Blitzscaling]], [[Tour of duty]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Medicijnen worden vaak goedgekeurd op progressievrije overleving; de patiënt leeft daardoor soms maar enkele maanden langer. De gast noemt bevacizumab (Avastin) bij hersenkanker als voorbeeld dat tumoren verspreidt en niet langer leven geeft. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `42:02`
 
 ## Verwant
-[[Somatic mutation theory]], [[Warburg effect]], [[Exercise]], [[Glioblastoma]], [[Glutamine]], [[Obesity]], [[Microplastics]], [[Caloric restriction]], [[Mitochondria]], [[Overall survival]], [[Stress]], [[Cancer]], [[Ketosis]], [[Metabolic therapy]], [[Reactive oxygen species]]
+[[Paradigm shift]], [[Caloric restriction]], [[Reactive oxygen species]], [[Microplastics]], [[Stress]], [[Overall survival]], [[Glioblastoma]], [[Fermentation]], [[Glutamine]], [[Fasting]], [[Mitochondria]], [[Hyperbaric oxygen therapy]], [[Exercise]], [[Cancer]], [[Ketosis]]

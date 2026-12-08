@@ -135,3 +135,16 @@ Cannon vertelt hoe hij van optimistisch kind uit de projects een ondernemer werd
 
 ## Concepten
 [[Intellectual property]], [[Hard work]], [[Flow]], [[Frequency]], [[Narcissism]], [[Lupus]], [[Stress]], [[Mortality]], [[Grief]], [[Gratitude]], [[Mentorship]], [[Legacy]], [[Networking]], [[Parenting]], [[Perspective]], [[Resilience]], [[Business model]], [[Talent incubation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verdriet toestaan zonder opvrolijken]] *(5 afl.)*
+- [[Beheersbaar van onbeheersbaar scheiden]] *(5 afl.)*
+- [[Geld en geluk uit elkaar]] *(4 afl.)*
+- [[Werk harder dan de rest]] *(4 afl.)*
+- [[Jaloezie en vergelijking]] *(3 afl.)*
+- [[Eerst dieet, dan supplementen]] *(2 afl.)*
+- [[Perspectief zoeken bij vertrek]] *(2 afl.)*
+- [[Je eigen ding doen]] *(2 afl.)*
+- [[IP en rechten niet weggeven]] *(2 afl.)*
+- [[Handelen alsof er geen alternatief is]] *(2 afl.)*
+- [[Geen schulden en geen verkoop]] *(2 afl.)*

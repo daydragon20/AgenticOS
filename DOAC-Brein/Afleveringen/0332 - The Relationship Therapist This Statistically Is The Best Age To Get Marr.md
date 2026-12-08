@@ -218,3 +218,17 @@ Onze verwachtingen van partners zijn onmogelijk hoog geworden nu gemeenschap en 
 
 ## Concepten
 [[Loneliness]], [[Relationship expectations]], [[Satisficer vs maximizer]], [[Paradox of choice]], [[Emotional generosity]], [[Flexibility]], [[Emotional maturity]], [[Repetition compulsion]], [[Defense mechanism]], [[Self-worth]], [[Stages of change]], [[Self-compassion]], [[Wise compassion]], [[Heartbreak]], [[Grief]], [[Rumination]], [[Vitality]], [[Vulnerability]], [[Belonging]], [[Dreams]], [[Marriage age]], [[Dating apps]], [[Gender roles]], [[Equality in relationships]], [[Therapy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eigen aandeel in een conflict]] *(5 afl.)*
+- [[Wees jezelf zonder zelfkritiek]] *(4 afl.)*
+- [[Behandel verandering als proces]] *(3 afl.)*
+- [[Vrienden maken via nieuwsgierigheid]] *(3 afl.)*
+- [[Hoge standaard, satisficer]] *(2 afl.)*
+- [[Tijdsbesef en tijdsbesteding]] *(2 afl.)*
+- [[Rouw ruimte geven]] *(2 afl.)*
+- [[Geliefden waarderen en steunen]] *(2 afl.)*
+- [[Apps verzwakken ontmoetingsvaardigheid]] *(2 afl.)*
+- [[Maximizer versus satisficer]] *(2 afl.)*
+- [[Te smal partnerbeeld]] *(2 afl.)*
+- [[Tweede date geven]] *(2 afl.)*

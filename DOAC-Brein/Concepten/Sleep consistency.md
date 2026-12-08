@@ -27,4 +27,4 @@ afleveringen: 3
 - Je ligt 7-9 uur statisch in bed; kies een positie met minder nadelen: op de rug (corpse position), een heel plat kussen en losse lakens. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `2:04:29`
 
 ## Verwant
-[[Longevity]], [[Respiratory rate]], [[Heart rate variability]], [[Recovery]], [[Sleep]], [[Grip strength]], [[Protein]], [[Progressive overload]], [[Melatonin]], [[Creatine]], [[Supplements]], [[Dopamine]], [[Breathwork]], [[Alcohol]], [[Team]]
+[[Respiratory rate]], [[Heart rate variability]], [[Recovery]], [[Sleep]], [[Longevity]], [[Melatonin]], [[Creatine]], [[Grip strength]], [[Progressive overload]], [[Protein]], [[REM sleep]], [[Meditation]], [[Fear of failure]], [[Sauna]], [[Stress]]

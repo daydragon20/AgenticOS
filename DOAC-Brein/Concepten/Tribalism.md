@@ -24,4 +24,4 @@ afleveringen: 2
 - Een groep waarin iedereen hetzelfde voelt (Nicaragua, Neurenbergrally) is bedwelmend en gevaarlijk; een kant kiezen voor bescherming kost je ziel en waardigheid. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `2:03:19`
 
 ## Verwant
-[[Loneliness]], [[Parenting]], [[Social media]], [[Masculinity]], [[Ideology]], [[Responsibility]], [[Nuclear power]], [[Climate change]], [[Western civilization]], [[Stereotype threat]], [[Perception]], [[Tradeoff denialism]], [[National debt]], [[Marxism]], [[Political correctness]]
+[[Parenting]], [[Loneliness]], [[Social media]], [[Masculinity]], [[Western civilization]], [[National debt]], [[Nuclear power]], [[Free speech]], [[Perception]], [[Tradeoff denialism]], [[Capitalism]], [[Stereotype threat]], [[Responsibility]], [[Ideology]], [[Freedom of reach]]

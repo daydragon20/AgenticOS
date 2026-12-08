@@ -17,4 +17,4 @@ afleveringen: 2
 - Bij United leerde je basiswaarden vroeg aan (zwarte schoenen, geen handschoenen, geen lange broek): het gaat om waarden en opvoeding, en die kwamen van Ferguson. — [[0214 - Jesse Lingard Reveals The Dark Reality Of Being A World Class Football Pl]] `22:47`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Safe space]], [[Technologie & AI]], [[Self-care]], [[Vulnerability]], [[Child sexual abuse]], [[Trauma]], [[Emotional intelligence]], [[Pressure]], [[Relaties & liefde]], [[Forgiveness]], [[Communicatie & invloed]], [[Authority]], [[Toxic masculinity]]
+[[Leadership]], [[Resilience]], [[Psychologie & gedrag]], [[Communicatie & invloed]], [[Technologie & AI]], [[Safe space]], [[Emotional intelligence]], [[Vulnerability]], [[Pressure]], [[Child sexual abuse]], [[Relaties & liefde]], [[Sport & topprestatie]], [[Active listening]], [[Trauma]], [[Fatherhood]]

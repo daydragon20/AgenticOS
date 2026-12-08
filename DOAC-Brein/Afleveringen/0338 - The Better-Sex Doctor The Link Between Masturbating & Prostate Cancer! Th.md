@@ -242,3 +242,29 @@ Seksuele gezondheid is gezondheid: de meeste mensen weten niet wat normaal is om
 
 ## Concepten
 [[Pelvic floor]], [[Erectile dysfunction]], [[Testosterone]], [[Cortisol]], [[Responsive desire]], [[Spontaneous desire]], [[Sexual communication]], [[Clitoris]], [[Orgasm]], [[Refractory period]], [[Post-nut clarity]], [[Masturbation]], [[Pornography]], [[Dopamine]], [[Endocrine disruptors]], [[Sperm count]], [[Trauma]], [[Mindfulness]], [[Lubricant]], [[Foreplay]], [[Sleep]], [[Stress]], [[Sex therapy]], [[Sex education]], [[Penile health]], [[Squirting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Slaap als eerste prioriteit]] *(22 afl.)*
+- [[Eerlijk praten over seks]] *(12 afl.)*
+- [[Gevarieerde mix van beweging]] *(10 afl.)*
+- [[Professionele hulp bij seksuele problemen]] *(7 afl.)*
+- [[Seksgesprek buiten de slaapkamer]] *(5 afl.)*
+- [[Mediterraan eten]] *(7 afl.)*
+- [[Zoek hulp bij trauma]] *(4 afl.)*
+- [[Chronische stress actief aanpakken]] *(4 afl.)*
+- [[Spontaan en responsief verlangen]] *(5 afl.)*
+- [[Testosteron legt eigen productie stil]] *(4 afl.)*
+- [[Intimiteit inplannen, geen seks]] *(2 afl.)*
+- [[Clitorale stimulatie centraal]] *(3 afl.)*
+- [[Partnerkeuze als grote beslissing]] *(4 afl.)*
+- [[Overtraining verlaagt hormonen]] *(4 afl.)*
+- [[Met kinderen over porno praten]] *(2 afl.)*
+- [[Indelingen van seksuele klachten]] *(3 afl.)*
+- [[Plastic en antiaanbak vervangen]] *(3 afl.)*
+- [[Kegels kunnen schaden]] *(3 afl.)*
+- [[Porno en het brein]] *(3 afl.)*
+- [[Geen kritiek rond seks]] *(2 afl.)*
+- [[Klachten bij specialist bespreken]] *(2 afl.)*
+- [[Vertragen en mindful vrijen]] *(2 afl.)*
+- [[Tractieapparaat voor penislengte]] *(2 afl.)*
+- [[Pijn bij seks onderzoeken]] *(2 afl.)*

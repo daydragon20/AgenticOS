@@ -204,3 +204,18 @@ Sexton ziet als scheidingsadvocaat van dichtbij hoe relaties stuklopen: ongeveer
 
 ## Concepten
 [[Marriage]], [[Divorce]], [[Prenuptial agreement]], [[Postnuptial agreement]], [[Infidelity]], [[Sex in relationships]], [[Preventative maintenance]], [[Hit send now]], [[Communication]], [[Money and power]], [[Soulmate]], [[Social comparison]], [[Commitment]], [[Impermanence]], [[Grief]], [[Mindfulness]], [[Attraction]], [[Open relationship]], [[Domestic violence]], [[Assets and liabilities]], [[Gender differences]], [[Love]], [[Tradition]], [[Fidelity clause]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Partner begrijpen en laten zien]] *(7 afl.)*
+- [[Elke dag één klein ding]] *(4 afl.)*
+- [[Tijd voor wie je liefhebt]] *(3 afl.)*
+- [[Seksverval vroeg bespreken]] *(2 afl.)*
+- [[Contract eerst laten nakijken]] *(2 afl.)*
+- [[Gevoelige onderwerpen openlijk bespreken]] *(2 afl.)*
+- [[Partner met mentale last]] *(2 afl.)*
+- [[Relatiemodel aan werkelijkheid toetsen]] *(2 afl.)*
+- [[Prenup of postnup laten opstellen]] *(2 afl.)*
+- [[Waarom wil je trouwen]] *(2 afl.)*
+- [[Voorzichtig na scheiding]] *(2 afl.)*
+- [[Prenup in drie emmers]] *(2 afl.)*
+- [[Samen tegen het probleem]] *(2 afl.)*

@@ -19,4 +19,4 @@ afleveringen: 2
 - Zorgen verander je in zekerheid: toen zijn moeder viel, vloog Mo naar Caïro en zei dat hij van haar hield, in plaats van zijn hersencycli aan zorgen te besteden. Bij een zieke naaste: ga ervan uit dat ze sterven en leef je liefde nu; de enige zekerheid is dat ze nu nog hier zijn. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `2:13:43`
 
 ## Verwant
-[[Workaholism]], [[Parenting]], [[Anxiety]], [[Resilience]], [[Money]], [[Love language]], [[Generational trauma]], [[Online harassment]], [[Trust]], [[Codependency]], [[Contentment]], [[Independence]], [[Work-life balance]], [[Stereotyping]], [[Ego]]
+[[Parenting]], [[Money]], [[Workaholism]], [[Anxiety]], [[Resilience]], [[Independence]], [[Trust]], [[Stereotyping]], [[Self-awareness]], [[Imposter syndrome]], [[Online harassment]], [[Work-life balance]], [[Failure]], [[Contentment]], [[Social media]]

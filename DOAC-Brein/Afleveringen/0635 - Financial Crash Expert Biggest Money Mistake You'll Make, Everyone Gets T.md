@@ -177,3 +177,13 @@ Eisman stelt dat de markt en de Amerikaanse economie extreem afhankelijk zijn ge
 
 ## Concepten
 [[Incentives]], [[Subprime mortgage]], [[Securitization]], [[Credit default swap]], [[Short selling]], [[Asset bubble]], [[Economic moat]], [[Concentration risk]], [[Artificial intelligence]], [[Token maxing]], [[AI capex]], [[Data center]], [[Index fund]], [[Dollar-cost averaging]], [[Cryptocurrency]], [[Gold]], [[US Treasury]], [[Real estate]], [[Management integrity]], [[Aptitude]], [[Duopoly]], [[Grief]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Crypto vermijden of klein houden]] *(7 afl.)*
+- [[Werk kiezen op leren en liefde]] *(6 afl.)*
+- [[Stoppen met te veel willen]] *(2 afl.)*
+- [[Koop alleen met alle kosten gedekt]] *(2 afl.)*
+- [[Risico-evaluatie en containment]] *(2 afl.)*
+- [[Voorzichtig met huis kopen]] *(2 afl.)*
+- [[S&P 500 als conventionele basis]] *(2 afl.)*
+- [[Gevolgen van een AI-crash]] *(2 afl.)*

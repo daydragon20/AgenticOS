@@ -16,4 +16,4 @@ afleveringen: 1
 - Concurrentie is een goed teken: het valideert dat er een markt is. Gevaarlijk zijn volledig nieuwe categorieën waarvoor je klanten moet opvoeden en niet weet of ze willen kopen (Segway). — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:15:43`
 
 ## Verwant
-[[Storytelling]], [[Sales]], [[Precommitment]], [[Creativity]], [[Goal setting]], [[Customer research]], [[Habit]], [[Experimentation]], [[Customer lifetime value]], [[Prototyping]], [[Procrastination]], [[Skill acquisition]], [[Product strategy]], [[Counter-signaling]], [[Friction]]
+[[Gall's law]], [[Skill acquisition]], [[Habit]], [[Social signaling]], [[Exploration]], [[Branding]], [[Product strategy]], [[Budgeting]], [[Repeat customer]], [[Friction]], [[Competition]], [[Scenario planning]], [[Finance]], [[Behavioral psychology]], [[Storytelling]]

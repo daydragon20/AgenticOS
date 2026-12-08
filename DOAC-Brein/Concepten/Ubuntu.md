@@ -23,4 +23,4 @@ afleveringen: 1
 - **Blik op de ruimte tussen jullie**: Kijk naar iemand → Beweeg je ogen niet maar richt je aandacht op de afstand en openheid tussen jullie → Voel hoe je blik, hartslag en gevoel veranderen — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `1:57:13`
 
 ## Verwant
-[[Awakening]], [[Quitting]], [[Creativity]], [[Purpose]], [[Expressive writing]], [[Trauma]], [[Career]], [[Relationship]], [[Rites of passage]], [[Forgiveness]], [[Socialization]], [[Amygdala]], [[Nature]], [[Near-death experience]], [[Negativity bias]]
+[[Career]], [[Suicide]], [[Negativity bias]], [[Expressive writing]], [[Purpose]], [[Socialization]], [[Integrity]], [[Suffering]], [[Sensory imagination]], [[One degree turns]], [[Trauma]], [[Nature]], [[True nature]], [[Amygdala]], [[Rites of passage]]

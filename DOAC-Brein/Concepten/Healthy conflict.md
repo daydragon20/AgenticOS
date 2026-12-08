@@ -18,4 +18,4 @@ afleveringen: 1
 - Mensen willen niet per se hun zin krijgen maar wel gehoord worden; als ze hun mening kunnen geven en het beste idee toch wint, committeren ze zich aan het besluit. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `14:04`
 
 ## Verwant
-[[Vulnerability]], [[Growth through adversity]], [[Self-confidence]], [[Trust]], [[Chronic fatigue syndrome]], [[Social connection]], [[Emotional suppression]], [[Process focus]], [[Leadership]], [[Environment]], [[Growth mindset]], [[Strengths]], [[Identity]], [[Extroversion]], [[Sport & topprestatie]]
+[[Limiting belief]], [[Trust]], [[Extroversion]], [[Chronic fatigue syndrome]], [[Leadership]], [[Social connection]], [[Vulnerability]], [[Emotional suppression]], [[Growth through adversity]], [[Growth mindset]], [[Sport & topprestatie]], [[Visualization]], [[Goal setting]], [[Self-confidence]], [[Identity]]

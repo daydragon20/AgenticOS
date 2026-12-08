@@ -15,4 +15,4 @@ afleveringen: 2
 - Werk vinden als ex-gedetineerde corrupte agent is bijna onmogelijk: niemand neemt iemand aan die het publieke vertrouwen schond. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `1:22:15`
 
 ## Verwant
-[[Honesty]], [[Prison]], [[Influencer marketing]], [[Community building]], [[Shortcut]], [[Trauma]], [[Lying]], [[Fraud]], [[Trust]], [[Remorse]], [[Apology]], [[Delegation]], [[Timeline]], [[Team building]], [[Second chance]]
+[[Honesty]], [[Prison]], [[Accountability]], [[Status]], [[Stress]], [[Delegation]], [[Uncertainty]], [[Lying]], [[Trust]], [[Long-term thinking]], [[Self-awareness]], [[Imposter syndrome]], [[PTSD]], [[Misinformation]], [[Burnout]]

@@ -215,3 +215,20 @@ Marie Forleo betoogt dat bijna elk probleem of elke droom 'figureoutable' is: je
 
 ## Concepten
 [[Figureoutable mindset]], [[Intuition]], [[Expansive vs contracted]], [[Action]], [[Quitting]], [[Risk aversion]], [[Perfectionism]], [[Procrastination]], [[Wanting to want]], [[Can't vs won't]], [[Priorities]], [[Time management]], [[Time stress]], [[Multi-passionate]], [[Workaholism]], [[Imago therapy]], [[Attachment style]], [[Imposter syndrome]], [[Social media]], [[Core belief]], [[Burnout]], [[Self-compassion]], [[Ten-year test]], [[Consumption vs creation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Altijd de waarheid vertellen]] *(8 afl.)*
+- [[Sociale media als je huis]] *(6 afl.)*
+- [[Vervalst beeld en jaloezie]] *(4 afl.)*
+- [[Begin voordat je klaar bent]] *(3 afl.)*
+- [[Intuitie oefenen in kleine keuzes]] *(4 afl.)*
+- [[Ruis dempen met meditatie]] *(4 afl.)*
+- [[Vraag steeds wat je wilt]] *(2 afl.)*
+- [[Tienjaarsvraag bij keuzes]] *(2 afl.)*
+- [[Lokkertjes van korte termijn]] *(2 afl.)*
+- [[Perfect uitstel doorbreken]] *(2 afl.)*
+- [[Je innerlijke stem herkennen]] *(2 afl.)*
+- [[Actie boven piekeren]] *(2 afl.)*
+- [[Relatietherapie en Imago]] *(2 afl.)*
+- [[Vechten voor de relatie]] *(2 afl.)*
+- [[Angst voor geldgebrek sturen laten]] *(2 afl.)*

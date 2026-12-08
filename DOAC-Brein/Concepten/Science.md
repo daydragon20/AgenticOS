@@ -18,4 +18,4 @@ afleveringen: 2
 - Specialisten in elk vakgebied raken vastgelokt in een referentiekader en verdedigen dat territoriaal; elke schep in een opgraving kan het hele verhaal veranderen. Wie een groot publiek bereikt, wordt gesmeerd, aldus Hancock (hij verwijst naar een journalist en kritische archeologen die hem als fraude neerzetten en van racisme beschuldigen). ⚠️ — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:39:28`
 
 ## Verwant
-[[Grief]], [[Creativity]], [[Self-reliance]], [[Habit]], [[Cynicism]], [[Meaning]], [[Involvement]], [[Career]], [[Courage]], [[Intent]], [[Hope]], [[Gratitude]], [[Forgiveness]], [[Independence]], [[Risk-taking]]
+[[Grief]], [[Parenting]], [[Courage]], [[Habit]], [[Career]], [[Positivity]], [[Meaning]], [[Sin]], [[Cynicism]], [[Resistance]], [[Independence]], [[Self-awareness]], [[Talent]], [[Ownership mindset]], [[Intent]]

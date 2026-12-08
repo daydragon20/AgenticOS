@@ -14,4 +14,4 @@ afleveringen: 1
 - Menopauze hoort volgens haar in één categorie met puberteit en zwangerschap (neuro-endocriene overgangen), niet bij 'ouder worden' of 'ziekte'. Bij zwangerschap zijn er screeningssystemen voor postpartumdepressie; voor menopauze bestaat dat niet. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:00:23`
 
 ## Verwant
-[[Alcohol]], [[Endocrine disruptor]], [[Hormone replacement therapy]], [[Glucose metabolism]], [[Zone 2 training]], [[Estrogen]], [[Women's Health Initiative]], [[Brain fog]], [[Amygdala]], [[Mitochondria]], [[Alzheimer's disease]], [[Hydration]], [[Mediterranean diet]], [[Surgical menopause]], [[Cardiorespiratory fitness]]
+[[Mediterranean diet]], [[Menopause]], [[Selective estrogen receptor modulator]], [[Amyloid plaque]], [[Omega-3 fatty acids]], [[Women's Health Initiative]], [[Zone 2 training]], [[Cardiorespiratory fitness]], [[Hydration]], [[Glucose metabolism]], [[Hormone replacement therapy]], [[Mitochondria]], [[Amygdala]], [[Antioxidant]], [[Grandmother hypothesis]]

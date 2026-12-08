@@ -16,4 +16,4 @@ afleveringen: 2
 - Het model van relaties dat je als kind meekrijgt (bijvoorbeeld een schreeuwende moeder en zwijgende vader) kan verklaren waarom je binding vermijdt en partners wegduwt zodra het serieus wordt. — [[0173 - Pret & Itsu Founder How I Built TWO Billion Dollar Brands At The Same Tim]] `21:45`
 
 ## Verwant
-[[Work-life balance]], [[Belief]], [[Sacrifice]], [[Materialism]], [[Purpose]], [[Loneliness]], [[Calm within the chaos]], [[Quality of relationships]], [[Hard work]], [[Responsibility for employees]], [[Customer service]], [[Founder-led business]], [[Company culture]], [[Trust]], [[Carrière & werk]]
+[[Work-life balance]], [[Purpose]], [[Belief]], [[Responsibility for employees]], [[Quality of relationships]], [[Hard work]], [[Calm within the chaos]], [[Loneliness]], [[Materialism]], [[Sacrifice]], [[Generosity]], [[Trust]], [[Long-term thinking]], [[Customer service]], [[Childhood trauma]]

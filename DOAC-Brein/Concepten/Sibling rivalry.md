@@ -14,4 +14,4 @@ afleveringen: 1
 - Toen zijn moeder (OCD) als 10-jarige acht maanden in een psychiatrische kliniek verbleef, werden de vier kinderen een hechte groep; Johnson verdedigt haar als ouder en zegt dat zij zichzelf te veel verweet. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `07:18`
 
 ## Verwant
-[[Zoonotic disease]], [[Humor]], [[Education policy]], [[Purpose]], [[Brexit]], [[Apology]], [[Infrastructure]], [[Democracy]], [[Self-esteem]], [[Leadership]], [[Political leadership]], [[Forgiveness]], [[Crisis management]], [[Cognitive bias]], [[Levelling up]]
+[[Infrastructure]], [[Levelling up]], [[Accountability]], [[Education policy]], [[Equality of opportunity]], [[Leadership]], [[Humor]], [[Divorce]], [[Lockdown]], [[Coping mechanism]], [[Purpose]], [[Economic growth]], [[Crisis management]], [[Evidence-based policy]], [[Relationships]]

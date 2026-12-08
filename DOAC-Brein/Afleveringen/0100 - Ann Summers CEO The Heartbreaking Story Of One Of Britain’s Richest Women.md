@@ -179,3 +179,12 @@ Jacqueline Gold maakte van een mannelijk gedomineerd 'sex shop'-bedrijf een merk
 
 ## Concepten
 [[Resilience]], [[Optimism bias]], [[Courage]], [[Comfort zone]], [[Childhood trauma]], [[Sexual abuse]], [[Victim mentality]], [[Psychosomatic symptoms]], [[Female empowerment]], [[Customer feedback]], [[Naivety as advantage]], [[Innovation]], [[Crisis leadership]], [[Gender discrimination]], [[Bullying]], [[Networking]], [[Team culture]], [[Grief]], [[IVF]], [[Cancer]], [[Parenting]], [[Financial independence]], [[Relationships]], [[Consent education]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vertrouwen zorgvuldig delen]] *(5 afl.)*
+- [[Moed boven zelfvertrouwen]] *(2 afl.)*
+- [[Eerlijke crisiscommunicatie]] *(2 afl.)*
+- [[Zie kans in tegenslag en risico]] *(3 afl.)*
+- [[Luister naar het probleem]] *(3 afl.)*
+- [[Investeer in menselijk kapitaal]] *(3 afl.)*
+- [[Niet pleasen of conformeren]] *(3 afl.)*

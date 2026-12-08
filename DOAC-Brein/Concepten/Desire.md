@@ -65,4 +65,4 @@ afleveringen: 4
 - **Brief om intimiteit in de relatie te heropenen**: Zeg dat je na het gesprek merkte dat dit een groter gat is dat jullie lieten ontstaan en dat jij daaraan bijdroeg. → Benoem dat je niet bij een vluchtige reactie wilt blijven en daarom schrijft. → Zeg dat er iets lang geleden is gestorven, dat je het awkward vindt, maar dat je het mist en jou mist. → Vraag of de ander wil heropenen en samen het licht terug wil brengen. → Zeg dat jij je deel gaat doen en vraag of de ander het zijne wil doen. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `42:51`
 
 ## Verwant
-[[Infidelity]], [[Trauma]], [[Monogamy]], [[Acceptance]], [[Forgiveness]], [[Mindfulness]], [[Grief]], [[Resilience]], [[Ambiguous loss]], [[Conflict]], [[Loneliness]], [[Pornography]], [[Eroticism]], [[Attention]], [[Emotional regulation]]
+[[Infidelity]], [[Trauma]], [[Mindfulness]], [[Acceptance]], [[Resilience]], [[Monogamy]], [[Forgiveness]], [[Grief]], [[Conflict]], [[Loneliness]], [[Eroticism]], [[Pornography]], [[Ambiguous loss]], [[Attention]], [[Social script]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Stoppen met drugs is als alcoholisme: je kunt stoppen, maar je moet gestopt blijven. Zonder kameraadschap (hij was een buitenstaander) viel hij terug. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `52:35`
 
 ## Verwant
-[[Moral disengagement]], [[Incentives]], [[Parental approval]], [[Guilt]], [[Authenticity]], [[Blue wall of silence]], [[Consequences]], [[Optimism bias]], [[Reintegration]], [[Honesty]], [[Stress & anxiety]], [[Cognitive dissonance]], [[Motivation]], [[Institutionalization]], [[Addiction]]
+[[Moral disengagement]], [[Motivation]], [[Honesty]], [[Optimism bias]], [[Prison]], [[Corruption]], [[Police]], [[Authenticity]], [[Blue wall of silence]], [[Parental approval]], [[Institutionalization]], [[Reintegration]], [[Incentives]], [[Addiction]], [[Guilt]]

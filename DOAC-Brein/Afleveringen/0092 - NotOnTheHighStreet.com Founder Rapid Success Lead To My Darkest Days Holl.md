@@ -185,3 +185,12 @@ Holly vertelt hoe ze met niets aan ervaring, maar met veel optimisme en een eige
 
 ## Concepten
 [[Brand heart]], [[Identity]], [[Optimism]], [[Naivety]], [[Marketplace]], [[Venture capital]], [[Curation]], [[Hiring]], [[Founder burnout]], [[Grief]], [[Founder transition]], [[Good life business]], [[Purpose]], [[Finite vs infinite game]], [[Imposter syndrome]], [[Creativity]], [[Gratitude]], [[Service]], [[Dyslexia]], [[Female founders]], [[Work-life balance]], [[Mortality awareness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Omring je met supporters]] *(6 afl.)*
+- [[Identiteit in relatie of merk]] *(3 afl.)*
+- [[Tijdsbesef en tijdsbesteding]] *(2 afl.)*
+- [[Team voor de lange termijn]] *(2 afl.)*
+- [[Een plan zonder volledig businessplan]] *(2 afl.)*
+- [[Werving en oprichterrol]] *(2 afl.)*
+- [[Bereid je voor op de slechtste dag]] *(2 afl.)*

@@ -1,12 +1,13 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Suicide terrorism
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
+- Terugslagvorm bij bezetting en militaire druk, het onderwerp van zijn boek Dying to Win. — [[0562 - Are We Trapped In An Unwinnable War With Iran]]
 - Door Pape 'de longkanker van het terrorisme' genoemd: het grootste aantal doden, en een persoon als precisiewapen. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]]
 - Pape heeft ongeveer 8.000 zelfmoordaanslagen bestudeerd en leest de timing en locatie van de poging als signaal van een zelfmoordaanslag. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]]
 
@@ -14,6 +15,7 @@ afleveringen: 2
 - **Verwacht na een eerste aanslag nieuwe maatregelen, en verlaat bij een reisadvies de regio.** — Pape wijst op het advies van het Amerikaanse ministerie van Buitenlandse Zaken en de evacuatie van ambassades. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:10:24`
 
 ## Inzichten
+- Terugslag nadert het thuisland: ISIS met 30 tot 40 duizend strijders kon aanslagen inspireren (San Bernardino, Parijs); Iran is een staat van 92 miljoen, dus de kans is groot, vooral bij Amerikaanse grondtroepen. In Tsjetsjenië volgde na het doden van Dudajev binnen drie maanden de veel gewelddadiger Basajev. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `33:20`
 - Zijn grootste zorg: een aanslag met veel doden op Amerikaanse troepen (bijvoorbeeld raketten op schepen in de Golf van Oman) of op Amerikaanse burgers waar ook ter wereld. ⚠️ — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:07:46`
 - Uit zijn dataset van alle zelfmoordaanslagen: de belangrijkste risicofactor is militaire aanwezigheid op gebied dat de terroristen waarderen. Het gaat niet om het doden zelf maar om politieke controle door grondtroepen. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:13:02`
 - Een zelfmoordterrorist is als een precisiegeleid wapen: hij kiest het kwetsbaarste punt en het exacte moment, wat moeilijk te onderscheppen is in vergelijking met raketten. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:13:33`
@@ -23,4 +25,4 @@ afleveringen: 2
 - Pape schat dat de kans dat de vliegtuigpoging een zelfmoordaanslag was gestegen is van 75% naar 90%, omdat de poging tot overname pas kwam toen het toestel dicht bij Tel Aviv was, buiten bereik van Israelische jagers. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `38:02`
 
 ## Verwant
-[[Strait of Hormuz]], [[Air power]], [[Escalation trap]], [[Midterm elections]], [[War powers]], [[Strategic Petroleum Reserve]], [[Balance of power]], [[Refining capacity]], [[Military occupation]], [[Regional hegemon]], [[Geopolitics]], [[Domestic political violence]], [[Asymmetric warfare]], [[Oil supply shock]], [[Cyber warfare]]
+[[Air power]], [[Escalation trap]], [[Strait of Hormuz]], [[Political violence]], [[Midterm elections]], [[Nuclear proliferation]], [[Intelligence]], [[Horizontal escalation]], [[Escalation of commitment]], [[Enriched uranium]], [[Sunk cost]], [[Regime change]], [[Adaptive systems]], [[Hegemonic transition]], [[Decapitation strike]]

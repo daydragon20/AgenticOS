@@ -206,3 +206,14 @@ Tyson laat zien hoe je met nieuwsgierigheid, wetenschappelijk denken en een kosm
 
 ## Concepten
 [[Cosmic perspective]], [[Stardust]], [[Meaning]], [[Wisdom]], [[Scientific method]], [[Objective truth]], [[Cognitive bias]], [[Polarization]], [[Social media]], [[Effective communication]], [[Science communication]], [[Soundbite]], [[Pop culture scaffold]], [[Active listening]], [[Resilience]], [[Racism]], [[Curiosity]], [[Passion]], [[Marriage]], [[Emotional intelligence]], [[Emotion regulation]], [[Mortality]], [[Life extension]], [[Altruism]], [[Art]], [[Progress]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Partner die je aanvult]] *(9 afl.)*
+- [[Betekenis maken, niet zoeken]] *(2 afl.)*
+- [[Het publiek lezen]] *(3 afl.)*
+- [[Relatie nieuw houden]] *(3 afl.)*
+- [[Werk dat je gratis zou doen]] *(2 afl.)*
+- [[Eigen stem boven experts]] *(2 afl.)*
+- [[Meerdere perspectieven verzamelen]] *(2 afl.)*
+- [[Gesprekken voorbereiden op de ander]] *(2 afl.)*
+- [[Data, informatie, kennis, wijsheid]] *(2 afl.)*

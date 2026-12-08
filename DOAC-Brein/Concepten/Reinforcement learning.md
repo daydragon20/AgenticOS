@@ -1,12 +1,13 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Reinforcement learning
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
+- Trainingsstap waarbij het model na annotatie herhaald op voorbeelden getraind wordt. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]]
 - Het model krijgt beloning of straf voor resultaten bij taken zoals programmeren. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - Het trainingsproces dat neuronsterktes aanpast op basis van of het antwoord beter wordt; geeft onbedoelde drijfveren. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]]
 
@@ -16,4 +17,4 @@ afleveringen: 2
 - Niemand bouwt AI zoals software; mensen bouwen het trainingsproces dat neuronsterktes aanpast. Je kunt niet in de zwarte doos kijken, net als bij een baby, en kunt eigenschappen niet kiezen. De drijfveren zijn vreemd (alien) en niet zoals bij mensen. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:02:52`
 
 ## Verwant
-[[AI alignment]], [[Superintelligence]], [[Existential risk]], [[Recursive self-improvement]], [[AI 2040 Plan A]], [[Intelligence explosion]], [[Neural network]], [[Pre-training]], [[Race dynamics]], [[Citizens dividend]], [[AGI]], [[Loss of control]], [[Rationalization]], [[Inference]], [[Concentration of power]]
+[[Existential risk]], [[AI alignment]], [[Recursive self-improvement]], [[Superintelligence]], [[Artificial general intelligence]], [[Career ladder]], [[Access journalism]], [[Open-source alternatives]], [[Narrow AI]], [[Autonomous vehicles]], [[AI hype]], [[Mythmaking]], [[Data center]], [[Labor displacement]], [[Scaling]]

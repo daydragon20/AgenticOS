@@ -16,4 +16,4 @@ afleveringen: 1
 - Het doel bleef hetzelfde, maar de strategie (elke dag een video) was onhoudbaar. Doelen zijn marathons, en de intensiteit om ze vandaag te halen is het grootste risico dat ze nooit gebeuren. — [[0095 - How To Build A Following Of 10 Million + Mrwhosetheboss]] `27:18`
 
 ## Verwant
-[[Hedonic adaptation]], [[Dopamine]], [[Storytelling]], [[Friendship]], [[Purpose]], [[Self-confidence]], [[Long-distance relationship]], [[Gratitude]], [[Career decisions]], [[Authenticity]], [[Loneliness]], [[Bullying]], [[Growth mindset]], [[Retention]], [[Social media]]
+[[Money]], [[Loneliness]], [[Materialism]], [[Retention]], [[Purpose]], [[Burnout]], [[Bullying]], [[Product-market fit]], [[Storytelling]], [[Work smart]], [[Relationships]], [[Authenticity]], [[Growth mindset]], [[Goal setting]], [[Hedonic adaptation]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Moedersterfte is volgens Grantham de beste maat van beschaving; de VS heeft het slechtste cijfer van de rijke landen (ca. 20 per 100.000, hoger bij zwarte vrouwen) tegenover 5 in het VK, 4 in Duitsland en bijna 0 in Noorwegen. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:37:26`
 
 ## Verwant
-[[Endocrine disruptor]], [[AI alignment]], [[Emerging markets]], [[Sperm count]], [[Market efficiency]], [[Momentum]], [[Diversification]], [[Pesticide]], [[Value investing]], [[Microplastics]], [[Career risk]], [[Tragedy of the commons]], [[Social media]], [[Birth rate]], [[Social contract]]
+[[Microplastics]], [[Cryptocurrency]], [[AI alignment]], [[Diversification]], [[Bond]], [[Real estate]], [[Extrapolation]], [[Career risk]], [[Asset bubble]], [[Value investing]], [[Social media]], [[Artificial intelligence]], [[Social contract]], [[Fertility]], [[Resilience]]

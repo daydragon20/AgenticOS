@@ -14,4 +14,4 @@ afleveringen: 1
 - Een identiteitswijziging is zwaarder naarmate je meer opgebouwd hebt; Bartlett begon op 18 en had weinig te verliezen. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `1:13:57`
 
 ## Verwant
-[[Sales]], [[Who not how]], [[Personal P&L review]], [[Boring business]], [[Networking]], [[Delayed gratification]], [[Leadership]], [[Ownership]], [[Business acquisition]], [[A players]], [[Mentorship]], [[Sweat equity]], [[Seller financing]], [[Compound interest]], [[Social comparison]]
+[[Compound interest]], [[Mentorship]], [[Outbound sales]], [[Motivated seller]], [[Leadership]], [[Divorce]], [[Sweat equity]], [[Business acquisition]], [[Social comparison]], [[Ownership]], [[Goal setting]], [[Deal structuring]], [[Who not how]], [[Boring business]], [[Sales]]

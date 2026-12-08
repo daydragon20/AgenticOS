@@ -10,4 +10,4 @@ afleveringen: 1
 - Brein-computerkoppeling die de mens fundamenteel verandert, zoals eerdere technologieën dat ook deden. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]]
 
 ## Verwant
-[[Confirmation bias]], [[Generalist skills]], [[Sycophantic AI]], [[Seed oil]], [[AI alignment]], [[Prepping]], [[Universal basic income]], [[Event horizon]], [[Adaptive landscape]], [[Vitamin D]], [[Insider information]], [[Collective intelligence]], [[Cartesian crisis]], [[Power grid resilience]], [[Parenting]]
+[[Parenting]], [[Insider information]], [[AI alignment]], [[Solar storm]], [[Collective intelligence]], [[Confirmation bias]], [[Existential risk]], [[Seed oil]], [[Adaptive landscape]], [[Vitamin D]], [[Nuclear safety]], [[Universal basic income]], [[Mating strategy]], [[Artificial intelligence]], [[Power grid resilience]]

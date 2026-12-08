@@ -22,4 +22,4 @@ afleveringen: 2
 - Het debat is niet of AI slimmer is dan wij, maar of AI moreler en bewuster is. Hinton stelt nu voor een beroep te doen op hun 'ouderlijke' kant zodat ze voor ons zorgen; Gawdat zegt dat controle een corporate illusie is, zoals ouders hun kinderen nooit echt controleren. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `55:29`
 
 ## Verwant
-[[Human connection]], [[Misinformation]], [[Anger]], [[Disgust]], [[Echo chamber]], [[Lifelong learning]], [[Strength]], [[Trust]], [[Democracy]], [[Meditation]], [[Simulation theory]], [[Automation]], [[Divide and rule]], [[Intimacy]], [[Trump]]
+[[Misinformation]], [[Human connection]], [[Accountability]], [[Meditation]], [[Intimacy]], [[Free speech]], [[Trust]], [[Anger]], [[Simulation theory]], [[Information diet]], [[Divide and rule]], [[Strength]], [[Echo chamber]], [[Polarization]], [[Social media]]

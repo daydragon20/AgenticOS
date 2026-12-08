@@ -156,3 +156,10 @@ Louis Tomlinson vertelt hoe een arbeidersjongen uit Doncaster in een wereldband 
 
 ## Concepten
 [[Grief]], [[Purpose]], [[Fame]], [[Alienation]], [[Success]], [[Comparison]], [[Resilience]], [[Parental support]], [[Anxiety]], [[Work-life balance]], [[Imposter syndrome]], [[Loyalty]], [[Authenticity]], [[Cannabis]], [[Alcohol]], [[Learned helplessness]], [[Identity]], [[Fatherhood]], [[Mental health]], [[Family]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezinstijd bewust inplannen]] *(9 afl.)*
+- [[Succes breed definiëren]] *(7 afl.)*
+- [[Nervositeit herlabelen als opwinding]] *(4 afl.)*
+- [[Eerlijk met compassie]] *(3 afl.)*
+- [[Mensen die je tegenspreken]] *(3 afl.)*

@@ -176,3 +176,16 @@ Newsom vertelt hoe dyslexie, een alleenstaande moeder en haar zin 'het is okay o
 
 ## Concepten
 [[Dyslexia]], [[Fail forward]], [[Entrepreneurial mindset]], [[Authenticity]], [[Glass box vs black box]], [[Masculinity crisis]], [[Loneliness]], [[Purpose and meaning]], [[Narrative]], [[Leadership]], [[Loyalty]], [[Rule of law]], [[Democracy]], [[Populism]], [[Homelessness]], [[Grief]], [[Childhood trauma]], [[Alcohol]], [[Entrepreneurship]], [[Abundance mindset]], [[Empathy]], [[Humility]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Praten met wie het oneens is]] *(9 afl.)*
+- [[Eigen verhaal bezitten]] *(4 afl.)*
+- [[Een mentor kiezen en winnen]] *(4 afl.)*
+- [[Glass box en black box]] *(4 afl.)*
+- [[Authentieke toon volhouden]] *(3 afl.)*
+- [[Cultuur waarin falen mag]] *(3 afl.)*
+- [[Fouten herstellen en leren]] *(3 afl.)*
+- [[Een rol spelen put uit]] *(2 afl.)*
+- [[Niet isoleren]] *(2 afl.)*
+- [[Falen als motor]] *(2 afl.)*
+- [[Beleid voor jongens en mannen]] *(2 afl.)*

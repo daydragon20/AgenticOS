@@ -15,4 +15,4 @@ afleveringen: 1
 - Rebelleren werkt als je het voor een doel doet: Kadakia vocht voor haar passie en missie, niet tegen haar ouders; dat maakt het gerechtvaardigd en duurzaam. — [[0141 - Classpass Founder Quitting My 9-5 Led To A $1 Billion Business Payal Kada]] `15:09`
 
 ## Verwant
-[[Risk taking]], [[Purpose]], [[Delegation]], [[Subscription model]], [[Expectations]], [[Reputation]], [[Loneliness]], [[Confidence]], [[Failure]], [[Therapy]], [[Community]], [[Vanity metrics]], [[Product-market fit]], [[Communication]], [[Financial runway]]
+[[Vanity metrics]], [[Financial runway]], [[Delegation]], [[Loneliness]], [[Risk taking]], [[Purpose]], [[Product-market fit]], [[Confidence]], [[Failure]], [[Reputation]], [[Goal setting]], [[Mission obsession]], [[Therapy]], [[Subscription model]], [[Expectations]]

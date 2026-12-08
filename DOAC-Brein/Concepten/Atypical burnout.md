@@ -14,4 +14,4 @@ afleveringen: 1
 - Het verschil tussen van je werk houden en atypische burnout: bij echte passie maak je nog tijd voor slaap en relaties en raakt je dagelijks leven niet verstoord; bij atypische burnout check je 's nachts telefoon en e-mail en kun je niet loskomen. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `12:02`
 
 ## Verwant
-[[Popcorn brain]], [[Toxic resilience]], [[Time blocking]], [[Hustle culture]], [[Expressive writing]], [[Exercise]], [[Diaphragmatic breathing]], [[Resilience rule of two]], [[Delayed stress reaction]], [[Media diet]], [[MOST goal]], [[Loneliness]], [[Emotional eating]], [[Doomscrolling]], [[Amygdala]]
+[[Multitasking]], [[Emotional eating]], [[Therapeutic presence]], [[Stress]], [[Self-efficacy]], [[Parasympathetic nervous system]], [[Delayed stress reaction]], [[Loneliness]], [[Expressive writing]], [[Brain drain]], [[Burnout]], [[Gut-brain axis]], [[Fight or flight]], [[Amygdala]], [[Media diet]]

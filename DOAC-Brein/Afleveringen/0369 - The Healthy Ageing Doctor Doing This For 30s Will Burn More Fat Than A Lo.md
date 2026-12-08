@@ -231,3 +231,25 @@ Veroudering hoeft geen onvermijdelijke achteruitgang te zijn: wat we kennen als 
 
 ## Concepten
 [[Healthspan]], [[Sedentary death syndrome]], [[Sarcopenia]], [[Sarcobesity]], [[Muscle mass]], [[Progressive overload]], [[Body recomposition]], [[Zone 2 training]], [[Sprint interval training]], [[VO2 max]], [[Frailty line]], [[Balance training]], [[Osteoporosis]], [[Bone density]], [[Menopause]], [[Estrogen]], [[Musculoskeletal syndrome of menopause]], [[Frozen shoulder]], [[Osteoarthritis]], [[Sugar]], [[Leucine]], [[Klotho]], [[Temporal disconnect]], [[Vitamin D]], [[Hip fracture]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Suiker weglaten]] *(9 afl.)*
+- [[Dagelijkse eiwit- en vezeldoelen]] *(9 afl.)*
+- [[Elke dag in beweging]] *(8 afl.)*
+- [[Zone 2 en sprints]] *(5 afl.)*
+- [[Zwaar, krachtig en uit de benen]] *(5 afl.)*
+- [[Omgeving en vervanging boven wilskracht]] *(5 afl.)*
+- [[Eigenwaarde door iets moeilijks]] *(4 afl.)*
+- [[Evenwicht en loopstijl trainen]] *(3 afl.)*
+- [[Crashdiëten geven jojo]] *(4 afl.)*
+- [[VO2 max meten en trainen]] *(3 afl.)*
+- [[Zitten verzwakt je rug]] *(3 afl.)*
+- [[Stuur op voeding en recompositie]] *(3 afl.)*
+- [[Hormoontherapie bewust kiezen]] *(2 afl.)*
+- [[DEXA-scan voor botdichtheid]] *(2 afl.)*
+- [[Zittend leven is dodelijk]] *(2 afl.)*
+- [[Kritieke decade 35-45]] *(2 afl.)*
+- [[Niet wachten tot later]] *(2 afl.)*
+- [[Gewrichten en botten opbouwen]] *(2 afl.)*
+- [[Botten en spieren niet verwaarlozen]] *(2 afl.)*

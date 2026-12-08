@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Plan B
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een terugvaloptie ('snack in de gang') verlaagt volgens een puzzelstudie de motivatie voor plan A; geen plan B zet je onder druk om door te zetten. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
 - Een terugvaloptie ondermijnt de inzet, ook volgens een puzzelstudie waarin groepen met alternatief minder deden. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
+- Een terugvaloptie verlaagt volgens een aangehaald studentenexperiment de inzet op plan A. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]]
 
 ## Advies
 - **Zet jezelf op een manier dat je geen terugvaloptie hebt (geen plan B).** — De puzzelstudie suggereert dat een plan B motivatie en prestatie verlaagt. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `34:39`
@@ -22,6 +23,8 @@ afleveringen: 2
 - Hij weigert zijn rustperiode te rechtvaardigen als 'decompressie': het is pure indulgentie omdat hij het kan. Als zijn kinderen honger hadden, werkte hij zich kapot; hij lost de puzzel niet op omdat alle snacks in de gang liggen. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:33:43`
 - Death ground strategy: wie geen terugweg houdt, heeft alle energie voor het doel. Een plan B maakt je half toegewijd. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `25:01`
 - Een puzzelstudie (door Steven genoemd): de groep die wist dat het snack ook in een automaat lag was minder toegewijd, besteedde minder tijd en deed het slechter. Een plan B leidt af van plan A. ⚠️ — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `26:03`
+- Pas verbranden als Facebook-ads winstgevend zijn, je schaalpad ziet en een vangnet hebt. Twee keer werden zijn boten door anderen verbrand en bloeide plan A juist door de wraakmotivatie. — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `36:38`
+- Een aangehaald studentenexperiment: wie wist dat ze de beloning ook uit een automaat konden halen werkten minder hard aan de puzzel; een plan B verzwakt plan A. ⚠️ — [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]] `37:40`
 
 ## Verwant
-[[Fearlessness]], [[Creativity]], [[Luck]], [[Privilege]], [[Hustle]], [[High agency]], [[Authenticity]], [[Fame]], [[Parenting]], [[Compounding]], [[Failure]], [[Social media]], [[Persistence]], [[Self-efficacy]], [[Patience]]
+[[Parenting]], [[Self-efficacy]], [[Privilege]], [[Patience]], [[Daily vlog]], [[Persistence]], [[Fearlessness]], [[Luck]], [[Compounding]], [[Burnout]], [[Originality]], [[Failure]], [[Management]], [[Authenticity]], [[Fame]]

@@ -186,3 +186,15 @@ Friedberg stelt dat Amerika door onbetaalbaarheid (63% leeft van loon tot loon),
 
 ## Concepten
 [[Agency]], [[Labor to capital transition]], [[Compound interest]], [[Socialism]], [[Wealth tax]], [[Capital gains tax]], [[Private property]], [[Inflation]], [[National debt]], [[Student loan]], [[Open source AI]], [[Automation]], [[Artificial intelligence]], [[Job displacement]], [[UBI]], [[Epigenetics]], [[Epigenetic reprogramming]], [[Aging]], [[Yamanaka factors]], [[Term limits]], [[Free market]], [[Inequality]], [[Housing]], [[Retirement planning]], [[Government spending]], [[Cancer]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[AI leren en bouwen]] *(12 afl.)*
+- [[AI inzetten in eigen werk]] *(5 afl.)*
+- [[Verdienmodel en kosten van AI]] *(4 afl.)*
+- [[Speculeren op huizenprijzen vermijden]] *(3 afl.)*
+- [[Belasting jaagt talent weg]] *(3 afl.)*
+- [[Veroudering via DNA-schakelaars]] *(2 afl.)*
+- [[Passief beleggen in indexfonds]] *(2 afl.)*
+- [[Niet op pensioenbelofte vertrouwen]] *(2 afl.)*
+- [[De overheid redt je niet]] *(2 afl.)*
+- [[Maak zelf inkomen met een vaardigheid]] *(2 afl.)*

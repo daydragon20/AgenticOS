@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Free speech
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het fundamentele recht, omdat niemand weet wat er gaande is en we voortdurend moeten overleggen over koers. — [[0113 - Jordan Peterson How To Become The Person You’ve Always Wanted To Be]]
@@ -15,6 +15,7 @@ afleveringen: 9
 - Saad is absolutist: alleen directe oproep tot geweld mag beperkt worden; slechte ideeen versla je met betere ideeen. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]]
 - Vrijheid om te spreken, ook over impopulaire opvattingen; volgens Kisin noodzakelijk om machthebbers te kunnen bekritiseren. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]]
 - Kisin ziet vrijheid van meningsuiting als netto positief, ook met de lelijke kanten; Galloway wil aansprakelijkheid voor algoritmisch versterkte inhoud. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]]
+- Vrijheid van meningsuiting; ze benadrukt het verschil tussen illegaal en immoreel en dat elke staat eigen grenzen mag trekken. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]]
 
 ## Advies
 - **Zoek bewust tegenspraak en vind jezelf niet alleen bevestiging.** — Anders volgens beide heren gaat het debat verloren en blijf je in een tribale bubbel. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]] `1:11:34`
@@ -22,6 +23,7 @@ afleveringen: 9
 - **Verifieer of je met een mens praat voordat je online aandacht of vertrouwen geeft aan accounts met veel bereik.** — Bots hebben geen vrijheid van meningsuiting en vervalsen het gesprek. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:28:09`
 - **Verdedig vrijheid van meningsuiting ook voor opvattingen die je niet bevallen.** — Een samenleving die uitingen en grappen verbiedt is geen samenleving die je wilt; vrijheid is nodig om machthebbers te kunnen bekritiseren. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:25:30`
 - **Als je een gesprek voert over een omstreden onderwerp, laat dan zien dat je in goede trouw bent.** — Goede trouw verandert een gesprek net zo als kwade trouw dat doet. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]] `1:56:03`
+- **Laat platforms de wetten volgen van het land waar ze actief zijn.** — Anders kunnen landen hun verkiezingen niet beschermen tegen platforms die in de VS of China zitten. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:06:24`
 
 ## Inzichten
 - Peterson meent dat de coronareactie voortkwam uit angst en naïviteit, en dat beleid meer door opiniepeilingen dan door wetenschap werd gestuurd. Hij verwacht dat de respons uiteindelijk meer dood en ellende heeft veroorzaakt dan het virus zelf. ⚠️ — [[0113 - Jordan Peterson How To Become The Person You’ve Always Wanted To Be]] `38:17`
@@ -58,6 +60,14 @@ afleveringen: 9
 - Kisin: Musks aandacht voor de Britse grooming gangs dwong de regering tot actie, en vrije platforms laten overlevenden doorgaan tot er echt onderzoek en verandering komt. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `59:11`
 - Kisin: de Westerse cultuur is nu één geheel, dus wetten op spraakbeperking in het VK of de EU hebben effect in de VS en andersom; Musk probeert volgens hem de Britse politiek te beïnvloeden vanuit een visie van optimisme en pioniersgeest. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:01:14`
 - Het veranderen van de informatieruimte (de boekdrukkunst) leidde tot twee eeuwen religieuze oorlog; Kisin hoopt dat ongecensureerde platforms dat nu voorkomen door verschillende ideeën te laten botsen. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `01:23:32`
+- Geluk hangt samen met democratie, stabiliteit en welvaart; Scandinavische landen zijn het gelukkigst. In een autocratie kunnen burgers geen invloed uitoefenen (bijvoorbeeld op een ziekenhuis in plaats van bombardementen), wat frustratie veroorzaakt. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `27:31`
+- Moderne mediacontrole is geen censor die zinnen schrapt maar sturing van eigendom: in Orbans Hongarije en Erdogans Turkije helpen leiders bevriende ondernemers media te kopen; kleine onafhankelijke sites bleven bestaan en bleken belangrijk. Daarnaast speelt druk op universiteiten en culturele instellingen. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:01:17`
+- Beide kanten kennen vormen van spraakbeperking, maar niet hetzelfde: peerdruk en cancel culture is anders dan een regering die bepaalt wie welke cursus geeft bij Harvard. Echte voorvechters van vrije meningsuiting kritiseren beide kanten. ⚠️ — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:02:48`
+- Een e-mail van de overheid die een bericht als mogelijk Russische desinformatie aanwijst is iets anders dan een overname van een bedrijf waarmee de president bepaalt wat er staat; niemand dwong Meta of Twitter met boetes. ⚠️ — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:04:52`
+- Platforms zouden dezelfde wetten moeten volgen als offline: wat illegaal is in je huis of op straat hoort online ook illegaal te zijn. Elke democratie heeft het recht eigen wetten te maken, bijvoorbeeld over verkiezingsuitgaven, en als Europa dit niet afdwingt kan het zijn soevereiniteit verliezen. ⚠️ — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:06:24`
+- Het nadeel van nationale regels is dat een land slechte wetten kan hebben waaraan platforms zich dan moeten houden, en dat spraak gevoelig is. Maar volgens haar moeten gekozen vertegenwoordigers beslissen en niet Elon Musk of Mark Zuckerberg; Duitsland mag Nazi-symbolen verbieden ook al kan dat in de VS niet. ⚠️ — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:09:33`
+- Illegaal en immoreel zijn niet hetzelfde; media en platforms bepalen zelf welke lelijke content ze willen, ook omdat gebruikers anders weggaan. Autocraten gaan verder dan die grijze zone: ze controleren het systeem zelf en vooral kritiek op de partij. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:11:38`
+- We reflecteren te weinig over de diepe regels van onze samenleving (meritocratie, vrije meningsuiting); stel je voor dat de enige weg vooruit een neef in de regerende partij is. Dat inbeeldingsvermogen helpt begrijpen wat we willen vermijden. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:40:37`
 
 ## Verwant
-[[Happiness]], [[Social media]], [[Parenting]], [[Resilience]], [[Masculinity]], [[Purpose]], [[Meaning]], [[Career]], [[Anxiety]], [[Self-awareness]], [[Echo chamber]], [[Grief]], [[Cancel culture]], [[Communication]], [[Artificial intelligence]]
+[[Happiness]], [[Social media]], [[Parenting]], [[Resilience]], [[Masculinity]], [[Career]], [[Meaning]], [[Self-awareness]], [[Purpose]], [[Anxiety]], [[Cancel culture]], [[Echo chamber]], [[Grief]], [[Communication]], [[Loneliness]]

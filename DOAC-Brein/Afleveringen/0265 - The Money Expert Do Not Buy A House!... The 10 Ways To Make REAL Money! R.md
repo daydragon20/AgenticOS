@@ -218,3 +218,26 @@ Rijk worden vraagt geen genialiteit maar een paar eenvoudige gewoonten: vroeg be
 
 ## Concepten
 [[Conscious spending plan]], [[Rich life]], [[Compound interest]], [[Target date fund]], [[Index fund]], [[Diversificatie]], [[Opportunity cost]], [[Phantom costs]], [[Buy vs rent]], [[Fees]], [[Automatisering]], [[Emergency fund]], [[Status]], [[Money psychology]], [[Prenup]], [[Income growth]], [[Scarcity of skills]], [[Impulsiviteit]], [[Cryptocurrency]], [[Trader vs investor]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Nieuwsgierig in plaats van oordelen]] *(7 afl.)*
+- [[Conscious spending plan]] *(3 afl.)*
+- [[Persoonlijke geldregels]] *(5 afl.)*
+- [[Alles-in-crypto kost je alles]] *(3 afl.)*
+- [[Eén target date fund]] *(2 afl.)*
+- [[Crypto beperken tot kleine post]] *(4 afl.)*
+- [[Eerlijk openen in een lastig gesprek]] *(3 afl.)*
+- [[Formuleer je rijke leven]] *(3 afl.)*
+- [[Compound-interestcalculator]] *(2 afl.)*
+- [[Automatisch 5-10% beleggen]] *(2 afl.)*
+- [[Je omgeving kritisch kiezen]] *(3 afl.)*
+- [[Beleggingsrekening niet aanspreken]] *(2 afl.)*
+- [[Reken koop tegen huur door]] *(2 afl.)*
+- [[Beleggingen zelden controleren]] *(2 afl.)*
+- [[Geautomatiseerde rekeningstructuur]] *(2 afl.)*
+- [[Conservatief rendement]] *(2 afl.)*
+- [[Zet vaardigheden in waar ze schaars zijn]] *(2 afl.)*
+- [[Breng geld zelf ter sprake]] *(2 afl.)*
+- [[Geldstroom automatiseren (2)]] *(2 afl.)*
+- [[Prenup-gesprek voeren]] *(2 afl.)*
+- [[Geen rendement najagen]] *(2 afl.)*

@@ -218,3 +218,14 @@ De voet is een zintuig en een krachtcentrum dat we door smalle, gedempte schoene
 
 ## Concepten
 [[Plantar fasciitis]], [[Foot strength]], [[Footwear]], [[Toe box]], [[Zero drop]], [[Cushioning]], [[Orthotics]], [[Walking]], [[Step count]], [[Micro walk]], [[Bunion]], [[Morton's neuroma]], [[Hallux rigidus]], [[Big toe mobility]], [[Ankle mobility]], [[Soleus]], [[Kinetic chain]], [[Gait]], [[Overstriding]], [[Proprioception]], [[Progressive overload]], [[Fall prevention]], [[Depression]], [[Dementia]], [[Plyometrics]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Sterke voeten, minimale schoenen]] *(3 afl.)*
+- [[Zwaar, krachtig en uit de benen]] *(5 afl.)*
+- [[Beweegsnacks tijdens zitten]] *(5 afl.)*
+- [[Mobiliteit testen in het lichaam]] *(2 afl.)*
+- [[Plantaire fasciitis voorkomen]] *(2 afl.)*
+- [[Geleidelijk overstappen op barefoot]] *(3 afl.)*
+- [[Beginnen met wandelen]] *(3 afl.)*
+- [[Techniek, mobiliteit en stabiliteit]] *(2 afl.)*

@@ -291,3 +291,31 @@ Huberman legt uit hoe dopamine en de andere catecholamines (epinefrine, norepine
 
 ## Concepten
 [[Dopamine]], [[Catecholamines]], [[Dopamine trough]], [[Neuroplasticity]], [[Non-sleep deep rest]], [[Yoga nidra]], [[Forward center of mass]], [[Circadian rhythm]], [[Morning sunlight]], [[Cortisol]], [[Cold exposure]], [[Sleep]], [[Hydration]], [[Pornography addiction]], [[Addiction]], [[Abstinence]], [[Prolactin]], [[Coolidge effect]], [[Habit formation]], [[Fear setting]], [[Visualization]], [[Friendship]], [[Loneliness]], [[Non-linear career]], [[Stress]], [[Allostasis]], [[Compassionate observer]], [[Creativity]], [[Open monitoring meditation]], [[Gratitude]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Basis weekbeweging]] *(16 afl.)*
+- [[Porno verslaat en vervormt]] *(8 afl.)*
+- [[Doen wat je vreest]] *(5 afl.)*
+- [[Dopamine fast van weken]] *(5 afl.)*
+- [[Pornogebruik beperken of stoppen]] *(8 afl.)*
+- [[Verhalen als hefboom]] *(6 afl.)*
+- [[Dopamine knijpfles en pieken]] *(6 afl.)*
+- [[Creatieve drang een uitlaatklep geven]] *(4 afl.)*
+- [[Ademen voor slaap en afschakelen]] *(3 afl.)*
+- [[Ochtendbeweging]] *(4 afl.)*
+- [[Licht in de ogen en wandelingen]] *(3 afl.)*
+- [[Yoga, kundalini en NSDR]] *(2 afl.)*
+- [[Ochtendvraag over bijdragen]] *(3 afl.)*
+- [[Ochtendritme afdwingen]] *(2 afl.)*
+- [[Rust gunnen na een piek]] *(3 afl.)*
+- [[Onderdrukken werkt niet]] *(3 afl.)*
+- [[Creatief denken door loslaten]] *(2 afl.)*
+- [[Elke dag zelfde niveau]] *(2 afl.)*
+- [[Voorzichtig met wat je openbaar deelt]] *(2 afl.)*
+- [[Alleen vertrouwde meningen]] *(2 afl.)*
+- [[Warmte en vruchtbaarheid]] *(2 afl.)*
+- [[Eigen oordeel op sociale media]] *(2 afl.)*
+- [[Warmte verlaagt spermaproductie]] *(2 afl.)*
+- [[Koude klein en rustig starten]] *(2 afl.)*
+- [[Binnen je werklimiet blijven]] *(2 afl.)*

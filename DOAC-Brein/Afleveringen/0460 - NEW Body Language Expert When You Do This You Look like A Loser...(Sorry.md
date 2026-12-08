@@ -265,3 +265,23 @@ Communicatie is leerbaar: wie eerste indrukken, lichaamstaal, gespreksopeners en
 
 ## Concepten
 [[First impression]], [[Body language]], [[Microexpression]], [[Eye contact]], [[Warmth and competence]], [[Oxytocin]], [[Serotonin]], [[Dopamine]], [[Thread theory]], [[Conversation hook]], [[Big Five personality]], [[Neuroticism]], [[Conscientiousness]], [[Openness]], [[Agreeableness]], [[Extraversion]], [[Social connection]], [[Loneliness]], [[Active listening]], [[Humor]], [[Contempt]], [[Priming]], [[Narcissism]], [[Lifestyle checklist in dating]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Sociale media beperken als suiker]] *(10 afl.)*
+- [[Ongemakkelijke gesprekken goed ingaan]] *(7 afl.)*
+- [[Conflicten in de relatie]] *(4 afl.)*
+- [[Gevoel benoemen en valideren]] *(4 afl.)*
+- [[Boosheid als brandstof]] *(3 afl.)*
+- [[Aandacht en lichaamstaal]] *(3 afl.)*
+- [[Geen perfectie of checklist]] *(2 afl.)*
+- [[Warmte plus competentie]] *(3 afl.)*
+- [[Verbinding via activiteit]] *(3 afl.)*
+- [[Ga erop uit voor ontmoetingen]] *(3 afl.)*
+- [[Gespreksstof voorbereiden]] *(2 afl.)*
+- [[Jezelf onderzoeken met tests]] *(2 afl.)*
+- [[Tegengestelde types in je team]] *(2 afl.)*
+- [[Reden voor tweede ontmoeting]] *(2 afl.)*
+- [[Rol- en persoonskeuze CEO]] *(2 afl.)*
+- [[Zestig tot zeventig procent oogcontact]] *(2 afl.)*
+- [[Sociaal drinken bewust vormgeven]] *(2 afl.)*
+- [[Waardering hardop uitspreken]] *(2 afl.)*

@@ -231,3 +231,21 @@ Hyman stelt dat chronische ziekten (obesitas, diabetes, hartziekte, dementie, de
 
 ## Concepten
 [[Functional medicine]], [[Ultra-processed food]], [[Metabolic dysfunction]], [[Willpower]], [[GLP-1]], [[Ozempic]], [[Muscle mass]], [[Sarcopenia]], [[Anabolic resistance]], [[Protein]], [[Intermittent fasting]], [[Autophagy]], [[mTOR]], [[AMPK]], [[Calorie restriction]], [[Blue zone]], [[Loneliness]], [[Community]], [[Purpose]], [[Trauma]], [[Adverse childhood experiences]], [[Psychedelics]], [[Attachment style]], [[Epigenetics]], [[Exposome]], [[Biological age]], [[Dairy]], [[Insulin resistance]], [[Heart rate variability]], [[Food addiction]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Basis weekbeweging]] *(16 afl.)*
+- [[Eet fruit, drink geen sap]] *(12 afl.)*
+- [[Maaltijdvolgorde en hartig ontbijt]] *(5 afl.)*
+- [[Laatste maaltijd ruim voor bed]] *(8 afl.)*
+- [[Suiker weglaten]] *(9 afl.)*
+- [[Mijd verpakt en claimvoedsel]] *(7 afl.)*
+- [[Dagelijkse eiwit- en vezeldoelen]] *(9 afl.)*
+- [[Eten en training voor spiermassa]] *(8 afl.)*
+- [[Water boven frisdrank]] *(3 afl.)*
+- [[Ademhaling bij stress]] *(4 afl.)*
+- [[Rust en plezier plannen]] *(3 afl.)*
+- [[Basisgedrag tegen veroudering]] *(3 afl.)*
+- [[Slaap en stress eerst]] *(3 afl.)*
+- [[Opmerkingen en vasten voeden eetstoornissen]] *(2 afl.)*
+- [[ACE-vragenlijst invullen]] *(2 afl.)*
+- [[Leven naar eigen waarden]] *(2 afl.)*

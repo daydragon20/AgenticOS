@@ -20,4 +20,4 @@ afleveringen: 1
 - Seks verbetert grotendeels via bloedtoevoer; erectiestoornissen en lage libido hebben vaak breinfactoren, hormonen of trauma. 'Het grootste seksorgaan is het brein: geen voorspel zonder voorbedachtheid.' — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:28:35`
 
 ## Verwant
-[[Alcohol]], [[Dopamine]], [[Toxins]], [[Beweging]], [[Serotonin]], [[Gewoonten]], [[Media]], [[Depression]], [[Trauma]], [[EMDR]], [[Sugar]], [[Gratitude]], [[Brain health]], [[ADHD]], [[Brain reserve]]
+[[Brain reserve]], [[Screen time]], [[Omega-3]], [[Sauna]], [[Gewoonten]], [[Traumatic brain injury]], [[Toxins]], [[Brain health]], [[Loneliness]], [[Inflammation]], [[Sleep apnea]], [[Beweging]], [[EMDR]], [[Trauma]], [[Vitamin D]]

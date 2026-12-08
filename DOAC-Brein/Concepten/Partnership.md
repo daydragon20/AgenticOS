@@ -21,4 +21,4 @@ afleveringen: 3
 - Het huwelijk is een zakelijke samenwerking waarvan geld het eerste kind is dat aan tafel zit; zonder geld geen huwelijk. Neem financiële beslissingen samen en beschouw het vermogen als gedeeld. Als ondernemer heb je een partner nodig die het toleert dat je tien jaar nauwelijks thuis bent. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:08:51`
 
 ## Verwant
-[[Emotional regulation]], [[Delegation]], [[Leadership]], [[Cash flow]], [[Self-worth]], [[Failure]], [[Risk]], [[Addiction]], [[Habits]], [[Entrepreneurship]], [[Work-life balance]], [[Discipline]], [[Intuition]], [[Attachment style]], [[Psychedelics]]
+[[Delegation]], [[Leadership]], [[Failure]], [[Emotional regulation]], [[Self-worth]], [[Risk]], [[Addiction]], [[Habits]], [[Entrepreneurship]], [[Cash flow]], [[Discipline]], [[Work-life balance]], [[Intuition]], [[Parenting]], [[Jealousy]]

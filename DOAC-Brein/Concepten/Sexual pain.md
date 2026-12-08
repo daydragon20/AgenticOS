@@ -20,4 +20,4 @@ afleveringen: 1
 - Biologie doet ertoe bij vrouwen; partners die de biologie begrijpen (bijv. pijn aan de vulva of effect van antidepressiva) zien in dat het geen 'jij bent slecht in seks'-probleem is maar een gemeenschappelijk probleem. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `1:34:38`
 
 ## Verwant
-[[Genitourinary syndrome of menopause]], [[Testosterone]], [[Hormonal contraception]], [[Hormone therapy]], [[Estrogen]], [[Women's Health Initiative]], [[Libido]], [[Urinary tract infection]], [[Pelvic floor]], [[Shared decision-making]], [[Vaginal microbiome]], [[Informed consent]], [[Vaginal estrogen]], [[Sex recession]], [[Menopause]]
+[[Sex therapy]], [[Menopause]], [[Genitourinary syndrome of menopause]], [[Hormonal contraception]], [[Women's Health Initiative]], [[Informed consent]], [[Hormone therapy]], [[Testosterone]], [[Sex recession]], [[Vaginal microbiome]], [[GLP-1]], [[Vaginal estrogen]], [[Progesterone]], [[Orgasm gap]], [[Urinary tract infection]]

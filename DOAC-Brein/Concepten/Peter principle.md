@@ -16,4 +16,4 @@ afleveringen: 1
 - Het is bizar dat we iemand die goed is in zijn werk belonen door hem eruit te promoveren (Peter principle). Wie een promotie kan weigeren omdat hij van zijn huidige werk houdt, toont zelfkennis; organisaties zouden bredere salarisschalen moeten maken zonder verplicht naar management te hoeven. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:21:30`
 
 ## Verwant
-[[Stammering]], [[Marketing & sales]], [[Ouderschap & opvoeding]], [[Relationship]], [[Carrière & werk]], [[Psychometrics]], [[Meditation]], [[Promotion]], [[Check-in]], [[Communicatie & invloed]], [[Red threads]], [[Person-job fit]], [[Growth mindset]], [[Strengths]], [[Manager]]
+[[Employee engagement]], [[Meditation]], [[Teams]], [[Communicatie & invloed]], [[Marketing & sales]], [[Check-in]], [[Person-job fit]], [[Manager]], [[Burnout]], [[Open-ended questions]], [[Promotion]], [[Theory X and Y]], [[Feedback]], [[Psychometrics]], [[Growth mindset]]

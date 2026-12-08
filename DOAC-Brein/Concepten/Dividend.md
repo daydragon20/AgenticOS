@@ -14,4 +14,4 @@ afleveringen: 1
 - Dividendbeleggen vraagt volgens Singh een decennium van opoffering; na het offer heb je inkomen dat zekerheid geeft in plaats van hoop op een koersstijging. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `31:11`
 
 ## Verwant
-[[Financial independence]], [[Sales]], [[Bankruptcy]], [[Inflation]], [[Dollar cost averaging]], [[Mortgage]], [[Networking]], [[Active vs passive investing]], [[Currency debasement]], [[Debt payoff]], [[Risk-adjusted return]], [[Diversification]], [[Geographic arbitrage]], [[Expense tracking]], [[Compound interest]]
+[[Compound interest]], [[Risk-adjusted return]], [[Cryptocurrency]], [[Inflation]], [[Diversification]], [[Financial independence]], [[Real estate]], [[Bankruptcy]], [[Passive income]], [[Currency debasement]], [[Index fund]], [[Leverage]], [[Mortgage]], [[Sales]], [[Delayed gratification]]

@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 9
 ---
 # Risk management
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ze noemt zichzelf geen risiconemer en baseerde de stap naar fulltime creator op een Excel-projectie en een parttime overgang. — [[0091 - Patricia Bright How She Made Her Millions]]
 - Beperk het neerwaartse risico, bijvoorbeeld het eerste vliegtuig kunnen terugsturen na 12 maanden. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]]
 - Ondernemers nemen volgens Pabrai geen risico maar minimaliseren het; het echte risico is een leven lang in een baan die je niet raakt. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]]
+- Kies bewust welke risico's je neemt, denk de gevolgen helder door en bereid je voor; niet zomaar dobbelen. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]]
 
 ## Advies
 - **Bereken de kans op schade per optie bij een zorgelijke situatie.** — Emotie leidt tot overreactie die zelf schade kan veroorzaken (Steven). — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `11:55`
@@ -19,6 +20,8 @@ afleveringen: 7
 - **Maak onderzoek en weer-/omstandighedencontrole standaard vóór een risicovolle onderneming.** — Het verhoogt de kans op succes bij een gevaarlijke poging. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `55:22`
 - **Houd je baan aan terwijl je je bedrijf bouwt, maar presteer alleen net boven ontslagniveau.** — Zo blijft de kasstroom bestaan en risico bijna nul. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `10:56`
 - **Financier een start met bestaande kredietlijnen en spaargeld als je geen kapitaal hebt, en wees voorzichtig.** — Kapitaal is zelden de gating factor. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `35:30`
+- **Neem bewust risico's waar je achter staat en bereid die voor.** — Je loopt toch risico, dus kies welke, en beperk ze zo goed mogelijk. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:28:38`
+- **Visualiseer de gevolgen van een mogelijke fout helder en realistisch.** — Zo weet je wanneer je veilig bent en wanneer niet, en mitigeer je beter. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:26:04`
 
 ## Inzichten
 - Steven toont met een voorbeeld hoe kansdenken emotie vervangt: als één persoon de wachtwoorden van klanten had kunnen zien, is de kans op misbruik minder dan 1 procent. Alle klanten bellen verhoogt de kans op schade; een mail die tweestapsverificatie aanbeveelt brengt die naar nul. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `11:55`
@@ -35,6 +38,12 @@ afleveringen: 7
 - Pabrai's werkgever merkte negen maanden lang een prestatiedaling maar nooit zo erg dat ze hem wilden ontslaan; bij zijn ontslagname beloofden ze hem terug te nemen met promotie als zijn bedrijf zou mislukken. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `36:32`
 - Richard Branson startte Virgin Atlantic zonder kapitaal: hij belde Boeing, leasete een oude 747 die toch stilstond, verkocht stoelen vier maanden vooruit en betaalde brandstof en lease pas na de landing. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `38:38`
 - Als je een luchtvaartmaatschappij zonder kapitaal kunt starten, kun je elk bedrijf zonder kapitaal starten. Bedrijven beginnen klein, minimaliseren risico en groeien mee met hun eerste klanten. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `40:42`
+- Verlies van 50% vraagt 100% winst om terug te komen, daarom is niet verliezen de eerste prioriteit. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:29:15`
+- Klimmen is veiliger dan mensen denken: het lijkt op skiën en is binair, óf je bent veilig óf het is levensgevaarlijk met kleine kans. Veel top-free-soloers stierven door aanverwante sporten als wingsuit en basejumpen, niet door free soloen. Honnold zegt zelf geen exacte statistieken te kennen. ⚠️ — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `30:31`
+- Hij voelde zich zeker dat hij niet van het gebouw zou vallen; wie weinig van klimmen weet schat de kans op 50/50, maar in de context van zijn ervaring was het bijna honderd procent. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `46:59`
+- Zijn scariest momenten waren met touw, niet free solo: met touw ga je sneller in het onbekende, terwijl je bij free solo binnen een veilige marge blijft; zonder goede bescherming is een val van 400 ft bijna zeker dodelijk. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:24:02`
+- Helder visualiseren van de gevolgen van een val is ook hoe je weet dat je veilig bent: de meeste mensen zien automatisch het ergste scenario, terwijl een val met touw vaak prima afloopt. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:26:04`
+- Iedereen neemt risico's, ook wie niets doet; wie dronken rijdt of stilzit en gamet loopt risico op letsel of hartziekte zonder het gekozen te hebben. Kies je risico's bewust en beperk ze. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:27:06`
 
 ## Protocollen
 - **Kansdenken bij een crisis (Steven)**: Houd het probleem voor je uit in plaats van erin te vallen → Schat de kans op schade van het risico zelf (hier minder dan 1 op 100) → Schat de kans op schade van je emotionele reactie (alle klanten bellen) → Zoek een alternatief dat de kans op schade naar nul brengt (mail met advies om tweestapsverificatie aan te zetten) — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `11:55`
@@ -42,4 +51,4 @@ afleveringen: 7
 - **Startup naast een baan**: Behoud je baan en zorg voor een stabiele kasstroom → Presteer net boven ontslagniveau en gebruik je vrije tijd en reistijd voor je bedrijf → Kloon een bestaand model en laat een prototype aan echte klanten zien → Luister naar waar de klant echt pijn heeft en bouw dat uit → Meet je funnel (brieven, gesprekken, afsluitingen) → Zeg pas op als de kasstroom ruim voldoende is, met een terugweg naar je oude werkgever — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `10:56`
 
 ## Verwant
-[[Mental health]], [[Failure]], [[Resilience]], [[Purpose]], [[Authenticity]], [[Leadership]], [[Honesty]], [[Anxiety]], [[Focus]], [[Social media]], [[Success]], [[Personal branding]], [[Intrinsic motivation]], [[Happiness]], [[Hedonic adaptation]]
+[[Resilience]], [[Mental health]], [[Leadership]], [[Purpose]], [[Failure]], [[Social media]], [[Focus]], [[Intrinsic motivation]], [[Honesty]], [[Success]], [[Personal branding]], [[Authenticity]], [[Anxiety]], [[Identity]], [[Happiness]]

@@ -178,3 +178,14 @@ Africa Brooke vertelt hoe ze van tien jaar drinken en liegen als vorm van zelfsa
 
 ## Concepten
 [[Self-sabotage]], [[Alcohol addiction]], [[Self-esteem]], [[Discomfort]], [[Identity]], [[Holding multiple truths]], [[Personal responsibility]], [[Victimhood]], [[Resilience]], [[Vulnerability]], [[Attachment style]], [[Trauma]], [[Shadow work]], [[Self-awareness]], [[Honesty]], [[Polarization]], [[Nuance]], [[Sexual shame]], [[Pornography]], [[Communication]], [[Love languages]], [[Fear of success]], [[Money mindset]], [[Labeling theory]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*
+- [[Eerlijk praten over seks]] *(12 afl.)*
+- [[Seks als taal]] *(4 afl.)*
+- [[Afwijzing bespreken, niet aannemen]] *(3 afl.)*
+- [[Verdediging die zelf schaadt]] *(3 afl.)*
+- [[Gespreksvragen over liefde en seks]] *(3 afl.)*
+- [[Zelfbeheersing boven slachtofferrol]] *(2 afl.)*
+- [[Bepaal zelf wat winnen is]] *(2 afl.)*
+- [[Onderzoek je geldovertuigingen]] *(2 afl.)*

@@ -158,3 +158,13 @@ Tony Bellew vertelt hoe zijn omgeving, een vertrekkende vader, een homoseksuele 
 
 ## Concepten
 [[Product of environment]], [[Role model]], [[Protective shield]], [[Grief]], [[Depression]], [[Hedonic adaptation]], [[Purpose]], [[Fame]], [[Loyalty]], [[Money]], [[Happiness]], [[Fatherhood]], [[Boxing gym]], [[Chimp Paradox]], [[Emotional regulation]], [[Social media]], [[Masculinity]], [[Work ethic]], [[Imprisonment]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Telefoon weg bij gezin en werk]] *(8 afl.)*
+- [[Praten over rouw]] *(5 afl.)*
+- [[Het chimp-model leren]] *(5 afl.)*
+- [[Terugspiegelen in ruzie]] *(3 afl.)*
+- [[Leer van falen, niet persoonlijk]] *(4 afl.)*
+- [[Je woord houden ondanks kosten]] *(4 afl.)*
+- [[Anticlimax na het doel]] *(3 afl.)*
+- [[Loslaten wat vaststaat]] *(2 afl.)*

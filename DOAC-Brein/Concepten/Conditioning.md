@@ -25,4 +25,4 @@ afleveringen: 2
 - Wat je direct na het wakker worden doet (tv, sociale media) kan het lichaam aanleren dat prikkel te anticiperen, waardoor je steeds eerder wakker wordt. Zorg dus dat je ochtend niet direct wordt opgestart met stimulatie. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `41:46`
 
 ## Verwant
-[[Observation]], [[Sacrifice]], [[Neuroplasticity]], [[Gratitude]], [[Attachment]], [[Compartment model]], [[Meditation]], [[Paradoxical thinking]], [[Work-life balance]], [[Seasons of life]], [[Negativity bias]], [[Time]], [[Ego]], [[Feminine and masculine energy]], [[Grief]]
+[[Meditation]], [[Dating market]], [[Money]], [[Self-love]], [[Paradoxical thinking]], [[Self-awareness]], [[Negativity bias]], [[Observation]], [[Attachment]], [[Intelligence]], [[Work-life balance]], [[Seasons of life]], [[Relationships]], [[Awareness]], [[Neuroplasticity]]

@@ -156,4 +156,4 @@ afleveringen: 51
 - **Feitelijk gesprek met je baas voeren**: Schrijf aantekeningen op voor je erheen gaat → Noem een specifiek project, uren en resultaat of een specifiek moment → Vraag om een concrete uitleg of een concreet doel (hogere functie, project) → Lees je notities voor zodat je helder blijft → Vermijd 'ik denk/voel/geloof' — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:45:04`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Communication]], [[Resilience]], [[Happiness]], [[Social media]], [[Entrepreneurship]], [[Work-life balance]], [[Creativity]], [[Grief]], [[Purpose]], [[Self-awareness]], [[Trauma]], [[Relationships]], [[Loneliness]]
+[[Parenting]], [[Leadership]], [[Communication]], [[Resilience]], [[Happiness]], [[Social media]], [[Entrepreneurship]], [[Work-life balance]], [[Creativity]], [[Grief]], [[Self-awareness]], [[Purpose]], [[Trauma]], [[Relationships]], [[Loneliness]]

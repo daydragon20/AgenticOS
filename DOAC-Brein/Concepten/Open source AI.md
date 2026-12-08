@@ -21,4 +21,4 @@ afleveringen: 2
 - Voorgestelde beleidsoplossing voor de 63%: laat mensen via 401(k)'s direct eigendom hebben in AI en datacenters (via REITs/aandelen) zodat ze meeprofiteren; elk datacenter op een eigen net dat energie teruglevert. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:58:47`
 
 ## Verwant
-[[Artificial intelligence]], [[Prosperity]], [[AI governance]], [[Minimum energy principle]], [[AI jobs]], [[Intelligence explosion]], [[Surveillance]], [[Truth]], [[Meaning]], [[Mutually assured prosperity]], [[Autonomous weapons]], [[Utopia]], [[Critical thinking]], [[Universal basic income]], [[Leadership]]
+[[Artificial intelligence]], [[AI platforms]], [[Invention of more]], [[Surveillance]], [[Accountability]], [[Meditation]], [[Meaning]], [[Robotics]], [[Leadership]], [[Entropy]], [[Self-awareness]], [[Journaling]], [[AGI]], [[Future]], [[Mutually assured prosperity]]

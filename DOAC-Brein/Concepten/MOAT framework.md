@@ -20,4 +20,4 @@ afleveringen: 1
 - **MOAT-score voor een bedrijf**: Geef Margin, Operations, Advantage en TAM elk een cijfer van 1 tot 10. → Tel op: boven 30 is fund it. → Tussen 20 en 30 is fix it (er zijn modelproblemen). → Onder 20 is flee it. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `04:06`
 
 ## Verwant
-[[Positioning]], [[Supply and demand]], [[Market positioning]], [[Sales]], [[P&L]], [[Offer]], [[Parasocial relationship]], [[Outreach]], [[Email marketing]], [[Networking]], [[Frameworks]], [[Financial engineering]], [[Franchise]], [[Proof]], [[Net margin]]
+[[First impression]], [[Arbitrage]], [[Status]], [[Mentorship]], [[Motivation]], [[Positioning]], [[Unfair advantage]], [[Pitching]], [[Total addressable market]], [[Friction]], [[Content creation]], [[Passive income]], [[Targeting]], [[Partnerships]], [[Confidence]]

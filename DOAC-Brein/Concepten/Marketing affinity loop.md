@@ -19,4 +19,4 @@ afleveringen: 1
 - **Marketing affinity loop**: Awareness → Consideration → Purchase → Advocacy → Loyalty — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:18:29`
 
 ## Verwant
-[[Positioning]], [[Supply and demand]], [[Market positioning]], [[Sales]], [[P&L]], [[MOAT framework]], [[Offer]], [[Parasocial relationship]], [[Outreach]], [[Email marketing]], [[Networking]], [[Frameworks]], [[Financial engineering]], [[Franchise]], [[Proof]]
+[[First impression]], [[Arbitrage]], [[Status]], [[Mentorship]], [[Motivation]], [[Positioning]], [[Unfair advantage]], [[Pitching]], [[Total addressable market]], [[Friction]], [[Content creation]], [[Passive income]], [[Targeting]], [[Partnerships]], [[Confidence]]

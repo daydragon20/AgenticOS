@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 23
+afleveringen: 26
 ---
 # Curiosity
 
-*Komt voor in 23 aflevering(en).*
+*Komt voor in 26 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vragen stellen en leren van iedereen, ook van jongeren, houdt je groeiende. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]]
@@ -22,6 +22,8 @@ afleveringen: 23
 - Steeds 'waarom' vragen bij symptomen en gedrag; de sleutel om trauma op te sporen. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
 - Cowell stelde in de postkamer steeds vragen aan elke afdeling en leerde zo hoe de muziekindustrie werkte. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - Van de vragen houden in plaats van alleen antwoorden zoeken; de rand van onze onwetendheid groeit mee met onze kennis. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
+- Nieuwsgierigheid en verwondering houden de geest open en maken mensen creatiever en verbonden. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]]
+- Een spons zijn en je onwetendheid hardop uitspreken ('wat betekent dat?') als manier om kennis en kansen te krijgen. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
 - Scholen horen nieuwsgierigheid te voeden; wie nieuwsgierig blijft wil niet uit school weg. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]]
 - Assertieve nieuwsgierigheid (wat, hoe, waarom, wanneer) als remedie tegen te veel praten. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 
@@ -49,6 +51,7 @@ afleveringen: 23
 - **Houd van de vragen zelf en blijf nieuwsgierig.** — Met elke nieuwe kennis komen vragen binnen bereik die je eerder niet kon bedenken. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:30:24`
 - **Vul onbekende dingen niet met een voorbarig antwoord in, zoals 'het is God'.** — Wie het mysterie meteen invult, stopt met onderzoeken en is niet bruikbaar in het lab. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:40:46`
 - **Laat je ideeën dagelijks uitdagen en overwaardeer je eigen gedachten niet.** — Het houdt je nederig op de rand van je onwetendheid. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `2:03:02`
+- **Zeg hardop dat je iets niet weet en vraag om uitleg.** — Informatie is beschikbaar maar niemand komt ongevraagd; zwijgen uit onzekerheid houdt je weg bij kansen. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `49:12`
 - **Creëer zelf betekenis in je leven.** — Dat vergroot kennis, wijsheid en geluk, en je maakt de wereld beter door je bestaan. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:35:57`
 - **Vraag bij een overpraat-situatie 'Is het mijn beurt?' en wees nieuwsgierig.** — Het doorbreekt een patroon en test of er wederzijdse nieuwsgierigheid is. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `56:42`
 
@@ -98,6 +101,10 @@ afleveringen: 23
 - Betekenis is persoonlijk; hij zoekt niet maar creëert betekenis omdat hij die kan sturen, en houdt van goochelen omdat het hem herinnert dat hij nog voor de gek gehouden kan worden. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:33:01`
 - Wie bij elke onbekende 'God' invult, stopt met onderzoeken; zo iemand loopt niet de lab in om donkere materie te bestuderen. God als schuilplaats voor wat de wetenschap nog niet weet is een steeds kleiner wordend gebied. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:40:15`
 - Overwaardeer nooit je eigen gedachten; laat je dagelijks vernederen door nieuwe ideeën die uitdagen wat je denkt. Oude wetenschapsboeken lezen laat zien hoe stellig mensen over hun toen kennis waren. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `2:03:02`
+- Als je als volwassene nog wordt verrast door magie, geeft het weer verwondering; kinderen laten dat zien en het is Pearlmans 'versie van onsterfelijkheid'. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:15:34`
+- Hart kwam van 'alles is oplichting' naar investeren door zijn onwetendheid hardop te zeggen en uitleg te vragen. Kennis is niet gratis maar wel beschikbaar; het probleem is mensen die uit onzekerheid zwijgen en hopen dat iemand het ze ooit vertelt, wat nooit gebeurt. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `49:12`
+- De hoeveelheid how-to-content in golf, ondernemen en entertainment bewijst dat mensen in stilte willen leren zonder vragen te stellen; wie de kennis aanbiedt, bedient die stille behoefte. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `50:44`
+- Te veel carrièreplan maakt je minder nieuwsgierig; je zoekt dan alleen signalen die het plan bevestigen. Laat de wereld je eerst veranderen voor je de wereld probeert te veranderen. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:35:27`
 - Mensen slapen op hun rug en zien dan 's nachts de hemel; Tyson speculeert dat nieuwsgierigheid naar de nachthemel en goden in de lucht daaruit voortkomt. Hij noemt het nadrukkelijk speculatie. ⚠️ — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `03:39`
 - Scholen leren geen nieuwsgierigheid: kinderen tellen af tot het einde van de les, de dag en de school; als school nieuwsgierigheid voedde, zouden ze niet weg willen en blijven leren. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:43:39`
 - Howard Stern maakt information gaps ('het gekste dat je ooit deed') die het brein moeten dichten; Vanessa analyseerde duizenden transcripten van hem. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `15:26`
@@ -111,4 +118,4 @@ afleveringen: 23
 - **Nieuwsgierigheid trainen**: Laat iemand één ding noemen dat niet klopt of beter kan → Vraag een tweede en een derde → Coach als het niet lukt → Herhaal met tien voorbeelden (bijvoorbeeld advertenties) — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `38:41`
 
 ## Verwant
-[[Parenting]], [[Creativity]], [[Leadership]], [[Grief]], [[Relationships]], [[Mental health]], [[Resilience]], [[Work-life balance]], [[Habit]], [[Career]], [[Social media]], [[Empathy]], [[Happiness]], [[Authenticity]], [[Storytelling]]
+[[Parenting]], [[Leadership]], [[Creativity]], [[Relationships]], [[Resilience]], [[Work-life balance]], [[Mental health]], [[Grief]], [[Storytelling]], [[Habit]], [[Career]], [[Social media]], [[Communication]], [[Authenticity]], [[Empathy]]

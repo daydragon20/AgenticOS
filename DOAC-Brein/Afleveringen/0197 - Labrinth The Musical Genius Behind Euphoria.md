@@ -160,3 +160,13 @@ Labrinth vertelt hoe een gesloten kerkelijk gezin en een muzikale familie hem vo
 
 ## Concepten
 [[People pleasing]], [[Authenticity]], [[ADHD]], [[Creativiteit]], [[Validation seeking]], [[Suppressed anger]], [[Father absence]], [[Imposter syndrome]], [[Difficult second album]], [[Burn-out]], [[Mindfulness]], [[Self-awareness]], [[Fear]], [[Boundaries]], [[Fulfilment]], [[Acceptance]], [[Parenting]], [[Work-life balance]], [[Spiritualiteit]], [[Relationship]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Luister meer dan je praat]] *(7 afl.)*
+- [[Omgaan met ADHD]] *(10 afl.)*
+- [[Er echt zijn voor kinderen]] *(5 afl.)*
+- [[Wees jezelf zonder zelfkritiek]] *(4 afl.)*
+- [[Accepteer eerst wat er is]] *(3 afl.)*
+- [[Jezelf op waarheid controleren]] *(2 afl.)*
+- [[Succes is een slechte leraar]] *(2 afl.)*
+- [[Opschrijven wat opkomt]] *(2 afl.)*

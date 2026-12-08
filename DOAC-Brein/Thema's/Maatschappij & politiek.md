@@ -3,10 +3,10 @@ type: thema
 ---
 # Maatschappij & politiek
 
-83 afleveringen.
+107 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Social media]], [[Universal basic income]], [[Loneliness]], [[Resilience]], [[Geopolitics]], [[Addiction]], [[Authenticity]], [[Grief]], [[Parenting]], [[Masculinity]], [[AI alignment]], [[Existential risk]], [[Superintelligence]], [[Remote work]], [[Pornography]], [[Job displacement]], [[Inequality]], [[Entrepreneurship]], [[Wealth tax]], [[Childhood trauma]], [[Algorithm]], [[Therapy]], [[Empathy]], [[Leadership]], [[Misinformation]], [[Deepfake]], [[Autonomous weapons]], [[Consciousness]], [[Capitalism]], [[Regulation]], [[Happiness]], [[Depression]], [[Psychedelics]], [[Mental health]], [[Echo chamber]], [[Identity]], [[Vulnerability]], [[Trauma]], [[Honesty]]
+[[Artificial intelligence]], [[Universal basic income]], [[Social media]], [[Loneliness]], [[Resilience]], [[Geopolitics]], [[Grief]], [[AI alignment]], [[Regulation]], [[Authenticity]], [[Parenting]], [[Masculinity]], [[Job displacement]], [[Existential risk]], [[Superintelligence]], [[Inequality]], [[Addiction]], [[Consciousness]], [[Strait of Hormuz]], [[Remote work]], [[Leadership]], [[Pornography]], [[Entrepreneurship]], [[Algorithm]], [[Misinformation]], [[Polarization]], [[Deepfake]], [[Autonomous weapons]], [[Diversification]], [[Nuclear deterrence]], [[Capitalism]], [[Wealth tax]], [[Childhood trauma]], [[Happiness]], [[Therapy]], [[Empathy]], [[Echo chamber]], [[Identity]], [[Vulnerability]], [[Cybersecurity]]
 
 ## Afleveringen
 - [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]
@@ -37,6 +37,29 @@ type: thema
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]]
+- [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]]
+- [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]]
+- [[0578 - WW3 Expert This Could Trigger Global Starvation]]
+- [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]]
+- [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]]
+- [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]]
+- [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]]
+- [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]]
+- [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]]
+- [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]]
+- [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]]
+- [[0562 - Are We Trapped In An Unwinnable War With Iran]]
+- [[0561 - Christianity Expert The Historical Case for Jesus]]
+- [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]]
+- [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]]
+- [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]]
+- [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]]
+- [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]]
+- [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]]
+- [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]]
+- [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]]
+- [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]]
 - [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
 - [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
 - [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
@@ -63,6 +86,7 @@ type: thema
 - [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
 - [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]]
 - [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
+- [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]]
 - [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
 - [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
 - [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]]
@@ -92,3 +116,8 @@ type: thema
 - [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]]
 - [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]]
 - [[0067 - The Secret To Loving Your Work with Bruce Daisley]]
+
+## ↓ Onderwerpen
+- [[Kritisch denken en waarheid zoeken]]
+- [[Oorlog, nucleaire dreiging en geopolitiek]]
+- [[Politiek, democratie en wereldorde]]

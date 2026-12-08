@@ -201,3 +201,10 @@ Chris van Tulleken betoogt dat ultrabewerkt voedsel (UPF), een categorie industr
 
 ## Concepten
 [[Ultra-processed food]], [[Processed food]], [[Whole food]], [[Food addiction]], [[Satiety]], [[Energy density]], [[Artificial sweetener]], [[Constrained energy expenditure]], [[Calorie deficit]], [[Willpower]], [[Obesity]], [[Food environment]], [[Gene-environment interaction]], [[Marketing to children]], [[Food industry]], [[Poverty]], [[Nagging]], [[Gut microbiome]], [[Dietary supplement]], [[Depression]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezinstijd bewust inplannen]] *(9 afl.)*
+- [[Water boven frisdrank]] *(3 afl.)*
+- [[Echte yoghurt kiezen]] *(3 afl.)*
+- [[Persoon, pijn en product]] *(2 afl.)*
+- [[Drie verwerkingsniveaus van voedsel]] *(2 afl.)*

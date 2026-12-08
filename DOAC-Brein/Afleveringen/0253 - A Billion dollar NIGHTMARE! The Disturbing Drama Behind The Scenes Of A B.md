@@ -165,3 +165,14 @@ Nicola vertelt hoe Deciem en The Ordinary uit een 'doe tien dingen tegelijk'-cul
 
 ## Concepten
 [[Company culture]], [[Belonging]], [[Kindness]], [[Authenticity]], [[Delegation]], [[Imposter syndrome]], [[Work-life balance]], [[Startup]], [[Agility]], [[Strategy]], [[Transparency]], [[Innovation]], [[Private equity]], [[Mental health]], [[Addiction]], [[Psychedelics]], [[Grief]], [[Family business]], [[Product quality]], [[Corporate career]], [[Diversity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Een verslaafde naaste helpen]] *(8 afl.)*
+- [[Jarenlang voorbereiden voor ondernemen]] *(3 afl.)*
+- [[Ruimte om te verwerken]] *(4 afl.)*
+- [[Authentiek en transparant merk]] *(2 afl.)*
+- [[Zwakke plekken invullen]] *(2 afl.)*
+- [[Plezier en vriendschap in teams]] *(2 afl.)*
+- [[Elkaar opvangen als team]] *(2 afl.)*
+- [[Vriendelijk tegen slechte presteerders]] *(2 afl.)*
+- [[Kind boven nice]] *(2 afl.)*

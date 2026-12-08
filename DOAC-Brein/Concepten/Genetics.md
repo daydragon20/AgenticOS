@@ -33,4 +33,4 @@ afleveringen: 8
 - Slaap verschilt per persoon: er zijn zeldzame families die genetisch bepaald 4 uur slapen zonder nadelen, maar wie 4 uur slaapt is daar zelden zo een van. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `21:26`
 
 ## Verwant
-[[Longevity]], [[Obesity]], [[Addiction]], [[Intermittent fasting]], [[Alzheimer's disease]], [[Sleep]], [[Exercise]], [[Social connection]], [[Autophagy]], [[Mental health]], [[Deliberate practice]], [[Creativity]], [[Trauma]], [[Spirituality]], [[Muscle mass]]
+[[Longevity]], [[Intermittent fasting]], [[Addiction]], [[Obesity]], [[Alzheimer's disease]], [[Exercise]], [[Sleep]], [[Social connection]], [[Autophagy]], [[Mental health]], [[Deliberate practice]], [[Trauma]], [[Creativity]], [[Spirituality]], [[Satiety]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Zijn tijd in Medellín draaide om de adrenaline: het opbouwen van netwerken en het infiltreren van spelers, niet om het dealen. Hij gaf geen waarde aan zijn leven en vond niets anders spannend. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `40:08`
 
 ## Verwant
-[[Psychedelics]], [[Purpose]], [[5-MeO-DMT]], [[Courage]], [[Intelligence operations]], [[Network]], [[Surveillance detection route]], [[Mindfulness]], [[Christianity]], [[Work-life balance]], [[Ibogaine]], [[Media influence]], [[Family]], [[Therapy]], [[Alignment]]
+[[Courage]], [[Alignment]], [[Psychedelics]], [[Psilocybin]], [[Persistence]], [[Intelligence operations]], [[Misinformation]], [[Purpose]], [[Ibogaine]], [[Integrity]], [[Work-life balance]], [[Christianity]], [[Mindfulness]], [[Media influence]], [[Exorcism]]

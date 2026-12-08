@@ -18,4 +18,4 @@ afleveringen: 2
 - Relaties werkten niet omdat ze er niet klaar voor was; ze dacht dat het in een relatie ook om haar draaide en de angst om alles te verliezen maakte relaties minder belangrijk. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `1:02:12`
 
 ## Verwant
-[[Attachment style]], [[Work ethic]], [[Authenticity]], [[Immigrant mindset]], [[Consistency]], [[Therapy]], [[Goal setting]], [[Habit]], [[Stalking]], [[Privilege]], [[Childhood trauma]], [[Fame]], [[Marriage]], [[Financial literacy]], [[Social responsibility]]
+[[Immigrant mindset]], [[Consistency]], [[Attachment style]], [[Authenticity]], [[Therapy]], [[Work ethic]], [[Habit]], [[Boundaries]], [[Career transition]], [[Stalking]], [[Privilege]], [[Role models]], [[Long-term thinking]], [[Creator economy]], [[Real estate]]

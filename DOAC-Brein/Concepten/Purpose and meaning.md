@@ -23,4 +23,4 @@ afleveringen: 2
 - Kirk had een plan, deadline en doel, ging naar onverwachte plekken en bouwde gemeenschap; verbondenheid met iets groters is een kernbehoefte. ⚠️ — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `57:31`
 
 ## Verwant
-[[Empathy]], [[Overconfidence bias]], [[Monogamy]], [[Humor]], [[Creativity]], [[Parental investment]], [[Pornography addiction]], [[Deontological ethics]], [[Equality of outcome]], [[Inclusive fitness]], [[Compensatory choice]], [[Scientific method]], [[Social connection]], [[Self-control]], [[Anti-fragility]]
+[[Empathy]], [[Equality of outcome]], [[Overconfidence bias]], [[Theory of mind]], [[Assortative mating]], [[Free speech]], [[Humor]], [[Self-awareness]], [[Social connection]], [[Self-control]], [[Openness to experience]], [[Deontological ethics]], [[Birth order]], [[Inclusive fitness]], [[Adaptation vs exaptation]]

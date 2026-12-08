@@ -218,3 +218,19 @@ Osman laat zien hoe een onverwerkt jeugdtrauma (vader die vertrok toen hij 9 was
 
 ## Concepten
 [[Childhood trauma]], [[Shame]], [[True north]], [[Food addiction]], [[Addiction]], [[Therapy]], [[Empathy]], [[Forgiveness]], [[Creativity]], [[Curiosity]], [[Happiness]], [[Authenticity]], [[Introversion]], [[Microaggression]], [[Body shaming]], [[Mental health stigma]], [[Monogamy]], [[Planning fallacy]], [[Self-acceptance]], [[Word of mouth]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Praten met vertrouwden]] *(7 afl.)*
+- [[Gestructureerde steun zoeken]] *(5 afl.)*
+- [[Kwetsbaar en alert op de eerste date]] *(3 afl.)*
+- [[Zoek hulp bij trauma]] *(4 afl.)*
+- [[Empathie voor tegenstanders]] *(3 afl.)*
+- [[Schaamte loslaten door erover te praten]] *(2 afl.)*
+- [[Twee stemmen in jezelf]] *(3 afl.)*
+- [[Voedselverslaving aanpakken]] *(2 afl.)*
+- [[Kiezen uit oprechte interesse]] *(2 afl.)*
+- [[Verlaat respectloze werkgever]] *(2 afl.)*
+- [[Maak wat jij zelf wilt]] *(2 afl.)*
+- [[Afwegingen boven oplossingen]] *(2 afl.)*
+- [[Wolkenmodel van creativiteit]] *(2 afl.)*

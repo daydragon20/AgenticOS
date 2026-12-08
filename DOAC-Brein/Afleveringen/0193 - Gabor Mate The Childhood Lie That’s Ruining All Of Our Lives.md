@@ -193,3 +193,20 @@ Trauma is niet wat je overkomt maar de wond die erin jou ontstaat, vaak al als b
 
 ## Concepten
 [[Trauma]], [[Small t trauma]], [[Big T trauma]], [[Trauma-triggering]], [[Awareness]], [[Authenticity]], [[Agency]], [[Acceptance]], [[Healthy anger]], [[Addiction]], [[Workaholism]], [[Self-worth]], [[ADHD]], [[Epigenetics]], [[Psychoneuroimmunology]], [[Stress]], [[Attachment]], [[Limiting belief]], [[Five Rs]], [[Creativity]], [[Dopamine]], [[Brain development]], [[Medicalization]], [[Compassion]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Omgaan met ADHD]] *(10 afl.)*
+- [[Gedreven versus gesleept]] *(7 afl.)*
+- [[Aanwezig zijn zonder telefoon]] *(6 afl.)*
+- [[Trauma niet als excuus gebruiken]] *(4 afl.)*
+- [[Eerlijk over wie je bent]] *(4 afl.)*
+- [[Creatieve drang een uitlaatklep geven]] *(4 afl.)*
+- [[Eigen stress niet doorgeven]] *(3 afl.)*
+- [[Zoek de reden achter verslaving]] *(3 afl.)*
+- [[Big T en small t trauma]] *(3 afl.)*
+- [[Risico's van ADHD-medicatie]] *(2 afl.)*
+- [[Patronen herkennen en doorbreken]] *(2 afl.)*
+- [[Waarom doe ik dit]] *(2 afl.)*
+- [[Regie over je eigen leven]] *(2 afl.)*
+- [[Zelfwaarde ontkoppelen van uitkomst]] *(2 afl.)*
+- [[Gezonde boosheid en onderdrukking]] *(2 afl.)*

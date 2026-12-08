@@ -27,4 +27,4 @@ afleveringen: 3
 - **Bewuste afstand**: Zet reizen en afwezigheid in de gezamenlijke agenda → Spreek af hoe je contact houdt → Plan wanneer je elkaar weer ziet en wat je dan doet → Hou na afloop ruimte vrij om samen te zijn → Houd afwezigheid kort (zes maanden werkt niet) — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `1:13:20`
 
 ## Verwant
-[[Hedonic adaptation]], [[Dopamine]], [[Friendship]], [[Gratitude]], [[Authenticity]], [[Social media]], [[Goal setting]], [[Storytelling]], [[Marathon vs sprint]], [[Purpose]], [[Self-confidence]], [[Career decisions]], [[Loneliness]], [[Bullying]], [[Growth mindset]]
+[[Authenticity]], [[Goal setting]], [[Hedonic adaptation]], [[Social media]], [[Dopamine]], [[Friendship]], [[Gratitude]], [[Money]], [[Loneliness]], [[Materialism]], [[Retention]], [[Purpose]], [[Burnout]], [[Bullying]], [[Product-market fit]]

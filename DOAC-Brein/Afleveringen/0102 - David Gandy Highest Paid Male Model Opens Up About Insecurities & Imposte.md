@@ -166,3 +166,17 @@ Gandy's succes is volgens hem geen geluk maar strategie: hij observeerde de vrou
 
 ## Concepten
 [[Imposter syndrome]], [[Strategy]], [[Goal setting]], [[Luck]], [[Risk taking]], [[Failure]], [[Self-criticism]], [[Resilience]], [[Cyberbullying]], [[Anxiety]], [[Introversion]], [[Personal branding]], [[Men's mental health]], [[Depression]], [[Sleep]], [[Work-life balance]], [[Fear of missing out]], [[Entrepreneurship]], [[Sustainability]], [[Gold medal depression]], [[Fashion]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Risico afwegen tegen rendement]] *(7 afl.)*
+- [[Anderen helpen en toelaten]] *(5 afl.)*
+- [[Negatieve reacties filteren]] *(2 afl.)*
+- [[Nee zeggen tegen verkeerd werk]] *(3 afl.)*
+- [[Omring je met positieve mensen]] *(3 afl.)*
+- [[Afwijzing niet persoonlijk nemen]] *(2 afl.)*
+- [[Weiger rollen die niet passen]] *(2 afl.)*
+- [[Doelen over meerdere jaren]] *(2 afl.)*
+- [[Luisteren en doorverwijzen]] *(2 afl.)*
+- [[Leven als schaakspel]] *(2 afl.)*
+- [[Risico en beloning tegen elkaar wegen]] *(2 afl.)*
+- [[Polariteit zonder midden]] *(2 afl.)*

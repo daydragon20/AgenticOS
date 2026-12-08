@@ -21,4 +21,4 @@ afleveringen: 4
 - De mier-in-de-cirkel-metafoor: de eerste cirkel werd door anderen getekend (ouders, opvoeding); wij geloven dat ze permanent zijn. Stappen buiten de cirkel voelt oncomfortabel en fout. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `21:18`
 
 ## Verwant
-[[Trauma]], [[Identity]], [[Resilience]], [[Vulnerability]], [[Locus of control]], [[Victimhood]], [[Emotional regulation]], [[Polarization]], [[Communication]], [[Accountability]], [[Relationships]], [[Therapy]], [[Stress]], [[Entrepreneurship]], [[Persuasion]]
+[[Trauma]], [[Identity]], [[Resilience]], [[Accountability]], [[Vulnerability]], [[Relationships]], [[Emotional regulation]], [[Polarization]], [[Locus of control]], [[Communication]], [[Victimhood]], [[Stress]], [[Therapy]], [[Entrepreneurship]], [[Leadership]]

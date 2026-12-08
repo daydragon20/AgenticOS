@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Default mode network
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hersennetwerk dat actief wordt bij rust; verklaart waarom ideeën komen onder de douche of tijdens wandelen. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -12,11 +12,13 @@ afleveringen: 6
 - Controlecentrum van het brein voor het zelfbeeld en het verhaal over jezelf; psychedelica verminderen er activiteit in, wat de ervaring van ego-oplossing kan verklaren. — [[0158 - Michael Pollan How To Change Your Mind]]
 - Brein-netwerk dat voorspelt en piekert op basis van het verleden; schakelt uit bij psilocybine en bij gevorderde meditatie. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]]
 - Hersennetwerk dat je zelfbeeld draagt; als het hyperactief is, gaat dat samen met depressie en existentiële somberheid. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
+- Hersennetwerk dat zin en zelfreflectie opbouwt als je je verveelt; verdwijnt als je nooit verveelt door devices. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]]
 
 ## Advies
 - **Dwing een vaste werkvrije avond af met een partner.** — Rust activeert het default mode network en maakt je gelukkiger en gezonder. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `01:48:49`
 - **Laat je aandacht los om creatiever te zijn.** — Ideeën komen in het default network, niet door naar je scherm te staren. — [[0067 - The Secret To Loving Your Work with Bruce Daisley]] `33:08`
 - **Als je tijdens meditatie afdwaalt, merk het op en breng je aandacht rustig terug.** — Hoe vaker je dat doet, hoe bewuster je wordt. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `23:54`
+- **Vervang 's avonds scrollen door iets bewusts: lange film, bord- of herbal tea-moment, of gewoon vervelen.** — Boredom laat je default mode network werken en brengt hypervigilantie omlaag, en geeft meer betekenis. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:02:26`
 
 ## Inzichten
 - Het default mode network (de DMN) wordt actief bij rust, wat verklaart waarom ideeën komen onder de douche of tijdens wandelen; een partner die rust afdwingt maakt je productiever. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `01:48:18`
@@ -35,4 +37,4 @@ afleveringen: 6
 - **Omgaan met afdwalen tijdens meditatie**: Merk dat je afdwaalt of onrustig wordt → Breng je aandacht bewust terug naar het huidige moment → Zie dit als een overwinning en herhaal dit — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `23:54`
 
 ## Verwant
-[[Psychedelics]], [[Gratitude]], [[Anxiety]], [[Happiness]], [[Meditation]], [[Spirituality]], [[Depression]], [[Sleep]], [[Burnout]], [[Relationships]], [[Loneliness]], [[Resilience]], [[Habit]], [[Neuroplasticity]], [[Addiction]]
+[[Psychedelics]], [[Anxiety]], [[Happiness]], [[Gratitude]], [[Loneliness]], [[Meditation]], [[Neuroplasticity]], [[Addiction]], [[Spirituality]], [[Burnout]], [[Relationships]], [[Habit formation]], [[Depression]], [[Sleep]], [[Meaning and purpose]]

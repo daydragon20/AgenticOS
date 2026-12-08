@@ -18,4 +18,4 @@ afleveringen: 2
 - Zelfpromotie in een sollicitatiegesprek is vaak de situatie, niet persoonlijkheid; we maken te snel de fundamental attribution error. Kijk of iemand ook buiten dat gesprek zo is, met vrienden of familie. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `31:10`
 
 ## Verwant
-[[Social connection]], [[Leadership]], [[Parenting]], [[Communication]], [[Hedonic adaptation]], [[Conformity]], [[Initiative]], [[Wisdom of the crowd]], [[Echo chamber]], [[Habit]], [[Personal brand]], [[Meaning]], [[Complacency]], [[Career]], [[Hierarchy]]
+[[Parenting]], [[Leadership]], [[Social connection]], [[Communication]], [[Complex problems]], [[Skill acquisition]], [[Habit]], [[Career]], [[Meaning]], [[Disruption]], [[Bias]], [[Collective intelligence]], [[Hypothesis testing]], [[Motivation]], [[Public speaking]]

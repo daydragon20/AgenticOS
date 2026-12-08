@@ -18,4 +18,4 @@ afleveringen: 1
 - In haar eigen cohort liet één vrouw zonder hormonen na verwijdering van de eierstokken binnen een jaar significante afname van grijze stof zien. ⚠️ — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:45:46`
 
 ## Verwant
-[[Alcohol]], [[Endocrine disruptor]], [[Hormone replacement therapy]], [[Neuroendocrine system]], [[Glucose metabolism]], [[Zone 2 training]], [[Estrogen]], [[Women's Health Initiative]], [[Brain fog]], [[Amygdala]], [[Mitochondria]], [[Alzheimer's disease]], [[Hydration]], [[Mediterranean diet]], [[Cardiorespiratory fitness]]
+[[Mediterranean diet]], [[Menopause]], [[Selective estrogen receptor modulator]], [[Amyloid plaque]], [[Omega-3 fatty acids]], [[Women's Health Initiative]], [[Zone 2 training]], [[Cardiorespiratory fitness]], [[Hydration]], [[Glucose metabolism]], [[Hormone replacement therapy]], [[Mitochondria]], [[Amygdala]], [[Antioxidant]], [[Neuroendocrine system]]

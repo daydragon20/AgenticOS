@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Cold exposure
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Dagelijks ongeveer drie minuten in koud water als eenvoudige training van de mentale spier. — [[0155 - Bear Grylls Man VS Failure, Anxiety & Imposter Syndrome]]
@@ -29,6 +29,7 @@ afleveringen: 9
 - **Beperk koude blootstelling tot de minimaal effectieve dosis.** — Je wilt de dopamine-, adrenaline- en norepinefrinepiek zonder uitgeput te raken. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:25:42`
 - **Ga vaker in de sauna en sluit af met een korte koude prikkel.** — Verhoogt de lichaamstemperatuur en interferonrespons; koude houdt de kern warm en kickt witte bloedcellen los. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:33:47`
 - **Gebruik koud water (ongeveer 10 graden, geen ijsbad) rond de laatste 10 tot 14 dagen voor je menstruatie bij endometriose.** — Dempt ontsteking en activeert parasympathisch; echte ijsbaden geven een stressrespons. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:15:42`
+- **Neem een koude duik zonder met jezelf te onderhandelen.** — Het traint beslissingsmoment en discipline, naast lichamelijke effecten; Robbins doet het al 18 jaar. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `49:51`
 
 ## Inzichten
 - Koud douchen geeft hem een adrenalineschok, dwingt tot goed ademhalen en een 'injectie van geluk' erna; hij eindigt elke douche zo koud mogelijk. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `43:52`
@@ -50,6 +51,7 @@ afleveringen: 9
 - Meer is niet beter: neem de minimaal effectieve dosis. Een vriend die 30 minuten naakt in een ijsbad zat, werd ziek en voelde zich laag. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:25:42`
 - Een korte koude aan het einde van de sauna werkt via vasoconstrictie (houdt kerntemperatuur langer hoog) en demarginatie (witte bloedcellen komen in omloop). — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:34:17`
 - Koude blootstelling dempt ontsteking en zet het parasympathische systeem aan; pilotgegevens suggereren dat het endometriose-klachten vermindert. ⚠️ — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:15:12`
+- Beslismoment is alles: door jarenlang niet met zichzelf te onderhandelen en direct te doen wat hij besluit, gehoorzaamt zijn brein. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `50:22`
 
 ## Protocollen
 - **Dagelijkse koude-blootstelling van Grylls**: Zoek elke dag een plek met koud water (rivier, meer, in de winter of 's nachts). → Ga ongeveer drie minuten in het water. → Houd vol ondanks de pijn; hij zegt dat het na jaren nog steeds pijn doet. → Zie het als training van de mentale spier, niet als doel op zich. — [[0155 - Bear Grylls Man VS Failure, Anxiety & Imposter Syndrome]] `22:08`
@@ -60,6 +62,7 @@ afleveringen: 9
 - **Koude douche of ijsbad**: Kies de minimaal effectieve dosis → Blijf tot je eruit wilt en duw nog even door → Stap eruit: 30 seconden tot 3 minuten, niet 30 → Zie het als toestandsverandering voor alertheid en motivatie — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:25:11`
 - **Sauna met koude afsluiting**: Ongeveer 20 minuten in de sauna zitten om de lichaamstemperatuur te verhogen → Eindig met ongeveer een minuut koud water of koude douche → Vermijd daarna snel afkoelen van de kern; de koude zorgt voor vasoconstrictie en demarginatie — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:34:17`
 - **Koud water bij endometriose**: Bepaal wanneer je menstruatie verwacht wordt → Begin 10 tot 14 dagen vóór de menstruatie → Neem 10 minuten koud water van ± 10 graden (geen ijsbad) → Herhaal dit 3 tot 4 maanden zodat de immuunrespons aangeleerd wordt — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:15:42`
+- **Koude duik van Robbins**: Gebruik eerst de jacuzzi om het lichaam te openen → Stap in de koude plons en duik direct onder water, voorbij je hoofd → Onderhandel niet en wacht niet; reageer op het commando 'go' → Doe het dagelijks, ook als je er niet naar uitkijkt — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `49:51`
 
 ## Verwant
-[[Circadian rhythm]], [[Sleep]], [[Resilience]], [[Stress]], [[Breathwork]], [[Cortisol]], [[Gratitude]], [[Relationships]], [[Grounding]], [[Blue light]], [[Dopamine]], [[Emotional regulation]], [[Meditation]], [[Comfort zone]], [[Friendship]]
+[[Resilience]], [[Circadian rhythm]], [[Sleep]], [[Stress]], [[Breathwork]], [[Cortisol]], [[Leadership]], [[Relationships]], [[Gratitude]], [[Grounding]], [[Blue light]], [[Meditation]], [[Emotional regulation]], [[Dopamine]], [[Comfort zone]]

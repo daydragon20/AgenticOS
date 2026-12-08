@@ -233,3 +233,26 @@ Deepak Chopra stelt dat veel lijden voortkomt uit identificatie met een sociaal 
 
 ## Concepten
 [[Stress]], [[Ego identity]], [[Consciousness]], [[Awareness]], [[Meditation]], [[Yoga]], [[Sleep]], [[Inflammation]], [[Depression]], [[Epigenetics]], [[Trauma]], [[Happiness]], [[Set point]], [[Creativity]], [[Empathy]], [[Death acceptance]], [[Karma]], [[Play]], [[Awe]], [[Success]], [[Social media]], [[Mind-body connection]], [[Technology]], [[Nutrition]], [[Mindfulness]], [[Limbic resonance]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Slaap als eerste prioriteit]] *(22 afl.)*
+- [[AI als gereedschap]] *(7 afl.)*
+- [[Gedachten niet onderdrukken]] *(4 afl.)*
+- [[Mind-body training]] *(2 afl.)*
+- [[Luisteren met kaders]] *(3 afl.)*
+- [[Perspectief wisselen bij lijden]] *(2 afl.)*
+- [[Fasen en niveaus van creativiteit]] *(3 afl.)*
+- [[Geluk zoeken in status en geld]] *(2 afl.)*
+- [[Nieuws en melodrama mijden]] *(2 afl.)*
+- [[Tijdelijke roes van aankopen en pleziers]] *(2 afl.)*
+- [[Anderen afkraken of veranderen]] *(2 afl.)*
+- [[Dagelijks niets doen]] *(2 afl.)*
+- [[Dagelijkse kernvragen]] *(2 afl.)*
+- [[Ouderdom en levenseinde bespreken]] *(2 afl.)*
+- [[Kies vervulling boven plezier]] *(2 afl.)*
+- [[Luisteren zonder advies]] *(2 afl.)*
+- [[Wees zelf de verandering]] *(2 afl.)*
+- [[Criteria voor succes]] *(2 afl.)*
+- [[Voorbereiden voor de crisis]] *(2 afl.)*
+- [[Beperk nieuws en andermans leed]] *(2 afl.)*

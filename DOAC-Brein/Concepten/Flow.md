@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Flow
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Toestand waarin je tijd vergeet omdat je helemaal opgaat in iets; Carr noemt het de plek waar geluk woont. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]]
@@ -14,6 +14,7 @@ afleveringen: 9
 - Een toestand waarin tijd moeiteloos voorbijgaat, een alternatief voor meditatie. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]]
 - Werken in je gave en op je eigen terrein, waar plezier de batterij is die je jarenlang laat doorgaan. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]]
 - Staat waarin het zelfbesef wegvalt en creatie door je heen lijkt te gaan (Csikszentmihalyi); Beck ziet het als een voorbode van 'Transcendence'. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
+- Werk kiezen dat je energie geeft en je zin geeft om harder te proberen. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]]
 
 ## Advies
 - **Breng zoveel mogelijk tijd door in flow.** — Flow is waar geluk woont. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `59:05`
@@ -25,6 +26,7 @@ afleveringen: 9
 - **Vind je eigen flowactiviteit.** — Het geeft energie, vrede en gelijkmoedigheid. — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `51:02`
 - **Cultiveer bij kinderen wat ze van nature leuk vinden.** — Plezier is de batterij; zonder plezier houdt niemand het jarenlang vol. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `39:38`
 - **Gebruik het CAT-model: eerst kalmeren, dan maken, dan flow.** — Kalmeren stopt de spiraal; creëren schakelt angst uit en leidt naar transcendentie. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `40:34`
+- **Vergroot het werk dat je energie en zin geeft, en bouw het werk af dat je uitput.** — Je kunt dan veel langer volhouden dan anderen; dat is het pad naar meesterschap. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:05:34`
 
 ## Inzichten
 - Flow is waar geluk woont: tijd verdwijnt omdat je helemaal opgaat in je activiteit. Breng zo veel mogelijk tijd door in flow en liefst dagelijks, niet eens per jaar. — [[0106 - Jimmy Carr The Easiest Way To Live A Happier Life]] `59:05`
@@ -41,10 +43,11 @@ afleveringen: 9
 - Betrokkenheid is een beter richtsnoer dan 'plezier of passie': je weet dat iets past als je nieuwsgierig wordt hoe je beter kunt worden en met anderen erover wilt praten, ook als het moment zelf zwaar is. Voorbeeld: zijn vrouw vond haar sport pas na verschillende proberen. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:20:33`
 - Het model CAT: Calm, Art, Transcendence. Eerst kalmeren, dan maken (kunst, een bedrijf, een podcast), dan flow en bevrijding. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `40:34`
 - Naast de angstspiraal links bestaat een rechterspiraal die naar buiten draait: kalmeren, kunst, en dan flow waarin het zelfgevoel wegvalt en creatie door je heen beweegt; dat noemt ze de staat waarin we het grootste deel van de tijd zouden moeten zijn. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `52:08`
+- Werk dat je energie geeft en zin om harder te proberen is het werk om te vergroten; werk dat je leeg laat en laat scrollen is een teken om af te bouwen. Zo blijf je langer volhouden dan anderen. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:04:01`
 - Marginal gains en 'pedals over podiums' (Dave Brailsford volgens Steven): als atleten niet aan het podium dachten maar aan de dagelijkse pedalen, verbeterde hun tijd en kwamen ze in flow; kleine doelen lieten mensen tot 1 uur 's nachts blijven. ⚠️ — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:15:33`
 
 ## Protocollen
 - **CAT: Calm, Art, Transcendence**: Calm: kalmeer je angstige brein (benader het als een bang dier) → Art: maak iets, zoals kunst, een bedrijf of een podcast; ga erin op → Transcendence: flow waarin het zelfbesef wegvalt en creatie door je heen beweegt — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `40:34`
 
 ## Verwant
-[[Gratitude]], [[Purpose]], [[Meditation]], [[Grief]], [[Resilience]], [[Depression]], [[Loneliness]], [[Anxiety]], [[Panic attack]], [[Hard work]], [[Entrepreneurship]], [[Happiness]], [[Money]], [[Relationship]], [[Neuroplasticity]]
+[[Purpose]], [[Gratitude]], [[Meditation]], [[Neuroplasticity]], [[Grief]], [[Resilience]], [[Money]], [[Loneliness]], [[Anxiety]], [[Hard work]], [[Happiness]], [[Panic attack]], [[Depression]], [[Entrepreneurship]], [[Relationship]]

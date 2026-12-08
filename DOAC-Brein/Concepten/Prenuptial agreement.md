@@ -1,21 +1,28 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 6
 ---
 # Prenuptial agreement
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een contract waarin twee mensen zelf de economische regels voor hun huwelijk bepalen in plaats van de wetgever; bindend zolang het niet onredelijk was bij sluiting. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
 - Iedereen heeft een prenup: of die van de overheid of een eigen regelset die twee mensen zelf opstellen; het gesprek erover is op zich gezond. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]]
 - Een prenup dwingt tijdens de verliefdheid tot financiële due diligence. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
+- Huwelijkscontract dat ruim voor het huwelijk met aparte advocaten wordt opgesteld. — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]]
+- Een regelset van 'van jou, van mij, van ons' die je zelf opstelt, in plaats van de standaardregels van de overheid; volgens Sexton geen teken van wantrouwen maar van veiligheid. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]]
+- Huwelijkscontract dat vastlegt hoe bezittingen bij scheiding verdeeld worden; zonder bepaalt de wet het. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]]
 
 ## Advies
 - **Bespreek een prenup open en vroeg, ook al voelt het ongemakkelijk.** — Je weet dan wat je elkaar verschuldigd bent, en kunt de gevolgen van een breuk voorspelbaar maken zodat niemand 'kruipend' uit de relatie komt. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `17:09`
 - **Voer het prenup-gesprek vóór je trouwt, en zie het als regels opstellen in plaats van wantrouwen.** — Het geeft duidelijkheid en het gesprek zelf is een gezonde oefening voor het stel. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `2:07:30`
 - **Regel een prenup voordat je een kind krijgt als je kwetsbaar bent.** — Een kind met iemand krijgen is de riskantste handeling qua emotionele en financiële schade. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `2:20:25`
 - **Doe due diligence op de financiële gewoontes van je partner voor je trouwt.** — Financiële stress is volgens scheidingsadvocaten de grootste reden dat huwelijken stuklopen. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:16:37`
+- **Laat bij een huwelijk een prenuptiale overeenkomst opstellen, ruim voor de bruiloft.** — Vlak voor de bruiloft kan het later worden aangevochten wegens undue influence; vooral bij ongelijke inkomens, goede inkomens, 30-plussers en tweede huwelijken. — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `1:38:31`
+- **Sluit een prenup of huwelijkse voorwaarden af, en praat erover wanneer je verliefd en optimistisch bent.** — Zonder regels bepaalt de wet (en bij vermenging worden ook bezittingen van voor het huwelijk gezamenlijk); en dit gesprek voeren in goede tijden voorkomt veel pijn en juridische kosten. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:20:31`
+- **Bespreek expliciet wat jullie nodig hebben om je veilig te voelen, ook financieel, en laat dat een voortdurend gesprek blijven.** — Je kunt je niet geliefd voelen zonder je veilig te voelen. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:39:05`
+- **Bespreek geld en overweeg een huwelijkscontract.** — Verschillende uitgaveprofielen geven conflict; een contract voorkomt gedoe bij scheiding. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `54:24`
 
 ## Inzichten
 - Marriage is tegelijk een religieus, sociaal en juridisch concept. Juridisch is het het meest ingrijpende wat je doet behalve overlijden, en toch kennen de meeste gehuwden hun rechten en plichten niet; die kunnen ook door politiek veranderen (bijvoorbeeld de belastingaftrek van alimentatie in de VS die in 2016 verviel). — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `13:29`
@@ -28,10 +35,17 @@ afleveringen: 3
 - Geen enkele trouwbeurs liet hem een stand huren om te vragen 'heb je het over een prenup gehad?', hoewel bijna 60% eindigt in scheiding: het doorprikt de illusie. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `2:12:09`
 - Eerlijk praten over mogelijk uit elkaar gaan is realistisch en juist romantisch ('ik wil je niet verliezen'), net als een veiligheidsgordel en airbag: je rijdt voorzichtiger als je weet dat ze defect zijn. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `2:15:16`
 - Prenups dwingen tijdens de verliefdheid financiële transparantie af, zodat je weet of de ander een financieel probleem heeft. Hij investeert in HelloPrenup. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:15:05`
+- Prenups zijn volgens hem het minst winstgevende werk van een scheidingsadvocaat en bijna automatiseerbaar; zonder prenup schrijft de wetgever de regels (jouw vertrouwen in de overheid versus je partner). — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:20:31`
+- Als je bang bent om een prenup aan te kaarten, moet je juist dat gesprek voeren: wie gaat trouwen moet gewend raken aan moeilijke gesprekken, want het leven brengt ze. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:22:05`
+- Een prenup is geen referendum over het slagen van het huwelijk; het is een regelset met drie emmers (van jou, van mij, van ons). Zonder prenup kan ook bezit van voor het huwelijk door vermenging deel gaan uitmaken van het gezamenlijke bezit. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:29:17`
+- Het beste moment voor het gesprek over geld en veiligheid is wanneer je verliefd en optimistisch bent, niet tijdens het uit elkaar gaan. Je kunt je niet geliefd voelen als je je niet veilig voelt, ook financieel. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:39:05`
+- Sunset clauses in prenups (na 10 jaar vervalt het) zijn een slecht idee omdat ze op het negende jaar 'ikke vragen' opwekken; vergelijkbaar: partners wachten op wettelijke drempels (7 jaar, 20 jaar) om te scheiden vanwege alimentatieformules. ⚠️ — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:36:31`
+- Een prenup legt vast wat anders de wet bepaalt; zonder contract kan een scheiding jaren duren en relaties vernietigen, terwijl sommige stellen creatieve contracten maakten zonder ruzie. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `54:24`
 
 ## Protocollen
 - **Mijn, jouw en ons (eenvoudige prenup)**: Wat op mijn naam staat (bezit of schuld) is van mij → Wat op jouw naam staat is van jou → Wat op beide namen staat, delen jullie gelijk → Praat tijdens het huwelijk over elke grote beslissing en hoe jullie geld verdelen — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `17:39`
 - **Prenup-gesprek voeren**: Begin met: elke trouwende heeft een prenup, van de overheid of van jullie. → Bepaal samen de regelset van jullie huwelijk. → Leef daarnaar en wijs elkaar erop als iemand afwijkt. → Houd het optimistisch en realistisch, zoals een jaarlijkse medische check. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `2:07:30`
+- **Prenup in drie emmers**: Maak drie emmers: van jou, van mij, van ons. → Wat op jouw naam staat blijft van jou (activum of schuld), idem van mij; gezamenlijk wordt verdeeld zoals afgesproken (bijvoorbeeld 50/50). → Bespreek wat je in de gezamenlijke emmer stopt (bonus, rekening). → Leg varianten vast voor kinderen en geen kinderen. → Voer dit gesprek voor het huwelijk, niet tijdens een scheiding. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:29:17`
 
 ## Verwant
-[[Divorce]], [[Marriage]], [[Social comparison]], [[Grief]], [[Communication]], [[Infidelity]], [[Resilience]], [[Assets and liabilities]], [[Impermanence]], [[Postnuptial agreement]], [[Mindfulness]], [[Money and power]], [[Commitment]], [[Gender differences]], [[Open relationship]]
+[[Divorce]], [[Communication]], [[Compound interest]], [[Index fund]], [[Asset allocation]], [[Infidelity]], [[Social comparison]], [[Marriage]], [[Grief]], [[Love]], [[Parenting]], [[Resilience]], [[Slippage]], [[Discipline]], [[Authenticity]]

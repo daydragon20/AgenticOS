@@ -17,4 +17,4 @@ afleveringen: 2
 - Luchtvervuiling is gekoppeld aan hersenveroudering en hoger Alzheimerrisico. In UK-data verminderde bewegen in gebied met zelfs matige vervuiling de hersenvoordelen van beweging; het maakt de uitkomst niet slechter, het dempt de winst. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]] `51:09`
 
 ## Verwant
-[[BDNF]], [[Alzheimer's disease]], [[Sleep]], [[Zeigarnik effect]], [[Breathwork]], [[Creativity]], [[Purpose]], [[Habit]], [[Lifelong learning]], [[Cognitive types]], [[Procrastination]], [[Neuroplasticity]], [[Reticular activating system]], [[Sugar]], [[Omega-3]]
+[[Alzheimer's disease]], [[BDNF]], [[Sleep]], [[Zeigarnik effect]], [[Habit]], [[Dominant question]], [[Six thinking hats]], [[Omega-3]], [[Methods]], [[Stress]], [[Limiting beliefs]], [[Motivation]], [[Mnemonics]], [[Speed reading]], [[Habit stacking]]

@@ -19,4 +19,4 @@ afleveringen: 1
 - **Lichaamsscan**: Sluit je ogen en haal diep adem → Scan je lichaam van kruin tot tenen → Voel waar het pijn doet → Vraag je af hoe effectief je zou zijn zonder die pijn — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `1:03:32`
 
 ## Verwant
-[[Attachment style]], [[Scripts]], [[Comfort zone]], [[Creativity]], [[Productivity]], [[Friendship]], [[Purpose]], [[Four modalities of stress]], [[Priorities]], [[Career change]], [[Trauma]], [[Social connection]], [[Gratitude]], [[Scarcity vs abundance]], [[Workaholism]]
+[[Parenting]], [[Four modalities of stress]], [[Status]], [[Boundaries]], [[Stress]], [[Scripts]], [[Money]], [[Attachment style]], [[Parasympathetic nervous system]], [[Journaling]], [[Social connection]], [[Scarcity vs abundance]], [[Purpose]], [[Economic growth]], [[Burnout]]

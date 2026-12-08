@@ -34,4 +34,4 @@ afleveringen: 3
 - **Eerste stappen om met AI je bestaande product te verbeteren**: Besteed intensief tijd met de AI om alle manieren te vinden waarop je product beter kan. → Vraag: kan ik het beter marketen of distribueren? → Vraag: maak ik iets dat over een decennium of eeuw waardevol is? → Meet engagement en monetisatie en bijsturen binnen 6 tot 12 maanden. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:01:29`
 
 ## Verwant
-[[Compound interest]], [[Leverage]], [[Index fund]], [[Hypernovelty]], [[Complex systems]], [[Job displacement]], [[Lifelong learning]], [[Meaning]], [[Misalignment]], [[Singularity]], [[Prototyping]], [[Autonomous weapons]], [[Vibe coding]], [[High agency]], [[Authenticity]]
+[[Compound interest]], [[Index fund]], [[Leverage]], [[Creation vs consumption]], [[Meaning]], [[AGI]], [[Complex systems]], [[Containment]], [[Authenticity]], [[Autonomous weapons]], [[Collective action problem]], [[Hypernovelty]], [[Emergence]], [[One-on-one tutoring]], [[Misalignment]]

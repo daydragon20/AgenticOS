@@ -118,4 +118,4 @@ afleveringen: 28
 - Geluk moet je elke dag opnieuw voor jezelf maken in het huidige leven; het verleden dicteert de toekomst niet. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `28:46`
 
 ## Verwant
-[[Authenticity]], [[Social media]], [[Relationships]], [[Resilience]], [[Gratitude]], [[Anxiety]], [[Depression]], [[Happiness]], [[Purpose]], [[Leadership]], [[Entrepreneurship]], [[Addiction]], [[Money]], [[Social comparison]], [[Identity]]
+[[Authenticity]], [[Relationships]], [[Social media]], [[Resilience]], [[Gratitude]], [[Anxiety]], [[Happiness]], [[Depression]], [[Purpose]], [[Leadership]], [[Entrepreneurship]], [[Addiction]], [[Money]], [[Social comparison]], [[Identity]]

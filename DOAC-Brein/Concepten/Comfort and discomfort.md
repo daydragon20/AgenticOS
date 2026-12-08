@@ -16,4 +16,4 @@ afleveringen: 1
 - Lezen van lichaamstaal hoeft niet perfect: evolutie streeft naar benadering. Vraag of je comfort of ongemak ziet (positief of negatief gevalenceerd) in plaats van exacte emoties; zoek geen perfectie. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `31:21`
 
 ## Verwant
-[[Synchrony]], [[Observation]], [[Psychological comfort]], [[Thin-slice judgment]], [[Still face experiment]], [[Psychopathy]], [[Negotiation]], [[Leadership]], [[Nonverbal communication]], [[Handshake]], [[Self-mastery]], [[Body language]], [[Narcissism]], [[Beauty dividend]], [[Control of time]]
+[[Stress]], [[Synchrony]], [[Glabella furrowing]], [[Leadership]], [[Handshake]], [[Beauty dividend]], [[Self-mastery]], [[Observation]], [[Confidence]], [[Psychopathy]], [[Thin-slice judgment]], [[Eye contact]], [[Mirroring]], [[Height dividend]], [[Pacifying behavior]]

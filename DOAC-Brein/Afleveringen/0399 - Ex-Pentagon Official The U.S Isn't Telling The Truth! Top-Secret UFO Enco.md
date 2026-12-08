@@ -154,3 +154,8 @@ Luis Elizondo stelt dat de Amerikaanse overheid een serieus onderzoek naar onver
 
 ## Concepten
 [[UAP]], [[AATIP]], [[Stigma]], [[Observables]], [[Instantaneous acceleration]], [[Hypersonic velocity]], [[Trans-medium travel]], [[Sensor fusion]], [[Classified information]], [[Pre-publication review]], [[Whistleblower protection]], [[Threat assessment]], [[Intelligence sharing]], [[Military-industrial complex]], [[Open-mindedness]], [[Anthropomorphism]], [[Scale of the universe]], [[Fear]], [[Pale blue dot]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Durf het vreemde te benoemen]] *(2 afl.)*
+- [[Eigen waarheid kiezen]] *(2 afl.)*
+- [[Stap weg van het probleem]] *(2 afl.)*

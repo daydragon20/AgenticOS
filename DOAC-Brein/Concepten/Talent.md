@@ -16,4 +16,4 @@ afleveringen: 2
 - Bij toekomstige sterren weegt eerst of ze kunnen vechten, daarna of ze een mentaliteit van manifesteren hebben; Conor McGregor liet dat zien bij het diner voordat hij werd gecontracteerd. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `47:10`
 
 ## Verwant
-[[Forgiveness]], [[Parenting]], [[Self-awareness]], [[Resilience]], [[Creativity]], [[Self-reliance]], [[Habit]], [[Cynicism]], [[Meaning]], [[Involvement]], [[Career]], [[Courage]], [[Intent]], [[Hope]], [[Gratitude]]
+[[Parenting]], [[Self-awareness]], [[Resilience]], [[Forgiveness]], [[Courage]], [[Habit]], [[Career]], [[Positivity]], [[Meaning]], [[Sin]], [[Cynicism]], [[Resistance]], [[Independence]], [[Ownership mindset]], [[Intent]]

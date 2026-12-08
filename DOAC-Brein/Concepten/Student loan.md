@@ -15,4 +15,4 @@ afleveringen: 1
 - De drie grote leugens van Amerika: elk diploma leidt tot een goede baan, een huis kopen is de Amerikaanse droom en moet al je vermogen zijn, en Social Security zorgt eerlijk voor je op oudere leeftijd (het geld is uitgegeven, dus het gaat failliet). — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:46:28`
 
 ## Verwant
-[[Job displacement]], [[Inflation]], [[Epigenetics]], [[Capital gains tax]], [[Open source AI]], [[Aging]], [[Yamanaka factors]], [[National debt]], [[Automation]], [[Housing]], [[Government spending]], [[Labor to capital transition]], [[Compound interest]], [[UBI]], [[Term limits]]
+[[Compound interest]], [[Labor to capital transition]], [[National debt]], [[Inflation]], [[Housing]], [[UBI]], [[Socialism]], [[Government spending]], [[Term limits]], [[Private property]], [[Aging]], [[Inequality]], [[Artificial intelligence]], [[Job displacement]], [[Epigenetics]]

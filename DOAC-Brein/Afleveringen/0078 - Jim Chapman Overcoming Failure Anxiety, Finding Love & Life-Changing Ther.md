@@ -194,3 +194,19 @@ Jim leerde uit een jeugd met een gewelddadige, onvoorspelbare vader dat je dezel
 
 ## Concepten
 [[Domestic abuse]], [[Generational trauma]], [[Empathy]], [[Self-awareness]], [[Therapy]], [[Worry]], [[Workaholism]], [[Anxiety]], [[Independence]], [[Ego]], [[Identity]], [[Online harassment]], [[Money]], [[Contentment]], [[Love language]], [[Trust]], [[Codependency]], [[Relationship breakup]], [[Parenting]], [[Social media]], [[Imposter syndrome]], [[Stereotyping]], [[Failure]], [[Hard work]], [[Resilience]], [[Mental health]], [[Work-life balance]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Partner die je aanvult]] *(9 afl.)*
+- [[Open praten over problemen]] *(7 afl.)*
+- [[Kind niet bijzaak laten voelen]] *(2 afl.)*
+- [[Prettig om mee te werken]] *(7 afl.)*
+- [[Lachen om moeilijkheden]] *(6 afl.)*
+- [[Nederig en zelfverzekerd]] *(4 afl.)*
+- [[Overwerken en onderbrekingen stoppen]] *(2 afl.)*
+- [[Passie en geld combineren]] *(3 afl.)*
+- [[Afstand nemen met vakantie]] *(3 afl.)*
+- [[Afstandelijkheid wordt doorgegeven]] *(2 afl.)*
+- [[Geduldig ouderschap]] *(2 afl.)*
+- [[Kom uit je hoofd]] *(2 afl.)*
+- [[Sterktes benutten, rest delegeren]] *(2 afl.)*
+- [[Therapie en geloof zonder schuld]] *(2 afl.)*

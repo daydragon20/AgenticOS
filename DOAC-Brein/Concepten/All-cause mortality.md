@@ -20,4 +20,4 @@ afleveringen: 2
 - In bijna alle gemeten uitkomsten lijkt koffie gezond: minder sterfte door alle oorzaken, minder cognitieve achteruitgang, betere leverfunctie, lagere kankerincidentie. Maar als het je slaap verstoort is het volgens de gast de moeite niet waard. — [[0300 - The Coffee Expert The Surprising Link Between Coffee, Mental Health, Depr]] `10:34`
 
 ## Verwant
-[[Alcohol]], [[Sarcopenia]], [[Trauma]], [[Lifespan]], [[ApoB]], [[Zone 2 training]], [[Insulin resistance]], [[Muscle mass]], [[Beweging & sport]], [[Hazard ratio]], [[Eiwit]], [[Stability]], [[Compound interest]], [[Muscle strength]], [[Healthspan]]
+[[Compound interest]], [[Zone 2 training]], [[Beweging & sport]], [[Healthspan]], [[Rucking]], [[Atherosclerosis]], [[ApoB]], [[Insulin resistance]], [[Muscle mass]], [[Eiwit]], [[Cardiorespiratory fitness]], [[VO2 max]], [[Eulogy virtues]], [[Muscle strength]], [[Calorierestrictie]]

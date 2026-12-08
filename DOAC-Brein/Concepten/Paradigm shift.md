@@ -14,4 +14,4 @@ afleveringen: 1
 - Artsen riskeren volgens de gast hun licentie als ze afwijken van de standaardzorg; verandering moet van onderop komen. ⚠️ — [[0391 - The Cancer Doctor This Common Food Is Making Cancer Worse!]] `1:31:40`
 
 ## Verwant
-[[Somatic mutation theory]], [[Warburg effect]], [[Exercise]], [[Glioblastoma]], [[Glutamine]], [[Obesity]], [[Microplastics]], [[Caloric restriction]], [[Mitochondria]], [[Overall survival]], [[Stress]], [[Progression-free survival]], [[Cancer]], [[Ketosis]], [[Metabolic therapy]]
+[[Caloric restriction]], [[Reactive oxygen species]], [[Microplastics]], [[Stress]], [[Overall survival]], [[Glioblastoma]], [[Fermentation]], [[Glutamine]], [[Fasting]], [[Progression-free survival]], [[Mitochondria]], [[Hyperbaric oxygen therapy]], [[Exercise]], [[Cancer]], [[Ketosis]]

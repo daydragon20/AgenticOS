@@ -220,3 +220,26 @@ Lugavere stelt dat de meeste chronische, hersen- en stofwisselingsziekten decenn
 
 ## Concepten
 [[Ultra-processed food]], [[Added sugar]], [[Bliss point]], [[Satiety]], [[Protein]], [[Dietary fiber]], [[Ketogenic diet]], [[Healthy user bias]], [[Nutritional psychiatry]], [[Healthspan]], [[Hormesis]], [[Sauna]], [[Chronic stress]], [[Cortisol]], [[Visceral fat]], [[Circadian rhythm]], [[Melatonin]], [[Caffeine]], [[Habituation]], [[Neuroplasticity]], [[Dementia]], [[Gut microbiome]], [[Attachment style]], [[Childhood trauma]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eet fruit, drink geen sap]] *(12 afl.)*
+- [[Wachten met ontbijt]] *(11 afl.)*
+- [[Regelmatig sauna gebruiken]] *(9 afl.)*
+- [[Laatste maaltijd ruim voor bed]] *(8 afl.)*
+- [[Cafeïne alleen 's ochtends]] *(9 afl.)*
+- [[Suiker weglaten]] *(9 afl.)*
+- [[Zoek nieuwe dingen op]] *(9 afl.)*
+- [[Geen zware maaltijd voor bed]] *(7 afl.)*
+- [[Eten op honger en moeheid]] *(8 afl.)*
+- [[Wat je bij vetverlies laat]] *(4 afl.)*
+- [[Therapie volhouden]] *(5 afl.)*
+- [[Ultrabewerkt voedsel verminderen]] *(3 afl.)*
+- [[Stress en terugval op gewoonten]] *(3 afl.)*
+- [[Dierlijke producten naast planten]] *(2 afl.)*
+- [[Veerkracht door hormetische stress]] *(2 afl.)*
+- [[Lichaamsklok zetten met licht]] *(3 afl.)*
+- [[Ochtendritme afdwingen]] *(2 afl.)*
+- [[Voeding verbeteren bij slechte stemming]] *(2 afl.)*
+- [[Cafeïne-reset en laatste kop]] *(2 afl.)*
+- [[Drie verwerkingsniveaus van voedsel]] *(2 afl.)*
+- [[Healthspan boven lifespan]] *(2 afl.)*

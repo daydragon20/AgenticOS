@@ -24,4 +24,4 @@ afleveringen: 2
 - **Indistractable-model (4 stappen)**: Beheers de innerlijke triggers (benoemen, herinterpreteren, 10-minutenregel) → Maak tijd voor traction (tijdkalender op basis van waarden) → Dring de externe triggers terug (meldingen, collega's, meetings) → Voorkom afleiding met pacts (effort, price, identity) — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `09:45`
 
 ## Verwant
-[[Sleep]], [[Anger]], [[Task switching]], [[Play]], [[Creativity]], [[Four-day work week]], [[Mindfulness]], [[Flow state]], [[Surveillance capitalism]], [[Ultra-processed food]], [[Business model]], [[Attention crisis]], [[Local sleep]], [[Negativity bias]], [[Nutrition]]
+[[Sleep]], [[Screen inferiority]], [[Attention crisis]], [[Task switching]], [[Business model]], [[Negativity bias]], [[Anger]], [[Surveillance capitalism]], [[Collective action]], [[Reading]], [[Flow state]], [[Mindfulness]], [[Attention economy]], [[Nutrition]], [[Social media]]

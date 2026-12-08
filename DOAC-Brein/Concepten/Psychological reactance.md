@@ -23,4 +23,4 @@ afleveringen: 2
 - **Grenzen stellen bij een agressief persoon (Secret Service)**: Erken de frustratie rustig → Leg kort uit wat je nodig hebt (feit of regel) → Geef een keuze: zelf verplaatsen of escalatie → Herhaal kalm, soms vele keren → Laat handen leggen het allerlaatste zijn — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:37:47`
 
 ## Verwant
-[[Procrastination]], [[Confidence]], [[Exposure therapy]], [[Emotion regulation]], [[Dopamine]], [[Schedule syncing]], [[Willpower]], [[Locus of control]], [[Trauma]], [[Pre-commitment]], [[Timeboxing]], [[Traction]], [[Ten-minute rule]], [[Reframing the trigger]], [[ADHD]]
+[[Exposure therapy]], [[Confidence]], [[Procrastination]], [[Schedule syncing]], [[Learned helplessness]], [[Loneliness]], [[Prioritization]], [[Internal triggers]], [[Chronic pain]], [[Burnout]], [[Distraction]], [[Sunk cost fallacy]], [[Timeboxing]], [[Trauma]], [[Ego depletion]]

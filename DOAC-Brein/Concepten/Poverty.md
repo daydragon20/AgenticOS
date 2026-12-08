@@ -21,4 +21,4 @@ afleveringen: 2
 - Het zien lijden en sterven van zijn vader, die thuis lag omdat het gezin geen ziekenhuis kon betalen, gaf hem de drijfveer om genoeg te verdienen zodat hij zijn familie nooit machteloos hoeft te zien. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `18:26`
 
 ## Verwant
-[[Exercise]], [[Calorie deficit]], [[Food industry]], [[Willpower]], [[Food environment]], [[Nagging]], [[Depression]], [[Marketing to children]], [[Dietary supplement]], [[Gene-environment interaction]], [[Energy density]], [[Obesity]], [[Gut microbiome]], [[Ultra-processed food]], [[Food addiction]]
+[[Exercise]], [[Parenting]], [[Satiety]], [[Food industry]], [[Marketing to children]], [[Energy density]], [[Calorie deficit]], [[Food addiction]], [[Artificial sweetener]], [[Whole food]], [[Willpower]], [[Gut microbiome]], [[Constrained energy expenditure]], [[Dietary supplement]], [[Nagging]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Strafzaken over misdaden in de slaap kijken naar eerder vergelijkbaar gedrag, aanwijzingen voor verhulling of planning en slaaponderzoek; Kenneth Parks werd vrijgesproken van moord na 23 km rijden in zijn slaap. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:31:09`
 
 ## Verwant
-[[Alcohol]], [[Depression]], [[Trauma]], [[Sleep reactivity]], [[Insulin resistance]], [[Chronotype]], [[Sleep hygiene]], [[Sleep deprivation]], [[Local sleep]], [[Narcolepsy]], [[Smell]], [[Melatonin]], [[Alzheimer's disease]], [[Sleep restriction]], [[Predictive brain]]
+[[REM sleep]], [[Melatonin]], [[Weight gain]], [[Cognitive behavioral therapy for insomnia]], [[Sleep apnea]], [[Restless legs syndrome]], [[Insulin resistance]], [[Sleep hygiene]], [[Narcolepsy]], [[Chronotype]], [[Synesthesia]], [[Sleep reactivity]], [[Free will]], [[Blue light]], [[Trauma]]

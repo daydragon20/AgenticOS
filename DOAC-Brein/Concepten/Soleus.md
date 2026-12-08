@@ -18,4 +18,4 @@ afleveringen: 1
 - De soleus kan tot acht keer het lichaamsgewicht door de voorvoet leiden; een studie over terugkeer naar hardlopen gebruikte eenbenige zittende kuitraises met anderhalf maal het lichaamsgewicht voor zes herhalingen. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `1:04:35`
 
 ## Verwant
-[[Step count]], [[Micro walk]], [[Depression]], [[Zero drop]], [[Cushioning]], [[Progressive overload]], [[Proprioception]], [[Orthotics]], [[Foot strength]], [[Hallux rigidus]], [[Morton's neuroma]], [[Walking]], [[Plyometrics]], [[Dementia]], [[Plantar fasciitis]]
+[[Ankle mobility]], [[Cushioning]], [[Morton's neuroma]], [[Big toe mobility]], [[Zero drop]], [[Kinetic chain]], [[Plantar fasciitis]], [[Micro walk]], [[Step count]], [[Walking]], [[Foot strength]], [[Bunion]], [[Hallux rigidus]], [[Toe box]], [[Orthotics]]

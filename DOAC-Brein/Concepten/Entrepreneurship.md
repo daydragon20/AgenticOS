@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 75
+afleveringen: 78
 ---
 # Entrepreneurship
 
-*Komt voor in 75 aflevering(en).*
+*Komt voor in 78 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het CEO-schap als eenzaam werk, maar niet noodzakelijk een gevoel van eenzaamheid. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -49,6 +49,8 @@ afleveringen: 75
 - Risicobereidheid, schaalvergroting en kapitaal maken de VS volgens de sprekers een betere ondernemersbodem dan het VK. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]]
 - Priestley ziet ondernemers als banenmakers en wealth creators; Stevenson zegt dat het geen oplossing is voor de meeste mensen. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]]
 - Het starten van een wijnwinkel, restaurants, hotels en wijngaarden als school voor politiek. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
+- Een niet-gestandaardiseerde manier van waarde creëren: kansen zien en oplossingen bedenken; volgens Priestley de belangrijkste vaardigheid in het AI-tijdperk. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]]
+- Passie, authenticiteit, veerkracht en zelfvertrouwen als drie fundamenten. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]]
 - Gawdat noemt ondernemen de interessantste baan: AI-tools gebruiken om bestaande softwareindustrie te vervangen. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - Private bedrijven zijn doorgaans productiever dan overheden; je hebt capaciteit om dingen efficient te runnen nodig. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 - Zoek power plays, zeg nee tot deals die niet kloppen, start bedrijven die een echt probleem oplossen. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
@@ -107,6 +109,11 @@ afleveringen: 75
 - **Begin als je ondernemer wilt worden door te werken voor iemand met een bedrijf en zoek dan je kans.** — Goedkoper en makkelijker dan ooit om te starten. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `1:14:36`
 - **Werk 24 maanden in de sector waar je later je bedrijf start, voordat je zelf begint.** — Dat geeft basiskennis en een veel hogere slagingskans. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `41:46`
 - **Begin met een bedrijf op basis van pijn, passie of beroep.** — Je hebt de levering al en loopt minder marktrisico. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `07:11`
+- **Experimenteer met ondernemerschap, ook klein.** — Het schoolsysteem trainde standaardwerknemers; ondernemen is een niet-gestandaardiseerde manier van waarde creëren. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:18:58`
+- **Overweeg een babyboomerbedrijf over te nemen of help kleine ondernemers met AI.** — Tweederde van de bedrijven wisselt de komende jaren van eigenaar en boomers financieren goede kopers. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:19:30`
+- **Kies voor een passie als je ondernemer wilt worden.** — Niemand op het hoogste niveau doet iets waar hij niet van houdt; wie minder slim is maar meer wil, werkt twee keer zo hard en haalt je in. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `1:31:56`
+- **Wees jezelf en imiteer niemand.** — Wie kopieert verliest; authenticiteit maakt je onvergelijkbaar (verwijst naar Naval). — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `1:33:27`
+- **Geloof in jezelf voordat de wereld dat doet.** — Wie niet in zichzelf gelooft komt nooit uit de startblokken. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `1:34:30`
 - **Los een echt groot probleem op in plaats van alleen te concurreren.** — Winst en ethiek hoeven niet te botsen; je hoeft niemand te verslaan als je iets dagelijks nuttigs maakt. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:55:31`
 - **Gebruik een model-agnostische aanpak als je op AI bouwt.** — Je weet niet wat compute straks kost en wat Amerikaanse modellen doen. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:14:38`
 - **Als jonge ondernemer: bouw grenzeloos en wees aanwezig op plekken met kapitaal, onderwijs, beschaving.** — Het ene land kan verslechteren. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `1:09:13`
@@ -343,6 +350,16 @@ afleveringen: 75
 - Iedereen met een bedrijf moet volgens Alex aannemen dat het bedrijf op geleende tijd draait wegens AI-disruptie; het is dus het moment om te heroverwegen of te pivoteren. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `04:36`
 - Een kans moet je afwegen met de ondernemer: heeft hij case study, kennis, netwerk, middelen en reputatie om te benutten; wat voor de een geweldig is, kan voor de ander een ramp zijn. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `05:08`
 - Beginnen vanuit pijn, passie of beroep is het makkelijkst: je hebt de back-end al (levering) en hoeft alleen te leren promoten en verkopen; van werknemer naar freelancer is een korte route. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `07:11`
+- Ze vindt dat de Democraten als anti-ondernemerschap worden gezien en dat het een fout was Elon Musk niet uit te nodigen bij het Witte Huis toen andere Amerikaanse EV-makers er waren; je kunt iemand bewonderen om zijn werk en het oneens zijn met de rest. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `1:19:10`
+- We leven in een transformatie vergelijkbaar met de overgang van landbouw naar industrie, een periode waarin zowel kansen als angst nog nooit zo groot waren (volgens Priestley, na 25 jaar ondernemerschap). — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `03:34`
+- AI is goed in het midden van het proces (landbouw-metafoor: planten tot oogsten) maar niet in weten wat te beginnen en wanneer te stoppen. De ondernemer doet stap 1-2 en 9-10, AI doet 3-8. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `14:55`
+- Bij exponentiële verbetering kies je bets door een klein verbeterpercentage per kwartaal te veronderstellen: Stevens show deed 18 maanden niets en explodeerde daarna, omdat verbetering pas op een bepaald moment levensvatbaar werd. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `16:28`
+- De belangrijkste vaardigheid is ondernemerschap: een kans herkennen, snel en goedkoop prototypen, eerste verkopen, opschalen en exit, ook binnen grote bedrijven die nieuwe producten moeten uitproberen. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `20:35`
+- Kleine SaaS-bedrijven zijn volgens hem een van de beste kansen: wat vroeger elite was (10-30 ontwikkelaars, miljoenen, 10.000 klanten) kan nu met 500-1.000 klanten in een niche winstgevend zijn, mits gecombineerd met community, media en training. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `24:43`
+- 65% van de bedrijven naar waarde is eigendom van mensen boven 65, dus tweederde van de bedrijven wisselt de komende 10-20 jaar van eigenaar; babyboomers financieren een koper die zich goed presenteert. ⚠️ — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:20:00`
+- Het verschil tussen werknemers- en ondernemersmindset: ondernemers zien problemen als kans en gebruiken alle tools, werknemers wijzen af omdat ze er niet voor getraind zijn. Een kernvaardigheid is figure-out-ability. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:24:11`
+- Verbeter de wereld door je eigen situatie en bijdrage te verbeteren (500 klanten helpen); probeer niet iedereen te redden. Wie dat zelf lastig vindt, kan bij een inspirerend team aansluiten. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:32:58`
+- Het sluiten van haar bedrijf (bijna 800 miljoen omzet per jaar) was nodig vanwege ethiekregels bij overheidswerk: geen nieuwe accounts, geen groei, geen gebruik van haar beeld. Ze koos een hoogtepunt boven stagnatie. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `44:17`
 - Gawdat vindt dat landen niet afhankelijk moeten blijven van geïmporteerde technologie: de open-source modellen doen ongeveer 80% van wat frontier-modellen doen en je hebt niet het ultieme model nodig voor 90% van de taken. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:15:09`
 - Het interessantste werk voorwaarts is ondernemer zijn: AI gebruiken om bestaande softwareindustrie te vervangen (ERP, Word, CRM). Bij universeel basisinkomen verwacht hij een terugkeer naar ruilhandel, kleinere gemeenschappen en zelfstandigen. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:16:43`
 - Steven betwist dat landen eigen software kunnen maken: ondernemers gaan naar waar talent en geld zijn, gebruikers kiezen het betere product ongeacht herkomst. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:26:30`
@@ -364,4 +381,4 @@ afleveringen: 75
 - **Whiskycocktail van Bublé**: Schenk een klein beetje uit de fles → Meng bruine suiker met vanille en een scheutje bitters → Pers een sinaasappel erin → Zet in de vriezer — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:03:18`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Parenting]], [[Work-life balance]], [[Happiness]], [[Communication]], [[Relationships]], [[Authenticity]], [[Social media]], [[Purpose]], [[Mental health]], [[Creativity]], [[Anxiety]], [[Depression]], [[Hiring]]
+[[Resilience]], [[Parenting]], [[Leadership]], [[Work-life balance]], [[Happiness]], [[Communication]], [[Relationships]], [[Authenticity]], [[Social media]], [[Purpose]], [[Mental health]], [[Creativity]], [[Anxiety]], [[Hiring]], [[Depression]]

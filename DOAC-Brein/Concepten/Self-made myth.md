@@ -17,4 +17,4 @@ afleveringen: 1
 - Zelfgemaakt succes bestaat niet: niemand beklimt de Everest of bouwt een bedrijf alleen. Het erkennen hiervan verkleint het resultaat niet maar helpt om hulp te zoeken. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:39:04`
 
 ## Verwant
-[[Attachment style]], [[Emotion regulation]], [[Anger]], [[Vulnerability]], [[Friendship]], [[Purpose]], [[Depression]], [[Trauma]], [[Hypervigilance]], [[Gratitude]], [[Friction]], [[Fame]], [[Hyperfocus]], [[ADHD]], [[Mindfulness]]
+[[Parenting]], [[News consumption]], [[Attachment style]], [[Rumination]], [[Friction]], [[Loneliness]], [[Hyperfocus]], [[Vulnerability]], [[Purpose]], [[Anger]], [[Hypervigilance]], [[Mindfulness]], [[Fame]], [[Trauma]], [[Alexithymia]]

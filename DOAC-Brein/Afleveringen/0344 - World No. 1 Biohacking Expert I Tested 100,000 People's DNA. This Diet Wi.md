@@ -214,3 +214,19 @@ Brecka stelt dat veel klachten (angst, brain fog, ADHD-achtige focusproblemen, h
 
 ## Concepten
 [[Methylation]], [[MTHFR]], [[COMT]], [[Catecholamine]], [[Anxiety]], [[ADHD]], [[Homocysteine]], [[Vitamin D3]], [[Vitamin B12]], [[Insulin resistance]], [[Glycemic profile]], [[Testosterone]], [[SHBG]], [[Sodium]], [[Mineral deficiency]], [[Omega-3]], [[Grounding]], [[PEMF]], [[Breathwork]], [[Photobiomodulation]], [[Circadian rhythm]], [[Hydrogen water]], [[GLP-1]], [[Social isolation]], [[Life expectancy]], [[Purpose]], [[Supplementation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Omega-3 via voeding of supplement]] *(10 afl.)*
+- [[Kleine beloftes aan jezelf]] *(7 afl.)*
+- [[Spier beschermen tijdens GLP-1]] *(6 afl.)*
+- [[Risico's en bijwerkingen van GLP-1]] *(4 afl.)*
+- [[Blote voeten op aarde]] *(3 afl.)*
+- [[Ochtendademwerk Wim Hof]] *(3 afl.)*
+- [[Drinkwater filteren]] *(3 afl.)*
+- [[Eenmalige methylatietest]] *(2 afl.)*
+- [[Methylfolaat en actieve B12]] *(2 afl.)*
+- [[Magnetisme, zuurstof en licht]] *(2 afl.)*
+- [[Corticosteroïden bij verkeerde diagnose]] *(2 afl.)*
+- [[Gast is geen arts]] *(2 afl.)*
+- [[Basisdata over je lichaam]] *(2 afl.)*
+- [[Rood licht en ochtendzon]] *(2 afl.)*

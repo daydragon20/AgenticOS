@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 19
+afleveringen: 20
 ---
 # Risk taking
 
-*Komt voor in 19 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen met een vangnet nemen volgens Tom te weinig risico en kiezen te veilige carrières. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]]
@@ -52,6 +52,7 @@ afleveringen: 19
 - **Laat jongeren in het echte leven risico's nemen en geef ze zoveel vrijheid als ze aankunnen.** — Anders zoeken ze vrijheid online. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `29:01`
 - **Stel jezelf de vraag wat het ergste is dat kan gebeuren en probeer het gewoon.** — Zo begon de Azië-Londen-run en later de Afrika-run. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `39:54`
 - **Als iets onmogelijks vastzit, ga voor het gedurfde plan en zoek de beslisser bovenaan.** — Dat leverde het Algerijnse visum op. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:40:57`
+- **Zet als groot bedrijf risico nemen actief aan.** — Groeiende bedrijven worden risicomijdend, terwijl ze meer fouten kunnen opvangen dankzij kasstroom. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:00:45`
 - **Leg de druk van geldverdienen niet op je kunst.** — Anders neem je kortetermijnbeslissingen die het eigenlijke werk beschadigen. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `43:32`
 - **Neem een risico als je iets echt wilt.** — Niet proberen is erger dan falen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:05:19`
 
@@ -109,6 +110,8 @@ afleveringen: 19
 - Na de Azië-Londen-run bedacht hij dat content maken merken kan aantrekken die avonturen betalen; het duurde drie tot vier jaar om die puzzel te leggen. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `46:08`
 - Hij begon met 10.000 pond, ongeveer 4% van wat nodig was, omdat eerdere maanden en verkeerde mensen het budget van 50.000 hadden opgegeten; het was nu of nooit en hij vertrouwde erop dat het zou lukken. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `57:30`
 - Voor het visum in Algerije koos hij een gedurfde online campagne op Twitter ('Hail Mary') omdat alleen iemand bovenaan kon beslissen; die werd viraal, Elon Musk reageerde en Algerije bood een visum aan. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `1:40:57`
+- Succesvolle bedrijven horen risicovoller te worden omdat ze fouten kunnen opvangen met kasstroom; hij duwt zijn team actief naar risico nemen, zet de toon door te falen en door te gaan en neemt zelf risicovolle beslissingen. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:00:45`
+- Taxi's op Uber zetten ging tegen de oprichtingsgeschiedenis in en oprichters zeiden dat het idioot was, maar het is nu het snelst groeiende segment; een nieuwkomer die het niet beter wist plus een insider maakten het mogelijk. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:09:31`
 - Het beste werk daagt uit: de maker en de kijker. Echt revolutionair werk ontbreekt het eerst aan context, dus je vindt het bij eerste keer horen vaak niet leuk (voorbeeld: Kanye's Yeezus, Radiohead's Kid A). — [[0617 - How Do You Know When Your Art Is Actually Finished]] `09:44`
 - Bij Linkin Park koos hij met de band voor een nieuwe stijl in plaats van nog een rap-rockalbum. De helft van het publiek vond het niets, de helft hield ervan, maar de band kreeg een veel langere carrière omdat het genre aan het einde van zijn tijd was. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `13:23`
 - 99 Problems werd door de president van Def Jam als 'nooit een single' bestempeld omdat het niet klonk als de radio; juist daarom had het impact. System of a Down werd door een toonaangevende radio-programmeur geweigerd en werd een jaar later de meest gevraagde song; recent verkocht de band twee avonden een stadion van 80.000 plaatsen in Parijs uit. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `18:04`
@@ -127,4 +130,4 @@ afleveringen: 19
 - **De 900 leren: voortgang in kleine, geïsoleerde stappen**: Ontdek eerst waar je in de lucht bent (jaren van pogingen) → Controleer snelheid en afzet (snap) en je zicht op de landingszone → Test aanpassingen aan je gewicht: eerst te ver naar voren, dan te ver naar achteren, dan het verschil splitsen → Herhaal tot het regelmatig lukt — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `51:41`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Purpose]], [[Leadership]], [[Parenting]], [[Failure]], [[Entrepreneurship]], [[Happiness]], [[Work-life balance]], [[Hiring]], [[Relationships]], [[Creativity]], [[Delegation]], [[Imposter syndrome]], [[Product-market fit]]
+[[Resilience]], [[Leadership]], [[Purpose]], [[Mental health]], [[Parenting]], [[Failure]], [[Work-life balance]], [[Happiness]], [[Entrepreneurship]], [[Relationships]], [[Hiring]], [[Delegation]], [[Imposter syndrome]], [[Creativity]], [[Product-market fit]]

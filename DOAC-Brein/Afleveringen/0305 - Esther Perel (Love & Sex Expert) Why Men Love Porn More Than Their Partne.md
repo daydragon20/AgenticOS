@@ -238,3 +238,28 @@ De kwaliteit van je leven wordt bepaald door de kwaliteit van je relaties, en di
 
 ## Concepten
 [[Relationship]], [[Relational pattern]], [[Figure-eight loop]], [[Pursuer-distancer dynamic]], [[Outsourcing of needs]], [[Security vs freedom]], [[Bids for connection]], [[Ambiguous loss]], [[Interdependence]], [[Conflict]], [[Negative sentiment override]], [[Eroticism]], [[Desire]], [[Maintenance sex]], [[Infidelity]], [[Pornography]], [[Sexual communication]], [[Sexual desire gender bias]], [[Loneliness]], [[Free play]], [[Uncertainty tolerance]], [[Attachment]], [[Gender socialization]], [[Novelty]], [[Play]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerlijk praten over seks]] *(12 afl.)*
+- [[Aanwezig zijn zonder telefoon]] *(6 afl.)*
+- [[Aanwezigheid tonen aan partner]] *(3 afl.)*
+- [[Nieuwsgierig naar je partner]] *(4 afl.)*
+- [[Seks als taal]] *(4 afl.)*
+- [[Dankbaarheid voor je partner]] *(3 afl.)*
+- [[Afwijzing bespreken, niet aannemen]] *(3 afl.)*
+- [[Laat kinderen vrij spelen en bewegen]] *(3 afl.)*
+- [[Gespreksvragen over liefde en seks]] *(3 afl.)*
+- [[Uitnodigingen aannemen]] *(2 afl.)*
+- [[Waarvoor vecht je]] *(2 afl.)*
+- [[Waarderende brieven en bedankjes]] *(3 afl.)*
+- [[Investeer in wat je zou missen]] *(2 afl.)*
+- [[Vechten voor de relatie]] *(2 afl.)*
+- [[Awe-wandeling samen]] *(2 afl.)*
+- [[Doe nieuwe dingen samen]] *(2 afl.)*
+- [[Nieuwigheid in de slaapkamer]] *(2 afl.)*
+- [[Medicatie en seksuele bijwerkingen]] *(2 afl.)*
+- [[Schone tijd na afwezigheid]] *(2 afl.)*
+- [[Liefdesbrief als tanken]] *(2 afl.)*
+- [[Vertrouwen erkenning controle]] *(2 afl.)*
+- [[Momenten van sterkste aantrekking]] *(2 afl.)*
+- [[Half aanwezig is eenzaam]] *(2 afl.)*

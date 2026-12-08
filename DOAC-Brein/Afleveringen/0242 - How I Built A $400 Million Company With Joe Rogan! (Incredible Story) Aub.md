@@ -216,3 +216,15 @@ Aubrey Marcus vertelt hoe hij na jaren falen en feesten met Joe Rogan als partne
 
 ## Concepten
 [[Psychonautics]], [[Psychedelics]], [[Breathwork]], [[Entrepreneurship]], [[Product-market fit]], [[Partnership]], [[Radical honesty]], [[Failure]], [[Cash flow]], [[Equity sharing]], [[Intergenerational trauma]], [[Anger]], [[Approval seeking]], [[Polyamory]], [[Jealousy]], [[Ego]], [[Conflict resolution]], [[Radical ownership]], [[Contempt]], [[Forgiveness]], [[Community]], [[Sleep]], [[Stimulants]], [[Awareness]], [[Attachment style]], [[Vision]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Excuses aanbieden]] *(7 afl.)*
+- [[Vergeven voor jezelf]] *(7 afl.)*
+- [[Tijd voor zelfreflectie]] *(2 afl.)*
+- [[Transparant bij crisis en meningen]] *(3 afl.)*
+- [[Herstel na uitbarsting]] *(2 afl.)*
+- [[Jaloezie en vergelijking]] *(3 afl.)*
+- [[Kies vervulling boven plezier]] *(2 afl.)*
+- [[Eerlijk met leveranciers in crisis]] *(2 afl.)*
+- [[Eerst natuurlijke alternatieven]] *(2 afl.)*
+- [[Slaapmedicatie als lus]] *(2 afl.)*

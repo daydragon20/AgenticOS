@@ -14,4 +14,4 @@ afleveringen: 1
 - Hij merkt sinds kort impulsieve beslissingen (grote gokken, bewust zo dronken mogelijk worden), maar waarschuwt dat het gevaarlijk is zoekende naar verklaringen er verbanden te trekken. ⚠️ — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:18:51`
 
 ## Verwant
-[[Sobriety]], [[Dopamine]], [[Financial planning]], [[Purpose]], [[Depression]], [[Childhood trauma]], [[Codependency]], [[Gambling]], [[Humility]], [[Honesty in relationships]], [[CTE]], [[Relationship support]], [[Philanthropy]], [[Therapy]], [[Masculinity]]
+[[Accountability]], [[Identity loss]], [[Gambling]], [[Purpose]], [[Childhood trauma]], [[Athlete retirement]], [[Absent father]], [[Public shame]], [[Honesty in relationships]], [[Relationship support]], [[Alcohol addiction]], [[Sobriety]], [[Dopamine]], [[Therapy]], [[Philanthropy]]

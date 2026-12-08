@@ -226,3 +226,19 @@ Arun vertelt hoe hij uit een buitenstaanderspositie op school via technologie en
 
 ## Concepten
 [[Burnout]], [[Work smart]], [[Marathon vs sprint]], [[Gratitude]], [[Self-confidence]], [[Bullying]], [[Loneliness]], [[Friendship]], [[Long-distance relationship]], [[Hedonic adaptation]], [[Materialism]], [[Dopamine]], [[Dopamine detox]], [[Social media]], [[Time management]], [[Goal setting]], [[Purpose]], [[Career exploration]], [[Data-driven decisions]], [[Audience feedback]], [[Retention]], [[Authenticity]], [[Sponsorship]], [[Storytelling]], [[Growth mindset]], [[Money]], [[Sleep]], [[Relationships]], [[People pleasing]], [[Product-market fit]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dopamine fast van weken]] *(5 afl.)*
+- [[Aanwezig zijn zonder telefoon]] *(6 afl.)*
+- [[Onvoltooibaar doel kiezen]] *(3 afl.)*
+- [[Beheersbaar van onbeheersbaar scheiden]] *(5 afl.)*
+- [[Dankbaar beginnen aan de dag]] *(4 afl.)*
+- [[Hard werken voor zinvol doel]] *(4 afl.)*
+- [[Partner die je ambitie steunt]] *(4 afl.)*
+- [[Vrienden bewust kiezen]] *(3 afl.)*
+- [[Vaste dankbaarheidsmomenten]] *(3 afl.)*
+- [[Doelen als marathon]] *(2 afl.)*
+- [[Zorg voor je jongere zelf]] *(2 afl.)*
+- [[Stoppen met statusdrang]] *(2 afl.)*
+- [[Tijd en gesprekken beschermen]] *(2 afl.)*
+- [[Detox van afleiding]] *(2 afl.)*

@@ -19,4 +19,4 @@ afleveringen: 1
 - **After-action review voor video's**: Upload de video. → Kijk de volgende dag naar retentie en CTR. → Laat een analist een rapport maken: retentiegrafiek, elk afhaakmoment, vlakste en slechtste punt. → Vergelijk met de mediaan retentie van de laatste 10 video's van dezelfde lengte (voorbeeld 20 minuten: mediaan 10 min 55 s; boven die waarde is goed, eronder onder gemiddeld). → Bespreek na twee weken met de belangrijkste mensen wat misging en goed ging en wat herhaling voorkomt. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:18:45`
 
 ## Verwant
-[[Productivity]], [[Purpose]], [[Experimentation]], [[Company culture]], [[Social impact]], [[Production]], [[Networking]], [[Gratitude]], [[Exercise]], [[Reinvesting]], [[Leadership]], [[Beast Games]], [[Ownership]], [[Environment]], [[Mentorship]]
+[[Parenting]], [[Product design]], [[Online criticism]], [[Attention to detail]], [[Mentorship]], [[Child labor]], [[Motivation]], [[Leadership]], [[Crohn's disease]], [[Creator economy]], [[Ownership]], [[Purpose]], [[Burnout]], [[Perseverance]], [[Relationships]]

@@ -54,4 +54,4 @@ afleveringen: 7
 - **Van perspectief wisselen met de ander**: Ga zitten en stel je voor dat je de persoon bent die je pijn deed. → Kijk door zijn ogen naar de wereld. → Denk na over het lijden dat hem tot dat gedrag dreef. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:17:49`
 
 ## Verwant
-[[Trauma]], [[Creativity]], [[Gratitude]], [[Authenticity]], [[Addiction]], [[Acceptance]], [[Meditation]], [[Grief]], [[Meaning]], [[Shame]], [[Happiness]], [[Purpose]], [[Productivity]], [[Emotional regulation]], [[Mindfulness]]
+[[Trauma]], [[Authenticity]], [[Creativity]], [[Gratitude]], [[Addiction]], [[Meditation]], [[Acceptance]], [[Grief]], [[Meaning]], [[Happiness]], [[Shame]], [[Stress]], [[Loneliness]], [[Purpose]], [[Burnout]]

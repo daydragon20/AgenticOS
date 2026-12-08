@@ -28,4 +28,4 @@ afleveringen: 3
 - Als kind rekende hij uit dat hij bij het jaar 2000 25 zou zijn en dacht 'zo lang haal ik niet'; het gevoel dat er iets mis met hem was ('defective') werd sterker en past volgens hem bij alcoholisme. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `27:17`
 
 ## Verwant
-[[Work-life balance]], [[Boundaries]], [[Self-worth]], [[Mortality]], [[Recovery]], [[Addiction]], [[Immigrant entrepreneurship]], [[Media scrutiny]], [[Money and happiness]], [[Remote work]], [[Co-founder alignment]], [[Company culture]], [[Self-confidence]], [[Challenge]], [[Forgiveness]]
+[[Boundaries]], [[Work-life balance]], [[Self-worth]], [[Mortality]], [[Recovery]], [[Addiction]], [[Parenting]], [[Positive spiral]], [[Stress]], [[Inheritance]], [[Competition]], [[Learning by doing]], [[Benchmarking]], [[Remote work]], [[Co-founder alignment]]

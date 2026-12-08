@@ -14,4 +14,4 @@ afleveringen: 1
 - Het wegvallen van de vader werd voor Jim uiteindelijk positief: de moeder had meer ruimte om een goede moeder te zijn zonder constant te vluchten, en hij groeide veilig en geliefd op met moeder en zussen. — [[0078 - Jim Chapman Overcoming Failure Anxiety, Finding Love & Life-Changing Ther]] `08:16`
 
 ## Verwant
-[[Love language]], [[Generational trauma]], [[Online harassment]], [[Trust]], [[Codependency]], [[Contentment]], [[Independence]], [[Workaholism]], [[Work-life balance]], [[Parenting]], [[Stereotyping]], [[Anxiety]], [[Ego]], [[Failure]], [[Social media]]
+[[Parenting]], [[Independence]], [[Money]], [[Trust]], [[Stereotyping]], [[Self-awareness]], [[Imposter syndrome]], [[Online harassment]], [[Work-life balance]], [[Failure]], [[Workaholism]], [[Contentment]], [[Anxiety]], [[Social media]], [[Empathy]]

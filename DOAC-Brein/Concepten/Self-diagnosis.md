@@ -14,4 +14,4 @@ afleveringen: 1
 - Verdriet na een gebeurtenis (zoals het overlijden van een huisdier) is geen depressie. Voelt iemand zich verschrikkelijk of niets terwijl er niets traumatisch is gebeurd, dan is dat iets om aan te pakken. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `33:50`
 
 ## Verwant
-[[Anger]], [[Wellness culture]], [[Expectations]], [[Mindfulness]], [[Challenge]], [[Mentorship]], [[Breakup]], [[Intergenerational trauma]], [[Learning]], [[Resilience]], [[Validation seeking]], [[Hedonic adaptation]], [[Friendship]], [[Purpose]], [[Depression]]
+[[Relationship patterns]], [[Motivation]], [[Conflict]], [[Purpose]], [[Gut-brain axis]], [[Authenticity]], [[Hedonic adaptation]], [[Cumulative trauma]], [[Catastrophizing]], [[Wellness culture]], [[Gut microbiome]], [[Guilt]], [[Sleep]], [[Reframing]], [[Mentorship]]

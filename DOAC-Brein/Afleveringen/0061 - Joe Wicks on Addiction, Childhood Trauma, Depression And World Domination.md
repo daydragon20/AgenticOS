@@ -210,3 +210,24 @@ Joe bereikte in 18 weken met PE with Joe zijn levensdoel en voelde zich daarna l
 
 ## Concepten
 [[Gold medal syndrome]], [[Purpose]], [[Hedonic adaptation]], [[Social comparison]], [[Social media]], [[Childhood trauma]], [[Addiction]], [[Connection]], [[Parenting]], [[Emotional regulation]], [[Marriage]], [[Commitment]], [[Intimacy]], [[Therapy]], [[Psychedelics]], [[Burnout]], [[Motivation]], [[Moonshot]], [[Money and happiness]], [[Empathy]], [[Work-life balance]], [[Forgiveness]], [[Authenticity]], [[Intrinsic motivation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Redenen om in therapie te gaan]] *(8 afl.)*
+- [[Excuses aanbieden]] *(7 afl.)*
+- [[Een verslaafde naaste helpen]] *(8 afl.)*
+- [[Gespreid en na pauze]] *(3 afl.)*
+- [[Motivatie niet aan één doel hangen]] *(3 afl.)*
+- [[Partner niet alles laten zijn]] *(2 afl.)*
+- [[Verwachtingen aan een relatie]] *(3 afl.)*
+- [[Verleden bepaalt je niet]] *(3 afl.)*
+- [[Doelen met einddatum vallen weg]] *(2 afl.)*
+- [[Los van het verleden]] *(2 afl.)*
+- [[Ouders onvolmaakt vergeven]] *(2 afl.)*
+- [[Volle aandacht per relatie]] *(2 afl.)*
+- [[Sociale media positief gebruiken]] *(2 afl.)*
+- [[Gold medal syndrome]] *(2 afl.)*
+- [[Kies je gevechten]] *(2 afl.)*
+- [[Moonshot na een grote exit]] *(2 afl.)*
+- [[Vier intrinsieke drijfveren]] *(2 afl.)*
+- [[Trauma kan loskomen]] *(2 afl.)*
+- [[Vergelijken schaadt zelfbeeld]] *(2 afl.)*

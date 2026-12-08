@@ -15,4 +15,4 @@ afleveringen: 1
 - Gekookte tomaat verlaagt het risico op prostaatkanker met 29% (Health Professionals Follow-up Study, 25 jaar). Lycopeen snijdt in het lab de bloedtoevoer naar tumoren af; mannen die meer tomaat aten hadden minder en minder agressieve bloedvaten in hun prostaatkanker. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:37:40`
 
 ## Verwant
-[[Alcohol]], [[Brown fat]], [[Visceral fat]], [[Sodium]], [[Angiogenesis]], [[Immunotherapy]], [[Added sugar]], [[Lycopene]], [[Gut microbiome]], [[Microplastics]], [[Food as medicine]], [[Inflammation]], [[Mediterranean diet]], [[Cancer]], [[Green tea]]
+[[Sodium]], [[Mediterranean diet]], [[Microplastics]], [[Angiogenesis]], [[Added sugar]], [[Akkermansia]], [[Green tea]], [[Inflammation]], [[Nitric oxide]], [[Immune system]], [[Cancer stem cell]], [[Health defense systems]], [[Vascular dementia]], [[Brown fat]], [[Immunotherapy]]

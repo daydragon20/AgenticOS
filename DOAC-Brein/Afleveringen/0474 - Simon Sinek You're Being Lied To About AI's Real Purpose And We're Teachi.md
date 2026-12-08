@@ -246,3 +246,27 @@ Sinek stelt dat we bij AI alleen naar het eindresultaat kijken en vergeten dat d
 
 ## Concepten
 [[Artificial intelligence]], [[Struggle]], [[Human skills]], [[Wabi-sabi]], [[Authenticity]], [[Infinite game]], [[Loneliness]], [[Community]], [[Friendship]], [[Gratitude]], [[Scale]], [[Hypergrowth]], [[Purpose]], [[Mentorship]], [[Knowledge and skills]], [[Innovation]], [[Universal basic income]], [[Fear of failure]], [[Social media]], [[Work-life balance]], [[Active listening]], [[Emotional awareness]], [[Money and happiness]], [[Leadership]], [[Brand]], [[Self-love]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Denkwerk niet uitbesteden]] *(5 afl.)*
+- [[AI niet voor persoonlijke communicatie]] *(5 afl.)*
+- [[Een echt ambacht leren]] *(4 afl.)*
+- [[Back-upplannen en plateaus]] *(4 afl.)*
+- [[Menselijke vaardigheden bewust leren]] *(3 afl.)*
+- [[Nieuwsgierig naar andermans overtuiging]] *(2 afl.)*
+- [[Eindig versus oneindig spel]] *(3 afl.)*
+- [[AI-gezelschap tegen eenzaamheid]] *(3 afl.)*
+- [[Teamleden laten groeien]] *(3 afl.)*
+- [[Klein contact na een ontmoeting]] *(3 afl.)*
+- [[Minder praten, minder polijsten]] *(2 afl.)*
+- [[Actief luisteren naar de tegenstander]] *(2 afl.)*
+- [[Vrienden inplannen als meeting]] *(2 afl.)*
+- [[Kies mensen die energie geven]] *(2 afl.)*
+- [[Omgaan met anderen]] *(2 afl.)*
+- [[Hypergroei breekt cultuur en kwaliteit]] *(2 afl.)*
+- [[Eerst zelf het werk doen]] *(2 afl.)*
+- [[Kies wie jouw tijd krijgt]] *(2 afl.)*
+- [[Kennis voor netwerk en reputatie]] *(2 afl.)*
+- [[Klein risico nemen]] *(2 afl.)*
+- [[Belangen van AI-bedrijven doorzien]] *(2 afl.)*

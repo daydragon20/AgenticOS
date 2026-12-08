@@ -203,3 +203,24 @@ Topprestatie wordt vaak beslist in het hoofd: twijfel, angst en beperkende overt
 
 ## Concepten
 [[Growth mindset]], [[Limiting belief]], [[Self-confidence]], [[Visualization]], [[Intrinsic motivation]], [[Strengths]], [[Identity]], [[Trust]], [[Healthy conflict]], [[Vulnerability]], [[Resilience]], [[Chronic fatigue syndrome]], [[Mind-body connection]], [[Emotional suppression]], [[Social connection]], [[Extroversion]], [[Process focus]], [[Goal setting]], [[Career change]], [[Environment]], [[Growth through adversity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Kleine doses blootstelling]] *(6 afl.)*
+- [[Eerlijke kwetsbaarheid als leider]] *(5 afl.)*
+- [[Team laten meebeslissen]] *(5 afl.)*
+- [[Vertrouwen als bewijs]] *(4 afl.)*
+- [[Succeservaringen en plan voor succes]] *(4 afl.)*
+- [[Doelen dagelijks visualiseren]] *(4 afl.)*
+- [[Droom scheiden van targets]] *(3 afl.)*
+- [[Gevoelens delen met naasten]] *(4 afl.)*
+- [[Motivatie en missie van het team]] *(3 afl.)*
+- [[Motivatie van de ander ontdekken]] *(3 afl.)*
+- [[Jezelf en anderen kennen]] *(3 afl.)*
+- [[Visualisatie voor prestatie]] *(3 afl.)*
+- [[Zelfvertrouwen op prestaties]] *(3 afl.)*
+- [[Vier intrinsieke drijfveren]] *(2 afl.)*
+- [[Psychologische veiligheid opbouwen]] *(2 afl.)*
+- [[Bereid je op je moment voor]] *(2 afl.)*
+- [[Eén stap tegelijk]] *(2 afl.)*
+- [[Emoties niet onderdrukken]] *(2 afl.)*
+- [[Fragiel zelfvertrouwen vermijden]] *(2 afl.)*

@@ -255,3 +255,23 @@ Ali definieert productiviteit niet als economische output maar als je tijd goed 
 
 ## Concepten
 [[Procrastination]], [[Two-minute rule]], [[Friction]], [[Intrinsic motivation]], [[Extrinsic motivation]], [[Accountability]], [[Compound interest]], [[Consistency]], [[Active recall]], [[Spaced repetition]], [[Time blocking]], [[Daily highlight]], [[Gratitude]], [[Hedonic adaptation]], [[Values]], [[Quitting]], [[Journey before destination]], [[Productivity]], [[Social comparison]], [[Money]], [[Diminishing returns]], [[Counterfactual impact]], [[Effective altruism]], [[Authenticity]], [[Insecurity]], [[Status]], [[Virtue signaling]], [[Content marketing]], [[Regret]], [[Sleep]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Arrival fallacy]] *(7 afl.)*
+- [[Vergelijk jezelf niet met anderen]] *(7 afl.)*
+- [[Doelen binnen eigen controle]] *(4 afl.)*
+- [[Quitting framework]] *(3 afl.)*
+- [[Groot doel in kleine stappen]] *(4 afl.)*
+- [[Twee-minutenregel]] *(2 afl.)*
+- [[Actief ophalen om te leren]] *(2 afl.)*
+- [[Sportdoelen los van uiterlijk]] *(3 afl.)*
+- [[Werk en leven als gesprek]] *(3 afl.)*
+- [[Gespreide herhaling]] *(3 afl.)*
+- [[Ambitie versus onzekerheid]] *(3 afl.)*
+- [[Frictie omhoog en omlaag]] *(2 afl.)*
+- [[Time-blocken en activiteitsdates]] *(2 afl.)*
+- [[Richting en reis]] *(2 afl.)*
+- [[Gespreide herhaling (2)]] *(2 afl.)*
+- [[Uitstel overwinnen]] *(2 afl.)*
+- [[Jaloezie in de liefde]] *(2 afl.)*
+- [[Privileges doven dankbaarheid]] *(2 afl.)*

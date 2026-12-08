@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 15
 ---
 # Love
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Aria definieert liefde als het bevorderen van de emotionele en spirituele groei van een ander. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -24,6 +24,7 @@ afleveringen: 13
 - **Beschouw relaties als hoofdstukken en vraag wat je ervan leerde.** — Een einde betekent niet dat het mislukt was. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `1:39:15`
 - **Behandel anderen zoals je jezelf zou willen behandelen.** — Dat is volgens Hoffman wat liefde is en het enige praktische principe dat je echt nodig hebt. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:04:11`
 - **Oordeel niet en bemin je vijanden.** — Jezus' onderwijs volgens Hoffman en een spirituele discipline. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:49:21`
+- **Zet liefde voor bijdrage in je prioriteiten.** — Zo geef je omdat je wilt, niet om liefde te verdienen of afwijzing te vermijden. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:12:20`
 
 ## Inzichten
 - Zijn eerste zorg was het welzijn van zijn vrouw. Hij was gewend haar geluk gelijk te stellen aan het zijne. Dat loslaten bleef het moeilijkste. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `10:57`
@@ -65,7 +66,11 @@ afleveringen: 13
 - Over lijden: pijn kan zijn als wonden in een videospel, je bent uiteindelijk oke; maar Hoffman benadrukt dat dit geen verdoving is voor wie pijn heeft. Het kruis, het diepste christelijke symbool, is bewust gruwelijk, en Jezus' reactie (vergeef hen) is volgens hem het hart: liefde tonen aan wie je het ergste aandoet. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:07:20`
 - Hoffman's praktische kern: bemin je naaste als jezelf omdat je naaste jijzelf is, en blijf met een kinderlijke nieuwsgierigheid openstaan: op het moment dat je denkt alles te weten mis je de verbazingwekkende werkelijkheid. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:40:28`
 - Liefde moet volgens Hoffman onvoorwaardelijk zijn en gaat samen met niet oordelen (Jezus: oordeel niet, bemin je vijanden). Bartlett noemt parallellen in Gita, Jodendom en Islam. Hoffman is niet gebonden aan een religie en vindt dat de Bijbel ook onzin bevat, maar 'bemin je naaste' is diep en juist. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:47:46`
+- Wie significantie zoekt om geliefd te worden wordt vaak aangevallen: hoe meer je significantie opdringt, hoe minder significant anderen je maken; echte liefde is de ware significantie. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:00:05`
+- Robbins zette liefde voor bijdrage: bijdrage als eerste prioriteit was zijn manier om liefde te verdienen en beschermt tegen afwijzing. Liefde eerst betekent geven omdat je wilt, niet omdat je moet. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:11:17`
+- Als je terugkijkt zijn de hoogtepunten van het leven bijna altijd momenten waarop je je geliefd voelde of liefde gaf; beroemdheid is slechts de lof van vreemden. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:15:50`
+- Veel mensen koppelen prestatie aan liefdeswaardigheid; uiteindelijk telt volgens hem alleen wie je liefhad, wie jou liefhad en wat je daarmee beleefde. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `2:03:55`
 - Liefde is volgens hem datgene waarvoor je bereid bent te sterven; voor hem is dat zijn gezin. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:37:37`
 
 ## Verwant
-[[Purpose]], [[Parenting]], [[Mental health]], [[Resilience]], [[Childhood trauma]], [[Addiction]], [[Entrepreneurship]], [[Emotional regulation]], [[Marriage]], [[Mindfulness]], [[Ego]], [[Grief]], [[Psychedelics]], [[Trauma]], [[Social media]]
+[[Parenting]], [[Addiction]], [[Resilience]], [[Purpose]], [[Social media]], [[Mental health]], [[Emotional regulation]], [[Childhood trauma]], [[Trauma]], [[Entrepreneurship]], [[Communication]], [[Identity]], [[Marriage]], [[Mindfulness]], [[Ego]]

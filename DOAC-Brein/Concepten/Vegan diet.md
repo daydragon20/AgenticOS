@@ -15,4 +15,4 @@ afleveringen: 2
 - Volgens Ede bevatten vlees, vis en gevogelte alle essentiële nutriënten en bevat geen enkel plantaardig voedsel ze allemaal. Eieren missen er een paar, zuivel meer; een veganistisch dieet zonder verrijking of supplementen noemt ze onverenigbaar met het menselijk leven. ⚠️ — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:20:58`
 
 ## Verwant
-[[Insulin resistance]], [[Carnivore diet]], [[Continuous glucose monitor]], [[Supplements]], [[Resistance training]], [[Visceral fat]], [[Blood pressure]], [[Sugar]], [[Metabolic health]], [[Triglycerides]], [[Longevity]], [[Cholesterol]], [[Gary Taubes]], [[Processed food]], [[Cardio]]
+[[Insulin resistance]], [[Carnivore diet]], [[Continuous glucose monitor]], [[Calories in calories out]], [[Atherosclerosis]], [[Fasting glucose]], [[Sleep apnea]], [[Metabolic health]], [[HDL cholesterol]], [[Cardio]], [[Triglycerides]], [[Blood pressure]], [[Whole food]], [[Resistance training]], [[Cholesterol]]

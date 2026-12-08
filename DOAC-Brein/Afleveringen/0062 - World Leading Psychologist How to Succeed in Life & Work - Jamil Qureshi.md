@@ -161,3 +161,15 @@ Om anders te handelen moet je eerst anders denken: gedrag volgt op gedachten en 
 
 ## Concepten
 [[Mindset]], [[Purpose]], [[Consistency]], [[Marginal gains]], [[Responsibility]], [[Circle of influence]], [[Strengths]], [[Change management]], [[Comfort zone]], [[Failure]], [[Reframing]], [[Decision making]], [[Lifelong learning]], [[Multitasking]], [[Divergent thinking]], [[Vision]], [[Perspective]], [[Practice]], [[Community]], [[Creativity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Bouwen op je sterktes]] *(5 afl.)*
+- [[Aandacht bewust sturen]] *(4 afl.)*
+- [[Natuur voor ideeën en aanwezigheid]] *(4 afl.)*
+- [[Eigenaarschap en invloedssfeer]] *(2 afl.)*
+- [[Denken-voelen-handelen als lus]] *(3 afl.)*
+- [[Mensen niet willen veranderen]] *(3 afl.)*
+- [[Zwakte repareren kan sterkte verzwakken]] *(2 afl.)*
+- [[Commitment in plaats van motivatie]] *(2 afl.)*
+- [[Eén graad verandering]] *(2 afl.)*
+- [[Oordeel niet op uitkomst]] *(2 afl.)*

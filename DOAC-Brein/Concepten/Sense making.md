@@ -23,4 +23,4 @@ afleveringen: 1
 - **Interviewer winnen**: Ga erheen met het idee de interviewer te winnen, niet alleen het gesprek → Observeer verbale en non-verbale signalen en de omgeving → Spiegel woordkeus, toon en tempo → Stel open vragen (meer dan de interviewer) maar geen snelvuur → Gebruik wat je leert om gemeenschappelijke grond te vinden — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:13:18`
 
 ## Verwant
-[[Sales]], [[Windows and doors]], [[Know-like-trust]], [[Conspiracy theory]], [[Social capital]], [[Trauma]], [[Courage]], [[Persuasion]], [[Negotiation]], [[Leadership]], [[Labeling theory]], [[Marketing]], [[Reciprocity]], [[Proxy war]], [[RICE framework]]
+[[Courage]], [[Know-like-trust]], [[Leadership]], [[Perception vs perspective]], [[Get quiet]], [[Trauma]], [[Windows and doors]], [[Polarization]], [[Geopolitics]], [[RICE framework]], [[Sales]], [[Four Cs of influence]], [[Mortality]], [[Labeling theory]], [[Transactional relationships]]

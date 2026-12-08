@@ -19,4 +19,4 @@ afleveringen: 1
 - **Een bewijsproject bouwen tijdens je studie**: Kies een project dat zelf is gemaakt en niet te vervalsen → Combineer je kernvak met één of twee andere vaardigheden → Bouw een eerste versie (niet perfect) en laat anderen verfijnen → Gebruik het proces om te ontdekken welke vaardigheden of motivaties je mist en herstel die — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `1:42:59`
 
 ## Verwant
-[[Confirmation bias]], [[Generalist skills]], [[Sycophantic AI]], [[Seed oil]], [[AI alignment]], [[Prepping]], [[Universal basic income]], [[Event horizon]], [[Adaptive landscape]], [[Vitamin D]], [[Insider information]], [[Collective intelligence]], [[Cartesian crisis]], [[Power grid resilience]], [[Parenting]]
+[[Parenting]], [[Insider information]], [[AI alignment]], [[Solar storm]], [[Collective intelligence]], [[Confirmation bias]], [[Existential risk]], [[Seed oil]], [[Adaptive landscape]], [[Vitamin D]], [[Nuclear safety]], [[Universal basic income]], [[Mating strategy]], [[Artificial intelligence]], [[Power grid resilience]]

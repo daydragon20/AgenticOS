@@ -23,4 +23,4 @@ afleveringen: 1
 - **Klein starten met een idee uit de douche**: Merk dat een idee meerdere dagen terugkomt → Open een winkel (kosten ongeveer een paar koffies) → Vertel niemand en stel verwachtingen uit → Bedenk de naam en registreer het bedrijf later → Werkt het niet, probeer iets anders — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `37:18`
 
 ## Verwant
-[[Customer empathy]], [[Execution]], [[Vulnerability]], [[Remote work]], [[Alpha]], [[Company culture]], [[Spiky profile]], [[Peer group]], [[Anti-fragility]], [[Carrière]], [[Prioritization]], [[Life's work]], [[Mentorship]], [[Loneliness]], [[Skill stacking]]
+[[Parenting]], [[Rituals]], [[Ikigai]], [[Accountability]], [[Execution]], [[Mentorship]], [[Alpha]], [[Hobby]], [[Mission-driven work]], [[Self-awareness]], [[Skill stacking]], [[Loneliness]], [[Competition]], [[Imposter syndrome]], [[Creator economy]]

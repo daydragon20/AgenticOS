@@ -29,4 +29,4 @@ afleveringen: 1
 - **Ooglid-koude-kompres**: Leg een koud kompres (bijv. komkommer of koud washandje) op gesloten ogen → Houd maximaal 10 tot 15 minuten aan → Niet langer, anders kan ontsteking toenemen — [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]] `46:39`
 
 ## Verwant
-[[Presbyopia]], [[UV protection]], [[Glaucoma]], [[Myopia]], [[Diabetic retinopathy]], [[Outdoor time]], [[Floaters]], [[Retinal detachment]], [[Screen time]], [[Oxidative stress]], [[Meibomian gland dysfunction]], [[Stress]], [[Mediterranean diet]], [[Pseudomyopia]], [[Cataract]]
+[[Mediterranean diet]], [[Screen time]], [[Omega-3]], [[Stress]], [[Red light therapy]], [[Meibomian gland dysfunction]], [[Macular degeneration]], [[Myopia]], [[Outdoor time]], [[Dry eye disease]], [[UV protection]], [[Blue light]], [[Retinal detachment]], [[Diabetic retinopathy]], [[Oxidative stress]]

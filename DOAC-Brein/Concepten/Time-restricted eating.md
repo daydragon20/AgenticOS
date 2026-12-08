@@ -1,16 +1,20 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 8
 ---
 # Time-restricted eating
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Alleen eten tussen 06:00 en 11:00 zodat er meer dan 8 uur vasten is voor bedtijd. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]]
 - Alle calorieën binnen een vast venster van 8-12 uur eten, afgestemd op de licht-donkercyclus; geen calorierestrictie. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]]
 - Binnen een beperkt tijdvenster eten; helpt vooral door onbewust minder calorieën, met een klein extra effect onafhankelijk van calorieën. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
 - Alle voedsel binnen een vast venster eten, bij voorkeur vroeg op de dag. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
+- Eten binnen ongeveer 12 uur overdag in lijn met het circadiane ritme en niet laat eten. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
+- Eetvenster beperken; Bosworth wil het venster vroeg in de dag, richting zonsopgang. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]]
+- Etensvenster; waarde zit in darmrust en consistente maaltijdtijden. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]]
+- Een nachtelijke vastenperiode van 12-14 uur geeft de darm rust en verbetert de darmwand en stofwisseling. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
 
 ## Advies
 - **Eet de laatste maaltijd uren voor het slapen.** — Slapen op een lege maag geeft hem een lage rusthartslag (~45) en betere diepe slaap. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]] `45:08`
@@ -20,6 +24,11 @@ afleveringen: 4
 - **Eet niet laat op de avond en houd een eetvenster van 10 tot 12 uur aan.** — Eten buiten het ritme van je lichaamsklokken geeft meer buikvet, ontsteking en slechtere bloedvetten. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:35:01`
 - **Beperk je eetvenster tot ongeveer 10 uur als je wilt afvallen.** — Leidt onbewust tot ongeveer 300 kcal minder en kleine extra voordelen. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `56:16`
 - **Eet vroeg op de dag en stop 3 uur voor bedtijd.** — Melatonine remt insuline 's avonds, en spijsvertering verstoort de slaap. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:03:22`
+- **Kies tijdsgebonden eten in plaats van lang vasten.** — Werkt met je circadiane ritme en hormonen. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:45:53`
+- **Stop met laat 's avonds eten en eet je calorieën vroeg in de dag.** — Late maaltijden houden insuline minstens ongeveer 8 uur hoog en onderdrukken ketonen. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `08:44`
+- **Houd ca. 4 uur tussen maaltijden en eet je laatste maaltijd vroeg (bijv. 17:00-18:00).** — Laat de darm zijn schoonmaakbeweging (migrating motor complex) afmaken en brengt ritme. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:34:55`
+- **Eet niet laat in de avond en stop vroeg met eten.** — Laat eten raakt metabolisme en slaap en doorwerkt naar de volgende dag. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:39:38`
+- **Geef je darm een nachtelijke rustperiode.** — Verbetert de darmwand en stofwisseling; wees flexibel, een derde vindt het te zwaar. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:08:53`
 
 ## Inzichten
 - Voor hem werkt een laatste maaltijd om 11:00 het best: meer dan acht uur spijsvertering voor bedtijd, na honderden zelfexperimenten. Anderen slapen volgens hem beter met later eten, dus het is een datapunt en geen wet. — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]] `45:08`
@@ -33,12 +42,17 @@ afleveringen: 4
 - In de BIG IF-studie van Zoe (150.000 aanmeldingen) kon men een eetvenster van 10 uur goed volhouden; na twee weken voelden mensen zich beter met meer energie en betere stemming, en veel mensen vielen af. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `56:16`
 - Voor gewichtsverlies telt vooral calorietekort; intermittent fasting is een hulpmiddel doordat mensen vanzelf minder eten. Bij zeer compact eten (6 uur eten, 18 uur vasten) zijn glucoseregulatie en bloeddruk beter dan bij calorisch vergelijkbare restrictie zonder vasten. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:54:31`
 - Laat eten is slechter: 's avonds maakt het lichaam melatonine, en melatonine remt insulineproductie, waardoor de glucoseregulatie verslechtert. Studies (en Satchin Panda's circadiane app) laten zien dat mensen beter slapen als ze minstens 3 uur voor bedtijd stoppen met eten. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:03:22`
+- Time-restricted eating: ontbijt binnen een half uur na wakker worden dempt ghreline en cortisol; eet regelmatig met eiwit en vezels bij elke maaltijd; 12 uur eten en 12 uur niet; stop 2-3 uur voor bed zodat je parasympathisch kunt slapen. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:45:23`
+- Late-avond eten is de niet-onderhandelbare fout: het raakt je metabolisme, slaat door naar de volgende dag en beinvloedt je slaap. Waarde van een etensvenster zit in 12+ uur darmrust en in consistente maaltijdtijden. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:39:38`
+- Een lange nachtelijke vastenperiode geeft de darm rust, verbetert de darmwand (minder lek en ontsteking) en laat microben opruimen. In een Zoe-studie met meer dan 100.000 mensen haakte een derde af bij 14 uur, een derde bleef het na twee jaar doen en een derde deed het soms. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:08:22`
 
 ## Protocollen
 - **Blueprint dagritme**: Drink 's ochtends als eerste de 'Green Giant'-drank → Neem ongeveer 60 pillen → Train een uur → Eet 'super veggie' (broccoli, bloemkool, zwarte linzen, knoflook, gember, hennepzaad, olijfolie, donkere chocolade, maitake) → Wacht een uur, eet nutty pudding (macadamia, lijnzaad, zonnebloem, granaatappelsap, bessen, erwteneiwit) → Wacht nog een uur en eet de derde maaltijd (o.a. 3 eetlepels olijfolie, avocado) → Klaar voor de dag om 11:00; ongeveer 2.250 kcal; naar bed om 20:30 — [[0269 - The Man That’s Ageing Backwards “I Use My Son’s Blood To Reverse My Age!]] `1:14:21`
 - **Circadiaans fundament (Holmes' dagroutine)**: Sta elke dag op dezelfde tijd op (Holmes rond 06:00). → Ga binnen 5-20 minuten naar buiten in fel daglicht. → Eet binnen een venster van ~10 uur, eiwitrijk en vroeg, stop 2-3 uur voor bed. → Beperk kunstlicht na zonsondergang en dim het huis. → Lig om 21:15-21:30 in bed, lees 30-45 minuten in zacht licht uit een gedrukt boek, slaap rond 22:00 met slaapmasker. → Kort dutje voor 13:30 (30-60 min) bij een korte nacht. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `22:26`
 - **Eetvenster van 10 uur (BIG IF)**: Kies je eerste en laatste maaltijd binnen 10 uur, bijvoorbeeld 10:00 tot 20:00. → Houd het consistent en pas het aan je sociale leven aan. → Na twee weken kan je energie en stemming verbeteren. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `56:47`
 - **Eten voor betere slaap en glucose**: Eet binnen een venster (Patrick meestal 10 uur). → Stop minstens 3 uur voor bedtijd. → Houd 14-16 uur vasten aan; krachttraining en 1,2-1,6 g eiwit per kg. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:03:22`
+- **Time-restricted eating (circadiaans)**: Eet binnen een half uur na wakker worden. → Eet regelmatig met eiwit en vezels bij elke maaltijd. → Eet het laatste na het avondeten; stop 2-3 uur voor bed. → Hou ongeveer 12 uur eten en 12 uur niet eten aan. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:45:53`
+- **Acht regels voor darmgezondheid (Spector)**: Eet bewust → Eet 30 planten per week → Eet drie porties gefermenteerd voedsel per dag → Pivot je eiwit naar bonen, peulvruchten, paddenstoelen en volle granen → Denk kwaliteit, niet calorieën → Vermijd ultrabewerkt voedsel met hoog risico → Eet veel kleuren en bittere planten (polyfenolen) → Geef je darm rust: 12-14 uur nachtelijk vasten, eetvenster ongeveer 10 uur — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `24:58`
 
 ## Verwant
-[[Alcohol]], [[Sleep]], [[Hair loss]], [[Depression]], [[Longevity]], [[Mortality]], [[Heart rate variability]], [[Social jet lag]], [[Insulin resistance]], [[Protein]], [[Growth hormone]], [[Melatonin]], [[Circadian rhythm]], [[Sedentary behavior]], [[Intermittent fasting]]
+[[Sleep]], [[Circadian rhythm]], [[Alcohol]], [[Insulin resistance]], [[Intermittent fasting]], [[Vitamin D]], [[Inflammation]], [[Gut microbiome]], [[Depression]], [[Longevity]], [[Melatonin]], [[Protein]], [[Parkinson's disease]], [[Dementia]], [[Omega-3]]

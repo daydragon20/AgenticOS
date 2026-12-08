@@ -250,3 +250,20 @@ Housel stelt dat uitgeven vooral een psychologische kwestie is: je koopt status,
 
 ## Concepten
 [[Financial independence]], [[Savings]], [[Status]], [[Social comparison]], [[Contentment]], [[Happiness]], [[Dopamine]], [[Arrival fallacy]], [[Expectations]], [[Gratitude]], [[Regret minimization]], [[Passive income]], [[Index fund]], [[Compound interest]], [[Signaling]], [[Trade-offs]], [[Purpose]], [[Social media]], [[Dehumanization]], [[Reasonable versus rational]], [[Attachment style]], [[Self-awareness]], [[Inequality]], [[Future self]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Praten met wie het oneens is]] *(9 afl.)*
+- [[Indexfondsen plus cash]] *(6 afl.)*
+- [[Succes als drug]] *(4 afl.)*
+- [[Spijt als beslisvraag]] *(2 afl.)*
+- [[Leren door voorbeeld]] *(4 afl.)*
+- [[Anticlimax na het doel]] *(3 afl.)*
+- [[Jaloezie en vergelijking]] *(3 afl.)*
+- [[Rijk versus vermogend]] *(3 afl.)*
+- [[Verwachtingen aanpassen, niet beheersen]] *(3 afl.)*
+- [[Minder willen]] *(2 afl.)*
+- [[Voordeur en binnenkant tonen]] *(2 afl.)*
+- [[Doel voor het pensioen]] *(2 afl.)*
+- [[Zes maanden buffer]] *(2 afl.)*
+- [[Elk bedrag sparen]] *(2 afl.)*
+- [[Bewust vergelijken en beslissen]] *(2 afl.)*

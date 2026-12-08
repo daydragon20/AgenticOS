@@ -137,3 +137,14 @@ Joe Sugg vertelt hoe plotselinge online roem, drie kanalen tegelijk en dalende c
 
 ## Concepten
 [[Imposter syndrome]], [[Procrastination]], [[Perfectionism]], [[Self-doubt]], [[Burnout]], [[Anxiety]], [[Therapy]], [[People pleasing]], [[Catastrophizing]], [[Time chunking]], [[Safety net]], [[Social media]], [[Nature]], [[Fame]], [[Mentoring]], [[Routine]], [[Relationship]], [[Creativity]], [[Burnout recovery]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Kritiek niet laten bepalen]] *(6 afl.)*
+- [[Sociale media als je huis]] *(6 afl.)*
+- [[Hulp zoeken bij angst]] *(4 afl.)*
+- [[Angst als wegwijzer]] *(3 afl.)*
+- [[Vangnet en voorbereiding]] *(2 afl.)*
+- [[Perfectionisme als zelftwijfel]] *(2 afl.)*
+- [[Imposter syndrome niet vermijden]] *(2 afl.)*
+- [[Planten en tuinieren]] *(2 afl.)*
+- [[Perfect uitstel doorbreken]] *(2 afl.)*

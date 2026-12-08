@@ -12,4 +12,4 @@ afleveringen: 1
 - Over suïcidaliteit is veel discussie: het is lastig te scheiden van achtergrondrisico, mogelijke oorzaken zijn het wegvallen van troost-eten, teleurstelling dat afvallen het leven niet oplost, of demping van het beloningssysteem (Patricia Grigson noemt het een reële zorg maar bewezen is niets). ⚠️ — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:20:31`
 
 ## Verwant
-[[Sarcopenia]], [[Addiction transfer]], [[Reward system]], [[Trauma]], [[Muscle mass]], [[Adverse childhood experiences]], [[Bariatric surgery]], [[Obesity]], [[Diet culture]], [[Ultra-processed food]], [[Pancreatitis]], [[Longevity]], [[Obesogenic environment]], [[Nutrition]], [[Type 2 diabetes]]
+[[Semaglutide]], [[Comfort eating]], [[Satiety]], [[Thyroid cancer]], [[Public health policy]], [[Eating disorder]], [[Diet culture]], [[Muscle mass]], [[Gut health]], [[GLP-1]], [[Obesogenic environment]], [[Yo-yo dieting]], [[Trauma]], [[Unknown unknowns]], [[Nutrition]]

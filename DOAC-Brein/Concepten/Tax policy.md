@@ -24,4 +24,4 @@ afleveringen: 1
 - Belastingvlucht van miljardairs is een argument dat staten niet alleen kunnen oplossen; daarom is federaal beleid nodig (hij wil in Texas zelf geen inkomstenbelasting). — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `36:11`
 
 ## Verwant
-[[Labor union]], [[Job displacement]], [[AI dividend]], [[Immigration reform]], [[Artificial intelligence regulation]], [[Health care monopoly]], [[Systemic reform]], [[Powell Memo]], [[Crony capitalism]], [[Loving your neighbor]], [[Term limits]], [[Faith]], [[Trickle-down economics]], [[Child tax credit]], [[Gerrymandering]]
+[[Artificial intelligence regulation]], [[Child tax credit]], [[AI dividend]], [[Gerrymandering]], [[Trickle-down economics]], [[Carried interest loophole]], [[Burnout]], [[Checks and balances]], [[Faith]], [[Wealth inequality]], [[Term limits]], [[Crony capitalism]], [[Labor union]], [[Job displacement]], [[Immigration reform]]

@@ -180,3 +180,9 @@ Greene bespreekt de aard van de werkelijkheid: snaartheorie, het heelal en zijn 
 
 ## Concepten
 [[String theory]], [[Simulation hypothesis]], [[Consciousness]], [[Free will]], [[Artificial intelligence]], [[Recursive self-improvement]], [[Large language model]], [[World model]], [[Entropy]], [[Longevity]], [[Denial of death]], [[Religion]], [[Cosmic microwave background]], [[Big Bang]], [[Multiverse]], [[Wormhole]], [[Time travel]], [[Extraterrestrial life]], [[Animal consciousness]], [[Existential anxiety]], [[Meaning of life]], [[Creativity]], [[Veganism]], [[Time perspective]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Fasen en niveaus van creativiteit]] *(3 afl.)*
+- [[Afstand nemen van gedachten]] *(2 afl.)*
+- [[Wilskracht en vrije wil]] *(2 afl.)*
+- [[Denk aan de lange termijn]] *(2 afl.)*

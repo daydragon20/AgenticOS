@@ -22,4 +22,4 @@ afleveringen: 2
 - Bij dienstverlening correleert je prijs bijna één op één met hoe geavanceerd je bedrijf is; een hogere prijs geeft betere klanten, marges, minder gedoe en is een signaal. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:29:11`
 
 ## Verwant
-[[Offer]], [[Marketing]], [[Hiring]], [[Artificial intelligence]], [[Pricing]], [[Positioning]], [[Supply and demand]], [[Sales]], [[P&L]], [[MOAT framework]], [[Parasocial relationship]], [[Outreach]], [[Email marketing]], [[Networking]], [[Frameworks]]
+[[Artificial intelligence]], [[Marketing]], [[Offer]], [[Pricing]], [[Hiring]], [[First impression]], [[Arbitrage]], [[Status]], [[Mentorship]], [[Motivation]], [[Positioning]], [[Unfair advantage]], [[Pitching]], [[Total addressable market]], [[Friction]]

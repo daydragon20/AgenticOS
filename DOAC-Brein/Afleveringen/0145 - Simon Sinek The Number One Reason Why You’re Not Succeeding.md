@@ -220,3 +220,14 @@ Een mens of bedrijf heeft een 'why' (herkomst, wie je bent) en een 'cause' (waar
 
 ## Concepten
 [[Why]], [[Just cause]], [[Infinite game]], [[Self-awareness]], [[Service to others]], [[Vulnerability]], [[Active listening]], [[Mindfulness]], [[Asking for help]], [[360 feedback]], [[Psychological safety]], [[Honesty]], [[Ethical fading]], [[Difficult conversations]], [[Empathy]], [[Leadership]], [[Company culture]], [[Generation Z]], [[Great Resignation]], [[Remote work]], [[Goal setting]], [[Loneliness]], [[Depression]], [[Trust]], [[Purpose]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Ongemakkelijke gesprekken goed ingaan]] *(7 afl.)*
+- [[Ego-gedreven leven]] *(3 afl.)*
+- [[Eigen doel in dienst stellen]] *(2 afl.)*
+- [[Sport concreet en gedisciplineerd]] *(2 afl.)*
+- [[Menselijke vaardigheden bewust leren]] *(3 afl.)*
+- [[Eerlijk gesprek ontwijken kwetst]] *(2 afl.)*
+- [[Je diepere waarom bepalen]] *(2 afl.)*
+- [[Luister zonder je beurt]] *(2 afl.)*
+- [[Zelf om hulp vragen]] *(2 afl.)*

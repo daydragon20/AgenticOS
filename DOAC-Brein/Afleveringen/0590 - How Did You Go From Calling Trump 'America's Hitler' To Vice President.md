@@ -161,3 +161,9 @@ Vance vertelt hoe een chaotische jeugd met een wisselend aantal vaderfiguren, ee
 
 ## Concepten
 [[Attachment style]], [[Childhood trauma]], [[Resilience]], [[Addiction]], [[Empathy]], [[Therapy]], [[Agency]], [[Immigration]], [[Social cohesion]], [[Patriotism]], [[Trust]], [[Iraq War]], [[Geopolitics]], [[Nuclear deal]], [[Artificial intelligence]], [[Inequality]], [[Predistribution]], [[Surveillance]], [[Atheism]], [[Christianity]], [[Gratitude]], [[Humility]], [[Grief]], [[Fatherhood]], [[Mystical experience]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Nederig blijven na succes]] *(3 afl.)*
+- [[Minstens één stabiele volwassene]] *(3 afl.)*
+- [[Drie pijlers van het Iraanse regime]] *(2 afl.)*
+- [[AI voor onderdrukking en surveillance]] *(2 afl.)*

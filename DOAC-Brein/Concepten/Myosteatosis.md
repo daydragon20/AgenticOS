@@ -10,4 +10,4 @@ afleveringen: 1
 - Vetinfiltratie in skeletspier ('marmering'), een teken van ongezonde spier. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
 
 ## Verwant
-[[Resistance training]], [[Dopamine]], [[Skeletal muscle]], [[Sarcopenia]], [[Hormone replacement therapy]], [[Testosterone]], [[Insulin resistance]], [[Protein]], [[GLP-1 agonists]], [[Hypertrophy]], [[Obesity]], [[Ozempic]], [[Longevity]], [[Parenting]], [[Self-worth]]
+[[Parenting]], [[Stress]], [[Discipline]], [[GLP-1 agonists]], [[Testosterone]], [[Insulin resistance]], [[Anabolic resistance]], [[Ozempic]], [[Burnout]], [[Muscle span]], [[Muscle-centric medicine]], [[Hormone replacement therapy]], [[Myokines]], [[Sedentary lifestyle]], [[Skeletal muscle]]

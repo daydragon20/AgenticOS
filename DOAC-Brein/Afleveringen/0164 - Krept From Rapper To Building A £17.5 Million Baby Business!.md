@@ -171,3 +171,11 @@ Krept groeide op tussen bendes, geweld en een afwezige vader, en koos met zijn p
 
 ## Concepten
 [[Grief]], [[Mental health]], [[Suicide]], [[Therapy]], [[Avoidance]], [[Resilience]], [[Overdelivery]], [[Opportunity]], [[Authenticity]], [[Independence]], [[Financial literacy]], [[Credit score]], [[Lifestyle inflation]], [[EISSEIS]], [[Role model]], [[Team building]], [[Comfort zone]], [[Product development]], [[Startup valuation]], [[Product-market fit]], [[Trust]], [[Conflict resolution]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Hulp na groot verlies]] *(4 afl.)*
+- [[Basis van persoonlijke financiën leren]] *(3 afl.)*
+- [[Mensen die je kent vertrouwen]] *(3 afl.)*
+- [[Je eigen ding doen]] *(2 afl.)*
+- [[Afleiding en obsessie zonder bewaking]] *(2 afl.)*
+- [[Schuld blijft je achtervolgen]] *(2 afl.)*

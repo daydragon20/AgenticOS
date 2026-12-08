@@ -18,4 +18,4 @@ afleveringen: 1
 - Mensen voelen zich het meest aangetrokken tot een partner als ze die in een onverwachte rol zien of als ze weer samenkomen na afwezigheid; wat afstand helpt het sparkle terug te krijgen. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `1:29:04`
 
 ## Verwant
-[[Hedonic adaptation]], [[Confirmation bias]], [[Parenthood]], [[Storytelling]], [[Choice rationalization]], [[Self-fulfilling prophecy]], [[Ageing]], [[Depression]], [[Meaning]], [[Divorce]], [[Emotional contagion]], [[Persuasion]], [[Gratitude]], [[Stereotype threat]], [[Exercise]]
+[[Self-fulfilling prophecy]], [[Attraction]], [[Meaning]], [[U-shape of happiness]], [[Choice rationalization]], [[Theory of mind]], [[Go and no-go response]], [[Stress]], [[Investing]], [[Motivation]], [[Uncertainty]], [[Optimism bias]], [[Leadership]], [[Parenthood]], [[Divorce]]

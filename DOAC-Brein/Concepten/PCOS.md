@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 12
 ---
 # PCOS
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Syndroom gelinkt aan glucose en insuline; meer insuline betekent meer testosteron bij vrouwen. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]]
@@ -16,6 +16,8 @@ afleveringen: 10
 - Heeft overeenkomsten met type 2 diabetes (insulineresistentie); eerst vetverlies, dan zonodig koolhydraatbeperking. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
 - Polycysteus ovariumsyndroom; reageert volgens Goldhamer op dieet en vasten. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
 - Polycysteus ovariumsyndroom: erfelijke aanleg met veel eitjes en insulineresistentie, geen oorzaak bij de vrouw zelf, wel te beïnvloeden met leefstijl. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
+- Een van de eerste signalen van hoge insuline bij vrouwen. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]]
+- Meest voorkomende vorm van vrouwelijke onvruchtbaarheid, volgens Bikman gedreven door insulineresistentie van de eierstokken. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]]
 - Het lichaam gedraagt zich als bij type 2 diabetes; training helpt glucoseopname ook zonder insuline. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
 ## Advies
@@ -54,6 +56,7 @@ afleveringen: 10
 - Skeletspier opbouwen en gebruiken is een van de krachtigste manieren om insulineresistentie te bestrijden; ± 80% van de PCOS-patiënten heeft insulineresistentie. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `44:05`
 - Bij PCOS-patiënten werd standaard anticonceptiepil of Clomid voorgeschreven en leefstijl werd niet onderwezen; dit geldt voor minstens 10% van de vrouwen. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `47:42`
 - Als een vrouw met PCOS later alsnog spontaan menstrueert, kan dat betekenen dat haar eitjesvoorraad laag genoeg is geworden en geen genezing, wat een rode vlag is voor naderende perimenopauze. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:25:06`
+- Tekenen van hoge insuline: buikomvang, huidflapjes (skin tags) in oksels en lies, donkere verdikte huid in nek en elleboogplooien (acanthosis nigricans), haarverlies op de tenen, grijs haar dat soms omkeert, PCOS, laag vitamine D. ⚠️ — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `18:33`
 - Een temporele laag-koolhydraat- of ketodiet is zinvol voor type 2 diabetes of PCOS (glucoseopname, cyclus), maar de gast vergelijkt blijvend schrappen van koolhydraten met voor altijd antibiotica blijven slikken na één kuur. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `20:17`
 - Bij PCOS gedraagt het lichaam zich als bij type 2 diabetes; iedere spiercontractie haalt glucose in de cel, met of zonder insuline, dus training helpt bij glucoseopname. Zone 2 én hoge intensiteit (HIIT/SIT) zijn beide nuttig. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `58:52`
 
@@ -62,4 +65,4 @@ afleveringen: 10
 - **Sprint-interval (SIT)**: 10-20 seconden alles geven (100%). → Herstel volledig. → Herhaal 4-6 keer. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `59:55`
 
 ## Verwant
-[[Insulin resistance]], [[Inflammation]], [[Protein]], [[Sleep]], [[Menopause]], [[Menstrual cycle]], [[Gut microbiome]], [[Dopamine]], [[Fertility]], [[Endometriosis]], [[Circadian rhythm]], [[Vitamin D]], [[Cortisol]], [[Ketogenic diet]], [[Creatine]]
+[[Insulin resistance]], [[Inflammation]], [[Protein]], [[Sleep]], [[Menopause]], [[Gut microbiome]], [[Ketogenic diet]], [[Insulin]], [[Menstrual cycle]], [[GLP-1]], [[Circadian rhythm]], [[Creatine]], [[Fasting]], [[Vitamin D]], [[Intermittent fasting]]

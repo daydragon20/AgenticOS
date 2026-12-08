@@ -149,3 +149,14 @@ Chris Kamara vertelt over een moeilijke jeugd (armoede, gokkende vader, racisme,
 
 ## Concepten
 [[Apraxia of speech]], [[Hypothyroidism]], [[Racism]], [[Impostor syndrome]], [[Anxiety]], [[Domestic violence]], [[Gambling]], [[Resilience]], [[Work ethic]], [[Luck]], [[Marriage]], [[Parenting]], [[Vulnerability]], [[Grief]], [[Rehabilitation]], [[Career change]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Kind eigen wil laten volgen]] *(4 afl.)*
+- [[Hulp zoeken bij angst]] *(4 afl.)*
+- [[Een echt ambacht leren]] *(4 afl.)*
+- [[Nee zeggen tegen verkeerd werk]] *(3 afl.)*
+- [[Klachten niet uitstellen]] *(2 afl.)*
+- [[Aandoening of probleem niet verbergen]] *(2 afl.)*
+- [[Hersenen en herstel stimuleren]] *(2 afl.)*
+- [[Dierbaren toelaten]] *(2 afl.)*
+- [[Op tijd eerlijk praten]] *(2 afl.)*

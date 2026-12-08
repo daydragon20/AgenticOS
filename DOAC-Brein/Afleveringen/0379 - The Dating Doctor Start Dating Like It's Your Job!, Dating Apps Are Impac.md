@@ -217,3 +217,18 @@ Orion beschrijft daten en relaties als een economisch model: mensen bewegen alle
 
 ## Concepten
 [[Sexual marketplace]], [[Value exchange]], [[Non-transactable goods]], [[Attraction]], [[Seduction]], [[Dating apps]], [[Pickup artistry]], [[Cognitive dissonance]], [[Foot-in-the-door]], [[Communication]], [[Vulnerability]], [[Sublimation]], [[Pornography addiction]], [[Functional analysis]], [[Monogamy]], [[Novelty]], [[Selection criteria]], [[Acceptance]], [[Forgiveness]], [[Masculinity]], [[Artificial intelligence]], [[Game of please no]], [[Crisis of disappointment]], [[Loneliness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Pornogebruik beperken of stoppen]] *(8 afl.)*
+- [[Conflicten in de relatie]] *(4 afl.)*
+- [[Apps plus echte ontmoetingen]] *(5 afl.)*
+- [[Verwachtingen aan een relatie]] *(3 afl.)*
+- [[Moeite doen voor een date]] *(2 afl.)*
+- [[Vooraf plannen en concrete feedback]] *(2 afl.)*
+- [[Porno en AI als valstrik]] *(3 afl.)*
+- [[Beperkte selectiecriteria]] *(2 afl.)*
+- [[Actie boven piekeren]] *(2 afl.)*
+- [[Leegte vullen of vernieuwen]] *(2 afl.)*
+- [[Praten met emotionele resonantie]] *(2 afl.)*
+- [[Verslaving analyseren en meten]] *(2 afl.)*
+- [[Date als baan, geld later]] *(2 afl.)*

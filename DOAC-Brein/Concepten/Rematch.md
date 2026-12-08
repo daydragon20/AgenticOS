@@ -17,4 +17,4 @@ afleveringen: 1
 - Wat hij het meest onderschatte was de mentale bereidheid van Benn om alles op het spel te zetten. Hij verwachtte dat de tegenstander na vijf, zes rondes een uitweg zou zoeken. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `1:20:46`
 
 ## Verwant
-[[Estrangement]], [[Hunger]], [[Dehydration]], [[Meaning]], [[Pain tolerance]], [[Gratitude]], [[Negotiation]], [[Forgiveness]], [[Independence]], [[Mental toughness]], [[Rehydration clause]], [[Grief]], [[Mortality awareness]], [[Motivation]], [[Public conflict]]
+[[Hunger]], [[Meaning]], [[Independence]], [[Mental toughness]], [[Motivation]], [[Mortality awareness]], [[Weight cutting]], [[Estrangement]], [[Pain tolerance]], [[Public conflict]], [[Fatherhood]], [[Father-son relationship]], [[Dehydration]], [[Negotiation]], [[Forgiveness]]

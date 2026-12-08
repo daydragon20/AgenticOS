@@ -195,3 +195,9 @@ Twee kapitalisten debatteren over waarom de middenklasse wegvalt. Hanauer ziet d
 
 ## Concepten
 [[Inequality]], [[Middle class]], [[Minimum wage]], [[Neoliberalism]], [[Marginal productivity theory]], [[Bargaining power]], [[Optionality]], [[Ownership]], [[Sovereign wealth fund]], [[Baby bond]], [[Financialization]], [[Tax avoidance]], [[K-shaped economy]], [[Engels' pause]], [[Artificial intelligence]], [[Automation]], [[Universal basic income]], [[Monopoly]], [[Competition]], [[Ergodicity]], [[Innovation]], [[Small business]], [[Shareholder value]], [[Human flourishing]], [[Privilege]], [[Personal agency]], [[Regulation trade-offs]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Loopbaan tegen AI wapenen]] *(4 afl.)*
+- [[AI-bedrijf voor kleine bedrijven]] *(5 afl.)*
+- [[Creatief financieren zonder kapitaal]] *(3 afl.)*
+- [[Medewerkers met AI versterken]] *(2 afl.)*

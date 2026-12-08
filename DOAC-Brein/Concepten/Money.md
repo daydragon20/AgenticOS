@@ -108,4 +108,4 @@ afleveringen: 20
 - Bij The Improv in LA was een optreden 7,25 dollar waard; het ging om de podiumtijd om een act en persona op te bouwen. Een zaterdagoptreden betaalde zo'n 20 dollar plus eten. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `16:02`
 
 ## Verwant
-[[Authenticity]], [[Social media]], [[Happiness]], [[Relationships]], [[Purpose]], [[Anxiety]], [[Parenting]], [[Gratitude]], [[Hedonic adaptation]], [[Communication]], [[Mental health]], [[Therapy]], [[Grief]], [[Depression]], [[Meditation]]
+[[Relationships]], [[Authenticity]], [[Social media]], [[Happiness]], [[Purpose]], [[Anxiety]], [[Parenting]], [[Gratitude]], [[Hedonic adaptation]], [[Mental health]], [[Communication]], [[Therapy]], [[Grief]], [[Meditation]], [[Depression]]

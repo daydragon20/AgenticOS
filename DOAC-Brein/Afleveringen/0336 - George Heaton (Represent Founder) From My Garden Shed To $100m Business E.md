@@ -211,3 +211,16 @@ Heaton bouwde Represent uit een tuinschuur door drie jaar onbetaald te werken, e
 
 ## Concepten
 [[Discipline]], [[Motivation]], [[Brand DNA]], [[Founder-led CEO transition]], [[Hiring]], [[Company culture]], [[Rock bottom]], [[Self-reinvention]], [[75 Hard]], [[Environment]], [[Work-life balance]], [[Burnout]], [[Anxiety]], [[Loneliness]], [[Co-founder]], [[Direct-to-consumer]], [[Scarcity & drops]], [[Trademark]], [[Imitation]], [[Community]], [[Attachment style]], [[Mentor]], [[Quality]], [[Passion project]], [[Mission]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Sociale media als je huis]] *(6 afl.)*
+- [[Discipline boven motivatie]] *(3 afl.)*
+- [[Stap voor stap naar marathon]] *(3 afl.)*
+- [[Werken tegen eenzaamheid]] *(2 afl.)*
+- [[Topmensen ondanks de prijs]] *(2 afl.)*
+- [[CEO-rol uit handen geven]] *(2 afl.)*
+- [[Blanco blad wie wil ik zijn]] *(2 afl.)*
+- [[Eerlijk met leveranciers in crisis]] *(2 afl.)*
+- [[Tien jaar boven twee jaar]] *(2 afl.)*
+- [[Klein en laag beginnen]] *(2 afl.)*
+- [[Feedback bij creatief werk]] *(2 afl.)*

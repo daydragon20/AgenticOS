@@ -23,4 +23,4 @@ afleveringen: 4
 - Insulineresistentie ontstaat doordat cellen na voortdurende insulineactivering minder reageren, zodat de bloedglucose hoog blijft en glycatieschade oploopt. Het verschilt van type 1-diabetes (waar geen insuline wordt aangemaakt) en is slechts een onderdeel van versnelde veroudering. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:09:02`
 
 ## Verwant
-[[Insulin resistance]], [[Protein]], [[Mitochondria]], [[Dopamine]], [[Inflammation]], [[Alzheimer's disease]], [[Sleep]], [[Fertility]], [[Fiber]], [[Exercise]], [[Alcohol]], [[Cancer]], [[Autophagy]], [[Stem cell]], [[Lang leven]]
+[[Insulin resistance]], [[Mitochondria]], [[Protein]], [[Inflammation]], [[Fiber]], [[Dopamine]], [[Alzheimer's disease]], [[Exercise]], [[Fertility]], [[Sleep]], [[Stem cell]], [[Lang leven]], [[Autophagy]], [[Intermittent fasting]], [[Alcohol]]

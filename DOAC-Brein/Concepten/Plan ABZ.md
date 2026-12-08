@@ -19,4 +19,4 @@ afleveringen: 1
 - **Plannen A tot Z**: Maak een plan A → Maak veel micro-plannen B voor als iets niet werkt → Meet of je kans op succes toeneemt → Pivot groot als het nieuwe plan A slechter is dan je oorspronkelijke → Plan Z is stoppen (of verkopen) — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:31:15`
 
 ## Verwant
-[[Reference check]], [[Blitzscaling]], [[Friendship]], [[General purpose technology]], [[Meaning]], [[Career]], [[Networking]], [[Relationship]], [[Pivot]], [[Co-founder]], [[Contrarian bet]], [[Prompting]], [[Culture]], [[Leadership]], [[Marriage counseling]]
+[[Compound interest]], [[Parenting]], [[Career]], [[Meaning]], [[Politics]], [[Critical mass]], [[Pitching]], [[Leadership]], [[Self-awareness]], [[Soft assets]], [[Contrarian bet]], [[Character]], [[Infinite learner]], [[Blitzscaling]], [[Tour of duty]]

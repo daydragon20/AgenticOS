@@ -23,4 +23,4 @@ afleveringen: 4
 - Probiotica (yoghurt, kimchi, kefir) zijn levend en moeten de maag door; prebiotica voeden de goede bacteriën; postbiotica zijn alles wat bacteriën produceren. Veel plantaardige stoffen worden door het microbioom in medicijnen omgezet. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:42:45`
 
 ## Verwant
-[[Gut microbiome]], [[Ultra-processed food]], [[Depression]], [[Fermented food]], [[Polyphenols]], [[Plant diversity]], [[Ketogenic diet]], [[Exercise]], [[Gut-brain axis]], [[Chronic inflammation]], [[Postbiotics]], [[Calorie balance]], [[Prebiotics]], [[Fiber]], [[Food industry lobbying]]
+[[Gut microbiome]], [[Ultra-processed food]], [[Gut-brain axis]], [[Plant diversity]], [[Exercise]], [[Polyphenols]], [[Fermented food]], [[Ketogenic diet]], [[Depression]], [[Calorie balance]], [[Chronic inflammation]], [[Fiber]], [[Prebiotics]], [[Postbiotics]], [[Calorie counting]]

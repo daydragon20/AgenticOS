@@ -13,4 +13,4 @@ afleveringen: 2
 - Regelmatig sporten maakt je letterlijk slimmer en beschermt de cognitieve gezondheid van je brein op lange termijn, aldus Israetel (onomstotelijk volgens hem). — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `11:22`
 
 ## Verwant
-[[Habit]], [[Protein]], [[Progressive overload]], [[Recovery]], [[Motivation]], [[Balance training]], [[Sarcopenia]], [[Temporal disconnect]], [[Musculoskeletal syndrome of menopause]], [[Blood glucose]], [[Sugar]], [[Zone 2 training]], [[Sarcobesity]], [[Klotho]], [[Muscle mass]]
+[[Habit]], [[Motivation]], [[Progressive overload]], [[Protein]], [[Recovery]], [[Stem cells]], [[Temporal disconnect]], [[Osteoporosis]], [[Menopause]], [[Body recomposition]], [[Zone 2 training]], [[Healthspan]], [[Balance training]], [[Bone density]], [[Insulin resistance]]

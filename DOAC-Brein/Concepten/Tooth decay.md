@@ -18,4 +18,4 @@ afleveringen: 1
 - Suiker in warme thee is erger dan een koekje, en langdurig slurpen is slechter dan alles in een keer: bij elke slok schommelt speeksel van zuur naar neutraal, tot het uiteindelijk zuur blijft en gaatjes veroorzaakt. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `42:02`
 
 ## Verwant
-[[Systemic disease]], [[Genetic predisposition]], [[Xylitol]], [[Porphyromonas gingivalis]], [[Erectile dysfunction]], [[Oral microbiome]], [[Sugar]], [[Fusobacterium nucleatum]], [[Tooth erosion]], [[Gingivitis]], [[Pregnancy]], [[Mouth breathing]], [[Chronic inflammation]], [[Alzheimer's disease]], [[Smoking]]
+[[Dry mouth]], [[Systemic disease]], [[Gingivitis]], [[Green tea]], [[Cardiovascular disease]], [[Probiotic]], [[Periodontitis]], [[Fusobacterium nucleatum]], [[Rheumatoid arthritis]], [[Smoking]], [[Pregnancy]], [[Oral hygiene]], [[Chronic inflammation]], [[Xylitol]], [[Alzheimer's disease]]

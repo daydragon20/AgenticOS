@@ -222,3 +222,21 @@ Je kunt met heel weinig tijd (ongeveer een uur per week, in twee of drie sessies
 
 ## Concepten
 [[Hypertrophy]], [[Specificity]], [[Progressive overload]], [[Training volume]], [[Training frequency]], [[Periodization]], [[Needs analysis]], [[Mechanical tension]], [[Muscle protein synthesis]], [[Muscle memory]], [[Warm-up]], [[Protein]], [[Calories in calories out]], [[Weight loss]], [[Weight maintenance]], [[Constrained energy hypothesis]], [[Creatine]], [[Caffeine]], [[Anabolic steroids]], [[Muscle dysmorphia]], [[Eating disorders]], [[Dominance hierarchy]], [[Self-concept]], [[Gratitude]], [[Progress]], [[Resistance training]], [[Supplements]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Basis weekbeweging]] *(16 afl.)*
+- [[Afvallen via voeding, sport als aanvulling]] *(15 afl.)*
+- [[Gedreven versus gesleept]] *(7 afl.)*
+- [[Calorieën beperken als hulpmiddel]] *(5 afl.)*
+- [[Rust, eiwit en slaap voor spier]] *(3 afl.)*
+- [[Vaste dankbaarheidsmomenten]] *(3 afl.)*
+- [[Hard diëten eindigt in terugval]] *(3 afl.)*
+- [[Creatine monohydraat zonder laden]] *(2 afl.)*
+- [[Dieetpauzes en cycli]] *(2 afl.)*
+- [[Vaste chemische krukken werken niet]] *(2 afl.)*
+- [[Concurreren met jezelf]] *(2 afl.)*
+- [[Whey en caseine als hulp]] *(2 afl.)*
+- [[Techniek, mobiliteit en stabiliteit]] *(2 afl.)*
+- [[Eiwit en fermenten spreiden]] *(2 afl.)*
+- [[Pre-workout met mate]] *(2 afl.)*
+- [[Gevaren van anabole steroïden]] *(2 afl.)*

@@ -15,4 +15,4 @@ afleveringen: 1
 - Frequentie van seks is een rode haring: het is een van de weinige objectieve maatstaven, maar zegt niets over tevredenheid. Wat telt is je eigen normaal; zorgen ontstaan door vergelijking en door aannames (partner niet meer aantrokkelijk, relatie slecht). — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `53:24`
 
 ## Verwant
-[[Novelty]], [[Social support]], [[Vaginismus]], [[Health]], [[Trauma]], [[Asexuality]], [[Relationship]], [[Avoidance]], [[Fight-or-flight response]], [[Attachment]], [[Sex education]], [[Expectations]], [[Technology distraction]], [[Quality time]], [[Marriage]]
+[[Asexuality]], [[Performance anxiety]], [[Sexual motivation]], [[Sex therapy]], [[Intimacy]], [[Sexual self-confidence]], [[Independence]], [[Fight-or-flight response]], [[Self-awareness]], [[Health]], [[Arousal]], [[Attachment]], [[Sexual desire]], [[Work-life balance]], [[Novelty]]

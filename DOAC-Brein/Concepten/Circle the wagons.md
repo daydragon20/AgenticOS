@@ -19,4 +19,4 @@ afleveringen: 1
 - Pabrai verkocht rond 2017-2018 zijn aandelen Fiat Chrysler en dus Ferrari (circa 1%), terwijl Ferrari later bijna 100 miljard waard werd; hij schat dat dit hem ongeveer een miljard heeft gekost. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `1:41:29`
 
 ## Verwant
-[[Moat]], [[Customer feedback]], [[Customer lock-in]], [[Dollar cost averaging]], [[Rapid prototyping]], [[Dhandho]], [[Leadership]], [[Givers and takers]], [[Recruiting]], [[Rule of 72]], [[Law of large numbers]], [[Compound interest]], [[Cost discipline]], [[Mental model]], [[Pain point]]
+[[Compound interest]], [[Law of large numbers]], [[Dhandho]], [[Recruiting]], [[Givers and takers]], [[Leadership]], [[Customer feedback]], [[Rule of 72]], [[Integrity]], [[Risk management]], [[Index fund]], [[Offering gap]], [[Mental model]], [[Leverage]], [[Cloning]]

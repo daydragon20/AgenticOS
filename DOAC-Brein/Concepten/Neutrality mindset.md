@@ -14,4 +14,4 @@ afleveringen: 1
 - Wie omgeving heeft die bij tegenslag in paniek raakt, destabiliseert jou; kies mensen die stabiel zijn, zoals haar man. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:35:00`
 
 ## Verwant
-[[Animal wheel]], [[Red flags]], [[Power dynamics]], [[Sales]], [[Narcissistic personality disorder]], [[Cognitive load]], [[Kinesis]], [[Career]], [[Trauma]], [[Conflict]], [[Victimhood]], [[Special mindset]], [[Negotiation]], [[Authenticity]], [[Leadership]]
+[[Predators]], [[Parenting]], [[Career]], [[Boundaries]], [[Special mindset]], [[Illustrators]], [[Mentorship]], [[Paralinguistics]], [[Red flags]], [[Uncertainty]], [[Lie detection]], [[Rumination]], [[Leadership]], [[Conflict]], [[Self-awareness]]

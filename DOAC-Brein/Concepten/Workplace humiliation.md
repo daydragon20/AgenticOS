@@ -16,4 +16,4 @@ afleveringen: 1
 - Op de set van Grimsby voelde ze zich vernederd en gedegradeerd; ze bleef en deed re-shoots om niet onprofessioneel te lijken, zonder me-too-beweging, en voelde schaamte dat ze meeging. Ze schreef erover om vrijgave van die emoties en omdat meer praten het minder laat gebeuren; de 44-jarige zou weggaan. ⚠️ — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:22:58`
 
 ## Verwant
-[[Trade-offs]], [[Late bloomer]], [[Purpose]], [[Childhood trauma]], [[Self-esteem]], [[Carrière]], [[Workaholism]], [[Ozempic]], [[Emotional eating]], [[Defamation]], [[Typecasting]], [[Dating]], [[Shyness]], [[Public speaking]], [[Emotional processing]]
+[[Parenting]], [[Body positivity]], [[Emotional eating]], [[Shyness]], [[Late bloomer]], [[Public speaking]], [[Typecasting]], [[Purpose]], [[Ozempic]], [[Weight loss]], [[Childhood trauma]], [[Dark side]], [[Creative arts]], [[Workaholism]], [[Dating]]

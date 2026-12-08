@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 14
 ---
 # Belonging
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - De chimp wil bij een troep horen en goedkeuring krijgen; wij verruimen dat onterecht naar de hele wereld. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
@@ -19,6 +19,7 @@ afleveringen: 13
 - Behoefte om bij iets te horen: religie, kerkdiensten, populistische bewegingen en bedrijfsculturen vullen dat gat. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 - Noah vindt zijn plek niet in een plaats, maar in momenten en activiteiten met mensen die dezelfde liefde delen. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]]
 - Het gevoel deel te zijn van een groep en daardoor te weten wie je bent. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
+- Echte verbondenheid vraagt dat je jezelf blijft; je aanpassen (fitting in) is de grootste bedreiging ervan. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]]
 
 ## Advies
 - **Zoek goedkeuring bij je eigen 'troep' en niet bij de hele wereld.** — De chimp kent alleen een kleine troep; wij verbreden dat tot de wereld en raken uit balans. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `20:42`
@@ -30,6 +31,7 @@ afleveringen: 13
 - **Zoek verbinding via een activiteit die je leuk vindt in plaats van direct via jezelf.** — Belonging ontstaat makkelijker als de verbinding om iets gaat dan om jou als persoon. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:05:59`
 - **Zoek je mensen en plek in plaats van alleen te blijven, en vermijd gemeenschap gebaseerd op haat.** — Het is de meest belonende investering, en gedeelde negativiteit verteert je. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:36:46`
 - **Gebruik conversatiekaarten voor een wekelijks ritueel op het werk.** — Verhalen delen verandert de dynamiek en maakt mensen geïnteresseerd en aandachtig. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:24:05`
+- **Blijf jezelf in plaats van gemakkelijk gemocht te worden.** — Anders verraad je als eerste jezelf. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:19:43`
 
 ## Inzichten
 - Goedkeuring van anderen zoeken is geen echte drijfveer maar chimpgedrag: de chimp wil bij zijn troep horen en bewijst zich daarom. Het probleem: wij zoeken goedkeuring van de hele wereld terwijl alleen je eigen troep telt. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]] `20:11`
@@ -67,6 +69,11 @@ afleveringen: 13
 - Eenzaamheid wordt erger als je probeert te verbinden alleen op basis van jezelf. Verbinden via een gedeelde activiteit die je leuk vindt (sport, lezen, vissen, iets met je handen) maakt belonging makkelijker. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:05:27`
 - Mensen vinden nu gemeenschap in negativiteit (samen haten), maar dat verteert hen. Gemeenschap rond iets wat je graag doet is duurzamer. — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `2:37:17`
 - Op het werk zijn er vier relationele pijlers: vertrouwen, erbij horen, erkenning en collectieve veerkracht. Soft skills worden de nieuwe bottom line. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `1:18:21`
+- Mensen zijn neurobiologisch bedraad voor verbinding en zonder verbondenheid is er altijd lijden; verbondenheid is een relatie waarin je geeft en ontvangt en gezien, gehoord, geloofd en gewaardeerd wordt. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `42:02`
+- Echte belonging vraagt dat je jezelf blijft; fitting in is de grootste bedreiging ervan omdat je als eerste jezelf verraadt. Daarom is alleen staan nodig om te kunnen horen bij. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `44:34`
+- Ideologische bunkers maken van verbondenheid een vals product: mensen noemen elkaar vrienden omdat ze dezelfde mensen haten en stoten je af zodra je iets bevraagt. Echte verbondenheid verdraagt tegenspraak. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `45:38`
+- Wie bekritiseerd wordt van links en rechts doet zijn werk goed; maar het versmalt je ware verbondenheid tot weinig mensen en het is eenzaam. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `48:14`
+- Als ze de keuze heeft om aardig gevonden te worden of zichzelf te zijn, kiest ze zichzelf omdat ze degene is die ze als laatste wil verraden. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:19:43`
 
 ## Verwant
-[[Loneliness]], [[Grief]], [[Resilience]], [[Leadership]], [[Parenting]], [[Company culture]], [[Work-life balance]], [[Relationships]], [[Therapy]], [[Imposter syndrome]], [[Trust]], [[Gratitude]], [[Addiction]], [[Storytelling]], [[Remote work]]
+[[Resilience]], [[Grief]], [[Leadership]], [[Loneliness]], [[Parenting]], [[Relationships]], [[Therapy]], [[Trust]], [[Gratitude]], [[Work-life balance]], [[Company culture]], [[Imposter syndrome]], [[Addiction]], [[Remote work]], [[Storytelling]]

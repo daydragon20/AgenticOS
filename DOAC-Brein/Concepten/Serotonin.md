@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Serotonin
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Neurotransmitter, volgens hem voor 90 procent in de darm, gemaakt uit tryptofaan via methylatie. — [[0225 - The Man Who Predicts How Long You Have Left To Live (To The Nearest Month]]
@@ -50,10 +50,11 @@ afleveringen: 9
 - Serotonine wordt gemaakt uit tryptofaan (eieren, kip, vis), dat schaars is in ultrabewerkt eten. Serotonine voelt als 'goed, ik hoef niet meer'; dopamine als 'goed, ik wil meer'. Mensen met veel UPF zijn dus eerder prikkelbaar en eenzaam. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:06:26`
 - Ongeveer 90% van de serotonine zit in de darm en bereikt het brein via de afferente nervus vagus (het onderbuikgevoel). Echt eten houdt de vagus gezond; darmontsteking uit UPF verstoort haar. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:07:29`
 - Psychedelica zijn serotoninemimickers. Zoals ski-sporen in de sneeuw je op één route houden, vullen ze de sporen en laten ze je opnieuw kiezen; ze helpen bij vastgeroeste geloofssystemen. Doe ze nooit alleen: met een vertrouwde gids en veiligheid voorop, liefst klinisch. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:42:10`
+- Licht in huis na zonsondergang kan melatonine met 30% verlagen. Ochtendlicht en beweging verhogen serotonine, de voorloper van melatonine, en zetten zo de slaap 14 uur later klaar. ⚠️ — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:36:00`
 
 ## Protocollen
 - **Gedrag bij een partner met een 'nee-brein'**: Draai je vraag om ('je wilt waarschijnlijk niet mee'). → Pasta-diner en wandeling om serotonine te verhogen. → Een beetje pure chocolade en een rugmassage. → Vraag niet direct om seks. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:30:39`
 - **Vier C's voor contentment**: Connect: face-to-face sociaal contact → Contribute: geef aan anderen met een doel → Cope: slaap, mindfulness, beweging → Cook: tryptofaanrijk, weinig fructose, omega-3 — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:42:43`
 
 ## Verwant
-[[Dopamine]], [[Cortisol]], [[Sleep]], [[Loneliness]], [[Addiction]], [[Alcohol]], [[Omega-3]], [[Ultra-processed food]], [[Fiber]], [[Oxytocin]], [[Exercise]], [[Communication]], [[Stress]], [[Insulin resistance]], [[ADHD]]
+[[Dopamine]], [[Cortisol]], [[Sleep]], [[Loneliness]], [[Omega-3]], [[Alcohol]], [[Fiber]], [[Exercise]], [[Addiction]], [[Circadian rhythm]], [[Trauma]], [[Short-chain fatty acids]], [[Ultra-processed food]], [[Oxytocin]], [[Stress]]

@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Meaning of life
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Steven definieert het als het creëren en leven van een betekenisvol leven, subjectief voor elk persoon. — [[0071 - Extremely Honest Q&A]]
 - Zingeving is volgens hem een westers probleem en een psychologische oplossing voor een existentiële werkelijkheid; leven is voorbij alle betekenis. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]]
 - Doe dingen die je zo kapot zouden maken als ze wegvielen dat je weet dat ze ertoe doen; voor Keating zijn dat zijn kinderen en banden. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]]
+- Er is geen universele betekenis; ieder schept zijn eigen betekenis. — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]]
 - Mensen zoeken zingeving buiten een reductionistische wereldvisie; zonder dat eindigt alles in een zwart gat van betekenisloosheid. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - Betekenis zoek je niet, je creëert het zelf. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]]
 - Betekenis komt niet van buiten maar uit je eigen activiteiten, verlangens en relaties. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
@@ -42,6 +43,8 @@ afleveringen: 9
 - Vooruitgang voelt goed, welk terrein ook; Keating leert zijn studenten hun sterktes te benutten in plaats van alleen zwaktes te verbeteren. Volgens Freud gaat het leven om werk en liefde. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:43:08`
 - Een tegenslag (ontslag bij Stanford) bleek de beste gebeurtenis: het leidde tot BICEP, de Zuidpool en San Diego waar hij zijn vrouw ontmoette en kinderen kreeg. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:44:41`
 - Zijn visie op de zin van het leven: een oneindig bewustzijn kent zichzelf door oneindig veel perspectieven (mug, juweelkever, Hoffman). Je hoeft niets te bereiken want je bent het al. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `43:28`
+- Overleven schrijft geschiedenis: zonder overleven zijn er geen herinneringen of verhalen, alleen leeg heelal. — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]] `37:26`
+- Er is geen universele betekenis van het leven; ieder schept zijn eigen betekenis en doel. — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]] `38:27`
 - AI heeft kenmerken die we aan God koppelen (alwetend, alomtegenwoordig). Er bestaan al groepen die AI aanbidden; dat noemt Lennox afgoderij omdat het minder is dan God. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `18:54`
 - Een reductionistische kijk (alles is fysica en chemie) voelt voor veel mensen te klein en leidt tot betekenisloosheid. Dat verklaart volgens Lennox waarom steeds meer mensen naar spiritualiteit zoeken. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `22:01`
 - Christus biedt volgens Lennox drie vormen van vrede: zekerheid van echte vergeving, een vriend om altijd mee te praten, en een nieuw leven dat niet eindigt bij de dood. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `30:20`
@@ -58,4 +61,4 @@ afleveringen: 9
 - Betekenis zit in de beleving, niet in doen of presteren, zoals Frankl beschrijft: gevangenen die samen naar een zonsondergang kijken. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:15:27`
 
 ## Verwant
-[[Consciousness]], [[Artificial intelligence]], [[Acceptance]], [[Gratitude]], [[Trauma]], [[Big Bang]], [[Simulation hypothesis]], [[Agnosticism]], [[Creativity]], [[Identity]], [[Imposter syndrome]], [[Relationships]], [[Meditation]], [[Suffering]], [[Scientific method]]
+[[Consciousness]], [[Artificial intelligence]], [[Big Bang]], [[Simulation hypothesis]], [[Acceptance]], [[Gratitude]], [[Trauma]], [[Agnosticism]], [[Creativity]], [[Multiverse]], [[Religion]], [[Longevity]], [[Imposter syndrome]], [[Relationships]], [[Identity]]

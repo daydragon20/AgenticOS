@@ -13,4 +13,4 @@ afleveringen: 1
 - Franzese sloot een plea deal: racketeering conspiracy, 10 jaar, 14,7 miljoen restitutie en 5 miljoen verbeurdverklaring; onderhandelen van 25 jaar en 100 miljoen naar 10 jaar en 15 miljoen lukte omdat hij de Oostenrijkse rekeninggegevens aan zijn advocaat gaf. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:22:00`
 
 ## Verwant
-[[Organized crime]], [[Wealth recovery]], [[Prison survival]], [[Trauma]], [[Trust]], [[Personal responsibility]], [[Delegation]], [[Negotiation]], [[Marriage]], [[Forgiveness]], [[Sit-down]], [[Work-life balance]], [[Punctuality]], [[Cash flow]], [[Micromanagement]]
+[[Compartmentalization]], [[Delegation]], [[Wealth recovery]], [[Tax fraud]], [[Trust]], [[Respect]], [[Cash flow]], [[Work-life balance]], [[Marriage]], [[Punctuality]], [[Faith]], [[Active listening]], [[Trauma]], [[Solitary confinement]], [[Identity]]

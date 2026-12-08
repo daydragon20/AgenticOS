@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Mutually assured destruction
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een van de twee scenario's waarin extreme samenwerking ontstond, naast catastrofe. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]]
 - Afschrikkingslogica uit de jaren 50 waarin iedereen vernietigd wordt als er gebruikt wordt; ze noemt het 'madness'. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]]
+- Afschrikking waarbij een aanval ook de aanvaller vernietigt; de gast vindt die tijd stabieler dan nu. — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]]
 - Afschrikking zoals bij kernwapens; Gawdat bespreekt een MAD-spectrum tegenover 'mutually assured prosperity'. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 
 ## Inzichten
@@ -17,4 +18,4 @@ afleveringen: 3
 - Gawdat schetst een MAD-spectrum: mutually assured destruction versus mutually assured prosperity. Een overeenkomst komt waarschijnlijk pas na een ramp, zoals een grote hack, en een doelwit-technologie die ook de gebruiker treft. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:02:11`
 
 ## Verwant
-[[Autonomous weapons]], [[Universal basic income]], [[Geopolitics]], [[Artificial intelligence]], [[Open source]], [[Pessimism aversion trap]], [[Race condition]], [[Choke points]], [[Precautionary principle]], [[Public benefit corporation]], [[Transhumanism]], [[Proliferation]], [[Cybersecurity]], [[Superintelligence]], [[Containment]]
+[[Universal basic income]], [[Artificial intelligence]], [[Autonomous weapons]], [[Geopolitics]], [[Radical abundance]], [[Unemployment]], [[Precautionary principle]], [[Race condition]], [[Synthetic pathogens]], [[Public benefit corporation]], [[Pessimism aversion trap]], [[Quantum computing]], [[Containment]], [[Existential risk]], [[Transhumanism]]

@@ -19,4 +19,4 @@ afleveringen: 3
 - Sociale angst vraagt langzame desensitisatie (exposure). Vinh gebruikte goochelen als kruk en voelde zich zonder kaarten niet waardevol; communicatieve vaardigheid gaat overal mee naartoe en bouwt contextual confidence. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:53:13`
 
 ## Verwant
-[[Anxiety]], [[Confidence]], [[Social media]], [[Resilience]], [[Grooming]], [[Depression]], [[Colorism]], [[Self-esteem]], [[Self-forgiveness]], [[Loneliness]], [[Contracts]], [[Boundaries]], [[Internalized racism]], [[Instinct]], [[Therapy]]
+[[Confidence]], [[Anxiety]], [[Social media]], [[Resilience]], [[Childhood experiences]], [[Boundaries]], [[Self-forgiveness]], [[Loneliness]], [[Colorism]], [[Antidepressants]], [[Relationships]], [[Grooming]], [[Therapy]], [[Instinct]], [[People pleasing]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Wie Dharma overslaat en direct een relatie zoekt om zijn onzekerheid op te lossen, moet het werk alsnog met een ander doen en maakt het mogelijk kapot; zoals een cheatcode die je op level 10 laat vallen. — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `1:30:41`
 
 ## Verwant
-[[Celibacy]], [[Dopamine]], [[Vulnerability]], [[Role model]], [[Long-distance relationship]], [[Delayed gratification]], [[Dharma]], [[Quality time]], [[Four pursuits of life]], [[Pyramid of intimacy]], [[Intimacy]], [[Relaties]], [[Boundaries]], [[Fixer and project roles]], [[Self-worth]]
+[[Pyramid of intimacy]], [[Role model]], [[Boundaries]], [[Intimacy]], [[Vulnerability]], [[Monk mindset]], [[Self-reflection]], [[Empathy]], [[Self-worth]], [[Delayed gratification]], [[Dopamine]], [[Ego]], [[Quality time]], [[Paradox of choice]], [[Fixer and project roles]]

@@ -210,3 +210,15 @@ Drie experts met verschillende invalshoeken debatteren of porno goed of slecht i
 
 ## Concepten
 [[Pornography addiction]], [[Dopamine]], [[Supernormal stimulus]], [[Emotion regulation]], [[Kindling effect]], [[Moral incongruence]], [[Shame cycle]], [[Death grip syndrome]], [[Erectile dysfunction]], [[Sex education]], [[NoFap]], [[Celibacy]], [[Erotic film]], [[Ethical pornography]], [[OnlyFans]], [[Parasocial relationship]], [[Sexual strangulation]], [[Desensitization]], [[Social media algorithm]], [[Gaming addiction]], [[Variable reward]], [[Body image]], [[White-knuckling]], [[Delayed gratification]], [[Social and emotional learning]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Porno verslaat en vervormt]] *(8 afl.)*
+- [[Dopamine knijpfles en pieken]] *(6 afl.)*
+- [[Relaties als vaardigheid]] *(4 afl.)*
+- [[Met kinderen over porno praten]] *(2 afl.)*
+- [[Prikkels en invloedloze onderwerpen mijden]] *(3 afl.)*
+- [[Eerst zij, dan hij]] *(2 afl.)*
+- [[AI-partners en seksrobots mijden]] *(3 afl.)*
+- [[Ethiek bewust versterken]] *(3 afl.)*
+- [[Geheimhouden en moralisme]] *(2 afl.)*
+- [[Vertragen en mindful vrijen]] *(2 afl.)*

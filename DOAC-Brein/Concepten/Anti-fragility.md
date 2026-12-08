@@ -15,4 +15,4 @@ afleveringen: 2
 - Veerkracht is aan te leren; je wordt er niet mee geboren. Het wordt opgebouwd door ervaring en oefening. Zijn metafoor: bij een vloedgolf pakken sommigen een surfplank en rennen anderen het strand op; de surfplankmensen zijn de ondernemers. — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `51:14`
 
 ## Verwant
-[[Self-awareness]], [[Resilience]], [[Empathy]], [[Customer empathy]], [[Execution]], [[Vulnerability]], [[Remote work]], [[Alpha]], [[Company culture]], [[Spiky profile]], [[Peer group]], [[Carrière]], [[Prioritization]], [[Life's work]], [[Mentorship]]
+[[Self-awareness]], [[Empathy]], [[Resilience]], [[Parenting]], [[Rituals]], [[Ikigai]], [[Accountability]], [[Execution]], [[Mentorship]], [[Alpha]], [[Hobby]], [[Mission-driven work]], [[Skill stacking]], [[Loneliness]], [[Competition]]

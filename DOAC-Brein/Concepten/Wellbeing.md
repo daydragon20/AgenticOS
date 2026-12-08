@@ -16,4 +16,4 @@ afleveringen: 2
 - Het ontbrekende stuk in de 'altijd meer'-denkwijze is een doel dat welzijn omvat: voeg als target toe dat je je welzijn maximaliseert tijdens het werk. Dan kun je het langer en effectiever volhouden. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `30:15`
 
 ## Verwant
-[[Creativity]], [[Stress]], [[Communication]], [[Sleep]], [[Entrepreneurship]], [[Burnout]], [[Relationships]], [[Social support]], [[Psychedelics]], [[Alcohol]], [[Subconscious]], [[Storytelling]], [[Nuance]], [[Remote work]], [[Pivot]]
+[[Stress]], [[Burnout]], [[Relationships]], [[Creativity]], [[Sleep]], [[Communication]], [[Entrepreneurship]], [[Sleep story]], [[Basics]], [[Meditation]], [[Psychedelics]], [[Branding]], [[Disruption]], [[Presence]], [[Business model]]

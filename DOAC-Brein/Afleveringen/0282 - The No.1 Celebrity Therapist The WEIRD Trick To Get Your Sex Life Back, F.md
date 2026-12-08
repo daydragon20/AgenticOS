@@ -232,3 +232,20 @@ Marisa Peer stelt dat je geest je gedachten werkelijkheid maakt, dat je beliefs 
 
 ## Concepten
 [[Belief]], [[Subconscious mind]], [[Confirmation bias]], [[Repetition]], [[Affirmation]], [[Self-labeling]], [[Hypnosis]], [[Emotion versus logic]], [[Erectile dysfunction]], [[Pornography]], [[Intimacy]], [[Eroticism]], [[Fantasy]], [[Infidelity]], [[Parent-child dynamic in relationships]], [[Self-sabotage]], [[Self-worth]], [[Self-esteem]], [[Needs in relationships]], [[Childhood conditioning]], [[Familiarity bias]], [[Sugar craving]], [[Learned helplessness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Kleine nieuwigheid in seks]] *(4 afl.)*
+- [[Herschrijf overtuigingen achter gewoonten]] *(3 afl.)*
+- [[Zoek de reden achter verslaving]] *(3 afl.)*
+- [[Partner geen ouder]] *(2 afl.)*
+- [[Hypnotherapie voor oude patronen]] *(2 afl.)*
+- [[Wat is je overkomen]] *(2 afl.)*
+- [[Verander je denkbeeld]] *(2 afl.)*
+- [[Wetten van de geest]] *(2 afl.)*
+- [[Behoeftigheid en zelfbeeld]] *(2 afl.)*
+- [[Leven zonder partner voorstellen]] *(2 afl.)*
+- [[Benoem wie je wilt worden]] *(2 afl.)*
+- [[Fantasie expliciet bespreken]] *(2 afl.)*
+- [[Zeg wat je niet durft]] *(2 afl.)*
+- [[Zelfwaardering als hoofddoel]] *(2 afl.)*
+- [[Gedachte wordt lichaamsreactie]] *(2 afl.)*

@@ -199,3 +199,21 @@ Adesanya vertelt hoe pesten, buitenstaander zijn en mensen willen pleasen zijn j
 
 ## Concepten
 [[People pleasing]], [[Impostor syndrome]], [[Tall poppy syndrome]], [[Childhood trauma]], [[Therapy]], [[Self-talk]], [[Mental health]], [[Post-achievement crash]], [[Depression]], [[Purpose]], [[Identity]], [[Fame]], [[Boundaries]], [[Authenticity]], [[Cancel culture]], [[Vulnerability]], [[Legacy]], [[Manifestation]], [[Masculinity]], [[Martial arts]], [[Confirmation bias]], [[Social media]], [[Yes-men]], [[Gratitude]], [[Expectations]], [[Education]], [[Parenting]], [[Resilience]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Praten met wie het oneens is]] *(9 afl.)*
+- [[Zelfwaarde los van cijfers en lof]] *(3 afl.)*
+- [[Geniet van mooie momenten]] *(4 afl.)*
+- [[Nee zeggen zonder uitleg]] *(2 afl.)*
+- [[Identiteit niet in titel of rol]] *(3 afl.)*
+- [[Mentale gezondheid als spectrum]] *(3 afl.)*
+- [[Mensen die je tegenspreken]] *(3 afl.)*
+- [[Therapeut voor patronen]] *(3 afl.)*
+- [[Mentale gezondheid als lichamelijke]] *(2 afl.)*
+- [[Niet te aardig zijn]] *(3 afl.)*
+- [[Reputatie en privéleven beschermen]] *(2 afl.)*
+- [[Nee leren zeggen aan naasten]] *(3 afl.)*
+- [[Het proces visualiseren]] *(2 afl.)*
+- [[Niet iedereen plezieren]] *(2 afl.)*
+- [[Fouten niet verbergen]] *(2 afl.)*
+- [[Merk wat mensen met je doen]] *(2 afl.)*

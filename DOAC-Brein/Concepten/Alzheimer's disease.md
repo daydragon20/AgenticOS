@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 21
+afleveringen: 25
 ---
 # Alzheimer's disease
 
-*Komt voor in 21 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ziekte zonder behandeling of genezing, veel ingrijpender dan vergeetachtigheid; hij beschrijft het verloop bij zijn schoonmoeder. — [[0227 - Seth Rogen Opens Up About His Self-Doubt & Struggles That Nobody Sees!]]
@@ -22,6 +22,10 @@ afleveringen: 21
 - Een vorm van dementie waarbij minder opleiding en minder leren het risico verhogen. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
 - Neurodegeneratieve ziekte; ketonen bleken bij risicopatienten de achteruitgang te vertragen. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
 - Volgens de gast een energiecrisis van neuronen (ATP) die via plaques en ontsteking tot celdood leidt; 95% omgevingsgebonden. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
+- Hersenen die moeilijk glucose gebruiken; ketonen als alternatieve brandstof, maar bewijs voor omkering ontbreekt. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]]
+- Meest voorkomende leeftijdsgebonden vorm van dementie, gekenmerkt door beta-amyloïde plaques; bij 85 jaar heeft naar schatting meer dan de helft al de pathologie. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]]
+- Door Bikman gezien als insulineresistentie van het brein met energietekort, niet als plaqueziekte. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]]
+- Vorm van dementie die volgens de gast al in de 30s begint en pas in de 60s-70s symptomen geeft; ongeneeslijk na diagnose maar grotendeels te voorkomen. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
 - Neurodegeneratieve ziekte waarbij hersencreatine verlaagd is; kleine studies zonder placebo zagen met 20 g/dag meer hersencreatine en betere cognitie. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Beschouwd als energiestoornis: eerst hypermetabool, later hypometabool, met moeite om glucose te benutten. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Volgens Perlmutter primair een metabole aandoening van het brein waarbij synapsen worden afgebroken door overactieve microglia; grotendeels voorkombaar. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -30,6 +34,9 @@ afleveringen: 21
 - **Hou je mond ook gezond bij beginnende dementie en laat iemand helpen met poetsen.** — Tandvleesziekte versnelt cognitief verval bij Alzheimer. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `46:38`
 - **Blijf nieuwe dingen leren in je werk.** — Stagnatie verhoogt Alzheimerrisico. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:53:53`
 - **Zorg voor genoeg omega-3, vezels en B-vitamines (B6, B12, folaat).** — Tekorten verhogen ROS en dementierisico; vezels onderdrukken ontsteking. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `27:42`
+- **Houd je brein actief en sociaal verbonden om Alzheimer-symptomen te verminderen.** — Bouwt cognitieve reserve op, zodat je met pathologie toch weinig symptomen krijgt. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `46:22`
+- **Vermijd hoge bloedsuiker en diabetes, blijf fit en eet gezond.** — Hart- en vaatgezondheid hangt nauw samen met Alzheimer; bloedsuiker versnelt het. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `47:27`
+- **Laat Alzheimer-markers in bloed testen (p-tau 217, amyloid beta) en meet lipoproteïne(a).** — Vroege opsporing. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:26:55`
 - **Neem de regie over je hersengezondheid en wacht niet op een wondermedicijn.** — Hoop is geen strategie; er is nu geen betekenisvolle behandeling, dus agency ligt bij jezelf. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `12:25`
 - **Bij een diagnose of aanleg: pak bloedsuiker, gewicht en beweging aan.** — Na 20 weken stabiliseerde of verbeterde ±70% van 51 deelnemers. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:34:16`
 
@@ -87,6 +94,22 @@ afleveringen: 21
 - Omgevingsfactoren: luchtvervuiling, ioniserende straling en microplastics (niet te beïnvloeden); wel te beïnvloeden zijn slaapgebonden ademhalingsstoornissen, medicatie, ultrabewerkt voedsel, fructose, te weinig omega-3, te weinig vezel, emulgatoren en B-vitaminetekort (B6, B12, folaat). — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `27:11`
 - Microplastics zouden ongeveer 1/200 van het brein uitmaken. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `59:17`
 - Sport helpt niet bij afvallen maar verhoogt mitochondriën, BDNF en leptine, spiermassa en verlaagt dementierisico. Wie sport om een donut af te werken, zit fout. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:34:25`
+- Bij ontbrekende cijfers over Alzheimer-omkering zegt Bosworth eerlijk dat ze het niet kan voorspellen; wel ziet ze patiënten verbeteren. Een casus van een vrouw met Down-syndroom (Alzheimer) verbeterde in weken taal en functioneren op keto. ⚠️ — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `34:38`
+- Steven citeert dat studies bij Alzheimer verminderd glucosegebruik, betere mitochondriale functie en minder ontsteking met ketonen beschrijven, maar dat bewijs vroeg is, kleine studies en het dieet niet voor iedereen geschikt is. ⚠️ — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `37:15`
+- De eerste ontdekking: bij bokser Paul Pender zag McKee tau zonder beta-amyloïde, rond bloedvaten en in het cerebellum, dus geen Alzheimer. Vijf jaar later zag ze bij een 45-jarige footballspeler dezelfde pathologie. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `05:11`
+- Dementie is de overkoepelende term; Alzheimer is de meest voorkomende oorzaak. Andere oorzaken: Parkinson met Lewy-lichaampjes, frontotemporale degeneratie, PSP en CTE. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `45:21`
+- Veel mensen hebben Alzheimer-pathologie zonder symptomen. Een hoge cognitieve reserve laat je beschadigde gebieden omzeilen, zodat je er minder van merkt. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `46:22`
+- Hoge bloedsuiker en diabetes versnellen Alzheimer; hart- en vaatgezondheid hangt er nauw mee samen. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `47:27`
+- Ziektes als Alzheimer en CTE nemen volgens McKee niet toe; het bewustzijn neemt toe. Vroeger noemde men het 'seniele dementie'. Het is abnormaal ouder worden, niet normaal. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `47:59`
+- De plaquetheorie van alzheimer klopt volgens Bikman niet: plaque-verlagende medicijnen verbeteren cognitie niet, plaques zitten ook in gezonde brein en de eerste onderzoeken die plaque als oorzaak aanwezen bleken vervalst. ⚠️ — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `52:49`
+- Alzheimer is insulineresistentie van het brein: glucose komt niet meer binnen, ketonen vullen het gat niet omdat hoge insuline ze onderdrukt, dus het brein krijgt een energietekort (brain glucose hypometabolism). Dat zie je ook bij depressie, migraine, epilepsie en Parkinson. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `55:24`
+- Mensen met alzheimer in ketose kunnen volgens gepubliceerde case reports ineens een klok tekenen, veters strikken en zich aankleden, wat het ketonen-voordeel voor het brein illustreert. ⚠️ — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:35:06`
+- Alzheimer begint al in de 30s; de eerste symptomen komen pas in de late 60s, 70s of later. De hersenen zijn rond 25-30 jaar volgroeid en daarna begint verval als je er niet voor zorgt. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `05:13`
+- Dementie hoort volgens de gast niet bij normaal ouder worden; vrouw zijn is op zich een risicofactor, het is niet alleen dat vrouwen langer leven. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `03:40`
+- Ongeveer 95% van de Alzheimer-gevallen had voorkomen kunnen worden; slechts ± 3% komt door erfelijke mutaties (presenilin 1, presenilin 2, amyloid precursor protein). ⚠️ — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `04:10`
+- Alzheimer is als eindstadium-kanker: na diagnose geen genezing of terugdraaien. Mensen sterven niet aan Alzheimer zelf maar aan gevolgen zoals verstikking (slikreflex valt weg) of vallen. Milde cognitieve stoornis kan 20 jaar duren en is wel te vertragen. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `40:29`
+- 5 g creatine per dag verzadigt vooral de spieren; voor de hersenen is meer nodig. Een eerste pilotstudie bij Alzheimerpatiënten met 20 g per dag liet behoud van cognitie, meer energie en meer beweging zien. ⚠️ — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:16:28`
+- Het bloed kan nu Alzheimer-kenmerken oppikken (p-tau 217 en amyloid beta) met ± 90% van de nauwkeurigheid van een PET-scan, althans in de VS. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:27:26`
 - Bij Alzheimer, depressie en hersenschudding is hersencreatine verlaagd; supplementatie kan helpen als veiligheidsnet, maar creatine is geen wondermiddel voor het brein en wordt volgens hem overhyped. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `37:02`
 - Twee kleine Alzheimer-studies zonder placebo (Matt Taylor, Aaron Smith): 20 g/dag gedurende 8 weken verhoogde hersencreatine en leek geheugen en cognitie te verbeteren; de host noemde 11 procent hogere hersencreatine en 1,9 kg meer handknijpkracht. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `41:15`
 - De amyloïde-plaquehypothese van Alzheimer klopt niet: mensen kunnen vol plaques zitten met normale cognitie, en mensen zonder plaques kunnen vol Alzheimer hebben. Alzheimer is een energiestoornis: eerst hypermetabool (meer werk), dan hypometabool. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:01:30`
@@ -101,4 +124,4 @@ afleveringen: 21
 - Zijn vader doorliep ±5 jaar van gedragsverandering tot overlijden; bewustzijn van het verlies is in het begin heel pijnlijk en verdwijnt later. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:41:58`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Exercise]], [[Depression]], [[Dopamine]], [[Alcohol]], [[Inflammation]], [[Mitochondria]], [[Parenting]], [[Anxiety]], [[Stress]], [[Sugar]], [[Creativity]], [[Social media]], [[Trauma]]
+[[Sleep]], [[Insulin resistance]], [[Exercise]], [[Dopamine]], [[Alcohol]], [[Inflammation]], [[Depression]], [[Mitochondria]], [[Ketogenic diet]], [[Glymphatic system]], [[Circadian rhythm]], [[Insulin]], [[Omega-3]], [[Parenting]], [[Anxiety]]

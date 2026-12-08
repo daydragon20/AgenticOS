@@ -13,4 +13,4 @@ afleveringen: 1
 - Het hart verstijft met de leeftijd mede doordat veel glucose via glycatie reageert met het collageen in de hartspier. Training haalt glucose uit de bloedbaan naar de spieren en beschermt zo tegen die verstijving. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `28:25`
 
 ## Verwant
-[[Vitamin K]], [[Lifespan]], [[DNA damage]], [[Sulforaphane]], [[Muscle protein synthesis]], [[Amyloid]], [[Veganism]], [[BDNF]], [[Growth hormone]], [[Mitochondria]], [[Lactate]], [[Cognition]], [[Multivitamin]], [[Glutathione]], [[Ketosis]]
+[[APOE4]], [[Sauna]], [[Veganism]], [[Traumatic brain injury]], [[Mitophagy]], [[DNA damage]], [[Bisphenol A]], [[Folate]], [[Causation]], [[Mitochondria]], [[Pregnancy]], [[Pesticides]], [[Neuroplasticity]], [[Beta-hydroxybutyrate]], [[Resistance training]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - O'Leary: China bouwde in 19 maanden 400 gigawatt kolenstroom en kan daardoor snel datacenters neerzetten; in de VS blokkeren vergunningen en lokaal verzet nieuwe stroom. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `14:02`
 
 ## Verwant
-[[Humanoid robot]], [[Consumer demand]], [[Middle-out economics]], [[Universal basic income]], [[Mixed economy]], [[Oil price]], [[Campaign finance]], [[Populism]], [[Income inequality]], [[Interregnum]], [[Hiring]], [[Strait of Hormuz]], [[Capitalism]], [[Geopolitics]], [[Trickle-down economics]]
+[[Unemployment]], [[Drone warfare]], [[Robotics]], [[Trickle-down economics]], [[Socialism]], [[Midterm elections]], [[Data center]], [[Campaign finance]], [[Consumer demand]], [[Capitalism]], [[Middle-out economics]], [[Oil price]], [[Regulation]], [[Geopolitics]], [[Income inequality]]

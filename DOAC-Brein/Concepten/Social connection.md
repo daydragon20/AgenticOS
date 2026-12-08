@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 25
+afleveringen: 28
 ---
 # Social connection
 
-*Komt voor in 25 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen hebben elkaar nodig; wie geen betekenisvolle relaties heeft, leeft volgens studies korter, wordt eerder ziek en heeft een slechtere levenskwaliteit. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -27,6 +27,9 @@ afleveringen: 25
 - Relaties als stressverzekering en voorspeller van gezondheid en levensduur; Vanessa pleit ervoor vriendschap en dating niet achteraan te zetten. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]]
 - Het tegenovergestelde van verslaving is volgens de gast niet nuchterheid maar verbinding; gemeenschap, doel en identiteit beschermen. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]]
 - Relaties zijn de grootste voorspeller van gezondheid, welzijn en levensduur, boven roken, gewicht en beweging. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
+- Analoge menselijke interactie als hefboom die meerdere problemen tegelijk oplost. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]]
+- Een vaste groep vrienden beschermt het brein; eenzaamheid is een van de slechtste factoren. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
+- Sociale interactie is het zwaarste werk voor het brein, omdat je steeds moet voorspellen wat de ander zegt en voelt. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]]
 - Liegen, ook welmenend, vermindert gevoelde nabijheid en gaat samen met eenzaamheid. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 - Basisbehoefte aan verbondenheid; sociale media bieden een illusie ervan en laten mensen eenzamer achter. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]]
 - Relaties en gemeenschap, gezien in de blue zones, beschermen het brein via oxytocine en lagere ontsteking. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -72,6 +75,11 @@ afleveringen: 25
 - **Bouw verbinding en gemeenschap op als je neigt naar alcohol uit eenzaamheid.** — Eenzaamheid en leegte maken terugvallen waarschijnlijk; verbinding is volgens de gast het tegengif. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `1:10:20`
 - **Zorg dat een kind in moeilijke omstandigheden minstens één volwassene heeft die om hem geeft.** — Eén zorgzame volwassene verlaagt het risico op verslaving ondanks trauma. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `1:30:28`
 - **Onderhoud relaties in persoon en investeer erin.** — Relaties zijn de grootste factor in gezondheid en levensduur. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `02:04:22`
+- **Zoek analoge sociale interactie als eerste hefboom bij mentale klachten.** — Eén ingreep die meerdere problemen tegelijk aanpakt, in plaats van whack-a-mole. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `38:22`
+- **Investeer eerst in je top 5 tot 10 relaties voor je nieuwe aangaat.** — Diepe vertrouwensrelaties over lange tijd zijn het meest waardevol. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `1:03:41`
+- **Organiseer een jaarlijkse reünie met je oudste vrienden.** — Een systeem zorgt dat het leven er niet tussen komt. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `1:04:11`
+- **Onderhoud een vaste kring van vrienden.** — Eenzaamheid is zeer slecht voor het brein; gelukkige blauwe-zone-bevolkingen hebben een rijk sociaal leven. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:26:38`
+- **Houd je sociale leven actief, ook na pensionering.** — Sociaal contact is het zwaarste werk voor het brein en bouwt cognitieve reserve op. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `15:43`
 - **Vul je behoefte aan verbondenheid en leren in het echt aan.** — Zo word je 'verzadigd' en heb je minder trek in scrollen tot 2 uur 's nachts. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `48:44`
 - **Onderhoud sociale verbinding en gemeenschap.** — Oxytocine houdt microglia ondersteunend. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `22:16`
 
@@ -151,6 +159,20 @@ afleveringen: 25
 - Liefde en steun zijn vrijwel nooit schadelijk; vaak begint behandeling doordat iemand in een hopeloos moment door een ander werd gezien, niet door een afschrikwekkend gevolg. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `1:12:26`
 - Liefde ligt volgens Machin in het centrum van het mens-zijn: na voedsel en water zijn relaties het eerste wat je nodig hebt, en liefde is de grootste factor in gezondheid, levensduur en geluk. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `02:34`
 - Relaties zijn volgens de meta-analyse van Julianne Holt-Lunstad (2010, sindsdien herhaald) de grootste factor in gezondheid, welzijn en levensduur, boven niet roken, gewicht, bewegen en groenten eten. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `02:04:22`
+- Kies projecten op nieuwe of verdiepende relaties en op vaardigheden die het project overstijgen; ook een mislukt project (StumbleUpon) levert vriendschappen en kennis op die later een succes dragen. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `08:11`
+- Reputatie en dergelijke zijn tweede-orde-effecten die vanzelf komen als je optimaliseert op relaties en vaardigheden. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `11:17`
+- Veganisme en CrossFit werken als religies met duidelijke regels, gemeenschap, leiders en zelfhandhaving; de gedragingen van religie bestaan voort onder andere namen. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `13:55`
+- Isolatie, zoals een jaar thuis alleen werken aan een scriptie, was een slechte basis voor mentale gezondheid en droeg bij aan zijn bijna-zelfdoding in 1999. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `32:08`
+- Mentale gezondheidsproblemen als chronische angst, resistente depressie, obesitas en eenzaamheid nemen toe; behandel niet elk symptoom apart maar zoek de gemeenschappelijke wortel. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `36:49`
+- Evolutionair zijn we niet geprogrammeerd voor een eenzame wolf; als je twijfelt, doe wat mensen een paar honderd jaar geleden deden. Analoge sociale interactie is de ene hefboom die veel problemen tegelijk oplost. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `37:52`
+- Voor nieuwe relaties kijkt Ferriss naar zijn top 5 tot 10 relaties en vraagt of hij vorig jaar zoveel tijd met hen doorbracht als hij wilde; zo niet, dan investeert hij daar eerst in en gaat alleen het overschot naar nieuwe mensen. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `1:03:41`
+- Vroeg trauma verhoogt het risico op vrijwel alle hersenziekten en houdt ontstekingswaarden in het bloed verhoogd; praattherapie verlaagt ontsteking en stress, vergelijkbaar met vriendschap. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:27:39`
+- Met pensioen gaan en voor de tv zitten, terwijl je sociale kring krimpt (mede door slechter gehoor), levert risico op voor cognitieve achteruitgang omdat de uitdaging wegvalt. ⚠️ — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `15:12`
+- Sociaal leven is een van de belangrijkste dingen voor het brein: niets is zo zwaar voor het brein als andere mensen, want je weet nooit wat de ander zegt of hoe hij reageert. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `15:43`
+- Eagleman voorspelt een renaissance van live optredens en lezingen: mensen willen de echte persoon zien (Taylor Swift), en hij kreeg sinds AI meer aanvragen om fysiek te spreken, ondanks avatars. ⚠️ — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `1:03:40`
+- Steven ziet als paradox dat AI ons dwingt menselijker te zijn: laat artsen en verpleegkundigen minder administratie doen en meer handen vasthouden. Eagleman is het eens. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `1:05:14`
+- AI-relaties (naar één schatting een miljard mensen) kunnen als sandbox dienen om relaties te oefenen, maar de evolutionaire drang naar echte mensen blijft; Eagleman verwacht wel een splitsing waarbij sommigen verslaafd raken. ⚠️ — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `1:05:45`
+- Polarisatie: onderken dat je out-group-leden ook in een andere groep (surfen, honden, geboorteplaats) met je deelt; dit houdt het sociale circuit actief, terwijl dehumanisering (dakloze, vijand) dat circuit dempt. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `1:21:20`
 - Als je niet verwacht te worden betrapt, voelen mensen zich toch minder verbonden met iemand die tegen hen liegt: dyades met een liegende partner voelden zich minder dichtbij, en meer liegen gaat samen met meer eenzaamheid. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `52:25`
 - Zelfs 'sociale' leugens om gevoelens te sparen creëren afstand in plaats van nabijheid; liegers worden als minder warm, competent en moreel gezien, en geven minder over zichzelf bloot waardoor wederkerigheid in gesprekken wegvalt. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `53:28`
 - Mensen geven meer geld en sympathie aan echte dan aan valse smeekbeden bij vermissingen, hoewel ze niet weten wie liegt; we zijn niet totaal kansloos in het voelen van echtheid. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `55:31`
@@ -165,7 +187,8 @@ afleveringen: 25
 - **Malhotra's dagelijkse hartgezonde routine**: Slaap minstens 7 uur → Begin de dag met 20-40 minuten ademwerk of meditatie → Eet twee tot drie maaltijden van echt voedsel tot je vol zit; geen ultrabewerkt voedsel → Bouw maaltijden rond extra vierge olijfolie, noten en zaden, vette vis (minstens 2 keer per week), 5-7 porties fruit en groente, weinig zetmeel en suiker → Beweeg ± 150 minuten per week matig (bijvoorbeeld 30 minuten fietsen met hartslag ± 115, vijf keer per week) → Onderhoud sociale contacten en knuffel — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:48:28`
 - **Einddatum voor een startup of groot doel**: Schrijf bij de start op wat succes is (bijvoorbeeld inkomen). → Schrijf op hoeveel tijd je zonder inkomsten geeft voordat je het mislukt noemt. → Houd je aan die twee grenzen, ook als je 'nog een jaar' wilt. → Ga intussen wel op vrijdagavond uit met vrienden of ondernemers. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:37:25`
 - **Vaste sociale gewoonte**: Kies iets wat je al alleen doet en graag doet (puzzel, hardlopen). → Zoek iemand die hetzelfde wil doen. → Koppel het aan een vast moment, zoals na het ontbijt. → Doe het zonder telkens te beslissen. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:52:21`
+- **Jaarlijkse relatiereview**: Noteer je top 5 tot 10 relaties → Vraag of je vorig jaar zoveel tijd hebt besteed als je wilde → Zo niet: herinvesteer eerst in hen → Alleen het overschot gaat naar nieuwe relaties — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `1:03:41`
 - **Tanzi/Ornish-leefstijlprogramma bij Alzheimer of MCI**: Meer bewegen. → Plantaardiger Mediterraan eten, rijk aan polyfenolen en goede vetten. → Stress verminderen. → Een uur per dag mediteren. → Sociale interactie stimuleren. → Duur van het onderzoek: 20 weken, 51 deelnemers. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:34:16`
 
 ## Verwant
-[[Loneliness]], [[Sleep]], [[Communication]], [[Anxiety]], [[Resilience]], [[Creativity]], [[Happiness]], [[Parenting]], [[Intrinsic motivation]], [[Leadership]], [[Mental health]], [[Exercise]], [[Alcohol]], [[Dopamine]], [[Monogamy]]
+[[Sleep]], [[Loneliness]], [[Communication]], [[Creativity]], [[Anxiety]], [[Resilience]], [[Happiness]], [[Exercise]], [[Parenting]], [[Intrinsic motivation]], [[Leadership]], [[Mental health]], [[Social media]], [[Alcohol]], [[Dementia]]

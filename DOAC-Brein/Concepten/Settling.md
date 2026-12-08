@@ -17,4 +17,4 @@ afleveringen: 1
 - Zodra hij en zijn verloofde besloten in LA te blijven begonnen ze in het huis te investeren (planten, muur); wie vastlegt waar hij is, haalt er meer plezier uit. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `1:28:36`
 
 ## Verwant
-[[Hedonic adaptation]], [[Attachment style]], [[Connection]], [[Vulnerability]], [[Acceptance]], [[Purpose]], [[Habit]], [[Locus of control]], [[Trauma]], [[Trust]], [[Hope]], [[Personal responsibility]], [[Authenticity]], [[Insecurity]], [[Curiosity]]
+[[Habit]], [[Attraction]], [[Stress]], [[Attachment style]], [[Trust]], [[Curiosity]], [[Daily criteria]], [[Vulnerability]], [[Chronic pain]], [[Purpose]], [[Burnout]], [[Confidence]], [[Relationships]], [[Growth mindset]], [[Authenticity]]

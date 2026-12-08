@@ -236,3 +236,18 @@ Weinstein stelt dat de mensheid in groot gevaar is door 'hyper-novelty': de vera
 
 ## Concepten
 [[Hyper-novelty]], [[Evolutionary mismatch]], [[Existential risk]], [[Solar storm]], [[Power grid resilience]], [[Nuclear safety]], [[Diminishing returns]], [[Prepping]], [[Cartesian crisis]], [[Institutional trust]], [[Perverse incentives]], [[Insider information]], [[Confirmation bias]], [[Artificial intelligence]], [[AI alignment]], [[Event horizon]], [[Sycophantic AI]], [[Universal basic income]], [[Generalist skills]], [[Portfolio of proof]], [[Collective intelligence]], [[Gain-of-function research]], [[Lab leak hypothesis]], [[Repurposed drugs]], [[Seed oil]], [[Vitamin D]], [[Pornography]], [[Mating strategy]], [[Parenting]], [[Adaptive landscape]], [[Neuralink]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Denkwerk niet uitbesteden]] *(5 afl.)*
+- [[Pornogebruik beperken of stoppen]] *(8 afl.)*
+- [[Soorten AI-risico]] *(7 afl.)*
+- [[Schermen en novelty beperken]] *(2 afl.)*
+- [[AI als ongeziene beslisser]] *(3 afl.)*
+- [[Mensen die je kent vertrouwen]] *(3 afl.)*
+- [[Betere vragen aan AI]] *(3 afl.)*
+- [[Tijd steken in hechte banden]] *(2 afl.)*
+- [[Eet wat voorouders aten]] *(2 afl.)*
+- [[Vaardigheden combineren]] *(2 afl.)*
+- [[Adaptive landscape en vallei]] *(2 afl.)*
+- [[AI-gebruik reguleren, niet ontwerp]] *(2 afl.)*

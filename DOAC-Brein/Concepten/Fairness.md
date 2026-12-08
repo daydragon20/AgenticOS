@@ -23,4 +23,4 @@ afleveringen: 2
 - Het leven is niet eerlijk; wie dat verwacht, wrijft zich op. Acceptatie is niet opgeven maar uitgaan van wat voor je ligt en dan plannen. — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `34:22`
 
 ## Verwant
-[[Generational trauma]], [[Risk diversification]], [[Employee motivation]], [[Purpose]], [[Commercial intellect]], [[Change management]], [[Delegation]], [[Negotiation]], [[Lyme disease]], [[Leadership]], [[PANSPANDAS]], [[Work-life balance]], [[Self-criticism]], [[Ego]], [[Philanthropy]]
+[[Delegation]], [[Leadership]], [[Lyme disease]], [[Self-criticism]], [[Purpose]], [[Burnout]], [[Work-life balance]], [[Incentive design]], [[Relationships]], [[Empathy]], [[Ego]], [[Commercial intellect]], [[Philanthropy]], [[Resilience]], [[Happiness]]

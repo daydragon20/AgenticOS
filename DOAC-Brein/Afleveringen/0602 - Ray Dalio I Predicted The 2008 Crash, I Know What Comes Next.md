@@ -177,3 +177,14 @@ Dalio legt uit hoe zeepbellen ontstaan en springen (schuld, collateral, uitgifte
 
 ## Concepten
 [[Bubble]], [[Leverage]], [[Collateral]], [[Debt cycle]], [[Big cycle]], [[Changing world order]], [[Wealth gap]], [[Diversification]], [[Gold]], [[Bitcoin]], [[Inflation]], [[Interest rate]], [[Artificial intelligence]], [[Unemployment]], [[Productivity]], [[Wealth tax]], [[Capital controls]], [[Education]], [[Adaptability]], [[Personality]], [[Geopolitics]], [[Strait of Hormuz]], [[Capitalism]], [[Entrepreneurship]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Geld bezitten zonder bezeten te worden]] *(5 afl.)*
+- [[AI inzetten in eigen werk]] *(5 afl.)*
+- [[Passie en geld combineren]] *(3 afl.)*
+- [[Sparen alleen verliest koopkracht]] *(3 afl.)*
+- [[Schuldbubbel en stijgende rente]] *(2 afl.)*
+- [[Plekken om te beleggen]] *(2 afl.)*
+- [[Spreid je vermogen]] *(2 afl.)*
+- [[De grote cyclus]] *(2 afl.)*
+- [[Riskante beleggingen vermijden]] *(2 afl.)*

@@ -13,4 +13,4 @@ afleveringen: 1
 - Het Walt Disney-boek van Neal Gabler gaf hem moed om iets te bouwen en leerde hem via Snow White de storyboard-aanpak, die hij toepaste op de hele klantreis. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]] `29:46`
 
 ## Verwant
-[[Hedonic adaptation]], [[Creativity]], [[Friendship]], [[Purpose]], [[Company culture]], [[Startup]], [[Validation]], [[Leadership]], [[Crisis management]], [[Mentorship]], [[Loneliness]], [[Layoff]], [[Regret]], [[Work addiction]], [[Word of mouth]]
+[[Mentorship]], [[Time perspective]], [[Leadership]], [[Work addiction]], [[Loneliness]], [[Purpose]], [[Introspection]], [[Product-market fit]], [[Industrial design]], [[Validation]], [[Word of mouth]], [[Crisis management]], [[Startup]], [[Hedonic adaptation]], [[Founder mode]]

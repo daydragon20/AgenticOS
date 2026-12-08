@@ -237,3 +237,22 @@ Lichaamstaal is het primaire communicatiekanaal van de mens en is door evolutie 
 
 ## Concepten
 [[Nonverbal communication]], [[Body language]], [[Comfort and discomfort]], [[Pacifying behavior]], [[Synchrony]], [[Mirroring]], [[Psychological comfort]], [[Negotiation]], [[Control of time]], [[Steepling]], [[Suprasternal notch]], [[Glabella furrowing]], [[Thin-slice judgment]], [[Self-mastery]], [[Observation]], [[Confidence]], [[Narcissism]], [[Psychopathy]], [[Stress]], [[Still face experiment]], [[Beauty dividend]], [[Height dividend]], [[Face time]], [[Eye contact]], [[Handshake]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eigen narcisme erkennen]] *(4 afl.)*
+- [[Zelfvertrouwen in kleine stappen]] *(5 afl.)*
+- [[Team laten meebeslissen]] *(5 afl.)*
+- [[Niet vechten met narcisten]] *(2 afl.)*
+- [[Oogcontact dat bij jou past]] *(4 afl.)*
+- [[Toon en stem die gezag geven]] *(3 afl.)*
+- [[Weinig noteren tijdens gesprekken]] *(2 afl.)*
+- [[Open handen en gebaren]] *(2 afl.)*
+- [[Tempo vertragen in gesprek]] *(3 afl.)*
+- [[Iedereen gelijk behandelen]] *(2 afl.)*
+- [[Eigen zelfbeheersingsprogramma bouwen]] *(2 afl.)*
+- [[Lussen zonder identificatie observeren]] *(2 afl.)*
+- [[Zelfvertrouwen stapsgewijs aanleren]] *(2 afl.)*
+- [[Geen poker face]] *(2 afl.)*
+- [[Ruimte innemen met gebaren]] *(2 afl.)*
+- [[Sociaal drinken bewust vormgeven]] *(2 afl.)*
+- [[Eerst weten wat de ander wil]] *(2 afl.)*

@@ -209,3 +209,13 @@ Kisin stelt dat het Westen niet van buitenaf maar van binnenuit wordt ondermijnd
 
 ## Concepten
 [[Wokeness]], [[Victim mindset]], [[Perception]], [[Stereotype threat]], [[Marxism]], [[Intersectionality]], [[Political correctness]], [[Free speech]], [[Freedom of reach]], [[Trade-off]], [[Tradeoff denialism]], [[Ideology]], [[Tribalism]], [[Demoralization]], [[Disinformation]], [[Immigration]], [[Masculinity]], [[Loneliness]], [[Religion]], [[Western civilization]], [[Capitalism]], [[National debt]], [[Social media]], [[Responsibility]], [[Climate change]], [[Nuclear power]], [[Parenting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Slachtofferrol maakt machteloos]] *(4 afl.)*
+- [[Eerlijk openen in een lastig gesprek]] *(3 afl.)*
+- [[Speel de kaarten die je kreeg]] *(2 afl.)*
+- [[Terugtrekken en accepteren]] *(2 afl.)*
+- [[Kernwaarden niet verhandelen]] *(2 afl.)*
+- [[Afwegingen boven oplossingen]] *(2 afl.)*
+- [[Waarheid boven stam]] *(2 afl.)*
+- [[Voordeur en binnenkant tonen]] *(2 afl.)*

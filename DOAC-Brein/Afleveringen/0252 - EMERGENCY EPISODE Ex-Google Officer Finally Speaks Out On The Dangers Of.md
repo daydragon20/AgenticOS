@@ -177,3 +177,20 @@ Gawdat stelt dat AI binnen enkele jaren veel slimmer wordt dan mensen, niet te s
 
 ## Concepten
 [[Artificial intelligence]], [[AGI]], [[Singularity]], [[Sentience]], [[Prisoner's dilemma]], [[Control problem]], [[Emergent properties]], [[Job displacement]], [[Universal basic income]], [[Human connection]], [[Creativity]], [[Regulation]], [[Ethics]], [[Parenting]], [[Abundance mindset]], [[Detachment]], [[Hope]], [[Emergency]], [[Climate change]], [[Social media]], [[Alignment]], [[Loneliness]], [[Cybersecurity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[AI leren en bouwen]] *(12 afl.)*
+- [[AI-gesprek en kritische sparring]] *(6 afl.)*
+- [[Soorten AI-risico]] *(7 afl.)*
+- [[Geniet van mooie momenten]] *(4 afl.)*
+- [[Verdienmodel en kosten van AI]] *(4 afl.)*
+- [[Onvermijdelijke AI-ontwikkelingen]] *(3 afl.)*
+- [[Haal takers uit je leven]] *(3 afl.)*
+- [[Ethische AI steunen]] *(2 afl.)*
+- [[Ethiek bewust versterken]] *(3 afl.)*
+- [[AI en cybercriminaliteit]] *(3 afl.)*
+- [[AI-gezelschap tegen eenzaamheid]] *(3 afl.)*
+- [[AI-content zonder waarde mijden]] *(2 afl.)*
+- [[Angst als energie en AI]] *(2 afl.)*
+- [[Kleine kans, grote gevolgen]] *(2 afl.)*
+- [[Banenverlies vraagt een plan]] *(2 afl.)*

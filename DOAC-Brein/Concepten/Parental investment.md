@@ -22,4 +22,4 @@ afleveringen: 2
 - Testosteron daalt bij mannen een beetje bij een vaste relatie en nog eens bij de zorg voor kinderen: het is niet in het belang van een bindende man om voortdurend gas te geven op seksuele zoektocht. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `33:51`
 
 ## Verwant
-[[Overconfidence bias]], [[Monogamy]], [[Humor]], [[Creativity]], [[Pornography addiction]], [[Deontological ethics]], [[Equality of outcome]], [[Inclusive fitness]], [[Compensatory choice]], [[Scientific method]], [[Purpose and meaning]], [[Social connection]], [[Self-control]], [[Anti-fragility]], [[Golden mean]]
+[[Equality of outcome]], [[Overconfidence bias]], [[Theory of mind]], [[Assortative mating]], [[Free speech]], [[Humor]], [[Self-awareness]], [[Social connection]], [[Self-control]], [[Openness to experience]], [[Deontological ethics]], [[Birth order]], [[Inclusive fitness]], [[Adaptation vs exaptation]], [[Pornography addiction]]

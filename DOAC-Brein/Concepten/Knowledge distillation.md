@@ -10,4 +10,4 @@ afleveringen: 1
 - Techniek waarbij de kennis van een groot neuraal net in een klein net wordt overgebracht; Hinton werkte hier bij Google aan. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 
 ## Verwant
-[[Job displacement]], [[Creativity]], [[Echo chamber]], [[Purpose]], [[Neural network]], [[Lethal autonomous weapons]], [[Cyber attack]], [[Universal basic income]], [[Work-life balance]], [[Digital vs analog intelligence]], [[Superintelligence]], [[AI safety]], [[AI regulation]], [[Capitalism]], [[Existential risk]]
+[[Lethal autonomous weapons]], [[Subjective experience]], [[Neural network]], [[Purpose]], [[Capitalism]], [[Cyber attack]], [[Work-life balance]], [[Existential risk]], [[Digital vs analog intelligence]], [[Wealth inequality]], [[AI regulation]], [[Echo chamber]], [[Emotion]], [[Universal basic income]], [[Artificial intelligence]]

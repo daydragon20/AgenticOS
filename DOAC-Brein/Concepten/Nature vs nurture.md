@@ -13,4 +13,4 @@ afleveringen: 1
 - Ze denkt dat verschillen in ambitie tussen jongens en meisjes grotendeels door de samenleving worden opgelegd (speelgoed, kleding, boeken); of je kinderen wilt is een persoonlijke zielskwestie, geen sekseverschil. ⚠️ — [[0195 - Bumble Founder World’s Youngest Female Self-Made Billionaire Whitney Wolf]] `13:36`
 
 ## Verwant
-[[Risk taking]], [[Influencer marketing]], [[Vulnerability]], [[Purpose]], [[Depression]], [[Perspective taking]], [[Trauma]], [[Brand building]], [[Cyberbullying]], [[Authenticity]], [[Postpartum depression]], [[Leadership]], [[Opportunity]], [[Loneliness]], [[Marketing]]
+[[Stress]], [[Psychologie]], [[Leadership]], [[Loneliness]], [[Risk taking]], [[Cyberbullying]], [[Guerrilla marketing]], [[Vulnerability]], [[Opportunity]], [[Purpose]], [[Perspective taking]], [[Burnout]], [[Product-market fit]], [[Work-life balance]], [[Influencer marketing]]

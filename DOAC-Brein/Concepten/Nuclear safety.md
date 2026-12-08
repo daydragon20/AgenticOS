@@ -19,4 +19,4 @@ afleveringen: 1
 - Markten lossen dit niet vanzelf op: een bedrijf dat vrijwillig investeert in veiligheid verliest van concurrenten die dat niet doen, daarom is goede overheid met verplichte regels nodig. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `37:37`
 
 ## Verwant
-[[Confirmation bias]], [[Generalist skills]], [[Sycophantic AI]], [[Seed oil]], [[AI alignment]], [[Prepping]], [[Universal basic income]], [[Event horizon]], [[Adaptive landscape]], [[Vitamin D]], [[Insider information]], [[Collective intelligence]], [[Cartesian crisis]], [[Power grid resilience]], [[Parenting]]
+[[Parenting]], [[Insider information]], [[AI alignment]], [[Solar storm]], [[Collective intelligence]], [[Confirmation bias]], [[Existential risk]], [[Seed oil]], [[Adaptive landscape]], [[Vitamin D]], [[Universal basic income]], [[Mating strategy]], [[Artificial intelligence]], [[Power grid resilience]], [[Prepping]]

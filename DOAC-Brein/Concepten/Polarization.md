@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Polarization
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bewust een mening hebben waardoor een deel je haat en een deel je trouw volgt; je hebt maar tien mensen nodig. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]]
@@ -15,12 +15,16 @@ afleveringen: 8
 - Mensen zien de andere kant als vijand; algoritmes versterken dit door angst en woede aan te wakkeren. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
 - Partijen werken als quasi-religies; gerrymandering en small-dollar fondsenwerving belonen extremen en performers boven pragmatici. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
 - Interne verdeeldheid maakt democratieën kwetsbaar voor manipulatie door Rusland, China, Iran en Noord-Korea. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]
+- Heen-en-weer slingeren tussen twee extreme alternatieven levert steeds slechtere uitkomsten. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]]
+- Politieke tegenstanders zien elkaar als existentiele vijanden, waardoor normaal debat en verkiezingen niet meer lukken. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]]
 
 ## Advies
 - **Zoek het midden in conflicten en waardeer het verschil.** — De wrijving tussen verantwoordelijkheids- en empathietypes is waardevol en nodig. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `49:28`
 - **Neem een duidelijk standpunt in en blijf consistent.** — Voorstanders verdedigen je en investeren in je; inconsistentie kost invloed. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:47:56`
 - **Zie politieke tegenstanders als rivalen en niet als vijanden, en blijf het gesprek voeren over moeilijke onderwerpen.** — Zodra je de ander als vijand ziet, wordt een verkiezing een oorlog en stort de democratie in. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `42:01`
 - **Bouw je eigen informatie-isolatie op zonder je huis te verlaten.** — Je kunt uit de polarisatie stappen zonder te verhuizen. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `2:22:10`
+- **Stem consequent op de meer centristische kandidaat, ook als die van de andere partij is.** — Heen en weer bewegen tussen extremen levert steeds slechtere uitkomsten op en laat het midden vervreemden. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `01:31:02`
+- **Zorg dat er in je omgeving betrouwbare, feitelijke bronnen blijven bestaan en blijf in contact met de werkelijkheid buiten je telefoon.** — Persoonlijke algoritmes en AI kunnen je een compleet eigen, vertekende werkelijkheid voorschotelen. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:32:21`
 
 ## Inzichten
 - Op sociale media heb je tien seconden aandacht; polariseren zorgt dat mensen je onthouden. Hij hoeft maar tien mensen die zaken met hem doen. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `20:03`
@@ -57,6 +61,11 @@ afleveringen: 8
 - Jacobsen vindt dat politieke partijen in de VS zo gericht zijn op het verslaan van elkaar dat het de nationale veiligheid schaadt; tribalisme is gevaarlijk. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `19:46`
 - In een oorlogssimulatie met een tweede 6 januari wisten twee of drie trollen in hun twintiger jaren, met een versterkend algoritme, een ervaren Witte Huis-communicatieteam op de knieën te dwingen. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `37:24`
 - Een breuk in burgerlijke geletterdheid (weten hoe bestuur werkt, geven om buren) leidt tot polarisatie waarin je stemt op wie het hardst schreeuwt. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `2:16:58`
+- Politiek heen en weer slingeren tussen twee extremen leidt tot steeds slechtere uitkomsten; Pape noemt dit de 'legitimacy shock cycle', de binnenlandse versie van de escalatietrap. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `01:31:33`
+- Pape ziet een band tussen de gematigde 60% van het Amerikaanse publiek en de 92 miljoen Iraniers: beide groepen zitten opgesloten in de keuze tussen extremen. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `01:32:35`
+- Media hebben prikkels om polarisatie te bedienen (Fox is gebouwd om rechts publiek te dienen); journalisten die onbevooroordeeld vaststellen wat waar is worden toch van bias beschuldigd. Er is een bedrijfsmodel nodig voor mensen die de werkelijkheid ter plekke vaststellen. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:28:11`
+- Met AI en gepersonaliseerde algoritmes loopt men risico het contact met de werkelijkheid te verliezen: wat niet online staat gebeurt wel. Algoritmes tonen je meer van wat je al keek, waardoor je een persoonlijke versie van de wereld krijgt. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:32:21`
+- Niets is giftiger voor democratie dan polarisatie waarbij de andere kant je existentiele vijand is en een machtswissel het einde van de wereld betekent. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:33:22`
 
 ## Verwant
-[[Social media]], [[Personal responsibility]], [[Cancel culture]], [[Resilience]], [[Attachment style]], [[Anxiety]], [[Personal branding]], [[Happiness]], [[Storytelling]], [[Trust]], [[Victimhood]], [[Meditation]], [[Passion]], [[Inequality]], [[Self-awareness]]
+[[Social media]], [[Cancel culture]], [[Personal responsibility]], [[Resilience]], [[Attachment style]], [[Anxiety]], [[Happiness]], [[Personal branding]], [[Meditation]], [[Passion]], [[Trust]], [[Self-awareness]], [[Storytelling]], [[Inequality]], [[Victimhood]]

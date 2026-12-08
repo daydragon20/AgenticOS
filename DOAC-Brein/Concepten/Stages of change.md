@@ -20,4 +20,4 @@ afleveringen: 1
 - **Stadia van verandering**: Precontemplatie: je weet nog niet dat je het wilt → Contemplatie: je overweegt → Voorbereiding: je bereidt voor (sportschool, cursus) → Actie: je doet het → Onderhoud: maak het een gewoonte en herstel na terugval — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:15:29`
 
 ## Verwant
-[[Gender roles]], [[Vulnerability]], [[Dating apps]], [[Equality in relationships]], [[Vitality]], [[Satisficer vs maximizer]], [[Repetition compulsion]], [[Wise compassion]], [[Flexibility]], [[Loneliness]], [[Emotional maturity]], [[Heartbreak]], [[Regret]], [[Self-worth]], [[Emotional generosity]]
+[[Menopause]], [[Relationship expectations]], [[Rumination]], [[Flexibility]], [[Loneliness]], [[Vitality]], [[Gender roles]], [[Vulnerability]], [[Repetition compulsion]], [[Defense mechanism]], [[Heartbreak]], [[Satisficer vs maximizer]], [[Dating apps]], [[Social media]], [[Marriage age]]

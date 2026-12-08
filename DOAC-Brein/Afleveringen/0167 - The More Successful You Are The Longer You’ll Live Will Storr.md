@@ -187,3 +187,13 @@ Mensen zijn tribale dieren die er vooral naar streven zich waardevol te voelen: 
 
 ## Concepten
 [[Status]], [[Status game]], [[Dominance game]], [[Success game]], [[Virtue game]], [[Virtue dominance game]], [[Copy flatter conform]], [[Social genomics]], [[Self-esteem]], [[Self-acceptance]], [[Individualism]], [[Neoliberalism]], [[Perfectionism]], [[Personality]], [[Genetics]], [[Addiction]], [[Environment design]], [[Storytelling]], [[Hero's journey]], [[Marketing]], [[Rivalry]], [[Competition]], [[Loneliness]], [[Social connection]], [[Male suicide]], [[Inner critic]], [[Creativity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eigen basis en omgeving]] *(3 afl.)*
+- [[Zelfcompassie bij laag zelfbeeld]] *(3 afl.)*
+- [[Statusjacht en verbondenheid]] *(2 afl.)*
+- [[Status weggeven en leveragen]] *(2 afl.)*
+- [[Investeer in verbondenheid]] *(2 afl.)*
+- [[Creatief werk bij verdriet]] *(2 afl.)*
+- [[Suïcidale gedachten niet alleen dragen]] *(2 afl.)*
+- [[Behoeftigheid en zelfbeeld]] *(2 afl.)*

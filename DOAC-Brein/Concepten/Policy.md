@@ -16,4 +16,4 @@ afleveringen: 2
 - AI is nu in beleidskeuze: óf een kortere werkweek en meer geld in je zak, óf nog extremere concentratie van rijkdom en macht; dat zit niet in de technologie maar in beleid. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `37:42`
 
 ## Verwant
-[[Leadership]], [[National service]], [[Parenting]], [[Inequality]], [[Dopamine]], [[Generation Z]], [[Luck]], [[Depression]], [[Company culture]], [[Gratitude]], [[Gender gap in education]], [[Partner choice]], [[Social skills]], [[Innovation]], [[Mentorship]]
+[[Parenting]], [[Leadership]], [[National service]], [[Inequality]], [[Attraction]], [[Branding]], [[Emotions]], [[Stress]], [[Mentorship]], [[Politics]], [[Presence]], [[Social skills]], [[Grit]], [[Innovation]], [[Loneliness]]

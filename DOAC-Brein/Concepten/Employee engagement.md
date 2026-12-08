@@ -25,4 +25,4 @@ afleveringen: 2
 - Ongeveer 73 procent van de Amerikanen zegt vrijheid te hebben om hun werk aan zichzelf aan te passen, maar slechts 18 procent gebruikt dagelijks zijn sterktes. Dat noemt hij een attitude-gedrag-inconsistentie. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:11:05`
 
 ## Verwant
-[[Burnout]], [[Default mode network]], [[Creativity]], [[Remote work]], [[Autonomy]], [[Corporate culture]], [[Career]], [[Social connection]], [[Childhood trauma]], [[Meaning and purpose]], [[Loneliness]], [[Affect]], [[Ego depletion]], [[Content moderation]], [[Team size]]
+[[Burnout]], [[Career]], [[Loneliness]], [[Social connection]], [[Remote work]], [[Childhood trauma]], [[Autonomy]], [[Regulation]], [[Corporate culture]], [[Ego depletion]], [[Content moderation]], [[Collective effervescence]], [[Team size]], [[Default mode network]], [[Meaning and purpose]]

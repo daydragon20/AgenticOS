@@ -15,4 +15,4 @@ afleveringen: 1
 - Spaanse griep was volgens de gast grotendeels een zelf toegebracht probleem: veel doden vielen door bacteriële longontsteking die nu met antibiotica te behandelen is, en jonge gezonde mensen stierven door hoge aspirinedoses. Daarom vindt hij zoönotische pandemieën minder gevaarlijk dan gedacht. ⚠️ — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:16:29`
 
 ## Verwant
-[[Confirmation bias]], [[Generalist skills]], [[Sycophantic AI]], [[Seed oil]], [[AI alignment]], [[Prepping]], [[Universal basic income]], [[Event horizon]], [[Adaptive landscape]], [[Vitamin D]], [[Insider information]], [[Collective intelligence]], [[Cartesian crisis]], [[Power grid resilience]], [[Parenting]]
+[[Parenting]], [[Insider information]], [[AI alignment]], [[Solar storm]], [[Collective intelligence]], [[Confirmation bias]], [[Existential risk]], [[Seed oil]], [[Adaptive landscape]], [[Vitamin D]], [[Nuclear safety]], [[Universal basic income]], [[Mating strategy]], [[Artificial intelligence]], [[Power grid resilience]]

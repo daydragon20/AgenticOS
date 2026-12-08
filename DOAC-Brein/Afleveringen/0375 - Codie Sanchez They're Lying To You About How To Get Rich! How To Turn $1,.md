@@ -244,3 +244,17 @@ Codie stelt dat vrijheid alleen via bezit komt en dat vermogen niet voortkomt ui
 
 ## Concepten
 [[Ownership]], [[Sweat equity]], [[Seller financing]], [[Due diligence]], [[Gateway drug business]], [[Economic interconnectedness]], [[Reality distortion field]], [[Bias for action]], [[Retention]], [[Network effect]], [[Product-market fit]], [[Skill stacking]], [[Deal structuring]], [[Imposter syndrome]], [[Obsession]], [[Frontloading pain]], [[Mentorship]], [[Succession]], [[Victim mentality]], [[Leverage]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Jarenlang voorbereiden voor ondernemen]] *(3 afl.)*
+- [[Creatief financieren zonder kapitaal]] *(3 afl.)*
+- [[Markt waar je vaardigheid schaars is]] *(3 afl.)*
+- [[De R's van klantsucces]] *(2 afl.)*
+- [[Stop als leren of plezier stopt]] *(2 afl.)*
+- [[Eerst een deal leren doen]] *(2 afl.)*
+- [[Bedrijf kopen met tijd en kennis]] *(2 afl.)*
+- [[Snel en bondig zeggen]] *(2 afl.)*
+- [[Eerlijk somber interview]] *(2 afl.)*
+- [[Beloning als deel van opbrengst]] *(2 afl.)*
+- [[Whiteboard van je unfair bet]] *(2 afl.)*
+- [[Skills plus geld]] *(2 afl.)*

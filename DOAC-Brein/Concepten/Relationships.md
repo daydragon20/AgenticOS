@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 80
+afleveringen: 86
 ---
 # Relationships
 
-*Komt voor in 80 aflevering(en).*
+*Komt voor in 86 aflevering(en).*
 
 ## Hoe gasten het zien
 - Wie alleen gelukkig kan zijn, zoekt geen ander om zich gelukkig te maken en is stabieler in een relatie. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -26,6 +26,9 @@ afleveringen: 80
 - Ze zoekt een intelligente, zelfbewuste partner die aan zichzelf werkt en emotionele ups en downs begrijpt. — [[0248 - Mia Khalifa's Heart Breaking Reality Of Being Controlled By The Adult Ind]]
 - Kwaliteit van relaties als bron van geluk en gezondheid; voorbeeld is zijn relatie met Lux. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]]
 - Hij zoekt een partner die zijn werk begrijpt en met wie weinig wrijving is. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
+- Relaties en mensen zijn volgens Clear de meest onderschatte factor: elk zakelijk probleem, elke kans en je grootste keuzes lopen via personen. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]]
+- Hij vond zijn partner pas toen hij het opgaf; zij integreert in zijn leven in de jungle. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]]
+- Als technologie productdifferentiatie wegvlakt, wint de partij met de beste relatie; ook persoonlijk de belangrijkste investering. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]]
 - Zijn slotadvies: sociale verbondenheid en waardering voor mensen om je heen als houvast. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]]
 - In de industrie draait het om relaties: wie je bent buiten je publieke persona en hoe je mensen behandelt. — [[0618 - Druski They're Lying To You About Overnight Success!]]
 - Verbondenheid en interdependentie zijn wat uiteindelijk telt; we zijn gedefinieerd door onze relaties. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
@@ -120,6 +123,14 @@ afleveringen: 80
 - **Luister naar mensen die jou liefhebben en waarschuwen voor een partner of vriend.** — Binnen een relatie normaliseer je gedrag; buitenstaanders zien rode vlaggen. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `11:54`
 - **Voer geen belangrijk gesprek als je er niet klaar voor bent.** — Je hebt niet genoeg 'batterij' en bent geïrriteerd. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:15:06`
 - **Doe de kledingkast-vraag over je partner (en jezelf).** — Antwoorden als 'ratty sweatshirt' zijn een alarm; vraag je ook af welk kledingstuk jij voor de ander zou zijn. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:21:51`
+- **Zeg hardop hoeveel energie je nog over hebt als je thuiskomt.** — Het schept begrip en voorkomt ruzie om een uur 's nachts. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:38:30`
+- **Houd je relatie levend met drie verbintenissen.** — Geen geheim, maar zo hielden zij 38 jaar vol zonder voorbeeld van een gezonde relatie. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:40:03`
+- **Praat met je partner in plaats van emotionele steun bij AI te zoeken.** — Praten is het belangrijkste in een relatie; AI geeft een kloof. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `12:24`
+- **Investeer tijd in je kinderen en in echte gesprekken.** — Tijd is het wat je kunt geven; sommige gesprekken kun je later niet meer inhalen. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `11:31`
+- **Oefen met afwijzing: zoek bewust een nee.** — Het vermogen om nee te horen is volgens hem de gedeelde eigenschap van zelfgemaakte succesvolle mensen. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `34:18`
+- **Investeer in jezelf, je vaardigheden, certificeringen en relaties.** — Dit compounding-rendement is groter dan voorspellen welke sector wint. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:37:47`
+- **Help anderen op weg en bedank mensen die in je geloofden.** — Relaties zijn waardevolle activa die compounden; mensen onthouden wie hen vroeg hielp. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:38:18`
+- **Investeer in relaties al in je dertiger jaren.** — Isolement verkort het leven; hij verloor twintig jaar door te focussen op werk. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:45:02`
 - **Zoek en toon waardering voor de mensen om je heen, en vind je mensen, zeker in negatieve of zware tijden.** — Gemeenschap en liefde hielden hem overeind; sociaal contact herinnert je eraan dat je mens bent. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `02:25:15`
 - **Bouw relaties en wees dezelfde persoon buiten de camera.** — Merken beslissen op wie je als persoon bent. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:11:39`
 - **Laat een stervende naaste weten dat ze geen last zijn.** — Niet tot last zijn is hun grootste zorg; zij willen tijd met familie zonder dat hun ziekte jouw leven schaadt. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `20:29`
@@ -324,6 +335,16 @@ afleveringen: 80
 - De 'kledingkast-vraag': welk kledingstuk is je partner? Gevoel erbij (goed, warm) is een goed teken, een 'ratty sweatshirt' niet. Kijk ook in de spiegel in plaats van een checklist: ben ik iemand die gekozen zou worden? — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:22:22`
 - Moderne samenlevingen zijn individualistischer: vrouwen zijn niet meer financieel afhankelijk van huwelijk, vriendinnen en gekozen familie zijn vaak de kernrelaties en romantische of ouderlijke liefde krijgt minder prioriteit. Machin verwacht dat het huwelijk blijft bestaan als ritueel. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `11:16`
 - Wees niet gefocust op hoe iets eruitziet (partner, baan, status); labels vervagen en dat leidt tot slechte keuzes. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:33:10`
+- Hun huwelijk (38 jaar) rust op drie verbintenissen: blijven opdagen, niet geloven dat het makkelijk hoort te zijn, en hulp vragen. Ze lezen samen, proberen nieuwe tools en willen nooit uitgeleerd zijn. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:40:03`
+- Relaties zijn vermoedelijk altijd onderschat: bijna elk zakelijk probleem is een mensenprobleem, je belangrijkste beslissing is vaak met wie je trouwt, en elke kans komt via een persoon. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:09:37`
+- AI-chatbots valideren en flatteren je, zonder wrijving; je hebt controle over wanneer je je gevoel verandert (actie-perceptielus), wat een middel potent maakt. Mensen die AI voor advies bij relatieconflicten gebruiken raken verder van hun partner. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `09:20`
+- Echte relaties vergen opstaan, compromissen en luisteren naar je partner; digitale media vragen niets terug en bevestigen alleen je wereldbeeld, maar kunnen je niet helpen als je ziek bent. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `18:09`
+- Een partner vond hij net toen hij dacht dat het niet kon; hun lifestyle past omdat ze de jungle liefheeft en hem organiseert. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:34:08`
+- Het gesprek dat hij met zijn vader nooit had, probeert hij te compenseren met echte gesprekken en verbindingen met vrienden, gezin en collega's. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:41:13`
+- Niemand weet welke vaardigheid blijft: tien jaar geleden waren computerkunde en Mandarijn de grote investering op privéscholen. Blijvend zijn volgens Galloway storytelling, relaties opbouwen, schrijven, oogcontact, competitiviteit en basiskennis van wetenschap. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `31:12`
+- Als technologie convergeert (net als bij AI-modellen) en producten gelijk worden, is relatie het onderscheidend punt: met wie wil ik werken, ken ik zijn kinderen, mag ik hem? — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `32:14`
+- Van zijn 25e tot 45e investeerde Galloway nauwelijks in relaties; na het lezen over geluk en levensduur besefte hij dat isolement hem vroeg zou doden en begon hij vriendschappen actief te herstellen. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:44:32`
+- Het meest bevredigend is iets opbouwen met een partner of mede-oprichter; alleen iets bereiken is 'upgraden naar een suite zonder iemand om mee te delen'. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:48:07`
 - Het keerpunt was Drake die hem in de video Laugh Now Cry Later zette: daarna namen merken hem serieus en werden deals transactioneel in plaats van gratis kleding. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:08:31`
 - In de industrie draait het om relaties: merken willen weten hoe je bent als persoon buiten je celebrity-persona voordat ze je hun merk toevertrouwen. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:11:08`
 - Aan het einde, ook bij neurologisch verval, blijft het kernbesef van verbonden en geliefd zijn over, net als een baby dat al kent voordat taal er is. Begin en einde van het leven vertonen symmetrie. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `08:24`
@@ -342,6 +363,7 @@ afleveringen: 80
 - **Parlay en bedrock**: Spreek een magisch woord af waarmee elk van jullie gesprek naar het zuivere niveau brengt (parlay) → Spreek een tweede signaal af om terug te keren naar de diepste liefde (bedrock) → Voel de waarheid van jullie liefde, ook als je wilt vechten → Onderhandel daarna — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `01:16:34`
 - **Dankbaarheid in een relatie**: Merk op wanneer je irritatie voelt → Zoek bewust drie dingen die je partner goed doet → Zeg het hardop of noteer het → Herhaal; vang elkaar op het goede — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `46:57`
 - **Check-in over sociale behoefte**: Vraag jezelf wat je meer, genoeg of minder van nodig hebt → Bepaal waar je op het introvert-extravert spectrum zit → Pas aan: neem contact op of juist rust — [[0246 - 7 Life-changing Lessons From The Longest Ever Study On Health & Happiness]] `1:21:09`
+- **Nee-oefening voor jonge mannen (Galloways mentoring)**: Stap in de handen van vreemden: kerkgroep, sportclub, rijles → Doe een vriendschapsvoorstel (bijv. samen voetbal kijken) → Zoek iemand die je mogelijk aantrekkelijk vindt en vraag haar of hem voor koffie → Het doel is een nee te krijgen → Belt de volgende dag: ben je oké? Het antwoord is ja, de ander is ook oké — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `34:18`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Parenting]], [[Gratitude]], [[Social media]], [[Happiness]], [[Purpose]], [[Authenticity]], [[Communication]], [[Grief]], [[Mental health]], [[Entrepreneurship]], [[Trauma]], [[Loneliness]], [[Therapy]]
+[[Resilience]], [[Leadership]], [[Parenting]], [[Social media]], [[Happiness]], [[Gratitude]], [[Purpose]], [[Grief]], [[Communication]], [[Authenticity]], [[Mental health]], [[Loneliness]], [[Entrepreneurship]], [[Trauma]], [[Therapy]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Autonome taxi's verlagen de transportkosten sterk. Wanneer iets goedkoper wordt, krijg je er meer van, dus ARK verwacht meer verkeer en daarna ook vraag naar eVTOL's, elektrische vliegende voertuigen. ⚠️ — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `09:26`
 
 ## Verwant
-[[Humanoid robot]], [[Initiative]], [[Productivity]], [[ETF]], [[Career]], [[Vibe coding]], [[Innovation platform]], [[Leadership]], [[Tariffs]], [[Asset class]], [[Wright's Law]], [[Gene editing]], [[Passive investing]], [[Conviction]], [[Demographics]]
+[[Career]], [[Conviction]], [[Leadership]], [[Tariffs]], [[ETF]], [[Gene editing]], [[Convergence]], [[Productivity]], [[Passive investing]], [[Disruptive innovation]], [[Asset class]], [[Mentor]], [[Initiative]], [[Dollar-cost averaging]], [[Artificial intelligence]]

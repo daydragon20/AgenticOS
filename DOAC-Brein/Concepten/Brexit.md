@@ -20,4 +20,4 @@ afleveringen: 1
 - Op korte termijn is brexit pijnlijk als je (zoals Labour volgens hem wil) in lijn met EU-regels blijft en dus 'rules taker' wordt; Johnson wil juist vrijheid. ⚠️ — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:12:40`
 
 ## Verwant
-[[Zoonotic disease]], [[Humor]], [[Education policy]], [[Purpose]], [[Apology]], [[Infrastructure]], [[Democracy]], [[Self-esteem]], [[Leadership]], [[Political leadership]], [[Forgiveness]], [[Crisis management]], [[Cognitive bias]], [[Levelling up]], [[Coping mechanism]]
+[[Infrastructure]], [[Levelling up]], [[Accountability]], [[Education policy]], [[Equality of opportunity]], [[Leadership]], [[Humor]], [[Divorce]], [[Lockdown]], [[Coping mechanism]], [[Sibling rivalry]], [[Purpose]], [[Economic growth]], [[Crisis management]], [[Evidence-based policy]]

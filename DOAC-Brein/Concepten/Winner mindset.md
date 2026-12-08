@@ -17,4 +17,4 @@ afleveringen: 1
 - Op het veld kun je voelen dat een comeback komt: bij 3-2 vierde niemand mee, iedereen rende terug omdat ze wisten dat het 3-3 zou worden. Clubs met een winnaarscultuur (Liverpool, United, City, Chelsea) hebben dit. — [[0206 - Jamie Carragher The Untold Story of Liverpool Legend That Pushed Himself]] `55:12`
 
 ## Verwant
-[[High performance low maintenance]], [[Complacency]], [[Halo effect]], [[Delegation]], [[Sports psychology]], [[Fear of failure]], [[Leadership]], [[Mental toughness]], [[Imposter feelings]], [[Emotional expression]], [[Excuses]], [[Character]], [[Rumination]], [[Communication]], [[Accountability]]
+[[Accountability]], [[Fear of failure]], [[Compartmentalization]], [[Delegation]], [[Mental toughness]], [[Rumination]], [[Leadership]], [[Character]], [[Halo effect]], [[Excuses]], [[Team culture]], [[Complacency]], [[Management style]], [[Fatherhood]], [[Perfectionism]]

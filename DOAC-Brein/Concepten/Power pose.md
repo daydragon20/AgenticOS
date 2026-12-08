@@ -19,4 +19,4 @@ afleveringen: 1
 - **Power pose voor een stressvolle situatie**: Zoek een privéruimte (bijvoorbeeld een toiletruimte) → Neem een paar minuten een expansieve houding aan: handen op de heupen of armen omhoog in de overwinningspose → Adem langzaam en diep → Ga daarna de situatie in (sollicitatie, pitch) — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `11:57`
 
 ## Verwant
-[[Facial feedback]], [[Habit]], [[Depression]], [[Trust]], [[Embodied cognition]], [[Negotiation]], [[Bystander intervention]], [[Relaxation response]], [[Nudge]], [[Authenticity]], [[Culture]], [[Leadership]], [[Self-perception theory]], [[Behavioral approach system]], [[Longevity]]
+[[Surge capacity]], [[Behavioral approach system]], [[Upward spiral]], [[Habit]], [[Status]], [[Attraction]], [[Self-perception theory]], [[Stress]], [[Workplace]], [[Trust]], [[Leadership]], [[Public speaking]], [[Sense of power]], [[Imposter syndrome]], [[Posttraumatic stress disorder]]

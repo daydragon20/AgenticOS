@@ -15,4 +15,4 @@ afleveringen: 1
 - Porno begint met zachte inhoud en verschuift naar extremer door desensitisatie; wat opwindt drijft weg en je hebt meer hardcore nodig voor dezelfde opwinding. — [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]] `1:16:22`
 
 ## Verwant
-[[Celibacy]], [[Emotion regulation]], [[Dopamine]], [[Pornography addiction]], [[Purpose]], [[Parasocial relationship]], [[NoFap]], [[Social and emotional learning]], [[Erectile dysfunction]], [[Moral incongruence]], [[Sex education]], [[Body image]], [[Kindling effect]], [[Variable reward]], [[Death grip syndrome]]
+[[Parenting]], [[Moral incongruence]], [[OnlyFans]], [[Supernormal stimulus]], [[Purpose]], [[Death grip syndrome]], [[Pornography addiction]], [[Parasocial relationship]], [[Gaming addiction]], [[Social and emotional learning]], [[White-knuckling]], [[Body image]], [[Delayed gratification]], [[Dopamine]], [[Erotic film]]

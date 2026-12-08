@@ -22,4 +22,4 @@ afleveringen: 2
 - Het gezonde lichaam regelt elektrolyten zelf (overschot via urine), maar natrium zit al in bijna al het eten. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `18:14`
 
 ## Verwant
-[[Inflammation]], [[Sleep]], [[Cortisol]], [[Immune system]], [[Breathwork]], [[Social isolation]], [[Toxins]], [[Blue zones]], [[Biomarkers]], [[Strength training]], [[Purpose]], [[Habit]], [[Testosterone]], [[MTHFR]], [[Insulin resistance]]
+[[Inflammation]], [[Immune system]], [[Cortisol]], [[Sleep]], [[Catecholamine]], [[Habit]], [[Glycemic profile]], [[Omega-3]], [[SHBG]], [[Toxins]], [[Homocysteine]], [[Loneliness]], [[Testosterone]], [[Methylation]], [[Insulin resistance]]

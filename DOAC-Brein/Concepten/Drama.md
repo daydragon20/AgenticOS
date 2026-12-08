@@ -15,4 +15,4 @@ afleveringen: 1
 - Het nieuws is niet langer nieuws maar drama en opinie; mensen zijn verslaafd aan trauma en drama, wat lijden oplevert. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `01:05:38`
 
 ## Verwant
-[[Attachment style]], [[Play]], [[Creativity]], [[Acceptance]], [[Affirmations]], [[Death acceptance]], [[Hustle culture]], [[Depression]], [[Meaning]], [[Trauma]], [[Incubation]], [[Education]], [[Persuasion]], [[Epigenetics]], [[Insulin resistance]]
+[[Parenting]], [[Meditation]], [[Meaning]], [[Stress]], [[Money]], [[Attachment style]], [[Enlightenment]], [[Uncertainty]], [[Parasympathetic nervous system]], [[Self-awareness]], [[Inflammation]], [[Insulin resistance]], [[Social comparison]], [[Apoptosis]], [[Set point]]

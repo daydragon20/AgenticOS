@@ -158,3 +158,14 @@ Fernandes legt uit dat zijn vader hem leerde nooit tevreden te zijn met 98% en m
 
 ## Concepten
 [[Growth mindset]], [[Criticism]], [[Perfectionism]], [[Fearlessness]], [[Parenting]], [[Respect]], [[Organizational culture]], [[Character]], [[Recruitment]], [[Leadership]], [[Captaincy]], [[Manager relationship]], [[Autonomy]], [[Risk and reward]], [[Role balance]], [[Deliberate practice]], [[Work ethic]], [[Resilience]], [[Loyalty]], [[Family support]], [[Media misrepresentation]], [[Social media discipline]], [[Stability]], [[Data-driven feedback]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Risico afwegen tegen rendement]] *(7 afl.)*
+- [[Je eigen leiderschapsstijl kennen]] *(4 afl.)*
+- [[Grote besluiten delen]] *(4 afl.)*
+- [[Team laten meebeslissen]] *(5 afl.)*
+- [[Manieren en respect]] *(2 afl.)*
+- [[Impact op naasten onderschat]] *(2 afl.)*
+- [[Iedereen gelijk behandelen]] *(2 afl.)*
+- [[Jaknikkers en verdraaide woorden]] *(2 afl.)*
+- [[Moe let op knie en heup]] *(2 afl.)*

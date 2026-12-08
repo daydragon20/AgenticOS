@@ -14,4 +14,4 @@ afleveringen: 1
 - Een patient met ernstige reumatoide artritis en tandvleesziekte kon na agressieve behandeling van het tandvlees van steroiden en medicatie af en weer lopen; dat bracht Samson overtuigd van de mond-lichaamverbinding. ⚠️ — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `29:36`
 
 ## Verwant
-[[Systemic disease]], [[Genetic predisposition]], [[Tooth decay]], [[Xylitol]], [[Porphyromonas gingivalis]], [[Erectile dysfunction]], [[Oral microbiome]], [[Sugar]], [[Fusobacterium nucleatum]], [[Tooth erosion]], [[Gingivitis]], [[Pregnancy]], [[Mouth breathing]], [[Chronic inflammation]], [[Alzheimer's disease]]
+[[Dry mouth]], [[Systemic disease]], [[Gingivitis]], [[Green tea]], [[Cardiovascular disease]], [[Probiotic]], [[Periodontitis]], [[Fusobacterium nucleatum]], [[Smoking]], [[Pregnancy]], [[Oral hygiene]], [[Chronic inflammation]], [[Xylitol]], [[Alzheimer's disease]], [[Tooth erosion]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 38
+afleveringen: 42
 ---
 # Trust
 
-*Komt voor in 38 aflevering(en).*
+*Komt voor in 42 aflevering(en).*
 
 ## Hoe gasten het zien
 - Basis van elk team: zonder vertrouwen geen eerlijk debat en geen echte commitment aan een besluit. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -35,6 +35,9 @@ afleveringen: 38
 - Een sprong in het onbekende; in relaties en op het werk betekent het dat de ander je rug dekt. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
 - Je kunt niemand 100% vertrouwen; mensen hebben een goede en slechte kant. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]]
 - Vertrouwen moet verdiend worden over tijd en consistentie; onvoorwaardelijk vertrouwen weggeven maakt kwetsbaar. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
+- Vertrouwen wordt in kleine momenten opgebouwd, een marble per keer, en niet in een groot gebaar of een crisis. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]]
+- Vertrouwen in concentrische ringen: zelfvertrouwen, een klein kringetje onvoorwaardelijk, de rest voorwaardelijk. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]]
+- Vertrouwen bewust opbouwen ondanks de kans op teleurstelling, omdat verbinding daarop rust. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]]
 - De band tussen een natie en haar jonge mensen is een contract gebouwd op vertrouwen; als leiders liegen, wordt het uitgehold. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 
 ## Advies
@@ -71,6 +74,11 @@ afleveringen: 38
 - **Omring je met mensen die goed gereguleerd en stabiel zijn.** — Je neemt de emotionele norm van je omgeving over. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `38:51`
 - **Heb iemand die je eerlijk corrigeert en raadpleeg hem als je 'rood ziet'.** — Emotie vertroebelt beslissingen; vertrouwde stemmen corrigeren. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:53:19`
 - **Geef vertrouwen alleen na verdienen en houd je binnenste kring klein.** — Onvoorwaardelijk vertrouwen weggeven maakt je kwetsbaar. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:03:10`
+- **Bouw kwetsbaarheid en vertrouwen langzaam en wederzijds op.** — Te veel te snel is litmus testing of smash and grab: het is zelf pantser en bevestigt je angst dat openheid gevaarlijk is. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:10:19`
+- **Gebruik de marble jar om te bepalen wie je wat toevertrouwt.** — Vertrouwen wordt in kleine momenten verdiend. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:29:16`
+- **Verdien als leider dagelijks marbles voor de crisis komt.** — In een crisis hoef je dan niet te zeggen vertrouw me. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:32:20`
+- **Bouw eerst zelfvertrouwen op en gun maar een klein kringetje onvoorwaardelijk vertrouwen.** — Wie veel vertrouwen weggeeft wordt hard geraakt als het wordt geschonden. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `52:25`
+- **Herstel verbroken vertrouwen door specifiek verantwoordelijkheid te nemen en consistent te zijn over tijd.** — Verloren vertrouwen is moeilijk terug te winnen en vraagt tijd. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `55:02`
 - **Wees als leider eerlijk over wat je van jonge mensen vraagt en schilder geen tegenstander als Hitler als dat niet klopt.** — Liegen, ook onbedoeld, put het vertrouwen en het patriottisme van jongeren uit. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `38:36`
 
 ## Inzichten
@@ -161,6 +169,22 @@ afleveringen: 38
 - Je hebt iemand in je binnenste kring nodig die je durft te corrigeren en wiens oordeel je vertrouwt; en bij 'rood zien' vraag je iemand om raad voor je beslist. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:52:19`
 - Je binnenste kring wordt kleiner met de leeftijd. Echte vrienden zijn mensen met onvoorwaardelijk vertrouwen, over tijd bewezen; kwaliteit boven kwantiteit. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:55:24`
 - Je hebt verantwoordelijkheid voor welke omgeving en relaties je kiest; als hetzelfde patroon steeds terugkeert, kijk wat jij toeliet. Vertrouwen moet je verdienen over tijd. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:01:38`
+- Bij een vicepresidentsselectie is de screening al gedaan en komt het uiteindelijk neer op chemie en vertrouwen; ze onderging een negen uur durend verhoor over belastingen en loopbaan. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `30:56`
+- Vertrouwen en kwetsbaarheid werken als een langzame stapeling: deel een beetje, kijk wat de ander ermee doet, deel iets meer. Te veel te snel delen is een vorm van pantser (litmustesten) en een smash and grab. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:10:19`
+- Te veel kwetsbaarheid te snel voelt voor de ander als een militaire spotlight in het gezicht; de reactie is terugdeinzen. Een bekwame ontvanger zegt dat hij het waardeert maar je nog niet genoeg kent om het te plaatsen. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:11:55`
+- Kwetsbaarheid is niet voor iedereen even veilig; ras, gender of seksuele identiteit bepalen het risico. Een nieuw teamlid dat anders is, moet eerst zien hoe de groep zichzelf verantwoordelijk houdt voor gedrag voordat het zich opent. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:12:56`
+- Vertrouwen wordt verdiend door kleine momenten, niet door in een crisis te zeggen vertrouw me; wie dagelijks vraagt hoe het met je moeder gaat, krijgt vertrouwen als het erop aankomt. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:32:20`
+- Vertrouwen betekent niet altijd gelijk hebben; het betekent eerlijk zijn als een prioriteit verdwijnt: bedank, wees transparant waarom en vraag dezelfde inzet voor de nieuwe prioriteit. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:33:22`
+- Langzaam emotioneel afhaken is erger voor de marble jar dan veel andere breuken; het laat de ander aan het eigen oordeel twijfelen. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:35:25`
+- Eerlijk en transparant zijn verlaagt je cognitieve belasting en bouwt geloofwaardigheid; invloed volgt uit hoe de ander jou voelt, niet uit technieken. O'Neal loopt niet rond om te beïnvloeden; hij is transparant en laat inspiratie het werk doen. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `47:42`
+- Vertrouwen draait om kwetsbaarheid: de vraag is of wat je deelt in goede handen is. Stevens podcast werkt volgens O'Neal door zijn openheid en zelfcongruentie, niet alleen door marketing. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `50:22`
+- Vertrouwen kent ringen: in het midden zelfvertrouwen (kun je jezelf op je woord geloven en beslissingen nemen), dan een klein kringetje onvoorwaardelijk vertrouwen (bijvoorbeeld O'Neals vier broers en zussen, vrouw en een paar vrienden), de rest voorwaardelijk. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `52:25`
+- Mensen geven vertrouwen te makkelijk weg door het halo-effect: ze zijn goed op één punt en daarom vertrouw je ze overal. Verbroken vertrouwen voelt als een schending en komt moeilijk terug. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `53:59`
+- Vertrouwen herstellen kan niet altijd, maar vraagt verantwoordelijkheid nemen voor wat er misging, heel specifiek, plus tijd en consistentie. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `55:02`
+- Als kind van beroemde, rijke ouders bouwde ze een muur van wantrouwen op omdat ze bang was om om de verkeerde redenen gemogen te worden. Die muur diende haar lang, maar ze leerde dat verbinding vertrouwen vraagt. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `03:40`
+- Ze heeft zichzelf geleerd om niet cynisch te worden maar bewust vertrouwen te geven, en accepteert dat ze soms gekwetst wordt omdat dat tot meer betekenisvolle relaties leidt. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `05:15`
+- Een gezonde afweer is nuttig zolang je je eigen instinct nog moet ontwikkelen; later is het niet meer nodig. Een uitspraak van haar op 25 jaar (nooit je guard laten zakken) ziet ze nu als te streng. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `19:22`
+- Veel van haar beste deals kwamen voort uit echte relaties; bij partnerschappen willen beide partijen dat de ander wint. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `36:58`
 - Zijn donkere kant volgens zijn vrouw: groot wantrouwen en het gevoel dat alles uit elkaar kan vallen, ook in een goed huwelijk. Zijn lichte kant: een zeer hoog empathisch vermogen en de neiging het beste in mensen te zien. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `12:18`
 - Leiders mogen patriottisme alleen aanspreken als het echt nodig is. De Irak-oorlog was volgens hem misbruik: Saddam als 'Hitler' afschilderen putte het reservoir van vertrouwen tussen natie en jongeren uit. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `36:03`
 - Een oorlog tegen terrorisme was volgens Vance niet existentieel zoals WO II voor Groot-Brittannië; leiders moeten eerlijk zijn over wat ze van jongeren vragen, anders is het vertrouwen weg. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `38:36`
@@ -172,6 +196,8 @@ afleveringen: 38
 - **Vijfstappen herstel na een ruzie**: Noem elk de gevoelens die je had. → Vertel je kant vanuit 'ik', terwijl de ander meeschrijft, samenvat en valideert. → Deel triggers uit je verleden ('enduring vulnerabilities'). → Neem verantwoordelijkheid voor je aandeel en verontschuldig je. → Noem één ding dat jij en één ding dat je partner kan doen om herhaling te voorkomen. — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `01:14:39`
 - **Verifieer vertrouwen bij vervalste media**: Ga er niet van uit dat een video of bericht echt is omdat het echt lijkt → Controleer of een betrouwbare instelling het verifieert (officiele site van een gerenommeerd medium) → Behandel anonieme bronnen op sociale media als niet-geverifieerd — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `52:30`
 - **Noodcommunicatieplan voor partners (combo plan)**: Maak een gedeeld niet-attribueerbaar e-mailaccount. → Schrijf een conceptmail (nooit verzenden) als levensteken. → Spreek vaste tijdvensters af: 8, 12, 24, 48 uur. → Na elk venster controleert de ander het concept; bij natuurramp ook ontmoetingsplek via dezelfde weg. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `59:04`
+- **Marble jar vertrouwen opbouwen**: Zie vertrouwen als een jar die je per betrouwbare daad vult met marbles. → Merk kleine daden op: vertrouwelijkheid bewaren, een zitplek delen, naar iemand vragen, namen onthouden. → Deel kwetsbare zaken alleen met mensen wiens jar vol is. → Als leider vul je zelf marbles via kleine dagelijkse aandacht, zodat je in een crisis niet vertrouw me hoeft te zeggen. → Bij een koerswijziging: bedank, leg transparant uit waarom, vraag dezelfde inzet voor het nieuwe doel. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:29:16`
+- **Vertrouwen en kwetsbaarheid stapelen**: Deel een klein stukje van jezelf. → Kijk hoe de ander het ontvangt en eert. → Bouw gelijktijdig vertrouwen op en deel dan iets meer. → Herhaal; deel niet je zwaarste trauma bij kennismaking. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:10:19`
 
 ## Verwant
-[[Resilience]], [[Communication]], [[Parenting]], [[Leadership]], [[Trauma]], [[Relationships]], [[Purpose]], [[Social media]], [[Grief]], [[Identity]], [[Active listening]], [[Ego]], [[Therapy]], [[Mental health]], [[Self-awareness]]
+[[Resilience]], [[Communication]], [[Parenting]], [[Leadership]], [[Trauma]], [[Grief]], [[Relationships]], [[Purpose]], [[Entrepreneurship]], [[Social media]], [[Therapy]], [[Active listening]], [[Self-awareness]], [[Empathy]], [[Vulnerability]]

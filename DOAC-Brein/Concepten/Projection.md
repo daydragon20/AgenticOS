@@ -26,4 +26,4 @@ afleveringen: 3
 - **Zin-aanvultest**: Schrijf stukken zinnen op: 'Mannen zijn...', 'Vrouwen zijn...', 'Ik ben...', 'Het leven...' → Maak ze zonder nadenken af → Lees wat er opkomt als signaal van onbewuste overtuigingen — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `30:05`
 
 ## Verwant
-[[Parenting]], [[Grief]], [[Resilience]], [[Empathy]], [[Mental health]], [[Self-awareness]], [[Shame]], [[Self-discipline]], [[Impulse control]], [[Cognitive training]], [[Gratitude]], [[Emotional regulation]], [[Reputation]], [[Consequences]], [[Aging]]
+[[Parenting]], [[Empathy]], [[Resilience]], [[Mental health]], [[Grief]], [[Self-awareness]], [[Shame]], [[Self-discipline]], [[Discipline]], [[Mental toughness]], [[Motivation]], [[Social comparison]], [[Personal branding]], [[Confidence]], [[Cognitive training]]

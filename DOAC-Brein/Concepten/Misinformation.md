@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Misinformation
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - In een crisis ontstaan geruchten en complottheorieen; je moet ze tegelijk weerleggen en goede besluiten nemen. — [[0121 - Matt Hancock Opens Up About His Affair, Mistakes & The Pandemic]]
@@ -12,6 +12,7 @@ afleveringen: 10
 - Zekerheid verkopen in een onzeker gebied; sluipende desinformatie is gevaarlijker dan openlijke leugens. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
 - Overvloed aan junkinformatie vol angst en woede; meer informatie betekent niet meer waarheid. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
 - AI maakt perfecte desinformatie mogelijk; algoritmes die op aandacht optimaliseren vergroten uitersten. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]]
+- Mensen werken niet met dezelfde informatie; gerichte desinformatie raakt bepaalde groepen, zoals zwarte kiezers en jongeren. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]]
 - AI maakt feiten vager; mensen moeten leren wat ze horen te controleren, ook met behulp van AI. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - Shawn heeft afleveringen niet uitgezonden omdat hij twijfelde aan de feiten, om geen medische beslissingen op onwaarheid te laten baseren. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 
@@ -23,6 +24,7 @@ afleveringen: 10
 - **Vertrouw op instituties die informatie verifieren, niet op losse video's of berichten.** — Video's zijn niet langer technisch betrouwbaar; instituties zijn de basis van vertrouwen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `52:30`
 - **Verspreid niets als je niet zeker weet dat het waar is, zeker als het tot geweld kan aanzetten.** — Wie veel bereik heeft draagt verantwoordelijkheid, zoals een hoofdredacteur. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:32:24`
 - **Controleer beweringen voordat je ze herhaalt.** — Een samenleving heeft gedeelde feiten nodig; AI maakt perfecte desinformatie mogelijk. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `08:17`
+- **Neem niet aan dat mensen met wie je het oneens bent dezelfde informatie hebben.** — Verschil in informatie, door gerichte desinformatie, verklaart veel meningsverschil. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `58:45`
 - **Gebruik AI om slimmer te worden, niet om je denkwerk uit te besteden.** — Wie AI lui gebruikt wordt niet beter; AI moet je intelligentie vergroten. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:54:30`
 - **Verbeter je vermogen om informatie te controleren.** — AI zal feiten vervagen en de waarheid vertroebelen. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:54:30`
 - **Vraag een nieuwe gast waarom een opvallende uitspraak zomaar opkomt als die niet bij het gesprek past.** — Een uitspraak uit het niets kan een ingevoegd narratief zijn. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `31:43`
@@ -54,6 +56,8 @@ afleveringen: 10
 - Vervalste video's: we vertrouwden video's omdat ze niet te vervalsen waren; nu moeten we net als bij geschreven tekst op instituties vertrouwen (de Guardian, CNN, Wall Street Journal) en niet op de technologie. Een samenleving zonder betrouwbare instituties is ideaal voor dictators, want een dictatuur draait op angst, niet op vertrouwen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `51:27`
 - Als iets ons uiteindelijk vernietigt, zijn het onze eigen waanideeen en niet de AI's; de AI krijgt zijn kans door onze zwaktes en waanideeen. De meeste mensen zijn goed; bij slechte informatie nemen ze slechte beslissingen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:47:01`
 - AI maakt perfecte desinformatie mogelijk; platforms als TikTok gebruiken een 'bandit'-algoritme dat je geeft wat je wilt met af en toe iets aangrenzends, waardoor mensen in confirmatiebias-rabbit holes belanden, met zelfbeschadiging en zelfmoord bij onrustige gebruikers als gevolg. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `10:21`
+- Emotie en angst blijven beter hangen dan statistiek: Steven beschrijft dat zelfs een neurowetenschapper die weet dat vaccins geen autisme geven toch even bang werd door een emotioneel verhaal. Daarom is logica alleen onvoldoende. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `56:07`
+- Mensen werken niet met dezelfde informatie. Als lid van de Senate Intelligence Committee zag Harris dat Rusland in 2016 zwarte kiezers specifiek richtte met een boodschap om de overheid te wantrouwen. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `58:45`
 - Gawdat vindt dat democratie al lang is geëindigd en mensen weten dat ze worden voorgelogen; hij roept politici op te beseffen dat de grens wordt overschreden. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `24:59`
 - AI hoeft de server niet te verlaten om beslissingen te beïnvloeden: de grootste macht zit in het manipuleren van onze informatie en dus ons brein. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `59:05`
 - Hij zond sommige interviews niet uit omdat hij twijfelde aan de feiten, bijvoorbeeld een gast die wisselde tussen COVID-19- en SARS-vaccinpatent, een nepexpert over het World Economic Forum en een gast die alleen over de polygraaf sprak. Hij wil niet bewust onjuiste informatie verspreiden. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `32:44`
@@ -62,4 +66,4 @@ afleveringen: 10
 - **Verifieer vertrouwen bij vervalste media**: Ga er niet van uit dat een video of bericht echt is omdat het echt lijkt → Controleer of een betrouwbare instelling het verifieert (officiele site van een gerenommeerd medium) → Behandel anonieme bronnen op sociale media als niet-geverifieerd — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `52:30`
 
 ## Verwant
-[[Social media]], [[Accountability]], [[Universal basic income]], [[Leadership]], [[Stress]], [[Anxiety]], [[Relationships]], [[Exercise]], [[Attention]], [[Entrepreneurship]], [[Happiness]], [[Resilience]], [[Addiction]], [[Artificial intelligence]], [[Empathy]]
+[[Social media]], [[Accountability]], [[Exercise]], [[Resilience]], [[Entrepreneurship]], [[Universal basic income]], [[Stress]], [[Leadership]], [[Trust]], [[Relationships]], [[Trauma]], [[Anxiety]], [[Marketing]], [[Attention]], [[Happiness]]

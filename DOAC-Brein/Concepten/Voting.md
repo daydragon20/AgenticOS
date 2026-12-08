@@ -12,4 +12,4 @@ afleveringen: 1
 - **Wees een swing voter en stem bij elke verkiezing.** — Priestley: politiek is geen voetbalteam. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `2:20:31`
 
 ## Verwant
-[[Remote work]], [[Inflation]], [[Personal agency]], [[Technology disruption]], [[Housing affordability]], [[Middle class]], [[Economic freedom]], [[Capital flight]], [[Government spending]], [[Social mobility]], [[Wealth creation]], [[Austerity]], [[Inheritance tax]], [[Survivorship bias]], [[Baby boomers]]
+[[Inflation]], [[Capital flight]], [[Monetary policy]], [[Technology disruption]], [[Education system]], [[Baby boomers]], [[Personal brand]], [[Profit shifting]], [[Social mobility]], [[Remote work]], [[Economic freedom]], [[Monopoly]], [[Meritocracy]], [[Wealth inequality]], [[Government spending]]

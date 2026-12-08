@@ -29,4 +29,4 @@ afleveringen: 1
 - **Sexual currency verhogen**: Kus vaker zomaar → Flirt en stuur suggestieve berichten → Geef seksuele complimenten → Wees naakt samen op niet-seksuele momenten → Plan korte fysieke intimiteit (bad, massage, film) → Nodig uit zonder 'seks erna' te eisen — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `36:40`
 
 ## Verwant
-[[Novelty]], [[Monogamy]], [[Spontaneous desire]], [[Arousal non-concordance]], [[Mental load]], [[Pressure]], [[Conditions for good sex]], [[Mindfulness]], [[Sexual script]], [[Sexual satisfaction]], [[Open relationship]], [[Communication]], [[Sleep]], [[Orgasm gap]], [[Attention]]
+[[Sexual script]], [[Stress]], [[Arousal non-concordance]], [[Conditions for good sex]], [[Initiation]], [[Parenthood]], [[Sex frequency]], [[Pressure]], [[Sexual desire]], [[Novelty]], [[Spontaneous desire]], [[Mindfulness]], [[Long-term relationship]], [[Sexual satisfaction]], [[Orgasm gap]]

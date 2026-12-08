@@ -14,4 +14,4 @@ afleveringen: 1
 - Bij herbeleving van een auto-ongeluk in de scanner licht de rechter achterkant (temporoparietale knoop, gevoel) op en gaat de linkerkant uit. De dorsolaterale prefrontale cortex, de tijdwaarnemer, valt uit zodat je verleden en heden niet scheidt en alles als nu ervaart. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `49:46`
 
 ## Verwant
-[[Synchrony]], [[Dopamine]], [[Strength training]], [[Neurofeedback]], [[Body awareness]], [[Trauma]], [[EMDR]], [[Attachment]], [[Creativiteit]], [[ADHD]], [[Insula]], [[Somatic therapy]], [[Psychodrama]], [[Loneliness]], [[Amygdala]]
+[[Parenting]], [[Body awareness]], [[Neurofeedback]], [[Synchrony]], [[Trigger]], [[Loneliness]], [[Relational trauma]], [[Cognitive behavioral therapy]], [[Attachment]], [[EMDR]], [[Medication]], [[Trauma]], [[Amygdala]], [[Mirror neuron]], [[ADHD]]

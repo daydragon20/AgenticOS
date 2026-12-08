@@ -20,4 +20,4 @@ afleveringen: 4
 - Haat, woede of angst in de ring verslechterden zijn prestaties: hij maakte fouten als hij een sparringpartner echt wilde pijn doen. Koel en berekenend winnen van emotie, want boksen is schaken. — [[0159 - Chris Eubank Jr. Opens Up About His Grief, Living In His Father’s Shadow]] `34:41`
 
 ## Verwant
-[[Resilience]], [[Motivation]], [[Self-awareness]], [[Empathy]], [[Emotional regulation]], [[Reputation]], [[Ownership]], [[Regret]], [[Social comparison]], [[Focus]], [[Consistency]], [[Failure]], [[Discipline]], [[Identity]], [[Personal branding]]
+[[Resilience]], [[Motivation]], [[Self-awareness]], [[Empathy]], [[Consistency]], [[Discipline]], [[Social comparison]], [[Ownership]], [[Perspective]], [[Personal branding]], [[Failure]], [[Relationships]], [[Emotional regulation]], [[Reputation]], [[Decision making]]

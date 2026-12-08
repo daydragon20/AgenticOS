@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Behavior change
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vier stappen van verandering: theoretisch, betekenisvol, praktisch, toepasbaar; de ontvanger moet zelf de laatste twee doen. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]]
 - Twee regels: maak het makkelijk, en geef elke gewoonte een trigger; plan voor de momenten dat motivatie laag is. — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]]
 - Gedragsverandering rond eten is volgens Ede het grootste deel van haar werk; steun en team zijn cruciaal. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
+- Vooruitgang komt door eigen doelen, kleine stappen en meetbare feedback, niet door beschuldigen of voorschrijven. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]]
 - Kennis verandert gedrag zelden; aanleiding is meestal persoonlijk, dichtbij, of gedreven door eigen data. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 
 ## Advies
@@ -20,6 +21,13 @@ afleveringen: 6
 - **Laat een gedragsverandering (alcohol, koffie) eerst zeven dagen proberen om het verschil te voelen.** — Veel mensen zijn zich niet bewust van wat het kost; Chatterjee dwingt niets af. — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]] `1:36:45`
 - **Zoek een team bij het gebruik van een ketodieet voor mentale klachten.** — De eerste weken zijn het zwaarst en veel fysiologie verandert tegelijk. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:38:36`
 - **Bespreek dieetverandering met je omgeving en plan de weerstand.** — Als niemand in het gezin meedoet, is volhouden veel moeilijker. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:37:32`
+- **Probeer een continue glucosemeter om te zien hoe jouw lichaam op voedsel reageert.** — Persoonlijke feedback maakt zichtbaar wat suiker doet, ook bij voedsel dat niet zoet lijkt, zoals ketchup. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `58:40`
+- **Pak voedselverslaving aan met eerlijkheid, specifieke voedingsmiddelen benoemen en een abstinentieplan.** — Bij verslavingspotentieel werkt matigen niet; vaag blijven maakt uitvluchten makkelijk. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:31:50`
+- **Steun een geliefde met slechte eetgewoonten zonder te controleren of te veroordelen.** — Controle leidt tot bedrog en schaamte, wat het gedrag verergert en de ander eenzaam maakt. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:34:27`
+- **Doorloop het GRIN-model met jezelf.** — Het richt je op een betere toekomst in plaats van op schuld, wat motivatie en zelfbeeld verbetert. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:09:34`
+- **Stel consistentie als doel en verklein wat 'succes' is op slechte dagen.** — Dagelijkse perfectie of een resultaatdoel zoals een sixpack loopt vaak stuk; momentum blijft zo behouden. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:13:43`
+- **Experimenteer met jezelf: meet iets en kijk wat gebeurt.** — Zo werkt volgens Unwin gedragsverandering het best, en het voorkomt dat je verward raakt door tegenstrijdig advies. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `2:07:18`
+- **Gebruik de voorstelling van een 'premortem' om beslissingen te nemen.** — Maakt kleine verleidingen klein en geeft drive om tijd niet te verspillen. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:43:23`
 - **Kies één beperkende factor voor energie en pak alleen die aan.** — Meer dan één tot twee tegelijk loopt mis. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:02:00`
 - **Laat je gezondheid checken in plaats van alleen 'wat afvallen' te willen.** — Eigen data en concrete uitslagen zijn een sterkere aanleiding dan een vaag voornemen. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `2:05:29`
 
@@ -37,6 +45,9 @@ afleveringen: 6
 - De psychologie van eten (geschiedenis, cultuur, verslaving, steun van gezin) is het grootste deel van het werk; de wetenschap is zo uitgelegd, het gedragsverandering is het moeilijk. Daarom werkt een team het beste: keto-diëtist, voorschrijver en coach of therapeut. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:35:27`
 - Een continue glucosemeter geeft directe feedback op wat je eet en verandert gedrag meer dan wat dan ook, volgens Szal; het Hawthorne-effect (je voelt je bekeken) helpt daarbij. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `29:39`
 - Gedragsverandering is het moeilijkste wat mensen doen; ACE-patronen maken het nog moeilijker. Wat helpt is voldoende pijn bij blijven zoals je bent en externe verantwoording (zoals een glucosemeter waarbij de arts meekijkt). — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `40:46`
+- Iemand die je lief hebt controleren of afkeuren leidt tot bedrog: de ander verstopt wikkels en deelt de slechte dagen niet meer. Dat tast zijn zelfbeeld aan en maakt het erger; zachte steun en tolerantie werken beter. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:34:57`
+- Unwin zag dat adviseren van 'minder eten en meer bewegen' (en zelfs zemelen met magere melk) niet werkt, en gaf daarna de patiënt de schuld. Later zag hij het falen als zijn eigen falen, omdat hij advies bleef geven dat niet werkte. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `31:12`
+- Screening helpt alleen als het leidt tot concrete acties; anders maakt het mensen alleen bang en belast het de zorg. Wat je wilt weten is waarop je kunt handelen. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:58:58`
 - Veel mensen halen weinig uit hun programma doordat ze telkens iets nieuws toevoegen uit elke podcast; geef één tot twee actieve gedragsveranderingen per week, naast wat al gewoonte is. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:00:57`
 - AI-tools kunnen een bruikbaar startprogramma geven, maar persoonlijke begeleiding is juist weer populair omdat informatie nooit het probleem was; mensen betalen voor verbinding, verantwoording, echte verhalen en bewezen ervaring. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:56:40`
 - De dreiging van de dood motiveert bijna niemand; anders was obesitas geen 40%. Gedrag verandert eerder bij dichtbij komende gebeurtenissen of bij persoonlijke data (een atleet geloofde pas dat hij niet snel was toen hij het op een krachtplaat zag). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `2:01:19`
@@ -45,6 +56,8 @@ afleveringen: 6
 ## Protocollen
 - **Vier stappen van verandering**: Theoretisch: ik begrijp het. → Betekenisvol: het raakt me. → Praktisch: hoe pas ik het toe in mijn leven. → Toepasbaar: ik doe het. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `1:14:30`
 - **Eerste consult voor voeding en mentale gezondheid (Ede)**: Besteed 90 minuten tot 2 uur aan het eerste gesprek, soms 2 tot 3 keer, voordat je over dieet praat → Breng slaap, relaties, beweging, steun en stress in kaart → Bespreek obstakels in de omgeving vooraf → Stel een team samen: keto-diëtist, voorschrijver, coach — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:37:01`
+- **GRIN-gesprek (gedragsverandering in 5 minuten)**: Goals: beschrijf specifiek hoe je er over een jaar goed voor staat en wat het verschil voor je maakt. → Resources: wat heb je al, wie of wat helpt je, welke ervaring bezit je? → Increments: wat werkte vroeger, en wat is een realistische kleine stap vandaag? → Notice: wat merk je aan het einde van een goede dag (emotioneel, energie, identiteit)? — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:09:34`
+- **Stappen bij voedselverslaving**: Wees eerlijk tegen jezelf dat er een probleem is. → Bepaal precies welke voedingsmiddelen het probleem zijn. → Maak een plan om die volledig te laten (abstinentie). → Vertel dierbaren dat je hulp nodig hebt en vraag om zachte tolerantie, geen controle. → Overweeg feedback via een glucosemeter en professionele steun. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:31:50`
 
 ## Verwant
-[[Sleep]], [[Stress]], [[Breathwork]], [[Meditation]], [[Vitamin D]], [[Identity]], [[Circadian rhythm]], [[Loneliness]], [[Solitude]], [[Self-awareness]], [[Happiness]], [[Trauma]], [[Caffeine]], [[REM sleep]], [[Alcohol]]
+[[Stress]], [[Sleep]], [[Meditation]], [[Breathwork]], [[Vitamin D]], [[Identity]], [[Circadian rhythm]], [[Insulin resistance]], [[Insulin]], [[Ketogenic diet]], [[Continuous glucose monitor]], [[Self-awareness]], [[Loneliness]], [[Solitude]], [[Happiness]]

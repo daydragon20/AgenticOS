@@ -13,4 +13,4 @@ afleveringen: 1
 - Google miste ChatGPT omdat OpenAI RLHF (menselijke A/B-feedback achteraf) ontdekte en het succes bijna toevallig werd; zelfs briljante oprichters begrijpen niet altijd hoe krachtig hun uitvinding is. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `49:23`
 
 ## Verwant
-[[Fail fast]], [[Remote work]], [[Education]], [[Company culture]], [[Critical thinking]], [[Universal basic income]], [[Leadership]], [[Recommendation algorithm]], [[Warfare]], [[Intrapreneurship]], [[Proliferation]], [[Biosecurity]], [[Cybersecurity]], [[Healthcare]], [[Emergent behavior]]
+[[Intrapreneurship]], [[Recommendation algorithm]], [[70-20-10 rule]], [[Leadership]], [[Emergent behavior]], [[OKR]], [[Misinformation]], [[Remote work]], [[Healthcare]], [[Product-market fit]], [[Proliferation]], [[Future of work]], [[Social media]], [[Universal basic income]], [[Fail fast]]

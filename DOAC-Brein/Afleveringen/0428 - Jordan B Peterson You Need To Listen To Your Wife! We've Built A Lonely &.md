@@ -241,3 +241,24 @@ Peterson stelt dat individualisme alleen werkt op een gedeelde, bijna religieuze
 
 ## Concepten
 [[Identity]], [[Individualism]], [[Self-consciousness]], [[Loneliness]], [[Narcissism]], [[Meaning]], [[Faith]], [[Truth]], [[Marriage]], [[Cohabitation]], [[Communication]], [[Conflict avoidance]], [[Pornography]], [[Hedonism]], [[Humility]], [[Confidence]], [[Matthew principle]], [[Hypergamy]], [[Short-term mating]], [[Fertility]], [[Religion]], [[Postmodernism]], [[Suffering]], [[Grief]], [[Adventure]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Partner die je aanvult]] *(9 afl.)*
+- [[Altijd de waarheid vertellen]] *(8 afl.)*
+- [[Oordelen zonder te veroordelen]] *(2 afl.)*
+- [[Check-in over de relatie]] *(2 afl.)*
+- [[Wekelijks relatiegesprek]] *(3 afl.)*
+- [[Waarheid spreken ondanks kosten]] *(4 afl.)*
+- [[Zwijgen en vermijden verergert]] *(3 afl.)*
+- [[Vriendschap als anker]] *(3 afl.)*
+- [[Vragen en gesprek bij relatieconflict]] *(3 afl.)*
+- [[Conflicten uitspreken]] *(3 afl.)*
+- [[Doelen delen met vertrouwden]] *(2 afl.)*
+- [[Jong leren relaties aangaan]] *(2 afl.)*
+- [[Temperament en kwetsbaarheid]] *(2 afl.)*
+- [[Stoppen met liegen]] *(2 afl.)*
+- [[Hiërarchie van identiteit]] *(2 afl.)*
+- [[Dante-model van afdaling]] *(2 afl.)*
+- [[Vruchtbaarheid wacht niet]] *(2 afl.)*
+- [[Schadelijk benaderen en losse dating]] *(2 afl.)*
+- [[Zet rekbare taken]] *(2 afl.)*

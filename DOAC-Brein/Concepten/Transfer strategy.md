@@ -15,4 +15,4 @@ afleveringen: 1
 - Klopp sprak elke dag met veel mensen en nam zelf de eindbeslissing, maar had ruzie of discussie nodig om tot een beter beeld te komen; transfers zijn een proces van velen, niet van één genie. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:41:16`
 
 ## Verwant
-[[Fatherhood]], [[Succession]], [[Authenticity]], [[Leadership]], [[Team stability]], [[Confidence]], [[Respect]], [[Discipline]], [[Failure]], [[Social media]], [[Faith]], [[Intensity]], [[Communication]], [[Dementia]], [[Team culture]]
+[[Intensity]], [[Discipline]], [[Leadership]], [[Respect]], [[Succession]], [[Burnout]], [[Confidence]], [[Team culture]], [[Individualized management]], [[Failure]], [[Authenticity]], [[Faith]], [[Fatherhood]], [[Social media]], [[Resilience]]

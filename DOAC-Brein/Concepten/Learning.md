@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 19
 ---
 # Learning
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 19 aflevering(en).*
 
 ## Hoe gasten het zien
 - Leren is een van de grootste bronnen van plezier en geld kan er niets aan versnellen. — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]]
@@ -49,7 +49,9 @@ afleveringen: 17
 - Wie een baan heeft zonder nieuw leren heeft een hoger risico op Alzheimer; blijf leren op het werk. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:53:53`
 - De waarde van een vaardigheid is het verschil: wie $50.000 verdient en kan leren een miljoen te verdienen verliest elk jaar $950.000; beoordeel opleiding naar dat verschil, niet naar wat je nu in je portemonnee hebt. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:35:13`
 - Entertainers houden aandacht vast, educators veranderen gedrag; educatie is tijd kopen omdat je ervaring van anderen consumeert. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:38:50`
+- Cocaine of meth zorgt voor groei van dopamineneuronen (arborisatie), maar een rat in een complex doolhof krijgt dat ook; met meth-voorbehandeling groeit er niets extra: drugs kapen leren en neuroplasticiteit. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:26:24`
+- Snelst leren door te leren van de allerbesten in plaats van hoogleraren zonder praktijk; Robbins interviewde 50 financiele toppers en 13 private-equity-toppers. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:34:24`
 - Jongeren moeten agents leren; wie het doet is veel productiever. Met een smartphone of bibliotheek-pc is geen vraag onbeantwoord, maar je moet tijd nemen om te lezen en betere vragen te stellen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `43:08`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Relationships]], [[Happiness]], [[Communication]], [[Exercise]], [[Work-life balance]], [[Entrepreneurship]], [[Career]], [[Motivation]], [[Resilience]], [[Purpose]], [[Hiring]], [[Creativity]], [[Vulnerability]]
+[[Leadership]], [[Parenting]], [[Relationships]], [[Exercise]], [[Happiness]], [[Communication]], [[Resilience]], [[Hiring]], [[Work-life balance]], [[Entrepreneurship]], [[Career]], [[Motivation]], [[Social media]], [[Creativity]], [[Purpose]]

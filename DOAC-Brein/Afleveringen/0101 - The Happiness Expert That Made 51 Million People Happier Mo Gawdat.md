@@ -221,3 +221,22 @@ Geluk volgt een voorspelbare vergelijking: hoe je de gebeurtenissen in je leven 
 
 ## Concepten
 [[Happiness]], [[Happiness equation]], [[Expectations]], [[Neuroplasticity]], [[Gratitude]], [[Acceptance]], [[Control]], [[Cognitive distortion]], [[Inner voice]], [[Present moment]], [[Resilience]], [[Grief]], [[Unconditional love]], [[Ambition]], [[Negativity bias]], [[Artificial intelligence]], [[AI ethics]], [[Algorithm]], [[Mindfulness]], [[Personal responsibility]], [[Masculine and feminine energy]], [[Stoicism]], [[Social media]], [[Relationships]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Geluksvergelijking werkelijkheid min verwachting]] *(6 afl.)*
+- [[Dankbaar beginnen aan de dag]] *(4 afl.)*
+- [[Ambitie versus onzekerheid]] *(3 afl.)*
+- [[Vaste dankbaarheidsmomenten]] *(3 afl.)*
+- [[Afstand nemen van je brein]] *(2 afl.)*
+- [[Prikkels en invloedloze onderwerpen mijden]] *(3 afl.)*
+- [[Selectief met controle en maxima]] *(3 afl.)*
+- [[Happiness flowchart]] *(2 afl.)*
+- [[Onvermijdelijke AI-ontwikkelingen]] *(3 afl.)*
+- [[Negatief nieuws vervormt je brein]] *(3 afl.)*
+- [[Vrienden vallen af door carrière]] *(3 afl.)*
+- [[AI als ongeziene beslisser]] *(3 afl.)*
+- [[Vragen bij negatieve gedachten]] *(2 afl.)*
+- [[Ambitie los van verwachting]] *(2 afl.)*
+- [[Eraser-test]] *(2 afl.)*
+- [[Wat de cultuur belooft]] *(2 afl.)*
+- [[Overdreven eigenschappen slaan om]] *(2 afl.)*

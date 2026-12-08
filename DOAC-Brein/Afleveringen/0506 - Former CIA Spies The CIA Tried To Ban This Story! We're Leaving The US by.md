@@ -232,3 +232,17 @@ De Bustamantes vertellen hoe ze, na een tip van een bondgenoot over een mol in d
 
 ## Concepten
 [[Espionage]], [[Counterintelligence]], [[Double agent]], [[Compartmentalization]], [[Need to know]], [[Surveillance detection]], [[Elicitation]], [[Counter-elicitation]], [[Tradecraft]], [[Cell model]], [[Operational security]], [[Privacy]], [[Head trash]], [[Box breathing]], [[Stress management]], [[Validation seeking]], [[Nationalism]], [[Political polarization]], [[Gridlock]], [[Living in the present]], [[Hiring]], [[Ownership]], [[Rationalization]], [[Trust]], [[Geopolitics]], [[Risk assessment]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Ademen tegen acute stress]] *(7 afl.)*
+- [[Moeilijke gesprekken aangaan]] *(5 afl.)*
+- [[Stel geluk niet uit]] *(4 afl.)*
+- [[Crisisplan met partner]] *(2 afl.)*
+- [[Aanwezig zijn en signalen volgen]] *(2 afl.)*
+- [[Vier tellen in, vier uit]] *(2 afl.)*
+- [[Basis trouw blijven in dal]] *(2 afl.)*
+- [[Niet wachten tot later]] *(2 afl.)*
+- [[Pester en verhoor aanpakken]] *(2 afl.)*
+- [[Niet blind vertrouwen]] *(2 afl.)*
+- [[Kort antwoorden en stilte laten]] *(2 afl.)*
+- [[Apparaten onveilig veronderstellen]] *(2 afl.)*

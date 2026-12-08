@@ -175,3 +175,16 @@ Jada vertelt hoe het gemis van een ouder die haar prioriteit maakte, haar naar d
 
 ## Concepten
 [[Childhood trauma]], [[Addiction]], [[Defense mechanisms]], [[Survival mode]], [[Depression]], [[Suicide]], [[Grief]], [[Love languages]], [[Codependency]], [[Martyrdom]], [[Perfectionism]], [[Validation]], [[Surrender]], [[Psychedelics]], [[Authenticity]], [[Vulnerability]], [[Conflict resolution]], [[Intimacy]], [[Mental health stigma]], [[Friendship]], [[Resentment]], [[Therapy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Aanwezigheid tonen aan partner]] *(3 afl.)*
+- [[Geluk niet bij partner zoeken]] *(3 afl.)*
+- [[Steun zoeken bij tegenslag]] *(4 afl.)*
+- [[Perfectionisme als zelftwijfel]] *(2 afl.)*
+- [[Emoties niet onderdrukken]] *(2 afl.)*
+- [[Comfortzone en harde buitenkant]] *(2 afl.)*
+- [[Offer met verwachting vergiftigt]] *(2 afl.)*
+- [[Suïcidale gedachten niet alleen dragen]] *(2 afl.)*
+- [[Nee zeggen en op tijd sorry]] *(2 afl.)*
+- [[Onbewust gedrag in relatie]] *(2 afl.)*
+- [[Overgave aan een grotere macht]] *(2 afl.)*

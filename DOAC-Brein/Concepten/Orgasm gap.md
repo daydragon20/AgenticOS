@@ -37,4 +37,4 @@ afleveringen: 4
 - **Eerst zij, dan hij**: Geef haar een orgasme met oraal, vingers of vibrator. → Ga daarna over op geslachtsgemeenschap. → Laat hem klaarkomen aan het eind. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `14:30`
 
 ## Verwant
-[[Communication]], [[Responsive desire]], [[Monogamy]], [[Spontaneous desire]], [[Body image]], [[Menopause]], [[Clitoris]], [[Foreplay]], [[Initiation]], [[Pelvic floor]], [[Pornography]], [[Compliment sandwich]], [[Dopamine]], [[Consent]], [[Relationship]]
+[[Communication]], [[Responsive desire]], [[Menopause]], [[Initiation]], [[Spontaneous desire]], [[Foreplay]], [[Body image]], [[Monogamy]], [[Clitoris]], [[Pornography]], [[Pelvic floor]], [[Parenting]], [[Infidelity]], [[Performance anxiety]], [[Childhood experiences]]

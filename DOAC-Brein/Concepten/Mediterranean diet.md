@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Mediterranean diet
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Plantaardig, peulvruchten, volkoren, weinig bewerkt, vlees en suiker; samenhang met betere hersenuitkomsten. — [[0323 - The Brain Professor Popular Treat Now Considered Deadlier Than Smoking!,]]
@@ -15,6 +15,7 @@ afleveringen: 9
 - Hele granen, peulvruchten, groente, fruit, vooral vis, weinig rood vlees en zoetigheid; verbetert endotheelfunctie en seksuele functie. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]]
 - Plantaardig, vezelrijk, olijfolie; gekoppeld aan 30-35% minder overgangsklachten in studies. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]]
 - Plantaardig, vers en seizoensgebonden eten met gezonde oliën; Li noemt zijn variant 'MediterrAsian'. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
+- Meest bestudeerde eetpatroon, gekoppeld aan minder erectiele disfunctie en gezonde testosteron. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]]
 
 ## Advies
 - **Verbeter je voeding als eerste verdedigingslinie als je stemming niet goed is en je een junkfooddieet eet.** — In de SMILES-trial gaf een dergelijk dieet ongeveer driemaal meer remissie van ernstige depressie. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `54:15`
@@ -31,6 +32,7 @@ afleveringen: 9
 - **Verbeter je eetpatroon in de overgang (meer plantendiversiteit, vezels, Mediterraan).** — Mogelijk 30-35% minder symptomen. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:52:11`
 - **Stop met eten bij ongeveer 80% vol.** — Overeten versnelt veroudering en veroorzaakt ontsteking. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:17:22`
 - **Eet Mediterraans-Aziatisch (MediterrAsian).** — Duurzaam, lekker en gezond; goed volgehouden eetpatroon. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:15:15`
+- **Eet mediterraan, rijk aan vezels, noten en kleurrijk fruit.** — Minder erectiele disfunctie, betere bloedvaten en minder vet dat testosteron omzet in oestrogeen. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `18:27`
 
 ## Inzichten
 - In de SMILES-trial, de eerste gerandomiseerde studie die dieet als behandeling van ernstige depressie gebruikte, gaf een mediterraan volwaardig dieet met rood vlees, vis, bladgroente, bessen, olijfolie en eieren ongeveer driemaal meer remissie dan de standaardzorg. De deelnemers aten daarvoor een junkfooddieet. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `53:44`
@@ -44,6 +46,7 @@ afleveringen: 9
 - Een gezonder, Mediterraan-achtig eetpatroon (meer plantendiversiteit en vezels) gaf in een Zoe-subgroep van 12-18 weken 35% minder overgangsklachten, zonder controlegroep; RCT's met Mediterraan dieet laten ongeveer 30% zien. ⚠️ — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:52:11`
 - Trendy diëten zijn doorgaans kortetermijnoplossingen die je niet kunt volhouden; een duurzame, lekkere manier van eten werkt beter. Li kiest een plantaardig-voorwaarts Mediterraans-Aziatisch (MediterrAsian) patroon: vers, seizoensgebonden, gezonde oliën. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:13:11`
 - Japanners leven lang mede doordat ze niet te veel eten (hara hachi bu: stop bij 80% vol). Overeten versnelt veroudering en veroorzaakt ontsteking. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:16:19`
+- Vezels worden korte-keten-vetzuren die bloedvaten beschermen en metabole gezondheid verbeteren, wat erecties helpt; overgewicht verhoogt het risico op seksuele disfunctie. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `19:59`
 
 ## Protocollen
 - **Mosconi's persoonlijke menopauze-voorbereiding**: Eet voedzaam en mediterraan met veel antioxidanten → Beweeg regelmatig op matige intensiteit → Zorg voor slaaphygiëne en neem decaf → Verminder stress → Vermijd plastic en andere toxines (glas in de keuken, gefilterd huiswater) → Laat regelmatig medische controles doen → Overweeg op het juiste moment hormoontherapie (nog niet besloten) — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `52:10`
@@ -52,4 +55,4 @@ afleveringen: 9
 - **Vijf eetprincipes van Berry**: Vind een eetpatroon dat plezier geeft en duurzaam is. → Eet langzamer, kauw meer, eet niet laat en gebruik een eetvenster van 10-12 uur. → Ga terug naar de basis: veel vezels, volkoren, fruit, gezonde oliën zoals olijfolie, een gebalanceerd bord. → Bekijk voeding samen met slaap, stress en beweging. → Ontzeg jezelf niets; denk aan wat je kunt toevoegen. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:33:27`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Dopamine]], [[Added sugar]], [[Ultra-processed food]], [[Cholesterol]], [[Dementia]], [[Alcohol]], [[Social connection]], [[Alzheimer's disease]], [[Hormone replacement therapy]], [[Menopause]], [[Stress]], [[Visceral fat]], [[Depression]]
+[[Sleep]], [[Dopamine]], [[Exercise]], [[Stress]], [[Added sugar]], [[Cholesterol]], [[Ultra-processed food]], [[Dementia]], [[Social connection]], [[Alzheimer's disease]], [[Alcohol]], [[Loneliness]], [[Menopause]], [[Hormone replacement therapy]], [[Satiety]]

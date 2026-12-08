@@ -185,3 +185,9 @@ Drie vrouwen met verschillende feministische visies debatteren of de seksuele re
 
 ## Concepten
 [[Sexual revolution]], [[Agency]], [[Autonomy]], [[Emotional freedom]], [[Hookup culture]], [[Sociosexuality]], [[Attachment]], [[Emotional regulation]], [[Daycare]], [[Maternal feminism]], [[Oxytocin]], [[Vasopressin]], [[Manosphere]], [[Gender roles]], [[Birth rate]], [[Pornography]], [[Chivalry]], [[Narcissism]], [[Guilt]], [[Dual income]], [[Educational gender gap]], [[Parental leave]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Porno en het brein]] *(3 afl.)*
+- [[Toestemming om te genieten]] *(2 afl.)*
+- [[Vrijheid met structuur]] *(2 afl.)*
+- [[Eerste drie jaar aanwezig]] *(2 afl.)*

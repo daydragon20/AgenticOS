@@ -32,4 +32,4 @@ afleveringen: 2
 - **Weerstand klein maken (podcast-voorbeeld)**: Schrijf alle redenen op waarom het niet kan. → Noem je droomgast en zoek wie daaraan voorafgaat tot je bij je buurman uitkomt. → Interview de buurman 20 minuten en speel het voor 20 mensen. → Of start 100 dagen een blog onder een pseudoniem. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `27:32`
 
 ## Verwant
-[[Artificial intelligence]], [[Perfectionism]], [[Creativity]], [[Self-reliance]], [[Habit]], [[Cynicism]], [[Meaning]], [[Involvement]], [[Career]], [[Courage]], [[Intent]], [[Hope]], [[Gratitude]], [[Forgiveness]], [[Independence]]
+[[Artificial intelligence]], [[Perfectionism]], [[Parenting]], [[Courage]], [[Habit]], [[Career]], [[Positivity]], [[Meaning]], [[Sin]], [[Cynicism]], [[Independence]], [[Self-awareness]], [[Talent]], [[Ownership mindset]], [[Intent]]

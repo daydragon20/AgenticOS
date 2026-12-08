@@ -68,4 +68,4 @@ afleveringen: 13
 - **Challenge network opbouwen**: Merk wie je al durft te corrigeren. → Vertel hen dat ze deel uitmaken van je challenge network en leg uit wat dat is. → Zeg dat eerlijkheid de hoogste vorm van loyaliteit is en dat je ze nodig hebt. → Bekritiseer jezelf hardop en benoem je tekortkomingen om het veilig te maken. → Vraag om advies voor de toekomst in plaats van feedback. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `1:05:16`
 
 ## Verwant
-[[Leadership]], [[Parenting]], [[Career]], [[Resilience]], [[Mental health]], [[Growth mindset]], [[Social media]], [[Communication]], [[Feedback]], [[Dopamine]], [[Trauma]], [[Empathy]], [[Loneliness]], [[Habit formation]], [[Curiosity]]
+[[Leadership]], [[Parenting]], [[Career]], [[Resilience]], [[Mental health]], [[Feedback]], [[Growth mindset]], [[Social media]], [[Communication]], [[Trauma]], [[Dopamine]], [[Empathy]], [[Loneliness]], [[Habit formation]], [[Curiosity]]

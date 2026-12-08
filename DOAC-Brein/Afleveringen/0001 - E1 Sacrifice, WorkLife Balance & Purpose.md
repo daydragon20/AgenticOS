@@ -80,3 +80,8 @@ Ondernemer of CEO zijn is geen glamoureus succesverhaal maar vraagt enorme opoff
 
 ## Concepten
 [[Sacrifice]], [[Calm within the chaos]], [[Work-life balance]], [[Hard work]], [[Loneliness]], [[Quality of relationships]], [[Fear of commitment]], [[Purpose]], [[Materialism]], [[Responsibility for employees]], [[Belief]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Contact houden met naasten]] *(3 afl.)*
+- [[Eerlijk jezelf bevragen over ondernemen]] *(2 afl.)*
+- [[Zoek de echte hefboom achter geld]] *(2 afl.)*

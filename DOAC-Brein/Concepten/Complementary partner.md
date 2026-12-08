@@ -16,4 +16,4 @@ afleveringen: 1
 - Vind uit waar je slecht in bent: Cuban is slordig met details en ging partnerschappen aan met detailgerichte mensen (Martin Woodall, Todd Wagner, Dr. Osmanski) die zijn vaardigheden aanvullen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:15:03`
 
 ## Verwant
-[[Sales]], [[Profitability]], [[People skills]], [[Productivity]], [[Autonomy]], [[Wealth]], [[Company culture]], [[Career]], [[Private credit]], [[Critical thinking]], [[Debt bubble]], [[Fame]], [[Insecurity]], [[Cash reserve]], [[Analytics]]
+[[Compound interest]], [[Meme stock]], [[Parenting]], [[Skill development]], [[Wealth]], [[Career]], [[Motivation]], [[Leadership style]], [[Diversification]], [[Market bubble]], [[Self-awareness]], [[Interest rate]], [[Innovation]], [[Latency]], [[Intelligence]]

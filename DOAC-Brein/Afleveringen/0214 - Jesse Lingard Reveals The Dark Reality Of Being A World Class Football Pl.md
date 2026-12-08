@@ -136,3 +136,11 @@ Lingard vertelt hoe een jeugd met een zeer strenge opa, een moeder met chronisch
 
 ## Concepten
 [[Depression]], [[Mental health stigma]], [[Emotional expression]], [[Man management]], [[Trust]], [[Organizational culture]], [[Winning mentality]], [[Criticism]], [[Social media]], [[Alcohol]], [[Parenting]], [[Resilience]], [[Narcissism]], [[Family support]], [[Entrepreneurship]], [[Career transition]], [[Happiness]], [[Self-questioning]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Praten met vertrouwden]] *(7 afl.)*
+- [[Alcohol niet als medicijn]] *(5 afl.)*
+- [[Vragen stellen in plaats van praten]] *(5 afl.)*
+- [[Online reacties niet lezen]] *(4 afl.)*
+- [[Verdoving werkt tot het niet meer werkt]] *(3 afl.)*
+- [[Warmte met grens combineren]] *(2 afl.)*

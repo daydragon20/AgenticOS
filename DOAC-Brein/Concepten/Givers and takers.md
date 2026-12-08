@@ -23,4 +23,4 @@ afleveringen: 2
 - Naar Adam Grant: iedereen is giver, taker of matcher. Takers komen nergens, matchers ruilen een op een, en givers die niet op een tegenprestatie letten bouwen goodwill die zich opstapelt en worden het meest succesvol. — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `53:43`
 
 ## Verwant
-[[Resilience]], [[Risk taking]], [[Execution]], [[Challenge network]], [[Brainwriting]], [[Procrastination]], [[Birth order]], [[Learned industriousness]], [[Regret]], [[Disagreeable giver]], [[Idea promotion]], [[Growth mindset]], [[Habit formation]], [[Psychological safety]], [[Child prodigy]]
+[[Resilience]], [[Execution]], [[Feedback vs advice]], [[Risk taking]], [[Learned industriousness]], [[Tempered radical]], [[Birth order]], [[Idea promotion]], [[Originality]], [[Team culture]], [[Growth mindset]], [[Brainwriting]], [[Delayed gratification]], [[Psychological safety]], [[Impostor syndrome]]

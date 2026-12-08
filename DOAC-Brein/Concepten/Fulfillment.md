@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Fulfillment
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hard werken aan vaardigheden voor een doel dat spannend en eervol is, waarmee je jezelf en anderen dient. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]]
@@ -21,8 +21,10 @@ afleveringen: 3
 - Bilyeu heeft in 46 jaar nooit het gevoel gehad de beste in iets te zijn, maar de jacht erop is een van de spannendste ritten van zijn leven; business is het enige spel dat je tot je dood kunt spelen. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `1:08:16`
 - Strava kan fysiologische vooruitgang meten (lagere rusthartslag, fitness score), maar plezier en betekenis nog niet; Horvath vindt dat het echte doel. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `30:08`
 - Voldoening is de optelsom van wat je elke dag doet: actief zijn en aardig zijn voor de mensen die je belangrijk zijn én voor vreemden. De grote pieken zijn belangrijk, maar wie je bent wordt bepaald door het dagelijkse. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `01:22:34`
+- Er is een wetenschap van succes en een kunst van vervulling; je hebt beide nodig, en succes zonder vervulling is falen. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:05:09`
+- Voldoening is een kunst en verschilt per persoon, net als een Rothko-schilderij dat voor de een een rood vlak is en voor de ander een rijke ervaring; ontdek wat jou vervult. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:48:51`
 - Bij streven naar grootsheid vier je nauwelijks wat je bereikt; direct na een prijs vloog hij door naar de volgende opname. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:00:12`
 - Tevredenheid en streven botsen: wie grootsheid najaagt zegt nooit dat de honger gestopt is; hij is blij maar niet voldaan. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:07:00`
 
 ## Verwant
-[[Storytelling]], [[Forgiveness]], [[Self-belief]], [[Self-awareness]], [[Resilience]], [[Consistency]], [[Relationships]], [[Hedonic adaptation]], [[Detachment]], [[Striving]], [[Affirmations]], [[Neuroplasticity]], [[Trust]], [[Victimhood]], [[Personal responsibility]]
+[[Resilience]], [[Self-awareness]], [[Storytelling]], [[Social media]], [[Self-belief]], [[Focus]], [[Forgiveness]], [[Meaning]], [[Consistency]], [[Leadership]], [[Relationships]], [[Identity]], [[Parenting]], [[Skill acquisition]], [[Meditation]]

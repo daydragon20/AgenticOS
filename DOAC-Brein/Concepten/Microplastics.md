@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 10
 ---
 # Microplastics
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Plastic deeltjes uit omgeving en voedsel; genoemd als een van de chemische zorgen rond zaadkwaliteit. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]]
@@ -12,6 +12,9 @@ afleveringen: 7
 - Plasticdeeltjes uit verpakkingen, kleding en bakjes die zich ophopen in organen, ook de hersenen, en daar ontsteking en oxidatieve stress geven. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]]
 - Plasticdeeltjes in voedsel die in lichaam en brein belanden en samenhangen met ontsteking. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]]
 - Kleine plastic deeltjes (nanoplastics zijn het kleinst en gevaarlijkst) die via voedsel en drank binnenkomen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
+- Spector had hoge niveaus van kleine deeltjes uit de lucht; de gezondheidsimpact is volgens hem nog onzeker. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
+- Plastic deeltjes uit verpakkingen en keukengerei die in voedsel terechtkomen; kleine nanoplastics worden door de darm opgenomen. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]]
+- Deeltjes in water, stof en kleding, aangetroffen in zaadballen en penisweefsel; effect op hormonen is dosisafhankelijk en nog onzeker. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]]
 - Deeltjes die in hersenen, placenta, moedermelk en teelballen zijn gevonden en toxinen afgeven. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 - Deeltjes die volgens de gast ROS veroorzaken en de mitochondrien beschadigen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 
@@ -26,6 +29,12 @@ afleveringen: 7
 - **Drink losse thee in plaats van uit theezakjes.** — Theezakjes kunnen microplastics afgeven; smaaktheeën bevatten vaak kunstmatige smaakstoffen. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `37:55`
 - **Vermijd hete drank uit papieren wegwerpbekers en thee uit theezakjes.** — Plasticvoering en plastic theezakjes geven microplastics en BPA, vooral bij hitte. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:25:38`
 - **Eet veel oplosbare, fermenteerbare vezel.** — Dierstudies tonen dat vezel microplastics inkapselt; ook goed voor het microbioom. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:28:44`
+- **Beperk plastic en filter water.** — Voorzichtigheidsprincipe; bewijs voor schade is niet beslecht. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:21:24`
+- **Gebruik geen zwart plastic en geen hete of zure voeding in plastic.** — Zwart plastic bevat brandvertragers; hitte en zuur verhogen uitloging. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `55:25`
+- **Vervang plastic spatels en antiaanbakpannen door hout, roestvrij staal of gietijzer.** — Teflon/PFAS en plastic lekken in voedsel bij verhitting. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:01:09`
+- **Gebruik een blender met roestvrijstalen kan.** — Wrijving geeft veel meer microplastics. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:03:16`
+- **Gebruik een omgekeerde-osmosefilter en vul mineralen aan.** — Filtert micro- en nanoplastics en chemicaliën, maar ook sporenelementen. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:06:22`
+- **Beperk contact met hormoonverstorende plastics zonder er stress van te krijgen.** — Ftalaten, BPA en PFAS verlagen testosteron; stress zelf helpt ook niet. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `45:22`
 - **Zorg voor gefilterd water en beperk blootstelling aan forever chemicals en microplastics.** — Deze stoffen beschadigen de oxidatieve fosforylering volgens de gast. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:29:05`
 
 ## Inzichten
@@ -46,10 +55,17 @@ afleveringen: 7
 - Papieren afhaalbekers hebben een plasticvoering; hitte versnelt afgifte van microplastics en chemicalien. Een klassieke studie vond dat verhitting BPA 55 keer meer naar drank liet lekken. Theezakjes met plastic polymeren geven duizenden microplastics per milliliter thee. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:24:06`
 - Een nieuwe Franse studie vond meer microplastics in water in glazen flessen dan in plastic flessen (verf op de dop bladdert af), maar de deeltjes zijn groter en daarmee waarschijnlijk minder goed opneembaar; nanoplastics zijn het gevaarlijkst, omdat ze de darm en de bloed-hersenbarriere kunnen passeren. Dit is nog niet bevestigd. ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:26:40`
 - Oplosbare, fermenteerbare vezel vormt in de darm een viskeus gel dat microplastics inkapselt en zo opname voorkomt; we nemen toch maar 1-2% op. Dit komt uit dierstudies; bij mensen is het nog niet aangetoond. ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:28:44`
+- Spector zat in de hoogste 20% voor microplastics in het bloed, vooral de kleine deeltjes uit de lucht van decennia fietsen in Londen; of microplastics echt schadelijk zijn is volgens hem nog niet opgelost. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:20:53`
+- Zwart plastic is vaak gemaakt van gerecycled elektronica met broomhoudende brandvertragers die in eten lekken; hitte en zure of pittige voeding versnellen het uitlekken van plastic. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `55:25`
+- Glazen flesjes bevatten in een studie meer microplastics (grote deeltjes uit de verf van het deksel) dan plastic, maar grote deeltjes worden nauwelijks opgenomen, terwijl plastic flessen veel nanoplastics en BPA/ftalaten afgeven; de gast kiest dus glas. ⚠️ — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `58:33`
+- Wrijving van een plastic blenderonderdeel geeft ordes van grootte meer microplastics af; een roestvrijstalen versie voorkomt dit. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:03:47`
+- Een omgekeerde-osmosefilter verwijdert micro- en nanoplastics, BPA en ftalaten, maar ook sporenelementen; aanvullen via multivitamine of mineraaldruppels is dan zinvol. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:06:22`
+- Ftalaten, BPA en PFAS uit plastic en antiaanbaklagen bootsen oestrogeen na en verlagen testosteronproductie; microplastics zijn zelfs in zaadballen en penisweefsel gevonden. Hoeveel effect het heeft is nog onzeker. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `45:22`
 - Hormoonverstorende stoffen zoals plastics, ftalaten (cosmetica, verpakking), BPA, PFAS en microplastics (gevonden in placenta, moedermelk en 100% van onderzochte teelballen volgens de host) verlagen de vruchtbaarheid; ook warmte, obesitas en roken spelen mee. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:14:12`
 
 ## Protocollen
 - **Veilig verwarmen van eten**: Gebruik een glazen bakje → Haal de deksel eraf of laat ruimte tussen eten en deksel → Vul het bakje niet tot de rand — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:06:39`
+- **Plastic uit de keuken halen**: Gooi zwart plastic en plastic spatels weg → Zet hete en zure producten (saus, ketchup, mosterd) in glas → Gebruik pannen zonder antiaanbaklaag en een roestvrijstalen blender → Kies glazen of papieren verpakking voor afhaaleten → Plaats een omgekeerde-osmosefilter en vul mineralen aan → Vermijd kassabonnen en blikvoedsel — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `55:25`
 
 ## Verwant
-[[Exercise]], [[Cancer]], [[Mitochondria]], [[Alcohol]], [[Endocrine disruptor]], [[Sleep]], [[Ketosis]], [[Fertility]], [[Sperm count]], [[Obesity]], [[GLP-1]], [[Somatic mutation theory]], [[Warburg effect]], [[Glutamine]], [[Stress]]
+[[Sleep]], [[Exercise]], [[Mitochondria]], [[Cancer]], [[Endocrine disruptor]], [[Ketosis]], [[Inflammation]], [[Testosterone]], [[Alcohol]], [[Stress]], [[Glutamine]], [[Fertility]], [[Gut microbiome]], [[Intermittent fasting]], [[Polyphenols]]

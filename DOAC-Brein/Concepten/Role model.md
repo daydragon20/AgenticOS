@@ -69,4 +69,4 @@ afleveringen: 12
 - White zegt dat je bij een zware jeugd wel rolmodellen had: iedereen om je heen is een rolmodel, ook als negatief voorbeeld. Hij zag zijn drinkende familieleden en koos de andere richting. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `03:36`
 
 ## Verwant
-[[Resilience]], [[Work ethic]], [[Grief]], [[Authenticity]], [[Mental health]], [[Leadership]], [[Childhood trauma]], [[Masculinity]], [[Purpose]], [[Depression]], [[Social media]], [[Happiness]], [[Team building]], [[Therapy]], [[Exercise]]
+[[Resilience]], [[Work ethic]], [[Grief]], [[Authenticity]], [[Mental health]], [[Leadership]], [[Childhood trauma]], [[Masculinity]], [[Purpose]], [[Social media]], [[Happiness]], [[Depression]], [[Team building]], [[Therapy]], [[Exercise]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Echte veerkracht is een aangeboren biologisch vermogen om je aan te passen, te herstellen en te groeien, en heeft stress nodig om zich te tonen. Toxische veerkracht is productiviteit koste wat het kost en door bedrijven misbruikt ('je bent veerkrachtig, neem nog een project'). Echte veerkracht is grenzen respecteren, rust nemen en zelfcompassie. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `17:11`
 
 ## Verwant
-[[Popcorn brain]], [[Time blocking]], [[Hustle culture]], [[Expressive writing]], [[Exercise]], [[Diaphragmatic breathing]], [[Resilience rule of two]], [[Delayed stress reaction]], [[Media diet]], [[MOST goal]], [[Loneliness]], [[Emotional eating]], [[Doomscrolling]], [[Amygdala]], [[Microbiome]]
+[[Multitasking]], [[Emotional eating]], [[Therapeutic presence]], [[Stress]], [[Self-efficacy]], [[Parasympathetic nervous system]], [[Delayed stress reaction]], [[Loneliness]], [[Expressive writing]], [[Brain drain]], [[Burnout]], [[Gut-brain axis]], [[Fight or flight]], [[Amygdala]], [[Media diet]]

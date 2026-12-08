@@ -52,4 +52,4 @@ afleveringen: 11
 - **Vijf minuten visualisatie en dankbaarheid**: Wees helder over wat je wilt → Visualiseer het als waar: zie, voel, proef, hoor → Geef dankbaarheid voor die uitkomst, minimaal 5 minuten — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:58:10`
 
 ## Verwant
-[[Resilience]], [[Purpose]], [[Gratitude]], [[Authenticity]], [[Boundaries]], [[People pleasing]], [[Happiness]], [[Leadership]], [[Communication]], [[Trauma]], [[Parenting]], [[Social media]], [[Relationships]], [[Mental health]], [[Regret]]
+[[Resilience]], [[Purpose]], [[Gratitude]], [[Boundaries]], [[Authenticity]], [[People pleasing]], [[Happiness]], [[Leadership]], [[Communication]], [[Trauma]], [[Parenting]], [[Relationships]], [[Social media]], [[Mental health]], [[Regret]]

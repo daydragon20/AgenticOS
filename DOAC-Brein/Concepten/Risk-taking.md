@@ -21,4 +21,4 @@ afleveringen: 3
 - Zijn grootste kracht en zwakte zijn hetzelfde: als hij overtuigd is, kan hij zich volledig committeren, maar hij kan alternatieven blokkeren en gewonde mensen achterlaten door zijn zekerheid. Als vader moet hij ook risico blijven nemen en nieuwe dingen leren. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:56:56`
 
 ## Verwant
-[[Social media]], [[Mental health]], [[Communication]], [[Conflict resolution]], [[Depression]], [[Growth mindset]], [[Success]], [[Exercise]], [[Confidence]], [[Grief]], [[Happiness]], [[Independence]], [[Parenting]], [[Self-awareness]], [[Resilience]]
+[[Social media]], [[Mental health]], [[Communication]], [[Independence]], [[Confidence]], [[Growth mindset]], [[Success]], [[Happiness]], [[Depression]], [[Conflict resolution]], [[Exercise]], [[Grief]], [[Parenting]], [[Self-awareness]], [[Resilience]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - **Creëren voor consumeren**: Pauzeer voordat je je telefoon pakt, vooral 's ochtends. → Vraag: wat wil ik nu creëren? → Kies een creatieve daad (maaltijd, wandeling, schrijven, een vriend een bericht). → Ga daarna pas consumeren. — [[0184 - World Leading Life Coach 3 Steps To Figuring Out ANYTHING You Want Marie]] `01:24:38`
 
 ## Verwant
-[[Attachment style]], [[Quitting]], [[Can't vs won't]], [[Imago therapy]], [[Creativity]], [[Priorities]], [[Procrastination]], [[Figureoutable mindset]], [[Childhood trauma]], [[Time stress]], [[Authenticity]], [[Multi-passionate]], [[Workaholism]], [[Expansive vs contracted]], [[Wanting to want]]
+[[Imago therapy]], [[Attachment style]], [[Ten-year test]], [[Figureoutable mindset]], [[Imposter syndrome]], [[Multi-passionate]], [[Burnout]], [[Action]], [[Childhood trauma]], [[Risk aversion]], [[Workaholism]], [[Authenticity]], [[Social media]], [[Can't vs won't]], [[Quitting]]

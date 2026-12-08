@@ -16,4 +16,4 @@ afleveringen: 1
 - Volgens Williamson zijn kinderen van eenoudergezinnen vooral voor jongens problematisch: slechtere onderwijs- en werkuitkomsten, terwijl meisjes er minder last van lijken te hebben. Zijn waarschuwing: bedenk vooruit, je hebt minder tijd dan je denkt. ⚠️ — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `1:26:00`
 
 ## Verwant
-[[Trade-offs]], [[Dating apps]], [[Self-confidence]], [[Fear of failure]], [[Learning by teaching]], [[Authenticity]], [[Young male syndrome]], [[Tall girl problem]], [[Embodiment]], [[Hypergamy]], [[Social skills]], [[Loneliness]], [[Opportunity cost]], [[Self-trust]], [[Regret]]
+[[Fear of failure]], [[Status]], [[Discipline]], [[Young male syndrome]], [[Embodiment]], [[Motivation]], [[Social skills]], [[Loneliness]], [[Imposter syndrome]], [[Learning by teaching]], [[Relationships]], [[Authenticity]], [[Morning routine]], [[Gender differences]], [[Tall girl problem]]

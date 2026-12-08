@@ -20,4 +20,4 @@ afleveringen: 1
 - Succes en geluk vallen soms samen maar zijn niet hetzelfde; het grootste mythe is dat meer geld, betere baan, mooiere auto geluk zijn. Niemand leert op school of thuis de vaardigheid geluk; het is een vaardigheid die je kunt oefenen. — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]] `1:04:12`
 
 ## Verwant
-[[Affirmations]], [[Junk happiness]], [[Locus of control]], [[Perspective taking]], [[Trauma]], [[Behavior change]], [[Career]], [[Victimhood]], [[Social connection]], [[Micro stress dose]], [[Vitamin D]], [[Loneliness]], [[Morning routine]], [[Self-compassion]], [[Stress threshold]]
+[[REM sleep]], [[Alignment]], [[Career]], [[Stress]], [[Self-awareness]], [[Habit stacking]], [[Micro stress dose]], [[Loneliness]], [[Social connection]], [[Perspective taking]], [[Morning routine]], [[Trauma]], [[Vitamin D]], [[Motivation wave]], [[Behavior change]]

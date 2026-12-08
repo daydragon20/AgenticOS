@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Optimism
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Je eigen verantwoordelijkheid om hoop te vinden en te creëren dat het voorbijgaat. — [[0071 - Extremely Honest Q&A]]
 - Een onverwoestbaar geloof dat er altijd een weg is; het was Holly's batterij en het trok mensen mee. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]]
 - Geloven dat goede dingen waarschijnlijk gebeuren, anders dan hoop (alleen willen dat iets gebeurt). — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]]
+- Natuurherstel is mogelijk: tijgers, bultruggen en ozon laten zien dat omkeren kan. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]]
 
 ## Advies
 - **Pas bij tegenslag acceptatie, optimisme en actie toe, in die volgorde.** — Ontkenning, pessimisme en inactiviteit zijn een tweede, vrijwillige verlies. — [[0071 - Extremely Honest Q&A]] `01:33`
@@ -35,9 +36,10 @@ afleveringen: 5
 - Ongeveer 30% van optimisme is genetisch (tweelingstudies); de rest is te beinvloeden. Seligman liet pessimisten van interpretatiestijl veranderen, met effect op welzijn en gezondheid. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `57:59`
 - Kansen komen constant voorbij, maar je herkent ze niet als je niet klaar bent of denkt dat je het niet verdient; je mentale staat bepaalt of je ze ziet. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:06:22`
 - Een gesloten, nauwe attitude (iedereen is vijandig) creëert die werkelijkheid; een open, expansieve attitude ziet kansen en schept daardoor betere omstandigheden. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:08:27`
+- Optimisme is gerechtvaardigd door successen: tijgers (van 100.000 in 1900 naar 3.000, nu 5-6.000), bultruggen (van ~130.000 naar 1.000 en terug), bald eagles en het ozongat. ⚠️ — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:41:26`
 
 ## Protocollen
 - **Seligman's interpretatiestijl-training**: Bij succes: vraag wat jij hebt gedaan of welke eigenschap dit veroorzaakte. → Bedenk hoe die eigenschap ook op andere gebieden en in de toekomst helpt. → Bij tegenslag: zoek omstandigheden (druk, ziekte, ander voorstel) in plaats van een permanente eigenschap. → Neem toch verantwoordelijkheid, maar maak het niet blijvend. — [[0211 - No.1 Neuroscientist Age 30 to 50 Will Be Your Unhappiest, Here's How To F]] `58:30`
 
 ## Verwant
-[[Gratitude]], [[Resilience]], [[Identity]], [[Self-awareness]], [[Happiness]], [[Entrepreneurship]], [[Confidence]], [[Motivation]], [[Hedonic adaptation]], [[Depression]], [[Envy]], [[Imposter syndrome]], [[Addiction]], [[Relationships]], [[Creativity]]
+[[Resilience]], [[Gratitude]], [[Self-awareness]], [[Relationships]], [[Identity]], [[Purpose]], [[Happiness]], [[Entrepreneurship]], [[Motivation]], [[Confidence]], [[Imposter syndrome]], [[Hedonic adaptation]], [[Envy]], [[Addiction]], [[Depression]]

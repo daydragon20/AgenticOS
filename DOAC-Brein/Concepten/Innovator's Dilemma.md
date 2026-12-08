@@ -21,4 +21,4 @@ afleveringen: 3
 - Het Innovator's Dilemma-argument (nieuwe technologie begint slechter, zoals de auto) wijst hij af: er is nu geen kleine startende markt, maar de geballeerde aandacht en geld van elke overheid en wetenschapper; het is niet te vergelijken met 1900. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `22:20`
 
 ## Verwant
-[[Creativity]], [[Happiness]], [[Dopamine]], [[Career]], [[Lifespan]], [[Mindfulness]], [[Thinking]], [[Public speaking]], [[Rejection]], [[Focus]], [[Failure]], [[Artificial intelligence]], [[Nuclear energy]], [[Cancel culture]], [[Resilience]]
+[[Happiness]], [[Creativity]], [[Career]], [[Risk taking]], [[Purpose]], [[Diet]], [[Authenticity]], [[Drugs]], [[Flow state]], [[Focus]], [[Community]], [[Trade-offs]], [[Childhood]], [[Meaning]], [[Discipline]]

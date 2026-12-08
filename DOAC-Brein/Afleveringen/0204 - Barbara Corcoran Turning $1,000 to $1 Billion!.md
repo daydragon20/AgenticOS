@@ -199,3 +199,14 @@ Corcoran legt uit hoe een armoedig, druk gezin met tien kinderen, dyslexie en ee
 
 ## Concepten
 [[Imposter syndrome]], [[Dyslexia]], [[Self-talk]], [[Motivation]], [[Entrepreneurship]], [[Team building]], [[Company culture]], [[Servant leadership]], [[Individualized management]], [[Firing]], [[Negativity]], [[Praise]], [[Hiring]], [[Competitive advantage]], [[Incumbent disruption]], [[Systems]], [[Publicity]], [[Resilience]], [[Victim mentality]], [[Investing in founders]], [[Ambition]], [[Underdog advantage]], [[Emotional intelligence]], [[Conflict resolution]], [[Gender bias]], [[Work-life balance]], [[Parental influence]], [[Addiction]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Sta steeds weer op]] *(4 afl.)*
+- [[Terugvechten en doorgaan]] *(3 afl.)*
+- [[Wed op mensen en jezelf]] *(2 afl.)*
+- [[Oprecht specifiek compliment]] *(2 afl.)*
+- [[Leren boven loon]] *(2 afl.)*
+- [[Zwakke plekken invullen]] *(2 afl.)*
+- [[Plezier en vriendschap in teams]] *(2 afl.)*
+- [[Energievreters snel verlaten]] *(2 afl.)*
+- [[Sit-down tussen partijen]] *(2 afl.)*

@@ -197,3 +197,18 @@ Genezen en loslaten is mogelijk, ook van oude emoties die zich als patronen in d
 
 ## Concepten
 [[Vipassana]], [[Meditation]], [[Equanimity]], [[Craving]], [[Impermanence]], [[Self-awareness]], [[Radical honesty]], [[Emotional regulation]], [[Healing]], [[Self-love]], [[Identity]], [[Distraction]], [[Screen time]], [[Trauma]], [[Emotional maturity]], [[Relationship]], [[Dating]], [[Addiction]], [[Delegation]], [[Perfectionism]], [[Compassion]], [[Dissatisfaction]], [[Compassionate design]], [[Shame]], [[Happiness]], [[Expectation]], [[Productivity]], [[Vulnerability]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dagelijks mediteren]] *(7 afl.)*
+- [[Blijven mediteren bij een drukke geest]] *(6 afl.)*
+- [[Eigen aandeel in een conflict]] *(5 afl.)*
+- [[Perfectie bestaat niet]] *(4 afl.)*
+- [[Ambitie zonder schaamte]] *(3 afl.)*
+- [[Vipassana en stiltretraite]] *(2 afl.)*
+- [[Drie plus één partnercriteria]] *(2 afl.)*
+- [[Diepere problemen aanpakken]] *(2 afl.)*
+- [[Eerlijk over hoe je je voelt]] *(2 afl.)*
+- [[Ruimte maken tegen afleiding]] *(2 afl.)*
+- [[Delegeer wie in plaats van hoe]] *(2 afl.)*
+- [[Voorwaarden voor werkplezier]] *(2 afl.)*
+- [[Dating als trechter]] *(2 afl.)*

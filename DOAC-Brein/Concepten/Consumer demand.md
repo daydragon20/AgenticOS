@@ -13,4 +13,4 @@ afleveringen: 1
 - Uygur: werknemers zijn ook klanten. Wall Street ziet dit niet; als tientallen miljoenen werkloos worden is er niemand meer die de producten koopt. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `22:58`
 
 ## Verwant
-[[Humanoid robot]], [[Energy grid]], [[Middle-out economics]], [[Universal basic income]], [[Mixed economy]], [[Oil price]], [[Campaign finance]], [[Populism]], [[Income inequality]], [[Interregnum]], [[Hiring]], [[Strait of Hormuz]], [[Capitalism]], [[Geopolitics]], [[Trickle-down economics]]
+[[Unemployment]], [[Drone warfare]], [[Robotics]], [[Trickle-down economics]], [[Socialism]], [[Midterm elections]], [[Data center]], [[Campaign finance]], [[Capitalism]], [[Middle-out economics]], [[Oil price]], [[Regulation]], [[Geopolitics]], [[Income inequality]], [[Interregnum]]

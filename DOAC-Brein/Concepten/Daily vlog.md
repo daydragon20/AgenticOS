@@ -16,4 +16,4 @@ afleveringen: 1
 - Vloggen had de ultieme verfijning van reality-tv kunnen worden (zonder producers ertussen), maar werd gecorrumpeerd door view count en sensatiezucht. Uit de as komen nu niche-kanalen en micro-creators die succes hebben. — [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]] `1:40:23`
 
 ## Verwant
-[[Fearlessness]], [[Creativity]], [[Luck]], [[Privilege]], [[Hustle]], [[High agency]], [[Authenticity]], [[Fame]], [[Parenting]], [[Compounding]], [[Failure]], [[Social media]], [[Plan B]], [[Persistence]], [[Self-efficacy]]
+[[Parenting]], [[Self-efficacy]], [[Privilege]], [[Patience]], [[Persistence]], [[Fearlessness]], [[Luck]], [[Compounding]], [[Burnout]], [[Originality]], [[Failure]], [[Management]], [[Authenticity]], [[Fame]], [[Social media]]

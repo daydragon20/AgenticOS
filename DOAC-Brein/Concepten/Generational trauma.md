@@ -22,4 +22,4 @@ afleveringen: 3
 - Zijn vader had mogelijk onverwerkte oorlogs-PTSS (nooit gediagnosticeerd), wat Caudwell in latere jaren van vrienden van zijn vader hoorde; hij combineert respect voor zijn vader met kritiek op diens behandeling. — [[0124 - Phones 4u Founder The Pain Of Becoming A Billionaire John Caudwell]] `03:39`
 
 ## Verwant
-[[Work-life balance]], [[Ego]], [[Resilience]], [[Empathy]], [[Mental health]], [[Purpose]], [[Love language]], [[Online harassment]], [[Trust]], [[Codependency]], [[Contentment]], [[Independence]], [[Workaholism]], [[Parenting]], [[Stereotyping]]
+[[Work-life balance]], [[Empathy]], [[Ego]], [[Resilience]], [[Mental health]], [[Purpose]], [[Parenting]], [[Independence]], [[Money]], [[Trust]], [[Stereotyping]], [[Self-awareness]], [[Imposter syndrome]], [[Online harassment]], [[Failure]]

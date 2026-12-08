@@ -19,4 +19,4 @@ afleveringen: 1
 - **Counter-elicitation bij verhoor**: Mirror houding en gebaren van de ondervrager. → Beperk je tot de gevraagde informatie en antwoord kort. → Zwijg tot de volgende vraag, ook bij lange stilte. → Blijf rustig, rep je niet naar de uitgang na de vrijlating. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:38:01`
 
 ## Verwant
-[[Counterintelligence]], [[Elicitation]], [[Cell model]], [[Trust]], [[Head trash]], [[Box breathing]], [[Ownership]], [[Stress management]], [[Espionage]], [[Risk assessment]], [[Rationalization]], [[Nationalism]], [[Hiring]], [[Political polarization]], [[Tradecraft]]
+[[Risk assessment]], [[Living in the present]], [[Compartmentalization]], [[Need to know]], [[Double agent]], [[Head trash]], [[Trust]], [[Stress management]], [[Nationalism]], [[Ownership]], [[Rationalization]], [[Elicitation]], [[Espionage]], [[Counterintelligence]], [[Hiring]]

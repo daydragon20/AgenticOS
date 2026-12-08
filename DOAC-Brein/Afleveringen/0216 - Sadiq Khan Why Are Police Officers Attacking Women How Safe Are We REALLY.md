@@ -183,3 +183,13 @@ Sadiq Khan vertelt hoe zijn migrantenachtergrond en werkethiek hem vormden en wa
 
 ## Concepten
 [[Public health approach to crime]], [[Role model]], [[Work ethic]], [[Work-life balance]], [[Mental fitness]], [[Remote work]], [[Depression]], [[Grief]], [[Online abuse]], [[Islamophobia]], [[Terrorism response]], [[Authenticity]], [[Collective responsibility]], [[Emotion vs logic]], [[Police reform]], [[Public service]], [[Air quality]], [[Mentoring]], [[Ambition]], [[Family support]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Geen haat of wraak]] *(4 afl.)*
+- [[Jonge talenten begeleiden]] *(3 afl.)*
+- [[Werk en gezin combineren]] *(2 afl.)*
+- [[Opladen naast veeleisend werk]] *(2 afl.)*
+- [[Plan plezier in]] *(2 afl.)*
+- [[Mentale gezondheid bewaken]] *(2 afl.)*
+- [[Blijf kalm in een crisis]] *(2 afl.)*
+- [[Rouwen en anderen helpen]] *(2 afl.)*

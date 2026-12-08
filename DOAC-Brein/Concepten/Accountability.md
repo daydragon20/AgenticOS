@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 29
+afleveringen: 30
 ---
 # Accountability
 
-*Komt voor in 29 aflevering(en).*
+*Komt voor in 30 aflevering(en).*
 
 ## Hoe gasten het zien
 - In zijn bedrijf wil hij eigenaarschap zonder paniek of straf, en mensen die problemen oplossen voordat ze ze melden. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -25,6 +25,7 @@ afleveringen: 29
 - Iemand die je volgt (bijvoorbeeld een trainer die foto's van je maaltijden wil) helpt je gedrag vol te houden. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]]
 - Bedrijven zijn aansprakelijk voor wat hun algoritmes spreiden, niet voor wat gebruikers plaatsen. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
 - De A in FACE RIPS: machtige mensen en AI-bouwers kunnen niet ter verantwoording worden geroepen. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
+- Anderen vertellen wat je gaat doen zodat het ongemakkelijk wordt om niet te leveren. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]]
 - Hij neemt eigen verantwoordelijkheid en weigert hersentrauma, depressie of zijn vader als excuus te gebruiken. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 
 ## Advies
@@ -57,6 +58,7 @@ afleveringen: 29
 - **Combineer verantwoording met empathie als je jezelf of anderen coacht.** — Alleen verantwoording leidt tot een drilsergeant en onwaarheid; alleen empathie leidt tot geen verandering. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `13:42`
 - **Beweeg regelmatig en zoek iemand die je verantwoordelijk houdt.** — Lichaam en geest zijn verbonden; externe accountability houdt je op koers. — [[0357 - Secret Agent Send Your Children To A Village! How To Detect A Lie Instant]] `1:04:58`
 - **Verspreid niets als je niet zeker weet dat het waar is, zeker als het tot geweld kan aanzetten.** — Wie veel bereik heeft draagt verantwoordelijkheid, zoals een hoofdredacteur. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `1:32:24`
+- **Maak van een doel een concrete actie met datum en verantwoording.** — Motivatie is waardeloos zonder actie; externe of interne druk houdt je aan het doel. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `38:44`
 - **Neem verantwoordelijkheid zonder je achter excuses te verschuilen.** — Het is zijn eigen keuze geweest. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `47:54`
 
 ## Inzichten
@@ -138,6 +140,7 @@ afleveringen: 29
 - **Herstel na bedrog (disclosure en herstelwerk)**: Vertel je partner alles, ook de tien jaar oude zaken. → Beantwoord elke vraag eerlijk in therapie (disclosure). → Zeg niet alleen sorry maar doe het werk en draag de gevolgen. → Blijf bij je partner tot echte vergeving en vertrouwen terugkomen. — [[0138 - Terry Crews How My Porn Addiction Nearly Ended My Marriage]] `37:48`
 - **Gesprek met een ex over de relatie**: Wacht tot de breuk wat is gezakt → Bel en bied eerst excuses aan → Vraag hoe zij jou in de relatie zagen → Luister en zeg alleen dankjewel → Bekijk wat bij je raakt en neem verantwoordelijkheid zonder beschuldiging — [[0230 - Simon Sinek Opens Up About His Struggle with Loneliness, Love, Dating!]] `48:57`
 - **Vier stappen om een patroon te veranderen**: Raak je bewust van het patroon en de overtuiging onder de gedachte (50 procent van de strijd) → Gerichte aandacht: noteer elke keer wat de beslissing was en wat het gevolg → Bewuste oefening: oefen het nieuwe gedrag in echte situaties, ook als het eerst maar half lukt → Verantwoording: vriend, coach, actiebord of professional — [[0284 - No.1 Neuroscientist Why You Should Always Look Into Someone’s Left Eye! &]] `1:04:54`
+- **Doel met accountability**: Kies een kwantificeerbaar doel (bijv. een 10K lopen). → Zet een herinnering voor morgen en een controlemoment over 30 dagen. → Vertel het aan 10 mensen zodat het gênant wordt om niet door te zetten. → Zet vooraf de dingen klaar die slagen helpen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `38:44`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Communication]], [[Trauma]], [[Self-awareness]], [[Parenting]], [[Purpose]], [[Happiness]], [[Relationships]], [[Motivation]], [[Sleep]], [[Vulnerability]], [[Therapy]], [[Loneliness]], [[Mental health]]
+[[Leadership]], [[Communication]], [[Resilience]], [[Self-awareness]], [[Trauma]], [[Parenting]], [[Purpose]], [[Happiness]], [[Vulnerability]], [[Relationships]], [[Motivation]], [[Sleep]], [[Therapy]], [[Loneliness]], [[Mental health]]

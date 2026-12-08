@@ -210,3 +210,12 @@ Buckingham stelt dat werkvreugde ontstaat als je dagelijks activiteiten doet waa
 
 ## Concepten
 [[Strengths]], [[Weakness]], [[Red threads]], [[Flow]], [[Person-job fit]], [[Employee engagement]], [[Manager]], [[Check-in]], [[Feedback]], [[Idiosyncratic rater effect]], [[Teams]], [[Burnout]], [[Psychometrics]], [[Open-ended questions]], [[Active listening]], [[Stammering]], [[Panic attack]], [[Meditation]], [[Peter principle]], [[Promotion]], [[Relationship]], [[Growth mindset]], [[Theory X and Y]], [[Love at work]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Ademhaling bij stress]] *(4 afl.)*
+- [[Angst niet verergeren]] *(2 afl.)*
+- [[Open vragen en zwijgen]] *(2 afl.)*
+- [[Minder praten, minder polijsten]] *(2 afl.)*
+- [[Weiger promotie die je wegtrekt]] *(2 afl.)*
+- [[Eigen emoties leren benoemen]] *(2 afl.)*
+- [[Liefde als lus]] *(2 afl.)*

@@ -146,3 +146,14 @@ Alex Scott vertelt voor het eerst over haar jeugd in Oost-Londen met een control
 
 ## Concepten
 [[Domestic violence]], [[Trauma]], [[Functional depression]], [[Emotional suppression]], [[Escapism]], [[Motivation]], [[Conflict resolution]], [[Resentment]], [[Therapy]], [[Alcohol]], [[Cyberbullying]], [[People pleasing]], [[Speech impediment]], [[Imposter syndrome]], [[Representation]], [[Fear of failure]], [[Loneliness]], [[Attachment style]], [[Self-awareness]], [[Success]], [[Anxiety]], [[Happiness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Redenen om in therapie te gaan]] *(8 afl.)*
+- [[Vaste tijd in de natuur]] *(3 afl.)*
+- [[Werk en leven als gesprek]] *(3 afl.)*
+- [[Onuitgesproken trauma werkt door]] *(3 afl.)*
+- [[Conflicten uitspreken]] *(3 afl.)*
+- [[Hulp vragen en geven]] *(2 afl.)*
+- [[Jezelf en je patronen bestuderen]] *(2 afl.)*
+- [[Ongewenste plekken verlaten]] *(2 afl.)*
+- [[Rol scheiden van jezelf]] *(2 afl.)*

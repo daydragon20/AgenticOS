@@ -20,4 +20,4 @@ afleveringen: 1
 - 6 januari illustreert het: een tweet riep MAGA naar Washington, een tweede tweet over Pence was de vonk die tot 'hang Mike Pence' leidde. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `55:51`
 
 ## Verwant
-[[Cyber warfare]], [[Suicide terrorism]], [[Ukraine war]], [[Firebreak]], [[Instant Thunder]], [[Inspired terrorism]], [[Emergency preparedness]], [[Escalation trap]], [[Media and government]], [[Proxy war]], [[Insurrection Act]], [[Strait of Hormuz]], [[Political violence]], [[Sunk cost fallacy]], [[Air power]]
+[[Air power]], [[Escalation trap]], [[World War III]], [[Midterm elections]], [[Lame duck Congress]], [[Transfer of power]], [[Sunk cost fallacy]], [[Checks and balances]], [[Instant Thunder]], [[Suicide terrorism]], [[Insurrection Act]], [[Decision making]], [[Ukraine war]], [[Political violence]], [[Strait of Hormuz]]

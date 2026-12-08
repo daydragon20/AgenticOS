@@ -19,4 +19,4 @@ afleveringen: 1
 - **Zelfbevestigingsoefening op kernwaarden**: Noem 2-3 waarden of eigenschappen waarvan je zegt: zonder die ben ik niet meer mezelf → Rangschik ze → Kies de belangrijkste → Schrijf een alinea over een moment waarop je die waarde uitte → Schrijf een alinea over hoe dat voelde → Doe daarna de moeilijke taak — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `31:50`
 
 ## Verwant
-[[Facial feedback]], [[Habit]], [[Depression]], [[Trust]], [[Embodied cognition]], [[Negotiation]], [[Bystander intervention]], [[Relaxation response]], [[Nudge]], [[Authenticity]], [[Culture]], [[Leadership]], [[Self-perception theory]], [[Behavioral approach system]], [[Longevity]]
+[[Surge capacity]], [[Behavioral approach system]], [[Upward spiral]], [[Habit]], [[Status]], [[Attraction]], [[Self-perception theory]], [[Stress]], [[Workplace]], [[Trust]], [[Leadership]], [[Public speaking]], [[Sense of power]], [[Imposter syndrome]], [[Posttraumatic stress disorder]]

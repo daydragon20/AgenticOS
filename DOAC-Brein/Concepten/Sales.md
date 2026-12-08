@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 22
 ---
 # Sales
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 22 aflevering(en).*
 
 ## Hoe gasten het zien
 - De kunst om anderen te overtuigen een actie te ondernemen; volgens Steven de belangrijkste vaardigheid in de wereld. — [[0071 - Extremely Honest Q&A]]
@@ -14,10 +14,12 @@ afleveringen: 20
 - Pink: we zijn allemaal in de verkoop (leiden, ouderschap, overtuigen) en de ABC's van verkoop zijn attunement, buoyancy, clarity. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]]
 - Verkoop is een toegankelijke start zonder kwalificaties; het vraagt volhouden, knockbacks verdragen en mensen begrijpen. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]]
 - Het vermogen om mensen te laten instemmen met je verzoek; ook de basis van leiderschap en marketing. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]]
+- Overtuigen en afwijzing verdragen is een kernvaardigheid voor ondernemers. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]]
 - Iemand overtuigen te kopen en hem als tevreden klant opzetten; het deel waar geld binnenkomt. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
 - Beter verkopen door perspectief, open vragen en emotionele boodschappen in plaats van scripts en kengetallen. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - Wie niet kan verkopen krijgt Emma's geld niet; het is onuitbesteedbaar en essentieel voor founders. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
 - Verkopen leren is volgens de gasten de belangrijkste overdraagbare vaardigheid. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
+- To the extent you are sold, you will sell: verkoop begint met zelf overtuigd zijn. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]]
 - Verkopen is volgens Cuban de basisvaardigheid van elke ondernemer: je kent je product, geeft om de klant en helpt hem zijn doel te bereiken. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 - Zijn deur-tot-deurverkoop gaf hem het inzicht dat angst voor ongemakkelijke gesprekken de grootste rem is. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
@@ -68,6 +70,9 @@ afleveringen: 20
 - Klanten vinden is zoals een asset werven: veel kikkers kussen, want iemand met staatsgeheimen die ze wil delen is zeldzaam. De vaardigheden (motivatie lezen, perspectief op de ander) zijn direct inzetbaar in verkoop. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:07:24`
 - Verkopers praten te veel over productvoordelen; wat klanten willen is een oplossing en iemand die helpt, en dat is de persoon die vragen stelt. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:26:40`
 - Tijd is een middel: wie niet haast heeft, heeft een voorsprong. Hij verkiest in 3 weken een $97-klant te winnen boven in 3 minuten $7-klanten, omdat je minder leads nodig hebt, beter kunt kwalificeren en later $297 en $997 kunt verkopen. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:28:14`
+- Verkopers zijn de meest overgecompenseerde mensen omdat ze afwijzing aankunnen; 99% wil dat soort publiek falen niet doorstaan. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `11:23`
+- Als je kinderen leert hoe je iets vraagt, verandert dat hun levensbaan; een selfie plus kwetsbaar bericht na een ontmoeting is moeilijk te weigeren. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `50:39`
+- Ondernemen vraagt risicodrift en verkoopvaardigheid; de meeste ondernemers zijn immigranten (70%) zonder toegang tot bedrijven. Wie toegang tot Google of JP Morgan heeft, moet daar eerst werken, want het is risicogewogen het beste platform voor vermogen. ⚠️ — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:06:11`
 - Elk bedrijf bestaat uit vijf delen: waarde creëren, marketing, verkoop, waarde leveren en financiën. Dit kader laat je elk bedrijf ontleden en vormt de basis van elk businessplan. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `00:00`
 - Marketing en verkoop zijn verschillend: marketing trekt aandacht en wekt interesse, verkoop overtuigt tot kopen en zet de klant op. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `42:39`
 - Een deel van verkoop raakt aan waardelevering: het doel is geen klant maar een tevreden klant die terugkomt. De eerste verkoop is meestal het duurst; terugkerende klanten kennen je al. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:02:01`
@@ -93,6 +98,8 @@ afleveringen: 20
 - Pitch het assessment: je zegt niet dat je kunt helpen maar dat een assessment dat uitwijst; wrijving doet mensen de dienst meer waarderen. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:51:58`
 - Verkopen is de krachtigste overdraagbare vaardigheid: partner vinden, geld ophalen en mensen overtuigen is allemaal verkopen. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `05:10`
 - Met 1.000 dollar belegd in de S&P 500 levert 10 procent maar 100 dollar op; meer waarde zit in investeren in je inkomen via cursussen of nieuwe vaardigheden, zoals een AdWords-cursus van 150 dollar bij Yang. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `33:45`
+- 'To the extent you are sold, you will sell' (Grant Cardone): verkopers die niet verkopen zijn vaak niet overtuigd van hun eigen keuze; als je ze overtuigt van de zin en de kans, verkopen ze wel. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:04:26`
+- Verkoopvoorbeeld daken: wijs een probleem aan dat de klant niet kent (schade), maak de kosten duidelijk en bied de oplossing; het helpt ook de verkoper geloven in de impact. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:08:01`
 - Verkopen leer je het best door deur-aan-deur of via callcenters: elk nee brengt je dichter bij een ja, je leert met bezwaren omgaan en snel reageren. Wie kan verkopen heeft een baan voor het leven. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `06:20`
 - Geen bedrijf is ooit zonder verkoop geslaagd; goede verkoop is iemand helpen met zijn doel, niet hem overhalen tegen zijn belang. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `06:52`
 - Wie een product kent, geeft om de klant en zijn belang begrijpt, is een goede verkoper; als je het product zelf geweldig vindt is verkopen eenvoudig. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `07:23`
@@ -109,4 +116,4 @@ afleveringen: 20
 - **Nee-telmethode in verkoop**: Bepaal je ratio, bijvoorbeeld 300 nee's per 30 ja's → Stel een dagdoel van nee's (bijvoorbeeld 900 voor 90 verkopen) → Verzamel nee's zonder je ergens aan te storen → Meet alleen volume, niet het gevoel — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:01:17`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Career]], [[Work-life balance]], [[Hiring]], [[Communication]], [[Purpose]], [[Mentorship]], [[Empathy]], [[Parenting]], [[Self-awareness]], [[Relationships]], [[Creativity]], [[Persuasion]]
+[[Leadership]], [[Resilience]], [[Communication]], [[Entrepreneurship]], [[Hiring]], [[Career]], [[Work-life balance]], [[Mentorship]], [[Purpose]], [[Empathy]], [[Parenting]], [[Self-awareness]], [[Relationships]], [[Creativity]], [[Persuasion]]

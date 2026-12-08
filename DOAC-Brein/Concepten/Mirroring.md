@@ -42,4 +42,4 @@ afleveringen: 6
 - **Synchronie opbouwen bij een ontmoeting**: Groet op afstand met dezelfde energie en gebaren → Stem kleding en houding af → Gebruik dezelfde woorden en tempo als de ander → Ga gelijktijdig zitten en leun in als de ander dat doet — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `37:39`
 
 ## Verwant
-[[Active listening]], [[Body language]], [[Negotiation]], [[Perspective]], [[Decision making]], [[Empathy]], [[Manipulation]], [[Espionage]], [[Identity]], [[Geopolitics]], [[Motivation]], [[Communication]], [[Emotion regulation]], [[Tactical empathy]], [[Trauma]]
+[[Active listening]], [[Body language]], [[Perspective]], [[Decision making]], [[Empathy]], [[Negotiation]], [[Motivation]], [[Espionage]], [[Geopolitics]], [[Identity]], [[Manipulation]], [[Communication]], [[Collaboration]], [[Guided discovery]], [[That's right]]

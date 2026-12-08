@@ -199,3 +199,16 @@ Seyfried stelt dat kanker geen genetische maar een metabole ziekte is: beschadig
 
 ## Concepten
 [[Cancer]], [[Metabolic therapy]], [[Warburg effect]], [[Mitochondria]], [[Fermentation]], [[Ketosis]], [[Glucose ketone index]], [[Glutamine]], [[Somatic mutation theory]], [[Caloric restriction]], [[Fasting]], [[Ketogenic diet]], [[Reactive oxygen species]], [[Hyperbaric oxygen therapy]], [[Glioblastoma]], [[Progression-free survival]], [[Overall survival]], [[Paradigm shift]], [[Evolutionary mismatch]], [[Obesity]], [[Exercise]], [[Microplastics]], [[Stress]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Afvallen via voeding, sport als aanvulling]] *(15 afl.)*
+- [[Stapsgewijze start met keto]] *(5 afl.)*
+- [[Tijdsgebonden eten en maaltijden overslaan]] *(5 afl.)*
+- [[Slaap, stress en vriendschap]] *(4 afl.)*
+- [[Ketonen en glucose meten]] *(4 afl.)*
+- [[Evolutionaire mismatch]] *(4 afl.)*
+- [[Tumor uithongeren via glucose en glutamine]] *(2 afl.)*
+- [[GKI als maat voor ketonenvoordeel]] *(2 afl.)*
+- [[Geen vervanging voor medisch advies]] *(2 afl.)*

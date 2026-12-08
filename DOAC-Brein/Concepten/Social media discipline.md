@@ -17,4 +17,4 @@ afleveringen: 1
 - Hij verbood zijn ouders en broers en zus in het openbaar te reageren op kritiek of speeltijd; zijn moeder moet het maar 'bidden'. Wat hij zelf doet is genoeg, hij hoeft niet bevestigd te worden. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `34:29`
 
 ## Verwant
-[[Fearlessness]], [[Work ethic]], [[Autonomy]], [[Leadership]], [[Manager relationship]], [[Media misrepresentation]], [[Stability]], [[Loyalty]], [[Parenting]], [[Criticism]], [[Growth mindset]], [[Character]], [[Recruitment]], [[Focus]], [[Respect]]
+[[Parenting]], [[Media misrepresentation]], [[Data-driven feedback]], [[Leadership]], [[Character]], [[Fearlessness]], [[Respect]], [[Family support]], [[Role balance]], [[Growth mindset]], [[Loyalty]], [[Autonomy]], [[Manager relationship]], [[Work ethic]], [[Risk and reward]]

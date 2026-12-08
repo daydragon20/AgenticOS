@@ -20,4 +20,4 @@ afleveringen: 1
 - Chirurgie voor floaters bestaat in twee vormen, maar de meeste chirurgen willen het niet doen vanwege het risico op schade. — [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]] `1:27:06`
 
 ## Verwant
-[[Presbyopia]], [[UV protection]], [[Glaucoma]], [[Myopia]], [[Diabetic retinopathy]], [[Outdoor time]], [[Retinal detachment]], [[Screen time]], [[Oxidative stress]], [[Meibomian gland dysfunction]], [[Stress]], [[Eye exam]], [[Mediterranean diet]], [[Pseudomyopia]], [[Cataract]]
+[[Mediterranean diet]], [[Screen time]], [[Omega-3]], [[Stress]], [[Red light therapy]], [[Meibomian gland dysfunction]], [[Macular degeneration]], [[Myopia]], [[Outdoor time]], [[Dry eye disease]], [[UV protection]], [[Eye exam]], [[Blue light]], [[Retinal detachment]], [[Diabetic retinopathy]]

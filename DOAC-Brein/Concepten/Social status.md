@@ -22,4 +22,4 @@ afleveringen: 1
 - Vrouwen verwachten van mannen dat ze het initiatief nemen, maar een cultuur die 'toxische mannelijkheid' benadrukt en complimenten als agressie behandelt, maakt jonge mannen schuw. Saad stelt dat meer terughoudendheid en minder 'brutale' mannen het gevolg is. ⚠️ — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `1:00:26`
 
 ## Verwant
-[[Overconfidence bias]], [[Monogamy]], [[Humor]], [[Creativity]], [[Parental investment]], [[Pornography addiction]], [[Deontological ethics]], [[Equality of outcome]], [[Inclusive fitness]], [[Compensatory choice]], [[Scientific method]], [[Purpose and meaning]], [[Social connection]], [[Self-control]], [[Anti-fragility]]
+[[Equality of outcome]], [[Overconfidence bias]], [[Theory of mind]], [[Assortative mating]], [[Free speech]], [[Humor]], [[Self-awareness]], [[Social connection]], [[Self-control]], [[Openness to experience]], [[Deontological ethics]], [[Birth order]], [[Inclusive fitness]], [[Adaptation vs exaptation]], [[Pornography addiction]]

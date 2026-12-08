@@ -148,4 +148,4 @@ afleveringen: 21
 - **Vader-ouderpaar voorbereiden voor de baby**: Leer een conflictstijl die op herstel en oplossing gericht is → Bespreek verschillen in opvoedingsstijl → Plan wie wanneer verlof opneemt en wie flexibel kan werken → Bouw een netwerk (familie, vrienden, professionals) als 'dorp' — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:20:22`
 
 ## Verwant
-[[Attachment style]], [[Resilience]], [[Active listening]], [[Therapy]], [[Mental health]], [[Communication]], [[Trauma]], [[Parenting]], [[Relationships]], [[Anxiety]], [[Authenticity]], [[Leadership]], [[Addiction]], [[Self-awareness]], [[Emotional intelligence]]
+[[Attachment style]], [[Resilience]], [[Active listening]], [[Therapy]], [[Mental health]], [[Communication]], [[Trauma]], [[Parenting]], [[Relationships]], [[Authenticity]], [[Anxiety]], [[Leadership]], [[Addiction]], [[Self-awareness]], [[Emotional intelligence]]

@@ -27,4 +27,4 @@ afleveringen: 1
 - **Een sessie waarin je voelt of iets kan werken (Rubins tegen-scherm test)**: Luister of lees het werk en let op het gevoel: leun je naar voren of leun je terug → Wil je het opnieuw horen en word je nieuwsgierig? → Speel het aan een vriend en kijk of het hem raakt → Als een eerste schets of demo het goed doet, bewaar die voor je het groot gaat uitwerken — [[0617 - How Do You Know When Your Art Is Actually Finished]] `50:47`
 
 ## Verwant
-[[Quitting]], [[Risk taking]], [[Work ethic]], [[Creativity]], [[Reset]], [[Deadline]], [[Procrastination]], [[Meditation]], [[Spirituality]], [[Point of view]], [[Comparison]], [[Self-trust]], [[Identity]], [[Indefensibility]], [[Synchronicity]]
+[[Meditation]], [[Synchronicity]], [[Risk taking]], [[Feedback]], [[Comparison]], [[Indefensibility]], [[Artificial intelligence]], [[Identity]], [[Work ethic]], [[Quitting]], [[Perfectionism]], [[Time horizon]], [[Reset]], [[Procrastination]], [[Creativity]]

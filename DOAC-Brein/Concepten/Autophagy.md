@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 13
 ---
 # Autophagy
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Cellen ruimen eigen afval op als er geen voedsel binnenkomt. — [[0079 - Russell Kane How To Build Confidence & Stay Young]]
@@ -18,6 +18,8 @@ afleveringen: 11
 - Cellulaire opruiming die ook bij een calorietekort en bij training toeneemt; vasten is niet de enige weg. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
 - Celopruiming van afval, oude en kankercellen, bevorderd door vasten. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
 - Cellen breken overbodige onderdelen af en recyclen ze, inclusief mitochondriën (mitofagie). — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
+- Cel ruimt zichzelf op; insuline remt het, lage insuline (vasten of keto) activeert het. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]]
+- Celrecycling van beschadigde eiwitten; diepe vorm (chaperone-mediated) pas na 2,5-3 dagen vasten volgens Sinclair. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]]
 
 ## Advies
 - **Skip het ontbijt en vast intermitterend.** — Autofagie ruimt oude cellen op en het geeft hem focus. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:20:51`
@@ -28,6 +30,8 @@ afleveringen: 11
 - **Richt je bij vasten op ± 16 uur zonder eten als je autofagie wilt.** — Na ± 12 uur is leverglycogeen op en begint autofagie waarschijnlijk, al is menselijk bewijs beperkt. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:00:14`
 - **Kies een vorm van vasten alleen als hulpmiddel om calorieen te beperken, niet als noodzaak.** — Autofagie komt ook bij een calorietekort en training. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:11:46`
 - **Doe af en toe een 36-uurs vasten.** — Houdt ketonen, autofagie en herstel in je routine. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `36:24`
+- **Vast eens per maand 3 dagen voor een diepe celreiniging.** — Chaperone-mediated autophagy ruimt oude en beschadigde eiwitten op en is bij dieren levensverlengend. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `1:23:14`
+- **Overweeg spermidine.** — Verlengt de levensduur van alle geteste dieren, stimuleert autofagie en vertraagt volgens hem epigenetisch informatieverlies; veilig. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `1:52:12`
 
 ## Inzichten
 - Mensen zijn volgens hem gebouwd voor vastenperioden van 16 uur tot twee dagen; na een lange nacht zonder eten is er autofagie (cellen eten eigen afval) en gaan beschadigde cellen dood; als je dan eet verstoor je dat. ⚠️ — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:20:51`
@@ -52,11 +56,14 @@ afleveringen: 11
 - Autofagie ruimt senescente cellen, afval en kankercellen; vasten verhoogt dat. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `11:52`
 - Bij knaagdieren verlengt periodiek vasten of 60%-voeding de levensduur 30% tot 100%. Goldhamer vindt dat verkeerd gelezen: niet vasten verdubbelt, maar overvoeding halveert de levensduur. ⚠️ — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `12:23`
 - Autofagie en mitofagie recyclen oude celonderdelen en geven nieuwe, efficiëntere mitochondriën; daarom voel je je na een vasten goed. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `36:56`
+- Insuline is de remmer van autophagy. In een diervoedingsstudie leefden dieren op een ketogeen dieet langer, zonder dat ze calorieën beperkten of vastten. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:14:58`
+- Een extreme vastenperiode van 2,5-3 dagen activeert chaperone-mediated autophagy, een diepere celreiniging dan de eerste 16 uur; daarna gaat het lichaam ook eiwit afbreken. ⚠️ — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `1:23:14`
 
 ## Protocollen
 - **Zes vastensoorten**: Intermittent fasting: 12-16 uur → Autofagie-vasten: 17-72 uur → Gut reset: 24 uur (eens per week of per paar weken) → Fat burner: 36 uur vasten gevolgd door 12 uur eten → Dopamine reset: 48 uur → Immune reset: 3+ dagen (waterfast) — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `19:12`
 - **Vijf vastenstijlen (Pelz)**: Intermittent fasting: 12-16 uur → Autofagie: 17-72 uur → Gut reset: 24 uur → Fat burner: 36 uur vasten, 12 uur eten → Dopamine reset: 48 uur → Immuun reset: 3 dagen water — [[0310 - The Top 7 Belly Fat Burning Hacks For 2024 That Are PROVEN To Work!]] `07:19`
 - **Fasting mimicking diet (Longo)**: Vijf dagen per maand, drie maanden achter elkaar. → Minder dan ongeveer 800 kcal per dag. → Minder dan 20 g eiwit per dag om autofagie in stand te houden. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `1:18:41`
+- **Rustig opbouwen naar later eten (intermittent fasting)**: Dag 1: sla het ontbijt over, snack halverwege de ochtend. → Na een week: eerste maaltijd pas bij de lunch. → Daarna: eerste maaltijd pas 15:00-16:00 of rond het diner. → Houd ca. 14 uur nuchter aan, de meeste dagen (ca. 5 per week). → Eenmaal per maand optioneel 3 dagen vasten voor autofagie. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `1:21:10`
 
 ## Verwant
-[[Intermittent fasting]], [[Insulin resistance]], [[Resistance training]], [[Dopamine]], [[Protein]], [[Sleep]], [[Longevity]], [[Muscle mass]], [[Cortisol]], [[Fasting]], [[Ultra-processed food]], [[Inflammation]], [[Exercise]], [[Visceral fat]], [[Gut microbiome]]
+[[Intermittent fasting]], [[Insulin resistance]], [[Protein]], [[Longevity]], [[Muscle mass]], [[Fasting]], [[Resistance training]], [[Dopamine]], [[Inflammation]], [[Sleep]], [[Exercise]], [[Visceral fat]], [[Ketosis]], [[Microbiome]], [[Cortisol]]

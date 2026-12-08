@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 50
+afleveringen: 51
 ---
 # Meditation
 
-*Komt voor in 50 aflevering(en).*
+*Komt voor in 51 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bewust aandacht richten (bij Steven op bladeren in de wind) om in het heden te zijn. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -131,6 +131,7 @@ afleveringen: 50
 - **Doe eerst je huiswerk (studie, kennis) en laat de nieuwe ideeen daarna uit de stilte komen.** — Hoffmans nieuwe ideeen komen uit de stilte, maar op basis van zijn studie. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `50:11`
 - **Doe de oefening Meet Becky om je hoofd leeg te maken.** — Op papier zie je wat onzin is (doorstrepen) en wat actie vraagt. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:29:14`
 - **Probeer, als dit niet genoeg is, een spirituele praktijk of ga naar de kerk.** — Dr. K ziet beide als opties die subjectieve ervaring kunnen oproepen die het gevoel van doel versterkt. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `3:08:34`
+- **Probeer biofeedback-meditatie met een Muse-hoofdband als je niet kunt mediteren.** — Directe feedback. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `41:23`
 - **Begin de dag met 10 ademhalingen meditatie.** — Test of je jezelf kunt organiseren; ook korte meditatie verhoogt glymfatische klaring. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:58:33`
 - **Leer transcendente meditatie of een andere meditatiepraktijk en doe die dagelijks.** — Het geeft diepte, grondt je in jezelf en bouwt op als een storting op de bank. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `23:14`
 - **Zoek een praktijk die je in jezelf grondt en doe daarbij therapie als dat past.** — Je moet eerst weten wat jij voelt voordat je kunt weten wat bij jou past. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:13:59`
@@ -275,4 +276,4 @@ afleveringen: 50
 - **Transcendente meditatie (TM) zoals Rubin het beschrijft**: Leer het van een TM-leraar; je kunt het niet uit een boek leren → Je krijgt een privémantra (geluid) die je nooit hardop zegt of deelt → Zit met gesloten ogen en werk stil met de mantra zoals geleerd → Doe minstens 20 minuten, één keer per dag, bij voorkeur twee keer: bij het opstaan en voor het avondeten — [[0617 - How Do You Know When Your Art Is Actually Finished]] `23:14`
 
 ## Verwant
-[[Sleep]], [[Gratitude]], [[Loneliness]], [[Happiness]], [[Creativity]], [[Purpose]], [[Trauma]], [[Stress]], [[Anxiety]], [[Social media]], [[Addiction]], [[Neuroplasticity]], [[Identity]], [[Relationships]], [[Grief]]
+[[Sleep]], [[Loneliness]], [[Happiness]], [[Gratitude]], [[Purpose]], [[Creativity]], [[Trauma]], [[Stress]], [[Anxiety]], [[Social media]], [[Addiction]], [[Neuroplasticity]], [[Identity]], [[Relationships]], [[Resilience]]

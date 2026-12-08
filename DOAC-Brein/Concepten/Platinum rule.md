@@ -13,4 +13,4 @@ afleveringen: 1
 - De meeste mensen behandelen hun partner volgens de gouden regel (zoals ze zelf behandeld willen worden), maar je moet de platinumregel volgen: behandel de ander zoals die behandeld moet worden. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `23:42`
 
 ## Verwant
-[[Safety and novelty]], [[Libido vs desire vs arousal]], [[Oxytocin]], [[Sex education]], [[Body image]], [[Non-monogamy]], [[Sexual biohacking]], [[Erectile tissue]], [[Pelvic floor]], [[Ejaculatory choice]], [[Yoni massage]], [[Couples therapy]], [[Mercy sex]], [[Arousal]], [[Communication]]
+[[Mercy sex]], [[Safety and novelty]], [[Libido vs desire vs arousal]], [[Expanded orgasm]], [[Non-monogamy]], [[Arousal]], [[Ejaculatory choice]], [[Oxytocin]], [[Dissociation]], [[STI testing]], [[Couples therapy]], [[Foreplay]], [[Sexual trauma]], [[Yoni massage]], [[Body image]]

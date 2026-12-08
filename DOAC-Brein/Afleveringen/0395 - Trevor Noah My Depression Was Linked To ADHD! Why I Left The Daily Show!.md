@@ -232,3 +232,25 @@ Noah vertelt hoe een jeugd in apartheid en huiselijk geweld hem hypergevoelig ma
 
 ## Concepten
 [[ADHD]], [[Depression]], [[Hyperfocus]], [[Rumination]], [[Mindfulness]], [[Therapy]], [[Trauma]], [[Hypervigilance]], [[Domestic violence]], [[Forgiveness]], [[Friendship]], [[Loneliness]], [[Belonging]], [[Community]], [[Masculinity]], [[Purpose]], [[Loss aversion]], [[Friction]], [[Self-made myth]], [[Fame]], [[Alexithymia]], [[Resilience]], [[News consumption]], [[Kintsugi]], [[Parenting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Omgaan met ADHD]] *(10 afl.)*
+- [[Redenen om in therapie te gaan]] *(8 afl.)*
+- [[Ongemakkelijke gesprekken goed ingaan]] *(7 afl.)*
+- [[Gevoelens voelen niet onderdrukken]] *(6 afl.)*
+- [[Eigen verhaal bezitten]] *(4 afl.)*
+- [[Teams bouwen en delegeren]] *(5 afl.)*
+- [[Alles opofferen aan werk]] *(3 afl.)*
+- [[Vrienden bewust kiezen]] *(3 afl.)*
+- [[Samen zijn zonder afleiding]] *(3 afl.)*
+- [[Even een minuut pauze]] *(2 afl.)*
+- [[Zeg het voor het te laat is]] *(3 afl.)*
+- [[Laatste-dag-vraag]] *(2 afl.)*
+- [[Verbinding via activiteit]] *(3 afl.)*
+- [[Eraser-test]] *(2 afl.)*
+- [[Delegeer wie in plaats van hoe]] *(2 afl.)*
+- [[Situaties vooraf doorspelen]] *(2 afl.)*
+- [[Hardop beschrijven tegen piekeren]] *(2 afl.)*
+- [[Zeg het als iets pijn deed]] *(2 afl.)*
+- [[Biologische ouders opzoeken]] *(2 afl.)*
+- [[Dankbaarheid niet afdwingen]] *(2 afl.)*

@@ -16,4 +16,4 @@ afleveringen: 1
 - Soms houden twee mensen elkaar gevangen: een moeder die haar niet-uitgaande kind voedt en zichzelf als redder ziet. Toen de moeder stopte met steunen en het niet meer aanhoorde, knapte het kind snel op. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `20:11`
 
 ## Verwant
-[[Manipulation]], [[Acceptance]], [[Friendship]], [[Cognitive load]], [[Fear-based decision making]], [[Career]], [[Adaptability]], [[Procrastination]], [[Trust]], [[Psychological reactance]], [[Security]], [[Authenticity]], [[Leadership]], [[Paralinguistics]], [[Abuse]]
+[[Predators]], [[Abuse]], [[Career]], [[Boundaries]], [[Exposure therapy]], [[Paralinguistics]], [[Security]], [[Adaptability]], [[Trust]], [[Leadership]], [[Interrogation]], [[Perspective]], [[Confidence]], [[Self-regulation]], [[Relationships]]

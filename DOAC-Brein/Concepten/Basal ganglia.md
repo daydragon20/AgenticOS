@@ -20,4 +20,4 @@ afleveringen: 2
 - Schrijven en vereenvoudigen, dagelijks herhaald, bouwt de basale ganglia en vaardigheid; Sejnowski vindt dat scholen 'rote learning' ten onrechte verwerpen, want dat is oefening en fluency in rekenen en lezen. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `43:41`
 
 ## Verwant
-[[Dopamine]], [[Sleep]], [[Question-behavior effect]], [[Habit replacement]], [[Cue]], [[New Year's resolution]], [[Thought suppression]], [[Extrinsic motivation]], [[Marshmallow experiment]], [[Goal setting]], [[Willpower depletion]], [[Intrinsic motivation]], [[Cognitive dissonance]], [[Habit loop]], [[Glycemic index]]
+[[Dopamine]], [[Sleep]], [[Willpower depletion]], [[New Year's resolution]], [[Glycemic index]], [[Stress]], [[Delayed gratification]], [[Extrinsic motivation]], [[Intrinsic motivation]], [[Thought suppression]], [[Habit replacement]], [[Cognitive dissonance]], [[Marshmallow experiment]], [[Habit loop]], [[Cue]]

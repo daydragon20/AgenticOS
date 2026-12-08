@@ -15,4 +15,4 @@ afleveringen: 1
 - Wurgen tijdens seks is bij jongeren veel gewoner geworden, vermoedelijk door porn; een ngo schat dat 2 miljoen Britse vrouwen ongewenst gewurgd zijn en dat ruwe seks tussen 2006 en 2016 tienvoudig toenam. Sommige vrouwen willen het ook (mimetisch, en vrouwen houden gemiddeld meer van gedomineerd worden), maar het is riskant met iemand die je nauwelijks kent. ⚠️ — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:31:23`
 
 ## Verwant
-[[Gender roles]], [[Monogamy]], [[Dating apps]], [[Casual sex]], [[Consent]], [[Contraception]], [[Testosterone]], [[Peer pressure]], [[Oxytocin]], [[Stepparent]], [[Marriage]], [[Hypergamy]], [[Fertility rate]], [[Parenting]], [[Sexual revolution]]
+[[Parenting]], [[Polygamy]], [[Attraction]], [[Divorce]], [[Peer pressure]], [[Gender roles]], [[Fertility rate]], [[Testosterone]], [[Consent]], [[Oxytocin]], [[Marriage]], [[Contraception]], [[Sex differences]], [[Dating apps]], [[Casual sex]]

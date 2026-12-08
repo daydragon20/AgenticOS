@@ -166,3 +166,18 @@ Een week na zijn arrestatie op het vliegveld van Atlanta (publieke dronkenschap,
 
 ## Concepten
 [[Depression]], [[Alcohol addiction]], [[Dopamine]], [[Therapy]], [[Identity loss]], [[Purpose]], [[Athlete retirement]], [[Childhood trauma]], [[Absent father]], [[Codependency]], [[CTE]], [[Impulsivity]], [[Sobriety]], [[Gambling]], [[Masculinity]], [[Honesty in relationships]], [[Resilience]], [[Financial planning]], [[Philanthropy]], [[Legacy]], [[Public shame]], [[Accountability]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*
+- [[Sociale media beperken als suiker]] *(10 afl.)*
+- [[Een verslaafde naaste helpen]] *(8 afl.)*
+- [[Situaties waarin je niet drinkt]] *(5 afl.)*
+- [[Therapie volhouden]] *(5 afl.)*
+- [[Delen hoe je je echt voelt]] *(5 afl.)*
+- [[Ochtendroutines van gasten]] *(4 afl.)*
+- [[Hulp vragen ondanks schaamte]] *(2 afl.)*
+- [[Plan je volgende stap vroeg]] *(2 afl.)*
+- [[Grenzen en voorwaarden]] *(2 afl.)*
+- [[Zelfmedicatie met alcohol]] *(2 afl.)*
+- [[Flexibel en coachbaar blijven]] *(2 afl.)*
+- [[Te druk en gezondheidsangst]] *(2 afl.)*

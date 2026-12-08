@@ -17,4 +17,4 @@ afleveringen: 1
 - De kalme, zachte stem kalmeert neurochemisch en is onwillekeurig; een vriendelijke lachende stem roept een andere reactie op. In emotionele situaties combineer je de rustige stem met een glimlach, wat samenwerking oproept. — [[0147 - FBI’s Top Hostage Negotiator The Art Of Negotiating To Get Whatever You W]] `39:50`
 
 ## Verwant
-[[Emotion regulation]], [[Trauma]], [[Oxytocin]], [[Relationship]], [[Negotiation]], [[Voice tone]], [[Reputation]], [[Drama triangle]], [[Collaboration]], [[Labeling]], [[Post-traumatic growth]], [[Loss aversion]], [[Active listening]], [[Mirroring]], [[Guided discovery]]
+[[Collaboration]], [[Guided discovery]], [[That's right]], [[Oxytocin]], [[Perspective]], [[Drama triangle]], [[Mentor advice]], [[Active listening]], [[Reputation]], [[Mirroring]], [[Trauma]], [[Voice tone]], [[Decision making]], [[Loss aversion]], [[Empathy]]

@@ -1,16 +1,18 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 6
 ---
 # Metabolic health
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het lichaam gebruikt wat je eet goed: voedsel wordt energie, bouwstof of gedeeltelijk opslag; gemeten met vijf markers. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]]
 - Gezonde bloeddruk, cholesterol, HbA1c en insuline; volgens Pelz heeft slechts 12% van de Amerikanen dit op orde. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
 - Hoe goed cellen voedsel en zuurstof omzetten in energie; slechts ongeveer 7% van de Amerikanen heeft geen metabole problemen. — [[0319 - Harvard Psychiatrist THIS Food Is Causing The Mental Health Crisis! - Chr]]
 - Hoe goed het lichaam voeding en energie verwerkt; volgens de gast is ongeveer 93% van de Amerikanen metabool ontregeld. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
+- Slecht gecontroleerde bloedsuiker en gebrekkige energievoorziening van het brein vormen samen met ontsteking de basis van dementie. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
+- Maat voor hoe goed je lichaam energie en bloedsuiker regelt; slecht bij veel buikvet en insulineresistentie. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]]
 
 ## Advies
 - **Laat je metabole gezondheid meten.** — Je kunt aan de buitenkant niet zien of je gezond bent; 88% van de Amerikaanse volwassenen scoort niet optimaal. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `32:52`
@@ -22,6 +24,7 @@ afleveringen: 4
 - **Wees bewust van wat je dagelijks eet en drinkt en kies voor hele voedingsmiddelen.** — Voeding heeft volgens de gast een effect dat gelijk is aan of sterker dan medicijnen. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:13:28`
 - **Beweeg elke dag en combineer weerstandstraining met cardio.** — Beweging bevordert metabole gezondheid en prestatie. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:15:02`
 - **Bouw je gezondheid op drie pijlers: voeding op maat, beweging en slaap.** — Zonder deze basis is alles daarbuiten tijdverspilling. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:17:37`
+- **Meet je tailleomtrek met een touwtje en vergelijk met je lengte.** — Je taille moet kleiner zijn dan de helft van je lengte; buikvet is zorgwekkender dan vet elders. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:48:36`
 
 ## Inzichten
 - Chronische ziekten zijn nauwelijks genetisch: genen veranderen niet in 100-150 jaar, maar obesitas, diabetes en hartziekte zijn in die tijd geëxplodeerd. Hartziekte was rond 1900 nagenoeg onbekend. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `05:10`
@@ -59,9 +62,16 @@ afleveringen: 4
 - Voeding op maat, zoveel mogelijk bewegen en goede slaap zijn de pijlers van gezondheid; zonder die drie is alles andere tijdverspilling. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:17:37`
 - Verwerkte producten zijn onvoorspelbaar voor je stofwisseling: je vertrouwt erop dat de fabrikant ingrediënten kiest waar jouw lichaam goed op reageert, wat volgens de gast niet gegarandeerd is. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:20:12`
 - Meer dan de helft van Amerika heeft prediabetes, 90% of meer heeft een meting die op verminderde metabole gezondheid wijst, ongeveer 68% heeft obesitas en rond 20% van de kinderen. Dit vindt de gast het bewijs dat we nooit zo ongezond waren. ⚠️ — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:22:15`
+- Er zijn twee hoofdvormen: Alzheimer (eiwitplaques en -klitten, lokale ontsteking) en vasculaire dementie (verstopte hersenslagaders, verspreid, ongeveer een derde van alle dementie). Hoge bloeddruk maakt arteriën stijver en vergroot vasculair risico. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `06:47`
+- In alle Zoe-studies meldden deelnemers eerst betere stemming, meer energie en minder honger, nog vóór veranderingen in bloed of darm. Mensen leggen zelf geen verband tussen stemming en eten. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `09:23`
+- Bij elke hersenziekte die is onderzocht speelt het immuunsysteem een rol; 40 jaar focus op serotonine en dopamine zat volgens hem op het verkeerde spoor. De kern is ontsteking gekoppeld aan stofwisseling, met slecht beheerste bloedsuiker als grote factor bij dementie. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `18:11`
+- Type 2-diabetes maakt je ongeveer vier keer zo vaak ziek aan een hersenziekte (depressie, bipolair, schizofrenie, epilepsie). — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `23:55`
+- Op een buikomtrek van meer dan de halve lichaamslengte is vet op de buik zorgwekkender dan vet op benen of armen; insulineresistentie zet vet juist op de buik. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:49:39`
+- In het VK betaalt elke belastingbetaler volgens de gast gemiddeld circa £7.000 extra per jaar voor de gevolgen van ultrabewerkt voedsel; twee derde daarvan komt door gemiste inkomsten van mensen die te ziek zijn om te werken. ⚠️ — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:46:29`
+- De gezonde levensverwachting in het VK is ongeveer twee jaar gedaald in tien jaar, terwijl de levensduur langzaam stijgt; mensen zitten tot zo'n 23 jaar aan het eind van hun leven in slechte gezondheid. De VS heeft volgens Bartlett de grootste kloof tussen health span en lifespan ter wereld. ⚠️ — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:45:58`
 
 ## Protocollen
 - **Vijf metabole markers controleren**: Meet je tailleomvang. → Laat je bloeddruk meten. → Laat nuchtere glucose bepalen. → Laat HDL-cholesterol meten. → Laat triglyceriden meten; kijk niet alleen naar LDL. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]] `32:52`
 
 ## Verwant
-[[Insulin resistance]], [[Sleep]], [[Continuous glucose monitor]], [[Fasting]], [[Resistance training]], [[Sugar]], [[Sugar addiction]], [[Dopamine]], [[Muscle mass]], [[Cortisol]], [[Ketone bodies]], [[Obesity]], [[Ultra-processed food]], [[Ketogenic diet]], [[Supplements]]
+[[Insulin resistance]], [[Sleep]], [[Continuous glucose monitor]], [[Ketogenic diet]], [[Sugar]], [[Fasting]], [[Ultra-processed food]], [[Resistance training]], [[Sugar addiction]], [[Supplements]], [[Muscle mass]], [[Dopamine]], [[Cortisol]], [[Magnesium]], [[Inflammation]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Of je moet doorzetten is deels wetenschap (asymmetrische uitkomst: je kunt eenmaal alles verliezen maar 100x winnen) en deels kunst (is het echt 100x of 10x, en ben je al verloren zonder het te weten). — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `53:09`
 
 ## Verwant
-[[Hedonic adaptation]], [[Risk taking]], [[Effort]], [[Romantic relationships]], [[Platform power]], [[Wealth]], [[Purpose]], [[Education]], [[Depression]], [[Networking]], [[Team building]], [[Co-founder]], [[Funding]], [[Fear of failure]], [[Delegation]]
+[[Parenting]], [[Wealth]], [[Status]], [[Fear of failure]], [[Platform strategy]], [[Delegation]], [[Mentorship]], [[Funding]], [[Simplicity]], [[Introversion]], [[Romantic relationships]], [[Leadership]], [[Effort]], [[Self-awareness]], [[Innovation]]

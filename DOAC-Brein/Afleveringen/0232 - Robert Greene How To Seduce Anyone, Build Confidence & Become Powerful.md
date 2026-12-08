@@ -206,3 +206,19 @@ Greene stelt dat macht in de kern een gevoel is: het besef dat je jezelf onder c
 
 ## Concepten
 [[Power]], [[Seduction]], [[Self-control]], [[Human nature]], [[Shadow]], [[Narcissism]], [[Attachment style]], [[Confidence]], [[Vulnerability]], [[Body language]], [[Mastery]], [[Neuroplasticity]], [[Apprenticeship]], [[Life's task]], [[Learning by doing]], [[Deep observation]], [[Impression management]], [[Deception]], [[Strategic thinking]], [[Resilience]], [[Empathy]], [[Gratitude]], [[Meditation]], [[Acceptance]], [[Rejection]], [[Outer-directedness]], [[Dating]], [[Charisma]], [[Depression]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Eigen narcisme erkennen]] *(4 afl.)*
+- [[Blijven mediteren bij een drukke geest]] *(6 afl.)*
+- [[Vrienden aannemen op het werk]] *(2 afl.)*
+- [[Steun zoeken bij tegenslag]] *(4 afl.)*
+- [[Een echt ambacht leren]] *(4 afl.)*
+- [[Stappen van leerlingschap]] *(3 afl.)*
+- [[Echte versus performatieve kwetsbaarheid]] *(3 afl.)*
+- [[Aandacht en lichaamstaal]] *(3 afl.)*
+- [[Moeite doen voor een date]] *(2 afl.)*
+- [[Eigen zelfbeheersingsprogramma bouwen]] *(2 afl.)*
+- [[Vertrouwen via echte prestaties]] *(2 afl.)*
+- [[Kalme lichaamshouding]] *(2 afl.)*
+- [[Starter kiest leerkansen]] *(2 afl.)*

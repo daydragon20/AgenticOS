@@ -16,4 +16,4 @@ afleveringen: 1
 - Wie vaak onderbroken wordt, heeft volgens Vinh te weinig vocale en fysieke presence. Oplossen is een fundamentele kwestie: meer volume, grotere gebaren en pauzeren terwijl je staat. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:41:51`
 
 ## Verwant
-[[Yes and technique]], [[Storytelling]], [[Filler words]], [[Small talk]], [[Pause]], [[Record and review]], [[Tonality]], [[Proxemics]], [[Rate of speech]], [[Rapport]], [[Introversion]], [[Accent]], [[Vocal foundations]], [[Public speaking]], [[Body language]]
+[[Contextual confidence]], [[Executive presence]], [[Yes and technique]], [[Vocal foundations]], [[Introversion]], [[Public speaking]], [[Rapport]], [[Tonality]], [[Storytelling]], [[Accent]], [[Pause]], [[Filler words]], [[Mirroring]], [[Social anxiety]], [[Neutral ears]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Bij een ontmoeting met de Coen-broers verknalde hij het door te veel ontzag. Mensen die iets teruggeven en tegenspreken blijken waardevoller dan mensen die slijmen, zoals Stevens kandidaat Jonah die het merk vernietigend kritiseerde. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `45:53`
 
 ## Verwant
-[[Creativity]], [[Self-reliance]], [[Habit]], [[Cynicism]], [[Meaning]], [[Career]], [[Courage]], [[Intent]], [[Hope]], [[Gratitude]], [[Forgiveness]], [[Independence]], [[Risk-taking]], [[Optionality]], [[Sin]]
+[[Parenting]], [[Courage]], [[Habit]], [[Career]], [[Positivity]], [[Meaning]], [[Sin]], [[Cynicism]], [[Resistance]], [[Independence]], [[Self-awareness]], [[Talent]], [[Ownership mindset]], [[Intent]], [[Ethics]]

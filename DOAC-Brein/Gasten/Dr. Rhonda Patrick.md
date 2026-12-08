@@ -7,6 +7,7 @@ Biomedisch wetenschapper (PhD) gespecialiseerd in veroudering, voeding en metabo
 
 ## Afleveringen
 - [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] — Ongeveer 70% van hoe je veroudert wordt bepaald door leefstijl, niet door genen
+- [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] — Rhonda Patrick introduceert 'peak span': niet alleen ziektevrij blijven (health span) maar binnen 90% van je topfunctie blijven (spieren, bot, hart-longconditie, hersenen, immuunsysteem), die rond je 25e pieken
 
 ## Belangrijkste concepten
-[[Healthspan]], [[Cardiorespiratory fitness]], [[HIIT]], [[Norwegian 4x4]], [[Lactate]], [[BDNF]], [[Hippocampus]], [[Dementia]], [[APOE4]], [[Glymphatic system]], [[Vitamin D]], [[Magnesium]], [[Triage theory]], [[Omega-3 index]], [[Omega-3]]
+[[Omega-3]], [[Ketosis]], [[Creatine]], [[Intermittent fasting]], [[Insulin resistance]], [[Microplastics]], [[Healthspan]], [[Cardiorespiratory fitness]], [[HIIT]], [[Norwegian 4x4]], [[Lactate]], [[BDNF]], [[Hippocampus]], [[Dementia]], [[APOE4]]

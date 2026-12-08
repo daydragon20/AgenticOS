@@ -16,4 +16,4 @@ afleveringen: 1
 - Big Tech noemt zijn AI-omzet vrijwel nooit en gebruikt een niet-gedefinieerde run rate; volgens Zitron zou stilzwijgen over goed nieuws juist veelzeggend zijn. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `05:13`
 
 ## Verwant
-[[Open source]], [[Job displacement]], [[Capital expenditure]], [[Critical thinking]], [[Hallucination]], [[Subsidized pricing]], [[GPU]], [[Circular financing]], [[Token]], [[Innovator's dilemma]], [[Agentic AI]], [[Dot-com bubble]], [[Venture capital]], [[Rot-com bubble]], [[Data center]]
+[[Autonomous vehicle]], [[Rot-com bubble]], [[Hallucination]], [[Dot-com bubble]], [[Data center]], [[Generative AI]], [[Token]], [[Capital expenditure]], [[Circular financing]], [[Relationships]], [[Venture capital]], [[GPU]], [[Open source]], [[Job displacement]], [[Subsidized pricing]]

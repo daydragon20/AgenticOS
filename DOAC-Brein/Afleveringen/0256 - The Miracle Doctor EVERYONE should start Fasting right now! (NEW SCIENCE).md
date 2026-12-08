@@ -284,3 +284,30 @@ Het lichaam is een zelfhelend systeem dat in de moderne wereld (suiker, toxines,
 
 ## Concepten
 [[Fasting]], [[Intermittent fasting]], [[Autophagy]], [[Ketone]], [[Metabolic switching]], [[Metabolic health]], [[Insulin resistance]], [[Blood sugar]], [[Continuous glucose monitor]], [[Dopamine]], [[Sugar addiction]], [[Cortisol]], [[Progesterone]], [[Estrogen]], [[Testosterone]], [[Menstrual cycle]], [[Hormonal hierarchy]], [[Perimenopause]], [[Menopause]], [[Hormone replacement therapy]], [[Toxins]], [[Endocrine disruptors]], [[Obesogen]], [[Microbiome]], [[Gut health]], [[Muscle mass]], [[Resistance training]], [[mTOR]], [[Circadian rhythm]], [[Vitamin D]], [[Magnesium]], [[Zinc]], [[Lymphatic system]], [[Calorie set point]], [[Evolutionary mismatch]], [[Feast-famine cycling]], [[Eating disorder]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Wachten met ontbijt]] *(11 afl.)*
+- [[Continue glucosemeter gebruiken]] *(9 afl.)*
+- [[Bloedsuiker stabiel houden]] *(8 afl.)*
+- [[Koffie slim drinken]] *(7 afl.)*
+- [[Time restricted eating]] *(5 afl.)*
+- [[Eiwit rond training]] *(7 afl.)*
+- [[Wat insulineresistentie veroorzaakt]] *(4 afl.)*
+- [[Wekelijkse 24-uursvast]] *(2 afl.)*
+- [[Leefstijl rond de menopauze]] *(2 afl.)*
+- [[Evolutionaire mismatch]] *(4 afl.)*
+- [[Overtraining verlaagt hormonen]] *(4 afl.)*
+- [[Langere vast bij stilstand]] *(2 afl.)*
+- [[Bloedsuiker bij eetstoornis of aanleg]] *(2 afl.)*
+- [[Soorten vastenmethodes]] *(3 afl.)*
+- [[Hormonale hiërarchie]] *(3 afl.)*
+- [[Suiker en zetmeel verbreken je vast]] *(3 afl.)*
+- [[48-uurs vast voor dopamine]] *(2 afl.)*
+- [[Cyclisch eten en refeeding]] *(2 afl.)*
+- [[Suiker- en vetverbrander als sportauto]] *(2 afl.)*
+- [[Vastenstijlen overzicht]] *(2 afl.)*
+- [[Eetstoornis alleen met begeleiding]] *(2 afl.)*
+- [[BPA, ftalaten en teflon]] *(2 afl.)*
+- [[Je bent geen machine]] *(2 afl.)*

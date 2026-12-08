@@ -21,4 +21,4 @@ afleveringen: 2
 - **Spullen opruimen (wekelijkse routine)**: Elke zaterdag tien dingen weggooien of weggeven → Houd alleen wat je echt waardeert → Bestel een vervanger pas als het oude bijna op is — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `48:25`
 
 ## Verwant
-[[Stress]], [[Comfort zone]], [[Purpose]], [[Anxiety]], [[Money]], [[Social connection]], [[Grief]], [[Communication]], [[Self-fulfilling prophecy]], [[Journey vs destination]], [[Building blocks]], [[Relationship]], [[Fame]], [[Mindfulness]], [[Altruism]]
+[[Purpose]], [[Social connection]], [[Anxiety]], [[Stress]], [[Comfort zone]], [[Communication]], [[Money]], [[Grief]], [[Jealousy]], [[Fear of failure]], [[Independence]], [[Loss of control]], [[Education system]], [[Preventive therapy]], [[Narrative control]]

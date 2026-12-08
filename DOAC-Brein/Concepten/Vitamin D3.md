@@ -31,4 +31,4 @@ afleveringen: 3
 - **Dagelijkse supplementen van de gast**: D3 en K2 → Omega-3 (visolie, twee capsules per dag) → Vitamine C 1 g → Inuline met FOS en kefir → Magnesium → Nattokinase circa 8.000 eenheden per dag → Sporenprobiotica (bacillus) — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:43:02`
 
 ## Verwant
-[[Insulin resistance]], [[Sleep]], [[Breathwork]], [[MTHFR]], [[ADHD]], [[COMT]], [[Methylation]], [[Catecholamine]], [[Homocysteine]], [[Grounding]], [[Cortisol]], [[Vitamin B12]], [[Fasting]], [[Circadian rhythm]], [[Toxins]]
+[[Insulin resistance]], [[Sleep]], [[Catecholamine]], [[Homocysteine]], [[Methylation]], [[MTHFR]], [[Grounding]], [[Fasting]], [[ADHD]], [[Vitamin B12]], [[Cortisol]], [[Breathwork]], [[Circadian rhythm]], [[COMT]], [[Omega-3]]

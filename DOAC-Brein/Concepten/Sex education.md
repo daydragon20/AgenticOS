@@ -55,4 +55,4 @@ afleveringen: 4
 - **Gespreksaanpak met kinderen over porno**: Begin vroeg, nog voor er een probleem is, bij taalontwikkeling met juiste lichaamsdelen. → Verwacht meerdere gesprekken in plaats van één. → Stel open vragen zoals weet je wat porno is en wat weet je ervan. → Vraag naar vrienden of kinderen op school die het kijken en wat het kind daarvan vindt. → Vraag of er vragen zijn en maak jezelf een bron. → Reageer niet beschamend, ook niet bij masturberen: leg uit dat het privé is. — [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]] `1:07:00`
 
 ## Verwant
-[[Pornography]], [[Trauma]], [[Mindfulness]], [[Arousal]], [[Communication]], [[Sex therapy]], [[Dopamine]], [[Erectile dysfunction]], [[Pelvic floor]], [[Cortisol]], [[Foreplay]], [[Body image]], [[Novelty]], [[Social support]], [[Vaginismus]]
+[[Pornography]], [[Sex therapy]], [[Arousal]], [[Mindfulness]], [[Trauma]], [[Communication]], [[Foreplay]], [[Dopamine]], [[Erectile dysfunction]], [[Cortisol]], [[Pelvic floor]], [[Body image]], [[Asexuality]], [[Performance anxiety]], [[Sexual motivation]]

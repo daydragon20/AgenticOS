@@ -21,4 +21,4 @@ afleveringen: 1
 - **Gember-kaneelthee**: Rasp een stuk verse gember ter grootte van je duim in een mok. → Voeg een theelepel kaneel toe (de strak opgerolde soort). → Giet heet water erbij en laat even trekken. → Zeef voor het drinken. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `36:32`
 
 ## Verwant
-[[Herbal medicine]], [[Echinacea]], [[Neurovascular unit]], [[Garlic]], [[Curcumin]], [[Cocoa]], [[Insulin resistance]], [[Acid reflux]], [[Rosemary]], [[Vitamin D]], [[Gut microbiome]], [[Chronic inflammation]], [[Probiotics]], [[Cholesterol]], [[Inflammation]]
+[[Echinacea]], [[Green tea]], [[Antibiotic resistance]], [[PCOS]], [[Inflammation]], [[Cardiovascular disease]], [[Insulin resistance]], [[Cocoa]], [[Probiotics]], [[Dietary diversity]], [[Herbal medicine]], [[Fasting]], [[Statin]], [[Chronic inflammation]], [[Bitters]]

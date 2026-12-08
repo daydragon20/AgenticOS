@@ -16,4 +16,4 @@ afleveringen: 1
 - Lezen op een scherm geeft slechter begrip en geheugen dan papier (screen inferiority): bij een 10-jarige komt dat overeen met het verlies van tweederde van de leesvooruitgang van een jaar. Schermen verleiden tot scannend lezen, wat ook gaat doorwerken in hoe je boeken leest. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]] `54:52`
 
 ## Verwant
-[[Anger]], [[Task switching]], [[Play]], [[Creativity]], [[Four-day work week]], [[Pre-commitment]], [[Mindfulness]], [[Flow state]], [[Surveillance capitalism]], [[Ultra-processed food]], [[Business model]], [[Attention crisis]], [[Local sleep]], [[Negativity bias]], [[Nutrition]]
+[[Attention crisis]], [[Task switching]], [[Business model]], [[Negativity bias]], [[Anger]], [[Surveillance capitalism]], [[Collective action]], [[Reading]], [[Flow state]], [[Mindfulness]], [[Attention economy]], [[Nutrition]], [[Social media]], [[Algorithm]], [[Local sleep]]

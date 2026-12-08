@@ -16,4 +16,4 @@ afleveringen: 2
 - Je hoeft niet te begrijpen waarom iets gebeurde of waarom iemand iets deed; soms is er niets te begrijpen en zit er vrijheid in loslaten en je afvragen hoe je verder beweegt. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `39:14`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Dopamine]], [[Creativity]], [[Pornography addiction]], [[Friendship]], [[Productivity]], [[Dopamine trough]], [[Catecholamines]], [[Neuroplasticity]], [[Gratitude]], [[Cold exposure]], [[Exercise]], [[Emotional regulation]], [[Prolactin]]
+[[Relationships]], [[Resilience]], [[Fear setting]], [[Meditation]], [[Abstinence]], [[Stress]], [[Motivation]], [[Prolactin]], [[Non-linear career]], [[Compassionate observer]], [[Loneliness]], [[Competition]], [[Yoga nidra]], [[Allostasis]], [[Burnout]]

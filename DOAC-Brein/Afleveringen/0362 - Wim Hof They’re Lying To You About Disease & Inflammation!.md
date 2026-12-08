@@ -165,3 +165,12 @@ Hof betoogt dat moderne mensen het contact met hun diepste lichaamssystemen (aut
 
 ## Concepten
 [[Breathwork]], [[Cold exposure]], [[Autonomic nervous system]], [[Immune system]], [[Stress]], [[Trauma]], [[Interoception]], [[Cannabinoid receptors]], [[Mindfulness]], [[Meditation]], [[Grief]], [[Intermittent fasting]], [[Personal responsibility]], [[Purpose]], [[Life force]], [[Comfort zone]], [[Hormesis]], [[Psychiatry]], [[Autoimmune disease]], [[Carbon dioxide]], [[Healthcare system]], [[Resilience]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*
+- [[Wim Hof-ademwerk]] *(2 afl.)*
+- [[Ochtendbeweging]] *(4 afl.)*
+- [[Veerkracht door hormetische stress]] *(2 afl.)*
+- [[Op tijd eerlijk praten]] *(2 afl.)*
+- [[Koude klein en rustig starten]] *(2 afl.)*
+- [[Medicatie met mate]] *(2 afl.)*

@@ -18,4 +18,4 @@ afleveringen: 1
 - Dalio leerde bij de Nixon-shock in 1971 dat markten op een onverwachte manier kunnen reageren: hij verwachtte een daling maar de markt steeg. Door geschiedenis te bestuderen (Roosevelt 1933) begreep hij dat geld printen dat effect heeft; dingen die jou nooit overkwamen zijn toch belangrijk om te kennen. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `40:07`
 
 ## Verwant
-[[Technology war]], [[Company culture]], [[Principles]], [[Radical open-mindedness]], [[Universal basic income]], [[Spirituality]], [[Diversification]], [[Pain plus reflection]], [[Geographic flexibility]], [[Hiring]], [[Meaningful work]], [[World order]], [[Radical transparency]], [[Idea meritocracy]], [[Community]]
+[[Autocracy]], [[Geographic flexibility]], [[Diversification]], [[Principles]], [[Technology war]], [[Transcendental meditation]], [[Radical open-mindedness]], [[Wealth gap]], [[Idea meritocracy]], [[Pain plus reflection]], [[Subconscious mind]], [[Leverage]], [[Geopolitics]], [[Meaningful work]], [[Universal basic income]]

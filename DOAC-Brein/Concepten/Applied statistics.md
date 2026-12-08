@@ -13,4 +13,4 @@ afleveringen: 1
 - **Lees Taleb en bestudeer toegepaste statistiek.** — AI kan je niet een voortdurende stroom gezond verstand geven bij real-time beslissingen. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:34:46`
 
 ## Verwant
-[[Keeping promises]], [[Creativity]], [[Inflation]], [[Abundance]], [[Purpose]], [[Moat]], [[Education]], [[Exercise]], [[Credibility]], [[Domain expertise]], [[Preferred stock]], [[Diversification]], [[Fiat currency]], [[Scarcity]], [[First-mover advantage]]
+[[Compound interest]], [[Status hierarchy]], [[First-mover advantage]], [[Credibility]], [[Inflation]], [[Diversification]], [[Scarcity]], [[Digital transformation]], [[Capital asset]], [[Real estate]], [[Purpose]], [[Product-market fit]], [[Failure]], [[Index fund]], [[Convertible bond]]

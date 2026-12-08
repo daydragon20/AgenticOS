@@ -226,3 +226,20 @@ Burkeman stelt dat veel van wat we doen (efficiëntie, uitstellen, altijd bezig 
 
 ## Concepten
 [[Finitude]], [[Time management]], [[Productivity]], [[Efficiency trap]], [[Procrastination]], [[Displacement activity]], [[Perfectionism]], [[Prioritisation]], [[Middling priorities]], [[Opportunity cost]], [[Focus]], [[Attention]], [[Distraction]], [[Discomfort tolerance]], [[Meaning]], [[Happiness]], [[Positive thinking]], [[Self-worth]], [[Fixed mindset]], [[Impostor syndrome]], [[Deferred happiness]], [[Mortality]], [[Radical incrementalism]], [[Patience]], [[Impatience]], [[Addiction to speed]], [[Cosmic insignificance]], [[Journaling]], [[Enoughness]], [[Ambition]], [[Passion]], [[Self-awareness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Geluk als bijproduct van betekenis]] *(5 afl.)*
+- [[Aanwezig zijn zonder telefoon]] *(6 afl.)*
+- [[Geluk niet najagen]] *(3 afl.)*
+- [[Begin voordat je klaar bent]] *(3 afl.)*
+- [[Deadline en einddatum]] *(3 afl.)*
+- [[Afstand van internet en e-mail]] *(3 afl.)*
+- [[Ongemak bij werk dat ertoe doet]] *(2 afl.)*
+- [[Druk om gevoelens te benoemen]] *(2 afl.)*
+- [[Eén stap tegelijk]] *(2 afl.)*
+- [[Bespaarde tijd gaat verloren]] *(2 afl.)*
+- [[Volgende fysieke actie]] *(2 afl.)*
+- [[Weinig dingen kiezen]] *(2 afl.)*
+- [[Onvolmaakt beginnen]] *(2 afl.)*
+- [[Kosten bij elke ja]] *(2 afl.)*
+- [[Veel kleine risico's met lage inzet]] *(2 afl.)*

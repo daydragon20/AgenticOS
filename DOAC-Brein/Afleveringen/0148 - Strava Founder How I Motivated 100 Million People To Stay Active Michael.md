@@ -194,3 +194,16 @@ Horvath laat zien dat betekenis, motivatie en een duurzaam bedrijf voortkomen ui
 
 ## Concepten
 [[Community]], [[Consistency]], [[Competition]], [[Work-life balance]], [[Burnout]], [[Long-term thinking]], [[Silicon Valley exit]], [[Product-market fit]], [[Friction]], [[Subscription]], [[Remote work]], [[Hybrid work]], [[Company culture]], [[Belonging]], [[Grief]], [[Meaning]], [[Identity]], [[Relationships]], [[Storytelling]], [[Leadership]], [[Layoffs]], [[Entrepreneurship]], [[Gamification]], [[Fulfillment]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Elke dag één klein ding]] *(4 afl.)*
+- [[Ruimte om te verwerken]] *(4 afl.)*
+- [[Consistentie als doel]] *(4 afl.)*
+- [[Contact houden met naasten]] *(3 afl.)*
+- [[Identiteit in relatie of merk]] *(3 afl.)*
+- [[Vragen voor band en ideeen]] *(3 afl.)*
+- [[Ochtendvraag over bijdragen]] *(3 afl.)*
+- [[Leunen op naasten]] *(2 afl.)*
+- [[Pendel tussen balans en commitment]] *(2 afl.)*
+- [[Geen passie of doel lenen]] *(2 afl.)*
+- [[Vertrouwen herstellen en delegeren]] *(2 afl.)*

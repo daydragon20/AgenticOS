@@ -29,4 +29,4 @@ afleveringen: 9
 - De host citeert The Courage to Be Disliked: je trauma bepaalt niet je leven, maar je gebruikt wat gebeurde om een doel van nu te bereiken, zoals aandacht of sympathie van je moeder; slachtofferschap kan zo verslavend worden. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `1:51:34`
 
 ## Verwant
-[[Communication]], [[Parenting]], [[Marketing]], [[Loneliness]], [[Trauma]], [[Authenticity]], [[Empathy]], [[Masculinity]], [[Happiness]], [[Resilience]], [[Creativity]], [[Negotiation]], [[Validation]], [[Leadership]], [[Boundaries]]
+[[Communication]], [[Parenting]], [[Marketing]], [[Loneliness]], [[Authenticity]], [[Trauma]], [[Empathy]], [[Resilience]], [[Happiness]], [[Masculinity]], [[Boundaries]], [[Leadership]], [[Validation]], [[Anxiety]], [[Negotiation]]

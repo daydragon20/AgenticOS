@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 15
 ---
 # Heart rate variability
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - De wisselende tijd tussen opeenvolgende hartslagen; een teken dat het lichaam zich goed kan reguleren en een venster op het autonome zenuwstelsel. Whoop gebruikt het voor herstel (Recovery) en slaap. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]]
@@ -20,6 +20,7 @@ afleveringen: 14
 - Variatie tussen hartslagen als maat voor het evenwicht tussen sympathisch en parasympathisch zenuwstelsel. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
 - Maat voor hart- en mentale gezondheid; verbetert met trage uitademing. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
 - Variatie in hartslag per ademhaling; lage HRV wijst op slecht werkende nervus vagus. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
+- Maat voor vegetatieve balans; kan sterk stijgen met vagusnerfstimulatie. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]]
 - Variatie in hartslag door vertraging bij uitademing; deliberate uitademingen kunnen HRV verhogen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 
 ## Advies
@@ -37,6 +38,7 @@ afleveringen: 14
 - **Slaap voldoende en volg je slaapmetrics.** — Slechts ± 2% heeft het kortslaapgen; slechte slaap verhoogt insuline, cortisol en trek in koolhydraten. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:50:36`
 - **Stop met alcohol of beperk het om je HRV te verbeteren.** — Het zien van je eigen data motiveert blijvende gedragsverandering. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:52:18`
 - **Doe de 15-seconden-ademhaling bij stress of paniek.** — Verhoogt de parasympathische tonus en hartslagvariabiliteit en kalmeert direct. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:03:54`
+- **Wees kritisch bij vagusnerfstimulatie en kies geloofwaardige bronnen.** — Mogelijk breed voordeel voor HRV en ontsteking, maar de meeste online claims zijn onzin. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `48:12`
 - **Rust na late training af met lange uitademing en een warme douche.** — Cortisol daalt en je kerntemperatuur zakt, wat helpt slapen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `27:22`
 - **Gebruik de fysiologische zucht om snel stress te verlagen.** — Direct lagere hartslag en stress; was het meest effectief in de studie. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `49:01`
 
@@ -72,6 +74,7 @@ afleveringen: 14
 - Grounding (blote voeten in zee, beek of zand), reizen naar plekken met levendigheid en psychedelica verhogen volgens haar eigen ervaring haar HRV. ⚠️ — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:52:57`
 - Een trage uitademing (twee keer zo lang uit als in) verhoogt de parasympathische tonus, verbetert hartslagvariabiliteit en kalmeert vrijwel direct, zodat je bij paniek geen Xanax nodig hebt. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:03:54`
 - De nervus vagus loopt vooral naar de darm; herstel van de darm verbetert de hartslagvariabiliteit en zorgt dat het lichaam na stress kan herstellen. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:25:57`
+- Een vriend (voormalig militair) die met ademhaling, koud en meditatie maar 10 tot 15% HRV-winst haalde, verdrievoudigde zijn HRV in 2 tot 4 weken met vagusnerfstimulatie. ⚠️ — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `47:42`
 - In een eigen Stanford-studie (Spiegel, Balaban, Cell Reports) met ongeveer 100 mensen verbeterde 5 minuten per dag de stemming en verlaagde de fysiologische sigh het meest van meditatie, box breathing en cyclische hyperventilatie; één sigh vertraagt direct de hartslag. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `49:01`
 - HRV omhoog door deliberate uitademingen overdag; cyclische hyperventilatie geeft veel adrenaline maar weinig cortisol. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `53:44`
 
@@ -80,6 +83,7 @@ afleveringen: 14
 - **15-seconden-adem**: Adem 8 seconden in. → Houd 1,5 seconde vast. → Adem 4 seconden uit. → Houd 1,5 seconde vast. → Herhaal vier keer. — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:17:42`
 - **Gepolariseerd trainingsprotocol voor HRV**: 2-3 keer per week zone 5 (maximale inspanning). → 200-300 minuten per week zone 2 (~60% max. hartslag). → Krachttraining enkele keren per week. → Breek zittijd elk half uur tot uur met 5 minuten bewegen. — [[0313 - The Fitness Scientist Even A Little Alcohol Is Hurting Your Health!, Late]] `1:27:05`
 - **15-seconden-ademhaling**: Adem 4 seconden diep in met je buik (diafragmatisch). → Houd 1,5 seconde vast. → Pauzeer kort en adem 8 seconden uit. → Houd 1,5 seconde vast en herhaal; uitademing is twee keer zo lang als inademing. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:03:54`
+- **Vagusnerfstimulatie voor HRV**: Gebruik een voorgeschreven halsapparaat (gammaCore) of oor-stimulatie (tragus) → Stimuleer 2 tot 5 minuten, twee keer per dag → Doe dit 2 tot 4 weken en volg je HRV — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `48:42`
 
 ## Verwant
-[[Sleep]], [[Longevity]], [[Alcohol]], [[Intermittent fasting]], [[Exercise]], [[Stress]], [[Cortisol]], [[Caffeine]], [[Dopamine]], [[Gratitude]], [[Meditation]], [[Depression]], [[Vitamin D]], [[Loneliness]], [[Happiness]]
+[[Sleep]], [[Longevity]], [[Alcohol]], [[Intermittent fasting]], [[Stress]], [[Exercise]], [[Cortisol]], [[Caffeine]], [[Meditation]], [[Dopamine]], [[Gratitude]], [[Depression]], [[Loneliness]], [[Vitamin D]], [[Happiness]]

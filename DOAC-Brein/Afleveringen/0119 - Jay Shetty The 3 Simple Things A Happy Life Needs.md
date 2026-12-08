@@ -227,3 +227,22 @@ Een gelukkig leven rust volgens Jay Shetty op zelfkennis en verantwoordelijkheid
 
 ## Concepten
 [[Accountability]], [[Self-awareness]], [[Solitude]], [[Loneliness]], [[Childhood conditioning]], [[Friendship]], [[Meditation]], [[Breathwork]], [[Visualization]], [[Fear]], [[Flow state]], [[Purpose]], [[Happiness]], [[Perspective shift]], [[Validation]], [[Middle path]], [[Imperfection]], [[Behavior change]], [[Public speaking]], [[Deliberate practice]], [[Mindset]], [[Purposeful life]], [[Sleep]], [[Stress]], [[Relationship]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dagelijks mediteren]] *(7 afl.)*
+- [[Eigen aandeel in een conflict]] *(5 afl.)*
+- [[Tijd voor jezelf inplannen]] *(3 afl.)*
+- [[Beginnen met korte ademwerkroutine]] *(5 afl.)*
+- [[Leg je geluksidee niet op]] *(2 afl.)*
+- [[Kwetsbaarheid tonen]] *(4 afl.)*
+- [[Ademen voor slaap en afschakelen]] *(3 afl.)*
+- [[Angst onderzoeken als signaal]] *(4 afl.)*
+- [[Rust plannen voor uitputting]] *(3 afl.)*
+- [[Zachte natuurlijke ademhaling]] *(3 afl.)*
+- [[Van weten naar doen]] *(2 afl.)*
+- [[Typen en betekenissen van meditatie]] *(3 afl.)*
+- [[Perspectief zoeken bij vertrek]] *(2 afl.)*
+- [[Passie inzetten voor anderen]] *(2 afl.)*
+- [[Flow als balans]] *(2 afl.)*
+- [[Offer met verwachting vergiftigt]] *(2 afl.)*
+- [[Visualiseren zonder echt werk]] *(2 afl.)*

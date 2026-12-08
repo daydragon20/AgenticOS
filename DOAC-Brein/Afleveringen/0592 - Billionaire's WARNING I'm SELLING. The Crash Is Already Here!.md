@@ -197,3 +197,11 @@ Grantham vindt AI een van de grote ideeen van de laatste eeuwen, maar ook de gro
 
 ## Concepten
 [[Asset bubble]], [[Diversification]], [[Bond]], [[Career risk]], [[Market efficiency]], [[Momentum]], [[Extrapolation]], [[Artificial intelligence]], [[AI alignment]], [[Economic inequality]], [[Social contract]], [[Endocrine disruptor]], [[Fertility]], [[Sperm count]], [[Microplastics]], [[Pesticide]], [[Tragedy of the commons]], [[Birth rate]], [[Real estate]], [[Cryptocurrency]], [[Value investing]], [[Emerging markets]], [[Resilience]], [[Social media]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Crypto vermijden of klein houden]] *(7 afl.)*
+- [[Soorten AI-risico]] *(7 afl.)*
+- [[Vruchtbaarheid veiligstellen door invriezen]] *(4 afl.)*
+- [[Toxines beperken met apps]] *(2 afl.)*
+- [[Praktisch nuttig werk]] *(2 afl.)*
+- [[Voorzichtig met huis kopen]] *(2 afl.)*

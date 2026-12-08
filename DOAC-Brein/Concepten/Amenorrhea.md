@@ -15,4 +15,4 @@ afleveringen: 1
 - Op jonge leeftijd een spiraal met progestageen kan de eisprong en estrogeenproductie onderdrukken; omdat de baarmoederwand dun blijft, wordt het uitblijven van menstruatie als normale bijwerking gezien en wordt het estrogeentekort gemist. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:46:35`
 
 ## Verwant
-[[Menstrual cycle]], [[Genitourinary syndrome of menopause]], [[Egg freezing]], [[Hormone replacement therapy]], [[Ovulation]], [[Hormonal contraception]], [[Cold exposure]], [[Insulin resistance]], [[Estrogen]], [[Bone density]], [[Endometriosis]], [[Egg quality]], [[RED-S]], [[Inflammation]], [[PCOS]]
+[[Egg quality]], [[Menopause]], [[Hormonal contraception]], [[Genitourinary syndrome of menopause]], [[Bone density]], [[Inflammation]], [[PCOS]], [[RED-S]], [[Insulin resistance]], [[Ferritin]], [[Endometriosis]], [[Progesterone]], [[Ovulation]], [[Hormone replacement therapy]], [[Egg freezing]]

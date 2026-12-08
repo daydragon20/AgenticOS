@@ -19,4 +19,4 @@ afleveringen: 3
 - Het verhaal van een jeugdvriend wiens vader een miljoen voor hem opzij had gezet illustreert volgens White de verkeerde mentaliteit: dat geld was nooit van jou omdat je het niet verdiende, en niemand is je iets verschuldigd. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `14:56`
 
 ## Verwant
-[[Resilience]], [[Role model]], [[Identity]], [[Masculinity]], [[Integrity]], [[Focus]], [[Work ethic]], [[Entrepreneurship]], [[Luck]], [[Innovation]], [[Ambition]], [[Happiness]], [[Alcohol]], [[Risk taking]], [[Regret]]
+[[Resilience]], [[Role model]], [[Integrity]], [[Identity]], [[Masculinity]], [[Risk taking]], [[Focus]], [[Ambition]], [[Parenting]], [[Innovation]], [[Work ethic]], [[Alcohol]], [[Happiness]], [[Entrepreneurship]], [[Luck]]

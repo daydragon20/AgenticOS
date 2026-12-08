@@ -217,3 +217,15 @@ Gominak stelt dat de wereldwijde slaapepidemie een deficientietoestand is die on
 
 ## Concepten
 [[Vitamin D]], [[Sleep]], [[REM sleep]], [[Deep sleep]], [[Brainstem]], [[Autonomic nervous system]], [[Acetylcholine]], [[Choline acetyltransferase]], [[Vitamin B complex]], [[Pantothenic acid]], [[Vitamin B12]], [[Coenzyme A]], [[Gut microbiome]], [[Probiotic]], [[Fermented food]], [[Circadian rhythm]], [[Chronotype]], [[Sleep apnea]], [[Narcolepsy]], [[Headache]], [[Sunlight exposure]], [[Infrared light]], [[Nicotine]], [[Gestational diabetes]], [[Supplements]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Voeding voor een gezond microbioom]] *(5 afl.)*
+- [[Slaaptrackers met mate]] *(4 afl.)*
+- [[Proactief zorgen voor je darmen]] *(3 afl.)*
+- [[Geen supplementen zonder reden]] *(2 afl.)*
+- [[Drie stappen voor betere slaap]] *(3 afl.)*
+- [[Verkeerde supplementen schaden]] *(2 afl.)*
+- [[B12 en ijzer testen]] *(2 afl.)*
+- [[Fouten en angst door trackers]] *(2 afl.)*
+- [[Sluipende tekorten en schade]] *(2 afl.)*

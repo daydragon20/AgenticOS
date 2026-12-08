@@ -14,4 +14,4 @@ afleveringen: 2
 - Hij verwierp wat volwassenen zeiden als ze zelf ongelukkig leken, uit angst om net als hen te worden. Dat dreef hem om eigen antwoorden te zoeken, maar maakte hem ook rebels. — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `08:12`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Mental health]], [[Safe space]], [[Technologie & AI]], [[Self-care]], [[Vulnerability]], [[Child sexual abuse]], [[Trauma]], [[Emotional intelligence]], [[Pressure]], [[Relaties & liefde]], [[Forgiveness]], [[Communicatie & invloed]], [[Authority]]
+[[Leadership]], [[Resilience]], [[Mental health]], [[Communicatie & invloed]], [[Technologie & AI]], [[Safe space]], [[Emotional intelligence]], [[Vulnerability]], [[Pressure]], [[Winning mentality]], [[Child sexual abuse]], [[Relaties & liefde]], [[Sport & topprestatie]], [[Active listening]], [[Trauma]]

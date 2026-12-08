@@ -24,4 +24,4 @@ afleveringen: 2
 - Jezelf verlaten (zelfwaarde ophangen aan looks en goedkeuring) kan uit de hand lopen; blessures hoopten zich op tot iets dat 'knapte'. — [[0135 - Craig David Opens Up About His Painful Rise, Fall & Redemption]] `1:16:57`
 
 ## Verwant
-[[Vulnerability]], [[Priorities]], [[Authentic power]], [[Trauma]], [[Values, vision and lifestyle]], [[Trust]], [[Personal responsibility]], [[Emotional regulation]], [[Inner peace]], [[Mission]], [[Codependency]], [[Public speaking]], [[Boundaries]], [[Therapy]], [[Masculinity]]
+[[Boundaries]], [[Mission]], [[Trust]], [[Public speaking]], [[Vulnerability]], [[Preventive therapy]], [[Emotional regulation]], [[Trauma]], [[Inner peace]], [[Authentic power]], [[Therapy]], [[Mortality]], [[People pleasing]], [[Codependency]], [[Fear]]

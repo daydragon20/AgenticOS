@@ -27,4 +27,4 @@ afleveringen: 4
 - Bartletts oppervlakkige motief (een sixpack voor de zomer) liet hem jaarlijks terugvallen; pas toen gezondheid zijn eerste fundament werd (de tafel waarop alles staat) bleef hij erbij. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]] `36:54`
 
 ## Verwant
-[[Intrinsic motivation]], [[Conformity]], [[Purpose]], [[Depression]], [[Social connection]], [[Insecurity]], [[Anxiety]], [[Simplicity]], [[Consistency]], [[Stress]], [[Hedonic adaptation]], [[Money]], [[Authenticity]], [[Regret]], [[Social comparison]]
+[[Intrinsic motivation]], [[Consistency]], [[Simplicity]], [[Social connection]], [[Purpose]], [[Conformity]], [[Anxiety]], [[Depression]], [[Insecurity]], [[Authenticity]], [[Hedonic adaptation]], [[Stress]], [[Social comparison]], [[Money]], [[Regret]]

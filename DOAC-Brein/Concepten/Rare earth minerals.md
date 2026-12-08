@@ -14,4 +14,4 @@ afleveringen: 1
 - Bij een grondstoffenoorlog, zoals China dat zeldzame aardmetalen niet meer verkoopt, volgt geen klassieke oorlog maar handelsoorlog en tarieven; je hoeft geen grondgebied te controleren, wel wat vitaal is. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `1:31:54`
 
 ## Verwant
-[[Tactical nuclear weapon]], [[Launch on warning]], [[Autonomous weapons]], [[Media literacy]], [[Information warfare]], [[Unipolar world]], [[Proxy war]], [[Nuclear winter]], [[Civic literacy]], [[Polarization]], [[Cognitive dissonance]], [[Dead hand system]], [[Nuclear attribution]], [[Open-source intelligence]], [[Deepfake]]
+[[Uranium enrichment]], [[Launch on warning]], [[Open-source intelligence]], [[Dead hand system]], [[Unipolar world]], [[Nuclear threshold state]], [[Intelligence]], [[Nuclear attribution]], [[MIRV]], [[Autonomous weapons]], [[Polarization]], [[Media literacy]], [[Civic literacy]], [[Nuclear deterrence]], [[Tactical nuclear weapon]]

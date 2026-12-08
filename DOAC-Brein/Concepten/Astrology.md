@@ -17,4 +17,4 @@ afleveringen: 2
 - De invloed van het universum op ons gedrag is beperkt tot dingen als zonsopgang, getijden en seizoenen. Een astrologe die zijn sterrenbeeld moest raden had het pas bij de negende van twaalf goed, terwijl ze zei dat ze het wist. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:38:42`
 
 ## Verwant
-[[Parenting]], [[Simulation hypothesis]], [[Correlation vs causation]], [[Connection]], [[Experimentation]], [[Scientific method]], [[Gratitude]], [[Panspermia]], [[Cosmic inflation]], [[Ambiguity tolerance]], [[Prayer]], [[Infinite game]], [[Redshift]], [[Big Bang]], [[Faith]]
+[[Parenting]], [[Simulation hypothesis]], [[Prayer]], [[Correlation vs causation]], [[Big Bang]], [[Imposter syndrome]], [[Irreducible complexity]], [[Redshift]], [[Faith]], [[Meaning of life]], [[Infinite game]], [[Fermi paradox]], [[Panspermia]], [[Experimentation]], [[Ambiguity tolerance]]

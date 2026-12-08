@@ -224,3 +224,16 @@ Seheult stelt dat zonlicht veel meer doet dan vitamine D maken: het infrarode en
 
 ## Concepten
 [[Sunlight]], [[Vitamin D]], [[Infrared light]], [[Mitochondria]], [[Oxidative stress]], [[Melatonin]], [[Photobiomodulation]], [[Circadian rhythm]], [[Seasonal affective disorder]], [[Blue light]], [[Sleep]], [[Interferon]], [[Fever]], [[Sauna]], [[Cold exposure]], [[Green space]], [[Phytoncides]], [[Air quality]], [[Faith]], [[Forgiveness]], [[NEWSTART]], [[Dementia]], [[Melanoma]], [[Longevity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Regelmatig sauna gebruiken]] *(9 afl.)*
+- [[Licht dimmen voor het slapen]] *(7 afl.)*
+- [[Melatonine vermijden als gewoonte]] *(4 afl.)*
+- [[Melatonine kort en laag]] *(6 afl.)*
+- [[Daglicht kort na opstaan]] *(6 afl.)*
+- [[Dag zonder telefoon]] *(3 afl.)*
+- [[CO2 meten en ventileren]] *(3 afl.)*
+- [[Groen en natuur opzoeken]] *(2 afl.)*
+- [[Rood licht en ochtendzon]] *(2 afl.)*
+- [[Zon op de huid doseren]] *(2 afl.)*

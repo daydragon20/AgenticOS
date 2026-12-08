@@ -251,3 +251,21 @@ Geld is een van de belangrijkste oorzaken van relatieproblemen, maar de meeste s
 
 ## Concepten
 [[Money psychology]], [[Money types]], [[Rich life vision]], [[Conscious spending plan]], [[Budget]], [[Fixed costs]], [[Guilt-free spending]], [[Index fund]], [[Target date fund]], [[Automatic investing]], [[Opportunity cost]], [[Rent vs buy]], [[Mortgage]], [[Compound interest]], [[Financial advisor fees]], [[Prenup]], [[Money dials]], [[Joint account]], [[Money conversations]], [[Shame]], [[Children and money]], [[Survivorship bias]], [[Identity spending]], [[Debt]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Conscious spending plan]] *(3 afl.)*
+- [[Crypto beperken tot kleine post]] *(4 afl.)*
+- [[Formuleer je rijke leven]] *(3 afl.)*
+- [[Automatisch 5-10% beleggen]] *(2 afl.)*
+- [[Huis is geen automatische investering]] *(3 afl.)*
+- [[Geld-challenges met dagbedrag]] *(2 afl.)*
+- [[Gewoonten die relatie uithollen]] *(2 afl.)*
+- [[Onderzoek je geldovertuigingen]] *(2 afl.)*
+- [[Verdoving en geld lossen niets op]] *(2 afl.)*
+- [[Reken koop tegen huur door]] *(2 afl.)*
+- [[Breng geld zelf ter sprake]] *(2 afl.)*
+- [[Prenup-gesprek voeren]] *(2 afl.)*
+- [[Drie typen over sparen]] *(2 afl.)*
+- [[Lage vaste lasten]] *(2 afl.)*
+- [[Schulden eerlijk met partner delen]] *(2 afl.)*
+- [[Drie-dollar- versus dertigduizend-dollarvragen]] *(2 afl.)*

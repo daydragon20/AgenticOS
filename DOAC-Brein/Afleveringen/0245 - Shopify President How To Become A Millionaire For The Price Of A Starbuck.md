@@ -204,3 +204,20 @@ Finkelstein wil dat meer mensen ondernemen en stelt dat de drempel nog nooit zo 
 
 ## Concepten
 [[Entrepreneurship]], [[Cost of failure]], [[Life's work]], [[Ikigai]], [[Spiky profile]], [[T-shaped skills]], [[Skill stacking]], [[Alpha]], [[Anti-fragility]], [[Resilience]], [[Mentorship]], [[Peer group]], [[Vulnerability]], [[Loneliness]], [[Self-awareness]], [[Therapy]], [[Prioritization]], [[Hobby]], [[Company culture]], [[Remote work]], [[Rituals]], [[Individual contributor track]], [[Mission-driven work]], [[Imposter syndrome]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vroeg hulp zoeken]] *(3 afl.)*
+- [[Niet roekeloos ondernemen]] *(3 afl.)*
+- [[Werken voor of tijdens studie]] *(3 afl.)*
+- [[Omring je met doeners]] *(2 afl.)*
+- [[Ikigai als keuzefilter]] *(2 afl.)*
+- [[Mentor per levensgebied]] *(2 afl.)*
+- [[Starten met je kring]] *(2 afl.)*
+- [[Fysieke community en informele raad]] *(2 afl.)*
+- [[Gesprekken voorbereiden op de ander]] *(2 afl.)*
+- [[Promotie niet mindless aannemen]] *(2 afl.)*
+- [[Agenda toont prioriteiten]] *(2 afl.)*
+- [[Doelen delen met vertrouwden]] *(2 afl.)*
+- [[Inspanning en fouten openlijk tonen]] *(2 afl.)*
+- [[Loopbaankeuze niet op titel]] *(2 afl.)*
+- [[Aannemen zonder blinde vlekken]] *(2 afl.)*

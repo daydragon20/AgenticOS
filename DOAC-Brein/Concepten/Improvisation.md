@@ -19,4 +19,4 @@ afleveringen: 2
 - Reageer op pesterij met humoristisch instemmen (yes and) in plaats van te verdedigen. Dat geeft de pester geen houvast; ego loslaten is nodig, en je winst is dat je niet meer gehaakt wordt. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:28:55`
 
 ## Verwant
-[[Sobriety]], [[Attachment style]], [[Unprocessed trauma]], [[Rock bottom]], [[Quiet quitting]], [[Creativity]], [[Remote work]], [[Hope]], [[Forgiveness]], [[Spirituality]], [[Comedy]], [[Loneliness]], [[Schizophrenia]], [[American dream]], [[Honesty]]
+[[Quiet quitting]], [[Unprocessed trauma]], [[Attachment style]], [[Honesty]], [[Loneliness]], [[Remote work]], [[Rock bottom]], [[Alcoholics Anonymous]], [[Feedback]], [[Relationships]], [[Comedy]], [[Cancel culture]], [[Hope]], [[American dream]], [[Sobriety]]

@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Lifestyle inflation
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Houd je levensstijl dicht bij wat je had; verborgen terugkerende kosten zijn de stille killer. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]]
 - Uitgaven om rijk te lijken houden mensen juist arm. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
 - Uitgaven stijgen even snel als inkomen, vaak vermomd als upgrade; houd de kloof tussen inkomen en uitgaven groeiend. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
+- Uitgaven stijgen mee met inkomen, waardoor hoge inkomens toch niet rijk worden. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]]
 
 ## Advies
 - **Verhoog je levensstijl niet direct als je meer geld krijgt.** — De stille doorlopende lasten zijn de stille killer van nieuw geld. — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `53:53`
@@ -23,6 +24,7 @@ afleveringen: 3
 - Bartlett: gokwinkels zitten in arme wijken omdat een uitbetaling daar levensveranderend lijkt; geldonzekerheid uit de jeugd dwingt mensen later te signaleren dat ze het hebben. ⚠️ — [[0164 - Krept From Rapper To Building A £17.5 Million Baby Business!]] `55:57`
 - Veel mensen kopen dure spullen uit angst arm te lijken, en juist dat houdt hen arm. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `1:16:28`
 - Lifestyle inflation is wanneer uitgaven even snel stijgen als je inkomen; zorg dat de kloof tussen inkomen en uitgaven breder wordt naarmate je meer verdient. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]] `1:06:26`
+- Een hoog inkomen kan een belemmering zijn voor financiële onafhankelijkheid door het sociale mee-concurreren; een vriend met een bonus van 800.000 dollar was toch blut, een vriend met nooit meer dan 40.000 per jaar werd onafhankelijk. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `1:50:33`
 
 ## Verwant
-[[Credit score]], [[Compound interest]], [[Target date fund]], [[Index fund]], [[Comfort zone]], [[Role model]], [[Team building]], [[Trust]], [[Avoidance]], [[Authenticity]], [[Overdelivery]], [[Opportunity]], [[Startup valuation]], [[Independence]], [[Financial literacy]]
+[[Compound interest]], [[Index fund]], [[Credit score]], [[Target date fund]], [[Tax-advantaged account]], [[Opportunity cost]], [[Role model]], [[Suicide]], [[Independence]], [[Trust]], [[Opportunity]], [[Product-market fit]], [[Comfort zone]], [[Authenticity]], [[Avoidance]]

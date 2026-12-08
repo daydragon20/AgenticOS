@@ -13,4 +13,4 @@ afleveringen: 1
 - Een studie vergeleek mensen die doortrainden met mensen die twee weken helemaal vrij namen; na afloop hadden beide groepen evenveel spier, dus twee weken pauze is verloren tijd niet. ⚠️ — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `36:44`
 
 ## Verwant
-[[Supplements]], [[Weight maintenance]], [[Resistance training]], [[Diet fatigue]], [[Muscle memory]], [[Training frequency]], [[Habit]], [[Trauma]], [[Neuroplasticity]], [[Gratitude]], [[Aggression]], [[Protein]], [[Training volume]], [[Muscle protein synthesis]], [[Dominance hierarchy]]
+[[Periodization]], [[Habit]], [[Needs analysis]], [[Creatine]], [[Motivation]], [[Dominance hierarchy]], [[Self-awareness]], [[Eating disorders]], [[Calories in calories out]], [[Anabolic steroids]], [[Muscle memory]], [[Weight loss]], [[Self-concept]], [[Cognitive function]], [[Potentiation]]

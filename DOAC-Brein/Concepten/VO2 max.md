@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 9
 ---
 # VO2 max
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Maat voor maximale cardiorespiratoire conditie: hoeveel zuurstof je per kilo lichaamsgewicht per minuut kunt gebruiken. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]]
@@ -12,6 +12,9 @@ afleveringen: 6
 - Maximale zuurstofopname; een van de sterkste voorspellers van levensduur. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]]
 - Maximale zuurstofopname; neemt zonder training circa 10% per decennium af. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
 - Maximale zuurstofopname in ml per kg per minuut; volgens Attia de beste enkele voorspeller van levensduur. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
+- Aerobe capaciteit die via de Noorse 4x4 (4 minuten aan, 4 minuten rust) hooguit eens per week wordt getraind. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
+- Maat voor fitheid en sterkste voorspeller van sterfte door alle oorzaken; daalt vanaf ± 35 jaar en is te trainen met de Noorse 4x4. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
+- Maat voor hart-longconditie, piekt rond 20-25 jaar en is een centraal doel voor peak span. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]]
 - Zuurstofopnamecapaciteit; daalt zo'n 10% per decennium zonder training. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
 ## Advies
@@ -21,6 +24,9 @@ afleveringen: 6
 - **Laat je VO2 max meten en train erop.** — Houdt je boven de frailty-lijn (18 voor mannen, 16 voor vrouwen). — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `2:01:26`
 - **Doe 3 dagen zone 2 en 1 dag zware VO2 max-training per week.** — Zone 2 bouwt aerobe basis en vetverbranding op, VO2 max verhoogt de bovengrens; ± 80% van cardio is zone 2. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `32:25`
 - **Laat je VO2 max meten en volg je hartslagherstel.** — Beste voorspeller van levensduur. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `59:30`
+- **Train VO2 max met de Noorse 4x4 hooguit eens per week.** — Hoge intensiteit bouwt VO2 max zonder veel volume. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `54:33`
+- **Train 1-2 keer per week de Noorse 4x4 voor je VO2 max.** — Houdt VO2 max op peil (daalt vanaf ± 35), remodelleert het hart en geeft bloedtoevoer naar de hersenen. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `32:44`
+- **Volg een weekschema à la Levine als je in midlife bent.** — Draaide het hart 20 jaar terug. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `39:25`
 - **Doe sprints, bij voorkeur een keer per week.** — Houdt VO2max en mitochondriale functie op peil. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:01:27`
 
 ## Inzichten
@@ -41,6 +47,10 @@ afleveringen: 6
 - VO2 max bepaalt ook welke dagelijkse activiteiten je kunt (zes-minutenmijl, trap oplopen zonder buiten adem); wie op de 'groene curve' blijft kan op 80-jarige leeftijd nog alles. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:02:39`
 - Als de endurance al top is, telt 'portfolio management': werk aan wat achterblijft, zoals kracht, botten of structuur. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:08:27`
 - Vrouwen worden op een andere curve beoordeeld; ze hebben minder spier (de grootste zuurstofverbruiker buiten de hersenen), en bij ouderen ligt het grootste risico in spiermassa en botdichtheid bij vrouwen. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:27:36`
+- VO2 max bouw je niet met veel trainen maar met intensiteit op ongeveer maximaal gedurende ~4 minuten (Noorse 4x4), maximaal eens per week. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `54:02`
+- Ben Levine's studie: sedentaire 47-55-jarigen deden 2 jaar lang ± 4 uur training per week (1x Noorse 4x4, 1x lange sessie, 1x 30 min matig, 1x krachttraining, ± 2 uur op 70% max hartslag). Hun hart werd ± 20 jaar jonger, van een 50-jarig naar een 30-jarig hart. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `30:38`
+- Het hart blijft plastisch tot ongeveer 65 jaar; daarna is het te stijf om zo te remodelleren. Midlife is het kritieke venster voor brein- en hartgezondheid. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `34:46`
+- Urolithine A (1.000 mg per dag) verhoogde VO2 max 10% bij ongetrainden (5% bij getrainden) bovenop training en verbeterde hamstringkracht 10-12% bij ouderen; granaatappelsap vóór training verhoogde VO2 max tot 17% in een meta-analyse. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:37:49`
 - Cardio is voor haar geen straf voor wat je at, maar voor gezondheids- en levensduur; veel mensen zeggen 'alleen tillen en wandelen' of juist 'alleen cardio', beide zijn te eenzijdig. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `56:45`
 - VO2max daalt ongeveer 10% per decennium zonder training; buiten adem raken op de trap is geen noodzakelijk gevolg van ouder worden maar verlies van capaciteit. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:00:56`
 - In een studie met vrouwen (gemiddeld 58 jaar, veel postmenopauzaal) steeg de VO2max in 8 weken sprinttraining met 10%, met mitochondriale verbetering van 69% tegen 49% bij 18-30-jarigen; dus nooit te laat om te beginnen. ⚠️ — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:03:02`
@@ -50,7 +60,10 @@ afleveringen: 6
 - **VO2 max opbouwen**: Doe 20 tot 60 minuten continu werk waarbij je hartslag verhoogd is (hardlopen, fietsen, zwemmen, groepsles). → Doe daarnaast een korte intensieve sessie: bijvoorbeeld 30 seconden zo hard mogelijk, 30 seconden rust, 4 tot 6 rondes. → Overload geleidelijk. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:52:23`
 - **VO2 max-training**: 4 minuten zo hard mogelijk → 4 minuten herstel → Herhaal totaal ongeveer 3 keer, eenmaal per week — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `2:01:26`
 - **Attia's wekelijkse trainingsschema**: Ma: onderlichaam, ± 90 minuten zwaar → Wo: armen en schouders → Vr: borst en rug (4 oefeningen elk, supersets, ± 5 werksets) → 3 dagen zone 2 op de fiets (± 140 slagen/min) → 1 dag zware VO2 max-sessie → Warm-up van 20 minuten vóór krachttraining → In de zomer erbij: 3 dagen zwemmen — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `31:54`
+- **Noorse 4x4 voor VO2 max**: 4 minuten intensief (zeer hoge hartslag). → 4 minuten rust. → Herhaal vier keer; maximaal één keer per week. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `54:33`
+- **Noorse 4x4**: Warm op. → 4 minuten op 90-95% van je maximale hartslag. → 4 minuten volledig rusten. → Herhaal in totaal 4 keer. → Doe dit 1-2 keer per week. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `32:44`
+- **Levine-weekschema voor het hart**: 1x per week 4x4 op ± 90% max hartslag. → 1x per week 60 min lange sessie (wandelen, tennis, fietsen). → 1x per week 30 min matige intensiteit met talk test. → 1x per week krachttraining. → Houd dit 2 jaar vol; ± 4 uur per week. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `39:25`
 - **Noorse 4x4**: Kies fiets, loopband of andere cardiomachine. → Ga 4 minuten op 85-95% van je maximale hartslag. → Rust 3 minuten. → Herhaal in totaal 4 keer. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:02:29`
 
 ## Verwant
-[[Insulin resistance]], [[Muscle mass]], [[Intermittent fasting]], [[Sleep]], [[Protein]], [[Zone 2 training]], [[Healthspan]], [[Strength training]], [[Vitamin D]], [[Progressive overload]], [[Recovery]], [[Bone density]], [[Alcohol]], [[Sarcopenia]], [[Hazard ratio]]
+[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Vitamin D]], [[Muscle mass]], [[Creatine]], [[Protein]], [[Menopause]], [[Zone 2 training]], [[Bone density]], [[Estrogen]], [[Healthspan]], [[Inflammation]], [[Testosterone]], [[Progressive overload]]

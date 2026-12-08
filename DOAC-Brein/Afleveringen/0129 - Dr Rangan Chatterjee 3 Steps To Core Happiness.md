@@ -227,3 +227,24 @@ Echt geluk ("core happiness") is geen bestemming of kortstondige pleziertjes ("j
 
 ## Concepten
 [[Core happiness]], [[Junk happiness]], [[Alignment]], [[Locus of control]], [[Values]], [[Identity]], [[External validation]], [[Self-awareness]], [[Perspective taking]], [[Empathy]], [[Self-compassion]], [[Victimhood]], [[Trauma]], [[Morning routine]], [[Micro stress dose]], [[Stress threshold]], [[Habit stacking]], [[Behavior change]], [[Motivation wave]], [[Sleep]], [[Circadian rhythm]], [[Caffeine]], [[REM sleep]], [[Loneliness]], [[Solitude]], [[Social connection]], [[Affirmations]], [[Vitamin D]], [[Career]], [[Stress]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Late cafeïne verstoort slaap]] *(13 afl.)*
+- [[Cafeïne alleen 's ochtends]] *(9 afl.)*
+- [[Vier pijlers in balans]] *(5 afl.)*
+- [[Geluk als bijproduct van betekenis]] *(5 afl.)*
+- [[Vriendelijk voor jezelf en anderen]] *(5 afl.)*
+- [[Dagelijks wandelen]] *(5 afl.)*
+- [[Slaap als hefboom]] *(5 afl.)*
+- [[Beginnen met korte ademwerkroutine]] *(5 afl.)*
+- [[Gewoonte aan bestaande plakken]] *(2 afl.)*
+- [[Zwakste pijler eerst]] *(4 afl.)*
+- [[Ochtendroutines van experts]] *(4 afl.)*
+- [[Ingrediënten van core happiness]] *(4 afl.)*
+- [[Vijf-minutenroutine]] *(2 afl.)*
+- [[Bel een vriend bij nood]] *(2 afl.)*
+- [[Gewoonten plannen voor lage motivatie]] *(2 afl.)*
+- [[Vriendelijk in dagelijkse contacten]] *(2 afl.)*
+- [[Dagelijkse minuten zonder scherm]] *(2 afl.)*
+- [[Stressdrempel en burnout]] *(2 afl.)*
+- [[Structuur boven wilskracht]] *(2 afl.)*

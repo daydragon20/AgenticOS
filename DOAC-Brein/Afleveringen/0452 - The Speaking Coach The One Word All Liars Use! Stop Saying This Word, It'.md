@@ -230,3 +230,24 @@ Je kunt beter nooit een discussie willen winnen, want wie wint verliest vaak de 
 
 ## Concepten
 [[Conflict resolution]], [[Active listening]], [[Fight or flight]], [[Physiological sigh]], [[Assertiveness]], [[Self-confidence]], [[People pleasing]], [[Boundaries]], [[Emotional intelligence]], [[Trigger]], [[Silence]], [[Conversational frame]], [[Open-ended question]], [[Deception detection]], [[Body language]], [[Vulnerability]], [[Trust]], [[Filler words]], [[Parenting]], [[Persuasion]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Excuses aanbieden]] *(7 afl.)*
+- [[Ongemakkelijke gesprekken goed ingaan]] *(7 afl.)*
+- [[Niet liegen en leugenaars bevragen]] *(6 afl.)*
+- [[Conversational frame]] *(2 afl.)*
+- [[Nee zeggen zonder uitleg]] *(2 afl.)*
+- [[Empathie voor tegenstanders]] *(3 afl.)*
+- [[Gevoelens hardop benoemen]] *(4 afl.)*
+- [[Beledigingen met stilte beantwoorden]] *(2 afl.)*
+- [[Veilige plek zonder oordeel]] *(3 afl.)*
+- [[Nieuwsgierig naar andermans overtuiging]] *(2 afl.)*
+- [[Tempo vertragen in gesprek]] *(3 afl.)*
+- [[Tijd en gesprekken beschermen]] *(2 afl.)*
+- [[Kalmeren voor een gesprek]] *(2 afl.)*
+- [[Zeg het als iets pijn deed]] *(2 afl.)*
+- [[Eigen aandeel erkennen]] *(2 afl.)*
+- [[Kort antwoorden en stilte laten]] *(2 afl.)*
+- [[Reageren op beledigingen]] *(2 afl.)*
+- [[Stijl per persoon, een ding tegelijk]] *(2 afl.)*
+- [[Argument winnen kost relatie]] *(2 afl.)*

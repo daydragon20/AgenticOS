@@ -13,4 +13,4 @@ afleveringen: 1
 - Boosheid op een partner kan voortkomen uit het gevoel niet goed genoeg te zijn; je verwacht onbewust dat de relatie jouw waarde bewijst, en wanneer dat niet gebeurt wordt de oude wond blootgelegd. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]] `10:56`
 
 ## Verwant
-[[Psychoneuroimmunology]], [[Dopamine]], [[Creativity]], [[Acceptance]], [[Trauma]], [[Epigenetics]], [[Attachment]], [[Authenticity]], [[ADHD]], [[Workaholism]], [[Compassion]], [[Self-worth]], [[Medicalization]], [[Big T trauma]], [[Agency]]
+[[Healthy anger]], [[Limiting belief]], [[Stress]], [[Psychoneuroimmunology]], [[Attachment]], [[Compassion]], [[Workaholism]], [[Awareness]], [[Authenticity]], [[Trauma]], [[ADHD]], [[Big T trauma]], [[Medicalization]], [[Self-worth]], [[Epigenetics]]

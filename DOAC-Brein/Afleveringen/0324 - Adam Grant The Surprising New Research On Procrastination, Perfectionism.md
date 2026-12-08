@@ -232,3 +232,23 @@ Potentieel is geen vaste eigenschap: late bloeiers, matige beginners en mensen d
 
 ## Concepten
 [[Procrastination]], [[Perfectionism]], [[Originality]], [[Givers and takers]], [[Disagreeable giver]], [[Challenge network]], [[Psychological safety]], [[Brainwriting]], [[Team culture]], [[Cognitive entrenchment]], [[Impostor syndrome]], [[Growth mindset]], [[Resilience]], [[Delayed gratification]], [[Learned industriousness]], [[Birth order]], [[Scientific thinking]], [[Feedback vs advice]], [[Idea promotion]], [[Child prodigy]], [[Risk taking]], [[Execution]], [[Regret]], [[Tempered radical]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Hardop uitspreken en ingrijpen]] *(3 afl.)*
+- [[Ideeën testen als wetenschapper]] *(3 afl.)*
+- [[Jezelf herscheppen in andermans ogen]] *(2 afl.)*
+- [[Falen durven en doorzetten]] *(3 afl.)*
+- [[Uitvoeren boven perfectioneren]] *(3 afl.)*
+- [[Ideeën uitvoeren en delen]] *(2 afl.)*
+- [[Vraag advies, geen feedback]] *(2 afl.)*
+- [[Falen en overtuigingen als identiteit]] *(2 afl.)*
+- [[Open met een verhaal]] *(2 afl.)*
+- [[Jezelf verantwoordelijk houden bij succes]] *(2 afl.)*
+- [[Neerwaarts risico beperken, upside zoeken]] *(2 afl.)*
+- [[Ideeën eerst uitschrijven]] *(2 afl.)*
+- [[Tijdlimieten en gematigd uitstel]] *(2 afl.)*
+- [[Extreme ideeën vertrouwd maken]] *(2 afl.)*
+- [[Leiders kiezen op nederigheid]] *(2 afl.)*
+- [[Onzichtbaar werk waarderen]] *(2 afl.)*
+- [[Perfectieparadox en imperfectionist]] *(2 afl.)*
+- [[Perfectionisme geeft burn-outrisico]] *(2 afl.)*

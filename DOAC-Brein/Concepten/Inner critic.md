@@ -38,4 +38,4 @@ afleveringen: 4
 - **Omgaan met de innerlijke stem (Romesh)**: Herken dat je donker wordt en benoem het. → Blokkeer de gedachten niet; accepteer dat het oke is zo te voelen en dat ze irrationeel zijn. → Kies perspectief: je bent niet het middelpunt, en de ergste uitkomst valt mee. → Keer terug naar het huidige moment en laat uitkomsten los. → Herstel de basis: voeding, sport, slaap, Headspace of andere meditatie. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `33:04`
 
 ## Verwant
-[[Trauma]], [[Mental health]], [[Therapie]], [[Imposter syndrome]], [[Attention]], [[Perfectionism]], [[Creativity]], [[Career]], [[Parenting]], [[Addiction]], [[Happiness]], [[Purpose]], [[Mindfulness]], [[Grief]], [[Idle time]]
+[[Trauma]], [[Mental health]], [[Imposter syndrome]], [[Attention]], [[Therapie]], [[Perfectionism]], [[Parenting]], [[Career]], [[Happiness]], [[Creativity]], [[Addiction]], [[Purpose]], [[Mindfulness]], [[Grief]], [[10,000 hours]]

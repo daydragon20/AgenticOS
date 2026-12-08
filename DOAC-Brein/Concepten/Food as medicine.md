@@ -19,4 +19,4 @@ afleveringen: 1
 - Praktisch uitgangspunt: je komt ongeveer vijf keer per dag met eten in aanraking, elk moment is een kans om je verdediging te versterken; kies voedsel dat je lekker vindt, want 'love your food to love your health'. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:37:10`
 
 ## Verwant
-[[Alcohol]], [[Brown fat]], [[Visceral fat]], [[Sodium]], [[Angiogenesis]], [[Immunotherapy]], [[Added sugar]], [[Lycopene]], [[Gut microbiome]], [[Microplastics]], [[Inflammation]], [[Anti-angiogenic foods]], [[Mediterranean diet]], [[Cancer]], [[Green tea]]
+[[Sodium]], [[Mediterranean diet]], [[Microplastics]], [[Angiogenesis]], [[Added sugar]], [[Akkermansia]], [[Green tea]], [[Anti-angiogenic foods]], [[Inflammation]], [[Nitric oxide]], [[Immune system]], [[Cancer stem cell]], [[Health defense systems]], [[Vascular dementia]], [[Brown fat]]

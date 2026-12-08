@@ -13,4 +13,4 @@ afleveringen: 1
 - **Gebruik je omgeving in plaats van wilskracht om slechte gewoontes te doorbreken.** — Wilskracht is onbetrouwbaar; choice architecture verandert de keuze. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]] `1:27:21`
 
 ## Verwant
-[[Storytelling]], [[Sales]], [[Creativity]], [[Autonomy]], [[Purpose]], [[Experimentation]], [[Perspective taking]], [[Social connection]], [[Chronotype]], [[Leadership]], [[Birth lottery]], [[If-then reward]], [[Regret]], [[Pitching]], [[Social comparison]]
+[[Birth lottery]], [[Mimicry]], [[Counterfactual thinking]], [[Pitching]], [[Bias for action]], [[Leadership]], [[Persistence]], [[Social connection]], [[Social comparison]], [[Self-distancing]], [[Purpose]], [[Perspective taking]], [[Interrogative self-talk]], [[Chronotype]], [[If-then reward]]

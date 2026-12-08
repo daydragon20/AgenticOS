@@ -149,3 +149,12 @@ Rogen laat zien dat zelfs een zeer succesvolle maker voortdurend twijfelt en pij
 
 ## Concepten
 [[Self-doubt]], [[Imposter syndrome]], [[Resilience]], [[Persistence]], [[Hard work]], [[Luck]], [[Criticism]], [[Creativity]], [[Compartmentalization]], [[Financial insecurity]], [[Parenting]], [[Alzheimer's disease]], [[Caregiving]], [[Tourette syndrome]], [[Social media]], [[Community]], [[Fame]], [[Anxiety]], [[Marriage]], [[Collaboration]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Prettig om mee te werken]] *(7 afl.)*
+- [[Werk harder dan de rest]] *(4 afl.)*
+- [[Mensen die je kent vertrouwen]] *(3 afl.)*
+- [[Angst als wegwijzer]] *(3 afl.)*
+- [[Geen passie of doel lenen]] *(2 afl.)*
+- [[Maak wat jij zelf wilt]] *(2 afl.)*
+- [[Niet blijven malen na kritiek]] *(2 afl.)*

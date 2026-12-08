@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Habituation
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gewenning aan routine, waardoor dopamine en vreugde afnemen en tijd sneller lijkt te gaan. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]]
 - Neuronen reageren niet op constante prikkels; geldt voor alle levende wezens en voor zowel goede als slechte dingen. — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]]
 - Gewenning waardoor alles minder vreugde geeft; waardering is een vaardigheid die je kunt trainen. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
 - Het brein filtert wat vertrouwd klinkt of eruitziet; sales-scripts en ontworpen mails worden eruit gefilterd. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
+- Gewenning aan pijn of genot; weelde of lijden worden gewoon als je niet groeit. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]]
 
 ## Advies
 - **Doorbreek routine met nieuwe ervaringen.** — Nieuwigheid voorkomt gewenning en houdt dopamine, vreugde en neuroplasticiteit in stand. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `1:26:29`
@@ -25,6 +26,7 @@ afleveringen: 4
 - **Open een verkoopgesprek anders dan alle anderen en geef autonomie.** — Het brein sluit af zodra het een script herkent. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:26:32`
 - **Maak mails onopgesmukt en persoonlijk, zonder sjablonen.** — Ontworpen mails worden als reclame gefilterd. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:29:05`
 - **Verstoor je omgeving om oude scripts te doorbreken.** — Het brein volgt oude scripts in een identieke omgeving. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:45:15`
+- **Zet jezelf in nieuwe omgevingen om te ontdekken wat je raakt.** — Dat verandert je waarden en laat je passie zien. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:22:08`
 
 ## Inzichten
 - Groundhog Day-syndroom: de hersenen zijn efficiëntiemachines (ongeveer 25 procent van het basaalmetabolisme bij 2-3 procent van de lichaamsmassa), dus bij dagelijks hetzelfde snoeien ze opwinding en vreugde weg, wordt de dopaminerespons afgestompt en lijkt de tijd sneller te gaan. Dat de tijd sneller lijkt te gaan komt doordat het leven routine wordt, niet doordat de tijd versnelt. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `1:23:19`
@@ -49,6 +51,8 @@ afleveringen: 4
 - Met de zin 'dit is een verkoopgesprek, je mag ophangen' geef je autonomie, wat de ander juist luisterbereid maakt. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:27:04`
 - Ongeoriënteerde, ongeontworpen mails (kleine letters, 'this sucked' als onderwerp) presteren beter omdat ze lijken op berichten van vrienden en niet op reclame. ⚠️ — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:29:05`
 - Hersenspoelformule voor jezelf: focus, emotie, agitatie, herhaling (FEAR): zorg dat het doel zichtbaar en emotioneel is, verstoor je omgeving zodat het brein niet terugvalt op oude scripts, en herhaal de blootstelling. ⚠️ — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:44:13`
+- Zoek nieuwe omgevingen: door iets te ervaren dat je raakt ontdek je je passies; wie dezelfde dingen blijft doen raakt gehabitueerd aan pijn of plezier. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:22:08`
+- Gemene deler van de succesvolste mensen is honger: een onblusbare honger om meer te zijn, te doen en te geven, niet puur intelligentie; weelde dooft die honger door gewenning. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:45:46`
 
 ## Verwant
-[[Dopamine]], [[Attachment style]], [[Depression]], [[Childhood trauma]], [[Mental health]], [[Novelty]], [[Visceral fat]], [[Neuroplasticity]], [[Bliss point]], [[Insulin resistance]], [[Protein]], [[Added sugar]], [[Chronic stress]], [[Gut microbiome]], [[Norepinephrine]]
+[[Dopamine]], [[Attachment style]], [[Childhood trauma]], [[Depression]], [[Mental health]], [[Meaning]], [[Novelty]], [[Social media]], [[Creativity]], [[Learning]], [[Love]], [[Resilience]], [[Discipline]], [[Identity]], [[Nutritional psychiatry]]

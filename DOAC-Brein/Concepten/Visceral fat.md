@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 16
 ---
 # Visceral fat
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Buikvet rond de organen dat ontstekingsstoffen afscheidt en veel cortisolreceptoren heeft. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]]
@@ -18,6 +18,9 @@ afleveringen: 13
 - Buikholtevet rond de organen; kan afnemen met minder verzadigd vet en totaal vetverlies. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
 - Vet rond buik en organen dat ontstekingsstoffen afgeeft en ziekten als hartziekte, diabetes en kanker aandrijft. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
 - Vet rond de organen in de buik dat ontstoken is en door glucose via insuline wordt aangemaakt; zichtbaar als uitstekende buik. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
+- Vet in de buikholte dat anders werkt dan onderhuids vet, ontstekingsstoffen aanmaakt en niet weg te zuigen is. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
+- Vet rond de organen in de buikholte; groeit alleen door vergroting van cellen en is ongezond. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]]
+- Diep vet rond lever, nieren en darmen dat metabool actief is, ontstekingsstoffen afgeeft en insulineresistentie veroorzaakt; ook zichtbaar bij slanke mensen. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]]
 - Ectopisch vet dat door chronische stress en overtollige energie wordt opgeslagen. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Buikvet rond de organen dat als orgaan werkt en pro-inflammatoire cytokinen afscheidt. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -25,6 +28,10 @@ afleveringen: 13
 - **Activeer bruin vet met kou.** — Bruin vet verbrandt visceraal en wit vet. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:27:11`
 - **Verlies buikvet door totaal vetverlies, en overweeg minder verzadigd dierlijk vet.** — Spot reduction bestaat niet; verzadigd vet is meer geassocieerd met visceraal vet. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `32:17`
 - **Begin met 12:12 vasten en bouw na 2-3 weken op naar 18:6.** — Verlaagt insuline en haalt visceraal vet weg. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `23:21`
+- **Voor gewichtsverlies: til gewichten en eet voldoende.** — Je kunt een slecht dieet niet wegtrainen; spier beschermt de stofwisseling. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:25:09`
+- **Meet je taille om visceraal vet in te schatten.** — Visceraal vet is zichtbaar noch te voelen en geeft vermoeidheid en ziekte. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `11:22`
+- **Beperk alcohol en beheers stress om visceraal vet te verlagen.** — Beide versterken opslag als visceraal vet, vooral bij calorieoverschot en weinig bewegen. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `20:37`
+- **Doe aerobe en vigoureuze training om visceraal vet te verliezen.** — Verhoogt energieverbruik; krachttraining alleen verlaagt visceraal vet weinig. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `24:46`
 
 ## Inzichten
 - Chronische stress onderdrukt het immuunsysteem, laat vetcellen ontstekingsstoffen afscheiden, houdt cortisol hoog met mogelijk nadelen voor geheugen en hersenvolume, en verstoort de spijsvertering. Stress verandert niet hoeveel vet je opslaat maar waar: in de buik. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `1:03:33`
@@ -57,6 +64,26 @@ afleveringen: 13
 - Een uitstekende buik met een normale rest van het lichaam is het fenotype van hyperinsulinemie; zulke mensen komen snel aan en verliezen moeilijk. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `18:36`
 - Na 12 uur vasten is de glycogeenvoorraad op en begint het lichaam vet te verbranden, als eerste visceraal vet, dat ontstekingsmoleculen als interleukine 6 en TNF maakt. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `20:43`
 - Ectopisch vet (rond lever, alvleesklier en hart) is ontstekingsbevorderend; vet rond de kransslagaders stimuleert plaquevorming en is met CT te meten. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `21:45`
+- 'Skinny fat': klein zijn is niet lean zijn; iemand kan 50% lichaamsvet hebben en noch sterk noch metabool gezond zijn. De experts kijken naar vetpercentage en spiermassa, niet gewicht. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `30:40`
+- Sprintintervallen veroorzaken een epigenetische verandering in spieren die GLUT4 opent, zodat glucose binnenkomt en insulineresistentie daalt; myokines zeggen de lever visceraal vet niet op te slaan maar vetzuren voor de spier beschikbaar te maken. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:07:00`
+- Visceraal vet is een apart orgaan met andere drivers en ontstekingsstoffen; heup- en dijvet is bij premenopauzale vrouwen beschermend; visceraal vet kan niet liposuctie-afgezogen worden en zorgt voor een negatieve lus met leverdisfunctie en insulineresistentie. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:34:28`
+- Langere vastenperiodes bij vrouwen bevorderen visceraal vet en ontsteking; vasten tot de middag verschuift appetijt- en melatoninehormonen (piek rond 21:00) en veroorzaakt sociale jetlag met slechtere slaap. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:48:28`
+- Het zogeheten personal fat threshold bepaalt hoeveel vet je gezond kunt opslaan: meer vetcellen betekent een hogere drempel. Subcutaan vet kan nieuwe cellen maken, visceraal vet alleen groter worden. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:05:12`
+- Visceraal vet is ongezond (beperkte ruimte, grote cellen); in dierstudies maakt overplanten van visceraal vet de ontvanger insulineresistent en diabetisch, overplanten van onderhuids vet niet. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:08:48`
+- Liposuctie verbetert geen gezondheidsmarker: de vetcellen zijn weg maar het lichaam slaat hetzelfde vet elders op (buik), waardoor resterende cellen groter worden en de metabole gezondheid kan verslechteren. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:36:12`
+- Visceraal vet (diep buikvet rond de organen) verdubbelt volgens de gast het risico op vroege sterfte en geeft 44% meer kans op uitgezaaide kanker, omdat het ontstekingsstoffen afgeeft. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `05:11`
+- Visceraal vet breekt voortdurend triglyceriden af tot vrije vetzuren en reageert niet op insuline. Daardoor wordt glucose niet opgenomen, maakt het lichaam meer insuline, volgt een glucose-crash met trek, en ontstaat insulineresistentie en uiteindelijk diabetes type 2. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `06:12`
+- Visceraal vet en insulineresistentie voeden elkaar: vet veroorzaakt resistentie, resistentie veroorzaakt meer vet. Het echte onderliggende probleem is volgens de gast het visceraal vet, niet alleen de glucose. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `21:08`
+- Ontsteking uit visceraal vet kost het brein energie en verstoort neurotransmitters, wat zich uit als vermoeidheid, lethargie en hersenmist; mensen kunnen dit hebben zonder het te weten. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `10:21`
+- Je kunt slank zijn en toch veel visceraal vet hebben (metabool ongezond); dit blijkt niet op de weegschaal, wel in biomarkers of een DEXA-scan. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `12:23`
+- Visceraal vet is snel te winnen en snel te verliezen: het is het eerste vet dat verdwijnt bij elk afvalprogramma (training, vasten, caloriebeperking, GLP-1). — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `25:17`
+- Oestrogeen stuurt vetopslag naar heupen en billen in plaats van rond organen; bij daling in de peri-menopauze gaat vet binnen korte tijd naar de buik. Testosteron helpt visceraal vet te verbranden, dus de daling met leeftijd draagt bij bij mannen. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `13:24`
+- Het SWAN-onderzoek toont dat vrouwen een versnelde toename van visceraal vet krijgen vanaf ongeveer twee jaar voor de laatste menstruatie; de gast ervoer dit zelf bijna van de ene dag op de andere. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `35:40`
+- Een extra 1.200 calorieën per dag uit ultrabewerkt voedsel gaf gezonde jonge mannen binnen vijf dagen visceraal vet, tekenen van leververvetting en een insulineresistent brein. Het brein stuurt daardoor opslag naar visceraal. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `15:58`
+- Vier uur slaap per nacht gedurende twee weken gaf gezonde jonge mannen 11% meer visceraal vet zonder gewichtstoename. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `14:26`
+- Chronische stress (cortisol) en alcohol versterken de opslag van energie als visceraal vet; 'bierbuik' is visceraal vet, niet bier. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `20:37`
+- Krachttraining helpt het metabolisme en de glucosegevoeligheid, maar verlaagt visceraal vet weinig; daarvoor is aerobe, zwaardere inspanning nodig (rennen, fietsen, zwemmen). — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `24:46`
+- GLP-1-middelen verlagen risico op hartziekte, diabetes, kanker en Alzheimer vooral via gewichtsverlies; bijwerkingen zijn spier- en botverlies, galstenen, mogelijk niertumor, en stoppen geeft vaak terugkeer van gewicht en honger. Afbouwen vertraagt terugkomst. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `2:24:13`
 - Insulineresistentie is een beschermingsmechanisme: cellen schermen zich af tegen te veel glucose-druk. Daarna slaat het lichaam energie op in vet; obesitas is daarom een beveiliging tegen overtollige energie-weerstand. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `25:22`
 - Obesitas is een symptoom van een dieper probleem: te veel energie in het systeem dat mitochondria niet kunnen verwerken, dus wordt het opgeslagen. Visceraal vet hangt samen met ontsteking en ziekte. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:12:55`
 - GDF15 gaat naar de area postrema in de hersenstam (nausea-centrum) en zegt dat er ergens energie opraakt; de hersenen besparen energie (minder motivatie, depressieve gevoelens, geen zin in sporten) en mobiliseren glucose en vet, wat buikvet (ectopisch) kan geven. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:49:31`
@@ -66,4 +93,4 @@ afleveringen: 13
 - **Drie vragen bij een lichaamsscan**: Ben je metabolisch gezond? (bloedtest) → Ben je voldoende gespierd? (boven het 50e percentiel spiermassa) → Ben je overvoed? (vet en viscerale vet; viscerale vet onder het 10e percentiel) — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:22:27`
 
 ## Verwant
-[[Insulin resistance]], [[Intermittent fasting]], [[Sleep]], [[Gut microbiome]], [[Ketogenic diet]], [[Cortisol]], [[Exercise]], [[Inflammation]], [[Protein]], [[Added sugar]], [[Ultra-processed food]], [[Autophagy]], [[Alcohol]], [[Dopamine]], [[Depression]]
+[[Insulin resistance]], [[Intermittent fasting]], [[Sleep]], [[Gut microbiome]], [[Inflammation]], [[Ketogenic diet]], [[Protein]], [[Exercise]], [[Cortisol]], [[Creatine]], [[Autophagy]], [[Added sugar]], [[Ultra-processed food]], [[Resistance training]], [[Menopause]]

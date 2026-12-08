@@ -20,4 +20,4 @@ afleveringen: 1
 - **Piramide van intimiteit**: Entertainment (tv): laagste vorm → Experimenten: iets nieuws samen proberen waar niemand expert in is → Educatie: samen leren, of apart leren en erover vertellen → Samen dienen: soepkeuken, daklozenopvang of iets dat jullie beiden raakt — [[0217 - Jay Shetty 8 Rules For Perfect Love & Amazing Sex!]] `1:17:08`
 
 ## Verwant
-[[Celibacy]], [[Dopamine]], [[Vulnerability]], [[Role model]], [[Long-distance relationship]], [[Delayed gratification]], [[Dharma]], [[Quality time]], [[Four pursuits of life]], [[Intimacy]], [[Relaties]], [[Boundaries]], [[Fixer and project roles]], [[Self-worth]], [[Ego]]
+[[Role model]], [[Boundaries]], [[Intimacy]], [[Vulnerability]], [[Self-sacrifice]], [[Monk mindset]], [[Self-reflection]], [[Empathy]], [[Self-worth]], [[Delayed gratification]], [[Dopamine]], [[Ego]], [[Quality time]], [[Paradox of choice]], [[Fixer and project roles]]

@@ -21,4 +21,4 @@ afleveringen: 2
 - Lyon ziet klinisch steeds lagere testosteronwaarden bij jonge mannen; dat kan verklaren waarom sommigen moeilijk spier opbouwen. Training verhoogt vooral de androgeenreceptoren, niet het testosteron zelf. ⚠️ — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:13:21`
 
 ## Verwant
-[[Sarcopenia]], [[Insulin resistance]], [[Protein]], [[Ozempic]], [[Longevity]], [[Stress]], [[Attachment style]], [[Psychedelics]], [[Artificial sweeteners]], [[AMPK]], [[Strength training]], [[Biomarkers]], [[Willpower]], [[Purpose]], [[Dairy]]
+[[Stress]], [[Insulin resistance]], [[Ozempic]], [[Protein]], [[Longevity]], [[Sarcopenia]], [[Artificial sweeteners]], [[Psychedelics]], [[Meditation]], [[Cooking]], [[Attachment style]], [[Loneliness]], [[Biomarkers]], [[Muscle mass]], [[Metabolic dysfunction]]

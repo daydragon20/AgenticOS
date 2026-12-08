@@ -16,4 +16,4 @@ afleveringen: 1
 - Moderne samenlevingen zijn conflictmijdend en sociaal verschraald: kinderen spelen niet meer vrij op straat, leren geen wrijving, ruzie en verzoening, en polariseren later. Daardoor tolereren ze onzekerheid minder en worden ze angstiger. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `45:38`
 
 ## Verwant
-[[Sexual communication]], [[Novelty]], [[Play]], [[Ambiguous loss]], [[Trauma]], [[Conflict]], [[Relationship]], [[Attachment]], [[Pursuer-distancer dynamic]], [[Security vs freedom]], [[Loneliness]], [[Interdependence]], [[Sexual desire gender bias]], [[Desire]], [[Gender socialization]]
+[[Outsourcing of needs]], [[Infidelity]], [[Sexual desire gender bias]], [[Conflict]], [[Loneliness]], [[Negative sentiment override]], [[Figure-eight loop]], [[Attachment]], [[Novelty]], [[Uncertainty tolerance]], [[Pursuer-distancer dynamic]], [[Trauma]], [[Maintenance sex]], [[Eroticism]], [[Interdependence]]

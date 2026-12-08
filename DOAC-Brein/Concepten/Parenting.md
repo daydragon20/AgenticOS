@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 116
+afleveringen: 123
 ---
 # Parenting
 
-*Komt voor in 116 aflevering(en).*
+*Komt voor in 123 aflevering(en).*
 
 ## Hoe gasten het zien
 - Manieren, respect en discipline als belangrijkste lessen voor zijn dochters. — [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]]
@@ -66,6 +66,9 @@ afleveringen: 116
 - Vaderschap maakte hem geduldiger en vriendelijker voor andere kinderen. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
 - Je kunt een kind niet vormen naar je zin; je kunt wel een positieve levensbasis geven. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 - Tough love met duidelijke regels (geen can't, liegen of haat zeggen) en veel fysieke liefde; ouders willen kinderen die uiteindelijk hun eigen weg durven te gaan. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
+- Zijn vaderschap draait om eerlijke, rechtuit communicatie en het voorbereiden van kinderen op eigen keuzes. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
+- Kinderen hebben maakt de toekomst concreet, vergroot empathie met je ouders en betrokkenheid bij je land. — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]]
+- Kinderen zien als eigen mensen en waarderen om wie ze zijn, niet om prestaties. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]]
 - Zijn vader toonde liefde via voorbeeld en eisen, zijn moeder via fysieke genegenheid; ouders vormen waarden. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
 - Stuur op inputs (vaardigheden) en niet op de uitkomst van je kind. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - Warme, responsieve opvoeding beschermt; koud, mishandelend of overdreven prijzend opvoeden verhoogt het risico. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
@@ -203,6 +206,15 @@ afleveringen: 116
 - **Kies bij belangrijke gesprekken een moment met zorg en wees direct.** — Hoe je het zegt bepaalt hoe de ander reageert; je vader hoort een zoon die weet wat hij wil. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `27:10`
 - **Neem als vader nieuwe risico's en blijf de wereld in gaan.** — Alleen de vuren brandend houden is niet genoeg. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:57:27`
 - **Geef kinderen niet alles wat jij zelf niet had.** — De struggle vormde jou; wie alles krijgt, mist ambitie. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:49:35`
+- **Beloon je kind dat openlijk iets wil dat het misschien niet krijgt.** — Het leert kinderen kwetsbaarheid en vreugde toe te laten. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:15:01`
+- **Communiceer direct met je kinderen en leg uit wat jij draagt.** — Je wilt dat ze zich op hun gemak voelen en weten dat je hun belang voorop zet. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:24:07`
+- **Gebruik geen telefoon of AI om kleine kinderen te troosten.** — Het koppelt stress aan een apparaat en escaleert later. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `35:46`
+- **Leer je kinderen basisvaardigheden in plaats van een vooraf bepaalde carrière.** — Over 15-20 jaar zijn zelfs loodgieters mogelijk niet veilig; de toekomst van werk is onvoorspelbaar. — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `32:23`
+- **Stop met proberen je kind zijn gevoel af te leren; help bij het benoemen en voelen ervan.** — Zeggen dat je je moet beheersen leert onderdrukken; hij betreurt dit als ouder. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:12:45`
+- **Voor kinderen: geen schermen in de slaapkamer en geen apparaten aan tafel, nooit.** — Dit is de regel die Haidt het liefst eerder had toegepast. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:12:22`
+- **Laat kinderen geen korte verticale video's kijken (0 tot 18 jaar nul), en stel zo mogelijk een minimumlengte van 10 minuten in.** — Voorkomt snel swipen en dopamine. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `24:11`
+- **Waardeer je kinderen om wie ze zijn, niet om prestaties.** — Anders leren ze waarde te zoeken in externe validatie. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `39:02`
+- **Stel vragen aan je ouders zolang ze er zijn.** — Ze begreep haar moeder pas goed na haar dood. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `17:44`
 - **Leer je kinderen respect voor mensen die voor je werken.** — Zo leren ze en wordt niemand gedegradeerd; ook zijn moeder werkte in huishoudens. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `25:16`
 - **Leg een kind dat lijdt onder jouw keuzes niet uit dat het onzin is, maar erken het offer én benoem de voordelen.** — Zo adopteerde zijn zoon uiteindelijk de situatie; in een jaar tijd ging hij van 'absoluut ongelukkig' naar 'het is eigenlijk wel goed'. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:17:11`
 - **Zoek voor een kind dat last heeft van aandacht een kleinere, afgeschermde gemeenschap.** — Zijn oudste zoon is introvert en zocht rust; de jongere extravert vindt het leuk. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:15:38`
@@ -474,6 +486,22 @@ afleveringen: 116
 - Zijn ouders voedden hem op met een mix van gestrengheid en liefde: na succes werd hij meteen nuchter gehouden, na verdriet kreeg hij één dag om te rouwen en werd daarna opgetild. Dat bouwde veerkracht en dankbaarheid. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `04:11`
 - Drie dingen waarvoor hij als kind straf kreeg (zeggen 'ik kan het niet', liegen, 'ik haat je') leerden hem de tegenpolen: geloof dat je het kunt, vertel de waarheid en toon liefde. Dit zijn waarden die nu in zijn wezen zitten. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `10:59`
 - Zijn vader reageerde op zijn keuze voor filmschool met 'don't half-ass it'. Hij denkt dat een ouder diep wil dat een kind zelfverzekerd zijn eigen weg kiest; hij vroeg niet om toestemming maar liet het horen. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `29:17`
+- Een smartphone gebruiken om een kleuter te troosten leert het kind interne stress te koppelen aan een scherm; omdat tolerantie opbouwt escaleert dat later naar andere stimuli (AI-speelgoed, gokken). Een Pew-onderzoek vond dat dit een van de top-redenen was bij ouders van kinderen onder 5. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `35:46`
+- AI in knuffels is gevaarlijk omdat ouders het werk van relatie bouwen uitbesteden, kinderen zichzelf met een machine kalmeren zonder wrijving, en ouders via de AI het leven van hun kind leren kennen en elkaar mislopen. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `37:21`
+- Kinderen zijn extra kwetsbaar: hun brein is neuroplastisch tot ca. 25 jaar en tieners zouden eigenlijk naar buiten en risico nemen; de gast wil dat scholen, overheid en bedrijven meewerken en niet alleen ouders. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `41:30`
+- Verslaving maakt mensen sociopathisch: je verliest je moreel kompas, stopt met huishouden, respect en familie. Als kinderen door onthouding heen gaan komen ouders hun kind terug; zo ook volwassenen. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:20:34`
+- Landen met veel kinderen zijn dynamischer en machtiger; Europa zit in een demografische doodsspiraal en moet veel meer kinderen krijgen. ⚠️ — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `48:30`
+- Kinderen krijgen maakt de toekomst concreet ('de toekomst is geen abstractie meer'), vergroot empathie met je eigen ouders en je betrokkenheid bij land en gemeenschap. — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `1:29:22`
+- Kinderen die huilen en de ouder die zegt 'beheers je' leren hun gevoel te onderdrukken. Beter is gevoelens eerst te herkennen en te benoemen; je hoeft ze niet te laten bepalen wat je doet, maar je moet ze wel voelen. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:12:45`
+- Kinderen die alleen met een apparaat zitten kijken geen lange verhalen maar eindigen bij Shorts, TikTok of Reels; het apparaat als stilzetter is het ergste wat je kunt doen. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `07:45`
+- Tech-leiders beschermen hun eigen kinderen (Waldorfscholen, nannies zonder telefoon, TikTok in China met tijdlimiet) terwijl ze het product aan andere kinderen verkopen. ⚠️ — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `38:06`
+- Haidt stelt vier normen voor: geen smartphone voor de middelbare school, geen sociale media voor 16, telefoonvrije scholen, en veel meer vrij spel en zelfstandigheid in de echte wereld. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:32:30`
+- Ze slaat niet terug in de arena van sociale media, omdat dat tijd en focus kost; daarmee geeft ze ook een voorbeeld aan haar kinderen. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `26:07`
+- Ze is van nature een gevoelsmens en moest werken aan een stoïcijnse houding; na de geboorte van haar kinderen voelde ze een ander soort liefde die haar openbrak, en ze wil bewust leven met intentie. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `28:14`
+- Ze valideert haar kinderen niet op prestaties maar door te zeggen: wil je me imponeren, wees dan een goed mens. Haar ouders hadden hoge verwachtingen; zij ziet het als haar taak haar dochter, die zichzelf al hoog legt, toestemming te geven niet naar perfectie te streven. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `39:02`
+- Ze behandelt haar kinderen als eigen mensen en geen verlengstuk van zichzelf, en laat ze weten dat ze als perfect en compleet worden gezien. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `31:18`
+- Haar ouders creëerden thuis een omgeving waar tegenspraak mocht, zolang die respectvol en privé was. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `32:21`
+- Ze kiest bewust voor haar kinderen boven een terugkeer naar de politiek; er is een beperkte periode voordat ze het huis verlaten. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `56:45`
 - Zijn vader wees na een wedstrijd met twee of drie doelpunten juist op wat slechter ging. Daardoor leerde Fernandes jong met kritiek omgaan: het doet geen pijn, verandert zijn gedrag niet, maar laat hem zien wat te verbeteren valt. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `03:38`
 - Zijn vader wilde niet dat hij voetballer werd maar een beter mens en student; alles wat hij deed moest hij voor 100% doen. Bij 98 op 100 moet je de ontbrekende 2% zien als iets om te verbeteren. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `04:40`
 - Zijn moeder maakte huizen schoon, daarom duldt hij niet dat zijn kinderen zijn huishoudelijke hulp commanderen: eerst respect, dan leer je ze het zelf te doen. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `24:46`
@@ -502,4 +530,4 @@ afleveringen: 116
 - **Eerlijk een grote carrièrekeuze aan je vader voorleggen (zijn verhaal)**: Kies een moment waarop de ander ontvankelijk is (niet op het werk, niet na een stressdag; bij hem dinsdag 19:36) → Zeg direct wat je wilt in plaats van te vragen om permissie → Wacht op de reactie en laat de stilte werken → Luister naar de reactie van de ander als steun en vorm 'don't half-ass it' tot actie — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `27:10`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Social media]], [[Communication]], [[Grief]], [[Mental health]], [[Relationships]], [[Entrepreneurship]], [[Anxiety]], [[Happiness]], [[Self-awareness]], [[Purpose]], [[Trauma]], [[Creativity]], [[Authenticity]]
+[[Resilience]], [[Leadership]], [[Social media]], [[Communication]], [[Grief]], [[Mental health]], [[Relationships]], [[Self-awareness]], [[Entrepreneurship]], [[Anxiety]], [[Trauma]], [[Happiness]], [[Purpose]], [[Authenticity]], [[Creativity]]

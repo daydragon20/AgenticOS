@@ -20,4 +20,4 @@ afleveringen: 1
 - Hastings ziet complexe problemen met veel bewegende delen sneller dan wie dan ook, is extreem analytisch en weinig emotioneel gedreven en kan daardoor zeer moeilijke beslissingen nemen. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `53:20`
 
 ## Verwant
-[[Creativity]], [[Experimentation]], [[Company culture]], [[Layoffs]], [[Subscription model]], [[Marriage]], [[Mentorship]], [[Validation hack]], [[Work-life balance]], [[Innovator's dilemma]], [[Ego]], [[Sunk cost fallacy]], [[Loss aversion]], [[Peak-end rule]], [[Product-market fit]]
+[[Direct response marketing]], [[Mentorship]], [[Timing]], [[Product-market fit]], [[Work-life balance]], [[Marriage]], [[Sunk cost fallacy]], [[Peak-end rule]], [[Loss aversion]], [[Empathy]], [[Experimentation]], [[Ego]], [[Layoffs]], [[Subscription model]], [[Hard work]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - **Zelfonderzoek bij frustratie**: Merk de frustratie of lichamelijke klacht op → Zoek de bron in jezelf in plaats van bij anderen → Vraag of je werk of leven je echte vreugde geeft → Leun in de pijn en bepaal een nieuwe uitdaging → Neem de stap, accepteer dat falen kan — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `19:48`
 
 ## Verwant
-[[Amor fati]], [[Sense of urgency]], [[Purpose]], [[Death ground strategy]], [[Frenemy]], [[Emotional contagion]], [[Emotional regulation]], [[Critical thinking]], [[Envy]], [[Micro-expression]], [[Body language]], [[Narcissism]], [[Confidence]], [[The sublime]], [[Mortality]]
+[[Politics]], [[Self-awareness]], [[Strategy]], [[Purpose]], [[Confidence]], [[Shadow self]], [[Stoicism]], [[Emotional regulation]], [[Emotional contagion]], [[The sublime]], [[Envy]], [[Mastery]], [[Micro-expression]], [[Schadenfreude]], [[Mortality]]

@@ -218,3 +218,21 @@ Verslavingen nemen toe omdat een diepe behoefte aan verbinding, betekenis en sek
 
 ## Concepten
 [[Addiction]], [[Pornography addiction]], [[Dopamine]], [[Amygdala]], [[Post-nut clarity]], [[Urge surfing]], [[Alternate nostril breathing]], [[Willpower]], [[Anterior cingulate cortex]], [[Dharma]], [[Purpose]], [[Emotional regulation]], [[Meditation]], [[Trataka]], [[Psychedelics]], [[Neuroplasticity]], [[Variable reward]], [[Artificial intelligence]], [[Cognitive bias]], [[Dating and mating crisis]], [[Loneliness]], [[Attachment style]], [[Self-awareness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[AI-gesprek en kritische sparring]] *(6 afl.)*
+- [[Denkwerk niet uitbesteden]] *(5 afl.)*
+- [[Ademwerk tegen hypervigilantie]] *(6 afl.)*
+- [[Ga door pijn heen]] *(4 afl.)*
+- [[Psychedelica alleen met begeleiding]] *(4 afl.)*
+- [[Stilte gebruiken]] *(3 afl.)*
+- [[Trataka kaarsstaren]] *(2 afl.)*
+- [[Kies je gevechten]] *(2 afl.)*
+- [[Laat gedachten en verwachtingen los]] *(2 afl.)*
+- [[In het conflict blijven]] *(2 afl.)*
+- [[Niet stoppen uit pijnvermijding]] *(2 afl.)*
+- [[Surfen op golven]] *(2 afl.)*
+- [[Stimulantia en psychedelica zonder begeleiding]] *(2 afl.)*
+- [[Voorzie je moeilijke momenten]] *(2 afl.)*
+- [[Dharma als waarom]] *(2 afl.)*
+- [[Denken niet uitbesteden]] *(2 afl.)*

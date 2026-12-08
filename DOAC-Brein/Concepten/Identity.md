@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 61
+afleveringen: 64
 ---
 # Identity
 
-*Komt voor in 61 aflevering(en).*
+*Komt voor in 64 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een label (atleet, social-media-ceo) geeft comfort en gemeenschap maar kan beperken; je mag meerdere carrières en identiteiten hebben. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -53,6 +53,8 @@ afleveringen: 61
 - Je functietitel als identiteit en externe bevestiging maken loslaten van een carrière moeilijk. — [[0495 - Finance Expert The Truth About Buying a House and How Her 652015 Rule Bui]]
 - Etiketten als CEO of professor zijn beschrijvingen, niet wie je werkelijk bent. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
 - Na de band moest iedereen uitzoeken wie hij is los van 'Louis in One Direction'. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
+- Huff waarschuwt voor de leugen dat je de som van je daden bent; identiteit hoort te rusten op wie je bent als beelddrager van God. — [[0561 - Christianity Expert The Historical Case for Jesus]]
+- Het sterkste beïnvloedingsmiddel is wat past bij hoe iemand zichzelf ziet; dissonantie met dat beeld motiveert. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]]
 - Labels zoals beroep of titel maken je kleiner en sluiten je op; zonder label sta je open voor uitnodigingen. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 - Kinderen van onafhankelijk Oekraïne zien het zwart-wit; Zelenskyy's generatie groeide op tussen twee werelden. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]]
 
@@ -110,6 +112,12 @@ afleveringen: 61
 - **Probeer te stoppen met jezelf bewijzen en vergelijken met anderen.** — Gevoelens van ontoereikendheid en competitie komen voort uit een te klein zelfbeeld. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `30:01`
 - **Haal je identiteit niet uit prestaties, titels of lof.** — Over duizend jaar kent niemand ons; je leert wie je bent door te zien wat je niet bent. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:45:15`
 - **Zoek een concrete manier om jezelf via een vaardigheid te kennen als meditatie niet bij je past.** — Het is een concrete manier om jezelf via een perspectief te kennen. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `33:39`
+- **Bouw je identiteit niet op wat je doet, op je baan of op één relatie.** — Wie zijn baan of relatie verliest zonder andere grond krijgt een identiteitscrisis. — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:03:16`
+- **Gebruik negatieve dissociatie om iemand open te maken.** — De ander koppelt een positief zelfbeeld aan zichzelf en blijft consistent. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `22:41`
+- **Beschrijf een positieve groep met de eigenschap die je in de ander wilt versterken.** — De ander accepteert het zelfbeeld zonder dat het gericht voelt. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `27:21`
+- **Gebruik pre-commitment voor jezelf.** — Het beperkt later keuzes en werkt tegen uitstelgedrag; identiteit is de sterkste motivator. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `30:57`
+- **Hang een afstotend toekomstbeeld op het koelkast.** — Het brein is gericht op weg van slechte dingen en het beeld wekt cognitieve dissonantie zonder woorden. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `33:31`
+- **Vergeef jezelf en wees niet verborgen voor anderen.** — We lijken meer op elkaar dan we denken. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:47:16`
 
 ## Inzichten
 - Johnny Wilkinson zegt dat het winnen van de rugby-wereldbeker niet belangrijker is dan afwassen: beide zijn je lichaam bewegen naar een doel. Maak je het ene waardevoller, dan ben je minder waard zodra je het niet meer doet. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `19:40`
@@ -327,6 +335,23 @@ afleveringen: 61
 - Liam Payne werd vaak verkeerd begrepen: hij was veilig, voorzichtig en zonder filter, en wilde graag gemogen worden. Wie hem hard beoordeelde, zag niet dat hij na de band nog zocht naar zijn plek in het openbaar. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:29:40`
 - Na de band moest iedereen zijn ontwikkelperiode als solo-artiest in het openbaar doen; die zoektocht naar 'wie ben ik buiten One Direction' is intimiderend en maakt je makkelijk te misverstaan. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:33:48`
 - Hij voelt zich nu waardig voor zijn succes; hij had moed nodig om zich 'artiest' te noemen en schrijft dat deels toe aan imposter syndrome. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:50:14`
+- Identiteit hoeft niet aan werk gekoppeld te zijn; historisch kwam betekenis ook uit stam, moed, creativiteit, vrijgevigheid of wijsheid. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `21:34`
+- Bij 'wat is het punt?' loopt een biologisch verhaal vast: waarom overleven, waarom kinderen die kinderen krijgen? De Bijbel geeft betekenis: je bent geschapen met doel en draagt Gods beeld. — [[0561 - Christianity Expert The Historical Case for Jesus]] `1:09:45`
+- Je hebt intrinsieke waarde (je bent) naast extrinsieke waarde (wat je bijdraagt); daarom raakt onrecht ons zo. — [[0561 - Christianity Expert The Historical Case for Jesus]] `1:12:26`
+- Het gaat niet om of we aanbidden maar wat: geld, relaties of roem zijn namaak van wat betekenis geeft, en rijke succesvolle mensen blijken vaak leeg. — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:00:42`
+- We kopen de leugen dat we de som van onze daden zijn; wie zijn baan verliest krijgt een identiteitscrisis. Ook huwelijk of romantiek kan niet elke behoefte vervullen en loopt mis als alles erop rust. — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:03:16`
+- Huff generaliseert dat mannen identiteit vooral uit wat ze doen halen en vrouwen uit relaties; in een tijd van banenverlies door technologie is dat voor mannen extra pijnlijk. ⚠️ — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:04:21`
+- Huffs zorg over AI is niet dat AI de wereld overneemt maar dat massale baanloosheid een betekeniscrisis veroorzaakt bij mensen die hun identiteit in prestaties legden; de snelheid van de verandering is het probleem. — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:10:03`
+- Negatieve dissociatie: een observatie over een slechte groep (mensen die dichtgeklapt zijn) laat de ander knikken en ongemerkt zeggen dat hij niet zo is; zo ga je mee in zijn identiteit. Daarna kun je hem committen aan zijn zelfbeeld. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `22:41`
+- Het gaat om wie iemand zegt te zijn, niet wie hij wil zijn: identiteit werkt via publiek gedrag en verklaringen. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `24:45`
+- Positieve variant: beschrijf een positieve groep (high-performing CEO's luisteren volledig) en koppel een eigenschap; de ander herkent zich zonder dat je hem direct aanwijst. Directe uitspraken over iemand (aiming language) voelen manipulatief. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `27:21`
+- Cialdini-onderzoek over borden met drive safe: eerst een vraag over veilig rijden, daarna accepteerde ongeveer 85% een enorm bord; zonder voorafgaande vraag zei ongeveer 1% ja. ⚠️ — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `25:16`
+- Identiteitsformuleringen (ik ben iemand die sport) zijn krachtiger dan een doel; invloed bouwt twee muren, angst voor sociale afwijzing en cognitieve dissonantie, met de gang als verlichting. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `30:57`
+- Een identiteitsverschuiving werkt snel: een topsporter die wakker wordt met 295 pond zou razendsnel afvallen omdat dit niet ik is. Mensen bewegen weg van slechte dingen eerder dan naar goede. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `32:00`
+- Nir Eyal: mensen zijn discomfort-avoiding en niet pleasure-seeking; ook lust is een vorm van ongemak. Vervelende beelden kunnen je gedrag sturen. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `34:34`
+- Een overtuiging in gewone taal op een wallpaper (zoals mijn kinderen verdienen geen succes) maakt walging en bewustzijn en traint je om het te horen als fictie. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `51:10`
+- Als je je grootste onzekerheden van honderd mensen zou uitschrijven, kun je de jouwe niet terugvinden: we zijn vrijwel hetzelfde en verbergen hetzelfde. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:47:16`
+- Vieren zonder dat het iets over je identiteit zegt: je kunt blij zijn zonder identiteitsuitspraken. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:55:02`
 - Elk label dat je op jezelf plakt of dat je krijgt maakt je kleiner; wie zich niet laat vastzetten mist minder uitnodigingen. Succes maakt mensen vaak smaller. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `08:42`
 - Hij had een jaar nodig na het uit huis gaan om te scheiden wat in zijn hoofd van hem was en wat van zijn ouders. Mensen herhalen vaak ambities van Instagram of ouders; zoek een praktijk die je in jezelf grondt (meditatie, therapie), en weet dat er geen snelle weg is. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:12:28`
 - De serie Servant of the People kwam voort uit een idee van 10-12 jaar oud: een gewone man zonder politiek verleden wordt president. De politieke partij was geen berekend plan maar een samenvallen van maatschappelijke stemming en zijn eigen motivatie na de bezetting van Krim en Donbas. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `16:09`
@@ -341,6 +366,7 @@ afleveringen: 61
 - **Letten op jij, ik en wij**: Blijf jezelf en laat niets je daarvan afhouden. → Geef je partner ruimte om zichzelf te zijn en let op hoe zij verandert. → Bespreek verandering als nodig. → Besteed bewust aandacht aan het wij; 'water de plant'. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `2:32:50`
 - **Recalibrate**: Ga elk half jaar een halve week tot een week weg met een vriend, met toestemming van je gezin → Blik terug op zes maanden aan de hand van je dagboek → Bespreek memorabele en slechte momenten → Stop wat slecht voelde en doe meer van wat goed voelde — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:59:56`
 - **Besluit tot verandering vastleggen**: Kies expliciet welk aspect van je identiteit je wilt veranderen → Neem de beslissing met intense emotie en onthoud wanneer en waar → Schrijf de keuzes op en herinner jezelf aan het waarom — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `43:17`
+- **Negatieve dissociatie**: Maak een observatie over de wereld over een groep die je ongewenst vindt → Laat de ander knikken (hij ziet zichzelf als niet zo) → Voeg een persoonlijke bekentenis toe en vraag hoe hij zo open is → De ander bevestigt zijn zelfbeeld en gedraagt zich daarna consistent — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `22:41`
 
 ## Verwant
-[[Resilience]], [[Trauma]], [[Anxiety]], [[Mental health]], [[Creativity]], [[Grief]], [[Communication]], [[Relationships]], [[Gratitude]], [[Happiness]], [[Vulnerability]], [[Parenting]], [[Purpose]], [[Emotional regulation]], [[Authenticity]]
+[[Resilience]], [[Trauma]], [[Gratitude]], [[Creativity]], [[Anxiety]], [[Mental health]], [[Grief]], [[Relationships]], [[Communication]], [[Authenticity]], [[Happiness]], [[Vulnerability]], [[Parenting]], [[Leadership]], [[Purpose]]

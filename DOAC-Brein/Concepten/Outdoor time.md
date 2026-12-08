@@ -17,4 +17,4 @@ afleveringen: 1
 - Taiwan voerde een beleid in van 90 minuten tot 2 uur buiten per dag en zag over een decennium minder bijziendheid bij kinderen; een recente meta-analyse vond de vertraging van de voortgang niet statistisch significant, maar wel uitstel van het begin. ⚠️ — [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]] `20:18`
 
 ## Verwant
-[[Presbyopia]], [[UV protection]], [[Glaucoma]], [[Myopia]], [[Diabetic retinopathy]], [[Floaters]], [[Retinal detachment]], [[Screen time]], [[Oxidative stress]], [[Meibomian gland dysfunction]], [[Stress]], [[Eye exam]], [[Mediterranean diet]], [[Pseudomyopia]], [[Cataract]]
+[[Mediterranean diet]], [[Screen time]], [[Omega-3]], [[Stress]], [[Red light therapy]], [[Meibomian gland dysfunction]], [[Macular degeneration]], [[Myopia]], [[Dry eye disease]], [[UV protection]], [[Eye exam]], [[Blue light]], [[Retinal detachment]], [[Diabetic retinopathy]], [[Oxidative stress]]

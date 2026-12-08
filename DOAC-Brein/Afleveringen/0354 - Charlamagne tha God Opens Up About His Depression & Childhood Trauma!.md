@@ -191,3 +191,19 @@ Charlamagne vertelt hoe een jeugd met een afwezige, inconsistente vader, pesten 
 
 ## Concepten
 [[Honesty]], [[Authenticity]], [[Childhood trauma]], [[Sexual abuse]], [[People pleasing]], [[Anxiety]], [[Panic attack]], [[Depression]], [[Suicidal ideation]], [[Therapy]], [[Healing]], [[Role model]], [[Fatherhood]], [[Parenting]], [[Faith]], [[Social media]], [[Emotional intelligence]], [[Service]], [[Grief]], [[Mental health stigma]], [[Small talk]], [[Philanthropy]], [[Materialism]], [[Discernment]], [[Impostor syndrome]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Niet liegen en leugenaars bevragen]] *(6 afl.)*
+- [[Beide kanten horen]] *(5 afl.)*
+- [[Dagelijks gebed en devotie]] *(5 afl.)*
+- [[Geef als giver]] *(4 afl.)*
+- [[Medicatie onder begeleiding]] *(3 afl.)*
+- [[Snel succes en leegte]] *(2 afl.)*
+- [[Geloofwaardig voor je kind]] *(2 afl.)*
+- [[Eerlijk over ziekte en strijd]] *(2 afl.)*
+- [[Ruis rond kritiek afsluiten]] *(2 afl.)*
+- [[Doen wat je zegt]] *(2 afl.)*
+- [[Telefoon als gereedschap]] *(2 afl.)*
+- [[Eigen oordeel op sociale media]] *(2 afl.)*
+- [[Oordeelsvermogen en kunstmatige connecties]] *(2 afl.)*
+- [[Online oordelen en eigen stem]] *(2 afl.)*

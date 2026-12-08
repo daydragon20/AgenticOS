@@ -38,4 +38,4 @@ afleveringen: 4
 - **Koud water bij endometriose**: Bepaal wanneer je menstruatie verwacht wordt → Begin 10 tot 14 dagen vóór de menstruatie → Neem 10 minuten koud water van ± 10 graden (geen ijsbad) → Herhaal dit 3 tot 4 maanden zodat de immuunrespons aangeleerd wordt — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:15:42`
 
 ## Verwant
-[[Menstrual cycle]], [[Insulin resistance]], [[PCOS]], [[Menopause]], [[Sleep]], [[Miscarriage]], [[Loneliness]], [[Grief]], [[Egg freezing]], [[Ovulation]], [[Estrogen]], [[Egg quality]], [[Inflammation]], [[Progesterone]], [[Cortisol]]
+[[Menopause]], [[PCOS]], [[Insulin resistance]], [[Sleep]], [[Menstrual cycle]], [[Miscarriage]], [[Loneliness]], [[Grief]], [[Egg quality]], [[Inflammation]], [[Ovulation]], [[Progesterone]], [[Egg freezing]], [[Estrogen]], [[Cortisol]]

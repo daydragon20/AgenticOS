@@ -16,4 +16,4 @@ afleveringen: 2
 - Uit studies in de lijn van Jonathan Myers (750.000 mensen, ongeveer 174.000 overleden) hebben roken en diabetes een hazard ratio van circa 1,3 tot 1,4, terwijl lage VO2 max voor 4 tot 5 keer hoger risico staat (hij noemt 300 procent). ⚠️ — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:41:21`
 
 ## Verwant
-[[VO2 max]], [[Intermittent fasting]], [[Alcohol]], [[Sarcopenia]], [[Trauma]], [[Lifespan]], [[ApoB]], [[Zone 2 training]], [[Insulin resistance]], [[Muscle mass]], [[Beweging & sport]], [[Eiwit]], [[Stability]], [[Compound interest]], [[Muscle strength]]
+[[VO2 max]], [[Intermittent fasting]], [[Compound interest]], [[Zone 2 training]], [[Beweging & sport]], [[Healthspan]], [[Rucking]], [[Atherosclerosis]], [[ApoB]], [[Insulin resistance]], [[Muscle mass]], [[Eiwit]], [[Cardiorespiratory fitness]], [[Eulogy virtues]], [[Muscle strength]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Een Oklahoma-geval toont het risico van informele donoren via Facebook: ondanks een document kreeg de donor co-voogdij; bescherm ouderrechten juridisch. ⚠️ — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:21:47`
 
 ## Verwant
-[[Menstrual cycle]], [[Alcohol]], [[Egg freezing]], [[Ovulation]], [[Relationship]], [[Miscarriage]], [[Exercise]], [[Insulin resistance]], [[Estrogen]], [[Cannabis]], [[IVF]], [[Endometriosis]], [[Infertility]], [[Pregnancy]], [[Egg quality]]
+[[Embryo banking]], [[Egg quality]], [[Ovarian reserve]], [[Sperm health]], [[Stress]], [[Menopause]], [[Miscarriage]], [[Loneliness]], [[Inflammation]], [[Hypothalamic dysfunction]], [[PCOS]], [[Insulin resistance]], [[Smoking]], [[Endocrine disruptors]], [[Vaping]]

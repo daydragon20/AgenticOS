@@ -20,4 +20,4 @@ afleveringen: 1
 - **Besluitvorming van de leider met buy-in**: Raadpleeg iedereen en luister naar alle meningen. → Zoek een collectief standpunt. → Lukt dat niet, dan beslist de leider. → Iedereen stemt in en gaat mee; kritiek na de vergadering is niet toegestaan. — [[0068 - How To Chase Your Dreams Without Fear Holding You Back with Fran Millar]] `43:49`
 
 ## Verwant
-[[Quitting]], [[Compassionate honesty]], [[Comfort zone]], [[Career change]], [[Compassionate ruthlessness]], [[Social connection]], [[Emotional regulation]], [[Authenticity]], [[Onboarding]], [[Work-life balance]], [[Self-trust]], [[Anxiety]], [[Identity]], [[Mortality]], [[Winning behaviours]]
+[[Marginal gains]], [[Chimp model]], [[Social connection]], [[Onboarding]], [[Milgram experiment]], [[Compassionate ruthlessness]], [[Work-life balance]], [[Foreboding joy]], [[Gender bias]], [[Team culture]], [[Comfort zone]], [[Authenticity]], [[Compassionate honesty]], [[Emotional regulation]], [[Anxiety]]

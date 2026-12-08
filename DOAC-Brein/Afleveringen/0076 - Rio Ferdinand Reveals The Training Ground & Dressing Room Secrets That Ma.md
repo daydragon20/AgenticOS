@@ -172,3 +172,20 @@ Rio Ferdinand legt uit dat succes voortkomt uit een sterke cultuur met hoge norm
 
 ## Concepten
 [[Culture]], [[Leadership]], [[High standards]], [[Work ethic]], [[Habit]], [[Vulnerability]], [[Fear of failure]], [[Curiosity]], [[Identity]], [[Non-negotiables]], [[Emotional intelligence]], [[Grief]], [[Mental health]], [[Communication]], [[Time management]], [[Focus]], [[Modeling behavior]], [[Parenting]], [[Health]], [[Exercise]], [[Recognition]], [[Mentoring]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezinstijd bewust inplannen]] *(9 afl.)*
+- [[Praten over rouw]] *(5 afl.)*
+- [[Wat is het ergste dat kan gebeuren]] *(4 afl.)*
+- [[Hardop uitspreken en ingrijpen]] *(3 afl.)*
+- [[Zeg wat mensen betekenen]] *(4 afl.)*
+- [[Gezondheid niet voor lief nemen]] *(4 afl.)*
+- [[Jezelf en anderen kennen]] *(3 afl.)*
+- [[Vragen als je iets niet begrijpt]] *(3 afl.)*
+- [[Kinderen gevoelens laten voelen]] *(3 afl.)*
+- [[Kicks en eenzijdige fitheid]] *(3 afl.)*
+- [[Als eerste het voorbeeld geven]] *(2 afl.)*
+- [[Elke dag zelfde niveau]] *(2 afl.)*
+- [[Erkenning en skin in the game]] *(2 afl.)*
+- [[Bouwstenen van meerdere mensen]] *(2 afl.)*
+- [[Zelfstraf en wegstoppen werken averechts]] *(2 afl.)*

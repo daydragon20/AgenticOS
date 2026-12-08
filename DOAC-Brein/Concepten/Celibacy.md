@@ -21,4 +21,4 @@ afleveringen: 3
 - Celibatair zijn en geen intoxicatie voelde niet als opoffering maar als een opluchting en 'rehab'; zonder seksuele chemie ontstaan hartsvriendschappen en voelde hij zich niet eenzaam. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `20:19`
 
 ## Verwant
-[[Dopamine]], [[Delayed gratification]], [[Purpose]], [[Vulnerability]], [[Role model]], [[Long-distance relationship]], [[Dharma]], [[Quality time]], [[Four pursuits of life]], [[Pyramid of intimacy]], [[Intimacy]], [[Relaties]], [[Boundaries]], [[Fixer and project roles]], [[Self-worth]]
+[[Dopamine]], [[Delayed gratification]], [[Purpose]], [[Pyramid of intimacy]], [[Role model]], [[Boundaries]], [[Intimacy]], [[Vulnerability]], [[Self-sacrifice]], [[Monk mindset]], [[Self-reflection]], [[Empathy]], [[Self-worth]], [[Ego]], [[Quality time]]

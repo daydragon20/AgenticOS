@@ -46,4 +46,4 @@ afleveringen: 4
 - Een controversieel standpunt innemen werkt als een vaccin: haters vertrekken en volgers vertrouwen je meer; creators die nooit iets niet-PC zeggen verliezen vertrouwen. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:24:12`
 
 ## Verwant
-[[Authenticity]], [[Therapy]], [[Burnout]], [[Purpose]], [[Boundaries]], [[Money]], [[Fatherhood]], [[Vulnerability]], [[Confidence]], [[Networking]], [[Reputation]], [[Communication]], [[Motivation]], [[Resilience]], [[Anger]]
+[[Burnout]], [[Authenticity]], [[Therapy]], [[Boundaries]], [[Money]], [[Purpose]], [[Fatherhood]], [[Vulnerability]], [[Confidence]], [[Motivation]], [[Reputation]], [[Networking]], [[Resilience]], [[Communication]], [[Career]]

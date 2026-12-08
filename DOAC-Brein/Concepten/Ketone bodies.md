@@ -25,4 +25,4 @@ afleveringen: 3
 - Een echte controle van studies die zeggen dat kankercellen vetzuren of ketonen verbranden, wijst volgens de gast steeds uit dat er toch glucose en glutamine in het kweekmedium zat. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:36:19`
 
 ## Verwant
-[[Ultra-processed food]], [[Sleep]], [[Fasting]], [[Metabolic health]], [[Insulin resistance]], [[Obesity]], [[Mitochondria]], [[Ketogenic diet]], [[Exercise]], [[Cancer]], [[Glucose]], [[GLP-1]], [[Insulin]], [[Depression]], [[Autism]]
+[[Fasting]], [[Sleep]], [[Ultra-processed food]], [[Insulin resistance]], [[Metabolic health]], [[Mitochondria]], [[Ketogenic diet]], [[Obesity]], [[GLP-1]], [[Insulin]], [[Glucose]], [[Exercise]], [[Cancer]], [[Mental health epidemic]], [[Inflammation]]

@@ -21,4 +21,4 @@ afleveringen: 1
 - **Rebels gezondheidsjaar 2020**: Kies 2020 als het jaar van gezondheid en neem geen werk aan. → Maak het publiek op Instagram voor verantwoording. → Bel elke twee weken een arts die emoties en lichaam koppelt en verwerk emoties. → Train 2 tot 2,5 uur per dag. → Kook zelf en eet hoog-eiwit. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:02:06`
 
 ## Verwant
-[[Trade-offs]], [[Late bloomer]], [[Purpose]], [[Childhood trauma]], [[Self-esteem]], [[Carrière]], [[Workaholism]], [[Ozempic]], [[Emotional eating]], [[Defamation]], [[Typecasting]], [[Dating]], [[Shyness]], [[Public speaking]], [[Parenting]]
+[[Parenting]], [[Body positivity]], [[Emotional eating]], [[Shyness]], [[Late bloomer]], [[Public speaking]], [[Typecasting]], [[Purpose]], [[Ozempic]], [[Weight loss]], [[Childhood trauma]], [[Dark side]], [[Creative arts]], [[Workaholism]], [[Workplace humiliation]]

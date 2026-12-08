@@ -35,4 +35,4 @@ afleveringen: 12
 - Volgens Galloway verschoven de groepen die van blauw naar rood gingen in 2020-2024: Latino's, onder-30-jarigen (vooral mannen) en vrouwen van 45-64, die volgens hem de moeders van die jongens zijn. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:52:38`
 
 ## Verwant
-[[Parenting]], [[Loneliness]], [[Communication]], [[Self-awareness]], [[Entrepreneurship]], [[Leadership]], [[Happiness]], [[Gratitude]], [[Resilience]], [[Relationships]], [[Anxiety]], [[Therapy]], [[Social media]], [[Purpose]], [[Addiction]]
+[[Parenting]], [[Self-awareness]], [[Loneliness]], [[Communication]], [[Entrepreneurship]], [[Leadership]], [[Happiness]], [[Relationships]], [[Resilience]], [[Gratitude]], [[Anxiety]], [[Therapy]], [[Social media]], [[Purpose]], [[Addiction]]

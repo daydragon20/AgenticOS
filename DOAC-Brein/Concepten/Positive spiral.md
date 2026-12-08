@@ -14,4 +14,4 @@ afleveringen: 1
 - Zijn vader was slim en bedacht efficiëntieverbeteringen maar kreeg geen waardering; zijn negatieve spiraal en verslaving maakten het moeilijk om zich te verhouden tot Sebastians succes. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `1:07:06`
 
 ## Verwant
-[[Immigrant entrepreneurship]], [[Media scrutiny]], [[Money and happiness]], [[Alcoholism]], [[Remote work]], [[Co-founder alignment]], [[Company culture]], [[Self-confidence]], [[Challenge]], [[Forgiveness]], [[Crisis management]], [[Founder commitment]], [[Advisors]], [[Work-life balance]], [[Contracts]]
+[[Parenting]], [[Boundaries]], [[Stress]], [[Alcoholism]], [[Inheritance]], [[Competition]], [[Learning by doing]], [[Benchmarking]], [[Remote work]], [[Co-founder alignment]], [[CTO]], [[Media scrutiny]], [[Work-life balance]], [[Challenge]], [[Crisis management]]

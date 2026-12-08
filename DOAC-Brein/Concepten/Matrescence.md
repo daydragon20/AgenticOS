@@ -13,4 +13,4 @@ afleveringen: 1
 - **Geef jezelf en je partner genade en blijf elkaar vasthouden tijdens de transformatie.** — Matrescence en patrescence veranderen identiteit en prioriteiten; het is hard maar tijdelijk. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:13:50`
 
 ## Verwant
-[[Social support]], [[Monogamy]], [[Testosterone]], [[Oxytocin]], [[Neuroplasticity]], [[Alloparenting]], [[Postpartum depression]], [[Validation]], [[Gray matter]], [[Brain age]], [[Relationship satisfaction]], [[Mentalizing network]], [[Fertility rate]], [[Sleep hygiene]], [[Weaponized incompetence]]
+[[Alloparenting]], [[Weaponized incompetence]], [[Maternal gatekeeping]], [[Fertility rate]], [[Testosterone]], [[Sleep hygiene]], [[Oxytocin]], [[Validation]], [[Brain age]], [[Gray matter]], [[Parental leave]], [[Fatherhood]], [[Neuroplasticity]], [[Facultative adaptation]], [[Conflict resolution]]

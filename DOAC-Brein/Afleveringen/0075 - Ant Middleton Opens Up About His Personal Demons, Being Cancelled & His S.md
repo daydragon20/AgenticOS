@@ -177,3 +177,14 @@ Ant stelt dat eerlijk zijn tegen jezelf de moedigste en meest bevrijdende daad i
 
 ## Concepten
 [[Demons]], [[Self-honesty]], [[Authenticity]], [[Ego]], [[Resilience]], [[Failure]], [[Positive mindset]], [[Negativity]], [[Cancel culture]], [[Personal responsibility]], [[Victim mentality]], [[Comfort zone]], [[Purpose]], [[Change]], [[Trauma]], [[PTSD]], [[Adrenaline and peace]], [[Spirituality]], [[Meaning]], [[Masculinity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*
+- [[Demonen erkennen en oefenen]] *(2 afl.)*
+- [[Kies uitdaging boven comfort]] *(3 afl.)*
+- [[Comfort vriend en vijand]] *(2 afl.)*
+- [[Weiger rollen die niet passen]] *(2 afl.)*
+- [[Verwerk mislukking en ga door]] *(2 afl.)*
+- [[Terugtrekken en accepteren]] *(2 afl.)*
+- [[Thuis landen na intensieve periode]] *(2 afl.)*
+- [[Falen en overtuigingen als identiteit]] *(2 afl.)*

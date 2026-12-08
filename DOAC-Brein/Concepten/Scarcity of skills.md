@@ -17,4 +17,4 @@ afleveringen: 1
 - Een grafisch ontwerper in Manchester die nachtclubflyers maakte voor 50-100 dollar verdiende na verhuizen naar Dubai en luxe-ontwerp ordes van grootte meer (50.000 in plaats van 500 per project). — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `56:01`
 
 ## Verwant
-[[Automatisering]], [[Emergency fund]], [[Impulsiviteit]], [[Rich life]], [[Carrière & werk]], [[Trader vs investor]], [[Prenup]], [[Opportunity cost]], [[Compound interest]], [[Phantom costs]], [[Income growth]], [[Status]], [[Target date fund]], [[Buy vs rent]], [[Diversificatie]]
+[[Compound interest]], [[Status]], [[Buy vs rent]], [[Cryptocurrency]], [[Automatisering]], [[Phantom costs]], [[Fees]], [[Prenup]], [[Impulsiviteit]], [[Index fund]], [[Emergency fund]], [[Target date fund]], [[Conscious spending plan]], [[Carrière & werk]], [[Rich life]]

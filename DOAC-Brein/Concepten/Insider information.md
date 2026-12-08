@@ -13,4 +13,4 @@ afleveringen: 1
 - De beste manier om een fortuin te maken is inside-informatie; waar de wet dat niet kan verbieden bestaat een prikkel om het publiek geen waarheid te geven. De gast suggereert dat dit meespeelt in waarom waarheidzoekende instituties niet werken en past het toe op Covid in 2019. ⚠️ — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `49:37`
 
 ## Verwant
-[[Confirmation bias]], [[Generalist skills]], [[Sycophantic AI]], [[Seed oil]], [[AI alignment]], [[Prepping]], [[Universal basic income]], [[Event horizon]], [[Adaptive landscape]], [[Vitamin D]], [[Collective intelligence]], [[Cartesian crisis]], [[Power grid resilience]], [[Parenting]], [[Lab leak hypothesis]]
+[[Parenting]], [[AI alignment]], [[Solar storm]], [[Collective intelligence]], [[Confirmation bias]], [[Existential risk]], [[Seed oil]], [[Adaptive landscape]], [[Vitamin D]], [[Nuclear safety]], [[Universal basic income]], [[Mating strategy]], [[Artificial intelligence]], [[Power grid resilience]], [[Prepping]]

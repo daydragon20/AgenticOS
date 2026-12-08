@@ -16,4 +16,4 @@ afleveringen: 2
 - Urolithine A versnelt mitofagie en een studie in JAMA Network Open (2022, 65-90 jaar, 4 maanden) liet betere spieruithoudingsvermogen zien, maar Picard neemt het niet en ziet het als mogelijk nieuwe hype; antioxidantenpillen bleken zelfs aanpassing te verstoren. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:58:16`
 
 ## Verwant
-[[Mitochondria]], [[Depression]], [[Insulin resistance]], [[Red light therapy]], [[Exercise]], [[Intermittent fasting]], [[Alcohol]], [[Vitamin K]], [[Lifespan]], [[DNA damage]], [[Sulforaphane]], [[Muscle protein synthesis]], [[Amyloid]], [[Veganism]], [[BDNF]]
+[[Mitochondria]], [[Red light therapy]], [[Intermittent fasting]], [[Alcohol]], [[Depression]], [[Insulin resistance]], [[Exercise]], [[APOE4]], [[Sauna]], [[Veganism]], [[Traumatic brain injury]], [[DNA damage]], [[Bisphenol A]], [[Folate]], [[Causation]]

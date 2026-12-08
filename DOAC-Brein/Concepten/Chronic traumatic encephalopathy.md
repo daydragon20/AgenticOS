@@ -16,4 +16,4 @@ afleveringen: 1
 - In haar tien jaar judo kreeg ze dozijnen hersenschuddingen en moest ze doortrainen met symptomen die weken aanhielden; CTE-achtige schade stapelt zich op. Elke hersenschudding maakt de volgende makkelijker. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `29:48`
 
 ## Verwant
-[[Hedonic adaptation]], [[Creativity]], [[Depression]], [[Miscarriage]], [[Childhood trauma]], [[IVF]], [[Flow state]], [[Abusive coaching]], [[Boundaries]], [[Dark side]], [[Professional wrestling]], [[Grief]], [[Rumination]], [[Social media]], [[Therapy]]
+[[Boundaries]], [[Suicide]], [[Regenerative agriculture]], [[Eating disorder]], [[Miscarriage]], [[Rumination]], [[Weight cutting]], [[Burnout]], [[Dark side]], [[Childhood trauma]], [[Childhood apraxia of speech]], [[Concussion]], [[Relationships]], [[Flow state]], [[Professional wrestling]]

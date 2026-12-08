@@ -1,15 +1,19 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Death
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij is niet bang voor de dood zelf, wel voor chaos eromheen; hij wil een mooie plek met uitzicht op de lucht. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]]
 - Het afzetten van de headset; bewustzijn blijft bestaan. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
+- Leven vanuit 'deathbed values': wat telt als je morgen zou sterven. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]]
 - Kerr onderscheidt dood als moment en sterven als een geleidelijk proces dat vaak een dimmen van functies is, vooral met toenemende slaap. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
+
+## Advies
+- **Leef met 'deathbed values': laat dagelijkse keuzes bepalen door wat op je sterfbed telt.** — Harris verloor zijn moeder in 2018 en leerde dat afleiding je van het wezenlijke houdt. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `2:16:00`
 
 ## Inzichten
 - Een Ierse priester die stervenden de laatste sacramenten gaf, zag verkrampte gezichten die een leven buiten hun ware zelf hadden geleefd; na de zalving ontspanden de gezichten. ⚠️ — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]] `44:48`
@@ -30,4 +34,4 @@ afleveringen: 4
 - Na zijn eigen diagnose (stadium 4 kanker) is Kerr niet langer bang voor het sterfproces: angst werd minder gericht op zichzelf, hij kwam tot stilstand en leerde aanwezig te zijn, wat hem schoonheid liet zien in dingen als wilgenbomen die hij decennia eerder plantte. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:12:52`
 
 ## Verwant
-[[Acceptance]], [[Meditation]], [[Spirituality]], [[Creativity]], [[Gratitude]], [[Mindfulness]], [[Loneliness]], [[Regret]], [[Ego]], [[Grief]], [[Social media]], [[Identity]], [[Relationships]], [[Psychedelics]], [[Trauma]]
+[[Meditation]], [[Social media]], [[Acceptance]], [[Spirituality]], [[Loneliness]], [[Relationships]], [[Mindfulness]], [[Ego]], [[Identity]], [[Creativity]], [[Grief]], [[Regret]], [[Gratitude]], [[Artificial general intelligence]], [[Psychedelics]]

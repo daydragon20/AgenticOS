@@ -33,4 +33,4 @@ afleveringen: 6
 - Verborgen trauma is als een abces: ingekapseld, maar het blijft symptomen afgeven zoals lage koorts, zweten en slecht slapen. Het gedrag dat daaruit voortkomt (depressieve of drinkende ouder, agressie) geeft trauma als een virus door aan kinderen. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `41:42`
 
 ## Verwant
-[[Anger]], [[Sleep]], [[Forgiveness]], [[Resilience]], [[Friendship]], [[Purpose]], [[Trauma]], [[Self-esteem]], [[Leadership]], [[Curiosity]], [[Anxiety]], [[Success]], [[Self-awareness]], [[Gut-brain axis]], [[Boundaries]]
+[[Sleep]], [[Forgiveness]], [[Anger]], [[Purpose]], [[Gut-brain axis]], [[Authenticity]], [[Self-awareness]], [[Trauma]], [[Anxiety]], [[Parenting]], [[Accountability]], [[Boundaries]], [[Leadership]], [[Success]], [[Therapy]]

@@ -29,4 +29,4 @@ afleveringen: 2
 - Dat vrouwen in surveys een partner willen die meer verdient, is volgens hem vaak een proxy voor 'iemand die zijn zaken op orde heeft' (agency, vaardigheden) en voor keuzevrijheid om thuis te blijven; we moeten co-providers zijn van geld, tijd, liefde en energie. ⚠️ — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:44:37`
 
 ## Verwant
-[[Loneliness]], [[Risk taking]], [[Influencer marketing]], [[Vulnerability]], [[Purpose]], [[Depression]], [[Perspective taking]], [[Trauma]], [[Brand building]], [[Cyberbullying]], [[Authenticity]], [[Postpartum depression]], [[Leadership]], [[Opportunity]], [[Marketing]]
+[[Loneliness]], [[Stress]], [[Nature vs nurture]], [[Psychologie]], [[Leadership]], [[Risk taking]], [[Cyberbullying]], [[Guerrilla marketing]], [[Vulnerability]], [[Opportunity]], [[Purpose]], [[Perspective taking]], [[Burnout]], [[Product-market fit]], [[Work-life balance]]

@@ -118,3 +118,14 @@ Een compilatie van de meest herbeluisterde momenten over liefde en overspel. Men
 
 ## Concepten
 [[Infidelity]], [[Erotic desire]], [[Novelty]], [[Intimacy]], [[Maintenance sex]], [[Triangular gaze]], [[Loneliness]], [[Sexual frustration]], [[Resentment]], [[Autonomy]], [[Gender differences]], [[Enlightened self-interest]], [[Complacency]], [[Gratitude]], [[Relationship]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Nieuwsgierig naar je partner]] *(4 afl.)*
+- [[Slachtofferrol maakt machteloos]] *(4 afl.)*
+- [[Relatie nieuw houden]] *(3 afl.)*
+- [[Waarderende brieven en bedankjes]] *(3 afl.)*
+- [[Eigen relatieregels ontwerpen]] *(2 afl.)*
+- [[Doe nieuwe dingen samen]] *(2 afl.)*
+- [[Liefdesbrief als tanken]] *(2 afl.)*
+- [[Momenten van sterkste aantrekking]] *(2 afl.)*
+- [[Drie perspectieven in de relatie]] *(2 afl.)*

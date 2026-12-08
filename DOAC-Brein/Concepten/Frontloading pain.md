@@ -17,4 +17,4 @@ afleveringen: 1
 - Werkethos en stamina nemen af met de leeftijd, dus het is slim de pijn vooraf te nemen: in je twintiger jaren lange dagen maken en de slechtste banen waar je het meest leert, zodat je later kunt oogsten. Ze vergelijkt dit met een Navy SEAL die zijn pijn jong neemt. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `11:17`
 
 ## Verwant
-[[Career capital]], [[Networking]], [[Succession]], [[First principles]], [[Gateway drug business]], [[Authenticity]], [[Ownership]], [[Mentorship]], [[Value creation]], [[Sweat equity]], [[Seller financing]], [[Skill stacking]], [[Hiring]], [[Passive income]], [[Retention]]
+[[Startup investing]], [[Mentorship]], [[Gateway drug business]], [[Reality distortion field]], [[Bias for action]], [[Skill stacking]], [[Persistence]], [[Imposter syndrome]], [[Sweat equity]], [[Retention]], [[Passive income]], [[Succession]], [[Ownership]], [[Product-market fit]], [[Due diligence]]

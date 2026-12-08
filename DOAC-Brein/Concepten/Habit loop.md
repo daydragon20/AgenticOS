@@ -1,13 +1,14 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Habit loop
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een gewoonte bestaat uit cue, routine en beloning; de cue activeert in het gewoontecentrum van de hersenen een opgeslagen routine. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]]
+- Elke gewoonte doorloopt vier stappen: cue, craving, response, reward. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]]
 
 ## Advies
 - **Ga niet ervan uit dat een gewoonte na 21 dagen vast zit; geef het meer tijd.** — De duur van gewoontevorming varieert sterk. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]] `34:49`
@@ -21,9 +22,11 @@ afleveringen: 1
 - Sneller of trager gewoontevorming varieert enorm: de populaire 21 of 66 dagen is een gemiddelde; per persoon en gewoonte kan het tot honderden dagen duren. Bartlett noemt de 21-dagenregel grotendeels onzin. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]] `15:38`
 - Regel 2: ken je cues. Je valt vooral terug in de context waarin je de gewoonte altijd deed; wie weet wat de triggers zijn, kan ze vermijden. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]] `29:04`
 - Een studie in het European Journal of Social Psychology (2010) vond gemiddeld 66 dagen voor gedragsverandering, met een bereik van ongeveer 20 tot 250 dagen. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]] `35:21`
+- Elke gewoonte, ook het aanzetten van een lichtschakelaar, loopt via cue, craving, response, reward; de vier wetten (maak het duidelijk, aantrekkelijk, makkelijk, bevredigend) zijn de vertaling naar praktijk. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:24:04`
+- De eerste drie wetten maken een gewoonte dit keer waarschijnlijker; de vierde (bevredigend) vergroot de kans dat je het volgende keer weer doet en sluit de leerlus. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:30:21`
 
 ## Protocollen
 - **Gewoonte breken en vervangen (de vijf regels)**: Houd stress laag en zorg voor slaap en beweging in de beginfase → Breng je cues en triggers in kaart en verwijder cue-voorwerpen of verander je omgeving → Vervang de routine door een actiegerichte nieuwe in plaats van alleen te stoppen → Zoek een intrinsiek, persoonlijk belangrijke reden → Stel kleine, haalbare doelen en spaar je wilskracht; blijf jezelf gezond belonen → Gebruik een ja/nee-vraag als dagelijkse herinnering aan je intentie — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]] `16:09`
 
 ## Verwant
-[[Question-behavior effect]], [[Habit replacement]], [[Dopamine]], [[Cue]], [[New Year's resolution]], [[Thought suppression]], [[Extrinsic motivation]], [[Marshmallow experiment]], [[Goal setting]], [[Willpower depletion]], [[Intrinsic motivation]], [[Cognitive dissonance]], [[Glycemic index]], [[Stress]], [[Sleep]]
+[[Cognitive dissonance]], [[Willpower depletion]], [[New Year's resolution]], [[Glycemic index]], [[Stress]], [[Delayed gratification]], [[Extrinsic motivation]], [[Dopamine]], [[Intrinsic motivation]], [[Thought suppression]], [[Habit replacement]], [[Marshmallow experiment]], [[Basal ganglia]], [[Sleep]], [[Cue]]

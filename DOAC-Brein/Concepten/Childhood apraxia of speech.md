@@ -14,4 +14,4 @@ afleveringen: 1
 - Judo werd haar kanaal voor sociale verbinding: omdat je fysiek communiceert, kon ze via sport contact leggen terwijl praten moeilijk was. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `04:47`
 
 ## Verwant
-[[Hedonic adaptation]], [[Creativity]], [[Depression]], [[Miscarriage]], [[Childhood trauma]], [[IVF]], [[Flow state]], [[Abusive coaching]], [[Boundaries]], [[Dark side]], [[Professional wrestling]], [[Grief]], [[Rumination]], [[Social media]], [[Therapy]]
+[[Boundaries]], [[Suicide]], [[Regenerative agriculture]], [[Eating disorder]], [[Miscarriage]], [[Rumination]], [[Weight cutting]], [[Burnout]], [[Dark side]], [[Childhood trauma]], [[Concussion]], [[Relationships]], [[Flow state]], [[Professional wrestling]], [[Hedonic adaptation]]

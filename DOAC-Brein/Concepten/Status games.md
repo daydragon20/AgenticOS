@@ -16,4 +16,4 @@ afleveringen: 1
 - Niet beschikbaar zijn voor iemand in de eerste dagen werkt, maar alleen als het waar is: vul je agenda en bouw een leven op in plaats van spelletjes spelen. ⚠️ — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:46:18`
 
 ## Verwant
-[[Humor]], [[Small talk]], [[Vulnerability]], [[Interview]], [[Comfort zone]], [[Media]], [[Friendship]], [[Sales]], [[Purpose]], [[Trauma]], [[Career]], [[Persuasion]], [[Apology]], [[Negotiation]], [[Authenticity]]
+[[First impression]], [[Attraction]], [[Status]], [[Career]], [[Boundaries]], [[Interview]], [[Leadership]], [[Public speaking]], [[Humor]], [[Self-awareness]], [[Long-term thinking]], [[Vulnerability]], [[Change]], [[Charisma]], [[Purpose]]

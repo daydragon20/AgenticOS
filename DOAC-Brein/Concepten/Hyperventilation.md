@@ -16,4 +16,4 @@ afleveringen: 1
 - Vigoureuze ademsessies (holotropisch, kundalini) veroorzaken een gecontroleerde stressrespons: te veel ademen verlaagt CO2 en de bloedtoevoer naar de hersenen (tot 40 procent minder), geeft tintelingen en kramp in de handen, geen 'meer zuurstof'. Daarna leer je kalmeren, zoals bij een ijsbad. ⚠️ — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:45:21`
 
 ## Verwant
-[[Breathwork]], [[Autoimmune disease]], [[Diaphragm]], [[Asthma]], [[Email apnea]], [[Cognitive performance]], [[CO2 tolerance]], [[Industrial food]], [[Sympathetic nervous system]], [[Diaphragmatic breathing]], [[ADHD]], [[Nasal breathing]], [[Mouth breathing]], [[Carbon dioxide]], [[BOLT score]]
+[[Respiratory sinus arrhythmia]], [[BOLT score]], [[CO2 tolerance]], [[Asthma]], [[Sympathetic nervous system]], [[Stress]], [[Parasympathetic nervous system]], [[Nitric oxide]], [[Sleep apnea]], [[Lung capacity]], [[Diaphragm]], [[Vagus nerve]], [[Nasal breathing]], [[Autoimmune disease]], [[Posture]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - Wie activiteit verhoogt zonder zichzelf te verbeteren, sterft aan stress. Hij maakt zich daarover zorgen bij CEO's, omdat hun stress zich vertaalt in ellende voor anderen. — [[0291 - Sadhguru (World’s No.1 Guru) PREDICTS There Is A Mental Health Pandemic C]] `41:07`
 
 ## Verwant
-[[Identification]], [[Purpose]], [[Trauma]], [[Emotional regulation]], [[Meditation]], [[Breathing]], [[Nutrition]], [[Soil health]], [[Meaning of life]], [[Competition]], [[Endocannabinoid]], [[Artificial intelligence]], [[Intellect]], [[Suffering]], [[Suicide]]
+[[Meditation]], [[Stress]], [[Suicide]], [[Competition]], [[Breathing]], [[Purpose]], [[Identification]], [[Suffering]], [[Compulsion]], [[Emotional regulation]], [[Meaning of life]], [[Endocannabinoid]], [[Trauma]], [[Nutrition]], [[Artificial intelligence]]

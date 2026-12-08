@@ -147,3 +147,9 @@ Jiang stelt dat technologische vooruitgang gelijk staat aan specialisatie maal g
 
 ## Concepten
 [[Petrodollar]], [[Globalization]], [[Specialization]], [[Supply chain]], [[Semiconductor]], [[Bronze Age collapse]], [[Hegemony]], [[Pax Americana]], [[Geopolitics]], [[Game theory]], [[Choke point]], [[Water scarcity]], [[Demographics]], [[Migration]], [[Trauma]], [[Surveillance]], [[Artificial intelligence]], [[Faith]], [[Power and empathy]], [[Parenting]], [[Meritocracy]], [[Insurance]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Waarheid spreken ondanks kosten]] *(4 afl.)*
+- [[Crisis als kans voor drijfveer]] *(2 afl.)*
+- [[Zelfvertrouwen en vrijheid]] *(2 afl.)*
+- [[Power paradox]] *(2 afl.)*

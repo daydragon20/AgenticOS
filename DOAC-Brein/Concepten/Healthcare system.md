@@ -13,4 +13,4 @@ afleveringen: 1
 - Hof meent dat de wetenschap niet genoeg onderzoek doet naar deze methode omdat de farmaceutische industrie financiert; natuurlijke methoden die medicatie kunnen evenaren zouden grondig onderzocht moeten worden. ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `56:53`
 
 ## Verwant
-[[Breathwork]], [[Life force]], [[Comfort zone]], [[Autoimmune disease]], [[Purpose]], [[Trauma]], [[Personal responsibility]], [[Cold exposure]], [[Autonomic nervous system]], [[Mindfulness]], [[Meditation]], [[Carbon dioxide]], [[Grief]], [[Psychiatry]], [[Hormesis]]
+[[Meditation]], [[Stress]], [[Autonomic nervous system]], [[Immune system]], [[Purpose]], [[Autoimmune disease]], [[Comfort zone]], [[Mindfulness]], [[Trauma]], [[Cannabinoid receptors]], [[Life force]], [[Psychiatry]], [[Intermittent fasting]], [[Resilience]], [[Interoception]]

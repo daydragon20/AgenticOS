@@ -12,4 +12,4 @@ afleveringen: 1
 - In ongelijke relaties domineert de één en trekt de ander zich terug; hoe meer de ander de vrede bewaart, hoe verder de dominante omhoog gaat. Zo blijft iemand onderdrukt. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `41:19`
 
 ## Verwant
-[[Animal wheel]], [[Red flags]], [[Sales]], [[Narcissistic personality disorder]], [[Cognitive load]], [[Kinesis]], [[Career]], [[Trauma]], [[Conflict]], [[Victimhood]], [[Special mindset]], [[Negotiation]], [[Authenticity]], [[Leadership]], [[Service]]
+[[Predators]], [[Parenting]], [[Career]], [[Boundaries]], [[Special mindset]], [[Illustrators]], [[Mentorship]], [[Paralinguistics]], [[Red flags]], [[Uncertainty]], [[Lie detection]], [[Rumination]], [[Leadership]], [[Conflict]], [[Self-awareness]]

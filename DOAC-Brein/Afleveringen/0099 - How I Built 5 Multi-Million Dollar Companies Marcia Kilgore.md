@@ -195,3 +195,16 @@ Marcia Kilgore bouwde vijf bedrijven op één simpele basis: wees extreem aandac
 
 ## Concepten
 [[Customer loyalty]], [[Customer experience]], [[Trust]], [[Sales]], [[Behavioral economics]], [[Mental model]], [[Pattern recognition]], [[Creativity]], [[Idea filtering]], [[Lifetime value]], [[Failure]], [[Resilience]], [[Gratitude]], [[Feedback loop]], [[Lifelong learning]], [[Hands-on learning]], [[Self-belief]], [[Work-life balance]], [[Deathbed test]], [[Employee retention]], [[Product-market fit]], [[Democratization of luxury]], [[Team culture]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Zakelijke afhankelijkheid van bekenden]] *(3 afl.)*
+- [[Teamleden beoordelen en meenemen]] *(3 afl.)*
+- [[Sterfbed-vraag voor keuzes]] *(2 afl.)*
+- [[Baan als hele identiteit]] *(3 afl.)*
+- [[Niet verliefd zijn op je ideeën]] *(2 afl.)*
+- [[Kies jezelf]] *(3 afl.)*
+- [[Verkoop alleen wat je gelooft]] *(3 afl.)*
+- [[Gezinstijd verloren aan werk]] *(3 afl.)*
+- [[Eerlijke klantfeedback]] *(2 afl.)*
+- [[Nieuw koppelen aan bekend]] *(2 afl.)*
+- [[Aandachtig in het moment]] *(2 afl.)*

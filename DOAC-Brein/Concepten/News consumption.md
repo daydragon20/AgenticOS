@@ -17,4 +17,4 @@ afleveringen: 1
 - Dagelijks nieuws volgen geeft een illusie van geïnformeerd zijn: je zit vast in een cyclus van ontwikkelende verhalen met veel voorspellen en giswerk. Wekelijks lezen informeert even goed. ⚠️ — [[0395 - Trevor Noah My Depression Was Linked To ADHD! Why I Left The Daily Show!]] `1:50:27`
 
 ## Verwant
-[[Attachment style]], [[Emotion regulation]], [[Anger]], [[Vulnerability]], [[Friendship]], [[Purpose]], [[Depression]], [[Trauma]], [[Hypervigilance]], [[Gratitude]], [[Friction]], [[Self-made myth]], [[Fame]], [[Hyperfocus]], [[ADHD]]
+[[Parenting]], [[Attachment style]], [[Rumination]], [[Friction]], [[Loneliness]], [[Hyperfocus]], [[Vulnerability]], [[Purpose]], [[Anger]], [[Hypervigilance]], [[Mindfulness]], [[Fame]], [[Trauma]], [[Alexithymia]], [[ADHD]]

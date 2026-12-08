@@ -19,4 +19,4 @@ afleveringen: 1
 - Een koelere kamer helpt om in slaap te komen en te blijven: 60 tot 67 graden Fahrenheit (circa 16 tot 20 graden Celsius). Matrashoezen kunnen temperatuur per partner regelen. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `24:31`
 
 ## Verwant
-[[Alcohol]], [[Racing mind]], [[Deep sleep]], [[Sleep inertia]], [[Emotional regulation]], [[Sleep and nutrition]], [[Reaction time]], [[Chronotype]], [[Appetite hormones]], [[Memory consolidation]], [[Sleep hygiene]], [[Sleep extension]], [[Jet lag]], [[Nappuccino]], [[Sleep debt]]
+[[REM sleep]], [[Sleep and nutrition]], [[Melatonin]], [[Injury risk]], [[Sleep debt]], [[Parasympathetic nervous system]], [[Sleep apnea]], [[Sleep hygiene]], [[Chronotype]], [[Emotional regulation]], [[Jet lag]], [[Appetite hormones]], [[Decision making]], [[Sleep inertia]], [[Memory consolidation]]

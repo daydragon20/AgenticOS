@@ -13,4 +13,4 @@ afleveringen: 1
 - Slimme mensen doden onbedoeld dromen met logica en feitencontrole ('accuracy killing'); dat sluit connectie af en dwingt de ander zich te bewijzen. Competentie zonder warmte maakt achterdochtig. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `1:03:27`
 
 ## Verwant
-[[Dopamine]], [[Small talk]], [[Vulnerability]], [[Luck]], [[Locus of control]], [[Archetype]], [[Dream building]], [[Curiosity]], [[Loneliness]], [[Introversion]], [[Behavioral interviewing]], [[Warmth and competence]], [[Information gap]], [[Boundaries]], [[Redemption narrative]]
+[[Conversation]], [[Self-narrative]], [[Redemption narrative]], [[Warmth and competence]], [[Boundaries]], [[Introversion]], [[Curiosity]], [[Loneliness]], [[Vulnerability]], [[Luck]], [[Charisma]], [[Growth mindset]], [[Eye contact]], [[Active listening]], [[Peak-end effect]]

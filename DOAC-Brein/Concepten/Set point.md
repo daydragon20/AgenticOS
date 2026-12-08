@@ -25,4 +25,4 @@ afleveringen: 2
 - Het set point is te veranderen met zelfbewustzijn, reflectief onderzoek en mindfulness; de meeste mensen weten niet eens dat ze er een probleem mee hebben. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]] `55:42`
 
 ## Verwant
-[[Resistance training]], [[Fruit juice]], [[MC4R]], [[Food environment]], [[Muscle mass]], [[Protein]], [[Added sugar]], [[Weight stigma]], [[Caloric availability]], [[Veganism]], [[Obesity]], [[Metabolism]], [[Leptin]], [[Alkaline diet]], [[BMI]]
+[[Body positivity]], [[Satiety]], [[Fruit juice]], [[Added sugar]], [[Veganism]], [[Gluten intolerance]], [[Leptin]], [[Muscle mass]], [[MC4R]], [[Weight stigma]], [[Safe fat carrying capacity]], [[Resistance training]], [[Fiber]], [[Calorie]], [[Protein]]

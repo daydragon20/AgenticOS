@@ -18,4 +18,4 @@ afleveringen: 1
 - **Deal sourcing voor private equity**: Zoek lokale PE-firma's met AI. → Mail de general partners en vraag naar hun dealbox. → Zoek bedrijven die willen verkopen. → Leg ze neer bij de PE-firma voor een vaste fee of percentage. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:58:08`
 
 ## Verwant
-[[Positioning]], [[Supply and demand]], [[Market positioning]], [[Sales]], [[P&L]], [[MOAT framework]], [[Offer]], [[Parasocial relationship]], [[Outreach]], [[Email marketing]], [[Networking]], [[Frameworks]], [[Financial engineering]], [[Franchise]], [[Proof]]
+[[First impression]], [[Arbitrage]], [[Status]], [[Mentorship]], [[Motivation]], [[Positioning]], [[Unfair advantage]], [[Pitching]], [[Total addressable market]], [[Friction]], [[Content creation]], [[Passive income]], [[Targeting]], [[Partnerships]], [[Confidence]]

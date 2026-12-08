@@ -203,3 +203,14 @@ Molly vertelt hoe de zucht naar glorie en bevestiging haar van serveerster tot b
 
 ## Concepten
 [[Effective presence]], [[Emotional intelligence]], [[Active listening]], [[Manipulation]], [[Ego]], [[Self-worth]], [[Integrity]], [[Risk taking]], [[Emotional regulation]], [[Gambling addiction]], [[Substance abuse]], [[Persistence]], [[Negotiation]], [[Trust]], [[Self-esteem]], [[Shadow work]], [[Purpose]], [[Contentment]], [[Fertility]], [[Asset forfeiture]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vruchtbaarheid veiligstellen door invriezen]] *(4 afl.)*
+- [[Falen accepteren en doorgaan]] *(3 afl.)*
+- [[Schade aan anderen tast zelfbeeld aan]] *(2 afl.)*
+- [[Vrijheid boven geld kiezen]] *(2 afl.)*
+- [[Ga in het unieke volledig mee]] *(2 afl.)*
+- [[Eigen emoties leren benoemen]] *(2 afl.)*
+- [[Actief luisteren naar de tegenstander]] *(2 afl.)*
+- [[Communicatie trainen en voorbereiden]] *(2 afl.)*
+- [[Dubbel leven en isolatie]] *(2 afl.)*

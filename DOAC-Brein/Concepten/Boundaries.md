@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 43
+afleveringen: 46
 ---
 # Boundaries
 
-*Komt voor in 43 aflevering(en).*
+*Komt voor in 46 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen vroeg en direct corrigeren in plaats van ze te laten escaleren tot een uitbarsting. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -40,6 +40,9 @@ afleveringen: 43
 - Een duidelijk nee zeggen in plaats van 'misschien' bespaart emotionele energie. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
 - Grenzen stellen oefen je; neem bedenktijd voor je antwoordt en besef dat jouw nee zelden andermans leven verandert. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]]
 - Een minimumstandaard voor wie in je leven mag zijn, ook familie; wie die niet haalt, kun je loslaten. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
+- Brown heeft stevige grenzen en oordeelt niet over het gedrag van de ander, maar tolereert het niet. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]]
+- Comfortabel zijn met het feit dat anderen je beslissing niet begrijpen en niet alles direct te beantwoorden. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
+- Bescherm je prioriteit en definieer wat niet verschuifbaar is, zoals date night. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]]
 - Expliciete regels en grenzen verlagen het egoïstische gedrag van mensen met donkere trekken en maken handhaving mogelijk. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 
 ## Advies
@@ -122,6 +125,12 @@ afleveringen: 43
 - **Wees selectief in wie je probeert te redden en mijd chaotische omgevingen.** — Een drenkeling trekt je onder; je blootstelling verhoogt je risico. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:01:08`
 - **Loop met overtuiging en wees geen makkelijk doelwit.** — Roofdieren kiezen wie makkelijk lijkt. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:07:50`
 - **Stel een minimumstandaard voor iedereen, ook familie.** — Genen zijn geen reden om slecht behandeld te worden. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:14:02`
+- **Stel een grens als iemand mensen ontmenselijkt, maar praat met bijna iedereen.** — Anders verraad je jezelf voor een politiek punt over nuance. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `50:17`
+- **Neem dagelijks een moment van stilte en stop eerder met werken.** — Gezondheid zit in stilte; te veel dingen laten je mentaal overlopen. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:29:48`
+- **Wen eraan dat anderen je grenzen niet begrijpen.** — Anders houd je je bord altijd vol en knap je uiteindelijk. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:30:50`
+- **Reageer op de behoefte onder een verzoek in plaats van op de reactie.** — Het verzoek was een symptoom van behoefte aan verbinding. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:09:21`
+- **Verdedig je hobby's en eigen tijd, zonder rigide te worden.** — Een relatie, kinderen of werk alleen is niet genoeg; wie zichzelf volhoudt, is er meer voor anderen. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:14:06`
+- **Bepaal je prioriteit en zet er harde grenzen omheen.** — Harde nee's maken de rest makkelijker. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:16:41`
 - **Leg grenzen en regels expliciet vast.** — Expliciete regels verlagen egoïstisch gedrag en geven je iets in handen om op te handhaven, hoewel ze regelbreuk niet garanderen voorkomen. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:16:50`
 - **Houd je grenzen vast en wees assertief.** — Mensen met psychopathische trekken kiezen vaak minder assertieve doelwitten. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:19:58`
 - **Wees niet te snel met 'weg met die mensen'; leer ze managen.** — Een aanzienlijke minderheid heeft verhoogde trekken en ze zijn soms nuttig of niet te vermijden. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:29:20`
@@ -230,6 +239,14 @@ afleveringen: 43
 - Roofdieren kiezen makkelijke doelen (kinderen, ouderen, zachte mensen) en mijden wie terugvecht; ze zijn zelden de enge figuren uit films. Uitstraling van weerbaarheid beschermt. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:07:50`
 - Je kunt van je familie houden zonder hen te mogen; ook familie moet aan een minimumnorm voldoen. Bartlett: zero tolerance voor schreeuwen, omdat hij in een huis opgroeide waar dat de achtergrond was. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:14:02`
 - Een grens die langzaam wordt opgerekt werkt als de schoenen die steeds dichter bij het bed komen: kleine schendingen kunnen een misbruiker normaliseren; let op gedrag en test herhaling. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:18:09`
+- Brown's enige grens voor een gesprek: ze praat niet met wie haar menselijkheid of die van anderen ontkent, omdat ze zichzelf zou verraden voor een politiek punt. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `50:17`
+- Hart voelt zich overbelast door te veel doen; zijn oplossing is eerder in de dag stoppen met bellen en stilte pakken. Hij merkt dat mensen niet gek zijn maar knappen door mentale overload. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:29:48`
+- Steven wijst erop dat zo'n drang als een ziekte kan voelen en je minder aanwezig maakt voor je naasten; Hart noemt de vaardigheid om te accepteren dat anderen je beslissingen niet begrijpen de kern. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:30:19`
+- Voor gerechtigheid geldt: vraag hoe lang je de last wilt dragen; mensen lopen decennia rond met een opmerking die ze nooit zeiden. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `07:49`
+- Valideren betekent niet toegeven: je kunt het gevoel erkennen zonder je standpunt op te geven; geef de behoefte onder het verzoek (zoals verbinding) een plek. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:06:14`
+- Het gevoel 'gekooid' zijn is het bekendste woord bij relaties op de rand; het komt uit nulsomdenken: als ik iets geef, verlies ik alles. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:05:42`
+- Eigen hobby's en vrienden verdedigen is gezond en vaak aantrekkelijk; huwelijk, kinderen en werk zijn niet genoeg, je moet jezelf bijvullen. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:13:34`
+- Grenzen zijn er om je prioriteit te beschermen; definieer eerst wat prioriteit is en bepaal dan harde 'nee's (zoals een vaste date night). — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:16:11`
 - Dominantie, ongeduld en weinig interesse in jou in een date zijn kleine voortekens: onderbreken maar niet willen worden onderbroken, grenzen negeren, vreemd kalm, alles beter weten, impulsieve antwoorden, hard of wreed, intens oogcontact, geen schaamte of schuld, alleen over zichzelf praten, plezier in andermans moeite. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:11:04`
 - Expliciete regels verlagen egoïstisch gedrag, bijvoorbeeld bij bonusverdeling in organisaties met eerlijkheidscodes; en wie niet assertief is, wordt eerder het doelwit ('de zwakste van de kudde'). — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:19:27`
 - Selfless helper: eigenwaarde zit in helpen (leraren, verpleegkundigen); moeite met nee zeggen en grenzen, compassiemoeheid, trekt 'takers' en high-conflict personen aan (Bill Eddy: ongeveer 10% van de bevolking). Geef hen de boodschap dat geven ook jou iets oplevert. ⚠️ — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `1:46:23`
@@ -248,4 +265,4 @@ afleveringen: 43
 - **Zeven regels voor omgang met donkere persoonlijkheden**: Leg duidelijke grenzen vast en maak regels expliciet → Geef hen geen macht over anderen → Zoek win-wins en gebruik wat hen motiveert (geld, status) → Gebruik de wortel (beloning), niet de stok (straf) → Benadruk jullie gemeenschappelijke identiteit voor feedback → Word detective: zoek ontbrekende verifieerbare details, vooral denkinspanning → Vermijd face-to-face onderhandelen, kies tekst — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:16:17`
 
 ## Verwant
-[[Parenting]], [[Authenticity]], [[Therapy]], [[Resilience]], [[Communication]], [[Relationships]], [[Trauma]], [[Leadership]], [[Anxiety]], [[Grief]], [[Vulnerability]], [[Purpose]], [[Social media]], [[Career]], [[Empathy]]
+[[Parenting]], [[Authenticity]], [[Therapy]], [[Communication]], [[Leadership]], [[Resilience]], [[Relationships]], [[Trauma]], [[Anxiety]], [[Grief]], [[Vulnerability]], [[Purpose]], [[Social media]], [[Empathy]], [[Career]]

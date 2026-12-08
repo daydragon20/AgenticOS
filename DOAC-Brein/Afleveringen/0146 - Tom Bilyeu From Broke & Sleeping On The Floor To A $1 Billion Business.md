@@ -205,3 +205,17 @@ Bilyeu veranderde zijn verhaal over zichzelf door te geloven dat hij door inspan
 
 ## Concepten
 [[Self-belief]], [[Neuroplasticity]], [[Growth mindset]], [[Skill acquisition]], [[Self-awareness]], [[Value system]], [[Self-respect]], [[Hedonic adaptation]], [[Anxiety]], [[Rumination]], [[Meditation]], [[Diet]], [[Fulfillment]], [[Personal responsibility]], [[Victimhood]], [[Social media]], [[Web3]], [[Communication in relationships]], [[Relationship priority]], [[Insecurity]], [[Detachment]], [[Passion]], [[Societal cycles]], [[Polarization]], [[Resilience]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*
+- [[Blijven mediteren bij een drukke geest]] *(6 afl.)*
+- [[Succes als drug]] *(4 afl.)*
+- [[Kernwaarden als kompas]] *(5 afl.)*
+- [[Prioriteiten en waarden gelijk]] *(4 afl.)*
+- [[Ambitieuze doelen met echte vaardigheid]] *(2 afl.)*
+- [[Eerlijk openen in een lastig gesprek]] *(3 afl.)*
+- [[Zonder verwijt beginnen]] *(2 afl.)*
+- [[Geloofstypen corrigeren]] *(2 afl.)*
+- [[Zero-drankjes verstoren darm en angst]] *(2 afl.)*
+- [[Ruminatie en overanalyse]] *(2 afl.)*
+- [[Wrok schaadt jezelf]] *(2 afl.)*

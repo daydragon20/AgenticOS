@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 22
+afleveringen: 23
 ---
 # Intrinsic motivation
 
-*Komt voor in 22 aflevering(en).*
+*Komt voor in 23 aflevering(en).*
 
 ## Hoe gasten het zien
 - Doen om het doen; hier zeldzaam burn-out, terwijl extrinsieke motivatie (betaald voor iets wat je niet leuk vindt) burn-out bijna onvermijdelijk maakt. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -27,6 +27,7 @@ afleveringen: 22
 - Een reden die persoonlijk en diep belangrijk voor je is, niet gericht op externe beloning. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]]
 - Omdat er in zijn begintijd niets te verdienen viel, bleef zijn motivatie gericht op beter worden; geld en roem waren bijzaak. — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]]
 - Het 'waarom' vinden via herhaald doorvragen; vaak komt het uit pijn of onzekerheid. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
+- Doe wat je liefhebt en laat het geld volgen; waarde scheppen gaat vooraf aan inkomsten. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]]
 - Maken voor jezelf en niet voor cijfers; succes is een bonus, niet het doel. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -45,6 +46,9 @@ afleveringen: 22
 - **Zoek eerst uit wat iemand intrinsiek drijft voordat je hem probeert te motiveren.** — Direct gegeven antwoorden zijn vertekend omdat mensen zeggen wat ze denken dat jij wilt horen. — [[0115 - The “Winning Expert” How To Become The Best You Can Be Sir David Brailsfo]] `26:26`
 - **Zoek een diepere, intrinsieke reden voor je verandering.** — Vervangende gewoonten geven minder beloning en je hebt een sterker motief nodig om niet terug te vallen. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]] `36:54`
 - **Zoek je diepere 'waarom' voordat je een plan maakt.** — Wie zijn echte reden kent, houdt het vol. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `19:15`
+- **Richt je op uitstekend worden in je vak en niet op hoe je het verdient; laat geld volgen.** — Waarde geven gaat vooraf aan geld; bij hem leidde gratis werk later tot grote kansen. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `49:03`
+- **Laat je kinderen zelf kiezen wat ze graag doen en daar hard voor gaan.** — Als je iets graag doet voelt het niet als zwaar werk. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `19:12`
+- **Bij een kans voor een gewone dag: overweeg goedkoop te leven om vrijheid te winnen.** — Minimale kosten geven de vrijheid om je op een vak te richten. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `7:46`
 - **Maak eerst wat jou raakt en laat je niet leiden door cijfers of markt.** — Wat voor jou het meest oprecht is, heeft op termijn de meeste waarde en houdt je langer gemotiveerd; een hit is een bonus. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `30:30`
 - **Deel en laat los wanneer het goed is voor jou.** — Wat er na afronden gebeurt, ondermijnt het proces als je het al meeweegt. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `39:22`
 - **Leg de druk van geldverdienen niet op je kunst.** — Anders neem je kortetermijnbeslissingen die het eigenlijke werk beschadigen. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `43:32`
@@ -106,6 +110,10 @@ afleveringen: 22
 - Motivatie is overschat; discipline houdt je bij training. Discipline komt voort uit vroeg succes, waardoor je zelfgemotiveerd raakt. Cavaliere had geen goede genetica maar hield vol omdat het hem voldoening gaf. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `06:42`
 - Mensen komen voor fitness vaak uit onzekerheid, de wens geaccepteerd te zijn of capabeler te zijn. Veel levenslange sporters hebben pijn uit hun verleden en gebruiken training als iets wat ze zelf kunnen controleren. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `18:12`
 - Door herhaald 'waarom' te vragen kom je aan de echte reden achter je fitnessdoel, vaak pijn uit de kindertijd of het gevoel anderen of jezelf tekort te doen. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `19:15`
+- Het grootste verschil tussen hem en anderen is volgens Honnold dat hij klimmen enorm graag doet; wie evenveel van iets houdt, werkt door elke aanleg heen. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `18:10`
+- Werk voor niets of weinig doen, en zich op het goede werk richten, leidde bij hem later tot kansen (National Geographic-cover, 60 Minutes-profiel in 2011). Geld volgt als je de dingen supergoed doet. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `47:29`
+- Steven ziet hetzelfde patroon: waarde geven gaat vooraf aan economie; onmogelijke business cases van anderen bleken verkeerd. Focus op zo goed mogelijk worden, niet op monetariseren. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `49:34`
+- Honnold meet zijn succes niet in geld: hij heeft nooit over geld gepiekerd, van 10.000 dollar per jaar sponsoring in een van naar corporate speaking na Free Solo. Hij ziet het als winner-take-all-economie waarin je pas veel verdient als je 'de man' bent. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `12:26`
 - Rubin overweegt nooit de korte termijn: niet de verkoop, het label of de radio. Alles wat je maakt is een dagboekfragment, een persoonlijke uitdrukking van hoe jij de wereld ziet; niemand kan zeggen dat jouw dagboek verkeerd is. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `11:50`
 - Amazon verloor naar zijn lezing zo'n twintig jaar geld en werd gezien als slechte belegging; het hield vast aan wat het geloofde terwijl de cijfers dat niet steunden. Rubin ziet dat als hetzelfde principe: inzetten op je overtuiging als de metrics tegenvallen. ⚠️ — [[0617 - How Do You Know When Your Art Is Actually Finished]] `28:24`
 - 'Af' is voor Rubin: het is goed voor mij en ik vind het goed genoeg om het aan jou te laten zien. Dan laat hij het los en gaat door naar het volgende; wat anderen vinden is een bonus. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `39:22`
@@ -117,4 +125,4 @@ afleveringen: 22
 - **Motivatie herankeren na het verlies ervan**: Merk op wanneer je gedrag terugvalt (bijv. je laadt je horloge niet meer op, je mist de sportschool, je eet junkfood). → Benoem de cyclus hardop tegen jezelf. → Vraag waarom het doel oorspronkelijk ontstond en of de reden extrinsiek en tijdgebonden was. → Herdefinieer het doel in intrinsieke, onbegrensde redenen (energie, slaap, zelfdiscipline, welzijn). → Houd een bescheiden consistent ritme in plaats van korte intense perioden. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]] `03:37`
 
 ## Verwant
-[[Authenticity]], [[Burnout]], [[Entrepreneurship]], [[Communication]], [[Relationships]], [[Purpose]], [[Social media]], [[Identity]], [[Resilience]], [[Mental health]], [[Happiness]], [[Regret]], [[Hedonic adaptation]], [[Leadership]], [[Fame]]
+[[Authenticity]], [[Burnout]], [[Entrepreneurship]], [[Purpose]], [[Communication]], [[Relationships]], [[Social media]], [[Identity]], [[Resilience]], [[Mental health]], [[Happiness]], [[Regret]], [[Leadership]], [[Hedonic adaptation]], [[Fame]]

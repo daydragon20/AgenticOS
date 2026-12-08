@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 13
 ---
 # Productivity
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Je tijd goed gebruiken voor betekenisvolle dingen en voor geluk, niet puur economische output. — [[0093 - Productivity Expert How To Finally Stay Productive Ali Abdaal]]
@@ -49,6 +49,8 @@ afleveringen: 12
 - Constant schakelen tussen bedrijven (vroeger ± 30 keer per dag) maakt hem ellendig; hij plant nu in blokken zodat hij één onderwerp tegelijk kan afmaken. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `50:21`
 - Ontwikkelde landen krimpen demografisch: te weinig kinderen, een omgekeerde piramide met meer ouderen. Robots en AI moeten het productiviteitsgat vullen dat daardoor ontstaat. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `21:53`
 - Het AlphaGo-voorbeeld: de kampioen verloor van de machine, speelt nu tegen machines en is daardoor beter tegen mensen. Mensen kijken liever naar mensen, maar in werk telt productiviteit. — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `1:17:49`
+- Ongeveer 90% van Ubers programmeurs gebruikt AI en ongeveer 30% gebruikt het op volledig versnelde wijze met duidelijk meer 'diffs' (codereleases); coderen verschuift naar het aansturen van agents. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:18:54`
+- Bij 25% meer efficiëntie wil hij meer ingenieurs aannemen om sneller te gaan; over 5 jaar kan de investering eerder in agents en GPU's gaan dan in headcount. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:20:26`
 - Als je weinig hebt, is jezelf je enige bezit; inkomen volgt productiviteit en een kleine extra investering in vaardigheid kan grote meerwaarde geven, omdat de top premies krijgt die een veelvoud van het gemiddelde zijn. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `23:34`
 - Vaardigheden worden in verschillende industrieen heel verschillend gewaardeerd; dezelfde vaardigheid (rijden) levert als Uber-chauffeur en als chauffeur van Dalio iets anders op (Steven's voorbeeld). — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `26:10`
 - Geluk heeft weinig verband met geld voorbij het basisniveau; je 'pull' en natuur tellen, maar geld mag je niet vergeten. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `49:03`
@@ -56,4 +58,4 @@ afleveringen: 12
 - AI-agents nemen vervelend werk over; Cuban las voor het eerst in 25 jaar weer non-fictie. Agents maken meer mogelijk, wat nieuwe business en nieuwe banen oplevert. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `41:04`
 
 ## Verwant
-[[Gratitude]], [[Sleep]], [[Meditation]], [[Parenting]], [[Burnout]], [[Focus]], [[Entrepreneurship]], [[Creativity]], [[Company culture]], [[Emotional regulation]], [[Resilience]], [[Relationships]], [[Stress]], [[Happiness]], [[Longevity]]
+[[Gratitude]], [[Sleep]], [[Parenting]], [[Meditation]], [[Burnout]], [[Relationships]], [[Resilience]], [[Company culture]], [[Focus]], [[Entrepreneurship]], [[Artificial intelligence]], [[Stress]], [[Leadership]], [[Purpose]], [[Emotional regulation]]

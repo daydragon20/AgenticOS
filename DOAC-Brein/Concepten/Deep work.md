@@ -26,4 +26,4 @@ afleveringen: 2
 - **Diep voorwerk voor een nieuw bedrijf**: Marineer maanden tot jaren in het idee: conferenties, boeken, documentaires → Praat met mensen in de sector → Verbind de stippen en vind waar de kans zit → Lanceer pas als het idee je 's nachts wekt → Start met een scherp, duidelijk idee dat later nog kan veranderen — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `21:43`
 
 ## Verwant
-[[Leadership]], [[Work-life balance]], [[Entrepreneurship]], [[Relationships]], [[Social support]], [[Psychedelics]], [[Alcohol]], [[Subconscious]], [[Storytelling]], [[Creativity]], [[Nuance]], [[Remote work]], [[Pivot]], [[Avoidance]], [[Emotional regulation]]
+[[Leadership]], [[Work-life balance]], [[Relationships]], [[Entrepreneurship]], [[Sleep story]], [[Basics]], [[Meditation]], [[Psychedelics]], [[Branding]], [[Stress]], [[Disruption]], [[Presence]], [[Business model]], [[Curiosity]], [[Friction]]

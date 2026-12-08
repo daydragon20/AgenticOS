@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Mind-body connection
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Lichamelijke symptomen als alarmbellen voor emotionele, relationele of omgevingsstress die je negeert. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -14,6 +14,7 @@ afleveringen: 4
 
 ## Advies
 - **Luister naar je lichaam als alarmsysteem.** — Genegeerde signalen worden luider tot je niet meer kunt functioneren. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `59:11`
+- **Voel tijdens krachttraining je voeten in de grond en verbind geest en spieren.** — Het is de metafoor en de praktijk achter haar boek Strong Ground. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:47:00`
 
 ## Inzichten
 - Anna herstelde met 'reverse therapy' van Dr. John Eaton. Het uitgangspunt: symptomen zijn alarmbellen van het lichaam voor stress, relaties, omgeving en emoties die het niet bevalt; negeer je ze, dan worden ze luider tot je stilvalt. ⚠️ — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `58:40`
@@ -31,4 +32,4 @@ afleveringen: 4
 - Zijn eigen herstel: na een ongeluk in 1986 (zes gebroken wervels) weigerde hij Harrington-staafoperatie, 6,5 week donkere nacht om gedachten te sturen, en voelde toen zijn ledematen terugkeren. ⚠️ — [[0272 - Doctor Joe Dispenza Your Thoughts Are Making You Sick! You MUST Do This B]] `1:33:25`
 
 ## Verwant
-[[Strengths]], [[Mindfulness]], [[Parenting]], [[Trauma]], [[Epigenetics]], [[Meditation]], [[Addiction]], [[Vulnerability]], [[Growth through adversity]], [[Self-confidence]], [[Trust]], [[Chronic fatigue syndrome]], [[Social connection]], [[Emotional suppression]], [[Process focus]]
+[[Parenting]], [[Trust]], [[Leadership]], [[Vulnerability]], [[Resilience]], [[Strengths]], [[Mindfulness]], [[Meditation]], [[Relationships]], [[Trauma]], [[Empathy]], [[Epigenetics]], [[Addiction]], [[Communication]], [[Limiting belief]]

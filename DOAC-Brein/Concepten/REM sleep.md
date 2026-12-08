@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 9
 ---
 # REM sleep
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Actief, licht slaapstadium met geheugenconsolidatie en droombeelden; dromen herinner je bij onderbreking van REM. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]]
@@ -13,10 +13,13 @@ afleveringen: 7
 - Droomslaap; koppelt herinneringen aan elkaar (creativiteit) en haalt de emotionele lading uit pijnlijke ervaringen. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]]
 - Droomslaap; mogelijk emotionele verwerking, geheugen en ontwikkeling van het brein; ongeveer een derde van de slaap van een foetus, minder bij ouderen. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
 - Droomslaap, vooral in de vroege ochtenduren; geassocieerd met leren, geheugen en vaardigheidsconsolidatie. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
+- Droomslaap, waarin emoties worden verwerkt en herinneringen worden verbonden. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]]
+- Slaapfase met snelle oogbewegingen waarin de dromen plaatsvinden; zuigelingen hebben ongeveer 50% REM. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]]
 - Slaapfase met paralyse en hoge hersenactiviteit, gekoppeld aan stemming en geheugen; bij haar patienten ontbrak die in de eerste helft van de nacht en was er ongeveer 1/6 van de normale hoeveelheid. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 
 ## Advies
 - **Gebruik de snoozeknop hooguit één keer, of liever helemaal niet.** — Je wint ongeveer 25 minuten aaneengesloten, REM-rijke slaap die belangrijk is voor leren en geheugen. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `57:44`
+- **Slaap 15 minuten langer als je meer REM wilt.** — REM zit vooral in het laatste deel van de nacht; je verliest meer REM dan je totale slaaptijd suggereert. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:19:44`
 
 ## Inzichten
 - Dromen herinner je als je uit REM-slaap wordt gewekt (door geluid of wekker); wie veel dromen herinnert slaapt meer onderbroken. Lucide dromen trainen verstoort de slaap en is niet nuttig voor gezonde slaap. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]] `39:18`
@@ -33,6 +36,17 @@ afleveringen: 7
 - We onthouden vooral dromen waaruit we direct uit REM ontwaken; Walkers theorie dat dromen emotionele therapie zijn past bij herhaalde nachtmerries bij PTSS, omdat je telkens wakker wordt voordat de verwerking af is. ⚠️ — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:25:57`
 - Slaapstadia: lichte slaap, diepe slaap en REM, in cycli van 90 tot 120 minuten. Diepe slaap domineert vroeg in de nacht (grootste groeihormoonpuls, spierherstel); REM domineert in de vroege ochtend en hangt samen met leren, geheugen en vaardigheden; vivid dromen vlak voor het wakker worden komt uit REM. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `52:31`
 - Vijf keer snoozen in de laatste half uur geeft gefragmenteerde slaap en onderbreekt de REM-slaap die in de vroege ochtend piekt. Beter: stel de wekker op de echte opstaattijd, of hooguit één keer snoozen; je wint zo ongeveer 25 minuten aaneengesloten REM-rijke slaap. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `57:44`
+- Rond 30 tot 50 lux of minder 's avonds verstoort de klok niet; 90 minuten voor bed onder 30 lux met warm geel licht verhoogde in een studie de REM-slaap met 18%. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `53:17`
+- Het slaapverloop is een achtbaan: ongeveer 10 tot 15 minuten licht, stage 2 is circa 50% van de nacht, diepe slaap vooral in de eerste uren; elke cyclus duurt gemiddeld 90 minuten, maar varieert van 70 tot 120 minuten. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:13:30`
+- Wekkers die jou op het perfecte moment in een hard-gecodeerde 90-minutencyclus wekken zijn onzin, omdat jouw cyclus afwijkt. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:17:41`
+- REM zit vooral in de tweede helft van de nacht; twee uur eerder opstaan kost 25% slaap maar mogelijk 50 tot 70% van je REM. 15 minuten langer slapen geeft disproportioneel meer REM. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:18:43`
+- Droomslaap is psychotisch-achtig: hallucinaties, waanideeën, desoriëntatie, wisselende emoties en amnesie; toch is het normaal en nuttig. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:21:17`
+- De amygdala en andere emotionele centra kunnen in REM tot 40% actiever zijn dan wakker. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:20:45`
+- REM is overnight therapy: tijdens REM is noradrenaline volledig uitgeschakeld, zodat je emotionele herinneringen veilig opnieuw kunt verwerken en de emotionele lading eraf haalt. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:22:51`
+- Normale dromen, ook slechte, zijn gunstig: in Rosalind Cartwrights studie herstelde ongeveer de helft van depressieve mensen na rouw of scheiding binnen een jaar, en zij droomden van de gebeurtenis zelf, de anderen niet. ⚠️ — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:34:20`
+- Dromen is informatie-alchemie: REM verbindt nieuwe herinneringen met je volledige archief via onverwachte associaties, de biologische basis van creativiteit; 'op een probleem slapen' bestaat in alle gevraagde talen. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:36:52`
+- Eagleman's dromentheorie: de visuele cortex is in het nadeel omdat de planeet in het donker draait; elke 90 minuten schiet een oud middenhersengebied willekeurige activiteit in alleen het visuele systeem, om het gebied te verdedigen tegen overname door gehoor en tast. ⚠️ — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `1:15:38`
+- Alle dieren dromen, ook vissen en de blinde molrat, omdat de droomcircuits zo oud zijn dat ze blijven bestaan ook als het dier zijn zicht verloor. Zuigelingen hebben half hun slaap droomslaap en dat neemt af met de leeftijd. ⚠️ — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `1:18:13`
 - De meeste vrouwen met hoofdpijn in haar slaaponderzoeken hadden geen apneu, maar uitgestelde of ontbrekende REM-slaap, of apneu alleen in REM. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `07:48`
 - Alle dieren, ook fruitvliegjes, raken in slaap verlamd, het meest in REM-slaap; de anatomie van de ademweg moet dan open blijven terwijl je bewusteloos bent. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `10:30`
 - De eerste nachthelft tot ± 3 uur wordt volgens de gast vooral door het sympathische systeem gestuurd, de tweede helft (3-7 uur) door het parasympathische; haar patienten misten REM in de eerste helft en kregen hooguit een half uur tussen 4:30 en 5:00. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `13:08`
@@ -40,4 +54,4 @@ afleveringen: 7
 - Bij herstel kunnen nachtmerries optreden omdat mensen REM bereiken zonder perfecte chemie om erin te blijven; dat voelt eerst als achteruitgang. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:51:28`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Sleep hygiene]], [[Caffeine]], [[Alcohol]], [[Chronotype]], [[Longevity]], [[Sleep debt]], [[Insomnia]], [[Trauma]], [[Blue light]], [[Deep sleep]], [[Melatonin]], [[Sleep apnea]], [[Anxiety]]
+[[Sleep]], [[Circadian rhythm]], [[Sleep debt]], [[Sleep hygiene]], [[Insomnia]], [[Caffeine]], [[Alcohol]], [[Melatonin]], [[Chronotype]], [[Deep sleep]], [[Longevity]], [[Trauma]], [[Blue light]], [[Glymphatic system]], [[Sleep apnea]]

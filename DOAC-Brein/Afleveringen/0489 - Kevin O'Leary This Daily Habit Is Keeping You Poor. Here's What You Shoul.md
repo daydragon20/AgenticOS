@@ -257,3 +257,19 @@ Rijkdom en ondernemerssucces komen volgens O'Leary neer op discipline en focus: 
 
 ## Concepten
 [[Signal-to-noise ratio]], [[Prioritization]], [[Diversification]], [[Index fund]], [[Dividend stock]], [[Compound interest]], [[Discipline]], [[Mortgage]], [[Cash flow]], [[Stablecoin]], [[Bitcoin]], [[Active listening]], [[Negotiation]], [[Pitching]], [[Unit economics]], [[Hiring]], [[Nepotism]], [[Prenuptial agreement]], [[Marriage and money]], [[Artificial intelligence]], [[Direct-to-consumer]], [[Authenticity]], [[Longevity]], [[Luck]], [[Goal setting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Beslissen met helderheid]] *(3 afl.)*
+- [[Geen status op krediet kopen]] *(3 afl.)*
+- [[Houd huislasten onder een derde]] *(3 afl.)*
+- [[Verkoop alleen wat je gelooft]] *(3 afl.)*
+- [[Aanbiedingen die niet kloppen weigeren]] *(2 afl.)*
+- [[Vaste dagelijkse kernacties]] *(3 afl.)*
+- [[Geld bespreken voor het huwelijk]] *(3 afl.)*
+- [[Doelen consequent halen]] *(2 afl.)*
+- [[Date als baan, geld later]] *(2 afl.)*
+- [[Pitch op drie lagen]] *(2 afl.)*
+- [[Uitgaven onder inkomen houden]] *(2 afl.)*
+- [[Uitgaven in kaart brengen]] *(2 afl.)*
+- [[Signaal versus ruis]] *(2 afl.)*
+- [[Spreid je vermogen]] *(2 afl.)*

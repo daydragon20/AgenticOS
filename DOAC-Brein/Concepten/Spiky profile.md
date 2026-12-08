@@ -18,4 +18,4 @@ afleveringen: 1
 - Vroeger als COO met ongeveer 6000 mensen onder zich wist hij dat het niet de juiste rol was, maar hij durfde het niet te zeggen uit ego en onzekerheid. Toby trok hem naar de presidentsrol met een veel kleiner team, wat hem nu gelukkiger en waardevoller maakt. De sleutel is de overlap van wat je goed kunt, wat het bedrijf waardeert en wat uniek bij jou past. — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `1:19:18`
 
 ## Verwant
-[[Customer empathy]], [[Execution]], [[Vulnerability]], [[Remote work]], [[Alpha]], [[Company culture]], [[Peer group]], [[Anti-fragility]], [[Carrière]], [[Prioritization]], [[Life's work]], [[Mentorship]], [[Loneliness]], [[Skill stacking]], [[AI]]
+[[Parenting]], [[Rituals]], [[Ikigai]], [[Accountability]], [[Execution]], [[Mentorship]], [[Alpha]], [[Hobby]], [[Mission-driven work]], [[Self-awareness]], [[Skill stacking]], [[Loneliness]], [[Competition]], [[Imposter syndrome]], [[Creator economy]]

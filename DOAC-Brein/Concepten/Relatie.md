@@ -24,4 +24,4 @@ afleveringen: 1
 - Op latere leeftijd kent hij zichzelf beter, zodat de verandering minder groot is en een partner niet meer uit elkaar groeit; de lijnen van twee mensen divergeren als een 1 procent verschil bestaat. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `1:28:09`
 
 ## Verwant
-[[Teambuilding]], [[Vooroordeel]], [[Identiteit]], [[Veiligheid]], [[Therapie]], [[Intentie versus impact]], [[Roem]], [[Carrière]], [[Shadow work]], [[Mentorschap]], [[Geld]], [[Zelfvertrouwen]], [[Hechting]], [[Manifesteren]], [[Geluk]]
+[[Geld]], [[Controle]], [[Ouderlijke invloed]], [[Geluk]], [[Mentale gezondheid]], [[Impostersyndroom]], [[Trigger]], [[Empathie en begrip]], [[Vergeving]], [[Teambuilding]], [[Zelfkennis]], [[Intentie versus impact]], [[Luisteren]], [[Shadow work]], [[Manifesteren]]

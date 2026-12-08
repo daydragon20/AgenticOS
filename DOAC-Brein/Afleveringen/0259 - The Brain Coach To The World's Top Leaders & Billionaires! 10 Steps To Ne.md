@@ -232,3 +232,17 @@ Er bestaat geen slecht of goed geheugen, alleen een getraind of ongetraind geheu
 
 ## Concepten
 [[Memory]], [[Limiting beliefs]], [[Neuroplasticity]], [[Mnemonics]], [[Speed reading]], [[Subvocalization]], [[Flow state]], [[Reticular activating system]], [[Dominant question]], [[Motivation]], [[Mindset]], [[Six thinking hats]], [[Multiple intelligences]], [[Zeigarnik effect]], [[Feynman technique]], [[Explanation effect]], [[Brain nutrition]], [[Sleep]], [[BDNF]], [[Gut-brain axis]], [[Digital dementia]], [[Lifelong learning]], [[Reading]], [[Cognitive types]], [[Habit stacking]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Alcohol en slaapapneu schaden slaap]] *(8 afl.)*
+- [[Eerste stap belachelijk klein]] *(8 afl.)*
+- [[Gevolgen van slaaptekort]] *(7 afl.)*
+- [[Dagelijks lezen als gewoonte]] *(3 afl.)*
+- [[Flow als balans]] *(2 afl.)*
+- [[Simpel uitleggen en doseren]] *(2 afl.)*
+- [[Breinvoeding boven suiker]] *(2 afl.)*
+- [[Hoofd beschermen bij risicosport]] *(2 afl.)*
+- [[Werkwoorden boven zelfstandige naamwoorden]] *(2 afl.)*
+- [[Giftige stoffen in woonomgeving]] *(2 afl.)*
+- [[Onzichtbare hersenschade door klappen]] *(2 afl.)*

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Visualization
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een race of doel levendig met alle zintuigen voor je zien, inclusief tegenslagen en herstel, zodat je voorbereid bent en gelooft dat het kan. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
@@ -17,6 +17,7 @@ afleveringen: 10
 - Je moet winnen kunnen voor je zien; hij bezocht huizen die hij zich nog niet kon veroorloven en zag zijn dromen vooraf. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]]
 - Doelen voorstellen helpt, maar het is nuttiger de brein- en lichaamstoestand te leren die bij het werk past. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]]
 - Mentaal 'drillen': de walk-out 10.000 keer in je hoofd doen, plus opschrijven wat je wilt en dat herlezen. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
+- Helder visualiseren wat er bij een val gebeurt laat je weten wanneer je veilig bent en wanneer niet. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]]
 
 ## Advies
 - **Bekijk een nieuwe carrière of rol vanuit enthousiasme, niet vanuit angst.** — Onzekerheid is eng; focus op wat je kunt winnen maakt de stap haalbaar. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `33:15`
@@ -31,6 +32,7 @@ afleveringen: 10
 - **Droom groot en egoïstisch.** — Dromen kosten niets en je kunt anderen alleen helpen als je zelf 100% bent. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `40:55`
 - **Schrijf op wat je wilt bereiken en lees het regelmatig.** — Het is geen woo-woo; het zet je mindset vast en tegengaat dat je in negatieve verhalen en complotdenken schiet. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `37:20`
 - **Doe mentale 'drills': beleef belangrijke momenten vele malen in gedachten.** — Als het zover is voelt het normaal en kost het minder angst. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `35:18`
+- **Visualiseer de gevolgen van een mogelijke fout helder en realistisch.** — Zo weet je wanneer je veilig bent en wanneer niet, en mitigeer je beter. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:26:04`
 
 ## Inzichten
 - Zelfvertrouwen komt uit een bank van herinneringen. Als je er niet bewust voor kiest, pak je makkelijk de mislukkingen en voed je twijfel; we denken in beelden, dus een herinnerd falen speelt zich weer af in je hoofd. — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `22:24`
@@ -53,6 +55,7 @@ afleveringen: 10
 - Hij voelt zich op dit moment achter op zijn schema; hij wil mode terug, 100 acres met studio, schoolgebouwen en een Web3-cultuur die creatiever is. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `1:28:11`
 - Doelen visualiseren helpt, maar je kent het eindpunt vaak niet; belangrijker is leren welke brein- en lichaamstoestand bij het werk past. Huberman sluit zijn ogen drie minuten en volgt zijn ademhaling voor hij gaat schrijven. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:03:16`
 - Doelen aan mensen vertellen werkt als je er verantwoordelijkheid of angst door voelt, maar kan gevaarlijk zijn omdat sociale goedkeuring al een beloning geeft zodat je het niet meer doet. Of tegenstand motiveert is onduidelijk; je hebt waarschijnlijk zowel angst of competitie als plezier in het vak nodig. ⚠️ — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:03:46`
+- Helder visualiseren van de gevolgen van een val is ook hoe je weet dat je veilig bent: de meeste mensen zien automatisch het ergste scenario, terwijl een val met touw vaak prima afloopt. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:26:04`
 
 ## Protocollen
 - **Visualisatie voor een prestatie**: Ga liggen en ontspan om je geest leeg te maken; dat maakt scherp zien makkelijker → Neem een vaste tijd, 2 tot 15 minuten → Zie jezelf het plan perfect uitvoeren met alle zintuigen → Visualiseer alle varianten: elke baan, tegenwind, rugwind, regen, vertraagde start → Zie ook dat je iets laat mislukken (slechte start) en herstelt → Zie jezelf winnen van achteren én van voren → Eindig met het beeld dat het gebeurt zoals je het wilt, zodat je gelooft dat het kan — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `34:18`
@@ -61,6 +64,7 @@ afleveringen: 10
 - **Visualiseer de brug van bakstenen**: Kies een groot doel (bijvoorbeeld de London Marathon) → Visualiseer niet alleen de finish maar de moeilijke tussenstappen (schoenen kopen, vriend om advies, eerste training, regenrun) → Beeld ook offers en obstakels uit (vroeg opstaan, nee zeggen, kramp) — [[0108 - Mel Robbins This One Hack Will Unlock Your Happier Life]] `1:27:55`
 - **Visualisatie van het proces**: Ga zitten en sluit je ogen. → Zie jezelf het proces uitvoeren (bewegen, spreken, energie). → Zie geen applaus of uitslag. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `47:35`
 - **Mentaal drillen van de walk-out**: Kies het moment (bijvoorbeeld de walk-out of de start van het gevecht). → Beleef het keer op keer in gedachten, als technische herhaling. → Stel jezelf bij elke herhaling voor dat je ervan geniet. → Schrijf een korte zin op over wat je wilt en lees die af en toe. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `35:18`
+- **Een enorm doel voorbereiden zoals Taipei 101**: Verken eerst of het mogelijk is voordat je je committeert → Klim of oefen elk onderdeel apart met zekering → Maak notities per onderdeel en overgang (bijvoorbeeld welke verdieping, welke hoek) → Schat je uithoudingsvermogen via eerdere uitputtende ervaringen (24 uur-klims, 54 uur in Patagonië) → Voer uit pas als de stukken je vertrouwd zijn en de geplande tijd (circa 1,5-2 uur) ruim binnen je reserve ligt — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `38:47`
 
 ## Verwant
-[[Resilience]], [[Sleep]], [[Leadership]], [[Purpose]], [[Social media]], [[Addiction]], [[Self-esteem]], [[Therapy]], [[Motivation]], [[Emotional regulation]], [[Anxiety]], [[Fear]], [[Stress]], [[Parenting]], [[Vulnerability]]
+[[Resilience]], [[Purpose]], [[Sleep]], [[Fear]], [[Leadership]], [[Social media]], [[Addiction]], [[Motivation]], [[Neuroplasticity]], [[Therapy]], [[Self-esteem]], [[Emotional regulation]], [[Anxiety]], [[Stress]], [[Parenting]]

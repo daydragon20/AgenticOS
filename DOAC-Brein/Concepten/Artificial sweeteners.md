@@ -27,4 +27,4 @@ afleveringen: 5
 - Kunstmatige zoetstoffen zijn vrijwel onschuldig; alleen sacharine (roze zakjes, bijna uitgestorven) heeft een slechte staat van dienst voor glucose en gewicht. Kankerclaims komen uit dierproeven met onrealistische doses. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:50:10`
 
 ## Verwant
-[[Dopamine]], [[Protein]], [[Added sugar]], [[Ultra-processed food]], [[Sleep]], [[Autophagy]], [[Intermittent fasting]], [[Insulin resistance]], [[Microbiome]], [[Resistance training]], [[Muscle mass]], [[Stress]], [[Cortisol]], [[Fiber]], [[Omega-3]]
+[[Added sugar]], [[Dopamine]], [[Protein]], [[Autophagy]], [[Intermittent fasting]], [[Sleep]], [[Ultra-processed food]], [[Insulin resistance]], [[Microbiome]], [[Omega-3]], [[Stress]], [[Muscle mass]], [[Resistance training]], [[Fiber]], [[Cortisol]]

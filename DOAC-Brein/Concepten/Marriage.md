@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 30
+afleveringen: 31
 ---
 # Marriage
 
-*Komt voor in 30 aflevering(en).*
+*Komt voor in 31 aflevering(en).*
 
 ## Hoe gasten het zien
 - Steven vindt huwelijk als contract met wet en religie onnodig; hij denkt aan toewijding zonder die structuur. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -24,6 +24,7 @@ afleveringen: 30
 - Sexton onderscheidt huwelijk als religieus, sociaal en vooral juridisch concept; de juridische status heeft grote financiele gevolgen waar de meeste mensen niets van weten. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
 - Volgens Perry de beste beschikbare oplossing voor de afhankelijkheid van moeder en baby: de vader zorgt voor het onderhoud. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
 - Huwelijk is volgens Reeves voor mannen gunstiger dan voor vrouwen (werk, inkomen, gezondheid, levensduur). — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
+- Een stabiel partnerschap werkt als financieel team; scheiden kost volgens hem circa 70% van het vermogen. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]]
 - Zijn vrouw bleef bij hem en was de reden om weg te gaan uit het leven. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
 - Een staatscontract dat vooral cultureel, performatief en historisch is gedragen; volgens James eerder 'gevaarlijk' dan 'slecht'. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]]
 - Een serieuze, permanente verbintenis, bevestigd voor gemeenschap en wet, die de lastige jaren overleeft (komt hell or high water). — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]]
@@ -53,6 +54,8 @@ afleveringen: 30
 - **Wees voorzichtig met snel hertrouwen na een scheiding.** — Het gevoel dat het nu anders is, is een blinde vlek; hij zag een man die na een vreselijke scheiding binnen 4 maanden een prenup tekende met een veel jongere vrouw. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `07:13`
 - **Wacht met seks in een nieuwe relatie, het liefst tot verloving, minimaal enkele maanden.** — Vrouwen binden emotioneel sterker door seks (oxytocine); wachten houdt je helder om rode vlaggen te zien en is een test van de commitment van de man. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `51:16`
 - **Ga na de komst van kinderen niet overhaast uit elkaar bij vage ontevredenheid, vooral niet in het eerste jaar na de geboorte.** — Ongeveer een derde betreurt de scheiding; kinderen doen het gemiddeld beter als ouders bij elkaar blijven, behalve bij misbruik. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:09:24`
+- **Breng vergevingsgezindheid en geduld in je relatie en onthoud de kosten van scheiding.** — Je overschat altijd je eigen bijdrage. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:00:30`
+- **Investeer in vriendschappen en help anderen zonder duidelijke reden.** — Dat levert jaren later miljoenen aan relationeel kapitaal. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:04:07`
 - **Reserveer een vast avondje voor je partner en houd je eraan.** — Crises stopten na verloop na 5 uur dinsdag, het team leerde zelf problemen op te lossen, en je laat voorbeeldgedrag zien over balans. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:54:10`
 - **Bescherm het contact met je gezin als je vastzit.** — Zonder contact driften partners en kinderen uit elkaar, zoals bij zijn vader gebeurde. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:39:14`
 - **Richt je bruiloft of relatie in op jullie eigen manier.** — Het meeste dat mislukt is volgens een script dat mensen kregen opgelegd. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:41:37`
@@ -126,6 +129,10 @@ afleveringen: 30
 - Een gehuwd leven heeft grote positieve effecten voor mannen op werk, inkomen, gezondheid en levensduur, veel minder voor vrouwen; partnerloze en kinderloze mannen doen het slecht. Zelfmoordrisico's zijn vier keer hoger voor mannen en acht keer bij gescheiden mannen in vergelijking met vrouwen. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:14:44`
 - Het begrip 'enforced monogamy' (Jordan Peterson) komt uit de antropologie en betekent dat samenlevingen polygamie verbieden, niet dat men tot huwelijk wordt gedwongen; het werd gemist begrepen. ⚠️ — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:16:48`
 - Vrouwen starten ongeveer twee keer zo vaak als mannen een scheiding; dat is een teken van gezonde 'exit power' dankzij economische onafhankelijkheid, die tegelijk destabiliserend werkt voor mannen. ⚠️ — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:21:01`
+- Een op de drie relaties begint op het werk (volgens de gast). ⚠️ — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `43:59`
+- In relaties onderschat je jouw eigen bijdrage steeds te hoog en die van de partner te laag; zonder vergevingsgezindheid en geduld overleeft geen relatie. Een scheiding kost volgens hem circa 70% van het vermogen. ⚠️ — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:00:30`
+- De meeste vermogende mensen zijn getrouwd; vroeger trouwde 95% van de rijken en 85% van de middenklasse en armen, bij armen nu minder dan de helft. Het team verdubbelt de kracht; vermogen is een heel-mens-project. ⚠️ — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:02:04`
+- Vermogende mensen die hun geld zelf verdienden zijn meestal vriendelijk en genereus omdat je bondgenoten nodig hebt; kleine investeringen in vriendschappen compounderen als geld. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:04:07`
 - Randolph werkte in zijn late twintiger jaren altijd, tot zijn latere vrouw liet merken dat het haar niet paste; dat dwong hem balans te kiezen. Hij vertrok elke dinsdag om 5 uur voor een date night, ook bij Netflix; na verloop stopten crises na 5 uur op dinsdag en leerden mensen zelf problemen oplossen. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:53:08`
 - Hij verliet het leven door zijn vrouw (die hij op 20 leerde kennen) en omdat hij zich als zwaar doelwit zag met 14 agentschappen op hem; het verraad door zijn vader maakte de band los die hem vasthield. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:07:51`
 - In de isolatie hielp zijn Walkman, de bijbel, de radiopreken van Greg Laurie en telefoon- en bezoekcontact met zijn gezin; contact verliezen verdeelde zijn eigen ouders. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:38:10`
@@ -187,4 +194,4 @@ afleveringen: 30
 - **Afdaling in een terugkerend conflict**: Spreek af dat je beiden de kwestie wilt oplossen → Vraag wat jullie willen als je goed voor jezelf zorgt → Volg het probleem naar beneden tot de bodem (vaak verraad of wantrouwen) → Praat erover en vertel de waarheid → Merk daarna wat goed gaat en breid dat uit — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `30:53`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Communication]], [[Grief]], [[Loneliness]], [[Social media]], [[Therapy]], [[Empathy]], [[Authenticity]], [[Trauma]], [[Work-life balance]], [[Mental health]], [[Relationships]], [[Pornography]], [[Attachment style]]
+[[Parenting]], [[Resilience]], [[Communication]], [[Loneliness]], [[Grief]], [[Social media]], [[Empathy]], [[Therapy]], [[Authenticity]], [[Work-life balance]], [[Relationships]], [[Trauma]], [[Mental health]], [[Pornography]], [[Attachment style]]

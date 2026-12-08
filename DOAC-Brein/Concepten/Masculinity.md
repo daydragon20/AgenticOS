@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 33
+afleveringen: 36
 ---
 # Masculinity
 
-*Komt voor in 33 aflevering(en).*
+*Komt voor in 36 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het verlangen naar een macho/alfa-identiteit vulde bij Ben de afwezigheid van een vaderfiguur. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
@@ -32,6 +32,8 @@ afleveringen: 33
 - Galloway wil mannelijkheid herdefiniëren als beschermen, voorzien en nageslacht, met een code die jonge mannen een richting geeft; Kisin zegt: neem verantwoordelijkheid en bouw iets op. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]]
 - Galloway: gezonde mannelijkheid als provider, protector en procreator; Ury: behoefte aan een nieuwe, 'evolved' definitie die besluitvaardig én emotioneel beschikbaar is. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]]
 - Een identiteit die zich constant moet bewijzen; Perel vindt de man-vrouw-oorlog in het debat onvruchtbaar. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
+- De definitie van een goede man is volgens Hart vertroebeld; hij benadrukt leiderschap, verantwoordelijkheid en slimheid met emoties. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
+- Thema van zijn boek: jonge mannen die weerbaarheid, vriendschap en agressiviteit in de goede zin verliezen. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]]
 - In een stoere sport voelde therapie eerst zwak, achteraf ziet hij het als kracht. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 
 ## Advies
@@ -166,8 +168,13 @@ afleveringen: 33
 - Eenzaamheid bij mannen is cultureel en niet biologisch: in de 19e eeuw jaagden, wandelden en dronken mannen samen en praatten met elkaar. Jongens zijn tot hun vierde en zevende juist zeer emotioneel en kunnen dat verwoorden. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `16:11`
 - Emasculatie is een woord dat alleen in het mannelijke bestaat: mannelijkheid moet zich constant bewijzen. Perel wil niet meedoen aan het man-tegen-vrouw-debat en ziet veel mannen die alles doen voor hun gezin. ⚠️ — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `51:49`
 - Retraites met vissenkom-gesprekken, waarbij mannen praten en vrouwen zonder oordeel luisteren, maken zichtbaar hoeveel projecties tussen mannen en vrouwen staan en dat menselijkheid groter is dan gender. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `55:58`
+- Een goede man is volgens Hart vertroebeld in deze tijd; hij benadrukt leiderschap, verantwoordelijkheid en verantwoording, naar het voorbeeld van zijn vader die op latere leeftijd zijn fouten erkende. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:20:29`
+- Emoties delen is belangrijk, maar in een wereld met haaien moet je slim en bewust blijven en eerst bepalen wie je wilt zijn als voorbeeld. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:23:05`
+- Hart ziet dat mannen vaker over hun worstelingen praten, maar dat dit tegen hen wordt gebruikt, waardoor angst voor oordeel blijft; zelf geeft hij er niet om wat mensen denken. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:28:15`
+- Mannelijkheid wordt vaak als rigide opgevat (Clint Eastwood of Richard Simmons); sterke mensen kunnen heel warm zijn. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:04:55`
+- Geweld tegen techleiders is nooit gerechtvaardigd. De daders zijn meestal jonge mannen die sociaal kapitaal willen herstellen via een daad tegen een beroemdheid; door beroemdheid neemt persoonlijk risico toe. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `45:13`
 - Therapie voelde eerst zwak voor een vechter, achteraf is het kracht; de sportschool en het vechten waren zelf ook een soort therapie. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `20:18`
 - Steven's reflectie: mannen voelen zich sterk en stabiel te moeten zijn, maar verbergen vindt toch een uitweg en schaadt de relatie; eerlijkheid is volgens hem beter. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `53:02`
 
 ## Verwant
-[[Resilience]], [[Loneliness]], [[Parenting]], [[Purpose]], [[Trauma]], [[Communication]], [[Mental health]], [[Social media]], [[Happiness]], [[Therapy]], [[Depression]], [[Addiction]], [[Vulnerability]], [[Authenticity]], [[Leadership]]
+[[Resilience]], [[Loneliness]], [[Parenting]], [[Purpose]], [[Trauma]], [[Communication]], [[Social media]], [[Mental health]], [[Happiness]], [[Therapy]], [[Addiction]], [[Vulnerability]], [[Depression]], [[Leadership]], [[Authenticity]]

@@ -22,4 +22,4 @@ afleveringen: 1
 - **Selectiecriteria beperken**: Schrijf op wat je van een seksuele relatie verwacht → Controleer welke behoeften je ook bij vrienden, mentoren of familie kunt vervullen → Behoud enkele harde criteria (seks, aantrekking, niet te lastig) → Verbreed je kandidatenpool — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `2:03:08`
 
 ## Verwant
-[[Pickup artistry]], [[Novelty]], [[Monogamy]], [[Vulnerability]], [[Acceptance]], [[Pornography addiction]], [[Dating apps]], [[Seduction]], [[Attachment]], [[Forgiveness]], [[Loneliness]], [[Marketing]], [[Functional analysis]], [[Rejection]], [[Crisis of disappointment]]
+[[Attraction]], [[Status]], [[Crisis of disappointment]], [[Non-transactable goods]], [[Loneliness]], [[Vulnerability]], [[Attachment]], [[Functional analysis]], [[Pickup artistry]], [[Novelty]], [[Rejection]], [[Seduction]], [[Pornography addiction]], [[Compromise]], [[Contrarian thinking]]

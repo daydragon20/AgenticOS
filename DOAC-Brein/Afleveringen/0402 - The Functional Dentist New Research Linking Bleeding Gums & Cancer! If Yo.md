@@ -195,3 +195,12 @@ De mond heeft na de darm het grootste en meest diverse microbioom en staat in di
 
 ## Concepten
 [[Oral microbiome]], [[Periodontitis]], [[Gingivitis]], [[Chronic inflammation]], [[Systemic disease]], [[Cardiovascular disease]], [[Erectile dysfunction]], [[Alzheimer's disease]], [[Rheumatoid arthritis]], [[Fusobacterium nucleatum]], [[Porphyromonas gingivalis]], [[Saliva]], [[Dry mouth]], [[Sugar]], [[Tooth decay]], [[Tooth erosion]], [[Genetic predisposition]], [[Mouth breathing]], [[Probiotic]], [[Fertility]], [[Pregnancy]], [[Green tea]], [[Xylitol]], [[Oral hygiene]], [[Smoking]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dagelijkse limiet toegevoegde suiker]] *(6 afl.)*
+- [[Tong schrapen, niet naspoelen]] *(2 afl.)*
+- [[Suikerdranken en tandglazuur]] *(2 afl.)*
+- [[Mondademhaling bij kinderen opsporen]] *(2 afl.)*
+- [[Stoppen met roken en vapen]] *(2 afl.)*
+- [[Bleken en antitranspirant vermijden]] *(2 afl.)*
+- [[Tandvleesproblemen laten behandelen]] *(2 afl.)*

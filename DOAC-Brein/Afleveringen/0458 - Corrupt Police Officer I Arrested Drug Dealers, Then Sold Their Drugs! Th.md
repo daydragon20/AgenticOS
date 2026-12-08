@@ -143,3 +143,14 @@ Dowd legt uit hoe een gewone jonge agent door slechte prikkels (arrestaties kost
 
 ## Concepten
 [[Corruption]], [[Incentives]], [[Blue wall of silence]], [[Cognitive dissonance]], [[Moral disengagement]], [[Social conformity]], [[Addiction]], [[Guilt]], [[Stress & anxiety]], [[Authenticity]], [[Consequences]], [[Honesty]], [[Parental approval]], [[Institutionalization]], [[Reintegration]], [[Optimism bias]], [[Motivation]], [[Prison]], [[Police]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Het juiste moment kiezen]] *(5 afl.)*
+- [[Kwetsbaarheid tonen]] *(4 afl.)*
+- [[Waarheid spreken ondanks kosten]] *(4 afl.)*
+- [[Falen accepteren en doorgaan]] *(3 afl.)*
+- [[Zeg dat je van ze houdt]] *(3 afl.)*
+- [[Herstelnetwerk opbouwen]] *(2 afl.)*
+- [[Geduld en luisteren]] *(2 afl.)*
+- [[Dubbel leven en isolatie]] *(2 afl.)*
+- [[Giftige relaties en dubbel leven]] *(2 afl.)*

@@ -37,4 +37,4 @@ afleveringen: 6
 - **Trauma opschrijven en vertellen**: Schrijf elke seksuele wond, onrecht en pijn op. → Vertel het aan een traumatherapeut die het getuigt. → Combineer met somatische therapie (niet voor iedereen geschikt). — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `19:06`
 
 ## Verwant
-[[Grief]], [[Imposter syndrome]], [[Communication]], [[Resilience]], [[Fame]], [[Purpose]], [[Depression]], [[Exercise]], [[Social media]], [[Happiness]], [[Mental health]], [[Authenticity]], [[Workaholism]], [[Fatherhood]], [[Mentorship]]
+[[Grief]], [[Communication]], [[Imposter syndrome]], [[Resilience]], [[Purpose]], [[Authenticity]], [[Social media]], [[Fame]], [[Happiness]], [[Depression]], [[Mental health]], [[Exercise]], [[Workaholism]], [[Fatherhood]], [[Parenting]]

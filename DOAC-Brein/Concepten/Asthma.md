@@ -16,4 +16,4 @@ afleveringen: 1
 - Bij een driejarig kind met astma werden amandelen en adenoïden verwijderd en kwamen er steroïden en luchtwegverwijders, zonder dat iemand naar zijn mondademen keek; Nestor adviseert eerst de ademhaling te herstellen voor je opereert. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:33:20`
 
 ## Verwant
-[[Breathwork]], [[Autoimmune disease]], [[Diaphragm]], [[Email apnea]], [[Cognitive performance]], [[CO2 tolerance]], [[Industrial food]], [[Sympathetic nervous system]], [[Diaphragmatic breathing]], [[ADHD]], [[Nasal breathing]], [[Mouth breathing]], [[Carbon dioxide]], [[BOLT score]], [[Longevity]]
+[[Respiratory sinus arrhythmia]], [[BOLT score]], [[CO2 tolerance]], [[Sympathetic nervous system]], [[Stress]], [[Parasympathetic nervous system]], [[Nitric oxide]], [[Sleep apnea]], [[Lung capacity]], [[Diaphragm]], [[Vagus nerve]], [[Nasal breathing]], [[Autoimmune disease]], [[Posture]], [[ADHD]]

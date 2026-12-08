@@ -197,3 +197,25 @@ Haver betoogt dat de menopauze bijna elk orgaansysteem raakt omdat estrogeen ove
 
 ## Concepten
 [[Menopause]], [[Perimenopause]], [[Estrogen]], [[Hormone replacement therapy]], [[Women's Health Initiative]], [[Inflammation]], [[Fiber]], [[Vitamin D]], [[Intermittent fasting]], [[Strength training]], [[Muscle mass]], [[Osteoporosis]], [[Creatine]], [[Protein]], [[Sleep]], [[Insulin resistance]], [[Genitourinary syndrome of menopause]], [[Gut microbiome]], [[Visceral fat]], [[Menopause toolkit]], [[Sarcopenia]], [[Testosterone]], [[Meditation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Wachten met ontbijt]] *(11 afl.)*
+- [[Dagelijkse eiwit- en vezeldoelen]] *(9 afl.)*
+- [[Eiwit rond training]] *(7 afl.)*
+- [[Dagelijks mediteren]] *(7 afl.)*
+- [[Hormoontherapie vroeg bespreken]] *(6 afl.)*
+- [[Dagelijkse limiet toegevoegde suiker]] *(6 afl.)*
+- [[Pas naar bed als slaperig]] *(3 afl.)*
+- [[Vaginaal estrogeen bij klachten]] *(4 afl.)*
+- [[Drie fasen van de menopauze]] *(2 afl.)*
+- [[Eetschema's van gasten]] *(3 afl.)*
+- [[Indelingen van seksuele klachten]] *(3 afl.)*
+- [[Wegduwpatroon laten benoemen]] *(2 afl.)*
+- [[Bloedonderzoek bij menopauzeklachten]] *(2 afl.)*
+- [[Veilige hormoonvorm kiezen]] *(2 afl.)*
+- [[Partner meenemen naar consult]] *(2 afl.)*
+- [[Menopauze-toolkit]] *(2 afl.)*
+- [[Risico's van snel afvallen en vasten]] *(2 afl.)*
+- [[Calorieën tellen werkt niet]] *(2 afl.)*

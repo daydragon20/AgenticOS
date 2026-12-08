@@ -179,3 +179,17 @@ Brian vertelt over zijn jeugd als opstandig kind in een achterstandswijk, de roe
 
 ## Concepten
 [[Depression]], [[Suicidal ideation]], [[Antidepressants]], [[Anxiety]], [[Grief]], [[Trauma]], [[Sleep]], [[Alcohol]], [[Money]], [[Impulse spending]], [[Insecurity]], [[Validation]], [[Peace]], [[Freedom]], [[Privacy]], [[Social media comments]], [[Online harassment]], [[Personal branding]], [[Intellectual property]], [[Bipolar disorder]], [[Parenting]], [[Boxing]], [[Creator economy]], [[Resilience]], [[Overjustification effect]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Lachen om moeilijkheden]] *(6 afl.)*
+- [[Verdriet onder ogen zien]] *(5 afl.)*
+- [[Geld en geluk uit elkaar]] *(4 afl.)*
+- [[Hardop uitspreken en ingrijpen]] *(3 afl.)*
+- [[Niet direct op crisis reageren]] *(3 afl.)*
+- [[Negatieve reacties filteren]] *(2 afl.)*
+- [[Rustig en eerlijk bespreken]] *(3 afl.)*
+- [[Ouders onvolmaakt vergeven]] *(2 afl.)*
+- [[Eerst delen voor je beslist]] *(2 afl.)*
+- [[Leer zelfverdediging via vechtsport]] *(2 afl.)*
+- [[Tijdelijke roes van aankopen en pleziers]] *(2 afl.)*
+- [[Voorzichtig met IP-eisen en IPO's]] *(2 afl.)*

@@ -1,18 +1,27 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # AI bubble
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
+- Overinvestering in datacenters met een levensduur van 3-4 jaar zonder sluitend verdienmodel. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]]
 - Zijn stelling dat enorme investeringen niet door echte vraag of winst worden gedekt en zullen knappen, mogelijk in 2027. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]]
 
 ## Advies
 - **Wees voorzichtig met beleggen in AI- en techaandelen en bouw geen pensioen op de aanname dat het blijft stijgen.** — Hij verwacht een mogelijke correctie in 2027 en een zware klap voor pensioenen via Nvidia en de Magnificent Seven. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `02:19:01`
 
 ## Inzichten
+- We leven in een transformatie vergelijkbaar met de overgang van landbouw naar industrie, een periode waarin zowel kansen als angst nog nooit zo groot waren (volgens Priestley, na 25 jaar ondernemerschap). — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `03:34`
+- Infrastructuurbouw boven 3% van het bbp heeft volgens Priestley de economie steeds even failliet gemaakt (spoorwegen twee keer in VK en VS, elektriciteitsnet, snelwegen). Datacenters zijn erger: ze gaan 3-4 jaar mee tegenover tientallen jaren voor spoor, wegen of glasvezel. ⚠️ — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `17:30`
+- Voorspelling: in 2029, 100 jaar na de Grote Depressie, volgt een grote financiële crisis door overinvestering in AI-datacenters; dit jaar wordt circa 650 miljard uitgegeven terwijl ongeveer 95% van de gebruikers niet betaalt en de rest vooral 20 dollar per maand. ⚠️ — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `18:32`
+- De schuld van datacenters wordt verpakt als private credit en verkocht aan pensioenfondsen (6% boven inflatie, gedekt door Google, Microsoft, Amazon); een crash kan dus pensioenen wegvagen. ⚠️ — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:08:34`
+- Capex versus omzet: GLP-1-bedrijven geven ongeveer 20% van omzet uit aan nieuwe fabrieken; bij AI is capex honderden procenten van omzet. Priestley schat dat ongeveer 45 keer meer betalende abonnees nodig zijn om het model rond te krijgen. ⚠️ — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:15:19`
+- In het industriële tijdperk ging volgens Priestley 50 jaar lang alle rijkdom naar de top (hij noemt dit Engels pause) en leidde ontheemding tot revoluties; AI kan dit sneller en ingrijpender herhalen. ⚠️ — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:06:01`
+- Intelligentie zelf ziet hij als positief voor de maatschappij; zijn beercase is financieel. De robotica-renaissance komt doordat intelligentie (vroeger het dure onderdeel) nu goedkoop is. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:08:03`
+- 65% van de rijkdom is in handen van mensen boven 65; terwijl AI deflatie veroorzaakt kunnen overheden stimulus pompen, daarom kan UBI economisch rond komen. Waarschijnlijker is dat falende datacenters worden gered door de overheid die dan eigenaar wordt en royalty's int. ⚠️ — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:11:43`
 - Het merendeel van de AI-omzet bij Microsoft, Google en Amazon komt van OpenAI en Anthropic (ca. 70%), twee onrendabele bedrijven die zelf door deze drie worden gefinancierd; dat maakt de vraag cirkelvormig. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `04:40`
 - Mensen geloven dat de rijken niet zomaar miljarden verspillen; Zitron noemt dat een cultachtige verering van de rijken en stelt dat rijken vaak door geluk en kansen daar zijn. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `19:13`
 - Bedrijven bouwen uit nabootsing: ze zagen de grootste bedrijven voor ca. 800 miljard GPU's kopen en volgden, hoewel 70% van de vraag van twee door hen gefinancierde labs komt. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `51:15`
@@ -28,4 +37,4 @@ afleveringen: 1
 - Steven houdt als tegenwicht dat investeerders gewend zijn aan cashverbranding, dat intelligentie overal doordringt en de TAM enorm is; Zitron antwoordt dat de hoeveelheid geld nu ongeevenaard is. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `01:52:16`
 
 ## Verwant
-[[Open source]], [[Job displacement]], [[Capital expenditure]], [[Critical thinking]], [[Hallucination]], [[Subsidized pricing]], [[GPU]], [[Circular financing]], [[Token]], [[Innovator's dilemma]], [[Agentic AI]], [[Dot-com bubble]], [[Venture capital]], [[Rot-com bubble]], [[Data center]]
+[[Technologie & AI]], [[Meaningful struggle]], [[Personal brand]], [[Value creation loop]], [[Marketing & sales]], [[Passive income]], [[Pause reflect document]], [[Product-market fit]], [[Algorithmic media]], [[Validation]], [[Relatability]], [[Parasocial relationship]], [[Carrière & werk]], [[Entrepreneurship]], [[Price signal]]

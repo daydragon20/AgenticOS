@@ -14,4 +14,4 @@ afleveringen: 1
 - ASI volgt volgens Gawdat vrijwel onmiddellijk na AGI. Wanneer AI alles beheert verwacht hij een utopie van overvloed, niet door menselijke inspanning maar doordat onethische leiders worden vervangen door een efficiënt, niet-destructief systeem. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:51:26`
 
 ## Verwant
-[[Job displacement]], [[Minimum energy principle]], [[Prisoner's dilemma]], [[Sycophancy]], [[Autonomous weapons]], [[Universal basic income]], [[Fourth inevitable]], [[Labor arbitrage]], [[Kin selection]], [[Artificial general intelligence]], [[Mutually assured destruction]], [[Geopolitics]], [[Alignment problem]], [[Stoicism]], [[Human connection]]
+[[Sycophancy]], [[Artificial general intelligence]], [[Mutually assured destruction]], [[Misinformation]], [[Prisoner's dilemma]], [[Stoicism]], [[Autonomous weapons]], [[Minimum energy principle]], [[Fourth inevitable]], [[Geopolitics]], [[Alignment problem]], [[Universal basic income]], [[Job displacement]], [[Happiness]], [[Ethical AI]]

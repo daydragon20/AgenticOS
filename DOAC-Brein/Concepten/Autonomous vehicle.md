@@ -14,4 +14,4 @@ afleveringen: 1
 - Steven citeert dat autonome voertuigen 68% minder betrokken zijn bij ongelukken en ongeveer 2,1 tegen 4,68 politie-geregistreerde ongelukken per miljoen mijl hebben; Zitron wantrouwt de steekproef en zegt dat dit niet over generatieve AI gaat. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `01:04:13`
 
 ## Verwant
-[[Open source]], [[Job displacement]], [[Capital expenditure]], [[Critical thinking]], [[Hallucination]], [[Subsidized pricing]], [[GPU]], [[Circular financing]], [[Token]], [[Innovator's dilemma]], [[Agentic AI]], [[Dot-com bubble]], [[Venture capital]], [[Rot-com bubble]], [[Data center]]
+[[Rot-com bubble]], [[Hallucination]], [[Annualized run rate]], [[Dot-com bubble]], [[Data center]], [[Generative AI]], [[Token]], [[Capital expenditure]], [[Circular financing]], [[Relationships]], [[Venture capital]], [[GPU]], [[Open source]], [[Job displacement]], [[Subsidized pricing]]

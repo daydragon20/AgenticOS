@@ -19,4 +19,4 @@ afleveringen: 1
 - **Raftprincipe tegen reflux**: Eet je maaltijd. → Neem na de laatste hap een slijmvormend product (Gaviscon, slippery elm, aloë vera). → De slijmlaag werkt als een vlot boven op het voedsel en wordt binnen enkele uren verteerd. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `2:05:41`
 
 ## Verwant
-[[Herbal medicine]], [[Echinacea]], [[Neurovascular unit]], [[Garlic]], [[Curcumin]], [[Cocoa]], [[Insulin resistance]], [[Ginger]], [[Rosemary]], [[Vitamin D]], [[Gut microbiome]], [[Chronic inflammation]], [[Probiotics]], [[Cholesterol]], [[Inflammation]]
+[[Echinacea]], [[Green tea]], [[Antibiotic resistance]], [[PCOS]], [[Inflammation]], [[Cardiovascular disease]], [[Insulin resistance]], [[Cocoa]], [[Probiotics]], [[Dietary diversity]], [[Herbal medicine]], [[Fasting]], [[Statin]], [[Chronic inflammation]], [[Bitters]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Een probleem heeft een oplossing; een situatie moet je accepteren en omheen werken. Eerst vaststellen welke je hebt voorkomt dat je energie verspilt aan het onoplosbare. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `03:35`
 
 ## Verwant
-[[The Dip]], [[Gordian knot]], [[Purpose]], [[Locus of control]], [[Stuck]], [[Entanglement]], [[Traction]], [[Sunk cost]], [[Cul-de-sac]], [[Authenticity]], [[Marketing]], [[Affiliation]], [[Regret]], [[Tension]], [[Pick yourself]]
+[[Status]], [[Resistance]], [[Consistency]], [[Tension]], [[Imposter syndrome]], [[Purpose]], [[Pick yourself]], [[Cul-de-sac]], [[Authenticity]], [[Smallest viable audience]], [[Affiliation]], [[Sunk cost]], [[Traction]], [[Practice]], [[Loss aversion]]

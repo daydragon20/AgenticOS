@@ -156,3 +156,11 @@ Henry vertelt hoe een jeugd zonder affectie en een vader die alleen oog had voor
 
 ## Concepten
 [[People pleasing]], [[Inner child]], [[Identity loss after sport]], [[Emotional suppression]], [[Vulnerability]], [[Empathy]], [[Depression]], [[Attachment]], [[Parenting]], [[Perfectionism]], [[Masculinity]], [[Mental health in men]], [[Therapy]], [[Immigrant family pressure]], [[Elite sport academy]], [[Familiarity bias]], [[Work-life balance]], [[Regret]], [[Legacy]], [[Self-awareness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Emoties toelaten zonder te worden]] *(7 afl.)*
+- [[Praten met vertrouwden]] *(7 afl.)*
+- [[Je eigen verhaal eerlijk delen]] *(5 afl.)*
+- [[Praten met het innerlijke kind]] *(3 afl.)*
+- [[Van weten naar doen]] *(2 afl.)*
+- [[Nee zeggen tegen werk]] *(2 afl.)*

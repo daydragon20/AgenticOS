@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Endocrine disruptor
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Chemicaliën (ftalaten, BPA) die hormoonwerking nabootsen of blokkeren en zo ontwikkeling en zaadkwaliteit beïnvloeden. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]]
 - Plastic en andere vervuilende stoffen die zich in vetweefsel ophopen (bioaccumulatie) en gelinkt zijn aan vruchtbaarheid-, schildklier-, kanker- en dementierisico. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
 - Chemische stoffen die hormoonsignalen verstoren (ftalaten, bisfenolen, PFAS, parabenen); ze werken al in zeer lage doses en raken stofwisseling, vruchtbaarheid en hersenontwikkeling. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]]
 - Stoffen zoals BPA, parabenen en vlamvertragers die het hormoonstelsel verstoren; er zijn er volgens Szal meer dan 700. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
+- Door de mens gemaakte stoffen (BPA, ftalaten, PFAS) die hormonen nabootsen of blokkeren, vooral uit plastic en waterafstotende coatings. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]]
 - Chemische stoffen (ftalaten, BPA, PFAS, atrazine) die hormonen verstoren en vruchtbaarheid verlagen. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 
 ## Advies
@@ -18,6 +19,13 @@ afleveringen: 5
 - **Vermijd plastic in de keuken, vooral bij hitte en in de vaatwasser.** — Deeltjes lekken in voedsel en stapelen zich op in vetweefsel. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:21:16`
 - **Vermijd antitranspirant.** — Aluminiumzouten blokkeren zweetklieren en werken als oestrogeen; mogelijk een verhoogd borstkankerrisico. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:14:26`
 - **Vermijd of verminder hormoonverstoorders in huis.** — Ze zouden het endocriene systeem verstoren. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `28:37`
+- **Vermijd plastic drinkflessen en wegwerpbekers; neem een eigen beker.** — Plastic en bekerlaagjes geven BPA en ftalaten af. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `49:38`
+- **Eet geen blikken soep en maak van blikken drank geen dagelijkse gewoonte.** — BPA stijgt tot 1.000% bij hete soep uit blik. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `50:10`
+- **Eet sulforafaan-rijke voeding of supplement om BPA uit te scheiden.** — Activeert enzymen die BPA via urine verwijderen. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `51:12`
+- **Gebruik geen zwart plastic en geen hete of zure voeding in plastic.** — Zwart plastic bevat brandvertragers; hitte en zuur verhogen uitloging. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `55:25`
+- **Koop kaas en vlees zonder plastic omhulsel waar mogelijk.** — Ftalaten trekken in vet. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:00:38`
+- **Vervang plastic spatels en antiaanbakpannen door hout, roestvrij staal of gietijzer.** — Teflon/PFAS en plastic lekken in voedsel bij verhitting. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:01:09`
+- **Vermijd het aanraken van kassabonnen; vraag een e-mailbon.** — Bonnen zijn bedekt met BPA dat via de huid, vooral met crème, het bloed bereikt. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:04:17`
 - **Gebruik apps om giftige stoffen in producten te vermijden.** — Onoverzichtelijk aantal hormoonverstorende stoffen in alledaagse producten. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:26:00`
 - **Gebruik als zwangere vrouw geen cosmetica en eet biologisch fruit.** — Het ongeboren kind is veel kwetsbaarder en dit kan volgens hem tot de helft van het probleem oplossen. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:27:32`
 
@@ -34,6 +42,17 @@ afleveringen: 5
 - Antitranspirant bevat aluminiumzouten die zweetkanalen blokkeren; aluminium werkt in het lichaam als oestrogeen en de gast noemt een verhoogd risico op borstkanker bij jonge meisjes dat antitranspirant gebruiken. ⚠️ — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:14:26`
 - Cosmetica kan een probleem scheppen en daarna als oplossing verkopen: hormoonverstoring door stoffen kan huidproblemen en veroudering geven, waarna meer producten volgen. ⚠️ — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:18:03`
 - Hormoonverstoorders zijn volgens Szal een hoofdoorzaak van disbalans: meer dan 700 bekende stoffen, waaronder BPA in plastic en blikvoering, parabenen in huidverzorging en vlamvertragers. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `26:03`
+- Vrouwen die veel trainen, te weinig eten en niet bijtanken kunnen hormonen (FSH, LH) verstoren en amenorroe krijgen; de gast overkwam dit zelf in haar vroege twintig tijdens marathonwerk. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `33:36`
+- Mannelijk testosteron daalde volgens een aangehaald cijfer tot 20% in twintig jaar. Naast slaap, suiker en zink- en magnesiumtekort noemt de gast hormoonverstorende stoffen uit plastic als grote speler. ⚠️ — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `40:51`
+- De drie hoofdverstoorders zijn BPA, ftalaten en PFAS. BPA bootst oestrogeen na of blokkeert het en bindt aan androgeenreceptoren; ftalaten verstoren de testosteronproductie in de testes; PFAS raken schildklier en eierstokken en versnellen de menopauze met 1-2 jaar. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `42:24`
+- BPA-vrije plastic bevat vaak BPS, dat even erg of erger zou zijn; het label 'BPA-vrij' is dus misleidend. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `44:00`
+- Ftalaten zitten in pvc, voedselverpakkingen en cosmetica, zijn vetoplosbaar en trekken in vette producten zoals kaas en vlees; ze verlagen testosteron en schaden spermakwaliteit, aantal en beweeglijkheid. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `45:59`
+- Blootstelling van een zwangere aan ftalaten kan bij jongetjes hypospadie en niet-ingedaalde testikels geven; de gast noemt dit een alarmerend en weinig besproken effect. ⚠️ — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `47:03`
+- BPA remt aromatase; omdat oestrogeen het mannelijke brein in de baarmoeder helpt vormen, kan verstoring de hersenontwikkeling beïnvloeden. De gast noemt een studie die zes keer hogere autismekans koppelde aan hoge BPA bij zwangeren. ⚠️ — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `48:33`
+- Blikken soep en dranken zijn bekleed met plastic; hete soep uit blik verhoogde in studies BPA-niveaus met 1.000%. ⚠️ — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `50:10`
+- Sulforafaan uit broccoli (vooral kiemen, 100 keer meer dan volgroeide broccoli) activeert fase-2-ontgiftingsenzymen die BPA water-oplosbaar maken zodat het via urine verdwijnt. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `51:12`
+- Zwart plastic is vaak gemaakt van gerecycled elektronica met broomhoudende brandvertragers die in eten lekken; hitte en zure of pittige voeding versnellen het uitlekken van plastic. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `55:25`
+- Kassabonnen zijn thermisch papier bedekt met BPA; handcrème of handdesinfectans kan opname honderdvoudig verhogen. Kassamedewerkers hebben zeer hoge niveaus. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:04:17`
 - Hormoonverstorende stoffen zoals plastics, ftalaten (cosmetica, verpakking), BPA, PFAS en microplastics (gevonden in placenta, moedermelk en 100% van onderzochte teelballen volgens de host) verlagen de vruchtbaarheid; ook warmte, obesitas en roken spelen mee. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:14:12`
 - Het ongeboren kind is 100 tot 1000 keer kwetsbaarder voor toxinen; de 270 dagen in de baarmoeder zijn belangrijker dan de eerste 1000 dagen. Effecten kunnen generaties doorwerken. ⚠️ — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:18:47`
 - Atrazine (herbicide) maakte volgens een Berkeley-studie op niveaus onder de Amerikaanse drinkwaternorm 10% van mannelijke kikkers functioneel vrouwelijk; bij mensen wordt het gelinkt aan lagere testosteron en zaadmotiliteit. ⚠️ — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:19:18`
@@ -41,7 +60,8 @@ afleveringen: 5
 
 ## Protocollen
 - **Mosconi's persoonlijke menopauze-voorbereiding**: Eet voedzaam en mediterraan met veel antioxidanten → Beweeg regelmatig op matige intensiteit → Zorg voor slaaphygiëne en neem decaf → Verminder stress → Vermijd plastic en andere toxines (glas in de keuken, gefilterd huiswater) → Laat regelmatig medische controles doen → Overweeg op het juiste moment hormoontherapie (nog niet besloten) — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `52:10`
+- **Plastic uit de keuken halen**: Gooi zwart plastic en plastic spatels weg → Zet hete en zure producten (saus, ketchup, mosterd) in glas → Gebruik pannen zonder antiaanbaklaag en een roestvrijstalen blender → Kies glazen of papieren verpakking voor afhaaleten → Plaats een omgekeerde-osmosefilter en vul mineralen aan → Vermijd kassabonnen en blikvoedsel — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `55:25`
 - **Vermijd toxinen tijdens de zwangerschap**: Negen maanden geen cosmetica gebruiken → Het uitgespaarde geld besteden aan biologisch fruit uit de dirty dozen (bessen, appels, perziken, spinazie) → Daarna stap voor stap andere bronnen aanpakken (gasfornuis, zwarte plastics, teflonpannen) — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:27:32`
 
 ## Verwant
-[[Alcohol]], [[Microplastics]], [[Sleep]], [[Mitochondria]], [[Testosterone]], [[Sperm count]], [[Exercise]], [[Hormone replacement therapy]], [[Estrogen]], [[Menopause]], [[Perimenopause]], [[Detoxification]], [[Glutathione]], [[Fertility]], [[Stress]]
+[[Microplastics]], [[Sleep]], [[Mitochondria]], [[Testosterone]], [[Alcohol]], [[Menopause]], [[Exercise]], [[Sperm count]], [[Hormone replacement therapy]], [[Antioxidant]], [[Estrogen]], [[Perimenopause]], [[Stress]], [[Glutathione]], [[Detoxification]]

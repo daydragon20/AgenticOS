@@ -166,3 +166,11 @@ Rowe groeide op in een arme wijk in Zuidoost-Londen met een gewelddadige vader, 
 
 ## Concepten
 [[Wrongful conviction]], [[Hope]], [[Resilience]], [[Agency]], [[Peer pressure]], [[Childhood trauma]], [[Role models]], [[Forgiveness]], [[Miscarriage of justice]], [[Racism]], [[Media]], [[Education]], [[Rehabilitation]], [[Prison reform]], [[Fatherhood]], [[Institutionalisation]], [[Judgment]], [[Mental health]], [[Identity]], [[Love]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Zoek hulp bij trauma]] *(4 afl.)*
+- [[Geen haat of wraak]] *(4 afl.)*
+- [[Luisteren zonder oordeel]] *(4 afl.)*
+- [[Er zijn voor je kind]] *(4 afl.)*
+- [[Kies jezelf]] *(3 afl.)*
+- [[Beperkte periode constructief gebruiken]] *(2 afl.)*

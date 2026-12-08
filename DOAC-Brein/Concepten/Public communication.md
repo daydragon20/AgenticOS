@@ -22,4 +22,4 @@ afleveringen: 1
 - Het podium en de formele opstelling bouwen een barriere op; het natuurlijke instinct onder druk is 'alpha male' gaan doen, wat volgens Hancock niet altijd het beste antwoord is. — [[0121 - Matt Hancock Opens Up About His Affair, Mistakes & The Pandemic]] `1:17:12`
 
 ## Verwant
-[[Expertise vs representation]], [[Authenticity]], [[Vaccine development]], [[Leadership]], [[Decision-making under uncertainty]], [[Psychological safety]], [[Hindsight bias]], [[Accountability]], [[Stress]], [[Misinformation]], [[Empathy]], [[Dyslexia]], [[Herd immunity]], [[Elitism]]
+[[Misinformation]], [[Accountability]], [[Vaccine development]], [[Empathy]], [[Expertise vs representation]], [[Stress]], [[Psychological safety]], [[Elitism]], [[Hindsight bias]], [[Authenticity]], [[Dyslexia]], [[Leadership]], [[Herd immunity]], [[Decision-making under uncertainty]]

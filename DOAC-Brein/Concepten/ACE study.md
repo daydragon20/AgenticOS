@@ -14,4 +14,4 @@ afleveringen: 1
 - In de ACE-studie met meer dan 17.000 patiënten gaf elke categorie jeugdtrauma twee tot vier keer meer kans op depressie, obesitas en verslaving; bij zes categorieën was de kans op een zelfmoordpoging 3100 procent hoger en op een spuitende drugsprobleem 4600 procent hoger. ⚠️ — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `54:55`
 
 ## Verwant
-[[Psychedelics]], [[Deferred gratification]], [[Connection]], [[Remote work]], [[Autonomy]], [[Depression]], [[Meaning]], [[Relationship]], [[Social prescribing]], [[Childhood trauma]], [[Outrage]], [[Rat Park]], [[Extrinsic values]], [[Loneliness]], [[Anxiety]]
+[[Psychedelics]], [[Meaning]], [[Loneliness]], [[Cannabis legalization]], [[Materialism]], [[Outrage]], [[Remote work]], [[Extrinsic values]], [[Childhood trauma]], [[Antidepressants]], [[Rat Park]], [[Collective action]], [[Social prescribing]], [[Autonomy]], [[Deferred gratification]]

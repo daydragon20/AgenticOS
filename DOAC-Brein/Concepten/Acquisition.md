@@ -12,4 +12,4 @@ afleveringen: 1
 - Isaacson meent dat Twitter kopen Musks sterktes niet benutte: het is een advertentiemedium voor een vriendelijke omgeving, geen engineeringproduct, en Musk mist emotionele awareness. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `39:15`
 
 ## Verwant
-[[Surge]], [[Risk taking]], [[Storytelling]], [[The Algorithm]], [[Health]], [[Trauma]], [[Career]], [[Deadline]], [[Childhood]], [[Delegation]], [[Mission]], [[Reputation]], [[Culture]], [[Leadership]], [[Bipolar disorder]]
+[[Parenting]], [[Accountability]], [[Childhood]], [[Career]], [[Attention to detail]], [[Relationship patterns]], [[Delegation]], [[Disruption]], [[Mission]], [[Autism spectrum]], [[Iteration]], [[Reality distortion field]], [[Leadership]], [[Curiosity]], [[Loneliness]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 27
+afleveringen: 28
 ---
 # Self-esteem
 
-*Komt voor in 27 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Syed overschat en fragiel: wie alleen succes ervaart, stort in bij het eerste echte falen. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]]
@@ -29,6 +29,7 @@ afleveringen: 27
 - Een fragiel zelfbeeld maakt mensen defensief en laat hen hun ware zelf verbergen. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
 - Kinderen die ouders zien scheiden voelen zich verantwoordelijk; Johnson herstelde zelfvertrouwen via academisch werk. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]]
 - Laag zelfvertrouwen maakt dat je een partner kiest om de buitenwereld te behagen en kwetsbaar bent voor manipulatoren. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]]
+- Zelfwaarde baseren op wat anderen je kunnen geven (roem, geld) is vluchtig; intern gedefinieerde doelen zijn stabieler. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]]
 
 ## Advies
 - **Bouw veerkracht op in plaats van zelfvertrouwen, bij jezelf en je kinderen.** — Zelfvertrouwen gebaseerd op steeds slagen is fragiel; veerkracht laat je blijven proberen. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:27:30`
@@ -59,6 +60,7 @@ afleveringen: 27
 - **Maak kinderen duidelijk dat ze niet schuldig zijn aan een scheiding.** — Kinderen nemen het op zichzelf en denken dat ze tekortschieten; dat klopt niet. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `17:16`
 - **Werk aan je eigen zelfvertrouwen vóór je serieus gaat zoeken.** — Selectie op onzekerheid levert oppervlakkige matches of manipulatoren op. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:32:30`
 - **Haast je niet om een partner of kind te vinden alleen vanwege de biologische klok.** — Een kind met de verkeerde partner veroorzaakt stress en schade voor jou en het kind. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:35:05`
+- **Bouw zelfwaarde op iets intern en doe uitdagende fysieke dingen.** — Wat je verdient kan niet gekocht worden en geeft stabiele voldoening. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:07:44`
 
 ## Inzichten
 - Een enkele negatieve opmerking uit je jeugd kan je leven lang je grootste zwakte worden; Joe droeg jaren geen bril nadat een meisje zei dat hij er suf mee uitzag, en zijn tanden werden een complex. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `21:43`
@@ -153,10 +155,15 @@ afleveringen: 27
 - Een kind krijgen met 'wie dan ook' vanwege de biologische klok leidt tot stress, ziekte (bv. auto-immuun), minder aanwezige ouderschap en problemen bij het kind; je hebt nog niet de helft van je leven geleefd. — [[0433 - Paul Brunson Women Need To Lower Their Standards! If They Have These 3 Tr]] `1:35:05`
 - Mannen met maar één standaard (uiterlijk) zetten de vrouw op een voetstuk; wie communiceert dat hij meer waardeert (humor, affectie) verschuift de machtsbalans. ⚠️ — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:43:44`
 - Kinderen meten hun belang voor hun vader aan tijd die hij met hen doorbrengt en aan enthousiasme voor hun interesses; dat bepaalt hun zelfwaardering. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `59:16`
+- Geld hoeft niet gelukkig te maken: Pearlman kent veel zeer rijke mensen die ongelukkig zijn; geld maakt het leven makkelijker maar is geen volledige vervulling. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `38:14`
+- Pearlman heeft inzicht gekregen dat zijn passie hem definitie geeft; hij voelt zich 'de loterij gewonnen' en leeft met de gedachte dat hij morgen kan sterven, wat dankbaarheid brengt. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:05:06`
+- Zelfwaarde baseren op dingen die anderen kunnen geven of afpakken (roem, geld) is vluchtig; bouw op interne drive en eigen doelen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:07:12`
+- Wat je verdient (sportprestaties zoals ultramarathons) wordt meer gewaardeerd dan wat gekocht of gekregen kan worden, zoals volgers. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:08:14`
+- Succes kent een prijs: Pearlman is veel van huis en mist zijn kinderen; balans zoeken tussen carrière en gezin is een blijvende afweging. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:08:45`
 
 ## Protocollen
 - **Wie ben ik: de blanco bladzijde**: Pak een blanco vel papier → Schrijf op wie je wilt zijn en welk gedrag je wilt, niet wat je niet wilt → Herken dat afwijkingen interferentie zijn van chimp of computer → Bouw daarop: identificeer wat niet bij jou past en pak dat aan — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:12:06`
 - **Zelfwaardering opbouwen**: Oefen zelfcompassie: journalen, mediteren of bewegen → Zet haalbare doelen en haal ze → Leer iets kleins tot meesterschap (bijvoorbeeld piano) → Omring je met mensen met hoge zelfwaardering → Houd dagelijks kleine beloften aan jezelf — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `55:52`
 
 ## Verwant
-[[Parenting]], [[Communication]], [[Resilience]], [[Purpose]], [[Trauma]], [[Social media]], [[Grief]], [[Therapy]], [[Mental health]], [[Relationships]], [[Happiness]], [[Confidence]], [[Emotional regulation]], [[Entrepreneurship]], [[Leadership]]
+[[Parenting]], [[Communication]], [[Resilience]], [[Purpose]], [[Trauma]], [[Social media]], [[Grief]], [[Confidence]], [[Relationships]], [[Therapy]], [[Mental health]], [[Happiness]], [[Emotional regulation]], [[Entrepreneurship]], [[Anxiety]]

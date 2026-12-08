@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Bone density
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Botmassa wordt opgebouwd door belasting in de jeugd tot ± 25-30 jaar en neemt daarna af; hoge piekmassa beschermt tegen osteoporose. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]]
 - Bot reageert op mechanische impact en kan worden opgebouwd; gemeten met DEXA-scan en T-score. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
 - Botdichtheid gemeten met DEXA; botten reageren op zware belasting. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
 - Botopbouw gebeurt vooral tussen 15 en 25 jaar; lage estrogeen in die jaren zet een vrouw op een slechter traject voor de rest van haar leven. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
+- Botdichtheid piekt rond 25-30 jaar en daalt bij vrouwen snel na verlies van oestrogeen; vroeg meten en belasten is cruciaal. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
 - Creatine plus krachttraining verlaagde het verlies aan botdichtheid bij postmenopauzale vrouwen, maar bouwt geen nieuw bot en is geen osteoporosebehandeling. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Het voorkomen van osteoporose vraagt om zwaar belasten en genoeg eten; slank-streven zonder krachttraining ondermijnt dit. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
@@ -21,6 +22,8 @@ afleveringen: 6
 - **Doe een DEXA-scan en laat bij lage botdichtheid een endocrinoloog onderzoeken.** — Botten reageren alleen op zware belasting; medische behandeling kan helpen. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:15:41`
 - **Bouw skeletspier op met krachttraining.** — Spier is een metabole hulp tegen insulineresistentie en beschermt tegen botverlies. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `44:05`
 - **Leer te eten om te groeien in plaats van te minderen: spier, bot, kracht.** — Calorieën-in-calorieën-uit leidde bij de sprekers tot geen menstruatie en botschade. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:25:24`
+- **Voeg springwerk toe aan je training.** — Impact met multidirectionele belasting stimuleert botopbouw; hardlopen alleen is niet genoeg. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `44:16`
+- **Laat je botdichtheid vroeg meten met een DEXA-scan.** — Een baseline laat je vroeg ingrijpen. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `48:53`
 - **Neem 8-12 g creatine per dag in combinatie met krachttraining als je bot wilt beschermen.** — De laagste dosis die bot-effect liet zien was 8 g, en alleen met training. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `25:47`
 - **Ga niet voor een kleiner getal maar voor meer spier, bot en pees/band-capaciteit.** — Skinny fat (TOFI) vrouwen verliezen bot en spier door angst voor gewichten en lage calorieën. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `13:00`
 - **Spring, doe plyometrie of voeg gewicht toe voor je botdichtheid.** — Verhoogt belasting en snelheid op het bot, wat opbouw stimuleert. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:05:08`
@@ -46,6 +49,18 @@ afleveringen: 6
 - Hormoontherapie vertraagt de veranderingen maar stopt ze niet; leefstijl (eiwit, krachttraining, cardio, stressreductie, slaap) blijft nodig voor spieren, bot en brein. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:04:28`
 - Je voelt je botten, spieren en hersenen niet slechter worden; ook zonder opvliegers of hersenmist kan er een estrogeentekort zijn dat bot, hart en brein schaadt. De keuze moet op feiten gebaseerd zijn en niet op angst. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:20:07`
 - Testosteron bij vrouwen kan verlangen, initiatief en vermoedelijk spier- en botbehoud verbeteren; vrouwen met van nature hogere testosteron hebben minder broosheid op latere leeftijd. ⚠️ — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:21:41`
+- Esthetiek (jong, klein, een getal op de weegschaal) heeft decennialang het advies gestuurd; het gevolg is een epidemie van osteoporose, frailty en dementie bij vrouwen. De boodschap verschuift naar sterk boven mager en voeding boven calorieën. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `04:41`
+- Pilates is een aanvulling, geen vervanging voor echte krachttraining: het geeft isometrische controle, kernkracht, balans en bewegingsbereik maar niet genoeg belasting of multidirectionele kracht om spier en bot op te bouwen. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `17:12`
+- Spier en bot zijn endocriene organen: spier maakt irisine en praat met de hersenen voor nieuwe neuronen, bot praat met de hersenen over verzadiging, de pancreas en spier voor insuline en glucose. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `32:14`
+- Bot piekt tot 25-30 jaar; mannen verliezen ~1% per jaar, vrouwen dalen langzaam tot het oestrogeen weg valt en verliezen dan 15-20% van hun botdichtheid in de perimenopauze doordat oestrogeen ontsteking en de osteoclast (bot afbrekende cel) niet meer in toom houdt. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `37:29`
+- Springen en impact stimuleren botopbouw doordat de vloeistofbeweging in kanaaltjes rond osteocyten wordt omgezet in een biochemisch signaal; hardlopen alleen is niet genoeg, je hebt multidirectionele stress nodig (grondreactiekracht). — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `39:34`
+- Mannen starten met een hogere piek-botmassa door testosteron; jonge vrouwen moeten zo hoog mogelijk starten, en veel 20- en 30-jarigen hebben al een lage dichtheid. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `40:37`
+- Bot is meer dan structuur: het geeft hormonen aan hersenen, pancreas, spier en testes, en het beenmerg maakt bloedcellen. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `42:12`
+- Een breuk is gevaarlijk: 70% van de heupfracturen komt bij vrouwen voor, 30% kans op overlijden binnen een jaar en bij 50% keert de functie nooit terug. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `43:13`
+- De LIFTMOR-studie (zware weerstand, vijf sets van vijf, onder begeleiding) liet zien dat vrouwen met osteoporose zwaar konden tillen zonder te breken en bot opbouwden; de mythe dat je met osteoporose niet mag tillen is onjuist. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `45:17`
+- Een nieuwe studie (mei 2025) met drie groepen (niets, weerstand plus springen, en dat plus hormoontherapie) liet zien dat de controlegroep bot verloor, de trainingsgroep bot won en de combinatie met hormoontherapie nog meer botwinst gaf; de arts ziet dit als synergie. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `47:51`
+- De richtlijn om pas op 65 de botdichtheid te meten is te laat; een DEXA-scan kost ongeveer 99 dollar (Houston) en geeft een baseline. Onderzoek suggereert dat je oestrogeen ~10 jaar nodig hebt om de botdichtheid te beïnvloeden. ⚠️ — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `41:11`
+- Vrouwen in de vruchtbare leeftijd met lang weinig oestrogeen (bijvoorbeeld zeven jaar geen menstruatie) lopen ernstig risico op botproblemen en moeten eerder gescand worden; botgezondheid is een acceptabele reden voor oestrogeen bij jongere vrouwen. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `49:23`
 - Voor bot is meer nodig dan voor spier: de laagste dosis met bot-effect was 8 g, tot 12 g, en alleen in combinatie met krachttraining. Zonder training is nooit een botvoordeel aangetoond. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `25:47`
 - Bij postmenopauzale vrouwen verminderde creatine plus krachttraining het verlies van botdichtheid rond de heup en hield de botstructuur beter intact, maar het bouwt geen bot op en is geen osteoporosebehandeling. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `26:17`
 - Mechanisme bij bot: creatine energiseert botopbouwende cellen en onderdrukt osteoclasten (botafbrekende cellen), vergelijkbaar met wat een bisfosfonaat doet, al is het geen medicijn. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `27:18`
@@ -54,4 +69,4 @@ afleveringen: 6
 - Pilates bouwt spieruithoudingsvermogen en is goed voor bekkenbodem en houding, maar is niet genoeg voor spiermassa en botbelasting; alleen Pilates kan leiden tot botziekte en verlies van belastbaarheid. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:26:13`
 
 ## Verwant
-[[Insulin resistance]], [[Protein]], [[Menopause]], [[Menstrual cycle]], [[Osteoporosis]], [[Cortisol]], [[Intermittent fasting]], [[Muscle mass]], [[Estrogen]], [[VO2 max]], [[Sleep]], [[Visceral fat]], [[Sarcopenia]], [[Zone 2 training]], [[Progressive overload]]
+[[Insulin resistance]], [[Menopause]], [[Intermittent fasting]], [[Menstrual cycle]], [[Muscle mass]], [[VO2 max]], [[Estrogen]], [[Protein]], [[Sleep]], [[Osteoporosis]], [[Cortisol]], [[Visceral fat]], [[Vitamin D]], [[Inflammation]], [[Circadian rhythm]]

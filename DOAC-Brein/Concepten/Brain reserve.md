@@ -30,4 +30,4 @@ afleveringen: 3
 - Baby's hebben vooral tijd, oogcontact, knuffelen en zingen nodig. Gesproken woorden gaan al het brein in; gezinnen die weinig praten doen het slechter op school. Ouders modelleren elke dag gezondheid of ziekte. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `55:29`
 
 ## Verwant
-[[Dopamine]], [[ADHD]], [[Sleep]], [[Prefrontal cortex]], [[Alcohol]], [[Depression]], [[Trauma]], [[Vitamin D]], [[SPECT scan]], [[Loneliness]], [[Inflammation]], [[Heart rate variability]], [[Automatic negative thoughts]], [[Happiness]], [[Omega-3]]
+[[ADHD]], [[Dopamine]], [[Prefrontal cortex]], [[Sleep]], [[Omega-3]], [[Loneliness]], [[Inflammation]], [[Trauma]], [[Vitamin D]], [[Alcohol]], [[Heart rate variability]], [[Happiness]], [[Automatic negative thoughts]], [[Depression]], [[SPECT scan]]

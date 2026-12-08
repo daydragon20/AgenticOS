@@ -13,4 +13,4 @@ afleveringen: 1
 - Cachexie is pathologisch gewichtsverlies waarbij de tumor glutamine uit de spieren haalt; gewichtsverlies door ketose bij een kankerpatient is therapeutisch. Dat verklaart volgens de gast waarom oncologen ten onrechte bang zijn voor ketogeen eten. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:04:14`
 
 ## Verwant
-[[Somatic mutation theory]], [[Ketone bodies]], [[Warburg effect]], [[Insulin]], [[Metastasis]], [[Glutamine]], [[Chronic stress]], [[Press-pulse strategy]], [[Ultra-processed food]], [[Chronic inflammation]], [[Microplastics]], [[Mitochondria]], [[Cancer]], [[Ketosis]], [[Forever chemicals]]
+[[Reactive oxygen species]], [[Chronic stress]], [[Microplastics]], [[Fermentation]], [[Lang leven & veroudering]], [[Glutamine]], [[Metastasis]], [[Chemotherapy]], [[GLP-1]], [[Fasting]], [[Mitochondria]], [[Hyperbaric oxygen therapy]], [[Chronic inflammation]], [[Press-pulse strategy]], [[Insulin]]

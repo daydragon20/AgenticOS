@@ -258,3 +258,27 @@ Peters legt uit dat de geest uit drie systemen bestaat: de Human (logisch, traag
 
 ## Concepten
 [[Chimp model]], [[Emotion regulation]], [[Belief system]], [[Self-esteem]], [[Trauma]], [[Gremlin and goblin]], [[Acceptance]], [[Psychological mindedness]], [[Cognitive dissonance]], [[Habit formation]], [[Self-image]], [[Motivation]], [[Commitment]], [[Values]], [[People pleasing]], [[Assertiveness]], [[Victim mentality]], [[Self-compassion]], [[Grief]], [[Peer pressure]], [[Brain development]], [[Fairness]], [[Relationship with self]], [[Laughter]], [[Exercising the chimp]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*
+- [[Excuses aanbieden]] *(7 afl.)*
+- [[Eerst aan jezelf werken]] *(8 afl.)*
+- [[Je chimp in de hand houden]] *(2 afl.)*
+- [[Het chimp-model leren]] *(5 afl.)*
+- [[Trauma niet als excuus gebruiken]] *(4 afl.)*
+- [[Herschrijf overtuigingen achter gewoonten]] *(3 afl.)*
+- [[Chimp niet misleiden]] *(3 afl.)*
+- [[Slachtofferrol maakt machteloos]] *(4 afl.)*
+- [[Zelfvertrouwen op prestaties]] *(3 afl.)*
+- [[Sportdoelen los van uiterlijk]] *(3 afl.)*
+- [[Chimp, mens en computer]] *(3 afl.)*
+- [[Niet pleasen of conformeren]] *(3 afl.)*
+- [[Investeerders zelf kiezen]] *(2 afl.)*
+- [[Zelfcompassie bij laag zelfbeeld]] *(3 afl.)*
+- [[Herstel na uitbarsting]] *(2 afl.)*
+- [[Assertief in plaats van pleasend]] *(3 afl.)*
+- [[Commitment in plaats van motivatie]] *(2 afl.)*
+- [[Missie als ja-nee-filter]] *(2 afl.)*
+- [[Blanco blad wie wil ik zijn]] *(2 afl.)*
+- [[Leven zonder partner voorstellen]] *(2 afl.)*
+- [[Afhankelijk van externe validatie]] *(2 afl.)*

@@ -251,3 +251,33 @@ Amen wil mentale ziekte beëindigen met een revolutie in hersengezondheid: de he
 
 ## Concepten
 [[Brain health]], [[SPECT scan]], [[Cerebral blood flow]], [[ADHD]], [[Prefrontal cortex]], [[Trauma]], [[EMDR]], [[Brain reserve]], [[Automatic negative thoughts]], [[Heart rate variability]], [[Glymphatic system]], [[Sleep apnea]], [[Inflammation]], [[Omega-3]], [[Alcohol]], [[Caffeine]], [[Sugar]], [[Obesity]], [[Screen time]], [[Dopamine]], [[Toxins]], [[Cortisol]], [[Traumatic brain injury]], [[Gratitude]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Eet fruit, drink geen sap]] *(12 afl.)*
+- [[Alcohol minimaliseren of laten]] *(14 afl.)*
+- [[Regelmatig sauna gebruiken]] *(9 afl.)*
+- [[Omega-3 via voeding of supplement]] *(10 afl.)*
+- [[Alcohol en slaapapneu schaden slaap]] *(8 afl.)*
+- [[Koffie slim drinken]] *(7 afl.)*
+- [[Negatieve gedachte herformuleren]] *(3 afl.)*
+- [[Beginnen met korte ademwerkroutine]] *(5 afl.)*
+- [[One Page Miracle]] *(3 afl.)*
+- [[15-seconden-ademhaling bij paniek]] *(3 afl.)*
+- [[Calorieën beperken als hulpmiddel]] *(5 afl.)*
+- [[Racketsporten voor coördinatie]] *(3 afl.)*
+- [[Koude baden met mate]] *(3 afl.)*
+- [[EMDR en somatische therapie]] *(3 afl.)*
+- [[Floss en verzorg tandvlees]] *(2 afl.)*
+- [[Nieuws en true crime voor slapen]] *(2 afl.)*
+- [[Gewoonte inplannen en belonen]] *(2 afl.)*
+- [[Producten op hormoonverstoorders controleren]] *(2 afl.)*
+- [[Avondritueel van terugblik]] *(2 afl.)*
+- [[Oorzaak onderzoeken voor medicatie]] *(2 afl.)*
+- [[Doorbloeding van de hersenen]] *(2 afl.)*
+- [[Avondbeelden en nieuws beperken]] *(2 afl.)*
+- [[Geen hoofdslagen voor kinderen]] *(2 afl.)*
+- [[ANTs doden met Byron Katie]] *(2 afl.)*
+- [[Bright Minds in aflevering 294 en 503]] *(2 afl.)*
+- [[Stimulerende middelen en doorbloeding]] *(2 afl.)*
+- [[Medicatie en hoofdletsel]] *(2 afl.)*

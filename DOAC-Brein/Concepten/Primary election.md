@@ -14,4 +14,4 @@ afleveringen: 1
 - Het partijleiderschap boven kandidaten: de Democraten hadden een voorverkiezing moeten hebben; strijd (debatten, mediacontrole) test kandidaten zoals gevechtservaring soldaten. Biden werd door Pelosi uit de race gedreven en dit zal hem en zijn omgeving worden aangerekend. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:17:02`
 
 ## Verwant
-[[Confirmation bias]], [[Storytelling]], [[Young men crisis]], [[Deficit]], [[Prediction market]], [[Authenticity]], [[Loneliness]], [[Marketing]], [[Dating]], [[Narcissism]], [[Podcasting]], [[Vibecession]], [[Social media]], [[Masculinity]], [[Polarization]]
+[[Prediction market]], [[Suicide]], [[Vibecession]], [[Loneliness]], [[Confirmation bias]], [[Storytelling]], [[Relationships]], [[Authenticity]], [[Deficit]], [[Cancel culture]], [[Affirmative action]], [[Polarization]], [[Social media]], [[Inequality]], [[Algorithm]]

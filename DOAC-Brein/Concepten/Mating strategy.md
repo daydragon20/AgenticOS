@@ -17,4 +17,4 @@ afleveringen: 1
 - Mannen hebben twee reproductieve strategieën (niet-investeren en investeren in partner en kind); vrouwen één, en vermijden seks zonder commitment omdat kinderen duur zijn. Moderniteit zou vrouwen meer als mannen op hun slechtst laten gedragen in plaats van mannen als vrouwen op hun best. ⚠️ — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:27:34`
 
 ## Verwant
-[[Confirmation bias]], [[Generalist skills]], [[Sycophantic AI]], [[Seed oil]], [[AI alignment]], [[Prepping]], [[Universal basic income]], [[Event horizon]], [[Adaptive landscape]], [[Vitamin D]], [[Insider information]], [[Collective intelligence]], [[Cartesian crisis]], [[Power grid resilience]], [[Parenting]]
+[[Parenting]], [[Insider information]], [[AI alignment]], [[Solar storm]], [[Collective intelligence]], [[Confirmation bias]], [[Existential risk]], [[Seed oil]], [[Adaptive landscape]], [[Vitamin D]], [[Nuclear safety]], [[Universal basic income]], [[Artificial intelligence]], [[Power grid resilience]], [[Prepping]]

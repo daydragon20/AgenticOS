@@ -14,4 +14,4 @@ afleveringen: 1
 - Normalisering van psychopathisch gedrag in de top van media, leger en universiteiten; niemand gaat naar de gevangenis, dus het gedrag blijft. ⚠️ — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:30:04`
 
 ## Verwant
-[[Maatschappij]], [[Managed reality]], [[Geometric Unity]], [[AI alignment]], [[Peer review]], [[Race dynamics]], [[Critical thinking]], [[Air gap]], [[Universal basic income]], [[Leadership]], [[Transhumanism]], [[Mitochondria]], [[Superintelligence]], [[AI safety]], [[Parenting]]
+[[Parenting]], [[Coase theorem]], [[AI alignment]], [[Air gap]], [[Geometric Unity]], [[Special access program]], [[Leadership]], [[Hypocrisy budget]], [[Wetenschap]], [[Capitalism]], [[Recursive self-improvement]], [[Existential risk]], [[Transhumanism]], [[Mitochondria]], [[Geopolitics]]

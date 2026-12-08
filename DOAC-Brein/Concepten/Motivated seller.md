@@ -18,4 +18,4 @@ afleveringen: 1
 - Wat je wel moet aantonen is dat je een goede beheerder wordt: als je het pensioenplan van de verkoper bent, mag je niet failliet gaan. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `22:05`
 
 ## Verwant
-[[Sales]], [[Who not how]], [[Personal P&L review]], [[Boring business]], [[Networking]], [[Delayed gratification]], [[Leadership]], [[Ownership]], [[Business acquisition]], [[A players]], [[Mentorship]], [[Sweat equity]], [[Seller financing]], [[Compound interest]], [[Social comparison]]
+[[Compound interest]], [[Mentorship]], [[Outbound sales]], [[Leadership]], [[Divorce]], [[Sweat equity]], [[Business acquisition]], [[Social comparison]], [[Ownership]], [[Goal setting]], [[Deal structuring]], [[Who not how]], [[Boring business]], [[Sales]], [[Money mindset]]

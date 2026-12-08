@@ -16,4 +16,4 @@ afleveringen: 1
 - Hartslagherstel in de eerste minuut na maximale inspanning is een sterke voorspeller van sterfte (autonoom evenwicht); doel is minstens 30 slagen, zeer fit is 40-50. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:05:18`
 
 ## Verwant
-[[Alcohol]], [[Strength training]], [[Visceral fat]], [[Marginal decade]], [[Dunning-Kruger effect]], [[Testosterone]], [[Insulin resistance]], [[Muscle mass]], [[Grip strength]], [[Estrogen]], [[Protein]], [[Bone density]], [[Dynamic neuromuscular stabilization]], [[Injury prevention]], [[Osteoporosis]]
+[[Osteoporosis]], [[Injury prevention]], [[Healthspan]], [[Bone density]], [[Testosterone]], [[Insulin resistance]], [[Zone 2]], [[Muscle mass]], [[Fuel partitioning]], [[Centenarian decathlon]], [[VO2 max]], [[Marginal decade]], [[Electrolytes]], [[Aromatization]], [[Grip strength]]

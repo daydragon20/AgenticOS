@@ -12,4 +12,4 @@ afleveringen: 1
 - Zijn vriendin bouwde de brug naar zijn ouders: ze bezocht ze en sleepte hem erheen. Beiden vinden dat vrouwen vaak meer tools hebben om familiecontact te herstellen. ⚠️ — [[0347 - Russ Cook (Hardest Geezer) I Haven't Told The Whole Truth About Africa!,]] `19:35`
 
 ## Verwant
-[[Responsibility]], [[Rock bottom]], [[Risk taking]], [[Role model]], [[Purpose]], [[Networking]], [[Gratitude]], [[Normality]], [[Emotional suppression]], [[Fame]], [[Leadership]], [[Gambling addiction]], [[Ultra running]], [[Teamwork]], [[Regret]]
+[[Role model]], [[Psychologie & gedrag]], [[Avoidant attachment]], [[Leadership]], [[Teamwork]], [[Risk taking]], [[Rock bottom]], [[Purpose]], [[Emotional suppression]], [[Ultra running]], [[Responsibility]], [[Relationships]], [[Compromise]], [[Fame]], [[Family relationships]]

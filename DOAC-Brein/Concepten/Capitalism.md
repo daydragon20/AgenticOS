@@ -1,20 +1,22 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Capitalism
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gebaseerd op privébezit; volgens Kisin een hoeksteen van westerse vrijheid en welvaart. — [[0387 - The Anti-Woke Expert “USA & UK Are Brainwashed!”]]
 - Werkt goed maar bedrijven zijn wettelijk verplicht winst te maximaliseren; daarom strakke regulering nodig. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 - Gawdat noemt het kapitalistische mindset de enige barriere tussen utopie en dystopie. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
+- De gast vindt de huidige variant te veel gericht op concurrentie en korte termijn, met te weinig samenwerking. — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]]
 - Uygur: we hebben cronykapitalisme; echte kapitalisme vraagt geld uit de politiek te halen. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
 - Creert welvaart en productiviteit maar ook grote ongelijkheid; moet een bodem hebben. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 - Volgens hem breekt AI het kapitalisme (kapitaal versus arbeid); capitalisme en communisme zijn als Thelma en Louise beide de afgrond in gegaan. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]]
 
 ## Advies
+- **Kies bij verkiezingen en beleid voor een realistische, mensgerichte aanpak van economie en biosfeer.** — Het neoliberale beleid heeft het huidige probleem veroorzaakt. — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `1:25:28`
 - **Haal het geld uit de politiek.** — Uygur: dat is de voorwaarde voor echt kapitalisme en voor regulering die burgers dient. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:36:40`
 
 ## Inzichten
@@ -33,6 +35,8 @@ afleveringen: 7
 - Volgens Gawdat willen de meeste mensen simpelweg hun kinderen knuffelen, goed eten, liefde, en zouden ze graag minder werken; hij noemt werk als levensdoel 'een kapitalistische leugen'. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:15:05`
 - Het alternatief voor massaal banenverlies is dat iedereen zijn baan houdt met AI-assistentie, 10-urige weken werkt en koopkracht houdt, zodat consumptie en BBP blijven groeien; dat is een mindsetkeuze. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:33:24`
 - In een wereld met 30% werkloosheid in kapitalistisch Amerika ontstaat onrust; China zou bij robotvervanging volgens Gawdat UBI geven omdat de welvaart van de burger boven die van de kapitalist staat. Het gaat om een kleine mindsetwissel. ⚠️ — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:15:38`
+- Een gezonde economie combineert samenwerking en concurrentie. Het kapitalisme is te ver doorgeschoten naar concurrentie en daardoor kortzichtig: langetermijninfrastructuur wordt niet gefinancierd omdat terugverdientijd te lang is. ⚠️ — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `1:30:40`
+- Verkiezen van leiders trekt volgens de gast narcisten en megalomanen aan; hij wijst op het Atheense systeem dat functies door loting toewees. ⚠️ — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `1:26:30`
 - O'Leary: mensen bij hun eerste salaris worden ineens kapitalist als ze belasting zien; hij ziet socialisme als terugkerende golf (elke 17-20 jaar) die uitdooft. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:31:59`
 - Uygur: oliebedrijven krijgen 35 miljard aan subsidie en de VS kan geen geneesmiddelenprijzen onderhandelen door lobby's; dit noemt hij 'socialisme voor bedrijven' en 'cronykapitalisme'. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `52:26`
 - Uygur: het Amerikaanse probleem is geen socialisme maar het ontbreken van vrije markten omdat elke industrie de overheid heeft gekocht. Echt kapitalisme vraagt geld uit de politiek te halen. ⚠️ — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `1:36:09`
@@ -45,4 +49,4 @@ afleveringen: 7
 - Het volgens hem 'vrijwillige netwerk' van keuzes dat zin en signalen geeft aan ons dagelijks leven is wat we verliezen als AI de markt breekt. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `28:31`
 
 ## Verwant
-[[Artificial intelligence]], [[Universal basic income]], [[Leadership]], [[Parenting]], [[Geopolitics]], [[Career]], [[Social media]], [[Accountability]], [[Self-awareness]], [[Work-life balance]], [[Superintelligence]], [[AI safety]], [[Existential risk]], [[Consciousness]], [[Critical thinking]]
+[[Artificial intelligence]], [[Universal basic income]], [[Parenting]], [[Leadership]], [[Strait of Hormuz]], [[Geopolitics]], [[Accountability]], [[Career]], [[Self-awareness]], [[Social media]], [[Narcissistic personality disorder]], [[Work-life balance]], [[Existential risk]], [[Superintelligence]], [[AI safety]]

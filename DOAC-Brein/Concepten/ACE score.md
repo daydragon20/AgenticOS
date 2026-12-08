@@ -14,4 +14,4 @@ afleveringen: 1
 - Bij zijn 10.000 patiënten met een ACE-score activeert trauma de mediale frontaalkwab; ze worden hyperalert en zoeken constant naar gevaar. — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `52:45`
 
 ## Verwant
-[[Dopamine]], [[EMDR]], [[Conscientiousness]], [[Neuroplasticity]], [[Four circles]], [[Myelination]], [[Brain health]], [[Forgiveness]], [[Tiny habits]], [[Vitamin D]], [[Anterior cingulate gyrus]], [[ANTs]], [[Mild traumatic brain injury]], [[Adenosine]], [[Brain types]]
+[[Brain health]], [[Brain types]], [[Anterior cingulate gyrus]], [[Tiny habits]], [[SPECT imaging]], [[EMDR]], [[Myelination]], [[Progesterone]], [[Adenosine]], [[Hormone disruptors]], [[Vitamin D]], [[Neuroplasticity]], [[Delayed gratification]], [[Dopamine]], [[Intermittent fasting]]

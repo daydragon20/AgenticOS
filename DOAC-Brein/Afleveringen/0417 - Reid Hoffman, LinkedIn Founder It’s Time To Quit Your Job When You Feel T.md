@@ -260,3 +260,18 @@ Hoffman legt uit wat een ondernemer succesvol maakt: ambitieuze, contra-intuïti
 
 ## Concepten
 [[Entrepreneurship]], [[Contrarian bet]], [[Default dead]], [[Product-market fit]], [[Infinite learner]], [[Plan ABZ]], [[Pivot]], [[Network effects]], [[Critical mass]], [[Blitzscaling]], [[Winner-takes-most market]], [[Hiring]], [[Reference check]], [[Soft assets]], [[Tour of duty]], [[Networking]], [[Resilience]], [[Self-awareness]], [[Artificial intelligence]], [[General purpose technology]], [[Agency]], [[Freedom of reach]], [[Co-founder]], [[Work-life balance]], [[Friendship]], [[Marriage counseling]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[AI leren en bouwen]] *(12 afl.)*
+- [[AI-gesprek en kritische sparring]] *(6 afl.)*
+- [[AI inzetten in eigen werk]] *(5 afl.)*
+- [[AI-bedrijf voor kleine bedrijven]] *(5 afl.)*
+- [[Back-upplannen en plateaus]] *(4 afl.)*
+- [[Zie kans in tegenslag en risico]] *(3 afl.)*
+- [[Lastige zaken zelf benoemen]] *(3 afl.)*
+- [[Werving en oprichterrol]] *(2 afl.)*
+- [[Eerlijk zijn bij werving]] *(2 afl.)*
+- [[Relatietherapie en Imago]] *(2 afl.)*
+- [[Beloftes geloven en overdrijven]] *(2 afl.)*
+- [[Eerlijk somber interview]] *(2 afl.)*
+- [[References van wereldklasse]] *(2 afl.)*

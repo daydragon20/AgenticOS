@@ -134,3 +134,12 @@ Eubank vertelt hoe hij zich losmaakte uit de schaduw van zijn beroemde vader doo
 
 ## Concepten
 [[Mental toughness]], [[Self-discipline]], [[Self-image]], [[Social comparison]], [[Emotional regulation]], [[Grief]], [[Regret]], [[Trolling]], [[Personal branding]], [[Parenting]], [[Memory]], [[Cognitive training]], [[Karma]], [[Gratitude]], [[Happiness]], [[Privacy]], [[Resilience]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Prettig om mee te werken]] *(7 afl.)*
+- [[Privéleven privé houden]] *(3 afl.)*
+- [[Succes van anderen gunnen]] *(3 afl.)*
+- [[Actief ophalen om te leren]] *(2 afl.)*
+- [[Sport concreet en gedisciplineerd]] *(2 afl.)*
+- [[Eerst aan jezelf werken (2)]] *(3 afl.)*
+- [[Geliefden waarderen en steunen]] *(2 afl.)*

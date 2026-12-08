@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 16
 ---
 # Divorce
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een breuk in het gezin is pijnlijk; Portas ziet haar twee huwelijken niet als falen maar als levensfases. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]]
@@ -18,6 +18,7 @@ afleveringen: 15
 - Zijn ouders bleven na de scheiding hartelijk voor elkaar, wat de kinderen steun gaf. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]]
 - Volgens James eindigt elk huwelijk in dood of scheiding; scheidingspercentage ongeveer 56% in de VS, en een groot deel van de rest blijft ongelukkig samen. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]]
 - Een stressfactor voor kinderen, ook als de scheiding goed verloopt. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
+- Kan vermogen vernietigen; partnerkeuze is ook een financiële beslissing. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]]
 
 ## Advies
 - **Neem de tijd om te rouwen na een relatie en breng niemand binnen voor je klaar bent.** — Ze was drie jaar alleen en kwam sterker uit die periode; ze gelooft dat ze het nieuwe heeft 'gemanifesteerd'. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]] `01:22:13`
@@ -26,6 +27,7 @@ afleveringen: 15
 - **Ga na de komst van kinderen niet overhaast uit elkaar bij vage ontevredenheid, vooral niet in het eerste jaar na de geboorte.** — Ongeveer een derde betreurt de scheiding; kinderen doen het gemiddeld beter als ouders bij elkaar blijven, behalve bij misbruik. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:09:24`
 - **Maak kinderen duidelijk dat ze niet schuldig zijn aan een scheiding.** — Kinderen nemen het op zichzelf en denken dat ze tekortschieten; dat klopt niet. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `17:16`
 - **Als je een scheiding nadert: neem alleen een advocaat die bij de zaak past en vermijd wraakprocedures.** — Procedures als wapen kosten veel en schaden kinderen. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `18:09`
+- **Bespreek geld voordat je trouwt en overweeg je eigen prenup.** — Echtscheiding kan vermogen vernietigen. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `1:57:55`
 
 ## Inzichten
 - Bij haar scheidingen was de stress zo groot dat ze drie nachten niet sliep en ongeveer een 'stone' (ca. 6 kg) afviel; toch moest ze doorgaan omdat ze verantwoordelijk was voor haar kinderen. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]] `15:12`
@@ -65,6 +67,7 @@ afleveringen: 15
 - De belangrijkste financiële beslissing is met wie je trouwt: bij scheiding verlies je vaak tot twee derde van je vermogen aan de ex en de belasting (kapitaalwinstbelasting bij liquidatie). Wie voor de derde keer trouwt, heeft het probleem vermoedelijk bij zichzelf. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:11:25`
 - Gesprekken met topscheidingsadvocaten in Noord-Amerika leerden hem dat de meeste huwelijken infidelity overleven maar financiële stress niet. Mensen doen geen due diligence op elkaars uitgavepatroon, schulden of familie. Hij noemt bijna 90% van de scheidingen financieel gedreven. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:13:00`
 - Na de menopauze, door de lange leeftijd daarna, stijgt het aantal scheidingen na 50 dat door vrouwen wordt ingezet: de partner die goed was voor gezinsopbouw past niet per se bij de volgende levensfase. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `12:48`
+- Een echtscheiding kan vermogen vernietigen (advocaatkosten, opgeblazen waardering van bezittingen, gedwongen verkoop met belasting). Er is altijd een prenup: die van de overheid of die je zelf maakt. — [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]] `1:53:09`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Leadership]], [[Relationships]], [[Mental health]], [[Grief]], [[Attraction]], [[Marriage]], [[Communication]], [[Creativity]], [[Emotional regulation]], [[Authenticity]], [[Social media]], [[Intuition]], [[Decision making]]
+[[Parenting]], [[Resilience]], [[Leadership]], [[Relationships]], [[Mental health]], [[Grief]], [[Happiness]], [[Attraction]], [[Marriage]], [[Communication]], [[Authenticity]], [[Emotional regulation]], [[Decision making]], [[Social media]], [[Creativity]]

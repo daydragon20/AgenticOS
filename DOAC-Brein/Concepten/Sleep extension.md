@@ -30,4 +30,4 @@ afleveringen: 2
 - Wel kun je vooruit plannen: weet je dat je een korte nacht krijgt (een project), slaap dan de dagen ervoor ruim, dan is de terugval kleiner. Mah's eigen studies bij studentatleten, met constant gehouden training, laten bij slaapverlenging verbetering in reactietijd, minder vermoeidheid en betere prestaties zien. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `49:24`
 
 ## Verwant
-[[Sleep debt]], [[Melatonin]], [[Sleep]], [[Caffeine]], [[Circadian rhythm]], [[Nervous system]], [[Strength training]], [[Carbohydrate]], [[Reference range]], [[Assessment]], [[Blood glucose]], [[Testosterone]], [[First night effect]], [[SAID principle]], [[Sympathetic nervous system]]
+[[Melatonin]], [[Sleep debt]], [[Sleep]], [[Circadian rhythm]], [[Caffeine]], [[Respiratory rate]], [[Sympathetic nervous system]], [[Body recomposition]], [[Red light therapy]], [[Creatine]], [[Conditioning]], [[SAID principle]], [[Inflammation]], [[Carbohydrate]], [[Testosterone]]

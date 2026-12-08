@@ -220,3 +220,24 @@ Dan vertelt over zijn mentale gezondheidsreis: een verborgen boulimia (23-27), d
 
 ## Concepten
 [[Depression]], [[Burnout]], [[Anxiety]], [[Insomnia]], [[Sleep]], [[Omega-3]], [[B vitamins]], [[Antioxidant]], [[Nutrition]], [[Supplement]], [[Brain care]], [[Habit formation]], [[Intrinsic motivation]], [[Imposter syndrome]], [[Personal branding]], [[Ikigai]], [[Psychedelics]], [[Gratitude]], [[Failure]], [[Company values]], [[OKR]], [[Relationships]], [[Default mode network]], [[Fear of death]], [[Walking]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dagelijks wandelen]] *(5 afl.)*
+- [[Supplementen op dosis kiezen]] *(3 afl.)*
+- [[Rust plannen voor uitputting]] *(3 afl.)*
+- [[Oorzaak boven symptoom]] *(3 afl.)*
+- [[Vaste avond voor je partner]] *(3 afl.)*
+- [[Ayahuasca niet thuis of alleen]] *(2 afl.)*
+- [[Ayahuasca voorbereid in kleine groep]] *(2 afl.)*
+- [[Geen stealth en geen snooze]] *(2 afl.)*
+- [[Eén gewoonte tegelijk]] *(2 afl.)*
+- [[Relatie en bedrijf met visie runnen]] *(2 afl.)*
+- [[Crisisplan met partner]] *(2 afl.)*
+- [[Alleen gelukkig zijn en delen]] *(2 afl.)*
+- [[Vragen over vervulling]] *(2 afl.)*
+- [[Huwelijk bewust kiezen]] *(2 afl.)*
+- [[Ikigai als keuzefilter]] *(2 afl.)*
+- [[Motivatiespectrum en emoties]] *(2 afl.)*
+- [[Drie plus één partnercriteria]] *(2 afl.)*
+- [[Reflectie en actie nodig]] *(2 afl.)*
+- [[Nieuws en true crime voor slapen]] *(2 afl.)*

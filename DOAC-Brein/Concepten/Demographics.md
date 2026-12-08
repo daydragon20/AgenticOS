@@ -19,4 +19,4 @@ afleveringen: 3
 - Volgens Jiang gelooft in het Westen iedereen dat China Taiwan zal binnenvallen, maar in China en Taiwan zelf gelooft bijna niemand dat; wel geloven Chinezen dat China en Japan in conflict komen. China is een zelfvoorzienende landmacht, Japan een afhankelijke zeemacht met de oudste bevolking ter wereld. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:12:40`
 
 ## Verwant
-[[Trauma]], [[Parenting]], [[Artificial intelligence]], [[Gender roles]], [[Alcohol]], [[Self-care]], [[Effort]], [[Generation Z]], [[Fiction reading]], [[Education]], [[Depression]], [[Male role model]], [[Emotional intelligence]], [[Men's group]], [[Gender gap in education]]
+[[Parenting]], [[Trauma]], [[Artificial intelligence]], [[Screen time]], [[Attraction]], [[Rejection resilience]], [[Suicide]], [[Fatherlessness]], [[Discipline]], [[Single-parent household]], [[Listening]], [[Politics]], [[Motivation]], [[Social skills]], [[Dating paradox]]

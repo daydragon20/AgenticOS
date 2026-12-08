@@ -20,4 +20,4 @@ afleveringen: 2
 - Waarom oncologen het niet doen: ze zijn opgeleid in de somatische mutatietheorie, er is weinig financiering voor dieetstudies, en standaardzorg vereist grote fase-3-trials; de gast ziet dit als systeemprobleem, niet als slechte wil. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:06:17`
 
 ## Verwant
-[[Warburg effect]], [[Exercise]], [[Glutamine]], [[Microplastics]], [[Mitochondria]], [[Cancer]], [[Ketosis]], [[Metabolic therapy]], [[Reactive oxygen species]], [[Hyperbaric oxygen therapy]], [[Fermentation]], [[Fasting]], [[Glucose ketone index]], [[Glioblastoma]], [[Obesity]]
+[[Reactive oxygen species]], [[Microplastics]], [[Fermentation]], [[Glutamine]], [[Fasting]], [[Mitochondria]], [[Hyperbaric oxygen therapy]], [[Exercise]], [[Cancer]], [[Ketosis]], [[Metabolic therapy]], [[Glucose ketone index]], [[Warburg effect]], [[Paradigm shift]], [[Caloric restriction]]

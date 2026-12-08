@@ -41,4 +41,4 @@ afleveringen: 6
 - Een medeoprichter is een groot buffer tegen eenzaamheid en de reden dat je doorgaat. Hij weet niet of hij zou doorgaan zonder zijn broer Mike. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:27:51`
 
 ## Verwant
-[[Hiring]], [[Entrepreneurship]], [[Resilience]], [[Leadership]], [[Work-life balance]], [[Parenting]], [[Product-market fit]], [[Burnout]], [[Fundraising]], [[Feedback]], [[Habits]], [[Happiness]], [[Relationships]], [[Company culture]], [[Motivation]]
+[[Resilience]], [[Entrepreneurship]], [[Hiring]], [[Parenting]], [[Leadership]], [[Burnout]], [[Product-market fit]], [[Work-life balance]], [[Fundraising]], [[Feedback]], [[Relationships]], [[Happiness]], [[Habits]], [[Motivation]], [[Company culture]]

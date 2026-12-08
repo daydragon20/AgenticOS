@@ -226,3 +226,12 @@ Elk bedrijf bestaat uit vijf delen: waarde creëren, marketing, verkoop, waarde 
 
 ## Concepten
 [[Value creation]], [[Marketing]], [[Sales]], [[Value delivery]], [[Finance]], [[Human drives]], [[Customer lifetime value]], [[Features vs benefits]], [[Counter-signaling]], [[Social signaling]], [[Pre-order validation]], [[Prototyping]], [[Iron law of the market]], [[Experimentation]], [[Explore-exploit tradeoff]], [[Gall's law]], [[Skill acquisition]], [[Deliberate practice]], [[Frustration barrier]], [[Precommitment]], [[Repeat customer]], [[Scenario planning]], [[Competition]], [[MBA]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Exploreren en exploiteren (2)]] *(5 afl.)*
+- [[Idee klein testen]] *(4 afl.)*
+- [[Trainingstijd vastleggen]] *(2 afl.)*
+- [[Startbudget bewust verdelen]] *(2 afl.)*
+- [[Vaardigheid voor een concreet doel]] *(2 afl.)*
+- [[Kijken naar daden, niet woorden]] *(2 afl.)*
+- [[Scenarioplanning bij beslissingen]] *(2 afl.)*

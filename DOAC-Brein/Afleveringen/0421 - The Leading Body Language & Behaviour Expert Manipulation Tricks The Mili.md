@@ -242,3 +242,10 @@ Succes en falen in het leven komen volgens Hughes neer op drie dingen: zelfbehee
 
 ## Concepten
 [[Authority]], [[ACSS model]], [[Comfort]], [[Composure]], [[Confidence]], [[Discipline]], [[Habit]], [[Dopamine]], [[Blink rate]], [[Baseline]], [[Five Cs of behavior profiling]], [[Social needs]], [[Elicitation]], [[FATE model]], [[PCP model]], [[Cognitive dissonance]], [[Identity]], [[Novelty]], [[Habituation]], [[Fractionation]], [[Milgram experiment]], [[Bystander effect]], [[Mindfulness]], [[Loneliness]], [[Communication]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Angst herduiden en kalmeren]] *(5 afl.)*
+- [[Eerst gemeenschappelijke grond zoeken]] *(3 afl.)*
+- [[Discipline-vergelijking]] *(4 afl.)*
+- [[PCP-model]] *(2 afl.)*
+- [[Zes menselijke behoeften]] *(2 afl.)*

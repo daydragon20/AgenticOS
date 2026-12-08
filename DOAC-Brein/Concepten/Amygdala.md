@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 21
 ---
 # Amygdala
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 21 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het oudste deel van het brein waar de meeste mensen vanuit handelen; meditatie verschuift de nadruk naar de prefrontale cortex. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]]
@@ -18,11 +18,15 @@ afleveringen: 17
 - Het oude, primitieve deel van het brein dat stress aanzet; volgens Komisar moet het de eerste één tot drie levensjaren 'offline' blijven. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
 - Emotioneel en overlevingscentrum; wordt tijdens seksuele stimulatie onderdrukt, waardoor angst tijdelijk verdwijnt. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
 - Angstcentrum en 'point guard' van het brein dat bij gevoel van controleverlies in dreigingsmodus blijft. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
+- Groep cellen (één per hemisfeer) die voortdurend scant of je veilig bent; als ze kalm is, kun je leren en focussen. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]]
+- Kleine amandelvormige structuur voor overleven en stressreactie (vecht of vlucht); bij scrollen raakt ze steeds getriggerd. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]]
+- Zijn amygdala werkt gewoon; de zwakkere reactie op foto's in de fMRI is volgens hem het gevolg van 20 jaar conditionering. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]]
 
 ## Advies
 - **Stuur geen berichten of e-mails als je gestrest bent; wacht tot de volgende dag.** — De amygdala schrijft dan de e-mail. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `1:39:27`
 - **Wees zo aanwezig mogelijk voor je kind in de eerste drie jaar.** — Houdt de amygdala rustig, bouwt veiligheid op en voorkomt hypervigilantie. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `02:41`
 - **Vermijd slaaptraining en laat baby's niet uithuilen.** — Het zet cortisol en amygdala vroegtijdig aan. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `04:19`
+- **Pas de 'Stop, breathe, be'-reset van 3 seconden toe voordat je je telefoon pakt.** — Het onderbreekt de toekomstgerichte angst en de compulsie. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:14:25`
 
 ## Inzichten
 - Meditatie verschuift de afhankelijkheid van de amygdala (oudste breindeel) naar de prefrontale cortex, waardoor je kunt plannen, vooruitdenken en relativeren. — [[0117 - Calm App Founder From $0 To $2 Billion By Making The World Meditate Micha]] `54:02`
@@ -53,7 +57,14 @@ afleveringen: 17
 - Seksuele stimulatie onderdrukt de amygdala (angst, overleving), waardoor porno werkt als emotionele coping, 'aromatherapie voor de hersenen'; veel verslaafden kijken uren zonder te masturberen. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `11:52`
 - Het verlangen naar controle is een illusie; hoe harder je het probeert, hoe meer de amygdala in dreigingsmodus blijft. Dat levert stress en pijn op, en naar binnen gekeerd heet dat depressie. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `03:08`
 - Dopamine heeft twee functies: leren (elke vorm van leren, ook negatief, loopt via een dopamineschot dat de amygdala herbedraadt) en beloning/motivatie in de nucleus accumbens, die de gast 'voorspel' noemt. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `06:16`
+- Emotie en angst blijven beter hangen dan statistiek: Steven beschrijft dat zelfs een neurowetenschapper die weet dat vaccins geen autisme geven toch even bang werd door een emotioneel verhaal. Daarom is logica alleen onvoldoende. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `56:07`
+- De amygdala scant constant of je veilig bent; zijn ze kalm, dan kunnen hippocampus en gyrus cinguli leren en focussen. Elke vaardigheid bestaat doordat er hersencellen zijn die die functie uitvoeren. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `46:04`
+- Bij stress triggert je amygdala de neiging om te scrollen als moderne 'nachtwacht'; de amygdala wordt chronisch geactiveerd en dempt de prefrontale cortex, waardoor impulscontrole, planning en complex denken verslechteren. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `14:23`
+- De hersenscan uit Free Solo bewijst niet dat hij geen angst voelt: hij lag veilig in een scanner met zwart-witfoto's en na 20 jaar angst verliezen zulke beelden hun scherpte. Zijn amygdala werkt gewoon; het is conditionering, vergelijkbaar met een monnik. ⚠️ — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `22:46`
 - Bij hoge psychopathie is de prefrontale cortex minder actief en minder verbonden (impulscontrole, moreel redeneren) en is de amygdala kleiner en minder actief (weinig angst, slecht aversief leren). — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `45:06`
 
+## Protocollen
+- **3-seconden brein-reset: Stop, Breathe, Be (Nerurkar)**: Stop voordat je je apparaat checkt. → Adem rustig in en uit. → Wees in het nu: voel waar je bent en wat je nodig hebt in plaats van te checken. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:14:25`
+
 ## Verwant
-[[Dopamine]], [[Loneliness]], [[Communication]], [[Sleep]], [[Stress]], [[Trauma]], [[Parenting]], [[Emotional regulation]], [[Exercise]], [[Meditation]], [[Social media]], [[Prefrontal cortex]], [[Addiction]], [[Relationships]], [[Empathy]]
+[[Dopamine]], [[Trauma]], [[Loneliness]], [[Sleep]], [[Communication]], [[Stress]], [[Parenting]], [[Neuroplasticity]], [[Social media]], [[Exercise]], [[Prefrontal cortex]], [[Addiction]], [[Meditation]], [[Emotional regulation]], [[Relationships]]

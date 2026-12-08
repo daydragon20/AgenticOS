@@ -16,4 +16,4 @@ afleveringen: 1
 - De mania voor optimaliseren (gezondheid, dag, social media) beantwoordt de vraag 'waarvoor?' niet; je had je tijd met wat telt (zijn voorbeeld: zijn hond, kinderen) altijd al kunnen doorbrengen. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `46:41`
 
 ## Verwant
-[[Space colonisation]], [[Career]], [[Physics]], [[Hybrid warfare]], [[Peer review]], [[Negotiation]], [[Creativiteit]], [[Epstein]], [[Lagrangian]], [[Elon Musk]], [[Family]], [[Restricted data]], [[Covert influence operation]], [[Extra dimensions]], [[Nuclear weapons]]
+[[Covert influence operation]], [[Career]], [[Epstein]], [[Restricted data]], [[Elon Musk]], [[Hybrid warfare]], [[Meaning in life]], [[Lagrangian]], [[Creativiteit]], [[Space colonisation]], [[Artificial intelligence]], [[AI complementarity]], [[Extra dimensions]], [[Negotiation]], [[Large language model]]

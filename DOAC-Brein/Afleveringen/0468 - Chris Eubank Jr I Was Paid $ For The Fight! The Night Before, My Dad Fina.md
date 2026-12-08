@@ -146,3 +146,11 @@ Eubank Jr blikt terug op de ophefmakende kamp tegen Conor Benn: hij ging uitgepu
 
 ## Concepten
 [[Mental toughness]], [[Pain tolerance]], [[Weight cutting]], [[Dehydration]], [[Rehydration clause]], [[Father-son relationship]], [[Estrangement]], [[Independence]], [[Forgiveness]], [[Doping]], [[Grief]], [[Gratitude]], [[Mortality awareness]], [[Hunger]], [[Motivation]], [[Meaning]], [[Negotiation]], [[Fatherhood]], [[Public conflict]], [[Rematch]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Ga door pijn heen]] *(4 afl.)*
+- [[Adviezen van buitenstaanders negeren]] *(3 afl.)*
+- [[Brief als je gesprek faalt]] *(2 afl.)*
+- [[Kleine eerste stap en contact]] *(2 afl.)*
+- [[Leer van je eerste nederlaag]] *(2 afl.)*

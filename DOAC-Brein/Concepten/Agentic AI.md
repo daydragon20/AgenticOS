@@ -25,4 +25,4 @@ afleveringen: 4
 - Onderscheid twee dingen: zwermen agents die losgelaten worden op het internet met bankrekeningen zijn gevaarlijk; een afgesloten niet-agentische AI die wiskundevragen beantwoordt niet. 'Pace the frontier' kan betekenen: evenveel investeren in veiligheid als in snelheid. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `50:26`
 
 ## Verwant
-[[Transhumanism]], [[Artificial intelligence]], [[Critical thinking]], [[Large language model]], [[AI alignment]], [[Superintelligence]], [[Recursive self-improvement]], [[Dopamine]], [[Comfort zone]], [[Wealth]], [[Investing mistakes]], [[Inflation]], [[Lifestyle bank]], [[Secular trend]], [[Niche market]]
+[[Transhumanism]], [[Artificial intelligence]], [[Large language model]], [[Critical thinking]], [[AI alignment]], [[Recursive self-improvement]], [[Superintelligence]], [[Compound interest]], [[Saving]], [[Wealth]], [[Smart contract]], [[Career]], [[Exponential growth]], [[Fractional reserve banking]], [[Investing]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 25
+afleveringen: 26
 ---
 # People pleasing
 
-*Komt voor in 25 aflevering(en).*
+*Komt voor in 26 aflevering(en).*
 
 ## Hoe gasten het zien
 - Je waarde baseren op het gelukkig maken van anderen, wat leidt tot conflictvermijding, uitbuiting en niet weten wie je zelf bent. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]]
@@ -31,6 +31,7 @@ afleveringen: 25
 - Altijd ja zeggen en te veel sorry zeggen; je leert grenzen te stellen met woorden van dankbaarheid en een duidelijk nee. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
 - De neiging om meteen ja te zeicellen; Michelle leert haar dochters dit te doorbreken. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]]
 - Fallon wil mensen blij maken; dat is zijn drijfveer maar maakt kritiek en haat extra pijnlijk. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
+- Je eigen waarde gelijkstellen aan de tevredenheid van anderen, vaak aangeleerd als kind. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]]
 
 ## Advies
 - **Zeg eerlijk nee en zeg wat je voelt in plaats van te pleasen.** — Een echt 'ja' heeft betekenis en je voorkomt conflictvermijding en ongemerkt opgebouwde onvrede. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `27:57`
@@ -59,6 +60,7 @@ afleveringen: 25
 - **Zeg nee met een duidelijk 'nee' voorop, dan dankbaarheid en vriendelijkheid, en zonder reden.** — Het 'maar' wist alles wat voor kwam; een reden dwingt tot rechtvaardigen en laat angst opkomen. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:56:23`
 - **Neem bedenktijd voordat je op een verzoek antwoordt.** — Pleasers geven te snel antwoord; een nee verandert zelden andermans leven. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:24:44`
 - **Wees jezelf bij haat of kritiek.** — Wie verandert voor haters, krijgt nieuwe haters en gaat zichzelf haten. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:04:09`
+- **Kies vriendelijk (kind) boven aardig (nice).** — Nice is oppervlakkig en leidt tot people pleasing; kind verbindt. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:17:44`
 
 ## Inzichten
 - Als vrouw opgegroeid in de jaren 80 en 90 geloofde Elizabeth dat haar waarde afhing van het gelukkig maken van anderen; ze had van 19 tot 36 jaar aaneengesloten relaties met een gat van hooguit een maand, omdat ze zonder ander niet wist wie ze was. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]] `21:16`
@@ -133,6 +135,7 @@ afleveringen: 25
 - Je nee verandert zelden andermans leven: mensen zijn teleurgesteld en vinden dan iemand anders. De wereld draait door. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:25:16`
 - Fallon wil sinds kind mensen plezieren; die drijfveer verbindt zijn acteren, comedy, producten en rides. Hij herkent het als de rode draad van zijn leven. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `02:33`
 - Voor een people pleaser is haat het ergste. Je kunt niet iedereen aanspreken; veranderen voor haters laat de oorspronkelijke fans haken en leidt tot zelfhaat. Hij citeert de Beastie Boys: wees jezelf en je valt nooit. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `1:04:09`
+- People pleasing is een overlevingspatroon uit de kindertijd; het probleem is dat je je waarde laat afhangen van het plezier van anderen. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:19:48`
 
 ## Protocollen
 - **Vier vragen om nee te leren zeggen**: Vraag je af: waar in mijn leven zeg ik geen nee terwijl nee gezegd wil worden? → Welk geloof zit achter het niet nee zeggen (bijv. ik wil de ander niet teleurstellen, ik ben afhankelijk van zijn liking)? → Waar heb ik dit geloof geleerd (als kind afhankelijk van ouders)? → Wie zou ik zijn zonder dit geloof? → Herhaal dit regelmatig en oefen. — [[0289 - Doctor Gabor Mate I Regret My Interview With Prince Harry! The Shocking L]] `53:35`
@@ -140,4 +143,4 @@ afleveringen: 25
 - **Nee zeicellen oefenen**: Zeg niet meteen ja → Zeg 'laat me erover nadenken' → Ga weg, overweeg of het voor jou werkt → Oefen de formulering van je nee → Onthoud dat de wereld doorgaat en de ander een ander vindt — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `01:24:44`
 
 ## Verwant
-[[Therapy]], [[Parenting]], [[Relationships]], [[Social media]], [[Authenticity]], [[Trauma]], [[Boundaries]], [[Resilience]], [[Vulnerability]], [[Communication]], [[Grief]], [[Gratitude]], [[Anxiety]], [[Creativity]], [[Purpose]]
+[[Therapy]], [[Parenting]], [[Relationships]], [[Authenticity]], [[Boundaries]], [[Social media]], [[Trauma]], [[Resilience]], [[Communication]], [[Vulnerability]], [[Grief]], [[Gratitude]], [[Anxiety]], [[Leadership]], [[Creativity]]

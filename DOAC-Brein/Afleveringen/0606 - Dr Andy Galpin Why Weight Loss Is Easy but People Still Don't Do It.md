@@ -261,3 +261,29 @@ Galpin loopt langs slaap, energie, bloedwaarden, training en vetverlies en houdt
 
 ## Concepten
 [[Sleep apnea]], [[Sleep]], [[Sleep resilience]], [[Circadian rhythm]], [[Melatonin]], [[Light exposure]], [[Noise]], [[Wearable]], [[Resting heart rate]], [[Health anxiety]], [[Cholesterol]], [[Coronary artery disease]], [[Saturated fat]], [[Fiber]], [[Inflammation]], [[Stress]], [[Vitamin D]], [[Omega-3]], [[Supplement]], [[Creatine]], [[Caffeine]], [[Energy management]], [[Mitochondria]], [[SAID principle]], [[Progressive overload]], [[Muscle power]], [[Sarcopenia]], [[Grip strength]], [[Fat loss]], [[Calorie counting]], [[Adaptive thermogenesis]], [[Behavior change]], [[Goal setting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Late cafeïne verstoort slaap]] *(13 afl.)*
+- [[Koele donkere stille slaapkamer]] *(11 afl.)*
+- [[Omega-3 via voeding of supplement]] *(10 afl.)*
+- [[Succes breed definiëren]] *(7 afl.)*
+- [[Melatonine vermijden als gewoonte]] *(4 afl.)*
+- [[Melatonine kort en laag]] *(6 afl.)*
+- [[Magnesium voor slaap]] *(4 afl.)*
+- [[Slaappartner oplossen]] *(2 afl.)*
+- [[Slaapkit op reis]] *(2 afl.)*
+- [[Laat je gezondheid onderzoeken]] *(3 afl.)*
+- [[Lichaamsklok zetten met licht]] *(3 afl.)*
+- [[Slaapzelfexperimenten]] *(2 afl.)*
+- [[Krachttraining drie keer per week]] *(3 afl.)*
+- [[Wekelijks kleine verbeteringen]] *(2 afl.)*
+- [[Kies één energiefactor]] *(2 afl.)*
+- [[Kort meten, dan schatten]] *(2 afl.)*
+- [[Zichtbare en verborgen stressoren]] *(2 afl.)*
+- [[Training als vaste afspraak]] *(2 afl.)*
+- [[Licht of zwaar toetsen]] *(2 afl.)*
+- [[Cholesterol verlagen met leefstijl]] *(2 afl.)*
+- [[Wearable voor trends]] *(2 afl.)*
+- [[Te druk en gezondheidsangst]] *(2 afl.)*

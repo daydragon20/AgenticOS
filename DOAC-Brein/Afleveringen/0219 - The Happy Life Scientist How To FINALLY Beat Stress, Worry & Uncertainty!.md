@@ -195,3 +195,18 @@ Keltner betoogt dat prosociale emoties als ontzag (awe), dankbaarheid, mededogen
 
 ## Concepten
 [[Awe]], [[Gratitude]], [[Compassion]], [[Empathy]], [[Vagus nerve]], [[Inflammation]], [[Social connection]], [[Loneliness]], [[Touch]], [[Oxytocin]], [[Power]], [[Social class]], [[Meaning]], [[Monogamy]], [[Allo-parenting]], [[Breathing]], [[Loving-kindness meditation]], [[Nature]], [[Grief]], [[Altruism]], [[Evolution]], [[Gender stereotypes]], [[Gossip]], [[Inequality]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Geld uitgeven aan anderen]] *(4 afl.)*
+- [[Natuur voor ideeën en aanwezigheid]] *(4 afl.)*
+- [[Privileges doven dankbaarheid]] *(2 afl.)*
+- [[Kijk naar de sterrenhemel]] *(2 afl.)*
+- [[Awe-wandeling samen]] *(2 afl.)*
+- [[Vier tellen in, vier uit]] *(2 afl.)*
+- [[Aanraking en groet]] *(2 afl.)*
+- [[Lichaam kalmeren met beweging]] *(2 afl.)*
+- [[Eerst je eigen huis op orde]] *(2 afl.)*
+- [[Tips en vuistregels voor geluk]] *(2 afl.)*
+- [[Power paradox]] *(2 afl.)*
+- [[Wanneer professionele hulp nodig is]] *(2 afl.)*

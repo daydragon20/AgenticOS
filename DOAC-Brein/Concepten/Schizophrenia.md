@@ -22,4 +22,4 @@ afleveringen: 3
 - Een schizofrene hallucinatie (de DoorDash-chauffeur) wordt door physicalisten gezien als bewijs dat hersenactiviteit bewustzijn bepaalt. Hoffman wijst op dromen: wij creeren elke nacht vol overtuiging een hele wereld, dus het projecteren van realiteit door bewustzijn is niets vreemds; hij geeft geen diagnose. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:38:25`
 
 ## Verwant
-[[Trauma]], [[Addiction]], [[Creativity]], [[Spirituality]], [[Artificial intelligence]], [[Ketone bodies]], [[Depression]], [[Autism]], [[Epigenetics]], [[Metabolic health]], [[Sugar]], [[Insulin resistance]], [[ADHD]], [[Bipolar disorder]], [[Obesity]]
+[[Trauma]], [[Addiction]], [[Artificial intelligence]], [[Creativity]], [[Spirituality]], [[Mental health epidemic]], [[Inflammation]], [[Insulin resistance]], [[Epilepsy]], [[Metabolic health]], [[Bipolar disorder]], [[Antidepressants]], [[Fasting]], [[Fight or flight]], [[Mitochondria]]

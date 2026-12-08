@@ -21,4 +21,4 @@ afleveringen: 2
 - **Pijnpuntvergelijking**: Benoem het ongemak van de stap (een vreemde aanspreken, je baas om een bonus vragen). → Benoem het ongemak van niets doen (eenzaamheid, ondergewaardeerd zijn). → Kies de optie met de minst erge pijn: vaak de stap. — [[0174 - James Smith Become Confident In 100 Minutes]] `11:19`
 
 ## Verwant
-[[Alcohol]], [[Monogamy]], [[Inaction]], [[Comfort zone]], [[Expectation effect]], [[Habit]], [[Trauma]], [[Compound effect]], [[Procrastination]], [[Relationship]], [[Spotlight effect]], [[Boredom]], [[Time chunking]], [[Placebo effect]], [[Audacity]]
+[[Spotlight effect]], [[Habit]], [[Time chunking]], [[Motivation]], [[Hot-cold empathy gap]], [[Utility of deprivation]], [[Imposter syndrome]], [[Audacity]], [[Social comparison]], [[Confidence]], [[Failure]], [[Comfort zone]], [[Sunk cost fallacy]], [[Growth mindset]], [[Availability bias]]

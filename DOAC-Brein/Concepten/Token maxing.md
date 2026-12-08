@@ -13,4 +13,4 @@ afleveringen: 1
 - Anthropic en OpenAI profiteerden van 'token maxing': CEO's lieten medewerkers AI dag en nacht gebruiken, kosten explodeerden (Uber zou zijn AI-budget in drie maanden hebben verbrand) en dat stopte deze zomer, terwijl goedkopere Chinese open-weight modellen marktaandeel winnen. ⚠️ — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `18:30`
 
 ## Verwant
-[[Incentives]], [[Short selling]], [[Subprime mortgage]], [[Management integrity]], [[AI capex]], [[Dollar-cost averaging]], [[Grief]], [[Gold]], [[Concentration risk]], [[Data center]], [[Real estate]], [[Aptitude]], [[Securitization]], [[Cryptocurrency]], [[Duopoly]]
+[[Management integrity]], [[Cryptocurrency]], [[Subprime mortgage]], [[Real estate]], [[Data center]], [[Credit default swap]], [[AI capex]], [[Asset bubble]], [[Index fund]], [[Economic moat]], [[Gold]], [[Dollar-cost averaging]], [[Securitization]], [[Artificial intelligence]], [[US Treasury]]

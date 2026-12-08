@@ -13,4 +13,4 @@ afleveringen: 1
 - Informatie gaat in ringen rond een kleine kern: wie verder weg staat, krijgt steeds minder details (need to know). — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `21:11`
 
 ## Verwant
-[[Counterintelligence]], [[Elicitation]], [[Cell model]], [[Trust]], [[Head trash]], [[Box breathing]], [[Ownership]], [[Stress management]], [[Espionage]], [[Risk assessment]], [[Rationalization]], [[Nationalism]], [[Hiring]], [[Political polarization]], [[Tradecraft]]
+[[Risk assessment]], [[Living in the present]], [[Compartmentalization]], [[Double agent]], [[Head trash]], [[Trust]], [[Stress management]], [[Nationalism]], [[Ownership]], [[Rationalization]], [[Elicitation]], [[Espionage]], [[Counterintelligence]], [[Hiring]], [[Geopolitics]]

@@ -27,4 +27,4 @@ afleveringen: 2
 - Perry: feminisme verschijnt bij grote maatschappelijke verandering (Mary Harrington); de digitale revolutie vraagt om heronderhandeling tussen mannen en vrouwen. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `2:21:20`
 
 ## Verwant
-[[Gender roles]], [[Oxytocin]], [[Pornography]], [[Monogamy]], [[Dating apps]], [[Casual sex]], [[Consent]], [[Contraception]], [[Testosterone]], [[Peer pressure]], [[Stepparent]], [[Marriage]], [[Hypergamy]], [[Fertility rate]], [[Parenting]]
+[[Gender roles]], [[Oxytocin]], [[Pornography]], [[Parenting]], [[Polygamy]], [[Attraction]], [[Divorce]], [[Peer pressure]], [[Fertility rate]], [[Testosterone]], [[Consent]], [[Mimetic behavior]], [[Marriage]], [[Contraception]], [[Sex differences]]

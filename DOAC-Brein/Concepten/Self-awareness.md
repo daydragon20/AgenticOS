@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 64
+afleveringen: 69
 ---
 # Self-awareness
 
-*Komt voor in 64 aflevering(en).*
+*Komt voor in 69 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kritisch en zonder ego doorvragen naar waarom je iets doet. Zonder dat stuurt een onbewuste kracht je gedrag. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -48,6 +48,8 @@ afleveringen: 64
 - Als bedrijf groeit krijg je gefilterde informatie; je moet actief rondlopen en praten om de waarheid te horen. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
 - Inzicht in eigen emoties en patronen zoals de keuze voor partners die commitment mijden. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
 - Weten wat voor jou werkt in plaats van andermans levensstijl na te jagen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
+- Bewustzijn van je communicatiestijl; te weinig is een probleem, te veel kan leiden tot mensen pleasen en burn-out. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]]
+- Weten wie je bent; zonder dat bepaalt de menigte wie je bent. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]]
 - Een accurater beeld van de werkelijkheid krijg je door handelen en feedback. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - Je moet je eigen oordeel scherp houden om te weten wanneer je doorzet en wanneer je stopt. — [[0618 - Druski They're Lying To You About Overnight Success!]]
 - Zijn levensstijl is niet voor iedereen; weet wie je bent en geef daar alles aan. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
@@ -138,6 +140,14 @@ afleveringen: 64
 - **Doe de eilandoefening: stel je voor dat niemand kon zien hoe je leeft en bepaal wat je dan zou kopen.** — Het scheidt utility van status en toont wat je echt wilt. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `06:15`
 - **Probeer veel soorten uitgaven en leg ontdekte voorkeuren vast.** — Het is niet intuïtief wat jou echt gelukkig maakt. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:35:07`
 - **Vraag bij elke keuze: wat zou ik doen als niemand keek?** — Het scheidt echte vervulling van competitie. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `2:02:13`
+- **Geef eerlijke maar tactvolle feedback aan wie niet luistert of 'yeah yeah' zegt.** — Mensen zijn zich vaak niet bewust van hun gedrag. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:07:50`
+- **Zeg eerlijk als je weinig energie hebt.** — Vraagt grace en helpt het ander te begrijpen; vereist sterke relaties. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:16:36`
+- **Bepaal je drug of choice en meet je gebruik met de timeline-follow-back-methode.** — We zijn slechte zelfwaarnemers; het geeft een eerlijk beeld. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:07:27`
+- **Vertel een ander precies wat, hoeveel en hoe vaak je consumeert en wees eerlijk in kleine dingen.** — Het wordt echt en verhoogt bewustzijn. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:32:10`
+- **Als je moeite hebt met liefde, onderzoek de patronen en vraag mensen die je kennen eerlijk feedback te geven.** — Niet doen alsof alles goed gaat is de oplossing. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:06:30`
+- **Meet je compulsie met een eenvoudig experiment.** — Het geeft zelfinzicht, ook bij mensen die denken dat ze niet verslaafd zijn. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:08:11`
+- **Zoek het signaal in de ruis en laat je niet afleiden.** — Wie weet waar hij voor staat, ervaart kritiek als ruis. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `24:01`
+- **Neem tijd om naar binnen te keren bij grote beslissingen.** — Een beslissing die bij je waarden past is nooit een vergissing. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `30:16`
 - **Weet wie je bent en pas je levensstijl daarop aan.** — Niet iedereen hoeft ondernemer te worden; alle soorten mensen zijn nodig. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:19:20`
 - **Neem gewoon een baan en word er echt goed in in plaats van op de perfecte baan te wachten.** — Wie uitblinkt opent deuren, ook vanuit een eenvoudige baan. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `18:55`
 
@@ -307,6 +317,15 @@ afleveringen: 64
 - Jaag geen levensstijl na die bij iemand anders past, en wijs hem ook niet af omdat die jou niet past; beide kampen (hustle versus work-life-balance) zijn onvolwassen als ze denken dat iedereen hetzelfde zou moeten willen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:36:41`
 - Drive komt vaak uit competitie; vraag: als niemand keek, zou ik dit nog doen? Het antwoord kan ja zijn, maar het is een belangrijke toets. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:49:10`
 - Er is geen formule, en dat is goed nieuws: je hoeft andermans handleiding niet te volgen, omdat niemand zoveel op je let als je denkt. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:54:56`
+- Hoe succesvoller mensen zijn, hoe meer ze beseffen dat dit een kernvaardigheid is waarin ze kunnen groeien. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `07:12`
+- Zelfbewustzijn over communicatie verschilt sterk en kan een stuwende of remmende kracht op iemands carrière zijn; het is te leren, en te veel zelfbewustzijn kan leiden tot mensen pleasen en burn-out. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:09:53`
+- Zelfs zonder veel vooruitgang in drie maanden gaan studenten van Brooks' cursus vaak beter worden, omdat ze nu weten dat gesprek een vaardigheid is. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:11:26`
+- Gesprek kost veel energie; zelfs goede communicators vallen terug als ze moe zijn. Vraag grace als je op laag energieniveau zit, zoals Brené Brown die zegt dat ze op 10% zit. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:15:34`
+- We zijn slechte zelfwaarnemers: de gast dacht een half uur YouTube te kijken, maar meten gaf ca. 14 uur per week (Dr. Pimple Popper), een hele dag. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:08:28`
+- Radicale eerlijkheid beschermt: mensen in blijvend herstel kunnen niet liegen over iets; liegen tegen anderen is liegen tegen jezelf en vermindert je bewustzijn. Alleen als je precies zegt wat, hoeveel en hoe vaak, wordt het echt. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:32:10`
+- Als je niet weet wie je bent, wint de menigte, omdat die je vertelt wie je bent en je het gaat geloven. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `29:45`
+- Een besluit dat past bij je waarden en wie je bent, is nooit een fout, ook als het moeilijk is. Daarom neemt ze bij grote beslissingen tijd om naar binnen te keren. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `30:16`
+- Ze nam de politieke rol aan omdat ze zichzelf op 40-jarige leeftijd niet wilde zien als iemand die nee zei toen haar vader om hulp vroeg. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `45:20`
 - Zijn vroege relatie was chaotisch (breken bij ruzie, geen rationele gesprekken); door zelfbewustzijn en haar stabiele, gezonde relatiegewoonten is het sterk verbeterd. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `13:51`
 - Zelfbewustzijn is een accurater beeld van de werkelijkheid; als je doet en niet krijgt wat je wilt klopt je model of je variabelen niet. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:13:44`
 - Succesvolle mensen proberen veel meer aanvalshoeken en een veel groter volume (150.000 flyers per maand versus Hormozi's 300), en leren van de pijn van inefficiëntie. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:15:47`
@@ -333,6 +352,7 @@ afleveringen: 64
 - **Zelfonderzoek bij frustratie**: Merk de frustratie of lichamelijke klacht op → Zoek de bron in jezelf in plaats van bij anderen → Vraag of je werk of leven je echte vreugde geeft → Leun in de pijn en bepaal een nieuwe uitdaging → Neem de stap, accepteer dat falen kan — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `19:48`
 - **Leren van fouten**: Merk de eerste reflex op: het was de schuld van de ander → Stap bewust terug naar de tweede reflex: wat was mijn aandeel? → Zoek subtiele zaken zoals lichaamstaal of woordkeuze → Overschat je aandeel licht (zie 30% als 10% is) om te leren — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:41:24`
 - **Eilandoefening**: Stel je een onbewoond eiland voor met alleen je gezin → Niemand kan je huis, auto, kleding of sieraden zien → Noteer wat je zou kiezen: nut of status → Vergelijk met je huidige aankopen — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `06:15`
+- **Streepjestest voor compulsie**: Leg je telefoon in een andere ruimte voor 1 tot 3 uur wanneer je niet voor werk afhankelijk bent. → Houd pen en papier bij je. → Maak een streepje bij elke keer dat je de drang voelt om te checken. → Tel het resultaat voor zelfinzicht. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:08:11`
 
 ## Verwant
-[[Parenting]], [[Resilience]], [[Happiness]], [[Trauma]], [[Empathy]], [[Communication]], [[Anxiety]], [[Purpose]], [[Leadership]], [[Therapy]], [[Social media]], [[Motivation]], [[Work-life balance]], [[Mental health]], [[Entrepreneurship]]
+[[Parenting]], [[Resilience]], [[Trauma]], [[Happiness]], [[Empathy]], [[Communication]], [[Social media]], [[Anxiety]], [[Therapy]], [[Purpose]], [[Leadership]], [[Motivation]], [[Work-life balance]], [[Entrepreneurship]], [[Addiction]]

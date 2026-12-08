@@ -19,4 +19,4 @@ afleveringen: 1
 - **Een bedrijfshypothese goedkoop bewijzen**: Benoem de centrale hypothese van je idee (bv. 'chauffeurs willen sporten bij tankstations') → Zet de goedkoopste proef neer (bv. container met dumbbells) → Meet of mensen het gebruiken → Voeg één variabele toe, zoals prijs, en meet opnieuw → Pas als het bewijs er is, haal kapitaal op om uit te rollen — [[0097 - Moonpig Founder How I Built A $150 Million Business WITHOUT Sacrifice Nic]] `08:53`
 
 ## Verwant
-[[Product focus]], [[Self-delusion]], [[Money and happiness]], [[Sales]], [[Creativity]], [[Hustle culture]], [[Career]], [[Persuasion]], [[Delegation]], [[Fear of failure]], [[Margin]], [[Leadership]], [[Hypothesis testing]], [[Investing]], [[Viral marketing]]
+[[Fear of failure]], [[Career]], [[Margin]], [[Investing]], [[Delegation]], [[Hypothesis testing]], [[Business model]], [[Pitching]], [[Leadership]], [[Public speaking]], [[Competition]], [[Success]], [[Work-life balance]], [[Fundraising]], [[Conversion]]

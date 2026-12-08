@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 34
+afleveringen: 38
 ---
 # Emotional regulation
 
-*Komt voor in 34 aflevering(en).*
+*Komt voor in 38 aflevering(en).*
 
 ## Hoe gasten het zien
 - Door emoties niet te onderdrukken en bewust te handelen voorkom je overhaaste reacties. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -30,6 +30,10 @@ afleveringen: 34
 - Een gezonde ouder blijft kalm in de storm en reguleert zo het kind. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
 - Vermogen stress en gevoelens te reguleren; volgens Komisar ontstaat het doordat een moeder het kind van moment tot moment troost. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]]
 - Emoties begrijpen, patronen herkennen en reguleren is eerste stap bij gedragsverandering. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
+- Emoties losmaken van zakelijke beslissingen en eigen stress begrenzen. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
+- In het moment je emoties beheersen door je doel te onthouden in plaats van technieken als ademhaling. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]]
+- Zelf kalm blijven en de temperatuur in een gesprek verlagen; kalmte werkt aanstekelijk. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]]
+- Gevoelens leren herkennen en voelen in plaats van onderdrukken ('control yourself'); gevoelens horen eerst benoemd te worden voordat je ze stuurt. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]]
 
 ## Advies
 - **Herinner jezelf aan de realiteit en schrijf het op.** — Op een kalm moment geschreven wijsheid herstelt je perspectief als je emotioneel bent. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `16:38`
@@ -78,6 +82,13 @@ afleveringen: 34
 - **Oefen alternate nostril breathing 5 tot 15 minuten per dag, en gebruik het bij een drang.** — De handeling eist aandacht en kalmeert het zenuwstelsel; een tweede oplossing doorbreekt de verslavingscyclus. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `49:33`
 - **Laat gedachten opkomen zonder erop te handelen.** — Het probleem is de overtuiging dat je moet handelen, niet de gedachte zelf. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:34:27`
 - **Werk als man aan het begrijpen van je emoties en patronen als eerste stap in relaties.** — Veel mannen kunnen liefde niet geven of ontvangen; Tinder-profiel of sportschool lost dat niet op. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `44:00`
+- **Haal emotie uit zakelijke beslissingen.** — Emoties zijn in zaken vaak een nadeel en houden je bij een plafond. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:00:41`
+- **Als iemand je beledigt, benoem specifiek wat je ziet en laat de ander uitleggen waarom.** — Je blijft op je doel, valt niet in hun strategie en toont zelfbeheersing. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `33:43`
+- **Accepteer dat er geen gegarandeerd perfect gesprek bestaat en wees tevreden als je je best deed.** — Jij bent maar één deel van het gesprek; eerlijk handelen vermindert piekeren. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `32:42`
+- **Vertraag je spraak en verlaag je volume bij moeilijke gesprekken.** — Een emotionele uitbarsting kost je geloofwaardigheid; kalmte maakt harde gesprekken mogelijk. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `10:26`
+- **Achtervolg hun woorden niet; leg de schep neer.** — Wie elk gat dichtgooit raakt uitgeput; zodra het spel mislukt zoeken ze iemand anders. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `44:15`
+- **Vraag jezelf in therapie of reflectie wat je bang bent te voelen.** — Werk of andere verdoving kan een manier zijn om gevoelens te vermijden. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:14:49`
+- **Stop met proberen je kind zijn gevoel af te leren; help bij het benoemen en voelen ervan.** — Zeggen dat je je moet beheersen leert onderdrukken; hij betreurt dit als ouder. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:12:45`
 
 ## Inzichten
 - Als de emotie sterk is en je helder denkt, kan een eerder geschreven herinnering je mentale paradigma herstellen op het moment dat je met een vertroebelde bril kijkt. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `19:47`
@@ -171,6 +182,22 @@ afleveringen: 34
 - Als je lijdt kun je geen nieuwe oplossingen bedenken, want reflexen en innovatie zijn tegenpolen; bouw emotionele vaardigheden vooraf op, zoals een brandkraan voor de brand. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `47:36`
 - Mensen vermijden alleen zijn met hun gedachten omdat we negativiteit onderdrukken; zelfbeschadiging en porno zijn manieren om niet bij onszelf te hoeven zijn. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:30:17`
 - Het probleem is niet het opkomen van een gedachte maar de overtuiging dat je er direct op moet handelen. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:34:27`
+- Emoties zijn in zaken vaak je slechtste bezit: ze vertroebelen beslissingen. Door emotie los te koppelen en te denken aan wat het bedrijf en de mensen erin nodig hebben, kon hij afscheid nemen van dingen en de juiste mensen aantrekken. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:00:41`
+- Emoties delen is belangrijk, maar in een wereld met haaien moet je slim en bewust blijven en eerst bepalen wie je wilt zijn als voorbeeld. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:23:05`
+- Je doel (purpose) bepaalt je tactiek en houdt je op koers als de ander agressief of beledigend wordt; zonder doel word je makkelijk uit het gesprek getrokken. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `11:23`
+- In het Garrido-onderzoek bleef O'Neal vier dagen en ongeveer 36 uur op zijn doel gericht, ondanks beledigingen over zijn integriteit, en kwam daardoor tot een betrouwbaar oordeel dat de verdachte niet bij een ander vermissingsgeval hoorde; later bleek via een nieuwe vingerafdruk een andere dader. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `15:32`
+- Beantwoord een beledigende of agressieve ander niet in gelijke munt; benoem specifiek wat je ziet, vraag waarom, en laat de ander het onderbouwen. Er is geen garantie dat het opgelost wordt, maar je kunt zeggen dat je je best deed. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `33:13`
+- Als je je kalmte verliest, verlies je de controle. In een interne-zaken-verhoor verloor de rechercheur zijn doel uit het oog en ging schreeuwen, waardoor een polygraaf onmogelijk werd. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `37:19`
+- Gelijk hebben is overschat; je hoeft niet te reageren op elke mening en je hebt volledige autonomie in hoe en of je antwoordt. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `06:15`
+- Een emotionele uitbarsting maakt je minder geloofwaardig; zacht en langzaam praten trekt de ander naar jouw tempo en maakt moeilijkere gesprekken mogelijk. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `09:54`
+- In een gesprek zoekt iedereen een anker: de persoon die rustig luistert krijgt het meeste gewicht, terwijl 'dit moet je doen' averechts werkt. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `10:57`
+- Wie 'onbewogen' blijft is niet onverschillig maar kent zichzelf; zoals Charlemagne in een interview of Fisher's vader die op de vluchtstrook uitweek met 'go on with your bad self'. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `46:20`
+- Onderzoek van je reactie bepaalt hoe omstanders het gesprek zien; lachen om een belediging of vragen of het bedoeld was kwetsend, ontneemt de bully het plezier. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `51:01`
+- Mensen zoeken in crisis een anker, zoals je naar de stewardess kijkt bij turbulentie; wie kalm blijft wordt leider. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:08:34`
+- Wie altijd op niveau 10 reageert, wordt niet meer gehoord bij een echte 11; kalmte laat een uitbarsting dan zwaar wegen. Een voorbeeld is een medewerker die goed en slecht nieuws met dezelfde kalmte bracht. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:11:07`
+- Bij belediging werkt stilte, herhaling vragen en 'bedoelde je dat zo?' omdat het de schijnwerper terug richt; dit roept cognitieve dissonantie op, want niemand wil zich een kwetsend mens noemen. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:24:47`
+- Kinderen die huilen en de ouder die zegt 'beheers je' leren hun gevoel te onderdrukken. Beter is gevoelens eerst te herkennen en te benoemen; je hoeft ze niet te laten bepalen wat je doet, maar je moet ze wel voelen. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:12:45`
+- Een therapeut definieerde verslaving als alles wat je doet om te ontsnappen aan wat je zou voelen als je niets deed; Sexton gebruikt werk ervoor en de beste vraag in therapie is 'wat ben ik bang te voelen?'. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `1:14:19`
 
 ## Protocollen
 - **Verwerking van verraad en verlies (Aria)**: Bewustwording en acceptatie: voel en verwelkom elke emotie, zie dat ze komen en gaan. → Herinner jezelf aan de realiteit: ontmantel je interne model van de toekomst en accepteer dat het voorbij is. → Schrijf herinneringen, inzichten en hoe je het proces wilt doorlopen op je telefoon en lees ze terug als emoties je blik vertroebelen. → Houd je aan de hoogste standaard en kies handelingen waar je trots op kunt zijn; het hoe is belangrijker dan het tempo. → Laat je niet in schuldgevoel of schaamte trekken als de geest daar redenen voor verzint. → Na verwerking (bij Aria na een jaar) vergeving oefenen. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `15:06`
@@ -186,6 +213,8 @@ afleveringen: 34
 - **Emoties verwerken zonder erdoor beheerst te worden**: Benoem wat je voelt → Vraag waar het gevoel vandaan komt en wat je lichaam voelt → Benoem de neiging tot handelen die eruit voortkomt → Vraag of die handeling een goed idee is → Kies bewust je reactie — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `1:05:40`
 - **Pornoverslaving afbouwen**: Begrijp welke pijn eronder zit → Leer alternatieve emotieregulatie → Verwerk het onderliggende trauma → Praat over schaamte in plaats van porn te gebruiken → Bouw een leven dat de moeite waard is — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `01:07:59`
 - **Strategisch reageren op provocatie**: Beslis niet te reageren en neem afstand → Vraag wat de ander wil en wat de situatie oplost → Speel door hoe ze reageren op jouw zet → Kies de zet die jou controle geeft → Schrijf een emotionele reactie, bewaar die als concept en lees na een week — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:42:27`
+- **Omgaan met beledigingen in een gesprek**: Bedenk je doel in het gesprek en blijf daarbij. → Benoem specifiek en rustig wat de ander doet (bijvoorbeeld neerbuigend zijn of een naam noemen). → Vraag waarom en laat de ander het onderbouwen; stel mogelijk een vraag over wat hij in jou of je werk ziet. → Reageer niet in gelijke munt en loop zo nodig weg met de wetenschap dat je het goed deed. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `33:43`
+- **Beledigingen afhandelen (3 stappen)**: Wacht 5-7 seconden in stilte, tot het ongemakkelijk wordt → Vraag: 'Zeg dat nog eens' (herhaal-verzoek) → Vraag desnoods: 'Bedoelde je dat als ruw/kort/kwetsend?'; bij ja zeg: 'Bedankt dat je het me laat weten' — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:24:47`
 
 ## Verwant
-[[Resilience]], [[Identity]], [[Social media]], [[Relationships]], [[Parenting]], [[Purpose]], [[Communication]], [[Mental health]], [[Trauma]], [[Self-awareness]], [[Addiction]], [[Ego]], [[Anxiety]], [[Motivation]], [[Happiness]]
+[[Resilience]], [[Social media]], [[Identity]], [[Communication]], [[Parenting]], [[Relationships]], [[Trauma]], [[Leadership]], [[Self-awareness]], [[Purpose]], [[Mental health]], [[Addiction]], [[Authenticity]], [[Ego]], [[Motivation]]

@@ -27,4 +27,4 @@ afleveringen: 3
 - **Scripttraining met korte feedbacklussen**: Zeg dat je 30 keer gaat onderbreken → Onderbreek na de eerste regel: 'zeg het opnieuw, zo' → Bevestig ('goed, nog eens') bij elke herhaling → Voeg regel voor regel toe tot het klinkt als een lied — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:06:55`
 
 ## Verwant
-[[Career]], [[Personal brand]], [[Skill acquisition]], [[Parenting]], [[Ego]], [[Action]], [[Motivation]], [[Feedback]], [[Entrepreneurship]], [[Happiness]], [[Marketing]], [[Work-life balance]], [[Fear]], [[Hedonic adaptation]], [[Conformity]]
+[[Career]], [[Parenting]], [[Skill acquisition]], [[Motivation]], [[Personal brand]], [[Action]], [[Feedback]], [[Ego]], [[Happiness]], [[Entrepreneurship]], [[Work-life balance]], [[Fear]], [[Marketing]], [[Complex problems]], [[Habit]]

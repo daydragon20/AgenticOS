@@ -15,4 +15,4 @@ afleveringen: 1
 - **Limitless-model**: Kies een gebied waar je vastzit en noteer het doel → Mindset: wat geloof je mogelijk, wat kun jij, wat verdien je → Motivatie: purpose x energy x small simple steps → Methoden: kies of upgrade de aanpak die nu werkt — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `1:24:22`
 
 ## Verwant
-[[Zeigarnik effect]], [[Breathwork]], [[Creativity]], [[Purpose]], [[Habit]], [[Lifelong learning]], [[Cognitive types]], [[Procrastination]], [[Neuroplasticity]], [[Reticular activating system]], [[Sugar]], [[Omega-3]], [[Six thinking hats]], [[Mindfulness]], [[Environment]]
+[[Zeigarnik effect]], [[Habit]], [[Dominant question]], [[Six thinking hats]], [[Omega-3]], [[Stress]], [[Limiting beliefs]], [[Motivation]], [[Mnemonics]], [[Speed reading]], [[Air pollution]], [[Habit stacking]], [[Skill]], [[Reticular activating system]], [[Cognitive types]]

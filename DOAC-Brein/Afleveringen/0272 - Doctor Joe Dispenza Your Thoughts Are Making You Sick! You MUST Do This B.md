@@ -215,3 +215,14 @@ Dispenza stelt dat ongeveer 95 procent van wie we zijn op ons 35e als automatisc
 
 ## Concepten
 [[Habit]], [[Subconscious mind]], [[Neuroplasticity]], [[Metacognition]], [[Mental rehearsal]], [[Meditation]], [[Brain waves]], [[Heart coherence]], [[Brain coherence]], [[Stress response]], [[Fight or flight]], [[Epigenetics]], [[Emotion]], [[Addiction]], [[Belief]], [[Personality]], [[Placebo and mind-body]], [[Trauma]], [[Memory]], [[Wisdom]], [[Morning routine]], [[Free will]], [[Collective consciousness]], [[Pineal gland]], [[Mind-body connection]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Meditatietechnieken in de praktijk]] *(8 afl.)*
+- [[Gevoelens voelen niet onderdrukken]] *(6 afl.)*
+- [[Leren van en met anderen]] *(3 afl.)*
+- [[Chronische stress zet lichaam in noodstand]] *(4 afl.)*
+- [[Emotie oefenen en snel verwerken]] *(4 afl.)*
+- [[Typen en betekenissen van meditatie]] *(3 afl.)*
+- [[Inzicht aanwakkeren bij vriend]] *(2 afl.)*
+- [[Brein vertragen en kalmeren]] *(2 afl.)*
+- [[Veranderen is groter worden]] *(2 afl.)*

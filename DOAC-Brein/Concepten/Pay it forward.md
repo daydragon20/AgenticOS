@@ -18,4 +18,4 @@ afleveringen: 1
 - Als je een gunst terugbetaalt sluit je de keten; vraag de ontvanger hem door te geven aan een vreemde zodat hij door de samenleving blijft stromen. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:39:32`
 
 ## Verwant
-[[Time dilation]], [[Psychedelics]], [[Dark energy]], [[Escape velocity]], [[Scientific method]], [[Kessler syndrome]], [[Dark matter]], [[Space debris]], [[Event horizon]], [[Cognitive bias]], [[Curiosity]], [[Belief system]], [[Exponential growth]], [[Scaling laws]], [[Extraterrestrial life]]
+[[Psychedelics]], [[Exponential growth]], [[Big Bang]], [[Curiosity]], [[Surface tension]], [[Black hole]], [[Photosynthesis]], [[Cognitive bias]], [[Extraterrestrial life]], [[Meaning of life]], [[Simulation hypothesis]], [[Dark matter]], [[Multiverse]], [[Dark energy]], [[Space debris]]

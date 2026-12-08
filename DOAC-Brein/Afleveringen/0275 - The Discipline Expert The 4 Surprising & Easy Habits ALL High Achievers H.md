@@ -214,3 +214,21 @@ Stoïcisme is een praktische levensfilosofie, geen theorie: je wordt er beter va
 
 ## Concepten
 [[Stoicism]], [[Self-discipline]], [[Freedom]], [[Dichotomy of control]], [[Obstacle is the way]], [[Memento mori]], [[Keeping promises to yourself]], [[Identity]], [[Ego]], [[Journaling]], [[Writing]], [[Exercise]], [[Walking]], [[Emotional regulation]], [[Preferred indifferents]], [[Resilience]], [[Common good]], [[Social media]], [[Perspective]], [[Meaning]], [[Artificial intelligence]], [[Wilderness years]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Telefoon weg bij gezin en werk]] *(8 afl.)*
+- [[Elke dag in beweging]] *(8 afl.)*
+- [[AI als gereedschap]] *(7 afl.)*
+- [[Gevoelens voelen niet onderdrukken]] *(6 afl.)*
+- [[Doelen binnen eigen controle]] *(4 afl.)*
+- [[Afstand nemen na tegenslag]] *(3 afl.)*
+- [[Zeg dat je van ze houdt]] *(3 afl.)*
+- [[Lezen voor wijsheid van anderen]] *(2 afl.)*
+- [[Vaste dagelijkse belofte]] *(2 afl.)*
+- [[Terugval als leerkans]] *(2 afl.)*
+- [[Dagelijkse kernvragen]] *(2 afl.)*
+- [[Werkwoorden boven zelfstandige naamwoorden]] *(2 afl.)*
+- [[Beloftes houden zonder toeschouwers]] *(2 afl.)*
+- [[Bewust iets lichamelijk moeilijks doen]] *(2 afl.)*
+- [[Ideeën eerst uitschrijven]] *(2 afl.)*
+- [[Vermijding en bevestiging maken kwetsbaar]] *(2 afl.)*

@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Venture capital
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kapitaal van VC's brengt een vaste bestemming en uitkomst en neemt controle; Holly wil dat voor Holly & Co niet. — [[0092 - NotOnTheHighStreet.com Founder Rapid Success Lead To My Darkest Days Holl]]
 - Volgens Boden investeren VC's vaak in kopieën van eerdere succesvolle bedrijven, waardoor oprichters die niet in het patroon passen minder kans maken. — [[0107 - Starling Bank Building a $1.5 Billion Business Against The Odds Anne Bode]]
 - Risicokapitaal dwingt tot groeiverwachtingen en houdt investeerders met eigen belangen in de bestuurskamer; Amoruso adviseert eerst zo ver mogelijk te komen zonder. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]]
 - Vroeg veel geld inzetten, snel opschalen en pas daarna de zaak uitbouwen; VC's willen 10x tot 100x rendement. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
+- Investeren in groepen met andere investeerders en het begrijpen van multiples; Hart richtte Heartbeat Ventures op. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
 - Risicokapitaal; volgens Zitron levert het sinds 2018 gemiddeld 0,8 tot 1,21 terug per ingelegde dollar. — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]]
 - Een deel van het oude VC-model zet oprichters onder druk; kies investeerders die 'dimensional chess' spelen, niet kijkers. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
 
@@ -44,6 +45,9 @@ afleveringen: 7
 - Dankzij een eerdere financieringsronde kon elke oprichter voor 10 miljoen aandelen verkopen; zo hadden ze genoeg om voor groei te gaan in plaats van binnen te halen. Zakelijk: niet zwart-wit denken, er zijn creatieve constructies om wat geld veilig te stellen en toch voor de hoofdprijs te gaan. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:10:14`
 - Bij startupinvesteringen faalt 6 tot 8 van de 10; pas na 5 tot 7 jaar weet je wat werkt, dus je hebt diversificatie nodig. Wie zegt te weten welke werkt, zit er volgens hem naast. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `16:31`
 - Over tientallen jaren en alle sectoren zijn de meeste succesvolle vroege investeringen na 5-7 jaar bedrijven onder leiding van vrouwen. Verklaring: zij stellen haalbare groeidoelen (15-16% tegenover vaak 30% bij mannen) en halen die in 90%+ van de gevallen tegenover 65%, waardoor het team stabiel blijft. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `18:03`
+- Hart kwam van 'alles is oplichting' naar investeren door zijn onwetendheid hardop te zeggen en uitleg te vragen. Kennis is niet gratis maar wel beschikbaar; het probleem is mensen die uit onzekerheid zwijgen en hopen dat iemand het ze ooit vertelt, wat nooit gebeurt. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `49:12`
+- Grote investeerders investeren zelden alleen: ze roepen elkaar erbij, bundelen kapitaal en netwerken, laten bedrijven groeien en zetten mensen van onderaan op nieuwe posities. Eenmaal achter het gordijn is het volgens Hart geen rocket science. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `54:25`
+- Investeerders zeggen dat jouw naam en stem waarde toevoegen ook als je weinig geld inbrengt; beloofde multiples zijn 20x tot 30x. Hart verwerkte dit als een leerproces en kwam in rondes terecht. ⚠️ — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `56:28`
 - Financiering is oneerlijk: gewone mensen en winstgevende kleine bedrijven krijgen geen lening, terwijl GPU-neoclouds zoals CoreWeave miljarden krijgen en Nvidia zelfs hun GPU's terughuurt. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `01:58:26`
 - Een val van OpenAI raakt SoftBank (ca. $100 miljard aan OpenAI-aandelen op papier), Oracle (7,1 GW datacenters, $400 miljard, volledig afhankelijk) en leidt tot lagere groeiverwachtingen bij Amazon, Google en Microsoft: een tech-depressie. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `02:11:50`
 - Als Nvidia (7-8% van de S&P 500) instort, kunnen pensioenen met 20-40% dalen; Zitron denkt dat Nvidia's omzet 50-70% kan dalen en dat meeste AI-venture-investeringen naar nul gaan. ⚠️ — [[0610 - The Man Who Calls BS On AI AI Is The World’s Greatest SCAM, And They All]] `02:13:22`
@@ -56,4 +60,4 @@ afleveringen: 7
 - **Advies voor oprichters die risicokapitaal willen ophalen**: Kom zo ver als kan zonder geld op te halen. → Valideer met het lelijkste, snelste product en zet het voor klanten. → Praat met elke potentiële klant. → Bootstrap zo lang mogelijk. → Haal pas dan geld op tegen een marktconforme waardering. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `1:20:47`
 
 ## Verwant
-[[Leadership]], [[Hiring]], [[Imposter syndrome]], [[Resilience]], [[Creativity]], [[Work-life balance]], [[Entrepreneurship]], [[Purpose]], [[Gratitude]], [[Dyslexia]], [[Authenticity]], [[Happiness]], [[Valuation]], [[Failure]], [[Product-market fit]]
+[[Leadership]], [[Hiring]], [[Imposter syndrome]], [[Resilience]], [[Work-life balance]], [[Creativity]], [[Entrepreneurship]], [[Failure]], [[Focus]], [[Purpose]], [[Dyslexia]], [[Authenticity]], [[Happiness]], [[Gratitude]], [[Mentorship]]

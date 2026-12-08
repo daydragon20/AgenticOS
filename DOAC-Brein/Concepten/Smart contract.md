@@ -13,4 +13,4 @@ afleveringen: 1
 - Smart contracts (sinds Ethereum) laten transacties automatisch settelen onder voorwaarden; omdat alles in de samenleving een contract is, kan veel op de chain. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:09:20`
 
 ## Verwant
-[[Dopamine]], [[Comfort zone]], [[Wealth]], [[Investing mistakes]], [[Inflation]], [[Lifestyle bank]], [[Secular trend]], [[Niche market]], [[Conflict of interest]], [[Meaning]], [[Career]], [[Long-term investing]], [[Fractional reserve banking]], [[Meme coin]], [[Solana]]
+[[Compound interest]], [[Saving]], [[Wealth]], [[Career]], [[Exponential growth]], [[Fractional reserve banking]], [[Investing]], [[Niche market]], [[Cryptocurrency]], [[Inflation]], [[Suicide]], [[Central bank]], [[Housing]], [[Meaning]], [[Scarcity]]

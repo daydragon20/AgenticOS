@@ -16,4 +16,4 @@ afleveringen: 1
 - Een diagnose zoals ADHD is een beschrijving van symptomen, geen verklaring, en wordt voornamelijk gebruikt voor het declareren van behandeluren. Behandelen als verklaring is essentialisme; competenties zijn context-afhankelijk: stilzitten en aandacht vasthouden is een verborgen voorwaarde van de maatschappij, en serotonine en dopamine werken verschillend per receptor en plek. ⚠️ — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:45:53`
 
 ## Verwant
-[[Social support]], [[Dopamine]], [[Alcohol]], [[Serotonin]], [[Body budget]], [[Depression]], [[Trauma]], [[Hormonal contraception]], [[Cultural inheritance]], [[Mindfulness]], [[Chronic pain]], [[Inflammation]], [[Anxiety]], [[Predictive brain]], [[Identity]]
+[[Interval training]], [[Exposure therapy]], [[Stress]], [[Hormonal contraception]], [[Inflammation]], [[Social contagion]], [[Body budget]], [[Chronic pain]], [[Allostasis]], [[Mood]], [[Mindfulness]], [[Trauma]], [[Anxiety]], [[Emotion]], [[Dopamine]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Groene thee bevat polyfenolen die de bloed-hersenbarrière moduleren en hangt samen met minder cognitieve achteruitgang; Mills benadrukt dat dit correlatie is en dat de drank beter is dan het supplement. ⚠️ — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:47:26`
 
 ## Verwant
-[[Herbal medicine]], [[Echinacea]], [[Garlic]], [[Curcumin]], [[Cocoa]], [[Insulin resistance]], [[Ginger]], [[Acid reflux]], [[Rosemary]], [[Vitamin D]], [[Gut microbiome]], [[Chronic inflammation]], [[Probiotics]], [[Cholesterol]], [[Inflammation]]
+[[Echinacea]], [[Green tea]], [[Antibiotic resistance]], [[PCOS]], [[Inflammation]], [[Cardiovascular disease]], [[Insulin resistance]], [[Cocoa]], [[Probiotics]], [[Dietary diversity]], [[Herbal medicine]], [[Fasting]], [[Statin]], [[Chronic inflammation]], [[Bitters]]

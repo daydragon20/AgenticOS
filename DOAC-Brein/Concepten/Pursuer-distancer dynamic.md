@@ -20,4 +20,4 @@ afleveringen: 1
 - **Avondbegroeting om aandringen te doorbreken**: Stop even met werken als je partner thuis is of zoekt naar contact. → Neem 30 seconden voor een kus, knuffel of blik. → Zeg dat je ongeveer 20 minuten nodig hebt en dat je uitkijkt naar samen tijd. → Maak er een vast ritueel van. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `15:13`
 
 ## Verwant
-[[Sexual communication]], [[Novelty]], [[Play]], [[Ambiguous loss]], [[Trauma]], [[Conflict]], [[Relationship]], [[Attachment]], [[Security vs freedom]], [[Loneliness]], [[Interdependence]], [[Sexual desire gender bias]], [[Desire]], [[Gender socialization]], [[Free play]]
+[[Outsourcing of needs]], [[Infidelity]], [[Sexual desire gender bias]], [[Conflict]], [[Loneliness]], [[Negative sentiment override]], [[Figure-eight loop]], [[Attachment]], [[Novelty]], [[Uncertainty tolerance]], [[Trauma]], [[Maintenance sex]], [[Eroticism]], [[Interdependence]], [[Relationship]]

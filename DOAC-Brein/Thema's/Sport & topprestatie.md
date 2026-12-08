@@ -3,14 +3,16 @@ type: thema
 ---
 # Sport & topprestatie
 
-35 afleveringen.
+37 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Social media]], [[Leadership]], [[Mental health]], [[Grief]], [[Parenting]], [[Failure]], [[Vulnerability]], [[Fatherhood]], [[Team culture]], [[Work-life balance]], [[Anxiety]], [[Happiness]], [[Burnout]], [[Purpose]], [[Perfectionism]], [[Therapy]], [[Depression]], [[Gratitude]], [[Fear of failure]], [[Self-awareness]], [[Authenticity]], [[Decision making]], [[Growth mindset]], [[Identity]], [[Emotional suppression]], [[Masculinity]], [[Accountability]], [[Legacy]], [[Passion]], [[Consistency]], [[Childhood trauma]], [[Intrinsic motivation]], [[Comfort zone]], [[Creativity]], [[Visualization]], [[Trauma]], [[People pleasing]], [[Fame]], [[Regret]]
+[[Resilience]], [[Social media]], [[Leadership]], [[Mental health]], [[Grief]], [[Parenting]], [[Failure]], [[Purpose]], [[Vulnerability]], [[Perfectionism]], [[Fatherhood]], [[Team culture]], [[Work-life balance]], [[Anxiety]], [[Happiness]], [[Burnout]], [[Therapy]], [[Depression]], [[Gratitude]], [[Fear of failure]], [[Self-awareness]], [[Authenticity]], [[Intrinsic motivation]], [[Decision making]], [[Growth mindset]], [[Visualization]], [[Identity]], [[Emotional suppression]], [[Masculinity]], [[Accountability]], [[Sleep]], [[Legacy]], [[Passion]], [[Consistency]], [[Childhood trauma]], [[Comfort zone]], [[Creativity]], [[Trauma]], [[People pleasing]], [[Fame]]
 
 ## Afleveringen
 - [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]]
+- [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]]
 - [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 - [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 - [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]

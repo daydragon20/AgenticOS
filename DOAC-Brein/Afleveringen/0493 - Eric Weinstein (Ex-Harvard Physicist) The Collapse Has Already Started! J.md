@@ -172,3 +172,8 @@ Weinstein stelt dat de naoorlogse wereldorde uiteenvalt en dat we in een door te
 
 ## Concepten
 [[Artificial intelligence]], [[Large language model]], [[AI complementarity]], [[Proximate versus ultimate]], [[Religion]], [[Meaning in life]], [[Family]], [[Legacy]], [[Nuclear weapons]], [[Restricted data]], [[Physics]], [[Lagrangian]], [[Extra dimensions]], [[Hybrid warfare]], [[Covert influence operation]], [[Peer review]], [[Epstein]], [[Space colonisation]], [[Optimization]], [[Elon Musk]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Ambitie zonder schaamte]] *(3 afl.)*
+- [[Gouden tijdperk van complementariteit]] *(3 afl.)*
+- [[Flexibel en coachbaar blijven]] *(2 afl.)*

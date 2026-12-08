@@ -13,4 +13,4 @@ afleveringen: 1
 - Perry: hypotheken werden op twee inkomens gegeven, waardoor huizenprijzen stegen en het voor eenverdienergezinnen moeilijk werd (Elizabeth Warren, The Two-Income Trap); keuzes worden norm en dwingen iedereen. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `1:28:29`
 
 ## Verwant
-[[Gender roles]], [[Sociosexuality]], [[Emotional freedom]], [[Autonomy]], [[Maternal feminism]], [[Educational gender gap]], [[Oxytocin]], [[Emotional regulation]], [[Attachment]], [[Guilt]], [[Chivalry]], [[Narcissism]], [[Vasopressin]], [[Sexual revolution]], [[Parental leave]]
+[[Emotional freedom]], [[Gender roles]], [[Attachment]], [[Oxytocin]], [[Manosphere]], [[Emotional regulation]], [[Autonomy]], [[Parental leave]], [[Maternal feminism]], [[Vasopressin]], [[Narcissism]], [[Birth rate]], [[Educational gender gap]], [[Pornography]], [[Guilt]]

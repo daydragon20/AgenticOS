@@ -18,4 +18,4 @@ afleveringen: 1
 - Nep-rijk lijken is makkelijk met krediet; Bernard Arnault (LVMH) werd rijkste ter wereld doordat miljoenen mensen betalen om rijk te lijken. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `34:42`
 
 ## Verwant
-[[Dopamine]], [[Taxes]], [[Inflation]], [[Mortgage]], [[Retirement]], [[Financial education]], [[Stereotype threat]], [[75-15-10 rule]], [[Cash-on-cash return]], [[Paycheck to paycheck]], [[Debt]], [[Opportunity cost]], [[Financial fitness]], [[Compound interest]], [[Recruitment]]
+[[Compound interest]], [[Limiting belief]], [[Inflation]], [[Financial fitness]], [[Financial education]], [[Stereotype threat]], [[Cash-on-cash return]], [[Speculative assets]], [[Index fund]], [[75-15-10 rule]], [[Taxes]], [[Mortgage]], [[Gold]], [[Asset]], [[Real estate investing]]

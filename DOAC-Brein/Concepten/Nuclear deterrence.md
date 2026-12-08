@@ -1,15 +1,18 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 7
 ---
 # Nuclear deterrence
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het idee dat zoveel kernwapens op elkaar gericht staan dat niemand ze durft te gebruiken; de gast noemt het kritisch. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]]
 - De dreiging met kernwapens als afschrikking; Baker waarschuwt dat vaak praten over beperkt gebruik het normaliseert. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
 - Kernwapens bestaan om aanvallen te ontmoedigen: wie lanceert, wordt direct teruggeraakt. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]
+- Kernwapens houden grote oorlogen tegen maar zetten kleine landen aan tot eigen kernwapens omdat dat de enige zekere veiligheidsgarantie lijkt. — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]]
+- Wie kernwapens heeft wordt niet aangevallen; Noord-Korea geldt als voorbeeld. — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]]
+- Kernwapens als afschrikking; Pape verwacht dat Iran er vijf tot vijftien wil en een test uitvoert op eigen grondgebied. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]]
 - Zelenskyy denkt dat Rusland geen kernwapens inzet omdat het dan alle bondgenoten verliest, zelfs China en de VS. — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]]
 
 ## Inzichten
@@ -31,7 +34,17 @@ afleveringen: 4
 - Reagan zag de film The Day After (1983), schrok en zocht contact met Gorbatsjov, wat leidde tot de verklaring dat een kernoorlog niet te winnen is en nooit gevoerd mag worden; narratief kan diplomatie bewegen. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `1:55:43`
 - Het aantal kernwapens daalde van ± 70.000 (jaren tachtig) naar ± 12.300, waarvan ± 10.000 in de VS en Rusland; de afbouw begon met Reagan en Gorbatsjov. ⚠️ — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `2:01:57`
 - Omdat de beslissers de gevolgen kennen en het niets oplevert, blijven kernwapens als afschrikking gehouden; die afschrikking werkt ook als schild voor andere conflicten, zoals Oekraïne. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `2:14:24`
+- Onvoldoende steun aan Oekraïne zet kleine landen aan tot eigen kernwapens, omdat dat de enige zekere veiligheidsgarantie lijkt; dat is een groot proliferatierisico. — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `11:17`
+- Een andere Amerikaanse president die minder bereid lijkt tot ingrijpen zou een enorm risico zijn voor het Westen; dat is volgens hem hoe het zo ver kwam. ⚠️ — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `1:20:34`
+- Kernwapens zijn mogelijk de reden dat er geen grote oorlog is geweest en kunnen de cyclus van hegemonie-opvolging doorbreken, al blijven ze ook een groot risico. — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `1:19:00`
+- Benjamin: Khomeini's ideologie is op het verderf van de VS gebouwd; Andrew vindt de leus 'dood aan Amerika' irrelevant omdat voor elke geslaagde aanslag er 25 worden verijdeld. ⚠️ — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]] `50:20`
+- Wie kernwapens heeft wordt in de praktijk met rust gelaten; Noord-Korea slaagde ondanks Clinton-beloften. Daarom zou de VS Iran nooit kernwapens laten krijgen. — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]] `59:01`
+- De VS stuurde B-2's om ondergrondse missielsteden te raken; alleen zulke bommenwerpers kunnen diep begraven raketlocaties vernietigen. — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]] `1:13:36`
+- Noord-Korea laat zien dat beloftes over geen kernprogramma bedrog kunnen zijn (Bill Perry kreeg een garantie van de leider). — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]] `1:33:46`
+- Trumps dreigement een hele beschaving te laten sterven is volgens Pape de duidelijkste verklaarde genocidale intentie van een Amerikaanse president; Truman sprak na Hiroshima over het vernietigen van Japans militaire macht, niet van de beschaving. De VS heeft 500 Minuteman III-raketten (100-300 kiloton) die in 45 minuten omgericht en in 25 minuten bij Iran zijn. ⚠️ — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `40:46`
+- Die dreiging smeedt Iraniers, ook de pro-democratische beweging, aan hun regering en verhoogt de steun voor Iraanse kernwapens. Pape had eerder voorspeld dat het democratiseringsmomentum zou vervagen door nationalisme. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `43:23`
+- Iran wil volgens Pape niet een of twee kernwapens maar vijf tot vijftien; de rationele aanpak is de eerste als test op eigen grondgebied af te laten gaan, een week te wachten en een tweede te laten ontploffen zodat iedereen aanneemt dat er meer zijn. Zo schrikte Noord-Korea de VS af. Een aanval op Tel Aviv of New York is onwaarschijnlijk vanwege nucleaire vergelding. ⚠️ — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `01:16:05`
 - Zelenskyy denkt niet dat Rusland kernwapens inzet omdat het dan alle bondgenoten (zelfs VS en China) verliest, maar waarschuwt dat Poetin en het systeem tot het einde aan elkaar vastzitten. ⚠️ — [[0626 - President Zelenskyy Leading Ukraine Through War and the Cost of Peace]] `01:39:41`
 
 ## Verwant
-[[Empathy]], [[Nuclear winter]], [[Proxy war]], [[Disinformation]], [[Information warfare]], [[Disarmament]], [[Sole presidential authority]], [[Artificial intelligence]], [[Missile defense]], [[Investigative journalism]], [[Conspiracy theory]], [[Nuclear war]], [[Military-industrial complex]], [[Trust vs suspicion]], [[Mutually assured destruction]]
+[[Disinformation]], [[Artificial intelligence]], [[Empathy]], [[Nuclear winter]], [[Proxy war]], [[Uranium enrichment]], [[Intelligence]], [[Autonomous weapons]], [[Polarization]], [[Cognitive dissonance]], [[Information warfare]], [[Nuclear proliferation]], [[Disarmament]], [[Mutually assured destruction]], [[Nuclear war]]

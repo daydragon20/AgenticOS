@@ -17,4 +17,4 @@ afleveringen: 1
 - Zijn aanpak is eerst alle remmers wegnemen: voordat je gas geeft moet je kijken of je voet niet op de rem staat. Uitgebreide testing (spiervolume, VO2 max, cognitie, slaap, omgeving) vindt de 'performance anchors', waarna een heel eenvoudig, specifiek plan volgt. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `13:17`
 
 ## Verwant
-[[Nervous system]], [[Strength training]], [[Carbohydrate]], [[Reference range]], [[Assessment]], [[Blood glucose]], [[Testosterone]], [[First night effect]], [[SAID principle]], [[Sympathetic nervous system]], [[Grip strength]], [[Protein]], [[Bone health]], [[Intermittent fasting]], [[Hazard ratio]]
+[[Melatonin]], [[Respiratory rate]], [[Sympathetic nervous system]], [[Sleep debt]], [[Body recomposition]], [[Red light therapy]], [[Creatine]], [[Conditioning]], [[SAID principle]], [[Inflammation]], [[Carbohydrate]], [[Testosterone]], [[Adherence]], [[Stress management]], [[Assessment]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 16
 ---
 # Estrogen
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hormoon dat vrouwen extravert, verbaal en productief maakt in de eerste helft van de cyclus. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
@@ -19,6 +19,8 @@ afleveringen: 14
 - Reguleert bij vrouwen vrijwel het hele lichaam (gewrichten, huid, stemming, vetverdeling) en is ook voor mannen nodig, onder meer voor sterke botten. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
 - Signaalstof voor botopbouw bij mannen en vrouwen; valt bij vrouwen weg na de menopauze. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
 - Hormoon dat in vrijwel elk orgaan receptoren heeft (hersenen, bot, spier, hart, bloedvaten); lage waarden schaden bot, brein en hart. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
+- Hormoon dat ontsteking remt, spiereiwitsynthese, botbalans en de binding van myosine aan actine ondersteunt. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
+- Beschermt tegen tau-fosforylering, is anabool voor spier en bot en regelt temperatuur. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
 - Hormoon dat bot, huid, slaap, hitte-opvliegers en vaginale weefsels ondersteunt. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 
 ## Advies
@@ -27,6 +29,7 @@ afleveringen: 14
 - **Neem een bewuste beslissing over oestrogeenvervanging (vrouwen in perimenopauze).** — Oestrogen beschermt tegen ontsteking, spier- en botverlies. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:49:28`
 - **Doe een DEXA-scan en laat bij lage botdichtheid een endocrinoloog onderzoeken.** — Botten reageren alleen op zware belasting; medische behandeling kan helpen. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:15:41`
 - **Overweeg een lage dosis estrogeen in de luteale fase bij PMDD in plaats van alleen een SSRI of continue pil.** — Pakt het estrogeentekort aan zonder de eisprong te onderdrukken. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:52:22`
+- **Bespreek hormoontherapie met je arts vanaf ± 40 jaar.** — Vermindert opvliegers en slaapverstoring en ondersteunt spier en bot; mogelijk tot 30% lager Alzheimer-risico. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `49:49`
 
 ## Inzichten
 - Oestrogeen speelt een rol in elk orgaan; symptomen variëren van geen tot catastrofaal. Bij Davina waren brain fog en vergeetachtigheid het ergst. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:23:24`
@@ -77,6 +80,17 @@ afleveringen: 14
 - Bij PMDD en stemmingsklachten in de luteale fase zijn laag estrogeen en veranderingen in GABA, serotonine en dopamine de drijfveer; lage dosis estrogeen in de luteale fase werkt volgens de panelleden beter dan alleen een SSRI. ⚠️ — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:51:50`
 - De grootste daling in het estrogeen is niet de lage waarde maar de verandering zelf: de snelle val na bevalling, miskraam of eicelpunctie veroorzaakt de zwaarste klachten. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:32:23`
 - Je voelt je botten, spieren en hersenen niet slechter worden; ook zonder opvliegers of hersenmist kan er een estrogeentekort zijn dat bot, hart en brein schaadt. De keuze moet op feiten gebaseerd zijn en niet op angst. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:20:07`
+- Het meeste onderzoek naar sport, herstel en voeding is op mannen gedaan en dus niet generaliseerbaar naar vrouwen; hormonen sturen gedrag van darm, lever en immuunsysteem en dat werkt twee kanten op. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `03:06`
+- Spier opbouwen op 70 kan, maar het is veel moeilijker dan bij hoge oestrogeen; oestrogeen stimuleert spiereiwitsynthese en remt ontstekingsstoffen als IL-6 en TNF die spier en bot afbreken. De 'kritieke decade' is ongeveer 35-45. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `33:52`
+- Bot piekt tot 25-30 jaar; mannen verliezen ~1% per jaar, vrouwen dalen langzaam tot het oestrogeen weg valt en verliezen dan 15-20% van hun botdichtheid in de perimenopauze doordat oestrogeen ontsteking en de osteoclast (bot afbrekende cel) niet meer in toom houdt. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `37:29`
+- Estrogeen bepaalt hoe strak myosine aan actine bindt; bij verlies ontstaat myosine-dysfunctie en minder kracht (grip, power) nog voor de lichaamssamenstelling verandert. Zwaar tillen compenseert dat via een neuromusculaire prikkel. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `46:18`
+- Een nieuwe studie (mei 2025) met drie groepen (niets, weerstand plus springen, en dat plus hormoontherapie) liet zien dat de controlegroep bot verloor, de trainingsgroep bot won en de combinatie met hormoontherapie nog meer botwinst gaf; de arts ziet dit als synergie. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `47:51`
+- Cholesterol en gezonde vetten (olijfolie, noten, avocado, zaden) zijn de ruggengraat van steroïde hormonen. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:37:37`
+- In de laatste vier tot vijf jaar voor de menopauze neemt de diversiteit van het microbioom af; het microbioom helpt oestrogeen omzetten en uitscheiden, dus diversiteit van plantaardig voedsel is belangrijk. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:39:40`
+- Slaap is het meest regeneratieve deel van de dag; oestrogeenverlies verstoort slaap, vaak met wakker worden rond 3:37 door glucosedaling; een slaaptekort geeft stress, ontsteking en insulineresistentie die overdag niet te compenseren zijn. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `2:18:05`
+- Bij de start van de perimenopauze daalt het hersenglucosemetabolisme met ± 30%, wat hersenmist verklaart; hoogoplopende nachtzweten en opvliegers (60-65% van de vrouwen) verstoren bovendien de slaap. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `44:10`
+- Zonder oestrogeen raakt de hypothalamus de temperatuurregeling kwijt: bij een kleine temperatuurstijging schiet hij door en volgt een opvlieger. Dat fragmenteert de slaap. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `47:46`
+- Oestrogeen is anabool voor spier en ondersteunt botdichtheid; vervangen helpt dus bij meerdere Alzheimer-risicofactoren. Oestrogeen remt ook het enzym dat tau fosforyleert; testosteron aromatiseert bij mannen deels naar oestrogeen en beschermt zo. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `48:47`
 - Menopauze is volgens Rubin vergelijkbaar met castratie: zonder estrogeen krijg je opvliegers, nachtzweet, botverlies, depressie, laag libido en metabole klachten; dit raakt hele lichaam inclusief blaas, hart en brein. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `12:22`
 - Menstruatiecyclus: estrogeen stijgt en piekt rond ovulatie (van ~50 tot 150-300 en in de zwangerschap duizenden), progesteron stijgt in de tweede helft, en beide dalen voor de menstruatie; testosteron piekt rond de ovulatie. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `20:40`
 - Estrogeen zonder progesteron kan het baarmoederslijmvlies te dik maken en op lange termijn kanker veroorzaken; progesteron voorkomt dat. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `26:23`
@@ -85,4 +99,4 @@ afleveringen: 14
 - **Cyclussynchroon vasten voor vrouwen**: Eerste cyclushelft (estrogeen): vasten werkt goed en maakt insulinegevoelig. → Tijdens de ovulatie en daarna: eet meer maaltijden en geen langdurig vasten. → Week voor de menstruatie: niet vasten, glucose hoger houden, cortisol laag houden, extra rust. → Eén maaltijd per dag hooguit in de eerste ongeveer 10 dagen van de cyclus. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `50:29`
 
 ## Verwant
-[[Menopause]], [[Insulin resistance]], [[Sleep]], [[Hormone replacement therapy]], [[Testosterone]], [[Perimenopause]], [[Menstrual cycle]], [[Cortisol]], [[Progesterone]], [[Intermittent fasting]], [[Alcohol]], [[Muscle mass]], [[Vitamin D]], [[Protein]], [[Trauma]]
+[[Menopause]], [[Sleep]], [[Insulin resistance]], [[Hormone replacement therapy]], [[Perimenopause]], [[Testosterone]], [[Vitamin D]], [[Intermittent fasting]], [[Cortisol]], [[Menstrual cycle]], [[Muscle mass]], [[Progesterone]], [[Circadian rhythm]], [[Alcohol]], [[Inflammation]]

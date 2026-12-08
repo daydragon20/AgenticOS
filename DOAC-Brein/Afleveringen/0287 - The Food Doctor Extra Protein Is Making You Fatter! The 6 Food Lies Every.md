@@ -231,3 +231,25 @@ Spector stelt dat voedselkwaliteit, vezels en een gevarieerd darmmicrobioom veel
 
 ## Concepten
 [[Gut microbiome]], [[Fiber]], [[Protein]], [[Plant diversity]], [[Fermented food]], [[Ultra-processed food]], [[Health halo]], [[Emulsifier]], [[Artificial sweetener]], [[Snacking]], [[Calorie counting]], [[Weight loss]], [[GLP-1 agonist]], [[Coffee]], [[Hydration]], [[Supplement]], [[Alcohol]], [[Circadian rhythm]], [[Sleep]], [[Glycemic response]], [[8020 rule]], [[Personalized nutrition]], [[Probiotic]], [[Mouthwash]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Afvallen via voeding, sport als aanvulling]] *(15 afl.)*
+- [[Eet fruit, drink geen sap]] *(12 afl.)*
+- [[Vaste eettijden en vroeg stoppen]] *(9 afl.)*
+- [[Eiwit bij elke maaltijd]] *(10 afl.)*
+- [[Mijd verpakt en claimvoedsel]] *(7 afl.)*
+- [[Eten op honger en moeheid]] *(8 afl.)*
+- [[Dertig planten per week]] *(7 afl.)*
+- [[Aantal koppen koffie per dag]] *(5 afl.)*
+- [[Vaste bed- en opstaantijd]] *(5 afl.)*
+- [[Ultrabewerkt voedsel verminderen]] *(3 afl.)*
+- [[Zelf groente fermenteren]] *(2 afl.)*
+- [[Echte yoghurt kiezen]] *(3 afl.)*
+- [[Geen mondwater of maagzuurremmers]] *(2 afl.)*
+- [[Crashdiëten geven jojo]] *(4 afl.)*
+- [[Ultrabewerkt herkennen aan claims]] *(2 afl.)*
+- [[Eerst dieet, dan supplementen]] *(2 afl.)*
+- [[Fruitkeuze op glucosepiek]] *(2 afl.)*
+- [[Vitamine D bij donkere huid en winter]] *(3 afl.)*
+- [[Calciumsupplementen en het hart]] *(2 afl.)*
+- [[Stop bij tachtig procent vol]] *(2 afl.)*

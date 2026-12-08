@@ -14,4 +14,4 @@ afleveringen: 1
 - Dierenleed van miljoenen jaren voor de mens komt voor de Val, zodat de Val dat niet kan verklaren; Greg erkent dat hij die details niet uitgewerkt heeft en wijst op pijn als beschermingsmechanisme. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:12:11`
 
 ## Verwant
-[[Psychedelics]], [[Default mode network]], [[Genetic fallacy]], [[Gnosis]], [[Acceptance]], [[Purpose]], [[Logotherapy]], [[Dharma]], [[Meditation]], [[Death denial]], [[Moral intuition]], [[Active vs passive challenges]], [[Prayer]], [[Ego]], [[Alexithymia]]
+[[Genetic fallacy]], [[The Fall]], [[Prayer]], [[Psychedelics]], [[Meditation]], [[Naturalism]], [[Active vs passive challenges]], [[Panpsychism]], [[Purpose]], [[Meaning-making]], [[Gnosis]], [[Alexithymia]], [[Meaning in life]], [[Death denial]], [[Default mode network]]

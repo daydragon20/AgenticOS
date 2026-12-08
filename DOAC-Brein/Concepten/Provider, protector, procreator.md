@@ -13,4 +13,4 @@ afleveringen: 1
 - Galloway: de drie 'p's, provider, protector en procreator. Mannen moeten standaard beschermen (wie kleiner of kwetsbaarder is), geen kwaad spreken over mensen en risico's nemen om mensen aan te spreken. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:43:12`
 
 ## Verwant
-[[Gender roles]], [[Alcohol]], [[Self-care]], [[Effort]], [[Generation Z]], [[Fiction reading]], [[Education]], [[Depression]], [[Trauma]], [[Male role model]], [[Emotional intelligence]], [[Men's group]], [[Gender gap in education]], [[Marriage]], [[Surplus value]]
+[[Parenting]], [[Screen time]], [[Attraction]], [[Rejection resilience]], [[Suicide]], [[Fatherlessness]], [[Discipline]], [[Single-parent household]], [[Listening]], [[Politics]], [[Motivation]], [[Social skills]], [[Dating paradox]], [[Mating gap]], [[Men's group]]

@@ -172,3 +172,12 @@ Lennox betoogt dat AI en transhumanisme de oude drang van de mens zijn om zichze
 
 ## Concepten
 [[Artificial general intelligence]], [[Narrow AI]], [[Transhumanism]], [[Consciousness]], [[Image of God]], [[Reductionism]], [[Brain hemispheres]], [[Atheism]], [[Agnosticism]], [[Grace]], [[Forgiveness]], [[Evidence-based trust]], [[Problem of evil]], [[Resurrection]], [[Hell]], [[Meaning of life]], [[Totalitarianism]], [[Deepfake]], [[Job displacement]], [[Religion]], [[Mathematics]], [[Moral law]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[AI-gesprek en kritische sparring]] *(6 afl.)*
+- [[Niet liegen en leugenaars bevragen]] *(6 afl.)*
+- [[Innerlijke criticus en eigen kritiek]] *(3 afl.)*
+- [[Mening bijstellen bij bewijs]] *(3 afl.)*
+- [[Werkloosheid en belasting door AI]] *(2 afl.)*
+- [[AI voor onderdrukking en surveillance]] *(2 afl.)*
+- [[Deepfakes en AI-leugens]] *(2 afl.)*

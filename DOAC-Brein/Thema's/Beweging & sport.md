@@ -3,16 +3,20 @@ type: thema
 ---
 # Beweging & sport
 
-29 afleveringen.
+33 afleveringen.
 
 ## Kernconcepten
-[[Insulin resistance]], [[Sleep]], [[Creatine]], [[Protein]], [[Intermittent fasting]], [[Sarcopenia]], [[Visceral fat]], [[Progressive overload]], [[Resistance training]], [[Muscle mass]], [[Vitamin D]], [[Dopamine]], [[Strength training]], [[Inflammation]], [[Menopause]], [[Alzheimer's disease]], [[Omega-3]], [[Exercise]], [[VO2 max]], [[Gut microbiome]], [[Bone density]], [[Dementia]], [[Circadian rhythm]], [[Ketogenic diet]], [[Hypertrophy]], [[Discipline]], [[Habit formation]], [[Healthspan]], [[Alcohol]], [[Hormone replacement therapy]], [[Testosterone]], [[Social connection]], [[Grip strength]], [[Autophagy]], [[Caffeine]], [[PCOS]], [[Fasting]], [[Calorie deficit]], [[Weight loss]], [[Burnout]]
+[[Insulin resistance]], [[Sleep]], [[Creatine]], [[Intermittent fasting]], [[Protein]], [[Visceral fat]], [[Resistance training]], [[Sarcopenia]], [[Menopause]], [[Vitamin D]], [[Inflammation]], [[Muscle mass]], [[VO2 max]], [[Progressive overload]], [[Omega-3]], [[Alzheimer's disease]], [[Circadian rhythm]], [[Dopamine]], [[Strength training]], [[Gut microbiome]], [[Testosterone]], [[Bone density]], [[Dementia]], [[Ketogenic diet]], [[Exercise]], [[Sedentary behavior]], [[Estrogen]], [[Hormone replacement therapy]], [[Hypertrophy]], [[Weight loss]], [[Sleep apnea]], [[Continuous glucose monitor]], [[Discipline]], [[Habit formation]], [[Healthspan]], [[Alcohol]], [[Zone 2 training]], [[Menstrual cycle]], [[Hippocampus]], [[BDNF]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 - [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]]
+- [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]]
+- [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
+- [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
 - [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
 - [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
 - [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]

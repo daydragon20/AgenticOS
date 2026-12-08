@@ -172,3 +172,10 @@ Hormonen maken ons wie we zijn, dus wie ze verandert, verandert de persoon. Horm
 
 ## Concepten
 [[Hormonal contraception]], [[Estrogen]], [[Progestin]], [[Testosterone]], [[Menstrual cycle]], [[Sex hormone binding globulin]], [[Libido]], [[Mate preferences]], [[Hypergamy]], [[Cortisol]], [[Depression]], [[Anxiety]], [[Adolescent brain development]], [[Muscle growth]], [[Copper IUD]], [[Fertility awareness method]], [[Bateman's principle]], [[Risk tolerance]], [[Intrasexual competition]], [[Immunocompetence]], [[Parental investment]], [[Father absence]], [[Sexual desire]], [[Testosterone in men]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Investeer actief in relaties]] *(4 afl.)*
+- [[Risicofactoren voor jongeren en psyche]] *(2 afl.)*
+- [[Andere partner bij blokkade]] *(2 afl.)*
+- [[Libido en de pil]] *(2 afl.)*
+- [[Medicatie en het jonge brein]] *(2 afl.)*

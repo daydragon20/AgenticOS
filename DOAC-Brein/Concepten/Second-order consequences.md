@@ -13,4 +13,4 @@ afleveringen: 1
 - Hard werken geeft kracht en kracht maakt dingen makkelijker. Eerste-orde gevolgen (eten wat je lekker vindt, niet sporten) hebben vaak tegengestelde tweede-orde gevolgen. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `58:31`
 
 ## Verwant
-[[Technology war]], [[Company culture]], [[Principles]], [[Radical open-mindedness]], [[Universal basic income]], [[Spirituality]], [[Diversification]], [[Pain plus reflection]], [[Geographic flexibility]], [[Hiring]], [[Meaningful work]], [[World order]], [[Radical transparency]], [[Idea meritocracy]], [[Community]]
+[[Autocracy]], [[Geographic flexibility]], [[Diversification]], [[Principles]], [[Technology war]], [[Transcendental meditation]], [[Radical open-mindedness]], [[Wealth gap]], [[Idea meritocracy]], [[Pain plus reflection]], [[Subconscious mind]], [[Leverage]], [[Geopolitics]], [[Meaningful work]], [[Universal basic income]]

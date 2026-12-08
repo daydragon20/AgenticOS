@@ -159,3 +159,10 @@ Steven beantwoordt vijf luisterersvragen over ondernemen en persoonlijke groei. 
 
 ## Concepten
 [[Focus]], [[Someday shelf]], [[Sprints]], [[Self-belief]], [[Resilience]], [[Product-market fit]], [[Humility]], [[Ego]], [[Pivot]], [[Self-awareness]], [[Imposter syndrome]], [[Comfort zone]], [[Interpretation]], [[Empathy]], [[Mentorship]], [[Cold outreach]], [[Marginal gains]], [[Validation]], [[Motivation]], [[Purpose]], [[Sales]], [[Delegation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Imposter syndrome als groei]] *(3 afl.)*
+- [[Bereid je voor op de slechtste dag]] *(2 afl.)*
+- [[Smal beginnen, goed worden]] *(2 afl.)*
+- [[Ben jij de juiste persoon]] *(2 afl.)*
+- [[Mentor per levensgebied]] *(2 afl.)*

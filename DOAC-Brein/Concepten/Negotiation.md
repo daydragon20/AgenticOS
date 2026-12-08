@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 19
+afleveringen: 21
 ---
 # Negotiation
 
-*Komt voor in 19 aflevering(en).*
+*Komt voor in 21 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zet jezelf in de sterkst mogelijke onderhandelingspositie met een bijgewerkt cv, alternatieven en een concreet voorstel. — [[0113 - Jordan Peterson How To Become The Person You’ve Always Wanted To Be]]
@@ -18,6 +18,8 @@ afleveringen: 19
 - Effectieve communicatie met een doel; het gaat vooral om face time en controle over het tempo. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]]
 - Begin hoog in onderhandeling; zijn eerste prijs werd meteen geaccepteerd. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
 - Stilte aanhouden in onderhandelingen leidt ertoe dat de andere partij zijn prijs prijsgeeft. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
+- Angstige onderhandelaars maken eerder concessies of vertrekken te vroeg; BATNA versterken helpt. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]]
+- Luisteren wat de ander als winst ziet en stilte als wapen gebruiken om win-win te vinden. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]]
 - Onderhandelen met donkere persoonlijkheden: win-wins, andere motivatie dan de jouwe, bij voorkeur via tekst. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 
 ## Advies
@@ -46,6 +48,9 @@ afleveringen: 19
 - **Streef in onderhandelingen naar psychologisch comfort.** — De ander moet ermee kunnen leven en kunnen rapporteren dat dit het beste was dat hij kon bereiken. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:59:54`
 - **Begin hoog in een onderhandeling over je gage.** — Hij had meer kunnen krijgen als hij hoger had ingezet. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `53:36`
 - **Luister tweederde van de tijd en praat eenderde.** — Je krijgt informatie die je anders niet krijgt, zoals een minimumprijs. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `19:05`
+- **Versterk je BATNA voor je opslag vraagt.** — Persoonlijke macht voorkomt dat je concessies doet. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `20:33`
+- **Wees waardevol en onmisbaar in plaats van te eisen.** — Dan komt de opslag vaak vanzelf. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `22:05`
+- **Ontdek wat de ander wil voordat je onderhandelt.** — Mensen vullen stilte; wat voor hen winst is kan voor jou weinig kosten. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `35:56`
 - **Zoek een win-win en koppel gewenst gedrag aan wat hen motiveert.** — Ze zijn harteloos, dus empathie motiveert niet; andere beloningen wel. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:26:11`
 - **Onderhandel schriftelijk met mensen met donkere trekken.** — Face-to-face wist hun charisma je oordeel en leverde hen betere uitkomsten; schrift geeft bedenktijd, bewijs en afstand bij geweldsrisico. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:35:32`
 
@@ -95,6 +100,12 @@ afleveringen: 19
 - Psychologisch comfort creëren begint fysiek en fysiologisch (iets te drinken aanbieden, stilte, gedimd licht) en daarna cognitief; in onderhandelingen helpt het als beide kanten hun verhaal kunnen doen en je incrementele afspraken maakt (bijvoorbeeld herzien na 3 maanden). — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `2:00:26`
 - Veel luisteren en weinig praten (2/3 luisteren, 1/3 praten) levert informatie op die je anders niet krijgt. Stilte in een onderhandeling zorgde ervoor dat de tegenpartij na ongeveer 90 seconden zijn minimale prijs prijsgaf. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `19:35`
 - Trump onderhandelt volgens Weinstein bewust niet transparant: onderhandelen is belangrijker dan transparantie, je laat de ander niet weten hoe groot de stok of wortel is. — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `01:25:15`
+- Angstige onderhandelaars verlaten het gesprek te vroeg of doen te veel concessies om het ongemak te verlichten. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `14:22`
+- De meeste mensen zijn voor en tijdens onderhandelingen angstig; een groot voordeel van een onderhandelcursus is simpelweg herhalingen, die het comfortabeler maken. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `19:00`
+- Opslag vragen werkt het best met sterke persoonlijke macht: een ander aanbod, de juiste persoon, weten of het bedrijf budget heeft en een overtuigende reden. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `20:33`
+- Ze gebruikte de angst dat mensen haar zouden onderschatten als motivatie en kracht tegen hen in onderhandelingen. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `34:54`
+- In onderhandelingen is het belangrijk te weten wat de ander wil. Dat kan soms weinig kosten maar maakt de ander zeer tevreden. Luisteren is belangrijker dan praten en stilte is een wapen. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `35:56`
+- Veel van haar beste deals kwamen voort uit echte relaties; bij partnerschappen willen beide partijen dat de ander wint. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `36:58`
 - Mensen met hoge trekken zijn gemotiveerd door geld, macht en status, niet door empathie; gedrag verbetert als je het daaraan koppelt. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:26:11`
 - Onderhandelen met iemand met hoge trekken in persoon leverde die persoon een veel beter deal op voor concertkaartjes, maar niet over tekst; tekst verwijdert charisma, geeft bedenktijd, een schriftelijk bewijs tegen gaslighting en fysieke afstand bij gevaar. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:35:32`
 - Een groot contract (7,7 miljard dollar met Paramount) betekent niet dat je het gemaakt hebt: het vereist dat je waarde toevoegt aan de partner, zodat je daarna nog meer kunt krijgen. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `32:08`
@@ -111,4 +122,4 @@ afleveringen: 19
 - **Zeven regels voor omgang met donkere persoonlijkheden**: Leg duidelijke grenzen vast en maak regels expliciet → Geef hen geen macht over anderen → Zoek win-wins en gebruik wat hen motiveert (geld, status) → Gebruik de wortel (beloning), niet de stok (straf) → Benadruk jullie gemeenschappelijke identiteit voor feedback → Word detective: zoek ontbrekende verifieerbare details, vooral denkinspanning → Vermijd face-to-face onderhandelen, kies tekst — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:16:17`
 
 ## Verwant
-[[Leadership]], [[Happiness]], [[Resilience]], [[Entrepreneurship]], [[Trauma]], [[Authenticity]], [[Parenting]], [[Communication]], [[Active listening]], [[Purpose]], [[Empathy]], [[Anxiety]], [[Self-awareness]], [[Confidence]], [[Motivation]]
+[[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Happiness]], [[Parenting]], [[Authenticity]], [[Self-awareness]], [[Trauma]], [[Communication]], [[Active listening]], [[Purpose]], [[Anxiety]], [[Empathy]], [[Work-life balance]], [[Confidence]]

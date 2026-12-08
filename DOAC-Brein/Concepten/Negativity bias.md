@@ -53,4 +53,4 @@ afleveringen: 12
 - **Vermijdend-gehecht protocol**: Merk de trigger (de ander blijft slapen). → Herken deactiverende gedachten over gebreken. → Vraag duidelijk om wat je nodig hebt. → Noem vijf positieve dingen over de ander. → Oefen op iemand vertrouwen en zelfregulatie. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `13:00`
 
 ## Verwant
-[[Grief]], [[Gratitude]], [[Happiness]], [[Social media]], [[Resilience]], [[Dopamine]], [[Anxiety]], [[Neuroplasticity]], [[Mindfulness]], [[Relationships]], [[Creativity]], [[Exercise]], [[Purpose]], [[Trauma]], [[Vulnerability]]
+[[Grief]], [[Happiness]], [[Gratitude]], [[Social media]], [[Resilience]], [[Anxiety]], [[Dopamine]], [[Relationships]], [[Mindfulness]], [[Neuroplasticity]], [[Creativity]], [[Exercise]], [[Purpose]], [[Trauma]], [[Vulnerability]]

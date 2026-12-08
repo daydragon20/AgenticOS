@@ -192,3 +192,23 @@ Professor Green vertelt hoe zijn problemen niet uit één moment kwamen maar uit
 
 ## Concepten
 [[Cumulative trauma]], [[Intergenerational trauma]], [[Resilience]], [[Therapy]], [[Self-awareness]], [[Defensiveness]], [[Anxiety]], [[Gut-brain axis]], [[Gut health]], [[Closure]], [[Resentment]], [[Catastrophizing]], [[Moving goalposts]], [[Mindfulness]], [[Boundaries]], [[Self-diagnosis]], [[Depression]], [[Suicide]], [[Friendship]], [[Accountability]], [[Curiosity]], [[Gut microbiome]], [[Wellness culture]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*
+- [[Vergeven voor jezelf]] *(7 afl.)*
+- [[Arrival fallacy]] *(7 afl.)*
+- [[Angst herduiden en kalmeren]] *(5 afl.)*
+- [[Vertrouwen zorgvuldig delen]] *(5 afl.)*
+- [[Verdriet toestaan zonder opvrolijken]] *(5 afl.)*
+- [[Voorzichtig met wie je toelaat]] *(4 afl.)*
+- [[Leren van en met anderen]] *(3 afl.)*
+- [[Mensen die je tegenspreken]] *(3 afl.)*
+- [[Proactief zorgen voor je darmen]] *(3 afl.)*
+- [[Niet wachten op crisis]] *(3 afl.)*
+- [[Therapie als preventie]] *(2 afl.)*
+- [[Beweging, voeding en gesprek]] *(2 afl.)*
+- [[Aanwezig zijn en signalen volgen]] *(2 afl.)*
+- [[Zelfzorg en aanwezig zijn]] *(2 afl.)*
+- [[Een grensoverschrijding bespreken]] *(2 afl.)*
+- [[Overlabelen en zelfdiagnose]] *(2 afl.)*
+- [[Eerlijk gesprek ontwijken kwetst]] *(2 afl.)*

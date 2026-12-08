@@ -20,4 +20,4 @@ afleveringen: 1
 - Steven realiseert zich dat hij onbeperkt verlof steeds wilde afschaffen vanwege hooguit drie à vier mensen die het misbruiken. Randolph: ontsla die paar en haal de vangrails voor de rest weg; het maakt dat de andere 97 daar willen werken. Het moet wel passen bij hoe je het bedrijf wilt laten voelen. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:50:33`
 
 ## Verwant
-[[Creativity]], [[Experimentation]], [[Company culture]], [[Layoffs]], [[Subscription model]], [[Marriage]], [[Mentorship]], [[Validation hack]], [[Work-life balance]], [[Innovator's dilemma]], [[Ego]], [[Sunk cost fallacy]], [[Loss aversion]], [[Peak-end rule]], [[Founder-CEO transition]]
+[[Direct response marketing]], [[Mentorship]], [[Timing]], [[Product-market fit]], [[Work-life balance]], [[Marriage]], [[Sunk cost fallacy]], [[Peak-end rule]], [[Loss aversion]], [[Empathy]], [[Experimentation]], [[Ego]], [[Layoffs]], [[Subscription model]], [[Hard work]]

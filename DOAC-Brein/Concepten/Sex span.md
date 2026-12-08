@@ -19,4 +19,4 @@ afleveringen: 1
 - **Leefstijlprotocol voor seksuele functie**: Slaap 7 tot 8 uur per nacht → Beweeg ongeveer 160 minuten per week met verhoogde hartslag, bijvoorbeeld 4 x 40 minuten, minstens 6 maanden → Eet mediterraan: veel groente, fruit, peulvruchten, vis; weinig rood vlees en zoetigheid → Verlaag stress (cortisol) en blijf aandacht voor je partner houden → Val 10 tot 15 procent af bij overgewicht — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `55:50`
 
 ## Verwant
-[[Dopamine]], [[Serotonin]], [[Hormone replacement therapy]], [[Testosterone]], [[Erectile dysfunction]], [[Endothelium]], [[Exercise]], [[Obesity]], [[Female sexual dysfunction]], [[Libido]], [[Performance anxiety]], [[Testosterone replacement therapy]], [[Mediterranean diet]], [[Menopause]], [[Pornography]]
+[[Mediterranean diet]], [[Sex therapy]], [[Performance anxiety]], [[Premature ejaculation]], [[Stress]], [[Menopause]], [[Female sexual dysfunction]], [[Cardiovascular disease]], [[Testosterone]], [[Male infertility]], [[Testosterone replacement therapy]], [[Hormone replacement therapy]], [[Dopamine]], [[Endothelium]], [[Semen analysis]]

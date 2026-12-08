@@ -19,4 +19,4 @@ afleveringen: 1
 - Gandhi en Martin Luther King waren bij oprechte overtuiging ook briljante strategen: Gandhi's Zoutmars richtte zich op het liberale Engelse publiek via krantenfoto's; King koos bewust voor kinderen in de mars om de brute politiereactie op televisie zichtbaar te maken. — [[0232 - Robert Greene How To Seduce Anyone, Build Confidence & Become Powerful]] `28:39`
 
 ## Verwant
-[[Attachment style]], [[Impression management]], [[Creativity]], [[Vulnerability]], [[Acceptance]], [[Depression]], [[Seduction]], [[Neuroplasticity]], [[Gratitude]], [[Self-control]], [[Deep observation]], [[Meditation]], [[Life's task]], [[Dating]], [[Human nature]]
+[[Meditation]], [[Life's task]], [[Deep observation]], [[Attachment style]], [[Learning by doing]], [[Self-control]], [[Vulnerability]], [[Charisma]], [[Shadow]], [[Confidence]], [[Rejection]], [[Seduction]], [[Neuroplasticity]], [[Empathy]], [[Mastery]]

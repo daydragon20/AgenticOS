@@ -17,4 +17,4 @@ afleveringen: 1
 - De telesales-medewerkers die bestellingen aannamen, wist wat de vraag was; hij vroeg hen dagelijks wat er speelde en vond zo Robson & Jerome. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `53:20`
 
 ## Verwant
-[[Responsibility]], [[Creativity]], [[Depression]], [[Television]], [[Persuasion]], [[Courage]], [[Rehabilitation]], [[Negotiation]], [[Sunk cost]], [[Authenticity]], [[Fame]], [[Workaholism]], [[Curiosity]], [[Mentorship]], [[Teamwork]]
+[[Parenting]], [[Consumer perspective]], [[Courage]], [[Talent scouting]], [[Passion]], [[Emotions]], [[Mentorship]], [[Patience]], [[Curiosity]], [[Teamwork]], [[Persistence]], [[Differentiation]], [[Music industry]], [[Politeness]], [[Work-life balance]]

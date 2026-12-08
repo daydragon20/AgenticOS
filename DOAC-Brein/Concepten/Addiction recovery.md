@@ -10,4 +10,4 @@ afleveringen: 1
 - McLeod's herstel van drank en drugs, met 12-stappenprogramma, als levensfundament. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
 
 ## Verwant
-[[Marketplace liquidity]], [[Vulnerability]], [[Matchmaking]], [[Company culture]], [[Authenticity]], [[Loneliness]], [[Hiring]], [[Word of mouth]], [[Mental model]], [[Failure]], [[Social media]], [[Gen Z]], [[First principles thinking]], [[Product-market fit]], [[North Star metric]]
+[[Gen Z]], [[Marketplace liquidity]], [[Matchmaking]], [[Loneliness]], [[Vulnerability]], [[Product-market fit]], [[Decision-making]], [[Word of mouth]], [[Failure]], [[Authenticity]], [[Mental model]], [[Social media]], [[Empathy]], [[Artificial intelligence]], [[Company culture]]

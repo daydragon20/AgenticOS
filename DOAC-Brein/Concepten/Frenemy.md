@@ -16,4 +16,4 @@ afleveringen: 1
 - Frenemies zijn mensen die uit jaloezie je vriend worden om je te kunnen schaden; vaak haasten ze zich om beste vrienden te worden, en je eerste reactie is jezelf de schuld te geven. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `1:01:46`
 
 ## Verwant
-[[Amor fati]], [[Sense of urgency]], [[Purpose]], [[Death ground strategy]], [[Reinvention]], [[Emotional contagion]], [[Emotional regulation]], [[Critical thinking]], [[Envy]], [[Micro-expression]], [[Body language]], [[Narcissism]], [[Confidence]], [[The sublime]], [[Mortality]]
+[[Politics]], [[Self-awareness]], [[Strategy]], [[Purpose]], [[Reinvention]], [[Confidence]], [[Shadow self]], [[Stoicism]], [[Emotional regulation]], [[Emotional contagion]], [[The sublime]], [[Envy]], [[Mastery]], [[Micro-expression]], [[Schadenfreude]]

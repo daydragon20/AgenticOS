@@ -171,3 +171,18 @@ Bear Grylls betoogt dat veerkracht geen aangeboren talent is maar een spier die 
 
 ## Concepten
 [[Resilience]], [[Confidence]], [[Imposter syndrome]], [[Do your best]], [[Comfort zone]], [[Cold exposure]], [[Vulnerability]], [[Gratitude]], [[Self-worth]], [[Fame]], [[Work-life balance]], [[Mental health]], [[Faith]], [[Grief]], [[Adaptability]], [[Leadership]], [[Friendship]], [[Outdoors]], [[Authenticity]], [[Success]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Onzekerheid versus wat je wilt]] *(4 afl.)*
+- [[Intuitie oefenen in kleine keuzes]] *(4 afl.)*
+- [[Meer geven als anderen opgeven]] *(2 afl.)*
+- [[Dagelijkse wilskracht trainen]] *(2 afl.)*
+- [[Zeg dat je van ze houdt]] *(3 afl.)*
+- [[Mensen richten en delegeren]] *(2 afl.)*
+- [[Zelfwaarde op roem bouwen]] *(3 afl.)*
+- [[Delegeren en je beste zelf bewaren]] *(2 afl.)*
+- [[Fouten niet verbergen]] *(2 afl.)*
+- [[Vooruit blijven bewegen]] *(2 afl.)*
+- [[Tien seconden en minuten]] *(2 afl.)*
+- [[Zout niet schrappen]] *(2 afl.)*
+- [[Investeer in wat je zou missen]] *(2 afl.)*

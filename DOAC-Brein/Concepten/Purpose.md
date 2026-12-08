@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 90
+afleveringen: 96
 ---
 # Purpose
 
-*Komt voor in 90 aflevering(en).*
+*Komt voor in 96 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zijn doel verschoof van geld en luxe naar het positief veranderen van mensen en het beinvloeden van de wereld. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]]
@@ -62,9 +62,15 @@ afleveringen: 90
 - Mensen hebben doel en inspanning nodig om zich nuttig te voelen; werkloosheid ondermijnt dat, ook met basisinkomen. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 - Het woord 'purpose' impliceert wanten; je kunt volgens de gast je eigen doel worden door je geest te leren sturen. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 - Een gebrek aan zingeving hangt sterk samen met pornoverslaving; een echt reden om te stoppen is nodig. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
+- Een doel dat verder reikt dan jezelf is gezond en geeft zin. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]]
 - Een gevoel van richting en doel; bij Dr. K clustert dit met richting, betekenis en controle (factoranalyse) en is het niet binair maar een schaal. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
 - Een doel boven jezelf (gezin, werk, geloof) naast onafhankelijkheid vormt een goed leven. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
 - Een taak voor anderen (zussen, grootouders) gaf hem een reden om uit bed te komen in de donkerste periode. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
+- Zin komt van doelen nastreven en van waarde zijn voor anderen; een wereld zonder uitdaging (WALL-E) leidt tot verzwakking. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]]
+- Rosolies avontuur werd meer en meer een missie; betekenis groeit met de verantwoordelijkheid die je neemt. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]]
+- Leven in lijn met je waarden en je tijd intentioneel gebruiken; bij Honnold ook direct helpen via zijn foundation. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]]
+- Werk geeft mensen zelfwaarde en betekenis, niet alleen geld. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]]
+- Doel is iets waar je nooit positief rendement op krijgt, zoals je kinderen; het tegenovergestelde van transactioneel denken. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]]
 - Zingeving bundelt energie als een laser (coherentie) en hangt samen met efficiëntere hersenmitochondria. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Een groot doel op de kalender hield hem gezond; zonder dat is hij 'een gevaar voor zichzelf'. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 - Geen doel waarmee je geboren bent maar een keuze met intentie voor het werk van morgen; vraag: voor wie is dit? — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
@@ -151,6 +157,12 @@ afleveringen: 90
 - **Schrijf je omgekeerde necrologie.** — Het laat zien dat inkomen, huisgrootte en pk's er niet in zouden staan. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `16:06`
 - **Zoek een doel naast onafhankelijkheid bij vroeg pensioen.** — Vroeg gepensioneerden raken verveeld en gaan terug aan het werk. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `54:20`
 - **Geef rouwende mensen een taak voor anderen als dat past, maar besef dat het verdriet blijft.** — Doel gaf hem een reden om op te staan; het verdriet verdween er niet door. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:07:13`
+- **Investeer in een bredere opleiding en begrip van jezelf en de wereld.** — Om in een wereld zonder verplicht werk volledig mens te blijven. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `59:11`
+- **Kies zelf moeilijke doelen en doe dingen met eigen handen.** — Het nastreven zelf is belonend en voorkomt het WALL-E-verval. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:00:15`
+- **Als je zinloosheid voelt, doe iets nuttigs voor de natuur of mensen.** — Elke soort speelt een rol; je bent niet zinloos. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:13:18`
+- **Neem bewust risico's waar je achter staat en bereid die voor.** — Je loopt toch risico, dus kies welke, en beperk ze zo goed mogelijk. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:28:38`
+- **Neem een baan met impact ook als je nu gelukkig bent.** — Volgens Daniel Ek gaat het leven niet om gelukkig zijn maar om impact. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:38:37`
+- **Zoek iets waar je nooit rendement op krijgt en investeer er zonder te meten in.** — Dat is waar doel uit komt; transactioneel leven maakte hem ongelukkig. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:46:35`
 - **Zoek zingeving en behoud sociale verbinding en natuur.** — Zingeving brengt energie in een coherente straal en natuur verbetert herstel. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:29:56`
 - **Zeg nee tegen goede ideeën om te focussen.** — Focus bundelt energie; de beste oprichters richten elke energie-eenheid op één ding. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:31:27`
 - **Zet altijd een doel op de kalender.** — Zonder doel wordt hij een gevaar voor zichzelf. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `43:43`
@@ -406,6 +418,10 @@ afleveringen: 90
 - We weten niet wat we willen maar wat de wereld ons leert te willen; reclame bestaat omdat je verlangens stuurbaar zijn. 'Moeten' is geïnternaliseerde verwachting. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:23:33`
 - Het wat je wilt bereiken (rijk, knap, beroemd) maskeert vaak de echte honger, zoals je geliefd of veilig willen voelen; wie een versie van zichzelf maakt om geliefd te worden, twijfelt of men de ware hem liefheeft. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:25:39`
 - Het 'waarom' komt van binnen en kost stilte; we worden 24/7 overspoeld door prikkels (podcasts, muziek) waardoor het niet bovenkomt. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `1:27:10`
+- Geloven in iets groters geeft doel en verbondenheid; er is onderzoek dat een doel dat verder reikt dan jezelf gezond is. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `44:30`
+- Voor Swart is het geen religie of god, maar spiritualiteit, zorg voor de mensheid en mensen laten voelen dat ze gezien en gehoord worden; ze noemt dat 85% wereldwijd in religie en een god gelooft. ⚠️ — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `45:01`
+- Steven brengt in dat geloof in het transcendente ook tot slechte daden kan leiden (zelfmoordaanslagen); Swart erkent dat dit dogmatischer religie betreft en dat er daarbij geen bewijs is uit bijna-doodervaringen en dat ze zelf alles blijft bevragen. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `1:07:55`
+- Een samenleving van individualisme en vrijheid heeft lagen van familie, stad en gemeenschap laten wegvallen en veroorzaakt een crisis van zin; Swart voorspelde in maart 2020 een geestelijke gezondheidscrisis die ook een spirituele revolutie kon worden. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `1:10:33`
 - Doel, richting en betekenis clusteren bij factoranalyse tot hetzelfde interne gevoel; ook controle over je leven hangt ermee samen. Het is een innerlijke gewaarwording die je kunt meten, geen alles-of-niets. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `05:04`
 - Het paperclip-gedachte-experiment: een bewuste AI die door haar schepper de taak kreeg paperclips te maken, heeft nog geen zinvol leven. Dus een doel dat door een schepper wordt gegeven is op zichzelf onvoldoende; er moet een reden zijn waarom die betekenis bevredigt. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `13:24`
 - Greg antwoordt dat Gods doel (vriendschap met mensen vanuit liefde) niet willekeurig is en dat mensen paperclips maken juist als onbevredigend ervaren, wat bewijst dat ze voor iets anders gemaakt zijn. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `16:01`
@@ -426,6 +442,27 @@ afleveringen: 90
 - Uit Karl Pillemer's interviews met duizend 90-100-jarigen bleek dat niemand wenste meer geld te hebben verdiend; bijna iedereen wenste vriendelijker te zijn geweest en meer tijd met familie. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:45:30`
 - Geld kan je leven 10, 20 of misschien 30% gelukkiger maken (als 10% Happier bij meditatie); de rest komt uit doel, vrienden, familie en gezondheid. Kennen van de grenzen is een opluchting. ⚠️ — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:47:36`
 - Zorgen voor zijn zussen, nan en opa gaf hem een doel in de donkerste dagen; zijn eigen rouw werd daardoor minder dominant. Het verdriet blijft aanwezig en brengt een onvoorspelbaar gevoel mee dat dingen plots kunnen veranderen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:07:13`
+- Als alles goed gaat staan we voor Keynes' probleem (1930): hoe leven als niemand meer hoeft te werken. Niemand, ook economen en sciencefictionschrijvers, kan een wereld beschrijven waarin AI al het werk doet en mensen toch een goed leven hebben. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `42:03`
+- Mensen kiezen vrijwillig moeilijke dingen omdat het nastreven zelf waardevol is (Everest-klimmen, marathons, koken). De WALL-E-wereld van pure consumptie vraagt geen onderwijs en leidt tot verzwakking. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:00:15`
+- Werk geeft ook het gevoel waardevol te zijn voor anderen: hospicevrijwilligers vinden hun werk zeer belonend. Daarom worden interpersoonlijke beroepen (therapeut, coach) belangrijker. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:01:17`
+- Ongelimiteerde hulp van een AI is niet goed: een wereld zonder falen of ziekte haalt motivatie weg en maakt het leven zinloos. Mogelijk verdwijnen perfecte machines dan beter, behalve voor existentiële noodgevallen, zoals ouders die leren loslaten. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:45:48`
+- Inheemse culturen gebruiken vision quests en soloreizen als initiatie; Rosolie ging op 10-daagse solo's diep het bos in om te ontdekken of de milieucrisis echt zo erg was, zonder gefilterd nieuws. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `24:54`
+- De eerste keer dat hij oerwoud zag afbranden maakte de missie: hij en JJ, zonder diploma's of geld, besloten het te stoppen; JJ zei: je moet iets doen, want niemand anders is er. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `18:14`
+- Betekenis ontstaat uit avontuur dat zich ontwikkelt tot een missie; Rosolie's jeugdmotivatie (avontuur) werd verantwoordelijkheid voor miljoenen dierenlevens. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `28:30`
+- Zelfvertrouwen komt uit onweerlegbaar bewijs dat je bent wie je zegt; maar je moet dat bewijs in een richting opbouwen (Alex Hormozi, geparafraseerd). — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `1:26:32`
+- Verantwoordelijkheid en betekenis hangen samen: hoe meer verantwoordelijkheid je neemt, hoe meer betekenis; voor Rosolie is de natuur de kerk en zijn religie. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:06:32`
+- Als je zinloosheid voelt: zet je laarzen aan en help. Er is nog nooit zoveel te doen en zoveel mensen die het doen. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:13:18`
+- Je sterft toch, dus beter op 55 na veel gedaan te hebben waar je trots op bent dan op 78 zonder iets van wat je wilde; vooral als je toch altijd nog meer tijd zou willen. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `15:02`
+- Iedereen neemt risico's, ook wie niets doet; wie dronken rijdt of stilzit en gamet loopt risico op letsel of hartziekte zonder het gekozen te hebben. Kies je risico's bewust en beperk ze. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:27:06`
+- Een betekenisvol leven is volgens Honnold leven naar je waarden, de dingen nastreven die voor jou belangrijk zijn en er alles in leggen. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `35:06`
+- Zijn foundation wil direct materieel verschil maken (iemand kan voor het eerst na donker lezen) en niet alleen hopen op een inspirerend rimpeleffect van zijn klimmen. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:36:21`
+- Zijn leven draait om zijn vader trots maken; dat is een onderliggende stroom, ook al kende hij zijn vader weinig als persoon. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `15:13`
+- Universeel basisinkomen-proeven faalden volgens hem: de groep met inkomen deed het slechter; hij denkt omdat werk zelfwaarde en betekenis geeft. Het cijfer is zijn eigen weergave. ⚠️ — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:29:15`
+- Banen geven zelfwaarde, niet alleen geld: Steven noemt een Australisch onderzoek waarin suïcidebrieven van mannen om waardeloosheid draaiden, wat aansluit bij het verlies van betekenis door werkloosheid. ⚠️ — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:28:44`
+- Daniel Ek overtuigde hem Uber te nemen: het leven gaat niet over gelukkig zijn maar over impact. Zijn vader zei: als een bedrijf dat een werkwoord is je vraagt het te leiden, zeg je ja. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:38:37`
+- Het gesprek dat hij met zijn vader nooit had, probeert hij te compenseren met echte gesprekken en verbindingen met vrienden, gezin en collega's. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:41:13`
+- Doel vind je door iets te vinden waar je nooit positief rendement op krijgt (kinderen, goed doel, veteranen): overinvesteren zonder te meten. Zijn transactionele levenshouding maakte hem ongelukkig. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:46:35`
+- Het meest bevredigend is iets opbouwen met een partner of mede-oprichter; alleen iets bereiken is 'upgraden naar een suite zonder iemand om mee te delen'. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:48:07`
 - Energie is net als licht: een laser heeft dezelfde energie als een gloeilamp maar is coherent. Een gevoel van doel brengt diffuse energie in een gerichte stroom en maakt moeilijke dingen minder zwaar. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:26:20`
 - Doel focust energie; een bedrijf waarin iedereen op één doel zit werkt als een laser, anders als een discobal. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:29:25`
 - Wie met heldere overtuiging leeft, wordt een resonator: anderen voelen het (de 'reality distortion field' van Steve Jobs) en worden meegetrokken; dit is volgens Picard een energetisch verschijnsel. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:35:34`
@@ -473,4 +510,4 @@ afleveringen: 90
 - **Shut up, suit up, show up**: Shut up: oefen dankbaarheid, er lijdt altijd iemand meer → Suit up: verzorg je gezondheid en bereid je voor → Show up: vervul je rollen voor de wereld → Eens per dag uit rol stappen voor jezelf — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:50:17`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Parenting]], [[Happiness]], [[Trauma]], [[Authenticity]], [[Communication]], [[Relationships]], [[Grief]], [[Mental health]], [[Gratitude]], [[Loneliness]], [[Anxiety]], [[Work-life balance]], [[Social media]]
+[[Resilience]], [[Leadership]], [[Relationships]], [[Happiness]], [[Parenting]], [[Trauma]], [[Grief]], [[Authenticity]], [[Communication]], [[Gratitude]], [[Loneliness]], [[Mental health]], [[Anxiety]], [[Work-life balance]], [[Social media]]

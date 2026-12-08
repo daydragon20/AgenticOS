@@ -25,4 +25,4 @@ afleveringen: 3
 - Statines verlagen LDL, maar bij 20-30% geven ze spierverlies, diabetes door mitochondriale dysfunctie, vergeetachtigheid en leverproblemen; het blijft de vraag of ze het aantal events verlagen. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:37:52`
 
 ## Verwant
-[[Insulin resistance]], [[Fasting]], [[Exercise]], [[Chronic inflammation]], [[Cholesterol]], [[Sleep]], [[Gut microbiome]], [[Inflammation]], [[Breathwork]], [[COVID-19 vaccine]], [[Conflict of interest]], [[Social connection]], [[Relative risk reduction]], [[Added sugar]], [[Meditation]]
+[[Insulin resistance]], [[Fasting]], [[Chronic inflammation]], [[Cholesterol]], [[Exercise]], [[Sleep]], [[Inflammation]], [[Gut microbiome]], [[Mediterranean diet]], [[Meditation]], [[Stress]], [[Saturated fat]], [[Added sugar]], [[Informed consent]], [[Loneliness]]

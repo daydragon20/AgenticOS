@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 15
 ---
 # Muscle mass
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Spiermassa bepaalt hoe gezond je oud wordt, los van je gewicht. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -18,6 +18,8 @@ afleveringen: 13
 - Skeletspier is metabolisch actief, scheidt hormonen af en neemt glucose op via mitochondriën. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
 - Spiermassa als maat van kracht en als opslag en buffer voor glucose. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
 - Spiermassa blijft behouden of groeit met keto zolang je weerstandstraining, eiwit en genoeg calorieen hebt. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
+- Spier is een metabool orgaan dat glucose verbruikt, de hersenen beschermt en vrouwen na het verdwijnen van oestrogeen grotendeels beschermt. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
+- Spieren zijn de grootste glucoseverbruiker; meer spier betekent betere glucose- en insulinecontrole. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]]
 - Spier opbouwen (in plaats van gewicht verliezen) is het hoofddoel; ze noemt het 'winnen in plaats van verliezen'. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
 ## Advies
@@ -35,6 +37,9 @@ afleveringen: 13
 - **Eet circa 1 gram eiwit per pond lichaamsgewicht, desnoods verdeeld over 4 porties of met shakes.** — Nodig voor spieropbouw, vooral bij wie moeilijk aankomt. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:26:35`
 - **Train minimaal 10, bij voorkeur ± 20 sets per week per spiergroep dicht bij falen.** — Anders is er geen trainingsprikkel. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:25:02`
 - **Train hard met weerstand en eet voldoende eiwit en calorieën als je spier wilt opbouwen, ook op keto.** — Een calorietekort kost ook spier; keto op zich schaadt spier niet. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:02:27`
+- **Eet genoeg vet en calorieën tijdens keto om spier te behouden.** — Te weinig calorieën laat het lichaam spier omzetten in glucose voor het brein. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:53:40`
+- **Kies beweging die je volhoudt, en geef voorrang aan spierversterkende training.** — Spier neemt glucose op zonder insuline tijdens contractie, en meer spier verbetert glucosecontrole. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:19:35`
+- **Gebruik GLP-1-medicijnen alleen als hulpmiddel met de laagste effectieve dosis, naast eiwit, vet en krachttraining.** — Het medicijn verlaagt cravings maar kost lean mass; je moet de eetgewoonten leren. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:33:37`
 - **Ga niet voor een kleiner getal maar voor meer spier, bot en pees/band-capaciteit.** — Skinny fat (TOFI) vrouwen verliezen bot en spier door angst voor gewichten en lage calorieën. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `13:00`
 - **Til zwaar of dicht bij falen; wees niet bang om bulky te worden.** — 97-98% van de vrouwen kan niet bulken. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `25:04`
 - **Doe ongeveer 10 sets per spiergroep per week, 1-3 herhalingen van falen.** — Dat is voldoende prikkel om te groeien en niet veel. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `35:57`
@@ -81,6 +86,22 @@ afleveringen: 13
 - In het eigen muisonderzoek vertraagden exogene ketonen de uitgezaaide kanker en beperkten ze het gewichtsverlies (cachexie), doordat spiermassa behouden bleef. Humane klinische studies zien minder spierafbraak. ⚠️ — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `58:49`
 - Keto verslechtert spiermassa niet; studies, onder meer van Jeff Volek, tonen behoud of opbouw, ook bij calorietekort. Snel gewichtsverlies in het begin is deels water- en natriumverlies via de nieren, geen spier. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:00:24`
 - Voor spieropbouw is hard weerstandstraining het belangrijkst, daarna eiwit en voldoende calorieën; een calorietekort kost ook spier. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:02:27`
+- Esthetiek (jong, klein, een getal op de weegschaal) heeft decennialang het advies gestuurd; het gevolg is een epidemie van osteoporose, frailty en dementie bij vrouwen. De boodschap verschuift naar sterk boven mager en voeding boven calorieën. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `04:41`
+- 'Skinny fat': klein zijn is niet lean zijn; iemand kan 50% lichaamsvet hebben en noch sterk noch metabool gezond zijn. De experts kijken naar vetpercentage en spiermassa, niet gewicht. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `30:40`
+- Spier en bot zijn endocriene organen: spier maakt irisine en praat met de hersenen voor nieuwe neuronen, bot praat met de hersenen over verzadiging, de pancreas en spier voor insuline en glucose. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `32:14`
+- Spier bestrijdt de insulineresistentie die ontstaat als oestrogeen wegvalt en voorkomt frailty; twee derde van de bewoners in verpleeghuizen is vrouw. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `32:45`
+- Spier opbouwen op 70 kan, maar het is veel moeilijker dan bij hoge oestrogeen; oestrogeen stimuleert spiereiwitsynthese en remt ontstekingsstoffen als IL-6 en TNF die spier en bot afbreken. De 'kritieke decade' is ongeveer 35-45. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `33:52`
+- Ontsteking werkt als ruis op een walkietalkie: de hersenen kunnen hormoonsignalen niet goed lezen. Spier opbouwen gebruikt glucose en verbetert insulinegevoeligheid; vooral belangrijk bij PCOS of endometriose waar de ontstekingslast hoger is. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `34:22`
+- Spier en eierstokken zijn de meest levensverlengende (geroprotectieve) organen bij vrouwen; de eierstokken hebben een houdbaarheidsdatum, dus later blijft vooral spier over. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `35:23`
+- Estrogeen bepaalt hoe strak myosine aan actine bindt; bij verlies ontstaat myosine-dysfunctie en minder kracht (grip, power) nog voor de lichaamssamenstelling verandert. Zwaar tillen compenseert dat via een neuromusculaire prikkel. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `46:18`
+- GLP-1-medicijnen verbranden geen vet maar verlagen eetlust, waardoor spier verloren kan gaan; zonder begeleiding, eiwit en krachttraining is spier- en botverlies een risico. Voor sommigen (PCOS, ernstige insulineresistentie, vruchtbaarheidstijdlijn) zijn ze een revolutie. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:27:14`
+- In de kliniek van een van de artsen is een GLP-1-consult een uur met risico's, eiwit, verplichte krachttraining en botdichtheidscontrole; ze stopt het recept als er te veel spier verloren gaat (10% als aanvaardbare grens). ⚠️ — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:31:20`
+- De RDA van 0,8 g eiwit per kg is een overlevingsdosis; voor actieve vrouwen is meer nodig. Een studie bij normaalgewichtige vrouwen met overtollig vet bracht 1,6 g/kg zonder training en deed in 12 weken hun lichaamssamenstelling herstellen; in de WHI hadden vrouwen boven 1,6 g/kg de laagste frailty-scores. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:41:16`
+- Nuchter trainen is bij vrouwen niet verstandig: zonder voedsel breekt het lichaam spier af voor aminozuren; vrouwen gebruiken al meer aminozuren dan mannen en de hypothalamus ziet lage bloedglucose als bedreiging. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:53:10`
+- In Bikmans lab verhoogde ketose de stofwisseling van buikvet driemaal, en ketonen maakten spiercellen bestendiger tegen schade. Ketonen werken als beschermer van spier en als ontstekingsremmer. ⚠️ — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:35:37`
+- Spierverlies tijdens keto komt volgens hem vaak door te weinig calorieën: als je te mager wordt om genoeg ketonen te maken, wordt spier afgebroken tot glucose voor het brein. Eet dan meer vet en voldoende eiwit. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:52:38`
+- Spieropbouwende training verbetert insulinegevoeligheid minuut per minuut meer dan aerobe training, want spieren zijn de grootste glucoseverbruiker en nemen glucose tijdens contractie op zonder insuline. Spierkracht voorspelt levensduur beter dan aerobe fitheid. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:19:35`
+- In de STEP-5-studie kwam ongeveer 40% van het gewichtsverlies met GLP-1-medicijnen uit vetvrije massa (spier en bot), per 6 pond vet 4 pond lean mass. Na stoppen (ongeveer 69% in het VK binnen twee jaar) komt vet terug maar spier en bot niet. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:26:22`
 - Het getal op de weegschaal is slechts je verhouding met de zwaartekracht. Waarde van vrouwen zit niet in kleiner worden; de gast wil de focus verleggen van verliezen naar winnen (spier, botdichtheid, pezen/banden). — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `03:36`
 - 97-98% van de vrouwen heeft de hormonale omgeving niet om te 'bulken'; mannen hebben 10-20 keer meer testosteron. Het gevoel van 'dikker' worden aan het begin is zwelling van de spier en een vetlaag erboven. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `25:34`
 - Spier opbouwen kan op meerdere manieren, niet alleen zwaar: meer volume, kortere rust (dichtheid) of dichter bij falen werken ook als progressieve overbelasting. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `30:15`
@@ -92,6 +113,8 @@ afleveringen: 13
 - **Zwaar tillen voor vrouwen in de overgang**: Samengestelde oefeningen: bench press, pull-down, squats, deadlifts → 4 sets van 4 herhalingen, progressief opbouwen → Accessoire oefeningen: biceps, triceps, lats, delts, 4 sets van 8 — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `1:51:02`
 - **Spieropbouw volgens Attia**: Minimaal 10, liefst ± 20 sets per week per spiergroep → 1-2 herhalingen in reserve per set → Reeksen van 7-12 herhalingen → Intensiteit, frequentie, oefeningkeuze en techniek controleren → 1 gram eiwit per pond lichaamsgewicht — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:25:02`
 - **Drie vragen bij een lichaamsscan**: Ben je metabolisch gezond? (bloedtest) → Ben je voldoende gespierd? (boven het 50e percentiel spiermassa) → Ben je overvoed? (vet en viscerale vet; viscerale vet onder het 10e percentiel) — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:22:27`
+- **Spier behouden tijdens keto**: Controleer ketonen met bloedtest zodat je weet of je in ketose zit → Drink extra water en zout → Eet genoeg calorieën uit vet en voldoende eiwit → Train met gewichten — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:51:04`
+- **GLP-1-medicijn als hulpmiddel**: Gebruik de laagste effectieve dosis → Pas macronutriënten toe: koolhydraten beperken, eiwit en vet prioriteit → Til gewichten → Verlaag de dosis en stop ten slotte — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:33:37`
 
 ## Verwant
-[[Intermittent fasting]], [[Insulin resistance]], [[Protein]], [[Sleep]], [[Sarcopenia]], [[Fiber]], [[Vitamin D]], [[Strength training]], [[Resistance training]], [[Dopamine]], [[Estrogen]], [[Menopause]], [[Autophagy]], [[Magnesium]], [[Inflammation]]
+[[Insulin resistance]], [[Intermittent fasting]], [[Protein]], [[Sleep]], [[Vitamin D]], [[Inflammation]], [[Sarcopenia]], [[Resistance training]], [[Fiber]], [[Menopause]], [[Estrogen]], [[Autophagy]], [[Strength training]], [[VO2 max]], [[Dopamine]]

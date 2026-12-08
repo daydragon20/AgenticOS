@@ -211,3 +211,18 @@ Jocko legt uit hoe je met extreme ownership (alles wat misgaat eerst bij jezelf 
 
 ## Concepten
 [[Extreme ownership]], [[Excuses]], [[Discipline]], [[Confidence]], [[Imposter syndrome]], [[Exposure therapy]], [[Iterative decision-making]], [[Bias for action]], [[Decentralized command]], [[Detachment]], [[Emotion regulation]], [[Grief]], [[Dichotomy of leadership]], [[Balance]], [[Humility]], [[Ego]], [[Teamwork]], [[Shared suffering]], [[Sleep schedule]], [[Purpose]], [[Reversible decisions]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Emoties toelaten zonder te worden]] *(7 afl.)*
+- [[Zelfvertrouwen in kleine stappen]] *(5 afl.)*
+- [[Team laten meebeslissen]] *(5 afl.)*
+- [[Vaste bed- en opstaantijd]] *(5 afl.)*
+- [[Handelen boven perfect plan]] *(3 afl.)*
+- [[Motivatie en missie van het team]] *(3 afl.)*
+- [[Hybride leiderschap vertrouwen en kritiek]] *(3 afl.)*
+- [[Onderdrukken werkt niet]] *(3 afl.)*
+- [[Vriendelijk tegen slechte presteerders]] *(2 afl.)*
+- [[Bewust iets lichamelijk moeilijks doen]] *(2 afl.)*
+- [[Verlies onthouden, niet blijven hangen]] *(2 afl.)*
+- [[Alle feedback wegen]] *(2 afl.)*
+- [[Zelfvertrouwen stapsgewijs aanleren]] *(2 afl.)*

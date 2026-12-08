@@ -143,4 +143,4 @@ afleveringen: 28
 - **De vier A's van genezing (zoals in het boek)**: Authenticity: word wie je werkelijk bent en laat het masker zakken. → Agency: neem verantwoordelijkheid voor hoe je nu de wereld interpreteert. → Anger: laat gezonde boosheid toe in plaats van onderdrukken. → Acceptance: aanvaard wat is, inclusief je verleden en beperkingen. — [[0193 - Gabor Mate The Childhood Lie That’s Ruining All Of Our Lives]] `1:02:07`
 
 ## Verwant
-[[Resilience]], [[Authenticity]], [[Relationships]], [[Grief]], [[Creativity]], [[Parenting]], [[Trauma]], [[Mindfulness]], [[Gratitude]], [[Identity]], [[Addiction]], [[Social media]], [[Meditation]], [[Forgiveness]], [[Ego]]
+[[Resilience]], [[Authenticity]], [[Relationships]], [[Grief]], [[Parenting]], [[Creativity]], [[Trauma]], [[Mindfulness]], [[Identity]], [[Addiction]], [[Gratitude]], [[Social media]], [[Meditation]], [[Ego]], [[Forgiveness]]

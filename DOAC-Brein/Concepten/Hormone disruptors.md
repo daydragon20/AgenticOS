@@ -17,4 +17,4 @@ afleveringen: 1
 - PCOS (hogere testosteron en bloedsuiker) werd bij zijn vrouw behandeld, waarna ze meer gehecht raakte; hormonen kunnen gedrag en relaties veranderen. — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `01:17:46`
 
 ## Verwant
-[[Dopamine]], [[EMDR]], [[Conscientiousness]], [[Neuroplasticity]], [[Four circles]], [[Myelination]], [[Brain health]], [[Forgiveness]], [[Tiny habits]], [[Vitamin D]], [[Anterior cingulate gyrus]], [[ANTs]], [[ACE score]], [[Mild traumatic brain injury]], [[Adenosine]]
+[[Brain health]], [[Brain types]], [[Anterior cingulate gyrus]], [[Tiny habits]], [[SPECT imaging]], [[EMDR]], [[Myelination]], [[Progesterone]], [[Adenosine]], [[Vitamin D]], [[Neuroplasticity]], [[Delayed gratification]], [[Dopamine]], [[Intermittent fasting]], [[Four circles]]

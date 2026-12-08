@@ -25,4 +25,4 @@ afleveringen: 4
 - De gelukkige rijken waren gelukkig voordat ze rijk werden; wie dacht dat geld geluk kocht of zijn doel kwijtraakte na de verkoop wordt niet gelukkig. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `37:19`
 
 ## Verwant
-[[Work-life balance]], [[Entrepreneurship]], [[Purpose]], [[Delegation]], [[Authenticity]], [[Forgiveness]], [[Parenting]], [[Social media]], [[Communication]], [[Intrinsic motivation]], [[Fear of failure]], [[Leadership]], [[Competition]], [[Hedonic adaptation]], [[Psychedelics]]
+[[Work-life balance]], [[Entrepreneurship]], [[Parenting]], [[Delegation]], [[Purpose]], [[Authenticity]], [[Social media]], [[Forgiveness]], [[Intrinsic motivation]], [[Communication]], [[Fear of failure]], [[Leadership]], [[Competition]], [[Psychedelics]], [[Meaning]]

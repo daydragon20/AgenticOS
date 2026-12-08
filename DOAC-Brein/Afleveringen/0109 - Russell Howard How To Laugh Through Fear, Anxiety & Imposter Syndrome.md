@@ -172,3 +172,15 @@ Russell Howard legt uit hoe humor voor hem werkt als smeermiddel voor de pijn va
 
 ## Concepten
 [[Humor]], [[Imposter syndrome]], [[Fear as motivator]], [[Anxiety]], [[Self-esteem]], [[Social media]], [[Validation seeking]], [[Negativity bias]], [[Therapy]], [[Work-life balance]], [[Dopamine]], [[Creativity]], [[Grief]], [[Gratitude]], [[Parenting]], [[Persistence]], [[Audience feedback]], [[Happiness]], [[Superstition]], [[Passion]], [[Outrage culture]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Open praten over problemen]] *(7 afl.)*
+- [[Omring je met supporters]] *(6 afl.)*
+- [[Online reacties niet lezen]] *(4 afl.)*
+- [[Hulp zoeken bij angst]] *(4 afl.)*
+- [[Open ogen en blijven vragen]] *(3 afl.)*
+- [[Deadline en einddatum]] *(3 afl.)*
+- [[Werk als hobby]] *(2 afl.)*
+- [[Plan plezier in]] *(2 afl.)*
+- [[Vreugde buiten je werk]] *(2 afl.)*
+- [[Test nieuw materiaal klein]] *(2 afl.)*

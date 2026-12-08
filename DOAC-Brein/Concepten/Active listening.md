@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 29
+afleveringen: 32
 ---
 # Active listening
 
-*Komt voor in 29 aflevering(en).*
+*Komt voor in 32 aflevering(en).*
 
 ## Hoe gasten het zien
 - Echt begrijpen is meer dan luisteren: je zegt letterlijk dat je de ander gehoord hebt in plaats van je tegenargument voor te bereiden. — [[0105 - Patrice Evra Learning How To Cry Saved My Life]]
@@ -33,6 +33,9 @@ afleveringen: 29
 - Als goede passagier in een gesprek zijn: reageren, lachen, vervolgvragen stellen; gesprekken hebben bestuurders en passagiers. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]]
 - Nieuwsgierig zijn zonder te oordelen en erkennen wat je gemeen hebt vormt de basis van verbinding. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
 - Twee derde luisteren, een derde praten; stilte laten vallen zodat de ander informatie weggeeft. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
+- Volledige onverdeelde aandacht, oogcontact en vragen die mensen uit de automatische piloot halen; de meest interessante persoon is de meest geïnteresseerde persoon. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]]
+- Volledig aandacht geven aan woorden en non-verbaal gedrag van de ander, wat hard werk is omdat je hersenen veel sneller denken dan iemand praat. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]]
+- Aandacht, namen gebruiken en echt interesse tonen in wie voor je staat. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]]
 - Luistercues zoals knikken, hoofdkanteling, voorover leunen en de lower lid flex. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 
 ## Advies
@@ -80,6 +83,16 @@ afleveringen: 29
 - **Neem het kleine risico om iets van jezelf te delen.** — Zonder risico geen verbinding; beide kanten (jij opent of de ander graaft) werken. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:28:29`
 - **Luister naar een tegenstander door nieuwsgierig te zijn.** — Dan worden ze opener voor jouw mening en ontstaat gemeenschappelijke grond. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:31:04`
 - **Luister tweederde van de tijd en praat eenderde.** — Je krijgt informatie die je anders niet krijgt, zoals een minimumprijs. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `19:05`
+- **Kijk tijdens presentaties continu naar je publiek en pas je aan.** — Het publiek liegt nooit. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `36:40`
+- **Richt je volledig op de ander en vraag door.** — De meest interessante persoon is de meest geïnteresseerde persoon. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `42:53`
+- **Onthoud namen met de methode Listen, Repeat, Reply.** — Vergeten ligt aan niet luisteren, niet aan geheugen; dit kost vijf seconden. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `52:16`
+- **Leg je telefoon weg en kijk niet op je horloge of notities tijdens een gesprek.** — Jouw aandacht stuurt die van de ander en kijken op een horloge wordt opgemerkt. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `59:57`
+- **Gebruik het PLAN-model voor moeilijke gesprekken: Purpose, Listen, Ask, Next steps.** — Het houdt je op koers en vermindert piekeren achteraf. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `10:52`
+- **Luister met volle aandacht en ga niet wachten op je beurt.** — Je hersenen hebben te veel overcapaciteit en dwalen af. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `22:50`
+- **Sluit een moeilijk gesprek af met de vraag of er een weg vooruit is.** — Je weet dan of er een oplossing is en hoe jullie die vormgeven. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `32:11`
+- **Stop met gelijk willen hebben.** — Het ondermijnt luisteren en connectie. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:12:01`
+- **Geef geen ongevraagd advies; geef alleen een mening als iemand erom vraagt.** — Mensen zoeken vaak een klankbord, niet een oplossing. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:14:04`
+- **Wees een bron in plaats van een waterval: stop met overuitleggen.** — Wie veel praat wordt weggefilterd; stilte als cliffhanger trekt aandacht en straalt zelfvertrouwen uit. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:04:55`
 - **Let op non-verbale cues dat de ander een beurt wil.** — Het zijn subtiele signalen dat je te veel praat. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `45:55`
 - **Toon luistercues.** — Het signaleert warmte en competentie en maakt je dynamischer in het gesprek. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `2:16:59`
 
@@ -151,6 +164,15 @@ afleveringen: 29
 - Verbinding ontstaat door 'ik ook' te vinden; nieuwsgierig zijn naar hoe iemand zijn mening kreeg en een punt vinden waar je volledig mee instemt valideert zonder te hoeven instemmen en maakt mensen opener. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:30:34`
 - Veel luisteren en weinig praten (2/3 luisteren, 1/3 praten) levert informatie op die je anders niet krijgt. Stilte in een onderhandeling zorgde ervoor dat de tegenpartij na ongeveer 90 seconden zijn minimale prijs prijsgaf. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `19:35`
 - De perfecte verkoper stelt vragen en praat weinig; mensen geloven wat ze zelf zeggen. Spionnen luisteren weken naar een taxichauffeur. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:32:29`
+- Het publiek liegt nooit: let continu op signalen van interesse (naar voren leunen) of verveling (horloge, gapen) en schakel mee, ook al kun je niet iedereen lezen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `36:40`
+- Het succes van Pearlman zit niet in de trucs maar in dat hij zich richt op hen: wie anderen de ster maakt en nadenkt over wat zij denken, wordt als eerste gekozen bij een aanbeveling of loonsverhoging. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `40:48`
+- Steven Spielberg stelde Pearlman de hele tijd vragen; Pearlman leerde daar dat de meest interessante persoon in de kamer de meest geïnteresseerde is, met volledig oogcontact en onverdeelde aandacht. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `41:50`
+- Standaardvragen als 'wat doe je voor werk?' zetten beide partijen op de automatische piloot; een originele, open vraag die mensen laat nadenken onderscheidt je. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `42:53`
+- Een naam vergeten is geen geheugenprobleem: je luisterde nooit omdat je al aan je volgende zin dacht. Lezen en schrijven tegelijk is voor het brein moeilijk. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `52:16`
+- Je denkt ongeveer 800 tot 1000 woorden per minuut, mensen praten 120 tot 150, en je hersenen kunnen 400 tot 600 woorden per minuut verwerken. Die overtollige bandbreedte laat je afdwalen, daarom vraagt luisteren cognitieve inhibitie. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `21:47`
+- Covey: de meeste mensen luisteren om te antwoorden, niet om te begrijpen. Gesprek controleer je door te luisteren, niet door te praten, maar beide partijen moeten dat doen om vooruit te komen. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `23:22`
+- Mensen willen vaak gewoon een klankbord (Simon Sinek: 'zit met ze in de modder'); je opinie of oplossing geven zonder dat ze erom vragen helpt zelden. Wie vraagt 'wat zou jij doen?' mag wel antwoord krijgen. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:14:04`
+- Wie veel praat of overuitlegt, wordt minder serieus genomen; wie een moment neemt om na te denken wekt nieuwsgierigheid en wordt beschouwd als betrouwbaar. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:04:25`
 - Mensen zonder zelf in de gaten te hebben tonen non-verbale cues voor een beurt: een open mond ('open fish'); het ontbreken van wow of opgetrokken wenkbrauwen en wegkijken betekent dat de ander afhaakt. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `45:55`
 - Luistercues zijn warmte-signalen: knikken (let op cultuur, India, Bulgarije en Pakistan verschillen), hoofd kantelen (universeel warm), leunen (warm en competent) en de lower lid flex (intense focus, geen goed of slecht). — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `2:16:28`
 
@@ -169,6 +191,8 @@ afleveringen: 29
 - **Gesprek openen om informatie te krijgen**: Geef kort wat nietszeggends over jezelf → Draai het gesprek om met een open vraag over de ander → Spiegel zijn interesses → Zoek een reden voor een volgend contact — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `13:16`
 - **Special time met je kind**: 20 minuten per dag → Doe wat je kind wil → Geen bevelen, vragen of aanwijzingen → Luister en herhaal wat je kind zegt — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `1:25:09`
 - **Nieuwsgierig gesprek met iemand met andere opvattingen**: Vraag 'vertel me hoe je tot je overtuiging bent gekomen, ik ben oprecht nieuwsgierig' → Blijf luisteren zonder te oordelen → Zoek iets waarmee je volledig instemt en zeg dat → Bouw vanaf die validatie verder — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:31:04`
+- **Listen, Repeat, Reply (namen onthouden)**: Luister echt: maak je hoofd stil en denk niet aan je volgende zin. → Herhaal de naam meteen, liefst twee keer, bijvoorbeeld door te vragen naar de juiste vorm. → Reageer met een hook: vraag naar de spelling, geef een compliment dat een visuele haak maakt, of koppel de naam aan iemand die je kent. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `52:16`
+- **PLAN-model voor moeilijke gesprekken**: P (Purpose): bepaal waarom je het gesprek voert en wat je doel is; dat bepaalt je tactiek en houdt je kalm als het ontspoort. → L (Listen): luister actief, let op woorden en non-verbaal gedrag en vernauw bewust je aandacht om niet af te dwalen. → A (Ask): stel vragen over wat je niet begrijpt of ziet veranderen; gebruik 'het lijkt alsof' in plaats van 'ik denk'. → N (Next steps): vraag hoe jullie dit samen kunnen oplossen en of een weg vooruit mogelijk is. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `10:52`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Trauma]], [[Trust]], [[Communication]], [[Identity]], [[Conflict resolution]], [[Authenticity]], [[Parenting]], [[Purpose]], [[Confidence]], [[Negotiation]], [[Loneliness]], [[Empathy]], [[Emotional intelligence]]
+[[Leadership]], [[Trust]], [[Resilience]], [[Trauma]], [[Communication]], [[Authenticity]], [[Confidence]], [[Identity]], [[Conflict resolution]], [[Parenting]], [[Emotional intelligence]], [[Purpose]], [[Negotiation]], [[Loneliness]], [[Emotional regulation]]

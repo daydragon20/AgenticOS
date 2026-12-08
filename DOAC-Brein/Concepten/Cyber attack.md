@@ -19,4 +19,4 @@ afleveringen: 1
 - AI kan 100 miljoen regels code doorzoeken op bekende kwetsbaarheden; volgens sommige experts maakt AI rond 2030 volledig nieuwe cyberaanvallen die geen mens bedacht. ⚠️ — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `13:24`
 
 ## Verwant
-[[Job displacement]], [[Creativity]], [[Echo chamber]], [[Purpose]], [[Neural network]], [[Lethal autonomous weapons]], [[Knowledge distillation]], [[Universal basic income]], [[Work-life balance]], [[Digital vs analog intelligence]], [[Superintelligence]], [[AI safety]], [[AI regulation]], [[Capitalism]], [[Existential risk]]
+[[Lethal autonomous weapons]], [[Subjective experience]], [[Neural network]], [[Purpose]], [[Capitalism]], [[Work-life balance]], [[Existential risk]], [[Digital vs analog intelligence]], [[Wealth inequality]], [[AI regulation]], [[Echo chamber]], [[Emotion]], [[Universal basic income]], [[Artificial intelligence]], [[Job displacement]]

@@ -217,3 +217,21 @@ Li stelt dat iedereen continu microscopische kankers vormt en dat het lichaam vi
 
 ## Concepten
 [[Cancer]], [[Health defense systems]], [[Angiogenesis]], [[Anti-angiogenic foods]], [[Immune system]], [[Immunotherapy]], [[Cancer stem cell]], [[Microplastics]], [[Inflammation]], [[Visceral fat]], [[Brown fat]], [[Cortisol]], [[Sleep]], [[Glymphatic system]], [[Gut microbiome]], [[Akkermansia]], [[Polyphenols]], [[Green tea]], [[Coffee]], [[Lycopene]], [[Mediterranean diet]], [[Intermittent fasting]], [[Alcohol]], [[Sodium]], [[Added sugar]], [[Vascular dementia]], [[Nitric oxide]], [[Food as medicine]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Slaap als eerste prioriteit]] *(22 afl.)*
+- [[Zeven tot negen uur slaap]] *(13 afl.)*
+- [[Wachten met ontbijt]] *(11 afl.)*
+- [[Intermittent fasting toepassen]] *(6 afl.)*
+- [[Vezels en groentevariatie]] *(7 afl.)*
+- [[Betere dranken kiezen]] *(5 afl.)*
+- [[Aantal koppen koffie per dag]] *(5 afl.)*
+- [[Voeding voor een gezond microbioom]] *(5 afl.)*
+- [[Skinny fat en visceraal vet]] *(3 afl.)*
+- [[Restrictieve diëten houd je niet vol]] *(2 afl.)*
+- [[Supplementen alleen bijvullen]] *(3 afl.)*
+- [[Plastic servies vervangen door keramiek]] *(2 afl.)*
+- [[Slechte slaap, slechte keuzes]] *(2 afl.)*
+- [[Suiker- en vetverbrander als sportauto]] *(2 afl.)*
+- [[Stop bij tachtig procent vol]] *(2 afl.)*
+- [[Cortisol en buikvet]] *(2 afl.)*

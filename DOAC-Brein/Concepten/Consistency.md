@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 17
 ---
 # Consistency
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Regelmatig een bescheiden inspanning (bijv. twee of drie keer per week sporten) maakt intensiteit overbodig; intensiteit wijst vaak op eerdere inconsistentie. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -20,6 +20,7 @@ afleveringen: 16
 - Zelfde team sinds ze 16 was; consistentie en bekendheid werken voor haar. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]]
 - Kleine dagelijkse acties (tanden poetsen, sporten, relatie) tellen meer dan incidentele intensiteit. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 - Uithouden en consequent blijven en anderen 'overleven' wordt door de gast onderschat als succesfactor. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
+- Regelmatig opdagen, in kleine of aangepaste vorm; volgens Clear belangrijker dan intensiteit en vaak gelijk aan flexibiliteit. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]]
 - Een belofte maken en die steeds houden is het wat professionals doen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - De meeste mensen verschijnen niet dag na dag voor het werk; wie dat wel doet, zit in een eigen baan. — [[0618 - Druski They're Lying To You About Overnight Success!]]
 
@@ -43,6 +44,13 @@ afleveringen: 16
 - **Richt je op consistentie en het gevoel erbij in plaats van op prestaties alleen.** — Je moet je er beter door voelen om het vol te houden. — [[0148 - Strava Founder How I Motivated 100 Million People To Stay Active Michael]] `30:08`
 - **Bouw een vast team en houd mensen om je heen die je kent.** — Consistentie en vertrouwdheid geven stabiliteit. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]] `36:32`
 - **Zet je partner of relatie in de agenda en behandel haar als een afspraak.** — Anders is de relatie residual beneficiary en merk je jaren later dat de relatie verdwenen is. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:03:44`
+- **Schrijf een lijst met alle manieren om je gewoonte te doen en vraag je af welke het leukst is.** — Plezier verhoogt de kans dat je volhoudt als het moeilijk wordt. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `05:40`
+- **Verklein de omvang maar houd je aan het schema.** — Wie de gewoonte behoudt heeft alleen tijd nodig. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `10:18`
+- **Stel een baseline vast voor je slechtste dag.** — Je voelt je succesvol en bouwt voort. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `17:02`
+- **Behandel gewoonten als levensstijl, niet als sprint.** — Gisteren geeft geen bonuspunten voor morgen. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `42:48`
+- **Focus op de ene actie die echt het verschil maakt.** — Optimaliseren leidt af van wat werkt. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:23:02`
+- **Kies consistentie boven intensiteit.** — Consistentie vergroot je vermogen. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:49:49`
+- **Wees flexibel: doe op een slechte dag de makkelijke of korte versie.** — Je zet geen nul neer en blijft veerkrachtig. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:51:22`
 - **Kies een belofte die je gelukkig consistent kunt volhouden.** — Professionals zijn consistent, niet authentiek. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:33:39`
 - **Kom dagelijks opdagen en blijf maken, zonder haast een team te zoeken.** — Weinig mensen verschijnen continu voor het werk; dat onderscheidt je. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:00:12`
 - **Weiger snel geld dat niet bij je richting past.** — Het kan je van je koers halen als je op weg naar iets groters bent. — [[0618 - Druski They're Lying To You About Overnight Success!]] `1:32:31`
@@ -85,6 +93,16 @@ afleveringen: 16
 - In een individuele sport zoals MMA leer je dat wat je erin stopt eruit komt, en dat alles (gedachten, voeding, herstel, herhalingen) publiek wordt afgerekend. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `22:18`
 - Het duurt jaren om een overnight success te worden; uitlasten en consequent zijn wint vaak van talent. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `50:12`
 - Zijn carrièregrafiek was lang vlak en daarna plotseling steil: de titelgevechtkans op twee weken van tevoren kwam door een afvaller, en zijn populariteit door zijn stijl. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `1:00:08`
+- Als je gewoonte leuk is, hou je hem langer vol en ben je in moeilijke tijden veerkrachtiger; wie het als lastig ziet, geeft sneller op zodra het zwaar wordt. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `06:12`
+- Grit is fit: volharding toon je in gebieden waar je goed bij past en die je interesseren; de grootste horde bij gewoonten is of je geïnteresseerd en betrokken bent. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `06:42`
+- Het voordeel zit in vijf tot tien minuten ongemak accepteren (aankleden, door de regen, naar de auto); de training zelf is hetzelfde. Wie dat kleine moment beheerst, wint op slechte dagen. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `09:47`
+- Een gesmolten of verkleinde sessie behoudt de gewoonte; wie geen nul neerzet houdt de gewoonte in leven en heeft dan alleen tijd nodig. Slechte dagen zijn belangrijker dan goede. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `10:49`
+- Gewoonten zijn geen finishlijn maar een levensstijl: stoppen betekent geen gewoonte meer; de dingen die ertoe doen zijn eindeloze gevechten waarbij gisteren geen bonuspunten voor morgen oplevert. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `42:48`
+- Klagen over hoe zwaar het is maakt het zwaarder; gebruik je huidige voordeel (bij Clear: tijd) om nieuwe voordelen te winnen: tijd werd publiek, publiek werd e-maillijst, dat werd boekdeal, over ongeveer zeven jaar. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:02:23`
+- Veel mensen willen eerst optimaliseren (beste strategie, ideaal dieet); beter is eerst een jaar elke week een artikel schrijven of twee jaar geen training missen en dan pas de aanpak evalueren. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:23:02`
+- Consistentie vergroot je vermogen; intensiteit levert een goed verhaal, consistentie levert voortgang. Mensen hebben meer consistentie nodig dan intensiteit. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:49:49`
+- Consistentie is vaak aanpassingsvermogen: bij weinig energie doe je de makkelijke versie, bij weinig tijd de korte versie. Wie star is wordt brozer: de eik brak, de wilg boog en overleefde. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:50:52`
+- Topprestatoren maken ook fouten maar herstellen snel; wat je nodig hebt is geen perfect plan maar een goed plan om terug op koers te komen. Snel terugkeren maakt de breuk op jaarbasis een blipje. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:53:27`
 - Authenticiteit is voor amateurs: vrienden willen het, niemand anders. Professionals zijn consistent: ze beloven iets en leveren het steeds. Kies een belofte die je gelukkig kunt volhouden. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:30:32`
 - Toen hij zijn doelen opschreef verdween alles uit zijn leven (auto in beslag genomen); de meeste mensen stoppen op dat breekpunt, hij ging door. — [[0618 - Druski They're Lying To You About Overnight Success!]] `45:08`
 - Met niets meer te verliezen maakte hij video's in het huis van zijn moeder als filmset en rapporteerde voortgang in volgers, nog zonder inkomsten. — [[0618 - Druski They're Lying To You About Overnight Success!]] `46:39`
@@ -99,4 +117,4 @@ afleveringen: 16
 - **Een podcast laten groeien**: Kies een vaste dag en tijd en publiceer elke week zonder uitzondering. → Haal gasten binnen die hun eigen publiek meebrengen. → Zorg voor zichtbaarheid buiten de podcast-apps, zoals YouTube, sociale netwerken en clips. → Bewaak de kwaliteit; publiceer niets dat onder je standaard zit. — [[0094 - How I Make $1.2 Million A Year From This Podcast]] `05:10`
 
 ## Verwant
-[[Resilience]], [[Authenticity]], [[Purpose]], [[Anxiety]], [[Self-awareness]], [[Intrinsic motivation]], [[Leadership]], [[Motivation]], [[Social media]], [[Relationships]], [[Community]], [[Grief]], [[Imposter syndrome]], [[Insecurity]], [[Burnout]]
+[[Resilience]], [[Authenticity]], [[Motivation]], [[Self-awareness]], [[Purpose]], [[Anxiety]], [[Intrinsic motivation]], [[Leadership]], [[Relationships]], [[Social media]], [[Community]], [[Habit]], [[Grief]], [[Imposter syndrome]], [[Burnout]]

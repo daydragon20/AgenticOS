@@ -18,4 +18,4 @@ afleveringen: 1
 - Cancelcultuur straft woorden zonder rekening te houden met intentie en onwetendheid. We zijn de vaardigheid kwijt om 'mijn fout, ik wist het niet' te zeggen en laten juristen het overnemen. ⚠️ — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:50:39`
 
 ## Verwant
-[[Creativity]], [[Self-reliance]], [[Habit]], [[Cynicism]], [[Meaning]], [[Involvement]], [[Career]], [[Courage]], [[Hope]], [[Gratitude]], [[Forgiveness]], [[Independence]], [[Risk-taking]], [[Optionality]], [[Sin]]
+[[Parenting]], [[Courage]], [[Habit]], [[Career]], [[Positivity]], [[Meaning]], [[Sin]], [[Cynicism]], [[Resistance]], [[Independence]], [[Self-awareness]], [[Talent]], [[Ownership mindset]], [[Ethics]], [[Success]]

@@ -1,18 +1,20 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # APOE4
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Genvariant die het Alzheimerrisico 2x (een kopie) of 10x (twee kopieen) verhoogt; leefstijl telt dan extra zwaar. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
 - Genetische risicofactor voor Alzheimer; twee kopieën geven negenvoudig risico, dat te verlagen is met een zeer vetarm dieet. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
+- Gen dat het Alzheimer-risico verhoogt; geen zekerheid op de ziekte. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
 - Genvariant die het Alzheimerrisico verhoogt (bij één kopie ±5x, bij twee tot ±12x) maar niet determinerend is. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
 ## Advies
 - **Laat bij erfelijke zorgen je APOE4-status testen en pas je leefstijl aan.** — Dragers hebben 2-10x hoger Alzheimerrisico en meer baat bij leefstijl. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `51:19`
+- **Laat je APOE-status testen als Alzheimer in de familie zit.** — Eén kopie APOE4 verhoogt het risico 2-3x; twee kopieën 10x (man), vrouwen zes- en vijftienvoud. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `16:05`
 - **Laat je niet afschrikken door APOE4; leef actief.** — Genen laden het geweer, leefstijl haalt de trekker over. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `15:32`
 
 ## Inzichten
@@ -23,4 +25,4 @@ afleveringen: 3
 - Een studie in JAMA (nov. 2025, auteur Moreno, Framingham Heart Study, ±4.000 mensen) vond bij de meest actieve middelbare mensen ±45% minder risico op Alzheimer; bij de meest actieve ouderen met APOE4 ±67% minder risico. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `16:35`
 
 ## Verwant
-[[Mitochondria]], [[Omega-3]], [[Exercise]], [[BDNF]], [[Insulin resistance]], [[Cancer]], [[Polyphenols]], [[Dementia]], [[Glymphatic system]], [[Alcohol]], [[Inflammation]], [[Fiber]], [[Oxytocin]], [[Ultra-processed food]], [[Alzheimer's disease]]
+[[Omega-3]], [[Mitochondria]], [[Glymphatic system]], [[BDNF]], [[Exercise]], [[Alzheimer's disease]], [[Ketogenic diet]], [[Resistance training]], [[Cancer]], [[Dementia]], [[Hippocampus]], [[Melatonin]], [[Creatine]], [[Vitamin D]], [[Fiber]]

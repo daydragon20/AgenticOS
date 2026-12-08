@@ -14,4 +14,4 @@ afleveringen: 1
 - We zitten nu niet in Wereldoorlog III: proxy-oorlogen waren er bijna elk jaar tijdens de Koude Oorlog; WO III betekent dat de grootste machten elkaars thuisland aanvallen. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `1:15:06`
 
 ## Verwant
-[[Cyber warfare]], [[Suicide terrorism]], [[Ukraine war]], [[Firebreak]], [[Instant Thunder]], [[Inspired terrorism]], [[Emergency preparedness]], [[Escalation trap]], [[Media and government]], [[Proxy war]], [[Insurrection Act]], [[Strait of Hormuz]], [[Political violence]], [[Sunk cost fallacy]], [[Air power]]
+[[Air power]], [[Escalation trap]], [[Violent populism]], [[Midterm elections]], [[Lame duck Congress]], [[Transfer of power]], [[Sunk cost fallacy]], [[Checks and balances]], [[Instant Thunder]], [[Suicide terrorism]], [[Insurrection Act]], [[Decision making]], [[Ukraine war]], [[Political violence]], [[Strait of Hormuz]]

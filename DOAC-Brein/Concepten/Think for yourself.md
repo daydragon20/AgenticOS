@@ -13,4 +13,4 @@ afleveringen: 1
 - **Denk zelf na.** — Iedereen wil je programmeren om iets te doen dat hij wil. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `1:19:10`
 
 ## Verwant
-[[Keeping promises]], [[Creativity]], [[Inflation]], [[Abundance]], [[Purpose]], [[Moat]], [[Education]], [[Exercise]], [[Credibility]], [[Applied statistics]], [[Domain expertise]], [[Preferred stock]], [[Diversification]], [[Fiat currency]], [[Scarcity]]
+[[Compound interest]], [[Status hierarchy]], [[First-mover advantage]], [[Credibility]], [[Inflation]], [[Diversification]], [[Scarcity]], [[Digital transformation]], [[Capital asset]], [[Real estate]], [[Purpose]], [[Product-market fit]], [[Failure]], [[Index fund]], [[Convertible bond]]

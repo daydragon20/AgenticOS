@@ -25,4 +25,4 @@ afleveringen: 2
 - **Zoveel mogelijk toevallige contacten voor een partner**: Accepteer altijd uitnodigingen voor etentjes → Praat met mensen in de koffierij en spreek interesse uit → Vraag iemand die je leuk vindt voor een koffie → Geef geen balans meer op voor die periode en investeer je overige energie in veel willekeurige contacten — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `26:33`
 
 ## Verwant
-[[Leadership]], [[Dopamine]], [[Generation Z]], [[Luck]], [[Depression]], [[Company culture]], [[Gratitude]], [[Gender gap in education]], [[Social skills]], [[Innovation]], [[Mentorship]], [[Loneliness]], [[National service]], [[Grit]], [[Physical fitness]]
+[[Leadership]], [[Parenting]], [[Attraction]], [[Branding]], [[Emotions]], [[Stress]], [[Mentorship]], [[Politics]], [[Presence]], [[Social skills]], [[Grit]], [[Innovation]], [[Loneliness]], [[Misogyny]], [[Imposter syndrome]]

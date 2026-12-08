@@ -19,4 +19,4 @@ afleveringen: 1
 - Het Amerikaanse bom- en interceptorvoorraad is volgens Pape geen groot probleem: domme bommen met een GPS-kit van ± 20.000-25.000 dollar worden precisiebommen; wel is er enig risico op een tekort aan Patriot-interceptors. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:27:35`
 
 ## Verwant
-[[War powers]], [[Strait of Hormuz]], [[Strategic Petroleum Reserve]], [[Suicide terrorism]], [[Balance of power]], [[Refining capacity]], [[Air power]], [[Military occupation]], [[Escalation trap]], [[Regional hegemon]], [[Geopolitics]], [[Domestic political violence]], [[Oil supply shock]], [[Midterm elections]]
+[[Geopolitics]], [[Regional hegemon]], [[Military occupation]], [[Air power]], [[Strategic Petroleum Reserve]], [[Refining capacity]], [[Escalation trap]], [[Domestic political violence]], [[War powers]], [[Oil supply shock]], [[Balance of power]], [[Midterm elections]], [[Suicide terrorism]], [[Strait of Hormuz]]

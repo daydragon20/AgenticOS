@@ -243,3 +243,15 @@ Mensen zitten vast omdat ze twee dingen tegelijk willen die niet naast elkaar ku
 
 ## Concepten
 [[Stuck]], [[Gordian knot]], [[Buridan's donkey]], [[Problem versus situation]], [[Resistance]], [[Purpose]], [[Smallest viable audience]], [[Marketing]], [[The Dip]], [[Cul-de-sac]], [[Sunk cost]], [[Loss aversion]], [[Status]], [[Affiliation]], [[Pick yourself]], [[Imposter syndrome]], [[Shame]], [[Perfectionism]], [[Authenticity]], [[Consistency]], [[Practice]], [[Tension]], [[Locus of control]], [[Artificial intelligence]], [[Regret]], [[Traction]], [[Entanglement]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Kleine beloftes aan jezelf]] *(7 afl.)*
+- [[Werk kiezen op leren en liefde]] *(6 afl.)*
+- [[Quitting framework]] *(3 afl.)*
+- [[Groot doel in kleine stappen]] *(4 afl.)*
+- [[Kies jezelf]] *(3 afl.)*
+- [[Probleem versus situatie]] *(2 afl.)*
+- [[Kosten bij elke ja]] *(2 afl.)*
+- [[Kleine actie voor motivatie]] *(2 afl.)*
+- [[Mileage en sunk costs]] *(2 afl.)*
+- [[Bedank en help je toekomstige zelf]] *(2 afl.)*

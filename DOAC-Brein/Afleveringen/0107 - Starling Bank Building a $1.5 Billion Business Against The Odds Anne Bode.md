@@ -152,3 +152,7 @@ Anne Boden begon op haar 54e, na dertig jaar in de gevestigde bankwereld, zonder
 
 ## Concepten
 [[Entrepreneurship]], [[Fundraising]], [[Venture capital]], [[Valuation]], [[Co-founder conflict]], [[Resilience]], [[Hiring]], [[Mentorship]], [[Gratitude]], [[Perspective]], [[Imposter syndrome]], [[Gender bias]], [[Work-life balance]], [[Leadership]], [[Purpose]], [[Fintech]], [[Responsibility]], [[Ethics]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Het draait niet om jou]] *(2 afl.)*

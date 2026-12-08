@@ -203,3 +203,14 @@ Aspinall vertelt hoe vol- en uithouden (consistentie en anderen 'overleven') hem
 
 ## Concepten
 [[Fear]], [[Visualization]], [[Hypnotherapy]], [[Consistency]], [[Martial arts]], [[Self-defense]], [[Mental toughness]], [[Recovery]], [[Nutrition]], [[Sleep]], [[Anxiety]], [[OCD]], [[Social media]], [[Autism]], [[Parenting]], [[Financial stress]], [[Resilience]], [[Toxic relationships]], [[Ego]], [[Ambition]], [[Fake it till you make it]], [[Imposter syndrome]], [[Injury]], [[Career transition]], [[Financial planning]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Sociale media beperken als suiker]] *(10 afl.)*
+- [[Een dieet dat je volhoudt]] *(3 afl.)*
+- [[Geniet van mooie momenten]] *(4 afl.)*
+- [[Hypnotherapie voor oude patronen]] *(2 afl.)*
+- [[Leer zelfverdediging via vechtsport]] *(2 afl.)*
+- [[Toxische mensen en gewoonten loslaten]] *(2 afl.)*
+- [[Kalme lichaamshouding]] *(2 afl.)*
+- [[Autisme vroeg aanpakken]] *(2 afl.)*
+- [[Onafhankelijkheid zonder steun]] *(2 afl.)*

@@ -14,4 +14,4 @@ afleveringen: 1
 - Galloway stelt dat vrouwen zeggen een emotioneel beschikbare man te willen maar vaak seksueel kiezen voor traditioneel mannelijke kenmerken ('consumer dissonance'); Ury ziet dat de top-voorkeur van beide seksen vriendelijkheid en compassie is. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `44:10`
 
 ## Verwant
-[[Gender roles]], [[Alcohol]], [[Self-care]], [[Effort]], [[Generation Z]], [[Fiction reading]], [[Education]], [[Depression]], [[Trauma]], [[Male role model]], [[Emotional intelligence]], [[Men's group]], [[Gender gap in education]], [[Marriage]], [[Surplus value]]
+[[Parenting]], [[Screen time]], [[Attraction]], [[Rejection resilience]], [[Suicide]], [[Fatherlessness]], [[Discipline]], [[Single-parent household]], [[Listening]], [[Politics]], [[Motivation]], [[Social skills]], [[Mating gap]], [[Men's group]], [[Effort]]

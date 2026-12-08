@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 36
+afleveringen: 40
 ---
 # Cortisol
 
-*Komt voor in 36 aflevering(en).*
+*Komt voor in 40 aflevering(en).*
 
 ## Hoe gasten het zien
 - Samen met noradrenaline schadelijk bij langdurig hoge niveaus. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
@@ -34,6 +34,9 @@ afleveringen: 36
 - Stresshormoon dat 's ochtends piekt; wegduwen van pijn zou meer cortisol maken, ontspannen zou endorfines geven (de gast noemt dit zijn vermoeden). — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 - Stresshormoon dat het ATP-verbruik van neuronen verhoogt en de oxytocinereceptor kan uitschakelen. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 - Stresshormoon dat bij vasten of stress ghreline en eetlust verhoogt en hormoonpulsen verstoort. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
+- Wakker-makend hormoon dat voor het wakker worden stijgt en voor bedtijd op zijn laagste hoort te zijn. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]]
+- Ochtendhormoon dat je activeert; goed in de ochtend, schadelijk als het 's avonds en 's nachts verhoogd blijft. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]]
+- Samen met adrenaline het ontwaakhormoon; na 90 minuten gedaald, dan boost cafeïne het. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]]
 - Een cortisolpiek bij training is normaal en nodig; wees niet bang voor normale pieken. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - Stresshormoon dat cellen als signaal van gevaar zien en dat energieverbruik verhoogt (in celexperiment +60%). — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Bij koppels buiten de geboortecontext hing sterk gekoppelde cortisol samen met lagere huwelijkstevredenheid; stress is besmettelijk. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
@@ -72,6 +75,9 @@ afleveringen: 36
 - **Verlaag chronische stress.** — Stress maakt het moeilijk om slecht eten te laten staan en beschadigt je energiehuishouding. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `59:47`
 - **Slaap meer en verminder chronische stress actief.** — Het lichaam bestrijdt ontsteking en insulineresistentie tijdens slaap; stress zet glucose vrij zonder dat je het verbrandt. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `43:34`
 - **Eet ontbijt en vermijd nuchter trainen of vasten tot de middag als vrouw.** — Vasten verhoogt cortisol en ghreline, verstoort het circadiane ritme en de hormoonpulsen en leidt tot meer trek in koolhydraten en slechtere slaap. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `45:36`
+- **Overweeg ashwagandha of fosfatidylserine bij tired but wired.** — Ze dempen het vecht-of-vluchtsysteem en verlagen cortisol. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:08:21`
+- **Gebruik ashwagandha en rhodiola bij stress of verhoogd cortisol.** — Adaptogenen die cortisol stabiliseren. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:06:57`
+- **Wacht 90 minuten na ontwaken met cafeïne.** — Adrenaline en cortisol zijn dan gedaald en cafeïne geeft meer effect. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `17:37`
 - **Drink direct na het opstaan water.** — Scherpt de geest en verhoogt ochtendcortisol; vroege dagrituelen zorgen voor meer energie overdag en minder 's avonds. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `07:11`
 - **Beweeg in de eerste drie tot vier uur van je dag.** — Geeft een cortisolinflectie, energie en leert je klok anticiperen op training. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `24:46`
 - **Dim de lichten 's avonds en houd je slaapkamer donker.** — Fel licht verhoogt cortisol en onderdrukt melatonine; je wilt avondcortisol laag. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:38:52`
@@ -155,6 +161,13 @@ afleveringen: 36
 - Alles wat ROS genereert of ATP-verbruik verhoogt (stress, glucocorticoïden, koorts, auto-immuunziekte) is geassocieerd met meer Alzheimer. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `23:33`
 - Je kunt niet liefhebben als je brein ontstoken is: ontsteking en cortisol zetten serotonine en oxytocine uit. Cortisol methyleert de oxytocinereceptor, waardoor je je niet veilig voelt, en dit kan epigenetisch al tijdens de zwangerschap meegegeven worden. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:00:50`
 - Vasten tot de middag of nuchter trainen verstoort bij vrouwen het circadiane ritme en de hormoonpulsen: cortisol en ghreline stijgen, waarna ze later op de dag meer simpele koolhydraten eten, minder bewegen en slechter slapen. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `45:36`
+- Ashwagandha en fosfatidylserine dempen het vecht-of-vluchtsysteem en verlagen cortisol, wat helpt bij tired but wired (moe maar overprikkeld). — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:08:21`
+- Bij slapeloosheid is het cortisolritme verstoord: voor bedtijd stijgt het weer (inslaapproblemen) en midden in de nacht pieken (doorslaapproblemen). — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:10:24`
+- Ochtendlicht activeert de SCN (centrale klok) waarna cortisol vrijkomt; licht kan de ochtendcortisolpiek met 50% verhogen en lichte beweging er nog 25-50% bij, wat focus geeft en 's nachts beter laat slapen. ⚠️ — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:12:07`
+- Een sympathische zenuwstelsel in overdrive offert de darm op; trauma houdt de amygdala aan, zet via CRH en cortisol de stressrespons aan, en verstoort darmmotiliteit en barriere. Trauma van voor het tweede levensjaar kan later gezondheidsklachten geven zonder herinnering. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:44:46`
+- Cortisol is goed 's ochtends maar schadelijk als het 's avonds hoog blijft: het ontregelt slaap en circadiaans ritme en breekt de darmbarriere af. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:48:22`
+- Chronotype is genetisch (PER3-gebied, snip); je kiest het niet. Het bepaalt wanneer melatonine en cortisol vrijkomen en dus wanneer je het best slaapt, werkt, eet of sport. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `13:00`
+- Cafeïne direct na ontwaken is zwak naast de hoge adrenaline en cortisol; na ± 90 minuten zijn die gedaald en geeft cafeïne een grotere boost. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `17:37`
 - Een cortisolpiek bij training is normaal en nodig (sympathische drive); zonder cortisol sta je 's ochtends niet op. Vrees voor normale glucose- en cortisolpieken is onterecht. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `57:46`
 - In celexperimenten verhoogde een stresshormoon (cortisol-equivalent) het energieverbruik met 60%; in een lichaam wordt dat gebufferd maar de kost is er toch. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `37:14`
 - Niet de stress maar je reactie erop kost energie. Een slechte e-mail wordt een verhaal in je hoofd, dan een cortisolreactie, dan meer verbruik in mitochondria. De sleutel om dat te onderbreken is bewustzijn (interoceptie). — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `42:59`
@@ -182,4 +195,4 @@ afleveringen: 36
 - **Resonantieademhaling voor cortisol**: Adem 5 seconden in → Adem 7 seconden uit → Houd zes ademhalingen per minuut aan → Doe dit 10 tot 20 minuten — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `38:38`
 
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Dopamine]], [[Intermittent fasting]], [[Circadian rhythm]], [[Ketogenic diet]], [[Loneliness]], [[Anxiety]], [[Stress]], [[Exercise]], [[Addiction]], [[Trauma]], [[Oxytocin]], [[Omega-3]], [[Alcohol]]
+[[Sleep]], [[Dopamine]], [[Insulin resistance]], [[Circadian rhythm]], [[Intermittent fasting]], [[Ketogenic diet]], [[Loneliness]], [[Exercise]], [[Vitamin D]], [[Omega-3]], [[Stress]], [[Anxiety]], [[Alcohol]], [[Trauma]], [[Addiction]]

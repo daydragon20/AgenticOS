@@ -23,4 +23,4 @@ afleveringen: 3
 - Zaadoliën zijn volgens hem 'hergebruikte smeermiddelen' die met detergentia uit zaden worden gehaald en onterecht als hartgezond zijn verkocht; olijf- en avocadoolie komen uit het vruchtvlees en zijn veilig. Planten willen niet dat je hun zaden eet. ⚠️ — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `2:21:07`
 
 ## Verwant
-[[Parenting]], [[Evolutionary mismatch]], [[Monogamy]], [[Rite of passage]], [[Beweging]], [[Wealth]], [[EMF]], [[Emotional intelligence]], [[Cold exposure]], [[Mobility]], [[PANDAS]], [[Organ meat]], [[Leadership]], [[Loneliness]], [[Fear of rejection]]
+[[Parenting]], [[Evolutionary mismatch]], [[Extreme ownership]], [[Accountability]], [[Screen time]], [[Wealth]], [[Attraction]], [[Stress]], [[Ancestral health]], [[Public speaking anxiety]], [[Leadership]], [[Loneliness]], [[Emotional intelligence]], [[Fear of rejection]], [[Sleep hygiene]]

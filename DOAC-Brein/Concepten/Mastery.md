@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Mastery
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - De aangeboren drang om beter te worden in iets dat ertoe doet, zoals hobbymuzikanten en amateurvoetballers laten zien. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]]
@@ -13,7 +13,9 @@ afleveringen: 8
 - Je kunt decennia goed zijn in iets en wakker worden met de vraag of het je gelukkig maakt. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - Bereikbaar voor iedereen op eigen niveau, bijvoorbeeld een vakman of ouder; het draait om verbinding met je roeping, niet om roem. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
 - Haar drijfveer is niet perfectionisme maar iets volledig willen begrijpen en beheersen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
+- Passie komt uit meesterschap, niet andersom. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]]
 - Diepe beheersing van een vak, bereikt via jarenlange oefening, focus en leren door te doen. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]]
+- Meesterschap vergt jaren herhaald werk dat buitenstaanders niet zien; het lijkt achteraf op een goocheltruc. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]]
 
 ## Advies
 - **Betaal mensen eerlijk en goed en bied daarbovenop autonomie, mastery en purpose in plaats van if-then beloningen voor complex werk.** — If-then beloningen vernauwen de focus; complex werk heeft een brede focus nodig. — [[0130 - The Real Trick To Long Term Motivation Daniel Pink]] `13:17`
@@ -22,6 +24,8 @@ afleveringen: 8
 - **Identificeer waar je van houdt en blijf erin tot je het beheerst.** — Dit is de basis van elk succes, ongeacht het vak, en het gaat niet om geld maar om een gevoel in je ziel. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]] `48:46`
 - **Probeer in je twintiger jaren avontuurlijke dingen maar met enige richting.** — Zonder samenhang levert alleen novelty niets op. — [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]] `37:08`
 - **Vind iets waarin je volledig opgaat en leer vakmanschap.** — Flow en meesterschap geven blijvend plezier, onafhankelijk van publiek of roem. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:29:06`
+- **Zet benchmarks en tijdlimieten voor een creatief beroep.** — Acteurs en muzikanten hebben bijna 99% werkloosheid. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `25:24`
+- **Kies je talent, niet je passie.** — Passie komt uit meesterschap. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `39:18`
 - **Verfijn je focus tot het fijnste detail van wat je wilt zeggen of bereiken.** — Afdwalen kost weken; terugkeren geeft veel plezier. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `39:07`
 
 ## Inzichten
@@ -45,11 +49,22 @@ afleveringen: 8
 - Op haar zestiende zag ze dat het einde van de ene grondtechniek het begin van een andere is, en ging ze van losse technieken uit het hoofd leren naar het combineren in een web. Zo bouwde ze haar eigen vechtstijl en filosofie. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `17:15`
 - Ze beschrijft 'omgekeerde ADHD': ze fixeert uren op iets (een worp, een tekening) en merkt niet dat ze moe is; dezelfde eigenschap laat haar ook jaren vastzitten op een dom ding dat ze lang geleden deed. Het drijft haar niet zozeer perfectionisme als de wil iets volledig te begrijpen. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `18:18`
 - Wat haar dreef was niet roem of publiek maar het proces om van niets weten tot meesterschap te komen; ze zou in een kast of arena vechten. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:28:02`
+- Acteurs en muzikanten hebben volgens hem een werkloosheid van circa 99%; 83% van de 180.000 SAG-AFTRA-leden had vorig jaar geen ziektekostenverzekering omdat ze minder dan 23.000 dollar verdienden. ⚠️ — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `23:51`
+- Jongeren verwarren hobby's met passies; passie komt uit meesterschap. Een Iraakse natuursteen-installateur zonder diploma verdiende volgens Galloway 1,3 miljoen pond doordat hij alles over zijn vak weet. ⚠️ — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `25:24`
+- Focus: vind iets waar je top 1% in kunt worden in een bedrijfstak met een werkgelegenheid van 90% of meer; zijsprongen (side hustles) zijn tekenen dat je hoofdbaan niet werkt. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `39:18`
 - Beperkingen en weerstand maken je sterker: net zoals weerstand van water je spieren laat groeien, laat de weerstand van beperkingen je brein groeien. Een pianist begint ook beperkt. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `17:47`
 - In de eerste levensfase moet je niet zoeken naar geld of reputatie, maar naar echte, diepe vaardigheden; twee of drie daarvan laten je op je 30e iets unieks combineren. Vaardigheden zijn het goud van de 21e eeuw. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `20:24`
 - Focus moet tot de fijnste korrel gaan: waarover je precies schrijft of bouwt. Je merkt afwijking aan een innerlijke radar; terugkeren is pijnlijk maar daarna zeer bevredigend. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `39:07`
 - Succes bij zichtbare mensen kost jaren van onzichtbare grind: 50 Cent werkte onwaarschijnlijk hard, werd neergeschoten en door zijn label gedropt voor Eminem hem opmerkte. Groei is eerst traag en dan snel (Stevens podcast was drie jaar vlak). — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `41:43`
 - Bewustzijn investeert in zichzelf door bewuster te worden, zoals een echte gamer niet het level wil winnen maar een betere speler wil worden; Gawdat oefent zo 45 minuten per dag, vier keer per week, Halo. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:00:29`
+- Honnold stelt dat zijn gedrag vooral uit jarenlange training voortkomt, niet uit een afwijkend brein: hij is een middenklasse-kind van niet-sportieve ouders en wordt gewoon heel goed door 30 jaar oefenen. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:11:14`
+- Mensen zien alleen het eindresultaat en niet de decennia voorbereiding; Free Solo toont twee jaar prep maar niet de negen jaar eraan voorafgaand, waardoor het op een goocheltruc lijkt. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `20:45`
+- Zijn El Capitan-free-solo was een tienjarig levensproject in absolute geheimhouding op zijn eigen voorwaarden; de Taipei 101-klim was bewust minder extreem omdat live televisie zoiets niet toelaat. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `41:21`
+- Meesterschap en groei zijn compounding: lange periode van weinig zichtbaar resultaat gevolgd door steile groei (zijn loopbaangrafiek, Buffett, de podcast). De vorm klopt, ook als details zoals Buffetts jaartallen niet precies zijn. ⚠️ — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:02:29`
+
+## Protocollen
+- **Doel stellen voor een creatief beroep**: Bepaal wat top 1% betekent → Stel een termijn van twee tot drie jaar → Stel een huur-en-gezinsdrempel (huur in 2 jaar, gezin in 5) → Zoek een andere carriere als de drempel niet wordt gehaald — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `25:24`
+- **El Capitan: progressieve opbouw naar free solo**: Eerst gewoon proberen omhoog te komen → Daarna sneller omhoog → Daarna met alleen handen en voeten maar nog met bescherming → Over vele seizoenen ongeveer 60 keer verschillende routes klimmen → Pas dan denken aan free solo — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `20:15`
 
 ## Verwant
-[[Creativity]], [[Resilience]], [[Purpose]], [[Communication]], [[Body language]], [[Narcissism]], [[Confidence]], [[Power]], [[Social media]], [[Critical thinking]], [[Self-awareness]], [[Happiness]], [[Leadership]], [[Regret]], [[Vulnerability]]
+[[Creativity]], [[Purpose]], [[Resilience]], [[Social media]], [[Communication]], [[Confidence]], [[Narcissism]], [[Power]], [[Body language]], [[Mentorship]], [[Self-awareness]], [[Critical thinking]], [[Happiness]], [[Leadership]], [[Storytelling]]

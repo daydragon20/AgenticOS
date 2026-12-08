@@ -19,4 +19,4 @@ afleveringen: 1
 - Wie meer statusspelen speelt en meer groepen heeft, heeft een stabielere persoonlijkheid en is gelukkiger; één enkel spel maakt kwetsbaar. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `1:36:02`
 
 ## Verwant
-[[Neoliberalism]], [[Storytelling]], [[Creativity]], [[Trauma]], [[Career]], [[Social connection]], [[Personality]], [[Self-acceptance]], [[Self-esteem]], [[Leadership]], [[Rivalry]], [[Spirituality]], [[Environment design]], [[Loneliness]], [[Dominance game]]
+[[Parenting]], [[Status]], [[Career]], [[Copy flatter conform]], [[Leadership]], [[Inner critic]], [[Competition]], [[Loneliness]], [[Social connection]], [[Self-acceptance]], [[Personality]], [[Storytelling]], [[Male suicide]], [[Neoliberalism]], [[Trauma]]

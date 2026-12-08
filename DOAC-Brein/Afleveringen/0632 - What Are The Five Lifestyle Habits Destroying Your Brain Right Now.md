@@ -226,3 +226,22 @@ Perlmutter stelt dat Alzheimer en andere hersenziekten vooral metabole aandoenin
 
 ## Concepten
 [[Alzheimer's disease]], [[Dementia]], [[Microglia]], [[Beta amyloid]], [[Mitochondria]], [[Insulin resistance]], [[Inflammation]], [[APOE4]], [[Myokines]], [[BDNF]], [[Oxytocin]], [[Social connection]], [[Sleep]], [[Glymphatic system]], [[Synaptic pruning]], [[Blood sugar]], [[Continuous glucose monitor]], [[Ultra-processed food]], [[Polyphenols]], [[Gut microbiome]], [[Metformin]], [[Ketogenic diet]], [[Gluten]], [[Glyphosate]], [[Visceral fat]], [[Alcohol]], [[Exercise]], [[Prefrontal cortex]], [[Gamma oscillation]], [[Head trauma]], [[Omega-3]], [[Homocysteine]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Slaap als eerste prioriteit]] *(22 afl.)*
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Eet fruit, drink geen sap]] *(12 afl.)*
+- [[Alcohol minimaliseren of laten]] *(14 afl.)*
+- [[Continue glucosemeter gebruiken]] *(9 afl.)*
+- [[Mijd verpakt en claimvoedsel]] *(7 afl.)*
+- [[Geen sap en suikerig ontbijt]] *(8 afl.)*
+- [[Stapsgewijze start met keto]] *(5 afl.)*
+- [[Alcohol als hersengif]] *(4 afl.)*
+- [[Evolutionaire mismatch]] *(4 afl.)*
+- [[Bloedsuiker bij eetstoornis of aanleg]] *(2 afl.)*
+- [[Genen laden, leefstijl vuurt]] *(3 afl.)*
+- [[Polyfenolrijk voedsel]] *(2 afl.)*
+- [[Gemeenschap op het werk]] *(2 afl.)*
+- [[Hoofd beschermen bij risicosport]] *(2 afl.)*
+- [[Regie over hersengezondheid]] *(2 afl.)*
+- [[Labels niet vertrouwen]] *(2 afl.)*

@@ -40,4 +40,4 @@ afleveringen: 5
 - **De drie vragen van de geluksflowchart (Mo Gawdat)**: Voel en benoem de emotie (bijv. ik ben boos). → Vraag 1: is mijn gedachte waar? Zo niet, laat los. → Vraag 2: kan ik er iets aan doen? Zo ja, doe het nu (bijv. vraag je partner te praten). → Vraag 3: kan ik het accepteren zonder me over te geven? Accepteer en commit je om je leven beter te maken ondanks of dankzij wat er gebeurde. — [[0104 - Life Changing Lessons From 100 Of The World’s Greatest Minds]] `53:40`
 
 ## Verwant
-[[Purpose]], [[Resilience]], [[Grief]], [[Therapy]], [[Leadership]], [[Innovation]], [[Anxiety]], [[Self-awareness]], [[Empathy]], [[Boundaries]], [[Parenting]], [[Creativity]], [[Consistency]], [[Strengths]], [[Failure]]
+[[Purpose]], [[Resilience]], [[Therapy]], [[Grief]], [[Leadership]], [[Innovation]], [[Self-awareness]], [[Anxiety]], [[Empathy]], [[Parenting]], [[Boundaries]], [[Consistency]], [[Perspective]], [[Failure]], [[Decision making]]

@@ -259,3 +259,27 @@ Brunson betoogt dat de meeste relatiewijsheid mythe is (alleen waarderen op duur
 
 ## Concepten
 [[Relationship satisfaction]], [[Attachment style]], [[Earned secure attachment]], [[Paradox of choice]], [[Expectation management]], [[Self-esteem]], [[Well-being]], [[Selective disclosure]], [[Conflict management]], [[Apology]], [[Emotional currency]], [[Responsive desire]], [[Bids for attention]], [[Investment model]], [[Marriage]], [[Arranged marriage]], [[Infidelity]], [[Social network]], [[Cognitive reappraisal]], [[Jealousy]], [[Resilience]], [[Sleep]], [[Boundaries]], [[Fertility]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerlijk praten over seks]] *(12 afl.)*
+- [[Vaste tijd voor partner]] *(7 afl.)*
+- [[Eigen aandeel in een conflict]] *(5 afl.)*
+- [[Spontaan en responsief verlangen]] *(5 afl.)*
+- [[Kernkwaliteiten van een partner]] *(3 afl.)*
+- [[Eerlijk over jezelf bij de start]] *(4 afl.)*
+- [[Angst onderzoeken als signaal]] *(4 afl.)*
+- [[Bewijs boven positief denken]] *(4 afl.)*
+- [[Sexual currency opbouwen]] *(2 afl.)*
+- [[Omring je met positieve mensen]] *(3 afl.)*
+- [[Excuses en correcties afstemmen]] *(2 afl.)*
+- [[Hechtingsstijlen en veiligheid versus avontuur]] *(3 afl.)*
+- [[Open over porno met partner]] *(3 afl.)*
+- [[Hulp bij relatiepatronen]] *(3 afl.)*
+- [[Je omgeving kritisch kiezen]] *(3 afl.)*
+- [[Kies bewust de les uit pijn]] *(3 afl.)*
+- [[Kleine praktische gebaren]] *(2 afl.)*
+- [[Succes zonder afstand nemen]] *(2 afl.)*
+- [[Checklist en lage zelfwaarde]] *(2 afl.)*
+- [[Biologische klok geen reden]] *(2 afl.)*
+- [[Ryffs zes welzijnsdimensies]] *(2 afl.)*
+- [[Investeren in partnerschap en team]] *(2 afl.)*

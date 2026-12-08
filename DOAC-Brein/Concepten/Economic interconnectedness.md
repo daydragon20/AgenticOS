@@ -13,4 +13,4 @@ afleveringen: 1
 - Economische interconnectedness: in twee even arme wijken kregen kinderen met meer contact met rijke mensen 30 jaar later gemiddeld 35% meer inkomen. Ideeën en vooruitkijken zijn besmettelijk; hoe sneller je gaat, hoe verder je koplampen moeten reiken. ⚠️ — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `13:21`
 
 ## Verwant
-[[Career capital]], [[Networking]], [[Succession]], [[First principles]], [[Gateway drug business]], [[Authenticity]], [[Ownership]], [[Frontloading pain]], [[Mentorship]], [[Value creation]], [[Sweat equity]], [[Seller financing]], [[Skill stacking]], [[Hiring]], [[Passive income]]
+[[Startup investing]], [[Mentorship]], [[Gateway drug business]], [[Reality distortion field]], [[Bias for action]], [[Skill stacking]], [[Persistence]], [[Imposter syndrome]], [[Sweat equity]], [[Retention]], [[Passive income]], [[Succession]], [[Ownership]], [[Product-market fit]], [[Due diligence]]

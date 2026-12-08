@@ -204,3 +204,19 @@ Baker legt uit hoe spionage-vaardigheden (mensen aan het praten krijgen, hun mot
 
 ## Concepten
 [[Intelligence gathering]], [[Recruitment cycle]], [[Asset]], [[Rapport building]], [[Mirroring]], [[Leverage]], [[Decision making]], [[Risk appetite]], [[Mission definition]], [[Situational awareness]], [[Disinformation]], [[Confirmation bias]], [[Nuclear deterrence]], [[Geopolitics]], [[Attrition warfare]], [[Critical infrastructure]], [[Proxy war]], [[Algorithm]], [[Work ethic]], [[Empathy]], [[Loyalty]], [[Active listening]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Zeg wat mensen betekenen]] *(4 afl.)*
+- [[Werk harder dan de rest]] *(4 afl.)*
+- [[Gesprek openen met een open vraag]] *(4 afl.)*
+- [[Loslaten voor iets nieuws]] *(3 afl.)*
+- [[Vragen voor band en ideeen]] *(3 afl.)*
+- [[Nieuwe baan grondig onderzoeken]] *(3 afl.)*
+- [[Doorzetting en hard werken]] *(3 afl.)*
+- [[Beslis met wat je weet]] *(3 afl.)*
+- [[Relatie en bedrijf met visie runnen]] *(2 afl.)*
+- [[Desinformatie en arrogantie]] *(2 afl.)*
+- [[Bronnen controleren en variëren]] *(2 afl.)*
+- [[Niet wachten op zekerheid]] *(2 afl.)*
+- [[Reden voor tweede ontmoeting]] *(2 afl.)*
+- [[Niet blijven piekeren]] *(2 afl.)*

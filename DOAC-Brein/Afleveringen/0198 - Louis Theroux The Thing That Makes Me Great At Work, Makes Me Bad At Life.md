@@ -166,3 +166,10 @@ Louis Theroux legt uit dat zijn eigenschappen die hem goed maken in zijn werk (a
 
 ## Concepten
 [[Workaholism]], [[Anxiety]], [[Intimacy]], [[Imposter syndrome]], [[Curiosity]], [[Humility]], [[Interviewing]], [[Validation seeking]], [[Anhedonia]], [[Risk aversion]], [[People pleasing]], [[Work-life balance]], [[Mental health]], [[Authenticity]], [[Self-deception]], [[Parenting]], [[Education]], [[Entrepreneurship]], [[Psychedelics]], [[Mentorship]], [[Fulfilment]], [[Creativiteit]], [[Self-awareness]], [[Relationship]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Nederig en zelfverzekerd]] *(4 afl.)*
+- [[Rustig en eerlijk bespreken]] *(3 afl.)*
+- [[Werkritme aanpassen aan gezin]] *(2 afl.)*
+- [[Gezin even belangrijk als werk]] *(2 afl.)*
+- [[Mentale gezondheid bewaken]] *(2 afl.)*

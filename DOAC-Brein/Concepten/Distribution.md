@@ -20,4 +20,4 @@ afleveringen: 4
 - Merk en distributie zijn nog steeds ondergewaardeerd: een publiek dat je bezit en dat je verzoeken opvolgt. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `02:06:26`
 
 ## Verwant
-[[Hiring]], [[Resilience]], [[Risk taking]], [[Sales]], [[Purpose]], [[Lifelong learning]], [[Delegation]], [[Leadership]], [[Innovation]], [[Work-life balance]], [[Confidence]], [[Active listening]], [[Motivation]], [[Relationships]], [[Pricing]]
+[[Resilience]], [[Hiring]], [[Delegation]], [[Motivation]], [[Leadership]], [[Innovation]], [[Risk taking]], [[Purpose]], [[Work-life balance]], [[Relationships]], [[Confidence]], [[Active listening]], [[Sales]], [[Lifelong learning]], [[Pricing]]

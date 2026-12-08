@@ -13,4 +13,4 @@ afleveringen: 1
 - Mensen gaan vreemd om uiteenlopende redenen: eenzaamheid (waarschijnlijk de grootste), jarenlange seksuele frustratie, wrok, wraak, en de behoefte om steeds bevestigd te worden door anderen. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `00:30`
 
 ## Verwant
-[[Novelty]], [[Resentment]], [[Autonomy]], [[Erotic desire]], [[Loneliness]], [[Gender differences]], [[Enlightened self-interest]], [[Maintenance sex]], [[Infidelity]], [[Complacency]], [[Intimacy]], [[Relationship]], [[Gratitude]], [[Triangular gaze]]
+[[Resentment]], [[Gender differences]], [[Enlightened self-interest]], [[Relationship]], [[Infidelity]], [[Triangular gaze]], [[Intimacy]], [[Novelty]], [[Maintenance sex]], [[Complacency]], [[Loneliness]], [[Erotic desire]], [[Gratitude]], [[Autonomy]]

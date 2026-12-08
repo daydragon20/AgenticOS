@@ -17,4 +17,4 @@ afleveringen: 2
 - Narcolepsie en slaapapneu zijn volgens haar eindstadia van dezelfde chemische stoornis; narcolepsie is eigenlijk een slaapaanval door slaaptekort en een cliente genas met continue nicotinepleisters. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:49:25`
 
 ## Verwant
-[[Chronotype]], [[Sleep apnea]], [[Sleep]], [[REM sleep]], [[Circadian rhythm]], [[Alcohol]], [[Depression]], [[Trauma]], [[Sleepwalking]], [[Sleep reactivity]], [[Insulin resistance]], [[Sleep hygiene]], [[Sleep deprivation]], [[Local sleep]], [[Smell]]
+[[REM sleep]], [[Sleep apnea]], [[Chronotype]], [[Sleep]], [[Circadian rhythm]], [[Melatonin]], [[Weight gain]], [[Cognitive behavioral therapy for insomnia]], [[Restless legs syndrome]], [[Insulin resistance]], [[Sleep hygiene]], [[Synesthesia]], [[Sleep reactivity]], [[Free will]], [[Blue light]]

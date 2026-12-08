@@ -12,4 +12,4 @@ afleveringen: 1
 - Een foliumzuurtekort veroorzaakt dubbelstrengs DNA-breuken vergelijkbaar met ioniserende straling (Bruce Ames). Micronutrienttekorten beschadigen dus je DNA zoals iets waar mensen heel bang voor zijn, maar niemand ziet het zo. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `57:31`
 
 ## Verwant
-[[Vitamin K]], [[Lifespan]], [[Sulforaphane]], [[Muscle protein synthesis]], [[Amyloid]], [[Veganism]], [[BDNF]], [[Growth hormone]], [[Mitochondria]], [[Lactate]], [[Cognition]], [[Multivitamin]], [[Glutathione]], [[Ketosis]], [[Folate]]
+[[APOE4]], [[Sauna]], [[Veganism]], [[Traumatic brain injury]], [[Mitophagy]], [[Bisphenol A]], [[Folate]], [[Causation]], [[Mitochondria]], [[Pregnancy]], [[Pesticides]], [[Neuroplasticity]], [[Beta-hydroxybutyrate]], [[Resistance training]], [[Lang leven]]

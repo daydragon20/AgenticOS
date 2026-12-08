@@ -34,4 +34,4 @@ afleveringen: 4
 - **Interventiepunten voor menselijke controle over AI**: Als een systeem steeds slimmer wordt zonder dat je weet wat het leert: stekker eruit → Als een model sneller nieuwe modellen maakt dan ze gecontroleerd kunnen worden: ingrijpen → Als agents een eigen taal verzinnen: uitzetten — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `1:36:22`
 
 ## Verwant
-[[Universal basic income]], [[Cybersecurity]], [[Large language model]], [[Autonomous weapons]], [[Reward hacking]], [[AI alignment]], [[Superintelligence]], [[Deception]], [[Recursive self-improvement]], [[Fail fast]], [[Remote work]], [[Education]], [[Company culture]], [[Critical thinking]], [[Leadership]]
+[[Universal basic income]], [[Large language model]], [[Cybersecurity]], [[Autonomous weapons]], [[AI alignment]], [[Recursive self-improvement]], [[Reward hacking]], [[Superintelligence]], [[Deception]], [[Intrapreneurship]], [[Recommendation algorithm]], [[70-20-10 rule]], [[Leadership]], [[Emergent behavior]], [[Reinforcement learning from human feedback]]

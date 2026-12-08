@@ -20,4 +20,4 @@ afleveringen: 1
 - Hij waarschuwt dat veel ouders vragen wat hij hen adviseert voor hun kind in MMA, en zijn antwoord is vaak: heb een plan B. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]] `41:24`
 
 ## Verwant
-[[Financial planning]], [[Autism]], [[Mental toughness]], [[Fake it till you make it]], [[Martial arts]], [[Ambition]], [[Hypnotherapy]], [[Parenting]], [[Nutrition]], [[Anxiety]], [[Ego]], [[Consistency]], [[Social media]], [[Imposter syndrome]], [[Recovery]]
+[[Parenting]], [[Toxic relationships]], [[Consistency]], [[Career transition]], [[Mental toughness]], [[Imposter syndrome]], [[Self-defense]], [[Visualization]], [[Nutrition]], [[Anxiety]], [[Autism]], [[Social media]], [[OCD]], [[Ego]], [[Resilience]]

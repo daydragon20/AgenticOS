@@ -23,4 +23,4 @@ afleveringen: 3
 - Bij het breken van een vasten komt een golf stamcellen uit het beenmerg; ze verbeteren immuniteit en endotheliale voorlopercellen herstellen de vaatwand. Vasten verhoogt ook groeihormoon. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `31:41`
 
 ## Verwant
-[[Insulin resistance]], [[Gut microbiome]], [[Sleep]], [[Autophagy]], [[Glycation]], [[Lang leven]], [[Intermittent fasting]], [[Menstrual cycle]], [[Alcohol]], [[Dopamine]], [[Liver]], [[Oxytocin]], [[Protein]], [[Estrogen]], [[GABA]]
+[[Insulin resistance]], [[Glycation]], [[Lang leven]], [[Gut microbiome]], [[Autophagy]], [[Intermittent fasting]], [[Sleep]], [[Semaglutide]], [[Caloric restriction]], [[Liver]], [[HbA1c]], [[Regenerative agriculture]], [[Apple cider vinegar]], [[Personalized health]], [[Fasting mimicking diet]]

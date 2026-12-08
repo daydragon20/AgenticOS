@@ -17,4 +17,4 @@ afleveringen: 1
 - Ze verlaat dingen die haar niet dienen en vindt zichzelf egoïstisch op een goede manier: ze is het middelpunt van haar leven, en alleen zo kan ze een goede vriend, moeder en bijdrager zijn. — [[0271 - CMO Of Netflix, Uber & Apple! Work Life Balance Is BAD Advice! I Lost My]] `1:24:16`
 
 ## Verwant
-[[Storytelling]], [[Destiny]], [[Preeclampsia]], [[Titles]], [[Career]], [[Trust]], [[Reputation]], [[Marriage]], [[Leadership]], [[Forgiveness]], [[Interracial relationship]], [[Curiosity]], [[Marketing]], [[Survivor's guilt]], [[Parenting]]
+[[Parenting]], [[Career]], [[Suicide]], [[Trust]], [[Leadership]], [[Curiosity]], [[Success]], [[Survivor's guilt]], [[Marriage]], [[Destiny]], [[Failure]], [[Storytelling]], [[Preeclampsia]], [[Reputation]], [[Self-worth]]

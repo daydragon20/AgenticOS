@@ -13,4 +13,4 @@ afleveringen: 1
 - **Overweeg koperspiraaltje als hormoonvrije anticonceptie, zeker voor seksueel actieve tieners.** — Voorkomt zwangerschap zonder je eigen hormonen te veranderen of de hersenontwikkeling te beinvloeden. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `01:34:50`
 
 ## Verwant
-[[Menstrual cycle]], [[Parental investment]], [[Progestin]], [[Depression]], [[Hormonal contraception]], [[Testosterone]], [[Adolescent brain development]], [[Bateman's principle]], [[Estrogen]], [[Intrasexual competition]], [[Fertility awareness method]], [[Muscle growth]], [[Hypergamy]], [[Libido]], [[Father absence]]
+[[Hormonal contraception]], [[Fertility awareness method]], [[Immunocompetence]], [[Testosterone]], [[Mate preferences]], [[Sexual desire]], [[Sex hormone binding globulin]], [[Progestin]], [[Testosterone in men]], [[Anxiety]], [[Bateman's principle]], [[Intrasexual competition]], [[Risk tolerance]], [[Estrogen]], [[Father absence]]

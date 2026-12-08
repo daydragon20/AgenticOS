@@ -231,3 +231,27 @@ Rijkdom is niet wat je uitgeeft maar wat je niet uitgeeft; het geeft onafhankeli
 
 ## Concepten
 [[Wealth]], [[Independence]], [[Autonomy]], [[Savings rate]], [[Expectations]], [[Social comparison]], [[Compound interest]], [[Endurance]], [[Index fund]], [[Dollar cost averaging]], [[Cash buffer]], [[Risk]], [[Forecasting]], [[Humility]], [[Long tail]], [[Optionality]], [[Complacency]], [[Overconfidence]], [[Time horizon]], [[Home ownership]], [[Storytelling]], [[Exponential thinking]], [[Hedonic adaptation]], [[Resilience]], [[Financial independence retire early]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Indexfondsen plus cash]] *(6 afl.)*
+- [[Huis is uitgave, geen belegging]] *(4 afl.)*
+- [[Risico is wat je niet ziet]] *(3 afl.)*
+- [[Dienen zonder verwachting]] *(3 afl.)*
+- [[Verhalen naast cijfers gebruiken]] *(3 afl.)*
+- [[Formuleer je rijke leven]] *(3 afl.)*
+- [[Voorbereiding boven voorspelling]] *(2 afl.)*
+- [[Nederig blijven na succes]] *(3 afl.)*
+- [[Rijk versus vermogend]] *(3 afl.)*
+- [[Huis is geen automatische investering]] *(3 afl.)*
+- [[Moonshot na een grote exit]] *(2 afl.)*
+- [[Stoppen met statusdrang]] *(2 afl.)*
+- [[Verschuivende mijlpalen]] *(2 afl.)*
+- [[Veel kleine risico's met lage inzet]] *(2 afl.)*
+- [[Ambitie hardop met tijdshorizon]] *(2 afl.)*
+- [[Werk dat je gratis zou doen]] *(2 afl.)*
+- [[Houd verwachtingen laag]] *(2 afl.)*
+- [[Startup kiezen naast of na een baan]] *(2 afl.)*
+- [[Flink sparen voor rust]] *(2 afl.)*
+- [[Drie typen over sparen]] *(2 afl.)*
+- [[Zonder genoeg groeien risico's]] *(2 afl.)*
+- [[Plots stoppen met productief zijn]] *(2 afl.)*

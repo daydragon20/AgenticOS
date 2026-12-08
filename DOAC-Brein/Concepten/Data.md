@@ -18,4 +18,4 @@ afleveringen: 2
 - Direct-to-consumer nam bij bedrijven als Nike toe van 27% naar 50% sinds de pandemie en levert hogere marges plus klantdata op. ⚠️ — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:21:44`
 
 ## Verwant
-[[Entrepreneurship]], [[Novelty]], [[Storytelling]], [[Customer service]], [[Remote work]], [[Habit]], [[Price elasticity]], [[Education]], [[Career]], [[Brand building]], [[Friction]], [[Counter-signaling]], [[Uncertainty]], [[Perceived value]], [[Innovation]]
+[[Entrepreneurship]], [[Habit]], [[Career]], [[Experience good]], [[Uncertainty]], [[Scarcity]], [[Friction]], [[Psychological moonshot]], [[Self-awareness]], [[Innovation]], [[Curiosity]], [[Customer service]], [[Customer need]], [[Remote work]], [[Perceived value]]

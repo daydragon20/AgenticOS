@@ -16,4 +16,4 @@ afleveringen: 1
 - Peulvruchten zijn volgens de gast het meest onderbelichte voedsel: vezels, resistent zetmeel en polyfenolen; wie meer bonen eet, leeft langer met minder ziekte. Goedkoop voedsel zoals bonen en rijst is vaak het beste voor microben. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `48:46`
 
 ## Verwant
-[[Alcohol]], [[Serotonin]], [[Bristol stool chart]], [[Social connection]], [[Childhood trauma]], [[F-goals]], [[Colorectal cancer]], [[Estrobolome]], [[Gut microbiome]], [[Fecal microbiota transplant]], [[Short-chain fatty acids]], [[Ultra-processed food]], [[Fermented food]], [[Probiotics]], [[Chronic inflammation]]
+[[Semaglutide]], [[Gut barrier]], [[Calorie balance]], [[Social connection]], [[F-goals]], [[Gut-brain axis]], [[Gut transit time]], [[GLP-1]], [[Probiotics]], [[Childhood trauma]], [[Short-chain fatty acids]], [[Plant diversity]], [[Chronic inflammation]], [[Colorectal cancer]], [[Lipopolysaccharide]]

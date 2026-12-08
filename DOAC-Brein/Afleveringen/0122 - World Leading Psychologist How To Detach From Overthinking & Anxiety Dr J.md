@@ -182,3 +182,20 @@ Smith wil therapievaardigheden uit de behandelkamer halen en beschikbaar maken a
 
 ## Concepten
 [[Core belief]], [[Rules for living]], [[Cognitive analytic therapy]], [[Values]], [[Goals]], [[Safety behaviour]], [[Emotion]], [[Self-compassion]], [[Self-esteem]], [[Affirmations]], [[Confidence]], [[Breathing exercises]], [[Anxiety]], [[Intrusive thoughts]], [[Mental filter]], [[Overload]], [[Sleep]], [[Human connection]], [[Mortality]], [[Intrinsic motivation]], [[Acceptance and commitment therapy]], [[Relationships]], [[Habit]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Slaap als eerste prioriteit]] *(22 afl.)*
+- [[Nieuwsgierig in plaats van oordelen]] *(7 afl.)*
+- [[Kernwaarden als kompas]] *(5 afl.)*
+- [[Gedachten niet onderdrukken]] *(4 afl.)*
+- [[Weggestopte emoties keren terug]] *(4 afl.)*
+- [[Leef niet naar andermans beeld]] *(3 afl.)*
+- [[Luisteren naar naasten]] *(4 afl.)*
+- [[Zelfcompassie bij laag zelfbeeld]] *(3 afl.)*
+- [[Levensdomeinen in evenwicht]] *(2 afl.)*
+- [[Kies bewust wat je met gedachten doet]] *(2 afl.)*
+- [[Voorwaarden voor tevredenheid in ruzie]] *(2 afl.)*
+- [[Boxademhaling en Brecka-ademwerk]] *(2 afl.)*
+- [[Waarden boven doelen]] *(2 afl.)*
+- [[Pantser en kernovertuiging]] *(2 afl.)*
+- [[Valse affirmaties en ware-mythe]] *(2 afl.)*

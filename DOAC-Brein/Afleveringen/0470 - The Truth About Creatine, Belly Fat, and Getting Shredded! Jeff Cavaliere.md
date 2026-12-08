@@ -241,3 +241,21 @@ Cavaliere legt uit hoe je er goed uitziet, goed presteert en lang gezond blijft.
 
 ## Concepten
 [[Discipline]], [[Habit formation]], [[Creatine]], [[Protein]], [[Calorie deficit]], [[Body fat]], [[Hypertrophy]], [[Progressive overload]], [[Training to failure]], [[Training volume]], [[Training frequency]], [[Sarcopenia]], [[Mobility]], [[Flexibility]], [[Joint stability]], [[Thoracic spine]], [[Hip abduction]], [[Back pain]], [[Sedentary behavior]], [[Grip strength]], [[Sleep consistency]], [[Melatonin]], [[Testosterone replacement therapy]], [[Intrinsic motivation]], [[Sugar]], [[Food dye]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Basis weekbeweging]] *(16 afl.)*
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Eiwit bij elke maaltijd]] *(10 afl.)*
+- [[Mijd verpakt en claimvoedsel]] *(7 afl.)*
+- [[Vaste bed- en opstaantijd]] *(5 afl.)*
+- [[Zitten verzwakt je rug]] *(3 afl.)*
+- [[Onderbreek lang zitten]] *(3 afl.)*
+- [[Train dicht bij falen]] *(2 afl.)*
+- [[Etiketten kritisch lezen]] *(3 afl.)*
+- [[Je diepere waarom bepalen]] *(2 afl.)*
+- [[Slaaphouding en ondergrond]] *(2 afl.)*
+- [[Training afstemmen op herstel]] *(2 afl.)*
+- [[Creatine nemen zonder laden]] *(2 afl.)*
+- [[Creatinemonohydraat als keuze]] *(2 afl.)*
+- [[Kort en zwaar trainen]] *(2 afl.)*
+- [[Verborgen suiker in gezond ogende producten]] *(2 afl.)*

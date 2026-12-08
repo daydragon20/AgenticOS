@@ -19,4 +19,4 @@ afleveringen: 1
 - Grote bedrijven en leiders nemen zelden het grote keerpunt waar, omdat de politieke vaardigheid 'nooit alleen ongelijk hebben' zegt (Keynes): je mag samen fout zitten, maar alleen fout zitten kost je. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:43:43`
 
 ## Verwant
-[[Endocrine disruptor]], [[AI alignment]], [[Emerging markets]], [[Sperm count]], [[Economic inequality]], [[Market efficiency]], [[Momentum]], [[Diversification]], [[Pesticide]], [[Value investing]], [[Microplastics]], [[Tragedy of the commons]], [[Social media]], [[Birth rate]], [[Social contract]]
+[[Microplastics]], [[Cryptocurrency]], [[AI alignment]], [[Diversification]], [[Bond]], [[Real estate]], [[Extrapolation]], [[Asset bubble]], [[Value investing]], [[Economic inequality]], [[Social media]], [[Artificial intelligence]], [[Social contract]], [[Fertility]], [[Resilience]]

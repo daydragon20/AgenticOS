@@ -16,4 +16,4 @@ afleveringen: 1
 - Therapeutisch vasten is volledige onthouding van alle substanties in complete rust. Activiteit verhoogt de behoefte aan glucose en dwingt via gluconeogenese afbraak van spierweefsel; wie rust, verliest vooral vet. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `03:36`
 
 ## Verwant
-[[Dopamine]], [[Autoimmune disease]], [[Visceral fat]], [[Detoxification]], [[Insulin resistance]], [[Autonomic nervous system]], [[Refeeding syndrome]], [[Ketones]], [[Gut microbiome]], [[Ultra-processed food]], [[Salt]], [[BDNF]], [[Longevity]], [[Hypertension]], [[Inflammation]]
+[[Refeeding syndrome]], [[Salt]], [[Autonomic nervous system]], [[Learned helplessness]], [[Inflammation]], [[PCOS]], [[Insulin resistance]], [[Whole food plant-based diet]], [[Autoimmune disease]], [[Fasting]], [[Ketones]], [[Delayed gratification]], [[Dopamine]], [[Detoxification]], [[Gut microbiome]]

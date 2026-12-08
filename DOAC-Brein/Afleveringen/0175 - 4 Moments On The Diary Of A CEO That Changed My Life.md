@@ -155,3 +155,19 @@ Steven toont vier momenten die zijn denken veranderden. Het brein verandert door
 
 ## Concepten
 [[Neuroplasticity]], [[Neurogenesis]], [[Negativity bias]], [[Gratitude]], [[Meditation]], [[Happiness]], [[Sexual shame]], [[Pornography]], [[Tantra]], [[Love languages]], [[Communication]], [[Resilience]], [[Perseverance]], [[Self-narrative]], [[Anxiety]], [[Maslow's hierarchy of needs]], [[Personal growth]], [[Purpose]], [[Nervous system regulation]], [[Trauma]], [[Depression]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Seksgesprek buiten de slaapkamer]] *(5 afl.)*
+- [[Seks als taal]] *(4 afl.)*
+- [[Training inplannen op drukke dagen]] *(3 afl.)*
+- [[Eerst zelf onderzoeken]] *(4 afl.)*
+- [[Positief tegenwicht zoeken]] *(2 afl.)*
+- [[Meer geven als anderen opgeven]] *(2 afl.)*
+- [[Gespreksvragen over liefde en seks]] *(3 afl.)*
+- [[Vraag naar liefdestaal]] *(3 afl.)*
+- [[Waardeer wat je liefhebt]] *(2 afl.)*
+- [[Signalen horen bij behoeften]] *(2 afl.)*
+- [[Helder naar de toekomst kijken]] *(2 afl.)*
+- [[Mantra bij tegenslag]] *(2 afl.)*
+- [[Wat je inoefent groeit]] *(2 afl.)*
+- [[Alles opofferen is te duur]] *(2 afl.)*

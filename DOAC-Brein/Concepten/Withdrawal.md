@@ -1,17 +1,20 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Withdrawal
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - Universele ontwenningsklachten bij elke verslaving: angst, prikkelbaarheid, slapeloosheid, somberheid en craving. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]]
+- Acute onthoudingsfase met angst, prikkelbaarheid, slapeloosheid, somberheid en cravings; de ergste periode is de eerste 10-14 dagen. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]]
 
 ## Advies
 - **Onderzoek of je gedrag een verslaving is door het 30 dagen weg te laten (dopamine fast).** — Twee weken is te kort: de beelden tonen na 2 weken nog een dopaminetekort. Na ongeveer een maand komt men uit de constante craving en ziet men oorzaak en gevolg. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:53:28`
 - **Zoek professionele hulp bij herhaald falen of risico op gevaarlijke ontwenning.** — Zelf stoppen is dan zinloos of gevaarlijk. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `2:04:54`
+- **Doe een dopamine fast van minimaal 4 weken van je drug of choice.** — Duurt gemiddeld 4 weken om uit acute onthouding te komen en weer plezier in bescheiden dingen te voelen; daarna kun je beslissen of je doorgaat of matigt. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `46:08`
+- **Stop niet te vroeg bij cravings; wacht lang genoeg tot de cravings wegvallen.** — Het voelt alsof het nooit ophoudt maar het gaat over. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `49:16`
 
 ## Inzichten
 - De balans wil vlak blijven (homeostase). Na een dopaminepiek compenseert het brein door postsynaptische dopaminereceptoren naar binnen te halen en schiet daarbij door naar een even grote tegenpool: de kater, de come-down, de blue Monday, of in klein formaat het moment van craving. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `14:03`
@@ -23,9 +26,13 @@ afleveringen: 1
 - Klinisch verbeteren ontwenningsklachten na 10 tot 14 dagen en na ongeveer een maand komen mensen uit de voortdurende craving en kunnen ze zich een leven zonder het middel voorstellen. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `58:03`
 - Cannabis is zeer verslavend en schadelijk voor het brein: demotiveert, longen, en ontwenning bestaat uit angst, prikkelbaarheid, depressie, slapeloosheid en craving. Het kan ook cyclisch-braaksyndroom (hyperemesis) veroorzaken, waarbij het middel dat misselijkheid onderdrukte juist braken oproept. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:16:50`
 - Suiker is verslavend: dopamine in de nucleus accumbens, een come-down en ongeveer 2 weken intense craving bij stoppen. Die craving verdwijnt met de tijd, maar nieuwe blootstelling trekt je meteen terug in de vortex. — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:58:25`
+- Weegschaalmodel: plezier kantelt de balans naar plezier, het brein verlaagt dopaminetransmissie (minder receptoren) om terug te keren naar evenwicht en schiet door naar de pijnkant (opponent-process); dat voelt als kater of onthouding. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `23:22`
+- Onthouding van ca. 4 weken is gemiddeld nodig om uit de acute onthouding te komen en weer plezier te voelen in bescheiden beloningen; de eerste 10-14 dagen zijn het zwaarst met angst, prikkelbaarheid, slapeloosheid, somberheid en cravings. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `46:08`
+- Veel mensen stoppen te vroeg en komen niet door de craving heen; het voelt alsof het nooit ophoudt, maar wie lang genoeg wacht komt aan de andere kant. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `49:16`
 
 ## Protocollen
 - **Dopamine fast van 30 dagen**: Erken dat het gedrag of middel problematisch is en misschien verandering vraagt → Wees eerlijk (tegenover jezelf en een ander) over waarom je het doet en wat het oplevert → Maak een lijst van alle problemen: botst het met doelen en waarden, wat zeggen anderen, werkt het niet meer zoals eerst (tolerantie) → Laat het middel of gedrag 30 dagen helemaal weg (geen vasten van dopamine zelf) → Verwacht dat het de eerste 10-14 dagen slechter gaat (angst, slapeloosheid, craving) → Rond dag 30 beoordeel je opnieuw: voel je je beter en zie je oorzaak en gevolg → Bij herhaald falen of risico op gevaarlijke ontwenning (alcohol, benzo's): ga naar professional — [[0424 - The Dopamine Expert Doing This Once A Day Fixes Your Dopamine! What Alcoh]] `1:53:28`
+- **Dopamine fast van 4 weken**: Bepaal je drug of choice: wat gebruik je te veel en te vaak, met spijt, schade of opportuniteitskosten → Meet je gebruik met de timeline-follow-back-methode: 7 dagen terug, hoeveelheid en frequentie optellen → Bereid je voor met zelfbindende strategieen (telefoon uit slaapkamer, app verwijderen, alcohol weg) en een plan → Onthoud je minimaal 4 weken; acute onthouding duurt de eerste 10-14 dagen (angst, prikkelbaarheid, slapeloosheid, somberheid, cravings) → Houd vol voorbij de craving; neuroadaptatie keert om → Na de 30 dagen beslis je of je doorgaat met abstinent zijn of matigt — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:06:55`
 
 ## Verwant
-[[Homeostasis]], [[Dopamine]], [[Cue]], [[Acceptance]], [[Narrative identity]], [[Pornography addiction]], [[Self-binding]], [[Trauma]], [[Neuroplasticity]], [[Drug of choice]], [[Personal responsibility]], [[Victimhood]], [[Exercise]], [[Codependency]], [[Cannabis]]
+[[Reward pathway]], [[Stress]], [[Relapse]], [[Neuroadaptation]], [[Drug of choice]], [[Trauma]], [[Neuroplasticity]], [[Dopamine]], [[Tolerance]], [[Exercise]], [[Addiction]], [[Self-binding]], [[Homeostasis]], [[Dopamine fasting]], [[Pornography addiction]]

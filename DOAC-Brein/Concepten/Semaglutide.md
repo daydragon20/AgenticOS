@@ -48,4 +48,4 @@ afleveringen: 4
 - **Semaglutide gebruik (zoals Hari beschrijft)**: Eén keer per week injecteren met een pen (één pen bevat vier doses van 1 mg) → Start met 0,25 mg, bouw langzaam op → Verwacht misselijkheid in het begin → Prijs: ongeveer 250 pond per maand in Groot-Brittannië, 800-1.200 dollar in de VS — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `08:42`
 
 ## Verwant
-[[Gut microbiome]], [[GLP-1]], [[Alcohol]], [[Estrobolome]], [[Ultra-processed food]], [[Sarcopenia]], [[Addiction]], [[Dopamine]], [[Insulin resistance]], [[Protein]], [[Serotonin]], [[Bristol stool chart]], [[Social connection]], [[Childhood trauma]], [[F-goals]]
+[[GLP-1]], [[Gut microbiome]], [[Alcohol]], [[Estrobolome]], [[Ultra-processed food]], [[Addiction]], [[Sarcopenia]], [[Insulin resistance]], [[Dopamine]], [[Protein]], [[Gut barrier]], [[Calorie balance]], [[Social connection]], [[F-goals]], [[Gut-brain axis]]

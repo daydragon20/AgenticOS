@@ -178,3 +178,12 @@ Talarico stelt dat de Amerikaanse economie sinds de jaren zeventig is scheefgetr
 
 ## Concepten
 [[Crony capitalism]], [[Trickle-down economics]], [[Powell Memo]], [[Wealth inequality]], [[Wealth tax]], [[Carried interest loophole]], [[Campaign finance reform]], [[Gerrymandering]], [[Systemic reform]], [[Term limits]], [[Labor union]], [[Artificial intelligence regulation]], [[AI dividend]], [[Job displacement]], [[Health care monopoly]], [[Checks and balances]], [[Immigration reform]], [[Faith]], [[Loving your neighbor]], [[Burnout]], [[Tax policy]], [[Child tax credit]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Praten met wie het oneens is]] *(9 afl.)*
+- [[Middenweg werk en zelfzorg]] *(2 afl.)*
+- [[Rivalen in plaats van vijanden]] *(2 afl.)*
+- [[Kinderen beschermen tegen chatbots]] *(2 afl.)*
+- [[Deepfakes en AI-leugens]] *(2 afl.)*
+- [[Ongelijkheid aanpakken via belasting]] *(2 afl.)*
+- [[Macht en miljardairs in de AI-race]] *(2 afl.)*

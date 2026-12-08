@@ -16,4 +16,4 @@ afleveringen: 1
 - Toegangspassen en hotelsleutels (RFID/NFC) zijn met een goedkope lezer te kopieren; een lezer in een rugzak in een drukke metro kan sleutelpassen onderscheppen. Bankpassen zijn lastiger te misbruiken dan toegangspassen. — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `1:08:31`
 
 ## Verwant
-[[Identity theft]], [[Captive portal]], [[Credit freeze]], [[Data broker]], [[Hardware security key]], [[Remote access trojan]], [[Data breach]], [[Faraday bag]], [[Rolling code]], [[Online grooming]], [[Digital footprint]], [[Two-factor authentication]], [[Cybersecurity]], [[Parental monitoring]], [[Spyware]]
+[[Identity theft]], [[Mobile advertising ID]], [[Faraday bag]], [[Digital footprint]], [[Data breach]], [[Two-factor authentication]], [[Session cookie]], [[Credit freeze]], [[Data broker]], [[VLAN]], [[OSINT]], [[Sextortion]], [[Internet of things]], [[Artificial intelligence]], [[Phishing]]

@@ -226,3 +226,27 @@ Brunson stelt dat de belangrijkste beslissing in je leven de keuze van je partne
 
 ## Concepten
 [[Assortative mating]], [[Self-actualization]], [[Arranged marriage]], [[Limerence]], [[Cognitive dissonance]], [[Values]], [[Psychological well-being]], [[Self-acceptance]], [[Michelangelo effect]], [[Self-esteem]], [[Golden mean]], [[Mate value]], [[Premium effect]], [[Sex ratio]], [[Hypergamy]], [[Attachment style]], [[Emotional intelligence]], [[Neuroticism]], [[Dark tetrad]], [[Narcissism]], [[Gottman four horsemen]], [[Contempt]], [[Conflict resolution]], [[Active listening]], [[Metacognition]], [[Habit formation]], [[Dating apps]], [[Intergenerational trauma]], [[Relationship satisfaction]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Luister meer dan je praat]] *(7 afl.)*
+- [[Eerst aan jezelf werken]] *(8 afl.)*
+- [[Kleine beloftes aan jezelf]] *(7 afl.)*
+- [[Zelf kiezen en toetsen]] *(3 afl.)*
+- [[Kernkwaliteiten van een partner]] *(3 afl.)*
+- [[Luisteren naar naasten]] *(4 afl.)*
+- [[Eigenwaarde door iets moeilijks]] *(4 afl.)*
+- [[Relaties als vaardigheid]] *(4 afl.)*
+- [[Verwachtingen aan een relatie]] *(3 afl.)*
+- [[Eerlijk en authentiek daten]] *(3 afl.)*
+- [[Dark tetrad]] *(3 afl.)*
+- [[Vier ruiters van Gottman]] *(3 afl.)*
+- [[Triggers aanpakken voor de relatie]] *(2 afl.)*
+- [[Agenda toont prioriteiten]] *(2 afl.)*
+- [[Omgeving waar je schaars bent]] *(2 afl.)*
+- [[Relaties vroeg prioriteren]] *(2 afl.)*
+- [[Lang observeren voor je je vastlegt]] *(2 afl.)*
+- [[Conflictoplossing als fundament]] *(2 afl.)*
+- [[Ryffs zes welzijnsdimensies]] *(2 afl.)*
+- [[Giftige relaties en dubbel leven]] *(2 afl.)*
+- [[Contempt voorspelt breuk]] *(2 afl.)*
+- [[Zwijgen kweekt wantrouwen]] *(2 afl.)*

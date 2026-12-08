@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Carrière & werk
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 
@@ -17,6 +17,7 @@ afleveringen: 4
 - Competentie kan een duivelse valstrik zijn: je krijgt een A en haat het werk. Het 'wat' (je dagelijkse activiteiten) wint het van het 'wie' en het 'waarom'. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `1:01:50`
 - Jongeren die net afstuderen: verhuis naar waar de actie is, meestal een grote stad, voor banen, relaties en stilzwijgende kennis. Wie vastzit aan een gekocht huis kan dat niet. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `21:52`
 - Bij een klacht vraag je: wat zou je willen, wat zou ik moeten zeggen? Een doel dat niet gespecificeerd is, kun je niet raken. Dit werkt ook op de werkvloer: kom met een oplossing naar je baas en je stijgt snel. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `48:52`
+- Priestley loste een juridische kwestie die 50.000 pond zou kosten op met Claude (20 dollar per maand): beslisbomen, documenten en een zeg-dit-niet-dat-lijst. Advocaten moeten zich herdefiniëren als coach, jurist en promptspecialist. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `44:49`
 
 ## Verwant
-[[Active listening]], [[Stammering]], [[Marketing & sales]], [[Ouderschap & opvoeding]], [[Relationship]], [[Psychometrics]], [[Meditation]], [[Promotion]], [[Check-in]], [[Communicatie & invloed]], [[Red threads]], [[Person-job fit]], [[Growth mindset]], [[Strengths]], [[Manager]]
+[[Marketing & sales]], [[Active listening]], [[Validation]], [[Employee engagement]], [[Meditation]], [[Teams]], [[Communicatie & invloed]], [[Check-in]], [[Person-job fit]], [[Manager]], [[Burnout]], [[Open-ended questions]], [[Promotion]], [[Theory X and Y]], [[Feedback]]

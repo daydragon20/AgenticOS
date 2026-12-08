@@ -16,4 +16,4 @@ afleveringen: 1
 - De wereld is fysiek lichter geworden (NASA-satellietgegevens, skyglow) en steden zijn veel luider; sommige studies koppelen stadsleven aan 20+% meer angst en depressie. Licht in de ochtend en overdag beschermt tegen avondlicht en zet de slaapdruk in gang. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `22:17`
 
 ## Verwant
-[[Sarcopenia]], [[Behavior change]], [[Energy management]], [[Fat loss]], [[Omega-3]], [[Sleep resilience]], [[SAID principle]], [[Exercise]], [[Wearable]], [[Grip strength]], [[Aging]], [[Vitamin D]], [[Progressive overload]], [[Longevity]], [[Coronary artery disease]]
+[[Omega-3]], [[Melatonin]], [[Stress]], [[Saturated fat]], [[Calorie counting]], [[Creatine]], [[SAID principle]], [[Muscle power]], [[Inflammation]], [[Coronary artery disease]], [[Sleep apnea]], [[Sleep resilience]], [[Mitochondria]], [[Goal setting]], [[Vitamin D]]

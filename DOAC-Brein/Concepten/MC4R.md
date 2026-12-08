@@ -14,4 +14,4 @@ afleveringen: 1
 - Ongeveer 0,3 procent van de mensen draagt een MC4R-mutatie (200.000 in het VK, een miljoen in de VS) en is op 18-jarige leeftijd gemiddeld 18 kilo zwaarder. Toch wordt het gewicht van 99,7 procent niet hierdoor bepaald. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `23:18`
 
 ## Verwant
-[[Resistance training]], [[Fruit juice]], [[Food environment]], [[Muscle mass]], [[Protein]], [[Added sugar]], [[Weight stigma]], [[Caloric availability]], [[Veganism]], [[Obesity]], [[Metabolism]], [[Leptin]], [[Alkaline diet]], [[BMI]], [[Safe fat carrying capacity]]
+[[Body positivity]], [[Satiety]], [[Fruit juice]], [[Added sugar]], [[Veganism]], [[Gluten intolerance]], [[Leptin]], [[Muscle mass]], [[Set point]], [[Weight stigma]], [[Safe fat carrying capacity]], [[Resistance training]], [[Fiber]], [[Calorie]], [[Protein]]

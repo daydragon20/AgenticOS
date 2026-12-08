@@ -46,4 +46,4 @@ afleveringen: 5
 - **Sinaasappeltest met CGM**: Draag een CGM en insulinepomp → Noteer de startwaarde van de bloedsuiker (ongeveer 100-109 mg/dl) → Eet drie sinaasappelen (70-90 gram koolhydraten) → Volg live hoe glucose stijgt en hoe de pomp reageert met insuline — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `21:49`
 
 ## Verwant
-[[Insulin]], [[Dopamine]], [[Insulin resistance]], [[Ultra-processed food]], [[Mitochondria]], [[Fiber]], [[Calorie]], [[Obesity]], [[Alzheimer's disease]], [[Ketone bodies]], [[Exercise]], [[Cancer]], [[Sleep]], [[GLP-1]], [[Fasting]]
+[[Insulin]], [[Insulin resistance]], [[Mitochondria]], [[Dopamine]], [[Ultra-processed food]], [[Fiber]], [[Calorie]], [[Alzheimer's disease]], [[Obesity]], [[GLP-1]], [[Fasting]], [[Exercise]], [[Cancer]], [[Sleep]], [[Ketone bodies]]

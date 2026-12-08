@@ -257,3 +257,20 @@ Armstrong vertelt hoe een introverte programmeur zonder idee dat 'een CEO eruit 
 
 ## Concepten
 [[Product-market fit]], [[Introversion]], [[Founder-led company]], [[Burnout]], [[Resource allocation]], [[Innovation]], [[Risk tolerance]], [[Co-founder]], [[Customer discovery]], [[Action produces information]], [[Intrinsic motivation]], [[Fear-based motivation]], [[Vulnerability]], [[Media literacy]], [[Disagreeableness]], [[Hiring]], [[Company culture]], [[Layoff]], [[Marketplace]], [[Regulation]], [[Cryptocurrency]], [[Executive coaching]], [[Remote work]], [[Delegation]], [[Failure tolerance]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Sociale media beperken als suiker]] *(10 afl.)*
+- [[Omring je met supporters]] *(6 afl.)*
+- [[Werk met energie kiezen]] *(3 afl.)*
+- [[Eerlijke crisiscommunicatie]] *(2 afl.)*
+- [[Volmondig ja of nee]] *(2 afl.)*
+- [[Ingrediënten van core happiness]] *(4 afl.)*
+- [[Ochtendroutines van gasten]] *(4 afl.)*
+- [[Ochtend zonder telefoon]] *(3 afl.)*
+- [[Stress en terugval op gewoonten]] *(3 afl.)*
+- [[Succes lost niets in je op]] *(2 afl.)*
+- [[Niet starten uit status of angst]] *(2 afl.)*
+- [[Kies wat je tien jaar volhoudt]] *(2 afl.)*
+- [[Vaste tijd voor een plan]] *(2 afl.)*
+- [[Ruimte houden voor een vriend]] *(2 afl.)*
+- [[Niet isoleren]] *(2 afl.)*

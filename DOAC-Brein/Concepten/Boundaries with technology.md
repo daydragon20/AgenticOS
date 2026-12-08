@@ -17,4 +17,4 @@ afleveringen: 1
 - Teamgeest in de kleedkamer bouwde je door dagelijks te praten en te socialiseren; e-mail kan cultuur beschadigen door toon en druk. — [[0170 - Gary Neville From Football Legend To Building A Business Empire]] `19:05`
 
 ## Verwant
-[[Work ethic]], [[Role model]], [[Habit]], [[Trust]], [[Relationship]], [[Culture]], [[Startup]], [[Leadership]], [[Insecurity]], [[Ownership]], [[Coping mechanism]], [[Grief]], [[Social media]], [[Mortality]], [[Sleep]]
+[[Habit]], [[Role model]], [[Presence]], [[Trust]], [[Leadership]], [[Coping mechanism]], [[Ownership]], [[Burnout]], [[Culture]], [[Perspective]], [[Startup]], [[Social media]], [[Rules]], [[Work ethic]], [[Mortality]]

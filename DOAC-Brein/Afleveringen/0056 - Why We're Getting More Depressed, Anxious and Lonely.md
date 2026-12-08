@@ -172,3 +172,19 @@ Steven laat zien dat motivatie instort wanneer die op externe doelen met een ein
 
 ## Concepten
 [[Intrinsic motivation]], [[Extrinsic motivation]], [[Motivation]], [[Burnout]], [[Consistency]], [[Self-awareness]], [[Loneliness]], [[Social connection]], [[Depression]], [[Anxiety]], [[Simplicity]], [[Nature]], [[Sedentary lifestyle]], [[Opportunity cost]], [[Value of time]], [[Long-term values]], [[Purpose]], [[Insecurity]], [[Validation seeking]], [[Conformity]], [[Marriage]], [[Monogamy]], [[Freelancing]], [[Evolutionary mismatch]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Meer menselijke verbondenheid]] *(7 afl.)*
+- [[Eigen waarom onderzoeken]] *(4 afl.)*
+- [[Wees jezelf zonder zelfkritiek]] *(4 afl.)*
+- [[Consistentie boven intensiteit]] *(3 afl.)*
+- [[Vaste tijd in de natuur]] *(3 afl.)*
+- [[Betere begroetingsvragen]] *(3 afl.)*
+- [[Huwelijk bewust kiezen]] *(2 afl.)*
+- [[Vereenvoudig je leven]] *(2 afl.)*
+- [[Werken met mensen die je liefhebt]] *(2 afl.)*
+- [[Gewoonten plannen voor lage motivatie]] *(2 afl.)*
+- [[Extrinsiek versus intrinsiek doel]] *(2 afl.)*
+- [[Geluk niet buiten jezelf hangen]] *(2 afl.)*
+- [[Doelen met einddatum vallen weg]] *(2 afl.)*
+- [[Werken tegen eenzaamheid]] *(2 afl.)*

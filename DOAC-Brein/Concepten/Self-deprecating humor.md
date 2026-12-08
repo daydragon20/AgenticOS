@@ -20,4 +20,4 @@ afleveringen: 2
 - Zelfspot was voor een Engelse international ongewoon; hij kan nu zichzelf zijn omdat geen club hem meer vertelt zijn mond te houden. Echt zijn is volgens Steven duurzamer en minder risicovol dan iemand anders spelen. — [[0196 - Peter Crouch Opens Up About His Dark Times & Crying Himself To Sleep]] `1:41:31`
 
 ## Verwant
-[[Purpose]], [[Authenticity]], [[Social media]], [[Sleep]], [[Anger]], [[Alcohol]], [[Career]], [[Comedy]], [[Parental relationship]], [[Boundaries]], [[Podcasting]], [[Therapy]], [[Content creation]], [[Imposter syndrome]], [[Panic attack]]
+[[Purpose]], [[Authenticity]], [[Social media]], [[Sleep]], [[Career]], [[Boundaries]], [[Money]], [[Content creation]], [[Imposter syndrome]], [[Anger]], [[Burnout]], [[Parental relationship]], [[Comedy]], [[Fatherhood]], [[Health anxiety]]

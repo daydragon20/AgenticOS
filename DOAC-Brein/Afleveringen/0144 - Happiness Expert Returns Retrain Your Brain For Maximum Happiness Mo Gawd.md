@@ -263,3 +263,22 @@ Mo Gawdat betoogt dat de grootste bronnen van ongeluk gebrek aan zelfliefde, ego
 
 ## Concepten
 [[Neuroplasticity]], [[Conditioning]], [[Observation]], [[Negativity bias]], [[Gratitude]], [[Ego]], [[Self-love]], [[Attachment]], [[Flow]], [[Feminine and masculine energy]], [[Paradoxical thinking]], [[Equilibrium]], [[Compartment model]], [[Dating market]], [[Money]], [[Safety]], [[Time]], [[Grief]], [[Mindset]], [[Relationships]], [[Awareness]], [[Be-Learn-Do]], [[Seasons of life]], [[Happiness]], [[Meditation]], [[Sacrifice]], [[Self-awareness]], [[Work-life balance]], [[Intelligence]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Intuitie volgen]] *(6 afl.)*
+- [[Geld bezitten zonder bezeten te worden]] *(5 afl.)*
+- [[Vrije tijd vrijmaken]] *(3 afl.)*
+- [[Positief tegenwicht zoeken]] *(2 afl.)*
+- [[Negatief nieuws vervormt je brein]] *(3 afl.)*
+- [[Levensdomeinen in evenwicht]] *(2 afl.)*
+- [[Gedachten observeren]] *(2 afl.)*
+- [[Negatieve input beperken]] *(2 afl.)*
+- [[Overdreven eigenschappen slaan om]] *(2 afl.)*
+- [[Liefde als lus]] *(2 afl.)*
+- [[Denken voelen doen vergelijken]] *(2 afl.)*
+- [[Criteria beperken]] *(2 afl.)*
+- [[Weten wat je wilt]] *(2 afl.)*
+- [[Pendel tussen balans en commitment]] *(2 afl.)*
+- [[Gevoelens niet verstoppen]] *(2 afl.)*
+- [[Gebruik het of verlies het]] *(2 afl.)*

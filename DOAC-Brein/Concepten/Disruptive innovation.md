@@ -18,4 +18,4 @@ afleveringen: 1
 - AI werkt met patroonherkenning uit het verleden. ARK kiest bewust het woord disruptief: bij origineel onderzoek is er geen historie, dus het begint op een wit blad. AGI zou dat in de toekomst misschien wel kunnen. ⚠️ — [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]] `1:20:26`
 
 ## Verwant
-[[Humanoid robot]], [[Initiative]], [[Productivity]], [[ETF]], [[Career]], [[Vibe coding]], [[Innovation platform]], [[Leadership]], [[Robotaxi]], [[Tariffs]], [[Asset class]], [[Wright's Law]], [[Gene editing]], [[Passive investing]], [[Conviction]]
+[[Career]], [[Conviction]], [[Leadership]], [[Tariffs]], [[ETF]], [[Gene editing]], [[Convergence]], [[Productivity]], [[Passive investing]], [[Asset class]], [[Mentor]], [[Initiative]], [[Dollar-cost averaging]], [[Artificial intelligence]], [[Wright's Law]]

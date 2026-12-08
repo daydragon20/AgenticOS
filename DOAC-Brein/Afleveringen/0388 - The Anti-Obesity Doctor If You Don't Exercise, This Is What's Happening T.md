@@ -236,3 +236,22 @@ Lyon stelt dat het echte probleem niet obesitas maar te weinig en slechte skelet
 
 ## Concepten
 [[Skeletal muscle]], [[Muscle-centric medicine]], [[Resistance training]], [[Hypertrophy]], [[Protein]], [[Anabolic resistance]], [[Sarcopenia]], [[Insulin resistance]], [[Glucose]], [[Myokines]], [[Myosteatosis]], [[GLP-1 agonists]], [[Ozempic]], [[Testosterone]], [[Hormone replacement therapy]], [[Longevity]], [[Muscle span]], [[Stress]], [[Mindset]], [[Self-worth]], [[Discipline]], [[Standards]], [[Fertility]], [[Alzheimer's disease]], [[Dopamine]], [[Burnout]], [[Sedentary lifestyle]], [[Obesity]], [[Body composition]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Basis weekbeweging]] *(16 afl.)*
+- [[Eiwit bij elke maaltijd]] *(10 afl.)*
+- [[Dagelijkse eiwit- en vezeldoelen]] *(9 afl.)*
+- [[Spier beschermen tijdens GLP-1]] *(6 afl.)*
+- [[GLP-1 alleen met begeleiding]] *(6 afl.)*
+- [[Sporten voor gezondheid en stemming]] *(3 afl.)*
+- [[Training inplannen op drukke dagen]] *(3 afl.)*
+- [[Gedupeerden compenseren]] *(4 afl.)*
+- [[Leren door voorbeeld]] *(4 afl.)*
+- [[Rust, eiwit en slaap voor spier]] *(3 afl.)*
+- [[Sportdoelen los van uiterlijk]] *(3 afl.)*
+- [[Wacht niet op motivatie]] *(2 afl.)*
+- [[Krachttraining drie keer per week]] *(3 afl.)*
+- [[Geleidelijk stoppen met GLP-1]] *(3 afl.)*
+- [[Meer bewegen in het dagelijks leven]] *(2 afl.)*
+- [[Basisdata over je lichaam]] *(2 afl.)*
+- [[Training als vaste afspraak]] *(2 afl.)*

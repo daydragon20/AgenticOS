@@ -14,4 +14,4 @@ afleveringen: 1
 - Succes als doel is ethisch leeg als het via liegen en bedriegen kan. Hij ziet daarin de reden voor Poems & Prayers: hij werd cynisch en wilde dat niet accepteren. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:29:14`
 
 ## Verwant
-[[Creativity]], [[Self-reliance]], [[Habit]], [[Meaning]], [[Involvement]], [[Career]], [[Courage]], [[Intent]], [[Hope]], [[Gratitude]], [[Forgiveness]], [[Independence]], [[Risk-taking]], [[Optionality]], [[Sin]]
+[[Parenting]], [[Courage]], [[Habit]], [[Career]], [[Positivity]], [[Meaning]], [[Sin]], [[Resistance]], [[Independence]], [[Self-awareness]], [[Talent]], [[Ownership mindset]], [[Intent]], [[Ethics]], [[Success]]

@@ -188,3 +188,16 @@ Humes vertelt open over een jeugd met een afwezige vader en hoe acceptatie in pl
 
 ## Concepten
 [[Acceptance]], [[Forgiveness]], [[Resentment]], [[Cancel culture]], [[Blue tick responsibility]], [[Colorism]], [[Maternal mortality]], [[Authenticity]], [[Control]], [[Strengths]], [[Decision making]], [[Procrastination]], [[Entrepreneurship]], [[Work-life balance]], [[Social media]], [[Gender double standard]], [[Family]], [[Relationships]], [[Parenting]], [[Self-management]], [[Girl band]], [[Fame]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Kritiek niet laten bepalen]] *(6 afl.)*
+- [[Sociale media als je huis]] *(6 afl.)*
+- [[Onzekerheid niet op partner afschuiven]] *(4 afl.)*
+- [[Pauze bij hoge emoties]] *(4 afl.)*
+- [[Uitstel verlengt de pijn]] *(3 afl.)*
+- [[Online berichten en haat afhandelen]] *(2 afl.)*
+- [[Eerlijk over talent]] *(2 afl.)*
+- [[Pijnlijke beslissing meteen nemen]] *(2 afl.)*
+- [[Loslaten wat vaststaat]] *(2 afl.)*
+- [[Zet in op waar je goed in bent]] *(2 afl.)*
+- [[Partner die rust geeft]] *(2 afl.)*

@@ -188,3 +188,18 @@ McConaughey stelt dat te veel mensen te vroeg opgeven omdat ze zichzelf te veel 
 
 ## Concepten
 [[Resilience]], [[Ownership mindset]], [[Commitment]], [[Optionality]], [[Cynicism]], [[Resistance]], [[Comfort]], [[Independence]], [[Gratitude]], [[Involvement]], [[Perfectionism]], [[Expectation gap]], [[Faith]], [[Religion]], [[Sin]], [[Self-reliance]], [[Fatherhood]], [[Parenting]], [[Intent]], [[Forgiveness]], [[Artificial intelligence]], [[Success]], [[Risk-taking]], [[Grief]], [[Habit]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[AI voor saai werk]] *(3 afl.)*
+- [[Eigenaar zijn, niet huurder]] *(5 afl.)*
+- [[Het juiste moment kiezen]] *(5 afl.)*
+- [[Back yourself]] *(4 afl.)*
+- [[Betrokken, niet onder de indruk]] *(2 afl.)*
+- [[Falen niet vrezen]] *(2 afl.)*
+- [[Initiatief nemen met waarde]] *(2 afl.)*
+- [[Criteria voor succes]] *(2 afl.)*
+- [[Blijf niet in je comfortzone]] *(2 afl.)*
+- [[Begin bij aangeboren talent]] *(2 afl.)*
+- [[Onafhankelijkheid zonder steun]] *(2 afl.)*
+- [[Anderen kans geven]] *(2 afl.)*
+- [[Wrok en zelfgekozen weerstand]] *(2 afl.)*

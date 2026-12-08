@@ -17,4 +17,4 @@ afleveringen: 1
 - Een stem is een reeks trillingen en beweegt anderen fysiek. Daarom spreekt men van good vibes: je beinvloedt hoe iemand zich voelt via de trilling die je uitzendt. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `36:01`
 
 ## Verwant
-[[Yes and technique]], [[Storytelling]], [[Filler words]], [[Small talk]], [[Volume]], [[Pause]], [[Record and review]], [[Tonality]], [[Proxemics]], [[Rate of speech]], [[Rapport]], [[Introversion]], [[Accent]], [[Public speaking]], [[Body language]]
+[[Contextual confidence]], [[Executive presence]], [[Volume]], [[Yes and technique]], [[Introversion]], [[Public speaking]], [[Rapport]], [[Tonality]], [[Storytelling]], [[Accent]], [[Pause]], [[Filler words]], [[Mirroring]], [[Social anxiety]], [[Neutral ears]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 54
+afleveringen: 58
 ---
 # Stress
 
-*Komt voor in 54 aflevering(en).*
+*Komt voor in 58 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kortstondige stress (noradrenaline) is nuttig als je handelt; chronische stress met cortisol is schadelijk. — [[0096 - How To Take Full Control Of Your Mind Prof. Steve Peters, The Chimp Parad]]
@@ -46,6 +46,9 @@ afleveringen: 54
 - Het brein voorspelt een grote metabole uitgave voor gemotiveerde inspanning; goede stress is gepland en wordt aangevuld, slechte niet. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]]
 - Negatieve prikkels verschijnen eerst; emotionele ontlading is nodig voor je verder gaat naar zakelijke onderwerpen. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]]
 - Verhoogt cortisol en ATP-verbruik en maakt het moeilijk om ultrabewerkt voedsel te laten staan. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
+- Het linkerbrein duwt met cortisol en doen; het rechterbrein geeft de pauze. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]]
+- Hart zegt dat hij dagelijks gestrest is maar binnen die stress functioneert; hij neemt rustmomenten en stopt eerder met bellen. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
+- Chronische stress verhoogt cortisol, dempt testosteron en houdt je in de sympathische stand. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]]
 - Cortisol en alertheid geven acute-fase-reacties in bloedwaarden en drukken energie; stressreductie was deel van een succesvolle cholesterolinterventie. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 
 ## Advies
@@ -92,6 +95,10 @@ afleveringen: 54
 - **Verander de context: ga een weekend weg of boek een hotelkamer in je eigen stad.** — Het haalt je uit de context van stress en moeheid, zegt Bartlett uit ervaring. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:05:05`
 - **Laat mensen eerst hun ergernis kwijt voordat je naar de inhoud gaat.** — Negatieve emoties krijgen voorrang en kapen het denken. — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `41:50`
 - **Verlaag chronische stress.** — Stress maakt het moeilijk om slecht eten te laten staan en beschadigt je energiehuishouding. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `59:47`
+- **Neem spel en speelsheid op in je dag, ook kort.** — Het rechter emotionele deel geeft de pauze en brengt endorfine; je werkt daarna creatiever en opener. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:07:00`
+- **Neem 30 seconden om adem te halen en te pauzeren voordat je haast maakt.** — Je leven is 30 seconden waard; pauzeren redt je soms letterlijk. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:32:04`
+- **Neem dagelijks een moment van stilte en stop eerder met werken.** — Gezondheid zit in stilte; te veel dingen laten je mentaal overlopen. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:29:48`
+- **Verlaag stress met kleine intimiteitsrituelen en sociale contacten.** — Laat zenuwstelsel en cortisol zakken en geeft veiligheid. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `41:45`
 - **Probeer meer vezels en minder stress als eerste stap bij verhoogd cholesterol, onder begeleiding van je arts.** — Vezels binden cholesterol; stress en CRP drukken markers omhoog. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
 ## Inzichten
@@ -252,6 +259,12 @@ afleveringen: 54
 - Cortisol door stress, slaaptekort of glucocorticoïden laat neuronen sneller energie verbranden. Samen met lagere ATP-productie ontstaat een energiecrisis in de cel met brain fog, irritatie of zelfs depressie. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `21:28`
 - Je kunt niet liefhebben als je brein ontstoken is: ontsteking en cortisol zetten serotonine en oxytocine uit. Cortisol methyleert de oxytocinereceptor, waardoor je je niet veilig voelt, en dit kan epigenetisch al tijdens de zwangerschap meegegeven worden. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:00:50`
 - Als je gestrest bent (geld, tijd) is het moeilijk om UPF te laten staan; verwacht niet dat gewicht verbetert zolang je dieet niet verandert. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:18:55`
+- Een brein is geen machine die je aan kunt laten staan: je hebt ritmes, moet pushen en pauzeren, en slaap is nodig om het afval van cellen op te ruimen. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `13:37`
+- Zijn ambitie is niet uit te zetten; de prijs is tijd. Hij is dagelijks erg gestrest maar noemt zichzelf 1000 procent gelukkig en werkt vanuit stress. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:10:36`
+- Hart voelt zich overbelast door te veel doen; zijn oplossing is eerder in de dag stoppen met bellen en stilte pakken. Hij merkt dat mensen niet gek zijn maar knappen door mentale overload. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:29:48`
+- Steven wijst erop dat zo'n drang als een ziekte kan voelen en je minder aanwezig maakt voor je naasten; Hart noemt de vaardigheid om te accepteren dat anderen je beslissingen niet begrijpen de kern. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:30:19`
+- Stress en pijn kunnen terugval triggeren, maar ook juist rust en succes kunnen dat; dit is individueel. In het rattenexperiment ging een gedoofde rat na een pijnlijke voetschok meteen weer de cocaineknop indrukken. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `29:35`
+- Chronische stress houdt cortisol hoog, dempt testosteron en houdt je in de sympathische stand zodat seks mentaal en lichamelijk niet lukt. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `41:14`
 - Een cliënt met totaal cholesterol 347 ging naar 223 met meer vezels en forse stressreductie, en CRP van 2 naar 0,2; van 223 naar 163 kwam er een statine van zijn medisch team bij. Leefstijl én geneeskunde samen werkten beter dan één van beide. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 - Bloedwaarden zijn niet statisch maar reageren op het hele systeem: sommige (CRP, glucose, deels cholesterol) gaan omhoog bij stress en ontsteking, andere (vitamine D) omlaag; dit heet acute-fase-reactanten. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:11:17`
 - Energie komt uit zichtbare stressoren (te weinig bewegen) en verborgen stressoren (schimmel/ziekteverwekkers, te weinig eten). Een honkballer met uitputting herstelde grotendeels nadat een schimmelblootstelling in zijn huis werd opgelost. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:22:06`
@@ -265,4 +278,4 @@ afleveringen: 54
 - **Cholesterol-aanpak van een cliënt (voorbeeld)**: Meer vezels eten. → Forse stressreductie. → Controleer CRP en cholesterol (347 naar 223; CRP 2 naar 0,2). → Daarna via zijn medisch team een statine (naar 163). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:10:46`
 
 ## Verwant
-[[Sleep]], [[Trauma]], [[Loneliness]], [[Exercise]], [[Resilience]], [[Relationships]], [[Purpose]], [[Meditation]], [[Dopamine]], [[Communication]], [[Mindfulness]], [[Leadership]], [[Parenting]], [[Anxiety]], [[Authenticity]]
+[[Sleep]], [[Trauma]], [[Loneliness]], [[Exercise]], [[Resilience]], [[Relationships]], [[Dopamine]], [[Communication]], [[Purpose]], [[Parenting]], [[Meditation]], [[Mindfulness]], [[Leadership]], [[Authenticity]], [[Anxiety]]

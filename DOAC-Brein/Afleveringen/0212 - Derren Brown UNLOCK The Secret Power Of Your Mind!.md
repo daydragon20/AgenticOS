@@ -186,3 +186,16 @@ Derren Brown stelt dat niet de gebeurtenissen in het leven ons problemen geven m
 
 ## Concepten
 [[Stoicism]], [[Locus of control]], [[Shame]], [[Embarrassment]], [[Law of attraction]], [[Anxiety]], [[Narrative]], [[Shadow]], [[Midlife]], [[Goal setting]], [[Meaning]], [[Happiness]], [[Gratitude]], [[Compassion]], [[Pride]], [[Delayed gratification]], [[Motivation]], [[Placebo effect]], [[Hypnosis]], [[Misdirection]], [[Skepticism]], [[Relationships]], [[Introversion]], [[Craft mastery]], [[Authenticity]], [[Trauma]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verhalen als hefboom]] *(6 afl.)*
+- [[Doelen binnen eigen controle]] *(4 afl.)*
+- [[Schuld onderscheiden van schaamte]] *(2 afl.)*
+- [[Stel geluk niet uit]] *(4 afl.)*
+- [[Luisteren als partner praat]] *(3 afl.)*
+- [[Afstand nemen na tegenslag]] *(3 afl.)*
+- [[Anticlimax na het doel]] *(3 afl.)*
+- [[Motivatiespectrum en emoties]] *(2 afl.)*
+- [[Richting en reis]] *(2 afl.)*
+- [[Passie binnen huidig werk zoeken]] *(2 afl.)*
+- [[Dankbaarheid als drijfveer]] *(2 afl.)*

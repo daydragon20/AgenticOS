@@ -196,3 +196,19 @@ Crews groeide op met een alcoholistische, gewelddadige vader en een streng relig
 
 ## Concepten
 [[Pornography addiction]], [[Shame]], [[Guilt]], [[People pleasing]], [[Vulnerability]], [[Intimacy]], [[Masculinity]], [[Trauma]], [[Domestic violence]], [[Addiction]], [[Twelve-step program]], [[Therapy]], [[Disclosure]], [[Anger management]], [[Revenge]], [[Self-worth]], [[Workaholism]], [[Boundaries]], [[Accountability]], [[Sexual assault]], [[Inner child]], [[Competition]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Altijd de waarheid vertellen]] *(8 afl.)*
+- [[Niet liegen en leugenaars bevragen]] *(6 afl.)*
+- [[Gestructureerde steun zoeken]] *(5 afl.)*
+- [[Schuld onderscheiden van schaamte]] *(2 afl.)*
+- [[Écht goedmaken na kwetsen]] *(2 afl.)*
+- [[Nee leren zeggen aan naasten]] *(3 afl.)*
+- [[Bron van boosheid onderzoeken]] *(3 afl.)*
+- [[Verdoving werkt tot het niet meer werkt]] *(3 afl.)*
+- [[Eerlijkheid en herstel in relaties]] *(2 afl.)*
+- [[Zelfbeheersing boven slachtofferrol]] *(2 afl.)*
+- [[Een trigger terugtraceren]] *(2 afl.)*
+- [[Cycli van schaamte en excuses]] *(2 afl.)*
+- [[Intimiteit boven seks]] *(2 afl.)*
+- [[Porno ontworpen om te haken]] *(2 afl.)*

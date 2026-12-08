@@ -181,3 +181,9 @@ Naar aanleiding van een viraal bericht van een ex-medewerker van Anthropic en Op
 
 ## Concepten
 [[Superintelligence]], [[Recursive self-improvement]], [[Fast takeoff]], [[AI alignment]], [[AI control problem]], [[Narrow AI]], [[Large language model]], [[AI agent]], [[Sandbox escape]], [[Zero-day exploit]], [[Deception]], [[Treacherous turn]], [[Compute governance]], [[P(doom)]], [[Chain-of-thought monitoring]], [[Technological unemployment]], [[S-curve]], [[Agentic AI]], [[Reward hacking]], [[AI regulation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Onvermijdelijke AI-ontwikkelingen]] *(3 afl.)*
+- [[Smalle AI in plaats van superintelligentie]] *(2 afl.)*
+- [[Niet wachten op de ramp]] *(2 afl.)*
+- [[Soorten AI en bestuur]] *(2 afl.)*

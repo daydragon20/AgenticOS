@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Journaling
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Reflecteren op ervaringen en daar lessen uit halen maakt je slimmer en vergroot je zelfinzicht. — [[0094 - How I Make $1.2 Million A Year From This Podcast]]
@@ -21,6 +21,7 @@ afleveringen: 7
 - **Pas metacognitie toe: schrijf je angsten op en focus ze elke dag tien minuten.** — Verplaatst ongerichte angst van de amygdala naar de prefrontale cortex en verkleint die tot een logische angst. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `1:23:26`
 - **Schrijf de gedachte op die je 's nachts wakker houdt.** — Als de gedachte op papier staat, blijft ze meestal niet in je hoofd rondspoken. — [[0345 - Mo Gawdat 80% Of Illness Is Linked To One Thing! An Alarming Warning For]] `58:18`
 - **Doe de oefening Meet Becky om je hoofd leeg te maken.** — Op papier zie je wat onzin is (doorstrepen) en wat actie vraagt. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:29:14`
+- **Houd een dagboek om patronen te herkennen en je gedrag te sturen.** — Maakt triggers van ongewenst gedrag zichtbaar. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `46:48`
 
 ## Inzichten
 - Door de podcast moest Steven een dagboek bijhouden en aan het einde van de week reflecteren; wie stilstaat bij wat hij meemaakt leert meer in dezelfde tijd. Dit maakte hem slimmer en vergrootte zijn zelfinzicht. — [[0094 - How I Make $1.2 Million A Year From This Podcast]] `24:53`
@@ -38,4 +39,4 @@ afleveringen: 7
 - **Meet Becky (gedachten-dump)**: Laat je brein volledig los en schrijf elke gedachte op papier. → Regel 1: erken elke gedachte (bijvoorbeeld 'ik hoor je'). → Regel 2: herhaal nooit een gedachte. → Ga door tot je brein gaat herhalen en daarna stil wordt. → Lees terug: streep onzin door en maak plannen van wat actie vraagt. → Doe dit ongeveer elke paar weken. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:29:14`
 
 ## Verwant
-[[Meaning]], [[Self-awareness]], [[Gratitude]], [[Happiness]], [[Leadership]], [[Mindfulness]], [[Parenting]], [[Artificial intelligence]], [[Relationships]], [[Habit]], [[Authenticity]], [[Meditation]], [[Workaholism]], [[Ego]], [[Impostor syndrome]]
+[[Meaning]], [[Self-awareness]], [[Gratitude]], [[Leadership]], [[Artificial intelligence]], [[Focus]], [[Happiness]], [[Parenting]], [[Relationships]], [[Mindfulness]], [[Resilience]], [[Compound interest]], [[Habit]], [[Authenticity]], [[Meditation]]

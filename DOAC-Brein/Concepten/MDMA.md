@@ -17,4 +17,4 @@ afleveringen: 1
 - Zelf MDMA nemen bracht al het secundaire trauma van patiënten terug; het maakte hem 'een veel verdrietiger maar wijzer mens'. De begeleidende gids hielp door te delen dat ook zijn overleden patiënten kwamen. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:39:32`
 
 ## Verwant
-[[Synchrony]], [[Dopamine]], [[Strength training]], [[Dorsolateral prefrontal cortex]], [[Neurofeedback]], [[Body awareness]], [[Trauma]], [[EMDR]], [[Attachment]], [[Creativiteit]], [[ADHD]], [[Insula]], [[Somatic therapy]], [[Psychodrama]], [[Loneliness]]
+[[Parenting]], [[Body awareness]], [[Neurofeedback]], [[Synchrony]], [[Trigger]], [[Loneliness]], [[Relational trauma]], [[Cognitive behavioral therapy]], [[Attachment]], [[EMDR]], [[Medication]], [[Trauma]], [[Amygdala]], [[Mirror neuron]], [[ADHD]]

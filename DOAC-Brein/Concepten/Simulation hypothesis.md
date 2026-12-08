@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Simulation hypothesis
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Idee van Nick Bostrom dat oneindig goedkope rekenkracht ons bestaan simuleerbaar maakt; Keating vindt er nu geen bewijs voor. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]]
 - Hypothese dat onze werkelijkheid een gerenderd spel is; Gawdat geeft een kans van 98% maar noemt het geen wetenschap. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
 - Het idee dat onze werkelijkheid een door een hogere intelligentie gedraaide simulatie is; de gast acht dit bijna zeker. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
 - Het idee dat ons universum door een geavanceerde beschaving gesimuleerd wordt; Tyson noemt een argument dat het kansen van een zillion-tegen-één naar zo'n 50/50 brengt. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
+- Het idee dat ons universum een gesimuleerde werkelijkheid is; Kaku wijst het af omdat het universum op kansen is gebouwd. — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]]
 - Idee dat ons universum een computersimulatie is; Tyson stelt dat we hooguit de eerste of de laatste in de keten zijn omdat wij zelf nog geen universa kunnen simuleren. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]]
 - Als bewustzijn in een computer kan worden gecreëerd, zouden gesimuleerde werelden de echte talrijk overtreffen; dan is elke bewuste waarnemer waarschijnlijk gesimuleerd (Bostrom). — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
 
@@ -32,6 +33,7 @@ afleveringen: 6
 - Robin Hanson schreef over hoe je in een simulatie moet leven: wees interessant, omring je met bekende mensen en zorg dat iemand kijkt, zodat de simulatie niet wordt stopgezet. ⚠️ — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `1:14:23`
 - Een simulatieargument: als we nog geen perfecte simulatie kunnen maken, zijn we óf het eerste universum dat dat nog niet heeft gedaan, óf het laatste; alle middelste zouden er een hebben. Dat maakt de kans op echtheid 50/50 in plaats van zillion-tegen-één. ⚠️ — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `36:06`
 - Of we gesimuleerd zijn of niet, het maakt niet uit omdat je leeft zoals je leeft; of je vrije wil hebt kun je niet weten, dus leef je leven zodat de wereld er beter van wordt. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `40:13`
+- Simulatietheorie schendt de quantumtheorie omdat het universum op kansen werkt (uraniumsplijting, waterstoffusie), niet op een script. Kaku noemt het een sprookje en voegt een vierde optie toe: er is geen simulatie. ⚠️ — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]] `31:10`
 - Een 'petrischaal-simulatie' werkt niet omdat natuurwetten per schaal verschillen; je kunt microbengedrag niet gewoon opschalen naar mensen. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:21:55`
 - Tyson's weerlegging van de simulatie: het argument zegt dat simulaties in simulaties je kans op een gesimuleerd universum vergroten, maar elk universum in de keten moet zelf kunnen simuleren. Wij kunnen dat nog niet, dus we zijn het eerste of het laatste; kans ± 1 op 2 dat we echt zijn. ⚠️ — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:23:29`
 - Zelfs bij vertakte bomen van simulaties blijven we de laatste in een tak of de eerste; aantal opties blijft beperkt. Gevolg: vrijwel gelijke kans dat we echt zijn. ⚠️ — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:28:39`
@@ -41,4 +43,4 @@ afleveringen: 6
 - Het maakt volgens Greene niets uit of we in een simulatie leven: je leeft het leven volledig en het ontdekken van wetten is dan nog steeds een goede tijdsbesteding. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `20:45`
 
 ## Verwant
-[[Big Bang]], [[Meaning of life]], [[Artificial intelligence]], [[Religion]], [[Extraterrestrial life]], [[Scientific method]], [[Parenting]], [[Astrology]], [[Agnosticism]], [[Meaning]], [[Critical thinking]], [[Universal basic income]], [[Cognitive bias]], [[Entropy]], [[Consciousness]]
+[[Big Bang]], [[Meaning of life]], [[Artificial intelligence]], [[Religion]], [[Consciousness]], [[Longevity]], [[Black hole]], [[Extraterrestrial life]], [[Multiverse]], [[Parenting]], [[Astrology]], [[Fermi paradox]], [[Scientific method]], [[Agnosticism]], [[Meaning]]

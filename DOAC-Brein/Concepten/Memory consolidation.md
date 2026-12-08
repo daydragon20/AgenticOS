@@ -29,4 +29,4 @@ afleveringen: 2
 - **Skiconferentie-leerritme**: Een paar uur leren in de ochtend. → Middag actief bewegen (skiën). → Avond opnieuw een paar uur leren. → Slapen om te consolideren. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `50:51`
 
 ## Verwant
-[[Sleep]], [[Alcohol]], [[Sleep environment]], [[Racing mind]], [[Deep sleep]], [[Sleep inertia]], [[Emotional regulation]], [[Sleep and nutrition]], [[Reaction time]], [[Chronotype]], [[Appetite hormones]], [[Sleep hygiene]], [[Sleep extension]], [[Jet lag]], [[Nappuccino]]
+[[Sleep]], [[REM sleep]], [[Sleep and nutrition]], [[Melatonin]], [[Injury risk]], [[Sleep debt]], [[Parasympathetic nervous system]], [[Sleep apnea]], [[Sleep hygiene]], [[Sleep environment]], [[Chronotype]], [[Emotional regulation]], [[Jet lag]], [[Appetite hormones]], [[Decision making]]

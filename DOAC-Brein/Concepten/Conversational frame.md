@@ -23,4 +23,4 @@ afleveringen: 1
 - **Tweede gesprek met iemand die getriggerd raakt**: Stop het eerste gesprek met 'we laten het, we praten er later over' → Kies een rustig moment → Open met een frame: 'ik wil het hebben over wat we maandag bespraken; ik wil niets oplossen maar begrijpen waar je vandaan komt' → Vraag toestemming ('kunnen we dat doen?') — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `56:29`
 
 ## Verwant
-[[Attachment style]], [[Dopamine]], [[Filler words]], [[Sales]], [[Vulnerability]], [[Small talk]], [[Trauma]], [[Self-confidence]], [[Persuasion]], [[Trust]], [[Emotional intelligence]], [[Gratitude]], [[Leadership]], [[Carrière]], [[Physiological sigh]]
+[[Parenting]], [[Boundaries]], [[Attachment style]], [[Trust]], [[Leadership]], [[Trigger]], [[Emotional intelligence]], [[Vulnerability]], [[Relationships]], [[Filler words]], [[Fight or flight]], [[Active listening]], [[Physiological sigh]], [[Trauma]], [[Amygdala]]

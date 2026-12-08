@@ -16,4 +16,4 @@ afleveringen: 1
 - Koude douches en ijsbaden verhogen metabolisme waarschijnlijk niet veel, maar geven een duidelijke, langdurige piek van adrenaline, dopamine en norepinefrine; dat is hun waarde: een toestandsverandering die je alerter en gemotiveerd maakt. ⚠️ — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:24:39`
 
 ## Verwant
-[[Dopamine]], [[Creativity]], [[Pornography addiction]], [[Friendship]], [[Productivity]], [[Dopamine trough]], [[Neuroplasticity]], [[Gratitude]], [[Cold exposure]], [[Exercise]], [[Emotional regulation]], [[Prolactin]], [[Fame]], [[Meditation]], [[Morning sunlight]]
+[[Fear setting]], [[Meditation]], [[Abstinence]], [[Stress]], [[Motivation]], [[Prolactin]], [[Non-linear career]], [[Compassionate observer]], [[Loneliness]], [[Competition]], [[Yoga nidra]], [[Allostasis]], [[Burnout]], [[Diet]], [[Hydration]]

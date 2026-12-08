@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 33
+afleveringen: 35
 ---
 # Meaning
 
-*Komt voor in 33 aflevering(en).*
+*Komt voor in 35 aflevering(en).*
 
 ## Hoe gasten het zien
 - Uitdaging en zin beschermen tegen verslaving, aldus Steven's voorbeeld van het rattenonderzoek. — [[0075 - Ant Middleton Opens Up About His Personal Demons, Being Cancelled & His S]]
@@ -28,6 +28,8 @@ afleveringen: 33
 - Niet het geld maar de herinnering aan wat je aankon is wat op je sterfbed telt. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
 - Mensen hebben iets nodig om naar te streven; overvloed zonder strijd kan een crisis van zingeving geven. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]]
 - Tyson zoekt geen betekenis maar maakt die, zodat hij die zelf kan sturen. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
+- Betekenis door in dienst van iets groters te staan en solidariteit te voelen. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]]
+- Betekenis komt volgens hem uit iets dienen dat groter is dan jezelf en uit groei plus bijdragen. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]]
 
 ## Advies
 - **Oefen met uitgestelde beloning bij werk dat ertoe doet en trek je energie weg van scrollen.** — Diepe verbinding en betekenis komen uit werk waar je jaren in steekt; sociale media atrofiëren dat vermogen. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `1:33:41`
@@ -63,6 +65,9 @@ afleveringen: 33
 - **Zoek een onsterfelijke uitdaging die zin geeft.** — Het geeft betekenis naast wat je dagelijks doet en helpt in tijden van misère. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:21:21`
 - **Gebruik sterfelijkheid als bron van focus: kies wat je wilt bijdragen voordat je tijd op is.** — Het eindige leven geeft urgentie en betekenis. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `04:06`
 - **Maak zelf betekenis in plaats van ernaar te zoeken.** — Betekenis zoeken laat je machteloos over je lot, creëren houdt controle bij jou. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `41:15`
+- **Voel het verdriet en zoek solidariteit.** — Solidariteit en erkende emotie houden je gaande zonder te verlammen. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `2:04:36`
+- **Zet jezelf in nieuwe omgevingen om te ontdekken wat je raakt.** — Dat verandert je waarden en laat je passie zien. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:22:08`
+- **Zoek iets dat je belangrijker vindt dan jezelf als bron van energie.** — Pull motivation heeft geen limiet, wilskracht wel. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `14:53`
 - **Als je het geloof van je jeugd hebt verlaten, onderzoek wie je het meest bewondert en waarom.** — Zo zag Vance dat zijn prestatiedrang hem niet beter had gemaakt en dat christelijke ideeën warmer en waarder waren. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:26:25`
 
 ## Inzichten
@@ -182,6 +187,11 @@ afleveringen: 33
 - Dat we doodgaan geeft het leven focus en haast. Wie eeuwig zou leven heeft geen reden om iets nu te doen, dus het leven zou wiskundig betekenisloos worden. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `03:34`
 - Betekenis zoeken maakt je machteloos over je lot omdat het wacht op ontdekking; Tyson maakt betekenis door elke dag iets te leren, lijden van iemand te verlichten en kennis in wijsheid om te zetten. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `41:15`
 - Betekenis is persoonlijk; hij zoekt niet maar creëert betekenis omdat hij die kan sturen, en houdt van goochelen omdat het hem herinnert dat hij nog voor de gek gehouden kan worden. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:33:01`
+- Pijn motiveert maar tot een grens; onbegrensde energie komt uit pull motivation, iets groters dan jezelf dat je wilt dienen. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `13:21`
+- Je eigen behoeften vervullen is niet moeilijk; de geest vindt altijd iets dat niet goed genoeg is, dus focus op jezelf maakt zwakker terwijl dienen de geest uit zijn reductionisme haalt. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `14:23`
+- Betekenis is niet altijd geluk: je hoeft niet elk moment gelukkig te zijn, maar betekenis kun je altijd vinden. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `14:53`
+- Identiteit hoeft niet aan werk gekoppeld te zijn; historisch kwam betekenis ook uit stam, moed, creativiteit, vrijgevigheid of wijsheid. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `21:34`
+- Zoek nieuwe omgevingen: door iets te ervaren dat je raakt ontdek je je passies; wie dezelfde dingen blijft doen raakt gehabitueerd aan pijn of plezier. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:22:08`
 - Zijn weg naar het geloof: als jonge man op Yale won hij elke competitie maar was hij niet gelukkig of een goede vriend, en zag hij dat de mensen die hij bewonderde christenen waren wier geloof tot goedheid en karakter leidde. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:25:25`
 - Zijn geloof van tiener nam geen wortel omdat hij niet zag waarom het ertoe deed; het was iets op de achtergrond. De terugkeer begon intellectueel en werd emotioneel en gepraktiseerd, tot aan de doop. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:27:28`
 - Hij gelooft dat onverklaarbare, mystieke ervaringen bestaan en dat een puur hyper-rationeel wereldbeeld onvolledig is; ook over buitenaards leven zegt hij 'ik weet het niet' en vindt het gelooflijk. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:44:06`
@@ -191,4 +201,4 @@ afleveringen: 33
 - **Twee zingevingsvragen**: Beantwoord: waarom leef je (wie schiep je of wat moet je op aarde doen)? → Beantwoord: waarvoor ben je bereid vandaag te sterven? → Als je geen antwoord hebt: zie het als begin van de zoektocht. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `39:19`
 
 ## Verwant
-[[Happiness]], [[Social media]], [[Gratitude]], [[Parenting]], [[Addiction]], [[Communication]], [[Relationships]], [[Leadership]], [[Grief]], [[Artificial intelligence]], [[Authenticity]], [[Self-awareness]], [[Resilience]], [[Creativity]], [[Depression]]
+[[Social media]], [[Happiness]], [[Addiction]], [[Gratitude]], [[Parenting]], [[Relationships]], [[Communication]], [[Leadership]], [[Artificial intelligence]], [[Resilience]], [[Grief]], [[Creativity]], [[Self-awareness]], [[Authenticity]], [[Trauma]]

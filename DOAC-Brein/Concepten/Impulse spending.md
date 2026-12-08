@@ -18,4 +18,4 @@ afleveringen: 1
 - Zijn kind in hem, dat iets wil bewijzen, blijft: elke paar maanden stuurt hij een foto van een Rolls-Royce naar vrienden met de vraag 'zal ik het doen?' en koopt hem nooit. — [[0087 - The Rise, The Fall & The Rebuild Of True Geordie]] `1:14:48`
 
 ## Verwant
-[[Anger]], [[Alcohol]], [[Online harassment]], [[Creativity]], [[Purpose]], [[Depression]], [[Trauma]], [[Social media comments]], [[Negotiation]], [[Authenticity]], [[Insecurity]], [[Validation]], [[Leadership]], [[Bipolar disorder]], [[Forgiveness]]
+[[Parenting]], [[Boundaries]], [[Money]], [[Social media comments]], [[Motivation]], [[Leadership]], [[Careers]], [[Creator economy]], [[Valuation]], [[Purpose]], [[Anger]], [[Bipolar disorder]], [[Online harassment]], [[Antidepressants]], [[Validation]]

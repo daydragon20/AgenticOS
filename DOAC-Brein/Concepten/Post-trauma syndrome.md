@@ -17,4 +17,4 @@ afleveringen: 1
 - Hoe de omgeving met trauma omgaat telt: veteranen van WO II kwamen als helden thuis en kregen minder PTSS, veteranen uit Vietnam werden niet zo ontvangen en kregen veel meer. Erkenning en trots beschermen tegen hersenveranderingen. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:16:32`
 
 ## Verwant
-[[Vicarious trauma]], [[Trauma]], [[Epigenetics]], [[Neuroplasticity]], [[Victimhood]], [[Repetition compulsion]], [[Otherness]], [[Acute trauma]], [[Curiosity]], [[Amygdala]], [[Inflammation]], [[Intergenerational trauma]], [[Self-talk]], [[Opioid]], [[Cognitive blind spot]]
+[[Vicarious trauma]], [[Otherness]], [[Curiosity]], [[Inflammation]], [[Intergenerational trauma]], [[Repetition compulsion]], [[Limbic system]], [[Biological age]], [[Hyperarousal]], [[Cognitive blind spot]], [[Multiple hit hypothesis]], [[Self-talk]], [[Life narrative]], [[Trauma]], [[Amygdala]]

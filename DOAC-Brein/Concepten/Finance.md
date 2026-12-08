@@ -24,4 +24,4 @@ afleveringen: 2
 - Een vroege ondernemer moet vooral bijhouden: maandelijkse vaste lasten, maandelijkse verkoop, kosten van levering en netto winst. De vraag is welk bedrag het bedrijf houdbaar maakt gegeven je leven en doelen; haal dat eerst. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:24:39`
 
 ## Verwant
-[[Marketing]], [[Goal setting]], [[Entrepreneurship]], [[Bezos philosophy]], [[Breathwork]], [[Vulnerability]], [[Incentive alignment]], [[Autism]], [[Company culture]], [[Brand building]], [[Team building]], [[Negotiation]], [[Childhood trauma]], [[Leadership]], [[Diversity]]
+[[Goal setting]], [[Marketing]], [[Entrepreneurship]], [[Accountability]], [[Crowdfunding]], [[Stockdale paradox]], [[Motivation]], [[Politics]], [[Leadership]], [[Self-awareness]], [[Loneliness]], [[Imposter syndrome]], [[Strategy]], [[Vulnerability]], [[Burnout]]

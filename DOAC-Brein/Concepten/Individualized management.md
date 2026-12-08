@@ -23,4 +23,4 @@ afleveringen: 2
 - Wat in het bedrijfsleven als 'consistent leiderschap' geldt, vindt Klopp onmogelijk: pak de persoon op waar hij nu staat, niet waar je wilt dat hij staat. ⚠️ — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `13:29`
 
 ## Verwant
-[[Resilience]], [[Publicity]], [[Systems]], [[Company culture]], [[Career]], [[Team building]], [[Emotional intelligence]], [[Dyslexia]], [[Incumbent disruption]], [[Marketing]], [[Praise]], [[Work-life balance]], [[Negativity]], [[Ambition]], [[Hiring]]
+[[Resilience]], [[Underdog advantage]], [[Career]], [[Motivation]], [[Firing]], [[Publicity]], [[Imposter syndrome]], [[Praise]], [[Emotional intelligence]], [[Systems]], [[Work-life balance]], [[Gender bias]], [[Self-talk]], [[Dyslexia]], [[Team building]]

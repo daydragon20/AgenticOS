@@ -225,3 +225,22 @@ Will Ahmed vertelt hoe een persoonlijke obsessie (overtraining begrijpen) uitgro
 
 ## Concepten
 [[Heart rate variability]], [[Overtraining]], [[Autonomic nervous system]], [[Breathwork]], [[Meditation]], [[Panic attack]], [[Sleep]], [[REM sleep]], [[Slow wave sleep]], [[Blue light]], [[Recovery]], [[Strain]], [[Sleep consistency]], [[Cold exposure]], [[Sauna]], [[Stress]], [[Identity]], [[Focus]], [[First principles thinking]], [[Co-founder]], [[Fundraising]], [[Humility]], [[Competition]], [[Subscription model]], [[Brand identity]], [[Customer feedback]], [[Dopamine]], [[Gratitude]], [[Resilience]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Koele donkere stille slaapkamer]] *(11 afl.)*
+- [[Luister meer dan je praat]] *(7 afl.)*
+- [[Meditatietechnieken in de praktijk]] *(8 afl.)*
+- [[Regelmatig sauna gebruiken]] *(9 afl.)*
+- [[Dagelijks mediteren]] *(7 afl.)*
+- [[Sympathisch versus parasympathisch]] *(5 afl.)*
+- [[Identiteit gelijk aan je bedrijf]] *(3 afl.)*
+- [[Luister naar het probleem]] *(3 afl.)*
+- [[Koude baden met mate]] *(3 afl.)*
+- [[Slaap en stress eerst]] *(3 afl.)*
+- [[Identiteit los van je baan]] *(2 afl.)*
+- [[Zorgen opschrijven en voorbereiden]] *(2 afl.)*
+- [[Resonante ademhaling voor stem en zenuwen]] *(2 afl.)*
+- [[Training afstemmen op herstel]] *(2 afl.)*
+- [[Dankbaarheid als drijfveer]] *(2 afl.)*
+- [[Verkeerde supplementen schaden]] *(2 afl.)*
+- [[Succes is een slechte leraar]] *(2 afl.)*

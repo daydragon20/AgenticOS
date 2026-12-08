@@ -13,4 +13,4 @@ afleveringen: 1
 - In open kantoren zijn we ongeveer eenderde zo productief bij kenniswerk als in stille ruimtes, vooral door gesprekken van anderen. ⚠️ — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `1:27:34`
 
 ## Verwant
-[[Judgment]], [[Storytelling]], [[Acceptance]], [[Echo chamber]], [[Breathing practice]], [[Gratitude]], [[Vocal toolbox]], [[Authenticity]], [[Validation]], [[Prosody]], [[Empathy]], [[Marketing]], [[Public speaking]], [[Parenting]], [[Confidence]]
+[[Parenting]], [[Listening]], [[Sound design]], [[Judgment]], [[Public speaking]], [[Confidence]], [[Validation]], [[Storytelling]], [[Authenticity]], [[Prosody]], [[Active listening]], [[Echo chamber]], [[Conflict avoidance]], [[Empathy]], [[Acceptance]]

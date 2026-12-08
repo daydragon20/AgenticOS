@@ -3,16 +3,27 @@ type: thema
 ---
 # Communicatie & invloed
 
-51 afleveringen.
+63 afleveringen.
 
 ## Kernconcepten
-[[Active listening]], [[Resilience]], [[Authenticity]], [[Loneliness]], [[Body language]], [[Communication]], [[Empathy]], [[Confidence]], [[Trust]], [[Leadership]], [[Negotiation]], [[Narcissism]], [[Boundaries]], [[Marriage]], [[Public speaking]], [[Identity]], [[Mirroring]], [[Trauma]], [[Vulnerability]], [[Attachment style]], [[Eye contact]], [[Pornography]], [[Decision making]], [[Persuasion]], [[Imposter syndrome]], [[Storytelling]], [[Gratitude]], [[Conflict resolution]], [[Parenting]], [[Warmth and competence]], [[Work-life balance]], [[Entrepreneurship]], [[Self-awareness]], [[Motivation]], [[Oxytocin]], [[Mortality]], [[Charisma]], [[Manipulation]], [[Self-esteem]], [[Infidelity]]
+[[Active listening]], [[Authenticity]], [[Resilience]], [[Communication]], [[Leadership]], [[Loneliness]], [[Confidence]], [[Body language]], [[Trust]], [[Empathy]], [[Negotiation]], [[Vulnerability]], [[Narcissism]], [[Attachment style]], [[Boundaries]], [[Identity]], [[Work-life balance]], [[Marriage]], [[Decision making]], [[Persuasion]], [[Public speaking]], [[Self-awareness]], [[Mirroring]], [[Trauma]], [[Storytelling]], [[Gratitude]], [[Parenting]], [[Emotional regulation]], [[Eye contact]], [[Cognitive dissonance]], [[Pornography]], [[Entrepreneurship]], [[Hiring]], [[Imposter syndrome]], [[Validation]], [[Motivation]], [[Conflict resolution]], [[Manipulation]], [[Self-esteem]], [[Warmth and competence]]
 
 ## Afleveringen
 - [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
 - [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 - [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 - [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
+- [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]]
+- [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]]
+- [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]]
+- [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]]
+- [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]]
+- [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]]
+- [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]]
+- [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]]
+- [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]]
+- [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]]
+- [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]]
 - [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 - [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
 - [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]]
@@ -42,6 +53,7 @@ type: thema
 - [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]]
 - [[0334 - The Manipulation Expert You're Being Manipulated!, Use Jealousy To Manipu]]
 - [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
+- [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]]
 - [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]]
 - [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]]
 - [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]]

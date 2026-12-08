@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 53
+afleveringen: 54
 ---
 # Empathy
 
-*Komt voor in 53 aflevering(en).*
+*Komt voor in 54 aflevering(en).*
 
 ## Hoe gasten het zien
 - Joe's empathie groeide met zijn kinderen en het besef dat we allemaal verbonden zijn. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
@@ -181,6 +181,7 @@ afleveringen: 53
 - Empathie betekent proberen te begrijpen waar iemand staat, niet instemmen of excuseren; bij de 16-jarige dader kwam zijn eigen misbruik naar boven zonder zijn daad goed te praten. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `47:37`
 - Sociale media verlagen de drempel voor dreigementen en empathie: haat is makkelijker te typen dan te zeggen, en sterke sociale banden (gezin, geloof, instituties) die mensen tegenhouden eroderen. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:25:52`
 - Als je mensen demoniseert, rechtvaardig je geweld tegen hen ('hoe groter de held, hoe groter de schurk'); woorden zijn je machtigste wapen. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:34:39`
+- Je overwint je innerlijke patronen niet definitief; ze blijft catastroferen en is eng als ze bang is, maar herkent dat. Als je alles kon oplossen en nooit meer hoefde te worstelen, zou je geen genade voor anderen hebben en tirannen worden. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:18:40`
 - Zijn donkere kant volgens zijn vrouw: groot wantrouwen en het gevoel dat alles uit elkaar kan vallen, ook in een goed huwelijk. Zijn lichte kant: een zeer hoog empathisch vermogen en de neiging het beste in mensen te zien. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `12:18`
 - Hij probeert politieke tegenstanders niet te haten en neemt aan dat de meeste mensen goed zijn; liever te mild dan te cynisch, want cynisme over andermans motieven is een slechte uitgangspositie. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `16:55`
 - Van binnen ziet hij Trump als warm, genereus en gastvrij, en als intelligent; de media zouden een eendimensionaal beeld geven van een persoon die hij alleen kende uit ruzies met journalisten. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:07:58`
@@ -197,4 +198,4 @@ afleveringen: 53
 - **Empathie-en-structuur bij een driftbui**: Benoem wat je kind voelt ('ik zie dat je dat echt wilt') → Erken hoe moeilijk het is → Stel de grens kalm ('maar dat kan niet voor het eten') → Herhaal zonder toe te geven als het kind weer schreeuwt (broken record) → Blijf bij het kind en wissel empathie en structuur af — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `23:38`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Leadership]], [[Communication]], [[Self-awareness]], [[Trauma]], [[Authenticity]], [[Purpose]], [[Social media]], [[Anxiety]], [[Happiness]], [[Relationships]], [[Mental health]], [[Therapy]], [[Grief]]
+[[Resilience]], [[Parenting]], [[Leadership]], [[Communication]], [[Self-awareness]], [[Trauma]], [[Authenticity]], [[Purpose]], [[Social media]], [[Relationships]], [[Anxiety]], [[Therapy]], [[Grief]], [[Happiness]], [[Mental health]]

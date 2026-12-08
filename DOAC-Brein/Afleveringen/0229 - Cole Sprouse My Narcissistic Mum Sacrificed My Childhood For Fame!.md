@@ -162,3 +162,13 @@ Cole vertelt hoe vroeg werken, een narcistische moeder en validatiehonger hem vo
 
 ## Concepten
 [[Narcissism]], [[Child stardom]], [[Workaholism]], [[Validation seeking]], [[Victimhood]], [[Trauma]], [[Anxiety]], [[Grounding techniques]], [[Mindfulness]], [[Boundaries]], [[People pleasing]], [[Emotional regulation]], [[Therapy]], [[Connection]], [[Presence]], [[Authenticity]], [[Manifestation]], [[Personal responsibility]], [[Labels]], [[Art vs commerce]], [[Social media]], [[Sobriety]], [[Parenting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Open praten over problemen]] *(7 afl.)*
+- [[Pauze bij hoge emoties]] *(4 afl.)*
+- [[Pauze nemen bij opwinding]] *(4 afl.)*
+- [[Pijn wordt wijsheid]] *(3 afl.)*
+- [[Nee leren zeggen aan naasten]] *(3 afl.)*
+- [[Geen mentaal advies zonder opleiding]] *(2 afl.)*
+- [[Eigen partnerkeuze onderzoeken]] *(2 afl.)*
+- [[Grenzen en controledrang]] *(2 afl.)*

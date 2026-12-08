@@ -204,3 +204,21 @@ James Smith betoogt dat fitness en welzijn niet draaien om een wondermethode maa
 
 ## Concepten
 [[Calorie deficit]], [[Weight loss]], [[Personal training]], [[Education]], [[Consistency]], [[Compound growth]], [[Income satiety]], [[Dopamine]], [[Goal setting]], [[Expectation]], [[Polarization]], [[Personal branding]], [[Brazilian jiu-jitsu]], [[Imposter syndrome]], [[Validation]], [[Sunk cost fallacy]], [[Cancel culture]], [[Mental prison]], [[Happiness]], [[Pleasure]], [[Fatherhood]], [[Adoption]], [[Attachment style]], [[Confidence]], [[Luck]], [[Personal responsibility]], [[Anxiety]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Geld uitgeven aan anderen]] *(4 afl.)*
+- [[Aanwezigheid tonen aan partner]] *(3 afl.)*
+- [[Nederig en zelfverzekerd]] *(4 afl.)*
+- [[Energietekort op jouw manier]] *(2 afl.)*
+- [[Vier kleine overwinningen]] *(3 afl.)*
+- [[Transparant bij crisis en meningen]] *(3 afl.)*
+- [[Samen zijn zonder afleiding]] *(3 afl.)*
+- [[Experts en kritiek toetsen]] *(3 afl.)*
+- [[Haters versus je eigen identiteit]] *(3 afl.)*
+- [[Pleziers die leeg achterlaten]] *(3 afl.)*
+- [[Kritiek objectief behandelen]] *(2 afl.)*
+- [[Tienjaarsvraag bij keuzes]] *(2 afl.)*
+- [[Doe iets als je vastzit]] *(2 afl.)*
+- [[Geluk versus plezier en vreugde]] *(2 afl.)*
+- [[Overbelasting en vermoeidheid]] *(2 afl.)*
+- [[Sunk cost in relaties]] *(2 afl.)*

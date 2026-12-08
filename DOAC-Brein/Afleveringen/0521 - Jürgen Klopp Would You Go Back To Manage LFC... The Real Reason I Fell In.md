@@ -172,3 +172,11 @@ Klopp legt uit dat leiderschap begint bij jezelf en daarna bij het individu: je 
 
 ## Concepten
 [[Leadership]], [[Individualized management]], [[Team culture]], [[Respect]], [[Confidence]], [[Resilience]], [[Failure]], [[Intensity]], [[Team stability]], [[Succession]], [[Burnout]], [[Transfer strategy]], [[Social media]], [[Fatherhood]], [[Faith]], [[Dementia]], [[Preparation]], [[Authenticity]], [[Discipline]], [[Communication]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Beide kanten horen]] *(5 afl.)*
+- [[Sta steeds weer op]] *(4 afl.)*
+- [[Eerst jezelf op gang trappen]] *(3 afl.)*
+- [[Open zijn voor de slechterik]] *(2 afl.)*
+- [[Investeren in partnerschap en team]] *(2 afl.)*
+- [[Gesprekken niet uitstellen]] *(2 afl.)*

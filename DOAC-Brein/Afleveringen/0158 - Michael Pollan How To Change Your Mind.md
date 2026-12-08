@@ -181,3 +181,17 @@ Pollan legt uit hoe hij als immersief journalist onderwerpen kiest waar niemand 
 
 ## Concepten
 [[Caffeine]], [[Adenosine]], [[Sleep]], [[Circadian rhythm]], [[Psychedelics]], [[Psilocybin]], [[Default mode network]], [[Ego dissolution]], [[Neuroplasticity]], [[Rumination]], [[Depression]], [[Anxiety]], [[Breathwork]], [[Meditation]], [[Habit]], [[Awe]], [[Consciousness]], [[Spirituality]], [[Curiosity]], [[Immersive journalism]], [[Systems thinking]], [[Mental health]], [[Placebo effect]], [[Addiction]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Late cafeïne verstoort slaap]] *(13 afl.)*
+- [[Cafeïne alleen 's ochtends]] *(9 afl.)*
+- [[Ademen tegen acute stress]] *(7 afl.)*
+- [[Psychedelica alleen met begeleiding]] *(4 afl.)*
+- [[Meditatie voor diep inzicht]] *(5 afl.)*
+- [[Psychedelica zijn geen wondermiddel]] *(3 afl.)*
+- [[Afstand bij overanalyse]] *(2 afl.)*
+- [[Kiezen uit oprechte interesse]] *(2 afl.)*
+- [[Ademwerk voor optreden]] *(2 afl.)*
+- [[Sneeuwheuvel-metafoor psychedelica]] *(2 afl.)*
+- [[Spiritualiteit als verbinding]] *(2 afl.)*

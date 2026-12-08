@@ -16,4 +16,4 @@ afleveringen: 1
 - **Vier R's van klantsucces**: Retain: houd de klant direct vast → Review: laat de klant beoordelen → Refer: laat de klant doorverwijzen → Resell: verkoop iets extra — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:31:13`
 
 ## Verwant
-[[Procedural knowledge]], [[Responsibility]], [[Storytelling]], [[Wealth]], [[Experimentation]], [[Company culture]], [[Career]], [[Courage]], [[Skill acquisition]], [[First principles]], [[Prioritization]], [[Mentorship]], [[Core four]], [[Marketing]], [[Opportunity cost]]
+[[Courage]], [[Skill acquisition]], [[Wealth]], [[Career]], [[Mentorship]], [[Personal brand]], [[Prioritization]], [[Metrics]], [[Product-market fit]], [[Work-life balance]], [[Failure tolerance]], [[Feedback]], [[Responsibility]], [[Storytelling]], [[Leverage]]

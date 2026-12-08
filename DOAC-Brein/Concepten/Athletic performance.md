@@ -12,4 +12,4 @@ afleveringen: 1
 - **Voeg koolhydraten toe voor een race als je keto doet.** — Prestaties kunnen onder keto lijden. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:06:26`
 
 ## Verwant
-[[Attachment style]], [[Alcohol]], [[Breathwork]], [[Strength training]], [[Cancer risk]], [[Detoxification]], [[Endocrine disruptor]], [[Morning light]], [[Hormone replacement therapy]], [[Behavior change]], [[Testosterone]], [[Trauma]], [[Sugar]], [[Women's health gap]], [[Insulin resistance]]
+[[Sexual response]], [[Meditation]], [[Menopause]], [[Stress]], [[Women's health gap]], [[Attachment style]], [[Autonomic nervous system]], [[Precision medicine]], [[Homocysteine]], [[Testosterone]], [[Insulin resistance]], [[Methylation]], [[Emotional connection]], [[Lifestyle medicine]], [[Sexual desire]]

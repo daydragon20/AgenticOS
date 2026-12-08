@@ -185,3 +185,18 @@ Veel van de ziekten waaraan we in het Westen sterven (hartziekten, veel kankers,
 
 ## Concepten
 [[Mismatch disease]], [[Evolutionary mismatch]], [[Dis-evolution]], [[Paleo fantasy]], [[Chronic stress]], [[Cortisol]], [[Visceral fat]], [[Chronic inflammation]], [[Body fat]], [[Insulin resistance]], [[Starvation response]], [[Dieting]], [[Intermittent fasting]], [[Physical activity]], [[Sedentary behaviour]], [[Bone density]], [[Hygiene hypothesis]], [[Microbiome]], [[Cancer]], [[Menstrual cycle]], [[Nasal breathing]], [[Thermoregulation]], [[Energy balance]], [[Hunter-gatherer]], [[Sleep apnea]], [[Prevention]], [[Diet]], [[Consumerism]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Gevarieerde mix van beweging]] *(10 afl.)*
+- [[Te weinig eten stopt menstruatie]] *(8 afl.)*
+- [[Elke dag in beweging]] *(8 afl.)*
+- [[Chronische stress actief aanpakken]] *(4 afl.)*
+- [[Chronische stress zet lichaam in noodstand]] *(4 afl.)*
+- [[Evolutionaire mismatch]] *(4 afl.)*
+- [[Oorzaak boven symptoom]] *(3 afl.)*
+- [[Laat kinderen vrij spelen en bewegen]] *(3 afl.)*
+- [[Onderbreek lang zitten]] *(3 afl.)*
+- [[Mismatchziekten]] *(2 afl.)*
+- [[Kies één energiefactor]] *(2 afl.)*

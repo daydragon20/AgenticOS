@@ -37,4 +37,4 @@ afleveringen: 6
 - **iPhone Schermafstand aanzetten**: Open Instellingen → Ga naar Schermtijd → Kies Schermafstand en zet aan → Houd het scherm ca. 30 cm van je ogen — [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]] `37:49`
 
 ## Verwant
-[[Trauma]], [[Loneliness]], [[Parenting]], [[Stress]], [[Resilience]], [[Relationships]], [[Happiness]], [[Beweging]], [[Emotional intelligence]], [[Leadership]], [[Masculinity]], [[Accountability]], [[Attraction]], [[Blue light]], [[Emotional regulation]]
+[[Trauma]], [[Parenting]], [[Stress]], [[Loneliness]], [[Relationships]], [[Resilience]], [[Happiness]], [[Accountability]], [[Attraction]], [[Leadership]], [[Emotional intelligence]], [[Beweging]], [[Blue light]], [[Masculinity]], [[Self-awareness]]

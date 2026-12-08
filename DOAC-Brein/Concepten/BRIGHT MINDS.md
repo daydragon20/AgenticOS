@@ -30,4 +30,4 @@ afleveringen: 2
 - Beweging is volgens Sejnowski het beste medicijn voor het brein en het hele lichaam; wandelen is voor ouderen genoeg. Amen: beweging helpt bij elk van de 11 risicofactoren (bloedstroom, ontsteking, genen, vallen, toxines via zweten, dopamine en serotonine). — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:02:22`
 
 ## Verwant
-[[Dopamine]], [[Prefrontal cortex]], [[EMDR]], [[Conscientiousness]], [[Neuroplasticity]], [[Four circles]], [[Myelination]], [[Brain health]], [[Forgiveness]], [[Tiny habits]], [[Vitamin D]], [[Anterior cingulate gyrus]], [[ANTs]], [[ACE score]], [[Mild traumatic brain injury]]
+[[Dopamine]], [[Prefrontal cortex]], [[Brain health]], [[Brain types]], [[Anterior cingulate gyrus]], [[Tiny habits]], [[SPECT imaging]], [[EMDR]], [[Myelination]], [[Progesterone]], [[Adenosine]], [[Hormone disruptors]], [[Vitamin D]], [[Neuroplasticity]], [[Delayed gratification]]

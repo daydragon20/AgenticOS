@@ -16,4 +16,4 @@ afleveringen: 1
 - Hoffman wil, als hij lang genoeg leeft, een nieuw soort AI bouwen die verrassing minimaliseert met Markov-ketens, gebaseerd op zijn model waarin bewustzijn fundamenteel is. Hij ziet zijn eigen theorie als 'trivieel' en tijdelijk, voorbestemd om door diepere theorieen overstegen te worden. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:54:05`
 
 ## Verwant
-[[Ethics of technology]], [[Hard problem of consciousness]], [[Creativity]], [[Acceptance]], [[Non-attachment]], [[Trauma]], [[Physicalism]], [[Evolution by natural selection]], [[Dreaming]], [[Perception]], [[Meditation]], [[Spirituality]], [[Active inference]], [[Christianity]], [[Simulation theory]]
+[[Meditation]], [[Perception]], [[Curiosity]], [[Non-attachment]], [[Ethics of technology]], [[Simulation theory]], [[Spacetime]], [[Suffering]], [[Christianity]], [[Meaning of life]], [[Dreaming]], [[Trauma]], [[Artificial intelligence]], [[Evolution by natural selection]], [[Ego]]

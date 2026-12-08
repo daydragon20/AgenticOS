@@ -13,4 +13,4 @@ afleveringen: 1
 - Mensen met hoge scores op deze trekken lachten vaker met Duchenne-glimlachen terwijl ze vijandige dingen zeiden, en gebruikten veel handgebaren (illustrators); een vreemde combinatie van vrolijk gezicht en vijandige taal. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `05:42`
 
 ## Verwant
-[[Reward sensitivity]], [[Confidence versus competence]], [[Cognitive load]], [[Callous-unemotional traits]], [[Psychopathy]], [[Social connection]], [[Negotiation]], [[Agreeableness]], [[Leadership]], [[Fundamental attribution error]], [[Amygdala]], [[Warmth and competence]], [[Grandiose narcissism]], [[Boundaries]], [[Machiavellianism]]
+[[Parenting]], [[Callous-unemotional traits]], [[Warmth and competence]], [[Boundaries]], [[Sadism]], [[Leadership]], [[Social connection]], [[Gaslighting]], [[Agreeableness]], [[Psychopathy]], [[Confidence versus competence]], [[Fundamental attribution error]], [[Amygdala]], [[Grandiose narcissism]], [[Dark tetrad]]

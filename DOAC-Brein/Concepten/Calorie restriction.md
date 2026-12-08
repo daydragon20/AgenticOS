@@ -13,4 +13,4 @@ afleveringen: 1
 - In dierstudies verlengt een derde minder eten het leven met een derde, maar extreme calorierestrictie kost spier en is niet optimaal; beter is vasten en andere strategieën die vasten nabootsen. ⚠️ — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `44:22`
 
 ## Verwant
-[[Attachment style]], [[Psychedelics]], [[Artificial sweeteners]], [[Sarcopenia]], [[AMPK]], [[Strength training]], [[Biomarkers]], [[Willpower]], [[Purpose]], [[Dairy]], [[Blue zone]], [[Trauma]], [[Lifespan]], [[Phytochemicals]], [[Epigenetics]]
+[[Artificial sweeteners]], [[Psychedelics]], [[Meditation]], [[Cooking]], [[Stress]], [[Attachment style]], [[Loneliness]], [[Insulin resistance]], [[Biomarkers]], [[Muscle mass]], [[Anabolic resistance]], [[Ozempic]], [[Metabolic dysfunction]], [[Purpose]], [[mTOR]]

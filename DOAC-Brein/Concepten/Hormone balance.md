@@ -17,4 +17,4 @@ afleveringen: 1
 - Hormonen meten is niet moeilijk (bloedtest); in de gangbare zorg wordt gezegd dat ze te veel schommelen, maar bij vruchtbaarheidsklachten meet men wel alles, wat volgens haar een dubbele standaard is. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `11:28`
 
 ## Verwant
-[[Attachment style]], [[Alcohol]], [[Breathwork]], [[Strength training]], [[Cancer risk]], [[Detoxification]], [[Endocrine disruptor]], [[Morning light]], [[Hormone replacement therapy]], [[Behavior change]], [[Testosterone]], [[Trauma]], [[Sugar]], [[Women's health gap]], [[Insulin resistance]]
+[[Sexual response]], [[Meditation]], [[Menopause]], [[Stress]], [[Women's health gap]], [[Attachment style]], [[Autonomic nervous system]], [[Precision medicine]], [[Homocysteine]], [[Testosterone]], [[Insulin resistance]], [[Methylation]], [[Emotional connection]], [[Lifestyle medicine]], [[Sexual desire]]

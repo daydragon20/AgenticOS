@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 43
+afleveringen: 46
 ---
 # Hiring
 
-*Komt voor in 43 aflevering(en).*
+*Komt voor in 46 aflevering(en).*
 
 ## Hoe gasten het zien
 - Senior aanwerving duurt 12-18 maanden vanaf het moment dat je een gat ziet, waardoor een snelgroeiend bedrijf achter de feiten aan loopt. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]]
@@ -32,6 +32,8 @@ afleveringen: 43
 - Steven noemt aannemen van uitzonderlijke mensen en cultuur als grootste hefboom; Culture Test helpt rode vlaggen te vinden. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]]
 - Een dure topmanager aannemen op basis van cv kan een startup duizenden kosten als hij de kleine-bedrijfsmentaliteit mist. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]]
 - Een datagedreven functieprofiel maken van wat succesvolle mensen gemeen hebben en blijven evalueren na aanname. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
+- Drie interviews (cultuur, technisch/case, kernwaarden) en een duidelijke definitie van het werk en de maatstaf. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]]
+- Zoek mensen met eigen regie, goed oordeel, EQ en integriteit; die zijn moeilijk aan te leren. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]]
 - Hoge standaard voor talent; de hoogste in de afdeling stelt de maatstaf. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - Cuban is slecht in aannemen omdat hij mensen wil redden; aannemen is cruciaal, langzaam aannemen en snel ontslaan. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
@@ -104,6 +106,13 @@ afleveringen: 43
 - **Systematiseer je aannamebeleid met data.** — Als je weet wat mensen zijn, weet je wat je van ze kunt verwachten. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:14:36`
 - **Geef een nieuwe medewerker ongeveer 18 maanden voor cultuurfit en 18 maanden tot 2 jaar voor sterktes en zwaktes.** — Dan kun je pas goed beslissen of iemand blijft. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:16:11`
 - **Vraag sollicitanten waarom ze de baan willen.** — Zelfgerichte kandidaten haken af als het zwaar wordt. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:31:03`
+- **Stel in sollicitaties vragen over de vijfjaardoelen en eis een echt antwoord.** — Mensen zonder doelen demotiveren de rest. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `09:51`
+- **Gebruik drie interviews bij het aannemen: cultuur, technisch/case en kernwaarden.** — Voorkomt aannemen op vibes en biases. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `09:21`
+- **Gebruik model-mimic-master-multiply bij het overdragen van een rol.** — Je weet dat iemand het begrijpt en kan niet misleid worden. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `55:10`
+- **Neem mensen aan op basis van een scherp gedefinieerd resultaat.** — Anders weet de kandidaat niet wat succes is. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `54:08`
+- **Zorg dat je zelf het kernbedrijf begrijpt en kan herhalen voordat je topmensen aanneemt.** — Ze kunnen anders niet bijdragen en kunnen omzet doen dalen. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:01:20`
+- **Selecteer op honger, niet alleen op intelligentie.** — Slimme mensen kunnen op andere gebieden falen; honger onderscheidt wie op grote schaal slaagt. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:46:17`
+- **Neem mensen aan met agency, oordeelsvermogen en integriteit.** — Dit is moeilijk te leren, vaardigheden zijn makkelijker bij te brengen. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `38:00`
 - **Kijk bij het aannemen van beginners naar AI-vaardigheid.** — Een beginner met AI-proficiency is volgens Steven 5-10x productiever dan één zonder. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `35:49`
 - **Stel bij werving de vraag hoe diep iemand in AI zit en zoek mensen met AI-vaardigheden.** — Priestley vindt het steeds moeilijker mensen met de juiste skills te vinden. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `1:15:09`
 - **Zoek drie mensen in plaats van een eenhoorn.** — Een kloon van jezelf bestaat niet. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `20:31`
@@ -249,6 +258,14 @@ afleveringen: 43
 - Dalio systematiseerde aanname: hij maakte een datagedreven functiespecificatie van wat succesvolle mensen gemeen hebben, liet teams werven, en bleef evalueren met de vraag of hij ze nog zou aannemen. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:14:04`
 - Of iemand bij de cultuur past duurt ongeveer 18 maanden om te zien; sterktes en zwaktes leren kennen 18 maanden tot 2 jaar. Daarna kun je beslissen, mits je dagelijks open blijft praten. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:16:11`
 - Bij sollicitanten tellen mensen die naar de missie of taak toe willen, niet de 'ik wil leren' of 'ik wil mezelf testen' types; de zelfgerichte kandidaten haalden de opleiding van de Secret Service niet. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:31:03`
+- Of een ondernemer slaagt hangt vooral af van karakter: zonder ethiek, naleving en echte winnaarswil helpt zelfs het beste businessmodel niet. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `06:44`
+- Het belangrijkste dat Natalie in zes jaar leerde is dat alles draait om de mensen met wie je zaken doet en je inner circle; ook een ideale ondernemer faalt als een partner, kind of medewerker haar blijft tegenhouden. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `07:47`
+- Wie geen vijfjaardoelen heeft hoort niet in het team: Natalie neemt niet aan als iemand geen concrete doelen heeft, omdat dat de anderen demotiveert. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `09:51`
+- Veel mislukte aanstellingen komen doordat de ondernemer de functie niet scherp definieerde en niet vooraf meetbaar maakte; een generieke functieomschrijving uit Google of ChatGPT is niet gekoppeld aan echte uitkomsten. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `54:08`
+- Een ondernemer met 800.000 omzet kan alleen worden misleid als hij niet weet wat hij zelf doet; vraag een nieuwe medewerker eerst na te doen wat al werkt, voordat je nieuwe ideeën toelaat. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `55:10`
+- Natalie ziet het als risico om te vroeg mensen aan te nemen die slimmer zijn dan jij: pas op ongeveer 30 miljoen omzet is dat nodig; eerder zonder kernbegrip verlies je omzet (van 10 naar 8 miljoen), en 97% van de bedrijven faalt binnen tien jaar. Steven nuanceert dat hij nu hoger mikt omdat hij moeilijker te misleiden is. ⚠️ — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `58:47`
+- Een nieuwe topmanager die de kern van het bedrijf niet begrijpt kan het team ontmoedigen; Natalie toetst in de eerste weken of iemand het kernbedrijf oppikt. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:01:20`
+- Bij het aannemen kijkt ze eerst naar sterk zelfbeeld en agency, goed oordeel, straatslimheid en EQ; die zijn moeilijk aan te leren. Daarnaast wil ze werken met mensen die ze respecteert en vertrouwt. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `38:00`
 - 'Ik kan niemand vertrouwen' is vaak ego: bedrijven bestaan voor klanten, niet voor onze emotionele behoefte om nodig te zijn; je kunt het in een tiende van de tijd leren overdragen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `19:30`
 - Wie een kloon van zichzelf zoekt (eenhoorn) vindt niemand; zoek drie mensen die samen die rol dekken, zoals een neushoorn voor de hoorn, een paard en vuurvliegjes voor de glans. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `20:31`
 - Zijn eigen fout bij het inhuren: de lat lag niet hoog genoeg; de persoon met de hoogste standaard in een afdeling moet die afdeling leiden. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `22:35`
@@ -268,7 +285,8 @@ afleveringen: 43
 - **Waarden in de organisatie inbedden**: Formuleer de waarden en concrete gedragingen (liefst onderzocht op prestatie) → Neem ze op in aanname en prestatiebeoordeling → Gebruik ze bij promotie → Wees consequent: wie er niet naar leeft krijgt het advies dat het bedrijf niet past, ook bij een superster — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `1:01:56`
 - **Nieuwe medewerker testen**: Geef een mandaat met kaders (bijvoorbeeld budget tot een miljoen) → Laat 4-6 maanden als hoogbetaalde contractor werken zonder opties en voordelen → Beoordeel binnen 90 dagen tot enkele maanden de passendheid → Neem de winnaars volledig aan — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `29:52`
 - **Datagedreven aannemen en evalueren**: Verzamel data over succesvolle mensen in de functie → Maak een functiespecificatie met attributen → Laat verantwoordelijke mensen werven → Blijf na aanname evalueren: zou ik ze nu nog aannemen? → Geef 18 maanden voor cultuurfit en 18 maanden tot 2 jaar voor sterktes en zwaktes — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:14:36`
+- **Drie-staps sollicitatieproces**: Cultuurinterview: vraag naar vijfjaardoelen. → Technisch/case-interview: laat het echte werk doen (bijvoorbeeld 50 gesprekken of een presentatie). → Kernwaarden-interview: kandidaat presenteert voorbeelden van de waarden, bij voorkeur aan het leiderschapsteam. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `09:21`
 - **Klantenproces voor het werven van personeel**: Applicatie-leadgen (sollicitatietekst) → Nurture (snel plannen, case studies, VSL van 13 minuten) → Interview als verkoop (interviewscript en role play) → Onboarding (30-60-90 plan) → Retentie en groei (loopbaanpad, vraag 'wat zou je hier voor altijd houden') — [[0599 - Why Are You Still Letting Fear Control Your Future]] `1:34:24`
 
 ## Verwant
-[[Leadership]], [[Work-life balance]], [[Entrepreneurship]], [[Resilience]], [[Company culture]], [[Parenting]], [[Focus]], [[Happiness]], [[Career]], [[Product-market fit]], [[Imposter syndrome]], [[Authenticity]], [[Communication]], [[Artificial intelligence]], [[Failure]]
+[[Leadership]], [[Work-life balance]], [[Resilience]], [[Entrepreneurship]], [[Parenting]], [[Company culture]], [[Focus]], [[Happiness]], [[Career]], [[Artificial intelligence]], [[Authenticity]], [[Communication]], [[Product-market fit]], [[Imposter syndrome]], [[Failure]]

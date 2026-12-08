@@ -23,4 +23,4 @@ afleveringen: 1
 - **Eén-zin-regel bij ruzie**: Stop de ruzie zodra iemand waffelt → Laat elkaar in één zin zeggen wat er speelt, zonder komma's, tussenzinnen of aanvullingen → Als je boos bent, benoem welke onzekerheid is getriggerd → Neem eigenaarschap over die onzekerheid → Zoek samen het pad vooruit — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `58:22`
 
 ## Verwant
-[[Hedonic adaptation]], [[Detachment]], [[Storytelling]], [[Striving]], [[Affirmations]], [[Neuroplasticity]], [[Trust]], [[Victimhood]], [[Personal responsibility]], [[Skill acquisition]], [[Insecurity]], [[Forgiveness]], [[Meditation]], [[Comparison]], [[Passion]]
+[[Parenting]], [[Skill acquisition]], [[Meditation]], [[Passion]], [[Motivation]], [[Trust]], [[Rumination]], [[Fulfillment]], [[Self-awareness]], [[Diet]], [[Storytelling]], [[Growth mindset]], [[Comparison]], [[Self-respect]], [[Polarization]]

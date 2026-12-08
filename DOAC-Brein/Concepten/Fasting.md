@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 17
 ---
 # Fasting
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - De gast doet elk kwartaal een vijfdaagse watervast om energie en geest te resetten. — [[0171 - Making $100 Million A Year Eating Raw Liver Liver King]]
@@ -20,6 +20,9 @@ afleveringen: 14
 - Volledige onthouding van alle substanties, behalve gedistilleerd water, in rust; therapeutisch vasten verschilt van sap- of modified fasting. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
 - Vasten leidt tot ketose en werd al eeuwenlang gebruikt tegen aanvallen. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
 - Fysiologisch anders dan calorierestrictie: de insuline daalt, vet (eerst visceraal) wordt verbrand en ketonen, groeihormoon en stamcellen stijgen. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
+- Een week water vasten of een maand strikte ketose per jaar als preventie bij hoog Alzheimer-risico. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]]
+- Vasten verhoogt orexine en verkort de slaap tijdelijk. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]]
+- Periodiek niet eten om insuline te laten dalen; in Bikmans plan de vierde en laatste pijler. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]]
 - Vasten (inclusief fasting-mimicking diet) brengt de GKI omlaag; gast beschrijft hoe een zero-carbweek de overgang naar water-vasten verlicht. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 
 ## Advies
@@ -51,6 +54,10 @@ afleveringen: 14
 - **Gebruik elektrolyten en zout tijdens lang vasten.** — Maakt langere vasten uitvoerbaar. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `25:55`
 - **Doe af en toe een 36-uurs vasten.** — Houdt ketonen, autofagie en herstel in je routine. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `36:24`
 - **Train op het hoogtepunt van je vasten.** — Hoger groeihormoon geeft meer spieropbouw en -behoud. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `33:17`
+- **Overweeg bij hoge Alzheimer-aanleg periodieke ketose en vasten.** — Mogelijk goed voor mitochondriën, cellulaire opruiming en minder plaque. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `43:35`
+- **Verwacht kortere slaap tijdens vasten of de overgang naar ketose.** — Calorietekort verhoogt orexine. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:52:55`
+- **Volg de vier pijlers: beheers koolhydraten, geef eiwit voorrang, vrees vet niet, vast pas daarna.** — Insuline verlagen lost zowel snelle als trage insulineresistentie op. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:15:57`
+- **Vermijd vasten als je al in ketose bent en mager bent.** — Vasten bovenop ketose maakt spierbehoud zeer moeilijk. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:18:33`
 - **Streef naar de preventie- of groene zone van de GKI en bezoek de rode zone alleen af en toe.** — In de zone met lage glucose en hogere ketonen blijven de mitochondrien gezond en is het volgens de gast moeilijk om chronische ziekte of kanker te krijgen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `52:42`
 - **Begin een vastenperiode met een week zonder koolhydraten (alleen vlees of eiwit/vet) voordat je naar water-vasten gaat.** — Glucose werkt op de hersenen als een verslavende stof; zonder carbs vooraf is overschakelen minder traumatisch. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:22:52`
 - **Overleg bij fasting-mimicking diets met je arts als je kanker behandelt.** — Het neemt het metabole schild van kankercellen weg. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:24:26`
@@ -113,6 +120,9 @@ afleveringen: 14
 - Vasten is in de menselijke evolutie normaal (vasten en feesten); moderne mensen feesten alleen. Na 12 uur beginnen ketonen te stijgen. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `28:01`
 - Bij het breken van een vasten komt een golf stamcellen uit het beenmerg; ze verbeteren immuniteit en endotheliale voorlopercellen herstellen de vaatwand. Vasten verhoogt ook groeihormoon. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `31:41`
 - Autofagie en mitofagie recyclen oude celonderdelen en geven nieuwe, efficiëntere mitochondriën; daarom voel je je na een vasten goed. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `36:56`
+- Bij hoge Alzheimer-aanleg overweegt Ferriss een maand strikte ketose per jaar en een week water vasten per jaar voor mitochondriën, cellulaire opruiming en minder plaque. ⚠️ — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `43:04`
+- Vasten of ketose verkort de slaap doordat het brein bij calorietekort meer orexine aanmaakt (wakkerdrift); dat kan weken duren voordat het stabiliseert. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:52:55`
+- Longevity-gurus leunen op zwak bewijs: correlatiestudies met vragenlijsten, dier- en insectenstudies. Eenzaamheid is een grotere doodsoorzaak dan roken, wat laat zien hoeveel verstorende factoren er in correlaties zitten. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:11:20`
 - Het hoeft niet constant: de mens evolueerde als aaseter die zich af en toe volpropte, maar de moderne mens leeft elke dag in het feestmaal. De rode zone mag je bezoeken, niet bewonen. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `52:42`
 
 ## Protocollen
@@ -124,7 +134,8 @@ afleveringen: 14
 - **Therapeutisch water vasten (kliniek)**: Controleer geschiedenis, medicatie en nier- en leverfunctie. → Alleen gedistilleerd water, geen supplementen of medicatie. → Volledige rust; twee keer per dag monitoren (bloeddruk, elektrolyten). → Stop of refeed bij kalium onder 3,0 of natrium te laag. → Duur 5 tot 40 dagen, afhankelijk van de aandoening; gemiddeld ongeveer 2 weken. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `20:11`
 - **Preventieve vastenweek voor gezonde mensen**: Eenmaal per jaar 5 tot 10 dagen water-only, in rust en met toezicht. → Daarna refeeding en terug naar een gezond dieet. → Als alles stabiel is, geen extra stappen. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `44:10`
 - **Vastenbouw voor visceraal vet**: 12:12 gedurende 2-3 weken (12 uur zonder calorieën, 12 uur eetvenster) → Overstap naar 18:6 (6 uur eten, 18 uur water, zwarte thee of koffie, groene thee) → Bij diabetes of zwaar overgewicht onder begeleiding: 48-uurs vasten per week of 9 dagen OMAD gevolgd door 3 dagen water → Bij langere vasten dagelijks elektrolyten of halve theelepel Keltisch zout; bij honger MCT-olie → Na het bereiken van je doel: terug naar 18:6 en minstens één 36-uurs vasten per maand — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `23:21`
+- **Vier pijlers tegen insulineresistentie**: Beheers koolhydraten: eet hele groente en fruit, vermijd producten uit zakken en dozen met barcode → Geef eiwit voorrang, liefst dierlijk → Vrees vet niet: eiwit komt met vet en samen verzadigt het → Vast frequent pas nadat de eerste drie lopen — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:15:57`
 - **Vasten met een zero-carb aanloop**: Eet ongeveer een week lang zonder koolhydraten (vlees e.d.). → Ga daarna naar water-only vasten. → Bij de muur rond dag 3: eventueel kleine slokjes druivensap (aanpak van Valter Longo). — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:22:52`
 
 ## Verwant
-[[Insulin resistance]], [[Sleep]], [[Exercise]], [[Ketogenic diet]], [[Ultra-processed food]], [[Cortisol]], [[Gut microbiome]], [[Circadian rhythm]], [[Dopamine]], [[Autophagy]], [[Intermittent fasting]], [[Obesity]], [[GLP-1]], [[Inflammation]], [[Ketosis]]
+[[Insulin resistance]], [[Ketogenic diet]], [[Sleep]], [[Exercise]], [[Cortisol]], [[Ultra-processed food]], [[Circadian rhythm]], [[Autophagy]], [[GLP-1]], [[Inflammation]], [[Gut microbiome]], [[Ketosis]], [[Dopamine]], [[Intermittent fasting]], [[Longevity]]

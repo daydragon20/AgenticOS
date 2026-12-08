@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 59
+afleveringen: 61
 ---
 # Imposter syndrome
 
-*Komt voor in 59 aflevering(en).*
+*Komt voor in 61 aflevering(en).*
 
 ## Hoe gasten het zien
 - Interne stem dat je niet goed genoeg bent; blijft bestaan en kan worden gecompenseerd met concrete structuren zoals een wekelijkse nieuwsbrief. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -64,6 +64,8 @@ afleveringen: 59
 - Michelle leerde op Princeton dat het gevoel er niet bij te horen een 'scam' is; ze presteerde even goed of beter dan kinderen met voordelen. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]]
 - Aspinall zegt openlijk dat hij zichzelf bijzonder vindt maar dat iedereen dat kan worden. — [[0488 - Tom Aspinall The UFC Doesn't Want You To Know This! Jon Jones Wasn't Livi]]
 - Moeite om zichzelf 'artiest' te noemen en zich waardig te voelen voor het succes. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
+- Harris vindt de term beladen: een zekere nederigheid is gezond omdat het besef dat je macht namens anderen draagt je serieus houdt. Eerlijke, niet gespeelde nederigheid vindt ze waardevol. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]]
+- Twijfel aan jezelf; Williamson zegt dat je zonder zelfvertrouwen toch kunt handelen en bewijs kunt opbouwen. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]]
 - Het gevoel een fraude te zijn bij iets nieuws; vergelijk met een lifeguard die niet aarzelt omdat iemand verdrinkt. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
 ## Advies
@@ -90,6 +92,7 @@ afleveringen: 59
 - **Idealiseer niemand en onthoud dat imposter syndrome normaal is.** — Het neemt de last weg dat jij het enige bent dat twijfelt. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `1:36:29`
 - **Zie twijfel aan jezelf op elite-plekken als een truc en kijk wie er echt voordelen heeft.** — De 'je hoort er niet'-boodschap is een scam om concurrentie te dempen. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]] `25:34`
 - **Gun jezelf in het begin van een carrière meer slack en zelfvertrouwen.** — Wie denkt achter te lopen, onderschat zijn eigen bijdrage. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `28:23`
+- **Genereer bewijs in plaats van zelfvertrouwen af te wachten.** — Je kunt dingen doen zonder zelfbeeld; bewijs bouwt zelfvertrouwen. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:08:54`
 
 ## Inzichten
 - Een angst om op internet te komen komt vaak van een angst voor het oordeel van oude schoolvrienden; Dan schat dat 90% van zijn angst voor wat mensen denken daarop gebaseerd is. Je identiteit verandert en je moet wie je weg wilt laten uit je leven afwegen. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `35:43`
@@ -185,7 +188,10 @@ afleveringen: 59
 - Als je jong bent denk je dat je achter loopt en alle anderen weten wat ze doen; later blijkt dat de meeste beginners faken. Hij zou zichzelf meer krediet geven voor zijn eigen koppigheid en beslissingen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `28:23`
 - Binnen de band worstelde hij vooral met persoonlijke waarde: hij kreeg geen tv-tijd in zijn audities en zong weinig solo's, dus voelde hij zich achter lopen en kon hij nergens naar de oorzaak vragen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `29:57`
 - Hij voelt zich nu waardig voor zijn succes; hij had moed nodig om zich 'artiest' te noemen en schrijft dat deels toe aan imposter syndrome. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:50:14`
+- Hoe hoger je komt, hoe meer je ziet dat iedereen een beetje stof op zich heeft; dat is bevrijdend, omdat je dan geen plafond meer boven jezelf legt. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `18:20`
+- Zelfvertrouwen is geen voorwaarde; je kunt moe, zonder zelfbeeld of zonder geloof dingen doen. Genereer bewijs (Ryan Holiday) door klein te beginnen, zoals 500 woorden per week schrijven. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:08:54`
+- Persoonlijke groei is doortrokken van twijfel en onzekerheid, niet van onwankelbaar geloof zoals in heldenverhalen. Die twijfel hoort erbij; elke persoon die van A naar B kwam ging hier doorheen. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:44:15`
 - Imposter syndrome verdwijnt als de behoefte voor je ogen staat: een lifeguard springt en verontschuldigt zich niet voor zijn slag; een nieuwsbrief aan wie erom vroeg is hetzelfde. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `31:08`
 
 ## Verwant
-[[Resilience]], [[Anxiety]], [[Work-life balance]], [[Mental health]], [[Authenticity]], [[Parenting]], [[Leadership]], [[Grief]], [[Happiness]], [[Purpose]], [[Entrepreneurship]], [[Social media]], [[Communication]], [[Gratitude]], [[Therapy]]
+[[Resilience]], [[Anxiety]], [[Work-life balance]], [[Mental health]], [[Authenticity]], [[Parenting]], [[Grief]], [[Leadership]], [[Happiness]], [[Entrepreneurship]], [[Purpose]], [[Communication]], [[Social media]], [[Gratitude]], [[Therapy]]

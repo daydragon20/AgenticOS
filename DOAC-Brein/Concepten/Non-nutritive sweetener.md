@@ -16,4 +16,4 @@ afleveringen: 1
 - Een net verschenen paper in Annals of Neurology koppelt consumptie van zoetstoffen aan dementie. Het mechanisme zou reactieve zuurstofverbindingen (ROS) zijn; aspartaam en sucralose geven enorme ROS-productie, voor monnikenfruit, stevia en allulose vond hij geen data. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `15:39`
 
 ## Verwant
-[[Confirmation bias]], [[Psychedelics]], [[Dopamine]], [[Serotonin]], [[ATP]], [[Oxytocin]], [[Calorie hypothesis]], [[Sugar]], [[Exercise]], [[Metabolic Matrix]], [[Vaccines]], [[Loneliness]], [[Ultra-processed food]], [[Amygdala]], [[Fructose]]
+[[Calorie hypothesis]], [[Reactive oxygen species]], [[Psychedelics]], [[Omega-3]], [[APOE4]], [[Stress]], [[Metabolic Matrix]], [[Loneliness]], [[Oxytocin]], [[Vagus nerve]], [[Confirmation bias]], [[Fructose]], [[Mitochondria]], [[ATP]], [[Amygdala]]

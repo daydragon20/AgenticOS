@@ -12,4 +12,4 @@ afleveringen: 1
 - Door dossiers te manipuleren zag hij dat levensverwachting steeg als hij anemie, D3-tekort of prediabetes corrigeerde; dit zijn modificeerbare risicofactoren. Bij anemie zonder effect van foliumzuur zou methylfolaat, methylcobalamine en ijzerbisglycinaat wel werken. ⚠️ — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `50:57`
 
 ## Verwant
-[[Breathwork]], [[Social isolation]], [[Toxins]], [[Blue zones]], [[Sodium]], [[Biomarkers]], [[Strength training]], [[Purpose]], [[Habit]], [[Testosterone]], [[MTHFR]], [[Insulin resistance]], [[Life expectancy]], [[ADHD]], [[Migraine]]
+[[Sodium]], [[Catecholamine]], [[Habit]], [[Glycemic profile]], [[Omega-3]], [[SHBG]], [[Toxins]], [[Homocysteine]], [[Loneliness]], [[Inflammation]], [[Testosterone]], [[Methylation]], [[Insulin resistance]], [[Biomarkers]], [[MTHFR]]

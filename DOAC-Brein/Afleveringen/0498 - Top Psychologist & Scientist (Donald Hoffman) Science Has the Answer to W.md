@@ -205,3 +205,12 @@ Hoffman stelt dat evolutie ons niet heeft gevormd om de waarheid te zien maar om
 
 ## Concepten
 [[Reality]], [[Spacetime]], [[Evolution by natural selection]], [[Perception]], [[Fitness payoff]], [[Interface theory of perception]], [[Consciousness]], [[Conscious agent theory]], [[Physicalism]], [[Hard problem of consciousness]], [[Simulation theory]], [[Identity]], [[Ego]], [[Meditation]], [[Love]], [[Non-judgment]], [[Suffering]], [[Death]], [[Near-death experience]], [[Artificial intelligence]], [[Active inference]], [[Dreaming]], [[Schizophrenia]], [[Christianity]], [[Spirituality]], [[Scientific theory]], [[Technology]], [[Ethics of technology]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Angst zonder strijd opmerken]] *(2 afl.)*
+- [[Vergelijk jezelf niet met anderen]] *(7 afl.)*
+- [[Vriendelijk voor jezelf en anderen]] *(5 afl.)*
+- [[Geen haat of wraak]] *(4 afl.)*
+- [[Zelfwaarde los van cijfers en lof]] *(3 afl.)*
+- [[Moeilijke originele ideeën opzoeken]] *(3 afl.)*
+- [[Een andere leraar of weg zoeken]] *(2 afl.)*

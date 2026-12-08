@@ -250,3 +250,17 @@ Vastzitten is universeel en vaak subjectief; bijna iedereen zit ergens vast (gel
 
 ## Concepten
 [[Stuckness]], [[Perseverance]], [[Quitting]], [[Friction audit]], [[Exploration and exploitation]], [[Recombination]], [[Maximizing and satisficing]], [[Perfectionism]], [[Expectations]], [[Nine-ending crisis]], [[Curiosity]], [[Creativity]], [[Symbols]], [[Color psychology]], [[Name fluency]], [[Availability heuristic]], [[Nostalgia]], [[Well-being]], [[Addiction]], [[Social facilitation]], [[Pareto principle]], [[Action]], [[Artificial intelligence]], [[Loneliness]], [[Hedonic adaptation]], [[Grit]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Quitting framework]] *(3 afl.)*
+- [[Exploreren en exploiteren (2)]] *(5 afl.)*
+- [[Accepteer eerst wat er is]] *(3 afl.)*
+- [[Moeilijk mag moeilijk zijn]] *(2 afl.)*
+- [[Doe iets als je vastzit]] *(2 afl.)*
+- [[Weiger promotie die je wegtrekt]] *(2 afl.)*
+- [[Eerst jezelf leiden]] *(2 afl.)*
+- [[Promotie niet mindless aannemen]] *(2 afl.)*
+- [[Doorzetten voorbij ongemak]] *(2 afl.)*
+- [[Slechtste idee eerst]] *(2 afl.)*
+- [[Maximizer versus satisficer]] *(2 afl.)*
+- [[Na een breuk breder kijken]] *(2 afl.)*

@@ -24,4 +24,4 @@ afleveringen: 1
 - **Salarisverhoging vragen met het dierenwiel**: Kom met feiten en resultaten (omzet, deals). → Neem de leiding als goede leeuw. → Laat de ander uitpraten ook bij een nee. → Vraag waarom en blijf direct en frank als goede T-Rex. → Zeg wat een nee voor jou betekent. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]] `2:31:30`
 
 ## Verwant
-[[Red flags]], [[Power dynamics]], [[Sales]], [[Narcissistic personality disorder]], [[Cognitive load]], [[Kinesis]], [[Career]], [[Trauma]], [[Conflict]], [[Victimhood]], [[Special mindset]], [[Negotiation]], [[Authenticity]], [[Leadership]], [[Service]]
+[[Predators]], [[Parenting]], [[Career]], [[Boundaries]], [[Special mindset]], [[Illustrators]], [[Mentorship]], [[Paralinguistics]], [[Red flags]], [[Uncertainty]], [[Lie detection]], [[Rumination]], [[Leadership]], [[Conflict]], [[Self-awareness]]

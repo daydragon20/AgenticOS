@@ -20,4 +20,4 @@ afleveringen: 1
 - **Kennis van wie ze zijn: bron van porno controleren**: Zoek de about-pagina van de maker. → Zoek informatie over regisseurs, producenten en performers. → Bekijk behind-the-scenes materiaal. → Controleer of de waarden bij je passen. — [[0396 - The Big Porn Debate (3 Experts Debate) The Unseen Dangers Of Nofap, The A]] `2:19:12`
 
 ## Verwant
-[[Celibacy]], [[Emotion regulation]], [[Dopamine]], [[Pornography addiction]], [[Purpose]], [[Parasocial relationship]], [[NoFap]], [[Social and emotional learning]], [[Erectile dysfunction]], [[Moral incongruence]], [[Sex education]], [[Body image]], [[Kindling effect]], [[Variable reward]], [[Desensitization]]
+[[Parenting]], [[Moral incongruence]], [[OnlyFans]], [[Supernormal stimulus]], [[Purpose]], [[Death grip syndrome]], [[Pornography addiction]], [[Parasocial relationship]], [[Desensitization]], [[Gaming addiction]], [[Social and emotional learning]], [[White-knuckling]], [[Body image]], [[Delayed gratification]], [[Dopamine]]

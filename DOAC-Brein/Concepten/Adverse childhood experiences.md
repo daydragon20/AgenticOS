@@ -33,4 +33,4 @@ afleveringen: 6
 - Een nadelige jeugd is geen vonnis: één volwassene die om het kind geeft verlaagt het risico, en positieve jeugdervaringen beschermen. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `1:30:28`
 
 ## Verwant
-[[Trauma]], [[Alcohol]], [[Stress]], [[Insulin resistance]], [[Meditation]], [[Intermittent fasting]], [[GLP-1]], [[Addiction]], [[Dopamine]], [[Identity]], [[Breathwork]], [[Dairy]], [[Sugar]], [[Autonomic nervous system]], [[Autoimmunity]]
+[[Trauma]], [[Stress]], [[Alcohol]], [[Meditation]], [[Insulin resistance]], [[Intermittent fasting]], [[GLP-1]], [[Addiction]], [[Dopamine]], [[Identity]], [[Autonomic nervous system]], [[Homocysteine]], [[Functional medicine]], [[Metabolic flexibility]], [[Dairy]]

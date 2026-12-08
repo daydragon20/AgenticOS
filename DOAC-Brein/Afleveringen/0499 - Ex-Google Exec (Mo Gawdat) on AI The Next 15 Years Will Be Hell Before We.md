@@ -223,3 +223,18 @@ Gawdat denkt dat de komende 12-15 jaar (met begin rond 2027) een kortstondige dy
 
 ## Concepten
 [[FACE RIPS]], [[Artificial intelligence]], [[AGI]], [[Self-evolving AI]], [[Intelligence explosion]], [[Universal basic income]], [[Labor arbitrage]], [[Capitalism]], [[Invention of more]], [[Dystopia]], [[Utopia]], [[Augmented intelligence]], [[Human connection]], [[Mutually assured prosperity]], [[Minimum energy principle]], [[Entropy]], [[Simulation hypothesis]], [[Consciousness]], [[Truth]], [[Ethics]], [[Accountability]], [[Surveillance]], [[Autonomous weapons]], [[Open source AI]], [[Meditation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[AI leren en bouwen]] *(12 afl.)*
+- [[Prioriteer wat betekenis geeft]] *(4 afl.)*
+- [[Ethiek bewust versterken]] *(3 afl.)*
+- [[Dagelijks lezen als gewoonte]] *(3 afl.)*
+- [[Gouden tijdperk van complementariteit]] *(3 afl.)*
+- [[Agents niet blind vertrouwen]] *(2 afl.)*
+- [[Investeer in verbondenheid]] *(2 afl.)*
+- [[Leven los van werkidentiteit]] *(2 afl.)*
+- [[Je brein vertelt zelden waarheid]] *(2 afl.)*
+- [[AI-gebruik reguleren, niet ontwerp]] *(2 afl.)*
+- [[Dilemma's van de AI-race]] *(2 afl.)*
+- [[MAP- en MAD-spectrum]] *(2 afl.)*
+- [[Vormen van intelligentie]] *(2 afl.)*

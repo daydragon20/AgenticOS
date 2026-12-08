@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 25
+afleveringen: 27
 ---
 # Discipline
 
-*Komt voor in 25 aflevering(en).*
+*Komt voor in 27 aflevering(en).*
 
 ## Hoe gasten het zien
 - Discipline uit training sijpelt door naar studie en werk als domino-effect; ze hoefde geen energiedrank meer om scherp te blijven. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -52,6 +52,7 @@ afleveringen: 25
 - **Doe dagelijks een staande houding om wilskracht te trainen.** — Wilskracht en energie gaan hand in hand. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:41:24`
 - **Stop het onderhandelen en zet de eerste stap naar de training.** — Het pad van de minste weerstand is anders te aantrekkelijk. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `09:19`
 - **Koop geen duur horloge of andere luxe op krediet.** — Je hoeft niet 50.000 uit te geven om in een hobby te komen. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:07:50`
+- **Neem een koude duik zonder met jezelf te onderhandelen.** — Het traint beslissingsmoment en discipline, naast lichamelijke effecten; Robbins doet het al 18 jaar. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `49:51`
 
 ## Inzichten
 - Discipline uit de sportschool werkt door als domino-effect: ze studeerde gerichter, zonder energiedrank, en bleef hyperfocused. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `20:11`
@@ -106,11 +107,14 @@ afleveringen: 25
 - Steven citeert Huberman: een hersengebied voor doe-het-moeilijke-dingen groeit door te doen wat je moeilijk vindt en krimpt weer als je het gaat leuk vinden, dus je moet uitdaging blijven zoeken. ⚠️ — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `15:05`
 - Vermogensopbouw komt neer op één woord: discipline, de kracht om nee te zeggen. Ook werknemers die financieel vrij zijn geworden, hadden die discipline vroeg. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:07:19`
 - Vader worden op zijn twintigste maakte hem 'in één nacht volwassen' en gaf hem discipline: terwijl leeftijdgenoten feesten en op vakantie gingen speelde hij derde-divisievoetbal met twee bijbanen. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `8:48`
+- Beslismoment is alles: door jarenlang niet met zichzelf te onderhandelen en direct te doen wat hij besluit, gehoorzaamt zijn brein. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `50:22`
+- Vreemdgaan is vaak een gebrek aan consequentiedenken op een moment van eenzaamheid, honger, boosheid of vermoeidheid: net als bij chips in de kast bepaalt je omgeving meer dan je wilskracht. Discipline is opgeven wat je nu wilt voor wat je het meest wilt. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `09:52`
 
 ## Protocollen
 - **Vertrouwen opbouwen met beloftes aan jezelf**: Kies een belofte die zo klein is dat je niet nee kunt zeggen (bijvoorbeeld niet op snooze drukken) → Houd deze een maand vol → Mis je een dag, doe de volgende dag perfect en mis nooit twee dagen op rij → Bouw geleidelijk uit naar een volgende belofte — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `29:23`
 - **75 Hard (zoals Heaton het deed)**: 75 dagen lang elke dag, geen dag overslaan. → Twee workouts per dag, een ervan buiten. → Geen alcohol. → Drink de voorgeschreven hoeveelheid water. → Lees elke avond tien pagina's van een boek. → Schrijf elke dag vijf dingen op die je gaat doen. → Plan de rest van de dag rond de trainingen. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `32:49`
 - **Standing practice (Shaolin)**: Kies één houding → Houd die 15 minuten vast → Gebruik wilskracht om de houding te behouden → Leer spanning los te laten en daarna weer op te bouwen — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:41:24`
+- **Koude duik van Robbins**: Gebruik eerst de jacuzzi om het lichaam te openen → Stap in de koude plons en duik direct onder water, voorbij je hoofd → Onderhandel niet en wacht niet; reageer op het commando 'go' → Doe het dagelijks, ook als je er niet naar uitkijkt — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `49:51`
 
 ## Verwant
-[[Resilience]], [[Motivation]], [[Identity]], [[Relationships]], [[Work-life balance]], [[Leadership]], [[Communication]], [[Confidence]], [[Parenting]], [[Authenticity]], [[Happiness]], [[Mental health]], [[Gratitude]], [[Imposter syndrome]], [[Exercise]]
+[[Resilience]], [[Motivation]], [[Identity]], [[Leadership]], [[Relationships]], [[Communication]], [[Parenting]], [[Work-life balance]], [[Authenticity]], [[Social media]], [[Confidence]], [[Happiness]], [[Mental health]], [[Imposter syndrome]], [[Gratitude]]

@@ -25,4 +25,4 @@ afleveringen: 2
 - Bij endometriose stadium 3 of 4 is de kans om op natuurlijke wijze zwanger te worden minder dan 20%; het verwijderen van een endometriose-cyste verlaagt bovendien het eitjesaantal. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:10:30`
 
 ## Verwant
-[[Menstrual cycle]], [[Ovulation]], [[Insulin resistance]], [[Estrogen]], [[Endometriosis]], [[Egg quality]], [[Inflammation]], [[PCOS]], [[Menopause]], [[Sleep]], [[Progesterone]], [[Alcohol]], [[Relationship]], [[Miscarriage]], [[Exercise]]
+[[Egg quality]], [[Menopause]], [[Inflammation]], [[PCOS]], [[Insulin resistance]], [[Endometriosis]], [[Ovulation]], [[Progesterone]], [[Estrogen]], [[Sleep]], [[Menstrual cycle]], [[Embryo banking]], [[Ovarian reserve]], [[Sperm health]], [[Stress]]

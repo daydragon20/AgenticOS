@@ -3,10 +3,10 @@ type: thema
 ---
 # Spiritualiteit & zingeving
 
-73 afleveringen.
+82 afleveringen.
 
 ## Kernconcepten
-[[Meditation]], [[Purpose]], [[Addiction]], [[Identity]], [[Ego]], [[Trauma]], [[Meaning]], [[Artificial intelligence]], [[Grief]], [[Loneliness]], [[Resilience]], [[Social media]], [[Happiness]], [[Consciousness]], [[Gratitude]], [[Psychedelics]], [[Spirituality]], [[Forgiveness]], [[Work-life balance]], [[Self-awareness]], [[Creativity]], [[Therapy]], [[Religion]], [[Faith]], [[Depression]], [[Sleep]], [[Authenticity]], [[Fear]], [[Meaning of life]], [[Vulnerability]], [[Anxiety]], [[Goal setting]], [[Community]], [[Entrepreneurship]], [[Burnout]], [[Suffering]], [[Perfectionism]], [[Mortality]], [[Neuroplasticity]], [[Dopamine]]
+[[Purpose]], [[Meditation]], [[Identity]], [[Artificial intelligence]], [[Trauma]], [[Consciousness]], [[Addiction]], [[Gratitude]], [[Ego]], [[Meaning]], [[Grief]], [[Resilience]], [[Loneliness]], [[Spirituality]], [[Social media]], [[Happiness]], [[Psychedelics]], [[Creativity]], [[Forgiveness]], [[Religion]], [[Faith]], [[Work-life balance]], [[Self-awareness]], [[Sleep]], [[Authenticity]], [[Therapy]], [[Meaning of life]], [[Depression]], [[Vulnerability]], [[Fear]], [[Goal setting]], [[Community]], [[Anxiety]], [[Simulation hypothesis]], [[Relationships]], [[Longevity]], [[Entrepreneurship]], [[Burnout]], [[Suffering]], [[Perfectionism]]
 
 ## Afleveringen
 - [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
@@ -23,10 +23,19 @@ type: thema
 - [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
+- [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]]
+- [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]]
+- [[0578 - WW3 Expert This Could Trigger Global Starvation]]
+- [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]]
+- [[0561 - Christianity Expert The Historical Case for Jesus]]
+- [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]]
+- [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]]
+- [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]]
 - [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
 - [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
 - [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
 - [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
+- [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]]
 - [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
 - [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
 - [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]

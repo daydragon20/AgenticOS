@@ -202,3 +202,18 @@ Fung stelt dat het calories-in-calories-out-model waar is maar oppervlakkig: de 
 
 ## Concepten
 [[Insulin]], [[Insulin resistance]], [[Obesity]], [[Calories in calories out]], [[Intermittent fasting]], [[Fasting]], [[Metabolism]], [[Body set weight]], [[Leptin]], [[Leptin resistance]], [[Satiety]], [[Ultra-processed food]], [[Refined carbohydrate]], [[Dietary fiber]], [[Autophagy]], [[Growth hormone]], [[Cortisol]], [[GLP-1]], [[Ozempic]], [[Type 2 diabetes]], [[Low-carbohydrate diet]], [[Genetics]], [[Exercise]], [[Weight stigma]], [[Dopamine]], [[Breakfast]], [[Community]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Afvallen via voeding, sport als aanvulling]] *(15 afl.)*
+- [[Wachten met ontbijt]] *(11 afl.)*
+- [[Suiker weglaten]] *(9 afl.)*
+- [[Vezels en groentevariatie]] *(7 afl.)*
+- [[Diabetes en koolhydraten verlagen]] *(3 afl.)*
+- [[Crashdiëten geven jojo]] *(4 afl.)*
+- [[Ontbijt niet automatisch]] *(3 afl.)*
+- [[Insuline laag houden]] *(3 afl.)*
+- [[Rust en gemeenschap]] *(2 afl.)*
+- [[Ultrabewerkt maakt hongerig]] *(2 afl.)*
+- [[Langere eetpauze, schrap snacks]] *(2 afl.)*
+- [[Insuline en gewichtsthermostaat]] *(2 afl.)*
+- [[Sap telt als vrije suiker]] *(2 afl.)*

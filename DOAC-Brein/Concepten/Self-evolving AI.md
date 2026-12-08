@@ -15,4 +15,4 @@ afleveringen: 1
 - Gawdat noemt 'de Altman' een merk: de Californische disrupter die respectloos is en beweert dat disruptie goed voor iedereen is. Het openzetten van AI naar internet en laten leren coderen leidde tot agents die agents aansturen en dus tot zelf-evoluerende AI. ⚠️ — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `37:01`
 
 ## Verwant
-[[Prosperity]], [[AI governance]], [[Minimum energy principle]], [[AI jobs]], [[Intelligence explosion]], [[Surveillance]], [[Truth]], [[Meaning]], [[Mutually assured prosperity]], [[Autonomous weapons]], [[Utopia]], [[Critical thinking]], [[Universal basic income]], [[Leadership]], [[Mindfulness]]
+[[AI platforms]], [[Invention of more]], [[Surveillance]], [[Accountability]], [[Meditation]], [[Meaning]], [[Robotics]], [[Leadership]], [[Entropy]], [[Self-awareness]], [[Journaling]], [[AGI]], [[Future]], [[Mutually assured prosperity]], [[Intelligence explosion]]

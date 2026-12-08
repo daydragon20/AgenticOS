@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 73
+afleveringen: 78
 ---
 # Gratitude
 
-*Komt voor in 73 aflevering(en).*
+*Komt voor in 78 aflevering(en).*
 
 ## Hoe gasten het zien
 - Dankbaarheid voor wat je nu hebt, ongeacht hoeveel; volgens Steven onverenigbaar met verlangen en een bron van groei van wat je al hebt. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -59,8 +59,13 @@ afleveringen: 73
 - Waardering uitspreken en opschrijven 'vult de tank' en doorbreekt de verstarring. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]]
 - Dankbaarheid voor vrijheid, vrije tijd en inkomen als reden om verantwoordelijk met je tijd om te gaan. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
 - Dankbaarheid voor wat je hebt en voor tijdelijkheid, ontstaan na de brandevacuatie in LA. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
+- Schoonheid opmerken als actieve oefening die oxytocine geeft, 'dankbaarheid naar het volgende niveau'. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]]
 - Dankbaarheid is essentieel, maar als je alleen onder de indruk en blij bent om er te zijn, ben je niet betrokken. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
 - Erkennen dat vroegere verwachtingen nu zijn ingelost. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
+- Dankbaarheid is de enabler van vreugde: gebruik het kwetsbaarheidsgevoel als signaal om dankbaar te zijn; het moet getraind worden. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]]
+- Dankbaarheid en ontzag voor het leven kiest Taylor bewust als ingang naar het rechterbrein. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]]
+- Huffs afsluitende houding: dankbaar zijn voor wat er nu is en tegelijk bereid zijn het los te laten. — [[0561 - Christianity Expert The Historical Case for Jesus]]
+- Geforceerde dankbaarheid en lage verwachtingen helpen succes echt te kunnen voelen. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]]
 - Het verschil tussen goede mensen en mensen die worstelen is volgens hem een goed gevoel van dankbaarheid. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Gratitude geven én ontvangen, niet alleen opsommen wat goed is. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - Een bedankje laat zien dat je de moeite waardeert en plant zaadjes voor later. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -135,7 +140,12 @@ afleveringen: 73
 - **Leef bewuster en dankbaar met je tijd.** — Het leven is eindig en miljarden mensen hebben geen vrijheid. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `46:48`
 - **Oefen dankbaarheid actief, ook zonder crisis.** — Dankbaarheid voor wat je hebt en voor tijdelijkheid maakt gelukkiger. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `43:34`
 - **Neem bewust afscheid van dingen en mensen terwijl je ze nog hebt.** — Het maakt je minder gehecht aan spullen en dankbaarder. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `42:01`
+- **Train je opmerkzaamheid: ga actief op zoek naar schoonheid.** — Geeft oxytocine zoals dankbaarheid, verhoogt novelty salience en maakt gelukkiger. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `1:33:49`
+- **Leer over bijna-doodervaringen als je geen eigen ervaring kunt hebben.** — Studies tonen dat zelfs leren erover tot ruim een jaar mededogen en dankbaarheid verhoogt. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `1:05:22`
 - **Oefen dankbaarheid door uit te zoomen.** — Zonder dat word je niet tevreden. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:58:03`
+- **Oefen dankbaarheid op het moment dat vreugde je bang maakt.** — Dankbaarheid is wat vreugde toelaat in plaats van de rampscenario's te oefenen. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:16:35`
+- **Houd succes los en gebruik kansen om anderen omhoog te trekken.** — Dat is Huffs eigen antwoord op de afsluitende vraag over risico. — [[0561 - Christianity Expert The Historical Case for Jesus]] `2:24:04`
+- **Vier successen en stuur je verwachtingen bij.** — Anders vlak succes weg; lage verwachtingen laten je het echt voelen. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:53:30`
 - **Wees dankbaar en blijf nederig, ook als je succes of een titel hebt.** — Dankbaarheid scheidt volgens hem goede mensen van worstelende mensen; hoogmoed maakt besturen onmogelijk. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:40:56`
 - **Neem eens per dag tijd om uit de rolmodus te stappen.** — Je kernzelf en diepste verlangens komen zo naar boven. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:52:19`
 - **Draag rouw in de ene hand en dankbaarheid in de andere.** — Daar zit volgens Kerr de vrede in. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `1:01:23`
@@ -263,10 +273,18 @@ afleveringen: 73
 - Dat jouw opluchting (de wind draait weg) iemand anders' ramp is, is een paradox van oneerlijkheid die niet op te lossen is. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `40:27`
 - Dankbaarheid voor de tijdelijkheid, voor ouders en voor mislukte relaties (de lessen en goede tijden) maakt gelukkiger. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `43:03`
 - We investeren vooral voor ons eigen dierbaren: wie een miljard kon besteden om een geliefde te genezen zou dat doen, maar zijn agenda laat zien dat die mensen verwaarloosd worden. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `45:37`
+- Studenten die alleen over bijna-doodervaringen leren krijgen dezelfde voordelen die ruim een jaar duren: meer mededogen, dankbaarheid, vriendelijkheid en minder materialisme. ⚠️ — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `1:05:22`
+- Schoonheid opmerken is een gewoonte die oxytocine geeft zoals dankbaarheid en zelfversterkend is; mensen die dat vaak doen lijken de gelukkigste, en habituatie maakt dat je het beste actief blijft primen. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `1:33:49`
 - Zijn ouders voedden hem op met een mix van gestrengheid en liefde: na succes werd hij meteen nuchter gehouden, na verdriet kreeg hij één dag om te rouwen en werd daarna opgetild. Dat bouwde veerkracht en dankbaarheid. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `04:11`
 - Be less impressed, more involved: dankbaarheid mag niet blijven steken in onder de indruk zijn. Wie alleen blij is om er te zijn, kan geen echt gesprek voeren; betrokkenheid maakt eerlijker en moediger. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `44:51`
 - Geluk is volgens Mo Gawdat dat je verwachtingen worden ingelost. Hoge verwachtingen werken tegen je (de stiltecoupé in de trein). Verwachtingen zijn een schuld die terugbetaald moet worden en zijn beter te sturen dan de beurs. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:56:30`
 - Dankbaarheid is het inzicht dat vroegere verwachtingen nu worden gehaald; zoom uit (antibiotica) om dat te voelen; zonder dat word je niet tevreden. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:58:03`
+- Wie vreugde consistent kan toelaten gebruikt de bevende kwetsbaarheid als signaal om dankbaar te zijn; dankbaarheid is een enabler van vreugde en moet geoefend worden. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:16:35`
+- Dat ze de beroerte overleefde was voor haar genoeg: ze viel van de Harvard-ladder, kon niet lezen, schrijven of lopen, maar bleef optimistisch omdat ze leefde en dus kon groeien. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `38:44`
+- Na de beroerte dacht ze minder in 'de doos' van juist/onjuist; ze kreeg verbinding, tijd en mogelijkheden en leeft nu half van het jaar op een boot in de natuur. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:17:51`
+- Volgens Hughes is de grootste spijt op het sterfbed dat men het leven niet als een spel behandelde; herinner jezelf eraan dat het leuk moet zijn (Alan Watts). — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:48:18`
+- Mo Gawdat: geluk is verwachtingen die worden ingelost. Gouden-medaille-depressie ontstaat als succes niets blijkt te veranderen; Hughes oefent geforceerde dankbaarheid en zet zijn verwachting vooraf laag zodat hij van iets kan genieten. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:50:56`
+- Vieren zonder dat het iets over je identiteit zegt: je kunt blij zijn zonder identiteitsuitspraken. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:55:02`
 - Het verschil tussen goede mensen en mensen die worstelen is volgens hem een goed gevoel van dankbaarheid; zijn grootmoeder zei hem ook niet te groot voor zijn broek te worden, omdat een titel je niet beter maakt en je dan niet meer democratisch kunt besturen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:40:25`
 - James Hollis' regel: shut up (gratitude, er lijdt altijd iemand meer), suit up (voorbereiding en zorg voor jezelf) en show up (rollen vervullen); plus eens per dag uit de rolmodus stappen om je onbewuste te laten spreken. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:50:17`
 - Een goede aanvrager had een specifieke vraag, deed huiswerk, vroeg om vijf minuten, bedankte, en bood zelf waarde aan; Seelig huurde hem daarop in als onderzoeksassistent en wijdde een hoofdstuk aan hem. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `22:21`
@@ -292,7 +310,8 @@ afleveringen: 73
 - **Alleen aan zee je hart uitstorten**: Ga alleen naar de oceaan of het strand. → Stort een uur lang je gevoelens uit, zonder app of ander mens. → Laat emoties toe; niemand ziet je. — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `41:24`
 - **Dankbaarheidsritueel**: Spreek een zegen of dank uit voor het eten (voor, na of tijdens). → Doe hetzelfde bij muziek, een schilderij, een zonsondergang of regenboog. → Herinner jezelf eraan wat bijzonder is (bv. een vliegtuig aanraken voor het instappen). — [[0411 - Brian Keating I’m Spending $200 Million To Explore Why We Exist! How God]] `44:58`
 - **Brief aan je partner**: Schrijf 's avonds na een gesprek over relaties een brief aan je partner. → Vertel waar je aan dacht en hoe je eerst kennismaakte met haar werk. → Erken dat je lang niet meer bent gaan kijken en wil laten zien dat je nog interesse hebt. → Noem de nieuwigheid die je zocht en het onderhoudsmoment, bijvoorbeeld de douche. → Zeg dat je waardeert, koestert en niet genoeg aandacht gaf en het als vanzelfsprekend nam. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `18:40`
+- **Opmerkzaamheid van schoonheid**: Zoek actief iets moois elke dag → Wijs het aan anderen aan → Wissel gewoonten om habituatie te vermijden → Merk de beloning in oxytocine op — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `1:33:49`
 - **Shut up, suit up, show up**: Shut up: oefen dankbaarheid, er lijdt altijd iemand meer → Suit up: verzorg je gezondheid en bereid je voor → Show up: vervul je rollen voor de wereld → Eens per dag uit rol stappen voor jezelf — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:50:17`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Happiness]], [[Purpose]], [[Parenting]], [[Grief]], [[Loneliness]], [[Social media]], [[Leadership]], [[Authenticity]], [[Anxiety]], [[Sleep]], [[Creativity]], [[Depression]], [[Entrepreneurship]]
+[[Resilience]], [[Relationships]], [[Happiness]], [[Grief]], [[Parenting]], [[Purpose]], [[Loneliness]], [[Leadership]], [[Social media]], [[Authenticity]], [[Anxiety]], [[Sleep]], [[Identity]], [[Creativity]], [[Trauma]]

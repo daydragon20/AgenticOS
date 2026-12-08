@@ -18,4 +18,4 @@ afleveringen: 1
 - **De werving van een bron (recruitment cycle)**: Bepaal welke informatie nodig is en waar die zit → Spot en richt je op iemand met toegang → Ontwikkel de relatie door te luisteren en mee te bewegen met zijn interesses → Zoek zijn motivatie en zwaktes (geld, erkenning, noodsituatie) → Werf hem en run de relatie, besef dat er een klok tikt — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `06:21`
 
 ## Verwant
-[[Critical infrastructure]], [[Confirmation bias]], [[Work ethic]], [[Situational awareness]], [[Intelligence gathering]], [[Risk appetite]], [[Loyalty]], [[Proxy war]], [[Mission definition]], [[Active listening]], [[Mirroring]], [[Geopolitics]], [[Rapport building]], [[Decision making]], [[Disinformation]]
+[[Mission definition]], [[Intelligence gathering]], [[Confirmation bias]], [[Attrition warfare]], [[Loyalty]], [[Leverage]], [[Active listening]], [[Mirroring]], [[Risk appetite]], [[Geopolitics]], [[Decision making]], [[Rapport building]], [[Disinformation]], [[Asset]], [[Algorithm]]

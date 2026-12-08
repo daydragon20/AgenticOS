@@ -266,3 +266,28 @@ Poumpouras stelt dat mensen krachtiger worden door niet langer hun verleden als 
 
 ## Concepten
 [[Cognitive load]], [[Decision fatigue]], [[Victim mindset]], [[Secondary gain]], [[Self-regulation]], [[Acceptance]], [[Adaptability]], [[Authenticity]], [[Confidence]], [[Paralinguistics]], [[Cognitive dissonance]], [[Psychological reactance]], [[Fear-based decision making]], [[Boundaries]], [[Trust]], [[Interrogation]], [[Empathy]], [[Social media algorithm]], [[Communication]], [[Low vibration]], [[Decision making]], [[Exposure therapy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerste stap belachelijk klein]] *(8 afl.)*
+- [[Back yourself]] *(4 afl.)*
+- [[Privéleven privé houden]] *(3 afl.)*
+- [[Gesprek openen met een open vraag]] *(4 afl.)*
+- [[Mensen niet willen veranderen]] *(3 afl.)*
+- [[Overbelasting en FOMO]] *(3 afl.)*
+- [[Schoenen naar de deur]] *(2 afl.)*
+- [[Beslis met wat je weet]] *(3 afl.)*
+- [[Geen geveinsde zelfverzekerdheid]] *(3 afl.)*
+- [[Sociale media positief gebruiken]] *(2 afl.)*
+- [[Ruminatie en overanalyse]] *(2 afl.)*
+- [[Dagelijks niets doen]] *(2 afl.)*
+- [[Reageren op provocatie en agressie]] *(2 afl.)*
+- [[Beslissen op feiten]] *(2 afl.)*
+- [[Spreek alleen met waarde]] *(2 afl.)*
+- [[Onzeker spreken stoot af]] *(2 afl.)*
+- [[Spreek met gegronde stem]] *(2 afl.)*
+- [[Je bent niet speciaal]] *(2 afl.)*
+- [[Bericht met nieuwsgierigheidskloof]] *(2 afl.)*
+- [[Keuze bieden en verbinden]] *(2 afl.)*
+- [[Cognitieve lading en zelfcompassie]] *(2 afl.)*
+- [[Gevaarlijke situaties en mensen]] *(2 afl.)*
+- [[Vertrouwen opbouwen en herstellen]] *(2 afl.)*

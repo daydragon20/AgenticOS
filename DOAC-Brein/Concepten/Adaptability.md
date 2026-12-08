@@ -36,4 +36,4 @@ afleveringen: 5
 - **Aanpak van een onverwacht grote verschuiving in een bedrijf (Meta's lockdown)**: De leider verklaart de nieuwe prioriteit en stopt vergaderingen over het oude. → Engineers worden voor een vaste periode herverdeeld naar het nieuwe project, in hackathon-modus. → Duidelijke deliverables en een vaste einddatum. → Weekelijkse Q&A en updates na elke earnings om iedereen mee te nemen. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `1:04:41`
 
 ## Verwant
-[[Leadership]], [[Authenticity]], [[Work-life balance]], [[Confidence]], [[Resilience]], [[Relationships]], [[Comfort zone]], [[Vulnerability]], [[Friendship]], [[Imposter syndrome]], [[Mental health]], [[Locus of control]], [[Education]], [[Communication]], [[Decision making]]
+[[Leadership]], [[Work-life balance]], [[Confidence]], [[Relationships]], [[Authenticity]], [[Resilience]], [[Imposter syndrome]], [[Vulnerability]], [[Comfort zone]], [[Friendship]], [[Mental health]], [[Decision making]], [[Empathy]], [[Exercise]], [[Education]]

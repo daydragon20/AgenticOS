@@ -14,4 +14,4 @@ afleveringen: 1
 - Gewichtsdiëten veroorzaken schuld, schaamte, alles-of-niets-denken, een schaarste-mentaliteit en een cyclus van feest en hongersnood, waardoor mensen juist veel aankomen. Wie dat doorbreekt en weer vertrouwt op zichzelf kan gewoon gezond advies volgen. ⚠️ — [[0222 - Behaviour Change Scientist How I Lost 120lbs With Kindness Shahroo Izadi]] `39:49`
 
 ## Verwant
-[[Anxiety]], [[Motivation]], [[Addiction]], [[Self-compassion]], [[Self-talk]], [[Trauma response]], [[Dieting]], [[Shame]], [[Trigger and response]], [[Imposter syndrome]], [[Binge eating]], [[Self-efficacy]], [[Craving]], [[Habit change]], [[Boundaries]]
+[[Addiction]], [[Shame]], [[Anxiety]], [[Dieting]], [[Boundaries]], [[Self-worth]], [[Craving]], [[Self-talk]], [[Self-compassion]], [[Self-efficacy]], [[Motivation]], [[Trauma response]], [[Binge eating]], [[Friction]], [[Habit change]]

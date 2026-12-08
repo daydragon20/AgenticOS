@@ -67,4 +67,4 @@ afleveringen: 11
 - Zijn show draait om geen angst voor vragen en niet te tribaal zijn; hij kan zeggen dat hij fouten maakt en verbetert publiekelijk. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:24:31`
 
 ## Verwant
-[[Resilience]], [[Purpose]], [[Trauma]], [[Happiness]], [[Identity]], [[Addiction]], [[Parenting]], [[Confidence]], [[Entrepreneurship]], [[Leadership]], [[Anxiety]], [[Communication]], [[Emotional regulation]], [[Work-life balance]], [[Growth mindset]]
+[[Resilience]], [[Purpose]], [[Trauma]], [[Happiness]], [[Identity]], [[Addiction]], [[Parenting]], [[Confidence]], [[Entrepreneurship]], [[Leadership]], [[Anxiety]], [[Communication]], [[Emotional regulation]], [[Work-life balance]], [[Imposter syndrome]]

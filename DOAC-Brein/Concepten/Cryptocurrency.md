@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Cryptocurrency
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Liam bubbel waarin slecht product wordt weggespoeld; echte toepassingen blijven (Ripple, Ethereum). — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]]
@@ -49,6 +49,7 @@ afleveringen: 10
 - Pal beveelt de NASDAQ 100 aan, die volgens hem 18 procent per jaar compound, en 70 procent NASDAQ plus 30 procent crypto om 100.000 in 5,5 tot 6 jaar te halen. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `42:00`
 - Pal ziet crypto als de snelste adoptie van een technologie na AI en zegt dat alleen de NASDAQ en crypto de geldontwaarding verslaan; hij stelt dat AI-agents betaald moeten worden via crypto-rails zoals stablecoins. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `48:45`
 - Staken van Ethereum geeft ongeveer 4 procent per jaar rente, maar het risico zit in de prijs van het token en in duurmismatches bij staking-bedrijven; een lening tegen crypto kan binnen minuten maar vergroot het liquidatierisico. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:21:25`
+- Bitcoin loste het probleem van digitaal geld zonder vertrouwde derde partij op, maar is nu ideologisch en speculatief; PWL belegt er niet in. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `01:19:07`
 - Crypto faciliteert volgens Grantham vrijwel alleen criminelen, is geen stabiele waardeopslag (120 naar 60), geen praktisch betaalmiddel; het is vooral een speculatiemiddel dat op lange termijn naar nul gaat. ⚠️ — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:03:16`
 - Een crypto-hedge-thesis klopt niet: crypto zou stijgen als inflatie hoog is en Nasdaq daalt, maar beweegt gelijk met Nvidia en de Nasdaq; dus het is 'speculeren over speculeren'. Stablecoins kunnen wel nut hebben in betalingen. ⚠️ — [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]] `01:01:22`
 
@@ -57,4 +58,4 @@ afleveringen: 10
 - **Crypto starten en bewaren**: Open een account bij een grote beurs of via je bank → Koop klein en ervaar de koersschommelingen → Zet langetermijnbedragen op een hardware-wallet → Bewaar de 24-woorden seed phrase op papier op meerdere plekken — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `1:04:27`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Artificial intelligence]], [[Parenting]], [[Happiness]], [[Real estate]], [[Burnout]], [[Relationships]], [[Entrepreneurship]], [[Resilience]], [[Inflation]], [[Dollar cost averaging]], [[Leverage]], [[Diversification]], [[Purpose]]
+[[Compound interest]], [[Index fund]], [[Artificial intelligence]], [[Parenting]], [[Happiness]], [[Inflation]], [[Leverage]], [[Real estate]], [[Burnout]], [[Relationships]], [[Resilience]], [[Entrepreneurship]], [[Dollar cost averaging]], [[Diversification]], [[Investing]]

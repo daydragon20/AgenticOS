@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 15
 ---
 # Melatonin
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Slaaphormoon dat na het opstaan nog kan nawerken en de insulinegevoeligheid kan verlagen. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]]
@@ -14,6 +14,10 @@ afleveringen: 11
 - Veelgebruikt supplement dat kan helpen de klok te vervroegen, met bijwerkingen en onbetrouwbare doseringen. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
 - Volgens de gast veilig en nuttig om een slaappatroon te vestigen, maar regelmaat is nog effectiever. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
 - Naast de slaaphormoon uit de pijnappelklier maakt de mitochondrie zelf melatonine als koelsysteem en antioxidant. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
+- Hormoon dat het donker signaleert; start de slaap niet maar geeft het startschot. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]]
+- Slaaphormoon dat stijgt als het donker wordt; verlaagd door huislicht en afgeleid van serotonine. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]]
+- Slaaphormoon dat vrijkomt bij duisternis; dimmen en rood licht ondersteunen dit. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
+- Hormoon dat het lichaam zegt dat het bedtijd is (slaapregelaar, geen slaapstarter); supplement alleen in specifieke situaties. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]]
 - Een hormoon dat het circadiane ritme verschuift en niet zozeer moe maakt; zinvol bij jetlag, niet als nachtelijke slaappil. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - Slaaphormoon uit de pijnappelklier; zit ook in cellen als antioxidant. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 
@@ -27,6 +31,13 @@ afleveringen: 11
 - **Houd vaste bed- en opstaantijden aan.** — Regelmaat is het belangrijkste voor slaap. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `2:03:28`
 - **Maak je nachten donker en je dagen helder.** — Licht 's avonds remt melatonine en verschuift je klok. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:14:33`
 - **Gebruik melatonine alleen kort en laag gedoseerd.** — Hoge doses kunnen prikkelbaar maken. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:54:28`
+- **Dim het licht een uur voor bedtijd en maak de kamer koel.** — Junk light 's avonds houdt je brein op dagmodus; in een studie gaf 90 minuten onder 30 lux warm licht 18% meer REM. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `46:01`
+- **Dosering melatonine laag houden en alleen gericht gebruiken.** — Hoge doses (10 tot 20 mg) kunnen ochtendmist geven; effect op inslaaptijd is klein. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `24:18`
+- **Dim de lichten bij zonsondergang en gebruik 2 uur voor bedtijd minder schermen of blauwlichtfilterbrillen.** — Huislicht kan melatonine met 30% verlagen. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:36:00`
+- **Neem 's avonds zink en magnesium (en eventueel melatonine of een ander slaapmiddel) 60-90 minuten voor bed.** — Het duurt 60-90 minuten voor het werkt. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:37:32`
+- **Begin met 'trainen voor slaap' vanaf ± 20:00.** — Volgt het circadiane ritme en de natuurlijke melatonine-afgifte; kalmeert het zenuwstelsel. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:04:51`
+- **Gebruik melatonine alleen bij jetlag, nachtwerk, tekort na ± 50 jaar of specifieke aandoeningen.** — Het is een hormoon met interacties. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:23:46`
+- **Dim de lichten 30 minuten voor het slapen.** — Zet de toon voor de nacht. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `02:16:52`
 - **Gebruik melatonine alleen om je klok te verschuiven (reizen, jetlag).** — Het verschuift het circadiane ritme; hoge doses geven sufheid en een overdosering de volgende dag. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `30:33`
 - **Neem geen melatonine als je 's nachts wakker wordt.** — Je zit dan al in het ritme; het helpt niet en kan de volgende dag slapen verstoren. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `31:03`
 - **Koop supplementen alleen van derde-partij-geteste, transparante merken.** — Melatonine en vitamine D kunnen sterk afwijken van de dosis op het etiket. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `32:36`
@@ -46,6 +57,23 @@ afleveringen: 11
 - Licht 's avonds doet twee dingen: het remt melatonine uit de pijnappelklier en het verschuift de klok zodat je pas veel later slaperig wordt. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:15:06`
 - Melatonine in kleine dosis helpt bij inslapen, vervroegen van het ritme en jetlag, maar hoge doses kunnen prikkelbaarheid geven; of het de eigen aanmaak vermindert is niet aangetoond. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:54:28`
 - Laat eten is slechter: 's avonds maakt het lichaam melatonine, en melatonine remt insulineproductie, waardoor de glucoseregulatie verslechtert. Studies (en Satchin Panda's circadiane app) laten zien dat mensen beter slapen als ze minstens 3 uur voor bedtijd stoppen met eten. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:03:22`
+- Blauw licht is geen hoofdprobleem: een invloedrijke iPad-studie van ongeveer 10 jaar terug (melatoninedaling, minder droomslaap tot een week later) kon door Michael Gradisar niet worden gerepliceerd. ⚠️ — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `20:46`
+- Melatonine start de slaap niet; het is de starter van de wedstrijd. Meta-analyses laten slechts ongeveer 3,4 minuten sneller in slaap vallen en 2,2% betere slaapefficiëntie zien, weinig meer dan placebo. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `22:17`
+- 10 of 20 mg melatonine is een supraphysiologische dosis; de resterende hormoonmist kan in de eerste uren van de ochtend een gevoel van nacht geven, waardoor je extra koffie zoekt. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `22:47`
+- Melatonine is nuttig bij jetlag en bij vertraagde circadiane fase (circadian rhythm disorder), waar het natuurlijke melatonine rond 4 uur 's nachts stijgt in plaats van 21 tot 23 uur; dat is te meten in een slaaplab. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `24:18`
+- Melatonine bij kinderen neemt exponentieel toe; een studie liet een stijging van 503% in ziekenhuisopnames voor melatonine-overdosis in 10 jaar zien in de VS. Walker is voorzichtig bij kinderen omdat melatonine een bioactief hormoon is dat bij ratten in hoge doses de testikelontwikkeling remde. ⚠️ — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `27:56`
+- Er is geen bewijs dat langdurig melatonine de eigen productie uitschakelt, maar mensen nemen het jaren en dat is niet onderzocht; er zijn geen gratis lunches in biologie en absence of evidence is niet evidence of absence. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `29:27`
+- Licht in huis na zonsondergang kan melatonine met 30% verlagen. Ochtendlicht en beweging verhogen serotonine, de voorloper van melatonine, en zetten zo de slaap 14 uur later klaar. ⚠️ — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:36:00`
+- Chronotype is genetisch (PER3-gebied, snip); je kiest het niet. Het bepaalt wanneer melatonine en cortisol vrijkomen en dus wanneer je het best slaapt, werkt, eet of sport. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `13:00`
+- Op 22:30-23:30 is je hormoonprofiel (hoge melatonine, lage geslachtshormonen, adrenaline en cortisol) slecht voor seks; ochtend is natuurlijker. In de enquête van de gast ervaren mensen meer verbinding en betere prestaties bij ochtendseks. ⚠️ — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `15:01`
+- Chronotype verandert met de leeftijd: baby leeuw, kind beer, puber wolf, vanaf 23-24 jaar stabiel; rond 45-50 daalt melatonine en neemt slaapverstoring (EEG-arousals) toe, waardoor ouderen weer vroeg moe worden. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `24:50`
+- Om in slaap te vallen heb je een hartslag van ≤ 60 nodig; eten vlak voor bed, suiker en opstaan verhogen de hartslag. Suiker vertraagt ook de melatonine-aanmaak. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `37:17`
+- Melatonine is een slaapregelaar, geen slaapstarter: het beïnvloedt ritme, niet slaapdruk. Het is in de meeste landen receptplichtig, werkt in op SSRI's, anticonceptie, bloeddruk- en diabetesmedicatie. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:21:41`
+- Passende melatonine-dosis is 0,5-1,5 mg (max 3); gummies van 10-20 mg zijn te hoog en geven levendige dromen. In een studie uit 2024 van kinder-gummies varieerde de dosis van 0% tot 667% van het etiket en sommige bevatten onvermeld CBD. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:23:46`
+- Melatonine voor kinderen is volgens de gast een slecht idee (kinderen maken al ± 4 keer wat ze nodig hebben); uitzondering: kinderen met autisme (5-7 mg). Overdoses bij kinderen stegen ± 600% en hoge doses werken anticonceptief. ⚠️ — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:22:44`
+- Melatonine is zinvol bij jetlag, nachtwerk, melatonine-tekort vanaf ± 50 jaar, soms ADHD en REM-gedragsstoornis. Gebruik in de VS steeg van 0,4% (1999) naar bijna 30%. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:25:19`
+- Of langdurig melatonine het eigen aanmaken stopt is onzeker; studies tot een jaar tonen herstel, maar niet voor 5-10 jaar gebruik. ⚠️ — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:31:57`
+- Vitamine D werkt als circadiane pacemaker en regelt wanneer melatonine wordt aangemaakt; 15 minuten zon of dagelijks supplement. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:42:17`
 - Melatonine verschuift de circadiane klok (cortisol, adrenaline, serotonine) in plaats van direct moe te maken; daarom werkt het tegen jetlag en helpt het niet midden in de nacht. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `33:36`
 - Melatoninepillen kunnen tot 100 keer afwijken van het etiket; Galpin zag in ochtendurine melatoninewaarden van 100 keer de bovenkant van het referentiebereik, met sufheid (slaapinertie) en stimulantiagebruik als gevolg. ⚠️ — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `31:03`
 - Een afgevlakte cortisolcurve gaat samen met kortere levensduur en slechter herstel, en stresspieken worden bij een lage ochtendpiek groter en langer; er is ook minder werkende melatonine. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `05:38`
@@ -55,4 +83,4 @@ afleveringen: 11
 - **Melatonine bij jetlag**: Neem een lage dosis (0,3-0,5 mg, of een 1 mg-tablet doormidden). → Neem het ongeveer een uur voor de gewenste bedtijd (effect na 10-60 minuten). → Gebruik het twee tot drie dagen om je klok te verschuiven. → Stop daarna weer; geen nachtelijk of dagelijks gebruik. → Gebruik een derde-partij-getest product. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `30:33`
 
 ## Verwant
-[[Circadian rhythm]], [[Sleep]], [[Caffeine]], [[Protein]], [[Insulin resistance]], [[Dementia]], [[Alcohol]], [[Longevity]], [[Vitamin D]], [[Creatine]], [[Exercise]], [[Chronotype]], [[Sleep debt]], [[Glymphatic system]], [[Blue light]]
+[[Circadian rhythm]], [[Sleep]], [[Caffeine]], [[Vitamin D]], [[Protein]], [[Cortisol]], [[Glymphatic system]], [[Alcohol]], [[Longevity]], [[Creatine]], [[Magnesium]], [[Insulin resistance]], [[Exercise]], [[Dementia]], [[Sleep debt]]

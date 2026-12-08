@@ -14,4 +14,4 @@ afleveringen: 1
 - Een existentiële crisis na het behalen van doelen (geld, sixpack, auto) wijst erop dat je gesleept werd; dat besef laat je intrinsieke drijfveren zien. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `37:45`
 
 ## Verwant
-[[Nervous system]], [[Responsibility]], [[Control]], [[Rock bottom]], [[Habit]], [[Trauma]], [[Career]], [[Courage]], [[Hope]], [[Expectations]], [[Estrogen]], [[ADHD]], [[Inner compass]], [[Women's health]], [[Longevity]]
+[[Courage]], [[Jealousy]], [[Habit]], [[Career]], [[Relationship patterns]], [[Boundaries]], [[Menopause]], [[Discipline]], [[Motivation]], [[Women's health]], [[Temporal landmark]], [[Self-awareness]], [[Inner compass]], [[Change]], [[Rock bottom]]

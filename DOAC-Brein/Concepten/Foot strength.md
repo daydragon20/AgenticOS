@@ -42,4 +42,4 @@ afleveringen: 1
 - **Ochtend-voetroutine met bal**: Rol 60-90 seconden de voetzool over een bal. → Doe toe yoga: grote teen, vier tenen, spreiden en vooruit reiken. → Gebruik toe spacers overdag in schoenen met ruime teenbox. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `53:31`
 
 ## Verwant
-[[Step count]], [[Micro walk]], [[Depression]], [[Zero drop]], [[Soleus]], [[Cushioning]], [[Progressive overload]], [[Proprioception]], [[Orthotics]], [[Hallux rigidus]], [[Morton's neuroma]], [[Walking]], [[Plyometrics]], [[Dementia]], [[Plantar fasciitis]]
+[[Ankle mobility]], [[Cushioning]], [[Morton's neuroma]], [[Soleus]], [[Big toe mobility]], [[Zero drop]], [[Kinetic chain]], [[Plantar fasciitis]], [[Micro walk]], [[Step count]], [[Walking]], [[Bunion]], [[Hallux rigidus]], [[Toe box]], [[Orthotics]]

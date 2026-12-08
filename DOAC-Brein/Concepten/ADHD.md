@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 26
+afleveringen: 28
 ---
 # ADHD
 
-*Komt voor in 26 aflevering(en).*
+*Komt voor in 28 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vroege diagnose Asperger; hij is blij dat hij niet medicatie of speciale programma's kreeg. — [[0152 - Example The Dark Side Of Money & Fame]]
@@ -30,6 +30,7 @@ afleveringen: 26
 - Komisar ziet ADHD niet als stoornis maar als een stressreactie (vecht of vlucht) die wordt aangezwengeld door een te vroeg actieve amygdala. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]]
 - Dopamineregulatiestoornis met impulsiviteit, novelty-seeking en emotieregulatieproblemen die relaties beïnvloedt. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
 - Komt zowel door erfelijkheid, hoofdletsel als door overmatige afleiding; medicatie kan het brein beschermen. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- Heeft mogelijk een beloningstekort bij aanvang (minder dopaminereceptoren); verhoogt later verslavingsrisico. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]]
 
 ## Advies
 - **Als je iets vergeet of verprutst, maak het niet erger door jezelf te straffen.** — Zelfkastijding bovenop een slecht moment maakt het alleen zwaarder (zij vergat haar ADHD-medicatie in Frankrijk mee te nemen). — [[0181 - Maisie Williams The Painful Past Of A Game Of Thrones Star]] `1:44:25`
@@ -127,6 +128,8 @@ afleveringen: 26
 - In relaties verschuift dopamine naar de achtergrond en nemen beta-endorfine en gehechtheid over (van passionele naar companionate liefde); wie dopamine zoekt heeft theoretisch meer moeite met langetermijnrelaties. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `02:00:15`
 - ADHD is erfelijk, kan ontstaan door hoofdletsel (niet met het voorhoofd koppen) en door overmatige afleiding. Kinderen met medicatie hadden in een nieuwe studie grotere prefrontale hersenen; medicatie onthouden is volgens Amen als een bril onthouden, want een derde maakt de middelbare school niet af. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:13:09`
 - ADHD werd in 1910 beschreven en heette eerder minimale hersendisfunctie; nu zitten er acht tot tien kinderen per klas tegenover een of twee vroeger. Amen wijt het aan bewerkt voedsel, schermen, afgeleide ouders en onderwijs. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:15:11`
+- Kinderen met ADHD hebben meer kans op verslaving; een theorie is een beloningstekort: hun beloningspad reageert minder op beloning en ze hebben bij basislijn minder dopamine-D2-receptoren. ⚠️ — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `32:42`
+- Voor ADHD vond Haidt geen bewijs dat apparaten ADHD veroorzaken, maar wel dat ze de symptomen verergeren bij wie het al heeft; voor mensen met ADHD kan scrollen de paden naar succes blokkeren. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:23:09`
 
 ## Protocollen
 - **Meditatie voor ADHD (geluiden snel horen)**: Ga in een drukke kantine zitten → Luister naar zoveel mogelijk geluiden, zo snel mogelijk, zonder inhoud van gesprekken → Versnel (10 geluiden in 3 seconden) → Wacht tot de geest moe wordt en vanzelf rust — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `58:17`
@@ -135,4 +138,4 @@ afleveringen: 26
 - **Reageren op een ADHD-diagnose**: Ga met je partner naar een therapeut voor parent guidance → Onderzoek psychosociale stressoren thuis, op school en met vrienden → Overweeg medicatie pas na alles geprobeerd te hebben — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `07:59`
 
 ## Verwant
-[[Trauma]], [[Sleep]], [[Loneliness]], [[Depression]], [[Parenting]], [[Anxiety]], [[Dopamine]], [[Addiction]], [[Creativity]], [[Happiness]], [[Cortisol]], [[Purpose]], [[Social media]], [[Self-awareness]], [[Stress]]
+[[Trauma]], [[Loneliness]], [[Sleep]], [[Parenting]], [[Dopamine]], [[Depression]], [[Anxiety]], [[Addiction]], [[Self-awareness]], [[Social media]], [[Stress]], [[Happiness]], [[Creativity]], [[Cortisol]], [[Prefrontal cortex]]

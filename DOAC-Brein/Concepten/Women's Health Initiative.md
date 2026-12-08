@@ -20,4 +20,4 @@ afleveringen: 3
 - De Women's Health Initiative uit de vroege jaren 2000 werd verkeerd geinterpreteerd en leidde tot angst voor hormoontherapie; dezelfde auteurs publiceerden in 2025 dat deze therapie onder 70 jaar geen verhoogd risico op hart- en vaatziekten of beroerte geeft. Slechts 1,7% van de vrouwen die er recht op hebben krijgt het. ⚠️ — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `27:57`
 
 ## Verwant
-[[Estrogen]], [[Menopause]], [[Perimenopause]], [[Genitourinary syndrome of menopause]], [[Hormone replacement therapy]], [[Testosterone]], [[Sleep]], [[Sarcopenia]], [[Strength training]], [[Visceral fat]], [[Insulin resistance]], [[Muscle mass]], [[Protein]], [[Meditation]], [[Vitamin D]]
+[[Menopause]], [[Estrogen]], [[Perimenopause]], [[Genitourinary syndrome of menopause]], [[Testosterone]], [[Hormone replacement therapy]], [[Sleep]], [[Meditation]], [[Osteoporosis]], [[Creatine]], [[Inflammation]], [[Insulin resistance]], [[Muscle mass]], [[Menopause toolkit]], [[Vitamin D]]

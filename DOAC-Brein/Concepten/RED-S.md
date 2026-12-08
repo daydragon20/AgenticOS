@@ -16,4 +16,4 @@ afleveringen: 1
 - Een behouden cyclus tijdens zware training, reizen en stress laat zien dat een sporter robuust genoeg is om verder te progresseren; verdwijnt hij, dan is de totale belasting te hoog (te weinig eten of herstel). — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `32:43`
 
 ## Verwant
-[[Menstrual cycle]], [[Genitourinary syndrome of menopause]], [[Egg freezing]], [[Hormone replacement therapy]], [[Ovulation]], [[Hormonal contraception]], [[Amenorrhea]], [[Cold exposure]], [[Insulin resistance]], [[Estrogen]], [[Bone density]], [[Endometriosis]], [[Egg quality]], [[Inflammation]], [[PCOS]]
+[[Egg quality]], [[Menopause]], [[Hormonal contraception]], [[Genitourinary syndrome of menopause]], [[Bone density]], [[Inflammation]], [[PCOS]], [[Insulin resistance]], [[Ferritin]], [[Endometriosis]], [[Progesterone]], [[Ovulation]], [[Hormone replacement therapy]], [[Egg freezing]], [[Estrogen]]

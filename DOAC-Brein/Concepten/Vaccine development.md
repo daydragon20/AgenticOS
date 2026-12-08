@@ -15,4 +15,4 @@ afleveringen: 1
 - De vaccinstrategie was meerdere vaccins kopen, met een expert van buiten zoals Kate Bingham, en geld speelde geen rol. Zes vaccins werden gekocht en de eerste twee werkten uitstekend. — [[0121 - Matt Hancock Opens Up About His Affair, Mistakes & The Pandemic]] `1:05:49`
 
 ## Verwant
-[[Expertise vs representation]], [[Authenticity]], [[Leadership]], [[Decision-making under uncertainty]], [[Public communication]], [[Psychological safety]], [[Hindsight bias]], [[Accountability]], [[Stress]], [[Misinformation]], [[Empathy]], [[Dyslexia]], [[Herd immunity]], [[Elitism]]
+[[Misinformation]], [[Accountability]], [[Public communication]], [[Empathy]], [[Expertise vs representation]], [[Stress]], [[Psychological safety]], [[Elitism]], [[Hindsight bias]], [[Authenticity]], [[Dyslexia]], [[Leadership]], [[Herd immunity]], [[Decision-making under uncertainty]]

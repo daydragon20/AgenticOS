@@ -16,4 +16,4 @@ afleveringen: 2
 - Eeuwig leven is vooral ego van miljardairs: je neemt hulpbronnen van jongere generaties en de laatste levensjaren zijn het minst creatief en irreverent, terwijl nieuwe ideeën uit jonge, minder gevestigde mensen komen. Een samenleving van eeuwig levenden zou stagneren. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `46:58`
 
 ## Verwant
-[[Religion]], [[Simulation hypothesis]], [[Humanoid robot]], [[AI alignment]], [[Universal basic income]], [[Loyalty]], [[Longevity]], [[Technological singularity]], [[Narrow AI]], [[Superintelligence]], [[AI safety]], [[Geluk & welzijn]], [[Artificial general intelligence]], [[Informed consent]], [[Technological unemployment]]
+[[Simulation hypothesis]], [[Religion]], [[Artificial general intelligence]], [[AI alignment]], [[Informed consent]], [[Narrow AI]], [[Technological unemployment]], [[Existential risk]], [[Loyalty]], [[Universal basic income]], [[Bitcoin]], [[Black box]], [[Superintelligence]], [[Geluk & welzijn]], [[AI safety]]

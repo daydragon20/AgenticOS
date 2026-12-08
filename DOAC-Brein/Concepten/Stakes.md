@@ -14,4 +14,4 @@ afleveringen: 1
 - Hoe riskanter het advies (schoonheid, financiën, zakelijk), hoe sterker mensen leunen op de geloofwaardigheid van de bron; amusement is kwetsbaarder voor AI dan educatie, tenzij er echte stakes zijn. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `51:09`
 
 ## Verwant
-[[Value equation]], [[Incentives]], [[Market positioning]], [[Offer]], [[Persuasion]], [[Relationship]], [[Delegation]], [[Credibility]], [[Mental toughness]], [[Marketing]], [[Operant conditioning]], [[Unscalable work]], [[Long-term thinking]], [[Hiring]], [[Parenting]]
+[[Parenting]], [[Credibility]], [[Delegation]], [[Mental toughness]], [[Patience]], [[Long-term thinking]], [[Self-awareness]], [[Operant conditioning]], [[Product-market fit]], [[Decision-making]], [[Market positioning]], [[Subjective well-being]], [[Artificial intelligence]], [[Value equation]], [[Unscalable work]]

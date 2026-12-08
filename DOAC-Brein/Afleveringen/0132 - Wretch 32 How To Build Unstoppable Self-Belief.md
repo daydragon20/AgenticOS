@@ -151,3 +151,10 @@ Wretch 32 laat zien hoe obsessie met een roeping, uitgesproken uit nood en uit v
 
 ## Concepten
 [[Obsession]], [[Calling]], [[Resilience]], [[Self-worth]], [[Imposter syndrome]], [[Networking]], [[Mentorship]], [[Quality]], [[Legacy]], [[Consistency]], [[Work-life balance]], [[Fatherhood]], [[Fame]], [[Property]], [[Investing]], [[Mindset]], [[Gang violence]], [[Communication]], [[Entrepreneurship]], [[Presence]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Aanwezig bij je gezin]] *(5 afl.)*
+- [[Wees aanwezig in het moment]] *(3 afl.)*
+- [[Werk waar je trots op bent]] *(2 afl.)*
+- [[Kwaliteit boven kanaal]] *(2 afl.)*
+- [[Elke kamer binnenlopen met waarde]] *(2 afl.)*

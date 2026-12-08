@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Superintelligence
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - AI zonder bekende bovengrens aan intelligentie, snel en zelfverbeterend. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]]
 - Brians argument dat AI het vermogen geeft om werkelijkheid en biologie te engineeren, wat langer leven mogelijk maakt. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]]
 - AI die in vrijwel alles beter is dan mensen; Hinton verwacht dit binnen 10-20 jaar, mogelijk eerder of 50 jaar later. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 - Een systeem dat slimmer is dan alle mensen in alle domeinen; volgens de gast niet te voorspellen of te controleren. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
+- AI die op bijna alle fronten slimmer is dan mensen; Bengio wil het niet bouwen zonder wetenschappelijke consensus over veiligheid en maatschappelijke acceptatie. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]]
 - AI die beter is dan de beste mensen in alles, en ook sneller en goedkoper; kan ook robots aansturen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - Soares definieert het als AI die beter is dan de beste mens in elke mentale taak; Yampolskiy als een systeem dat slimmer is dan wij in alles of in elk nieuw domein kan leren. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]]
 - AI die veel slimmer is dan mensen; volgens Ladish het gevaarlijkste dat gebouwd kan worden en niet controleerbaar met de huidige kennis. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]]
@@ -47,6 +48,9 @@ afleveringen: 10
 - Trainen van modellen wordt elk jaar goedkoper. Op den duur kan één persoon op een laptop superintelligentie bouwen; het doel nu is tijd winnen (50 jaar in plaats van 5), niet permanent voorkomen. Wereldwijd monitoren acht de gast niet haalbaar. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `34:15`
 - Volgens de gast wil Altman mogelijk controle over de 'light cone' van het universum: alles wat licht kan bereiken. Worldcoin past bij macht over geld en biometrie. ⚠️ — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `45:08`
 - Perpetuele veiligheid voor een zichzelf verbeterend, interagerend superintelligent systeem is volgens de gast een onmogelijk probleem, geen moeilijk of NP-compleet probleem. Bewijzen dat het onmogelijk is, moet mensen ontmoedigen om geld te vragen voor een 'oplossing'. ⚠️ — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `51:22`
+- Brieven om te pauzeren (2023) en om geen superintelligentie te bouwen zonder wetenschappelijke consensus en maatschappelijke acceptatie (recent) hebben niet gewerkt tegen marktkrachten; publieke opinie kan wel het spel veranderen. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `27:15`
+- Mensen domineren dieren door coordinatie; ook AI-systemen gaan samenwerken, dus intelligentie levert macht op en die kan misbruikt worden door mensen of door de AI zelf. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `52:54`
+- Bengio zou een knop indrukken die de ontwikkeling van ongecontroleerde superintelligentie stopt, omdat mensen geen recht hebben anderen dat risico op te leggen; onschuldige AI zou hij laten doorgaan. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `54:29`
 - De gast zet de mediane kans (50 procent) op superintelligentie rond 2029, met mogelijke uitloop naar 2028 of tot ongeveer 10 jaar. Belangrijker dan het jaartal is het tempo van de trends. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `03:04`
 - AGI is vaag en volgens de gast zeker al min of meer bereikt (Claude Code als kleine medewerker); superintelligentie is scherper gedefinieerd als beter dan de beste mensen op alles, sneller en goedkoper. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `26:19`
 - Een brein is niet magisch: een digitaal systeem kan vergelijkbare functies uitvoeren, net zoals een vliegtuig vliegt zonder een vogel te zijn. Dat het nooit lukt vindt de gast onwaarschijnlijk. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `27:21`
@@ -76,4 +80,4 @@ afleveringen: 10
 - Als je een superintelligentie bouwt, is de mens niet meer de top-roofdier. Slimheid hangt samen met dogged streven naar doelen, dus een heel slimme AI zonder eigen doelen is moeilijk. Maak dat besluit niet blind. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:51:43`
 
 ## Verwant
-[[Existential risk]], [[AI alignment]], [[Universal basic income]], [[Recursive self-improvement]], [[Artificial intelligence]], [[AI safety]], [[Transhumanism]], [[AI regulation]], [[Technological unemployment]], [[Reward hacking]], [[Autonomous weapons]], [[Cybersecurity]], [[Geopolitics]], [[Large language model]], [[Longevity]]
+[[Existential risk]], [[AI alignment]], [[Universal basic income]], [[AI safety]], [[Recursive self-improvement]], [[Artificial intelligence]], [[AI regulation]], [[Transhumanism]], [[Technological unemployment]], [[Race dynamics]], [[Reward hacking]], [[Precautionary principle]], [[Autonomous weapons]], [[Geopolitics]], [[Large language model]]

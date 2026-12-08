@@ -20,4 +20,4 @@ afleveringen: 2
 - Goede leiders halen dingen uit hun bak in plaats van er steeds meer in te doen, zodat ze weinig dingen uitzonderlijk goed doen. Voorbeeld: Obama had dertig dezelfde pakken om een dagelijkse beslissing te schrappen. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `08:15`
 
 ## Verwant
-[[Career]], [[Default mode network]], [[Creativity]], [[Remote work]], [[Autonomy]], [[Corporate culture]], [[Social connection]], [[Childhood trauma]], [[Meaning and purpose]], [[Loneliness]], [[Affect]], [[Ego depletion]], [[Content moderation]], [[Team size]], [[Employee engagement]]
+[[Career]], [[Employee engagement]], [[Loneliness]], [[Social connection]], [[Remote work]], [[Burnout]], [[Childhood trauma]], [[Autonomy]], [[Regulation]], [[Corporate culture]], [[Ego depletion]], [[Content moderation]], [[Collective effervescence]], [[Team size]], [[Default mode network]]

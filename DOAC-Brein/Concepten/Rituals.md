@@ -16,4 +16,4 @@ afleveringen: 1
 - Rituelen en een eigen stam zijn nodig nu kerk en clubs minder belangrijk worden. Hij is thuis elke vrijdagavond voor het sabbatdiner. Consistentie is de sleutel en je kunt altijd nieuwe rituelen maken. — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `1:32:46`
 
 ## Verwant
-[[Customer empathy]], [[Execution]], [[Vulnerability]], [[Remote work]], [[Alpha]], [[Company culture]], [[Spiky profile]], [[Peer group]], [[Anti-fragility]], [[Carrière]], [[Prioritization]], [[Life's work]], [[Mentorship]], [[Loneliness]], [[Skill stacking]]
+[[Parenting]], [[Ikigai]], [[Accountability]], [[Execution]], [[Mentorship]], [[Alpha]], [[Hobby]], [[Mission-driven work]], [[Self-awareness]], [[Skill stacking]], [[Loneliness]], [[Competition]], [[Imposter syndrome]], [[Creator economy]], [[Prioritization]]

@@ -45,4 +45,4 @@ afleveringen: 3
 - Veel mensen leven in defensief geldbewustzijn (is er genoeg voor boodschappen); als je automatisch spaart en belegt, kom je op een punt dat je je daar niet meer druk over hoeft te maken. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:41:11`
 
 ## Verwant
-[[Marriage]], [[Prenup]], [[Opportunity cost]], [[Compound interest]], [[Target date fund]], [[Conscious spending plan]], [[Index fund]], [[Attachment style]], [[Work ethic]], [[Goal setting]], [[Habit]], [[Stalking]], [[Privilege]], [[Childhood trauma]], [[Authenticity]]
+[[Marriage]], [[Compound interest]], [[Prenup]], [[Index fund]], [[Target date fund]], [[Conscious spending plan]], [[Opportunity cost]], [[Habit]], [[Boundaries]], [[Immigrant mindset]], [[Consistency]], [[Career transition]], [[Attachment style]], [[Stalking]], [[Privilege]]

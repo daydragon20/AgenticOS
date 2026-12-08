@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 17
 ---
 # GLP-1
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Darmhormoon dat verzadiging geeft; kan via prebiotisch voedsel van nature worden geactiveerd. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]]
@@ -17,6 +17,10 @@ afleveringen: 13
 - Ozempic-achtige middelen onderdrukken eetlust maar leiden tot verlies van spiermassa als er geen kracht- en voedingsgedrag bij komt. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
 - Afslankmedicijnen als Wegovy/Ozempic lijken craving en alcoholgebruik te verminderen; placebogecontroleerde studies tonen dit. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]]
 - Hormoon dat vrijkomt na eten en de hongerdrang verandert; medicijnen als Ozempic brengen het tot supraphysiologische niveaus. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
+- Darmhormoon dat eetlust remt; volgens Bosworth te verhogen via gewichtsverlies, ketose, butyraat en allulose. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]]
+- Darmhormoon dat de hersenen vertelt dat je vol zit; doelwit van Ozempic-achtige medicijnen. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]]
+- Peptideklasse (semaglutide, tirzepatide, retatrutide) die maaglediging vertraagt en inname beperkt; het meest effectief voor gewichtsverlies en insulinegevoeligheid. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]]
+- Galloways pick als belangrijker technologie dan AI qua impact op levens en aandeelhouderswaarde. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]]
 - Afslankinjecties (Ozempic, Mounjaro) waarvan seksuele bijwerkingen bij vrouwen nauwelijks zijn onderzocht. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - Medicijnklasse (zoals Ozempic) die bloedsuiker verlaagt; de gast zegt dat de effecten op ketonen en GKI nog niet onderzocht zijn. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 - Hormoon dat honger onderdrukt; medicijnen als tirzepatide en retatrutide verhogen het enorm. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
@@ -27,6 +31,11 @@ afleveringen: 13
 - **Val af en houd het gewicht eraf als je overgewicht hebt.** — Zaadkwaliteit verbeterde alleen bij mannen die het gewicht eraf hielden. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:21:27`
 - **Combineer GLP-1 nooit als enige middel; pak hormonen, andere peptiden en leefstijl mee.** — Als monotherapie moet de dosis steeds hoger en plateau je; met meerdere instrumenten 'harmoniseer' je het orkest. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `1:16:22`
 - **Drink geen vloeibare calorieën zoals frisdrank, sap en smoothies.** — Ze geven grote glucose- en insulinepieken en maken hongeriger; blenden versnelt de opname. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:08:14`
+- **Verhoog GLP-1 natuurlijk.** — Overgewicht onderdrukt GLP-1; ketonen verminderen eetlust en verlangens. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:28:38`
+- **Gebruik GLP-1-medicijnen alleen als hulpmiddel met de laagste effectieve dosis, naast eiwit, vet en krachttraining.** — Het medicijn verlaagt cravings maar kost lean mass; je moet de eetgewoonten leren. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:33:37`
+- **Behoud spiermassa terwijl je afvalt met GLP-1: blijf weerstandstraining doen.** — Bij een groot calorietekort breekt het lichaam ook spier af, en spier is het metabool belangrijkste weefsel. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `43:36`
+- **Pas leefstijl aan terwijl je GLP-1 gebruikt, zodat je het gewicht behoudt na stoppen.** — Het middel verschuift de balans maar vervangt geen gedrag. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `1:02:18`
+- **Laat metabole problemen vroeg behandelen, voordat obesitas de hormonen beschadigt.** — Voorkomen is effectiever dan later een specialist nodig hebben; metabole ziekte ligt aan veel kwalen ten grondslag. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `1:10:01`
 - **Bespreek seksuele bijwerkingen van medicatie met je arts.** — Weten dat een medicijn de libido verlaagt voorkomt de conclusie dat je partner niet meer van je houdt. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `17:17`
 - **Laat je oogzenuwkop checken als je GLP-1 overweegt.** — Een structurele variant kan het risico op blindheid verhogen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:12:56`
 
@@ -59,10 +68,29 @@ afleveringen: 13
 - Ozempic (GLP-1) dempt eetlust en zorgt voor snel gewichtsverlies, maar dat is vooral spiermassa; zonder leren van gedragsverandering, kracht en voeding komt het gewicht terug. Het is een geweldig hulpmiddel bij ernstige obesitas, maar niet voor de 10 'ijdelheidskilo's'. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `50:36`
 - GLP-1-middelen (Wegovy, Ozempic) verminderen craving en alcoholgebruik; placebogecontroleerde, geblindeerde studies tonen een afname, wat wijst op een algemene reset van craving en eetlust. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `57:59`
 - Fruit of aardappel pureren of blenden verhoogt de opnamesnelheid, verandert de GLP-1- en insulinerespons en geeft een slechter resultaat; het is als een kraan die van druppelen naar vol open gaat. GLP-1-medicijnen als Ozempic verhogen GLP-1 tot niveaus die normaal nooit voorkomen. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:09:17`
+- Bosworth vindt vezels niet noodzakelijk voor een gezond microbioom; mensen met darmklachten verbeteren op carnivoor. Butyraat/bèta-hydroxybutyraat stimuleert GLP-1 en daar zorgt keto voor. ⚠️ — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:03:11`
+- GLP-1-medicijnen zijn krachtig en horen kortdurend en met mate; ze verhogen niet de natuurlijke productie. Bosworth wil mensen eerst in ketose en gebruikt dan minimale dosis. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:27:05`
+- Een koolhydraatarme maaltijd verhoogt GLP-1 drie keer zo sterk als een koolhydraatrijke; bij mensen met obesitas blijft GLP-1 na koolhydraten achter, waardoor ze minder snel vol zijn. ⚠️ — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:24:16`
+- In de STEP-5-studie kwam ongeveer 40% van het gewichtsverlies met GLP-1-medicijnen uit vetvrije massa (spier en bot), per 6 pond vet 4 pond lean mass. Na stoppen (ongeveer 69% in het VK binnen twee jaar) komt vet terug maar spier en bot niet. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:26:22`
+- Een recente studie meldde dat suïcidale gedachten bij starters op de medicijnen verdubbelen en depressie verdrievoudigt. Cravings voor alles nemen af, ook voor beweging en hobby's. ⚠️ — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:31:01`
+- Botverlies bij GLP-1 is volgens Bikman waarschijnlijk een artefact van ondervoeding en minder bewegen, niet van een directe aanval van het medicijn op bot. ⚠️ — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:35:10`
+- Een tirzepatide-vial van een kwalitatief goede 503A-apotheek (met niacinamide) kan gedoseerd worden in micro-doses over de week, terwijl de Lilly-pen een vaste wekelijkse dosis levert. Veel patiënten krijgen aan het einde van de week hun honger terug, of worden ziek van de grote dosis; kleinere doses verdelen dat. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `30:05`
+- Volgens Tatem schakelen Lilly en Novo Nordisk de FDA in tegen compounding-apotheken in plaats van langdurige rechtszaken te voeren, waardoor de belastingbetaler de handhaving betaalt. FDA-baas Makary tweette vaker over het aanpakken van gecompoundeerde GLP-1 dan over diabetes of hartziekte. ⚠️ — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `31:42`
+- GLP-1-medicijnen zijn de beste peptiden voor insulinegevoeligheid: ze vertragen de maaglediging, de glucose piekt minder, en de insulinegevoeligheid stijgt. Peptiden die groeihormoon of IGF-1 verhogen kunnen juist serumglucose verhogen. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `38:22`
+- Bij snel afvallen met GLP-1 gaat het lichaam in catabolisme en breekt het ook spier af; spier is het metabool belangrijkste weefsel. Weerstandstraining met testosteron is nu de beste manier om spier te behouden, maar dat past niet bij mannen met kinderwens, want testosteron schakelt vruchtbaarheid uit. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `43:36`
+- Retatrutide is de eerste drievoudige agonist (GLP-1, GIP en glucagon). De glucagon-activatie geeft de beste leververbetering ooit gezien, naast sterk gewichtsverlies. Het wordt al ± 2 jaar via research-use-only-sites gebruikt en is in bodybuilding de standaard geworden bij cutten. ⚠️ — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `54:28`
+- Na stoppen met GLP-1 komt het gewicht terug als je niets anders verandert. Met leefstijlverandering komt een deel terug; mogelijk kun je met een veel lagere dosis het gewicht behouden. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `1:02:18`
+- Tatem verwacht dat retatrutide 20-25% van het lichaamsgewicht in korte tijd kan laten verliezen en 'de Ferrari van de GLP-1' wordt, en een 'trillion-dollar drug' wordt; Lilly houdt het patent en zal het handhaven. ⚠️ — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `1:03:21`
+- Metabole ziekte is de grootste boosdoener van de gezondheidszorg: hartziekte, slechte doorbloeding, erectiestoornissen en kanker hangen ermee samen. Vroeg GLP-1-peptiden voor beginnend overgewicht kan dit mogelijk voorkomen. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `1:10:01`
+- Galloway vindt GLP-1 een belangrijkere technologie dan AI qua impact op levens en aandeelhouderswaarde. ⚠️ — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:26:13`
 - Over seksuele bijwerkingen van GLP-1's bij vrouwen is geen gepubliceerd onderzoek; in een eigen enquete (1.000 vrouwen, nog niet gepubliceerd) meldde ongeveer 25% seksuele effecten, waarvan de helft negatief en een kwart positief. ⚠️ — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `17:34`
 - GLP-1-medicijnen verhogen het hormoon duizendvoudig en onderdrukken honger en mogelijk ontsteking; retatrutide (GLP-1, glucagon en GIP) gaf in fase 3 ongeveer een derde gewichtsverlies; risico's zijn apathie en bij een structurele afwijking van de oogzenuw mogelijk slechtziendheid. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:05:09`
 - Bij een vriendin met chronische vermoeidheid hielp microdosering tirzepatide (eens per 10 dagen) energie en ontstekingsmarkers; dit is anekdotisch en niet door RCT's gedekt. ⚠️ — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:05:40`
 - Bij GLP-1-gebruik is een oogscan van de oogzenuwkop (eye pressure/optische zenuw) verstandig; de claim dat GLP-1 veel mensen blind maakt is volgens Huberman overdreven. ⚠️ — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:10:21`
 
+## Protocollen
+- **GLP-1-medicijn als hulpmiddel**: Gebruik de laagste effectieve dosis → Pas macronutriënten toe: koolhydraten beperken, eiwit en vet prioriteit → Til gewichten → Verlaag de dosis en stop ten slotte — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `2:33:37`
+- **Gecompoundeerde tirzepatide-vial met microdosering**: Trek de gewenste dosis op met een kleine spuit uit de vial → Verdeel de wekelijkse dosis in meerdere kleine doses door de week in plaats van één grote → Pas de dosis aan op honger en bijwerkingen onder begeleiding van een arts — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `30:38`
+
 ## Verwant
-[[Sleep]], [[Ultra-processed food]], [[Exercise]], [[Insulin resistance]], [[Obesity]], [[Dopamine]], [[Longevity]], [[Cortisol]], [[Fasting]], [[Protein]], [[Mitochondria]], [[Circadian rhythm]], [[Gut microbiome]], [[Semaglutide]], [[Type 2 diabetes]]
+[[Insulin resistance]], [[Sleep]], [[Ultra-processed food]], [[Exercise]], [[Circadian rhythm]], [[Fasting]], [[Insulin]], [[Obesity]], [[Longevity]], [[Mitochondria]], [[Protein]], [[Gut microbiome]], [[Dopamine]], [[Cortisol]], [[Muscle mass]]

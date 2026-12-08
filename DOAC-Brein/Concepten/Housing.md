@@ -34,4 +34,4 @@ afleveringen: 4
 - De drie grote leugens van Amerika: elk diploma leidt tot een goede baan, een huis kopen is de Amerikaanse droom en moet al je vermogen zijn, en Social Security zorgt eerlijk voor je op oudere leeftijd (het geld is uitgegeven, dus het gaat failliet). — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `1:46:28`
 
 ## Verwant
-[[Compound interest]], [[Debt]], [[Artificial intelligence]], [[Investing]], [[Happiness]], [[Index fund]], [[Inflation]], [[Risk]], [[Inequality]], [[Cryptocurrency]], [[Gender roles]], [[Identity spending]], [[Budget]], [[Automatic investing]], [[Financial independence]]
+[[Compound interest]], [[Debt]], [[Artificial intelligence]], [[Investing]], [[Index fund]], [[Happiness]], [[Cryptocurrency]], [[Inflation]], [[Inequality]], [[Risk]], [[Generosity]], [[Automatic investing]], [[Diversification]], [[Identity spending]], [[Financial independence]]

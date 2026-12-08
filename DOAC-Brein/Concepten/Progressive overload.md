@@ -51,4 +51,4 @@ afleveringen: 8
 - **Spieropbouw per week**: Kies spiergroepen (schouders, lats, bil, adductoren, kern). → Doe ongeveer 10 sets per spiergroep per week. → Eindig 1-3 herhalingen voor falen. → Train 3-4 dagen, wissel boven- en onderlichaam. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `36:28`
 
 ## Verwant
-[[Creatine]], [[Protein]], [[Sleep]], [[Intermittent fasting]], [[Vitamin D]], [[Recovery]], [[Caffeine]], [[Sarcopenia]], [[Grip strength]], [[Longevity]], [[Melatonin]], [[VO2 max]], [[Fall prevention]], [[Hypertrophy]], [[Motivation]]
+[[Creatine]], [[Protein]], [[Sleep]], [[Vitamin D]], [[Intermittent fasting]], [[Recovery]], [[Caffeine]], [[Sarcopenia]], [[Melatonin]], [[VO2 max]], [[Grip strength]], [[Fall prevention]], [[Longevity]], [[Motivation]], [[Hypertrophy]]

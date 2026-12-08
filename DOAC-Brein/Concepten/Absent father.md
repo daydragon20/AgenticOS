@@ -17,4 +17,4 @@ afleveringen: 2
 - Gabor Maté: kinderen zijn narcisten en denken dat alles over hen gaat, dus als een vader vertrekt, denken ze dat het om hen draait. — [[0238 - Josh Peck The Drake & Josh Child Star Opens Up + Shares The Truth Behind]] `1:04:02`
 
 ## Verwant
-[[Sobriety]], [[Therapy]], [[Attachment style]], [[Humor]], [[Gradual change]], [[Self-esteem]], [[Service]], [[Forgiveness]], [[Numbing]], [[Emotional eating]], [[Rejection]], [[Grief]], [[Action]], [[Addiction]], [[Alcoholics Anonymous]]
+[[Sobriety]], [[Therapy]], [[Emotional eating]], [[Attachment style]], [[Humor]], [[Cause and effect]], [[Service]], [[Alcoholics Anonymous]], [[Numbing]], [[Action]], [[Rejection]], [[Fatherhood]], [[Self-esteem]], [[Addiction]], [[Forgiveness]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Mensen met een hoge omega-3 index (8% of meer) leven gemiddeld ± 5 jaar langer dan mensen met een lage index (4% of minder); het Amerikaanse gemiddelde is ± 5%. Rokers met een hoge index hadden hetzelfde sterfterisico als niet-rokers met een lage index; een lage omega-3 index is dus qua sterfte even schadelijk als roken. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:29:14`
 
 ## Verwant
-[[Vitamin K]], [[Lifespan]], [[DNA damage]], [[Sulforaphane]], [[Muscle protein synthesis]], [[Amyloid]], [[Veganism]], [[BDNF]], [[Growth hormone]], [[Mitochondria]], [[Lactate]], [[Cognition]], [[Multivitamin]], [[Glutathione]], [[Ketosis]]
+[[APOE4]], [[Sauna]], [[Veganism]], [[Traumatic brain injury]], [[Mitophagy]], [[DNA damage]], [[Bisphenol A]], [[Folate]], [[Causation]], [[Mitochondria]], [[Pregnancy]], [[Pesticides]], [[Neuroplasticity]], [[Beta-hydroxybutyrate]], [[Resistance training]]

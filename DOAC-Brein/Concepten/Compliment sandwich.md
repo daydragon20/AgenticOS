@@ -16,4 +16,4 @@ afleveringen: 1
 - **Het seksgesprek met je partner**: Kies een ontspannen moment buiten de slaapkamer of na seks. → Begin met een compliment over de seks die jullie hebben. → Noem één specifieke wens en vraag of jullie dat vaker kunnen doen. → Laat beiden hun ideale seksessie beschrijven. → Verwacht ongeveer drie minuten ongemak en blijf in gesprek. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `16:05`
 
 ## Verwant
-[[Monogamy]], [[Dopamine]], [[Spontaneous desire]], [[Consent]], [[Relationship]], [[Body image]], [[Honeymoon phase]], [[Sexual confidence]], [[Otherness]], [[Porn]], [[Sex drive]], [[Dating]], [[Performance anxiety]], [[Parenting]], [[Vibrator]]
+[[Parenting]], [[Infidelity]], [[Performance anxiety]], [[Childhood experiences]], [[Menopause]], [[Sensate focus]], [[Otherness]], [[Honeymoon phase]], [[Initiation]], [[Vibrator]], [[Consent]], [[Sexual confidence]], [[Sexless relationship]], [[Spontaneous desire]], [[Foreplay]]

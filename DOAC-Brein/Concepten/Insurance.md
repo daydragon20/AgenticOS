@@ -14,4 +14,4 @@ afleveringen: 2
 - Als Iran de wereldhandel wil verstoren, kan het via zijn bondgenoten willekeurig aanvallen. Dat tast het vertrouwen aan waarop verzekering van scheepvaart rust; zonder verzekering stopt de scheepvaart. Jiang noemt dit de 'madman theory' en zegt het geen voorspelling te vinden omdat hij de binnenlandse Iraanse politiek niet kent. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `41:53`
 
 ## Verwant
-[[Breathwork]], [[Social isolation]], [[Toxins]], [[Blue zones]], [[Sodium]], [[Biomarkers]], [[Strength training]], [[Purpose]], [[Habit]], [[Testosterone]], [[MTHFR]], [[Insulin resistance]], [[Life expectancy]], [[ADHD]], [[Migraine]]
+[[Sodium]], [[Catecholamine]], [[Habit]], [[Glycemic profile]], [[Omega-3]], [[SHBG]], [[Toxins]], [[Homocysteine]], [[Loneliness]], [[Inflammation]], [[Testosterone]], [[Methylation]], [[Insulin resistance]], [[Biomarkers]], [[MTHFR]]

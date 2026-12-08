@@ -19,4 +19,4 @@ afleveringen: 1
 - Freedivers benutten vrijwel alle longruimte en hebben daardoor enorme borstkassen; een gemiddeld mens gebruikt ongeveer 10 procent van het middenrif of minder. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `1:02:13`
 
 ## Verwant
-[[Breathwork]], [[Autoimmune disease]], [[Asthma]], [[Email apnea]], [[Cognitive performance]], [[CO2 tolerance]], [[Industrial food]], [[Sympathetic nervous system]], [[Diaphragmatic breathing]], [[ADHD]], [[Nasal breathing]], [[Mouth breathing]], [[Carbon dioxide]], [[BOLT score]], [[Longevity]]
+[[Respiratory sinus arrhythmia]], [[BOLT score]], [[CO2 tolerance]], [[Asthma]], [[Sympathetic nervous system]], [[Stress]], [[Parasympathetic nervous system]], [[Nitric oxide]], [[Sleep apnea]], [[Lung capacity]], [[Vagus nerve]], [[Nasal breathing]], [[Autoimmune disease]], [[Posture]], [[ADHD]]

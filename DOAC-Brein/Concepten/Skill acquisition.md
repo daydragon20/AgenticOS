@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Skill acquisition
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vaardigheden verwerven is volgens Bilyeu wat het leven is en wat een mens zowel hardwired wil als dient. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]]
 - Snel een nieuwe vaardigheid leren door een concreet doel, deconstructie en gerichte oefening. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
 - Doe een enorm volume herhalingen, analyseer de top 10% en verbeter de volgende ronde. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
 - Het opbouwen van echte, diepe vaardigheden (liefst twee of drie die je later combineert) als belangrijkste doel in je 20s. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]]
+- Vaardigheden aanleren die inkomen verhogen is de hoofdhefboom; investeren komt daarna. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]]
 
 ## Advies
 - **Geloof en beslis dat je door inspanning beter kunt worden.** — Het brengt je gedrag in lijn met leren en geeft houvast als je je beperkt voelt. — [[0146 - Tom Bilyeu From Broke & Sleeping On The Floor To A $1 Billion Business]] `02:03`
@@ -21,6 +22,10 @@ afleveringen: 5
 - **Leer nieuwe vaardigheden met 100 herhalingen en bekijk telkens de top 10%.** — Procedurele kennis komt van volume plus feedback. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:08:26`
 - **Kies in je 20s voor echte vaardigheden boven geld, reputatie of roem.** — Met combinaties van unieke vaardigheden kun je op je 30e iets creëren dat niemand heeft bedacht. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `20:24`
 - **Neem de baan bij de startup voor 30.000 in plaats van de bankbaan voor 150.000 als je moet kiezen.** — Je leert veel meer en hebt later meer opties. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `21:28`
+- **Richt je op één interesse en ga er volledig op in.** — Obsessie met één ding bouwt bewijs en vertrouwen op. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `16:36`
+- **Gebruik een AI-platform om een persoonlijk leerplan voor je inkomensdoel te maken.** — Vaardigheden leiden tot meer inkomen, wat jouw hefboom is. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:15:20`
+- **Leer te leren en pas je aan; erken wat je niet weet.** — Niemand kan 2040 voorspellen; aanpassingsvermogen is je hedge. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:23:35`
+- **Verbeter je zwakke punten in plaats van excuses te maken.** — Succesvolle mensen beperken excuses. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:29:44`
 
 ## Inzichten
 - Communiceren is een leerbare vaardigheid, ook al neemt het af door schermen. Veel topsprekers hebben het geoefend. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:40:21`
@@ -44,12 +49,18 @@ afleveringen: 5
 - Op YouTube zagen ze dat video's met proof, promise, plan het best deden, daarna kwamen picture en pain erbij; je kunt meerdere vakjes afvinken met één zin. Dat is het verschil tussen een video met 10.000 en een miljoen views. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:42:29`
 - In de eerste levensfase moet je niet zoeken naar geld of reputatie, maar naar echte, diepe vaardigheden; twee of drie daarvan laten je op je 30e iets unieks combineren. Vaardigheden zijn het goud van de 21e eeuw. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `20:24`
 - Wie door geld wordt gedreven loopt vast; Steve Jobs wilde mooie technologie maken, werd daardoor ook rijk en gaf niet om geld. Het geld komt als je de vaardigheden jong opbouwt en dan een eigen bedrijf start. ⚠️ — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `23:01`
+- Ga volledig in op één interesse in plaats van twaalf; sociale media maakt het nu makkelijker dan ooit om iets daarvan te bouwen. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `16:36`
+- Het belangrijkste financiële inzicht: geld doet ertoe, dus besteed je tijd aan vaardigheden die geld opleveren; besparen heeft een bodem, inkomen groeien niet. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:15:20`
+- Vóór een miljoen op de bank is passief inkomen een afleiding: 8% op 60.000 maakt je niet vrij; groei je inkomen met vaardigheden. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:20:00`
+- In een wereld met AI is de enige hefboom leren en je aanpassen; je moet bereid zijn toe te geven wat je niet weet en het ongemak van nieuwe termen te doorstaan. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:23:35`
+- Ze dacht dat succesvolle mensen een geniaal gen hadden; ze worstelde met getallen onthouden, ontdekte dat iedereen zo'n zwak punt heeft en dat succesvolle mensen het aanpakken of negeren. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:28:42`
 
 ## Protocollen
 - **Vijf stappen om snel een vaardigheid te leren**: Kies een klein concreet doel dat je écht belangrijk vindt → Focus op één vaardigheid tegelijk → Definieer het doelprestatieniveau → Ontleed de vaardigheid in subvaardigheden en kies wat eerst → Doe net genoeg onderzoek, verwijder drempels en oefen veel en snel (kwantiteit boven perfectie) → Leg je vooraf vast op 20 uur, ca. 40 minuten per dag — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:44:30`
 - **Snel leren zoals een consultant**: Vind vijf experts via de eerste expert → Interview ze en noteer alles → Categoriseer de ruwe notities → Destilleer tot kernwaarheden → Leid af wat goed eruitziet, wat de problemen en oplossingen zijn — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `1:18:48`
 - **Volume en top-10%-lus**: Doe 100 herhalingen → Kijk naar de top 10% → Noteer wat daar anders was → Doe dat bij de volgende 100 → Herhaal tot je checklist klopt — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:08:26`
 - **Je levenstaak zoeken**: Voel urgentie: besef dat je over vijf jaar echt vast zit als je zo doorgaat → Besteed minder aandacht aan wat anderen zeggen en doen → Graaf in je vroegste fascinaties (2-5 jaar) en ook in wat je haat → Reverse-engineer succesvolle mensen om hun lijn te zien → Probeer verschillende dingen als avontuur binnen de algemene richting → Bouw echte vaardigheden en blijf bij één ding — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `05:42`
+- **AI-leerplan voor meer inkomen**: Geef een AI je vaardigheden, interesses en huidige baan. → Noem je doel (bijvoorbeeld +100.000 in 12 maanden). → Vraag naar specifieke vaardigheden en een weekprogramma bij twee uur per dag. → Volg het plan en toon vaardigheden. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:15:53`
 
 ## Verwant
-[[Career]], [[Parenting]], [[Social media]], [[Motivation]], [[Entrepreneurship]], [[Happiness]], [[Resilience]], [[Mental health]], [[Storytelling]], [[Focus]], [[Hedonic adaptation]], [[Habit]], [[Personal brand]], [[Comparison]], [[Growth mindset]]
+[[Parenting]], [[Career]], [[Motivation]], [[Social media]], [[Resilience]], [[Happiness]], [[Mental health]], [[Communication]], [[Entrepreneurship]], [[Storytelling]], [[Focus]], [[Hiring]], [[Habit]], [[Leadership]], [[Personal brand]]

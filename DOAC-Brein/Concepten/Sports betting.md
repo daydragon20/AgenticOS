@@ -17,4 +17,4 @@ afleveringen: 1
 - Wedplatforms tonen boost-prompts en korte 'timeouts' die je met een klik opheft; een groot deel van jonge mannen kan er niet verantwoord mee omgaan. Hij verwacht een regelgevende terugslag. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `1:34:25`
 
 ## Verwant
-[[Housing market]], [[Labor market AI impact]], [[Cost of capital]], [[Yield curve]], [[Open-weight model]], [[Credit spread]], [[Recession]], [[Diversification]], [[Price discovery]], [[Retirement savings rate]], [[Means testing]], [[Circular financing]], [[Reserve currency]], [[Europe economy]], [[Learning]]
+[[Hyperscaler]], [[Kessler effect]], [[Retirement savings rate]], [[Diversification]], [[Means testing]], [[Nvidia]], [[AI capex boom]], [[Cost of capital]], [[PEG ratio]], [[Credit spread]], [[Circular financing]], [[Recession]], [[Price discovery]], [[Entitlement spending]], [[Healthcare stocks]]

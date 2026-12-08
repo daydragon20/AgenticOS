@@ -17,4 +17,4 @@ afleveringen: 1
 - AI heeft twee superkrachten: afleiding (zoals TikTok) en hyper-creativiteit; de meeste mensen lopen de marathon met aan elkaar gebonden schoenen. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]] `21:52`
 
 ## Verwant
-[[Hypernovelty]], [[Complex systems]], [[Job displacement]], [[Moat]], [[Lifelong learning]], [[Meaning]], [[Misalignment]], [[Singularity]], [[Prototyping]], [[Autonomous weapons]], [[Vibe coding]], [[High agency]], [[Authenticity]], [[Universal basic income]], [[One-on-one tutoring]]
+[[Meaning]], [[AGI]], [[Complex systems]], [[Containment]], [[Authenticity]], [[Autonomous weapons]], [[Collective action problem]], [[Hypernovelty]], [[Emergence]], [[One-on-one tutoring]], [[Misalignment]], [[Universal basic income]], [[Job displacement]], [[Distribution]], [[Lifelong learning]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Een calorie is geen calorie: de calorie-hypothese klopt niet omdat mitochondriën geen bomcalorimeters zijn. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:35:57`
 
 ## Verwant
-[[Confirmation bias]], [[Psychedelics]], [[Dopamine]], [[Serotonin]], [[ATP]], [[Oxytocin]], [[Sugar]], [[Exercise]], [[Metabolic Matrix]], [[Vaccines]], [[Non-nutritive sweetener]], [[Loneliness]], [[Ultra-processed food]], [[Amygdala]], [[Fructose]]
+[[Reactive oxygen species]], [[Non-nutritive sweetener]], [[Psychedelics]], [[Omega-3]], [[APOE4]], [[Stress]], [[Metabolic Matrix]], [[Loneliness]], [[Oxytocin]], [[Vagus nerve]], [[Confirmation bias]], [[Fructose]], [[Mitochondria]], [[ATP]], [[Amygdala]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 29
+afleveringen: 30
 ---
 # Self-worth
 
-*Komt voor in 29 aflevering(en).*
+*Komt voor in 30 aflevering(en).*
 
 ## Hoe gasten het zien
 - Wie zichzelf niet waardig vindt, zoekt geluk bij anderen en blijft ontevreden in relaties. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -160,6 +160,8 @@ afleveringen: 29
 - Race beleef je in de VS anders dan in Londen; Emma is dankbaar dat ze in Londen opgroeide met een ander gevoel over zichzelf. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:39:28`
 - Minder geven om wat anderen denken komt bij Emma uit hoge eigenwaarde: wat zij van zichzelf vindt weegt zwaarder dan andermans mening. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:41:02`
 - Zich zeer geliefd voelen door familie en partner geeft Emma een enorme capaciteit om te geven en te leren; ze voelt zich veilig om risico's te nemen. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `02:03:20`
+- De grootste drug is niet cocaine maar problemen: mensen verbinden door problemen te vergelijken en gebruiken problemen als verklaring waarom ze niet genoeg zijn. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `58:33`
+- Diepste angst is niet genoeg te zijn en daardoor niet geliefd te worden; mensen verzinnen een verhaal om dat te vermijden. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `58:33`
 - Hij noemt zichzelf niet geweldig; hij gelooft dat iedereen hetzelfde potentieel heeft en dat sommigen er door omstandigheden van beroofd worden. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:11:45`
 - Zelfwaarde: ken je marktwaarde in je peer-groep, zoals een running back weet welke contracten bij zijn positie horen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:18:30`
 - Als je geen hoge zelfwaarde voelt, mag je desnoods tegen jezelf liegen; je brein is niet zo slim als je denkt en jij bepaalt je zelfwaarde. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:19:34`
@@ -171,4 +173,4 @@ afleveringen: 29
 - **Lijst voor zelfwaarde buiten werk**: Maak twee kolommen → Kolom 1: wat anderen het meest waarderen aan je, los van werk → Kolom 2: wat jij aan jezelf waardeert dat anderen niet zien → Zoek kleine dingen (humor, kalm blijven, opletten op je partner) → Let vaker op deze gebieden — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:08:50`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Addiction]], [[Leadership]], [[Relationships]], [[Authenticity]], [[Work-life balance]], [[Social media]], [[Creativity]], [[Grief]], [[Therapy]], [[Communication]], [[Exercise]], [[Trauma]], [[Entrepreneurship]]
+[[Resilience]], [[Addiction]], [[Leadership]], [[Parenting]], [[Social media]], [[Relationships]], [[Creativity]], [[Work-life balance]], [[Authenticity]], [[Therapy]], [[Exercise]], [[Grief]], [[Communication]], [[Trauma]], [[Entrepreneurship]]

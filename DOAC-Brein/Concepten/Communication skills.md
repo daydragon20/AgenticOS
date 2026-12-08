@@ -42,4 +42,4 @@ afleveringen: 4
 - Culturele context bepaalt wat werkt: Amerikaanse motivatietoon valt slecht in sceptisch Australie en Vinhs accent-grap faalde in Azie. Onderzoek de normen vooraf; fouten maken is hoe je leert. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:48:05`
 
 ## Verwant
-[[Habit]], [[Self-awareness]], [[Storytelling]], [[Audience building]], [[Vulnerability]], [[Autonomy]], [[Networking]], [[Cold outreach]], [[Team building]], [[Quality standards]], [[Authenticity]], [[Monetization]], [[Compound interest]], [[Consistency]], [[Journaling]]
+[[Habit]], [[Self-awareness]], [[Storytelling]], [[Compound interest]], [[Reach versus depth]], [[Consistency]], [[Journaling]], [[Vulnerability]], [[Quality standards]], [[Authenticity]], [[Team building]], [[Autonomy]], [[Audience building]], [[Networking]], [[Sponsorship]]

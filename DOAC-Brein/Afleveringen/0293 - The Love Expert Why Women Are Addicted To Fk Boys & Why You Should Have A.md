@@ -228,3 +228,17 @@ Mensen denken te weten wat ze willen in een partner, maar vallen op de vonk (che
 
 ## Concepten
 [[Attachment style]], [[Anxious-avoidant loop]], [[Secure attachment]], [[Deactivating strategies]], [[Protest behavior]], [[Negativity bias]], [[Partial reward schedule]], [[Flooding]], [[Optimal stopping]], [[Maximizer]], [[Romanticizer]], [[Hesitator]], [[Digital body language]], [[Vulnerability]], [[Hedonic adaptation]], [[Post-date eight]], [[Relationshopping]], [[Pet peeve vs deal breaker]], [[Conflict resolution]], [[Decide, don't slide]], [[Dating environment]], [[Authenticity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Partner die je aanvult]] *(9 afl.)*
+- [[Bewust rust nemen]] *(9 afl.)*
+- [[Apps plus echte ontmoetingen]] *(5 afl.)*
+- [[Pauze nemen bij opwinding]] *(4 afl.)*
+- [[Veilig gehechte partner]] *(4 afl.)*
+- [[Duidelijk vragen wat je nodig hebt]] *(2 afl.)*
+- [[Verhalen naast cijfers gebruiken]] *(3 afl.)*
+- [[Geen perfectie of checklist]] *(2 afl.)*
+- [[Geloofstypen corrigeren]] *(2 afl.)*
+- [[Daten en tegenstrijdige neigingen]] *(2 afl.)*
+- [[Telefoon op tafel remt diepgang]] *(2 afl.)*
+- [[Biologische klok geen reden]] *(2 afl.)*

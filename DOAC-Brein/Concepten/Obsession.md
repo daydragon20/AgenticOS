@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Obsession
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een allesoverheersende roeping die hem beter en hongeriger maakte, maar waarbij 'iedereen op de tweede plaats' kwam. — [[0132 - Wretch 32 How To Build Unstoppable Self-Belief]]
@@ -15,6 +15,7 @@ afleveringen: 8
 - Obsessie is niet interesse; geobsedeerde mensen presteren het best en onthouden zonder moeite alles over hun onderwerp. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]
 - MrBeast noemt zijn vermogen om eindeloos over één ding na te denken zijn superkracht; langdurig op één onderwerp zitten is voor hem makkelijker dan constant schakelen. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
 - Obsessie als drijvende kracht die je laat blijven bonken tot de blokkade wijkt; Bartlett noemt het kenmerkend voor Fallon. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
+- Een obsessie of passie geeft richting en uithoudingsvermogen, maar de reis ernaartoe is rommelig en vraagt offers. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]]
 
 ## Advies
 - **Beoordeel of je gedreven wordt door onzekerheid in plaats van door wat je echt wilt.** — Onzekerheid kan je naar iets sturen dat je ongelukkig maakt. — [[0143 - The Man Who Coached Michael Jordan AND Kobe Bryant To WIN! Tim Grover]] `52:06`
@@ -54,6 +55,9 @@ afleveringen: 8
 - Na de Crohn-diagnose op zijn 15e viel hij van ± 190 naar 139 pond en stopte hij met honkbal; daarna ging alles op YouTube. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `13:33`
 - Hij keek naar SNL met zijn gezin op een van de eerste videorecorders, bestudeerde sketches telkens opnieuw en sloeg uitjes af om live te kijken; zijn obsessie leidde hem. — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `34:19`
 - Hij kon zich geen alternatief voorstellen zonder SNL; hij had het op een andere manier (extra, achtergrond) geforceerd. Bartlett merkt op dat het ontbreken van een plan B opvalt. ⚠️ — [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]] `44:47`
+- Een kleine opmerking van een CFO ('wat doe jij hier eigenlijk?') veranderde Pearlmans loopbaan: kleine, terloopse momenten kunnen iemands koers verleggen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `24:14`
+- Passie, ongeacht het onderwerp, maakt iemand fascinerend; de lijn naar de top is rommelig en vraagt dat je beslist of de afweging het waard is. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:04:03`
+- Pearlman heeft inzicht gekregen dat zijn passie hem definitie geeft; hij voelt zich 'de loterij gewonnen' en leeft met de gedachte dat hij morgen kan sterven, wat dankbaarheid brengt. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:05:06`
 
 ## Verwant
-[[Mentorship]], [[Communication]], [[Resilience]], [[Entrepreneurship]], [[Mental health]], [[Burnout]], [[Networking]], [[Work-life balance]], [[Imposter syndrome]], [[Mindset]], [[Focus]], [[Creativity]], [[Comfort zone]], [[Longevity]], [[Parenting]]
+[[Mentorship]], [[Resilience]], [[Communication]], [[Entrepreneurship]], [[Mental health]], [[Burnout]], [[Imposter syndrome]], [[Work-life balance]], [[Networking]], [[Mindset]], [[Focus]], [[Comfort zone]], [[Creativity]], [[Parenting]], [[Longevity]]

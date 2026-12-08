@@ -13,4 +13,4 @@ afleveringen: 1
 - Anonimiteit online laat ook beschaafde mensen zich verschrikkelijk gedragen; zolang accounts niet geverifieerd worden en er geen gevolgen zijn, zal trollen niet stoppen. Een enkele negatieve reactie kan je al uit balans brengen. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `38:52`
 
 ## Verwant
-[[Self-fulfilling prophecy]], [[Journey vs destination]], [[Building blocks]], [[Relationship]], [[Fame]], [[Mindfulness]], [[Altruism]], [[Couples therapy]], [[Failure]], [[Panic attack]], [[Risk management]], [[Human connection]], [[Skill]], [[Education system]], [[Urban living]]
+[[Jealousy]], [[Fear of failure]], [[Independence]], [[Loss of control]], [[Education system]], [[Preventive therapy]], [[Purpose]], [[Narrative control]], [[Authenticity]], [[Mood]], [[Hedonic adaptation]], [[Self-confidence]], [[Human connection]], [[Default state]], [[Death anxiety]]

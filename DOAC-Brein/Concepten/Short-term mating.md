@@ -14,4 +14,4 @@ afleveringen: 1
 - Seks bevrijden van consequenties is een onvolwassen waan: emotionele banden, abortus, zwangerschap en soa horen erbij. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `48:06`
 
 ## Verwant
-[[Matthew principle]], [[Meaning]], [[Truth]], [[Adventure]], [[Cohabitation]], [[Marriage]], [[Hypergamy]], [[Loneliness]], [[Self-consciousness]], [[Individualism]], [[Humility]], [[Narcissism]], [[Confidence]], [[Postmodernism]], [[Grief]]
+[[Meaning]], [[Hedonism]], [[Loneliness]], [[Adventure]], [[Marriage]], [[Confidence]], [[Suffering]], [[Faith]], [[Postmodernism]], [[Conflict avoidance]], [[Identity]], [[Fertility]], [[Self-consciousness]], [[Truth]], [[Narcissism]]

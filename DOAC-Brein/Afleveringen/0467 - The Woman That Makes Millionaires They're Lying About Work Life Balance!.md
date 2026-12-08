@@ -230,3 +230,22 @@ Emma Grede stelt dat succes voortkomt uit grit, focus op een paar dingen, actie 
 
 ## Concepten
 [[Grit]], [[Focus]], [[Mentorship]], [[Work-life balance]], [[Hustle culture]], [[Remote work]], [[Hiring]], [[Firing]], [[A players]], [[Leadership]], [[Empathy]], [[Sales]], [[Intuition]], [[Customer feedback]], [[Brand building]], [[Community]], [[Fertility]], [[IVF]], [[Surrogacy]], [[Miscarriage]], [[Stereotype threat]], [[Self-worth]], [[Spotlight effect]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Teams bouwen en delegeren]] *(5 afl.)*
+- [[Vrienden aannemen op het werk]] *(2 afl.)*
+- [[Controle over werk en balans]] *(4 afl.)*
+- [[Partner die je ambitie steunt]] *(4 afl.)*
+- [[Beslis zelf en beoordeel het proces]] *(3 afl.)*
+- [[Vruchtbaarheid vroeg laten onderzoeken]] *(3 afl.)*
+- [[Snel afscheid van wie niet past]] *(3 afl.)*
+- [[Openlijk praten over IVF en miskraam]] *(3 afl.)*
+- [[Niet te snel of te diep]] *(3 afl.)*
+- [[Geld najagen loopt slecht af]] *(2 afl.)*
+- [[Succes maakt blind]] *(2 afl.)*
+- [[Visualiseren zonder echt werk]] *(2 afl.)*
+- [[Collectieve verantwoordelijkheid tegen blamecultuur]] *(2 afl.)*
+- [[Merk voor een gemeenschap]] *(2 afl.)*
+- [[Aannemen op attitude]] *(2 afl.)*
+- [[Geen mentor, vraag iedereen]] *(2 afl.)*
+- [[Begin bij aangeboren talent]] *(2 afl.)*

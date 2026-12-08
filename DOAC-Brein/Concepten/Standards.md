@@ -28,4 +28,4 @@ afleveringen: 3
 - **Gabrielle Lyons eetdag**: Eerste maaltijd: shake met 30 tot 50 g wei-eiwit, collageen in koffie; vaak nuchter trainen → Tweede maaltijd: mager rundvlees, rijst of aardappel en groenten → Totaal ongeveer 110 tot 120 g eiwit (zij is ongeveer 110 lb) en 110 tot 120 g koolhydraten → Laatste maaltijd rond 19:00 met het gezin: 30 tot 50 g eiwit en ongeveer 50 g koolhydraten → Geen alcohol, consistent: één maaltijd of training haalt je niet van koers — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `1:18:34`
 
 ## Verwant
-[[Parenting]], [[Leadership]], [[Boundaries]], [[Relationships]], [[Stress]], [[Discipline]], [[Work ethic]], [[Comfort zone]], [[Delegation]], [[Fear of failure]], [[Authenticity]], [[Squad size]], [[Bar raisers]], [[Coping mechanism]], [[Overthinking]]
+[[Parenting]], [[Boundaries]], [[Leadership]], [[Relationships]], [[Stress]], [[Discipline]], [[Fear of failure]], [[Delegation]], [[Squad size]], [[Coping mechanism]], [[Team culture]], [[Comfort zone]], [[Authenticity]], [[Social media]], [[Work ethic]]

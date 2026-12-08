@@ -1,12 +1,13 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Growth
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
+- Alles groeit of sterft; zonder groei sterf je van binnen en wordt weelde leeg. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]]
 
 ## Advies
 - **Zeg vaker ja tegen kansen en probeer nieuwe dingen.** — De mensdefault 'nee' zorgt dat je kansen mist; testen van jezelf houdt je in beweging. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:29:29`
@@ -18,6 +19,7 @@ afleveringen: 5
 - Hij beschrijft dat excuses niet gelijk zijn aan schaamte: erkennen dat je fout zat maakt je meer, en je moet niet extra schaamte stapelen; een evolutieproces betekent dat je later op je oude zelf terugkijkt. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `01:22:17`
 - Imposter syndrome heeft een slechte naam: het hoort bij groei en je zou het elke 18 maanden moeten voelen. Als je het een jaar niet voelde, duw jezelf verder. Zelfs Lou Reed voelde het. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `15:01`
 - Moeilijke dingen zijn zelf de waarde: zoek een uitdaging, win of verlies, je wordt er beter van en bent beter voorbereid op de volgende. Zonder uitdagingen heb je alleen een bestaan. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:39:17`
+- Groei en bijdrage zijn de spirituele behoeften: groei geeft het gevoel levend te zijn en iets te geven, wat betekenis creeert. Een relatie of bedrijf dat niet groeit, sterft. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:01:37`
 
 ## Verwant
-[[Communication]], [[Grief]], [[Exercise]], [[Purpose]], [[Career]], [[Leadership]], [[Parenting]], [[Ego]], [[Identity]], [[Mental health]], [[Failure]], [[Anxiety]], [[Imposter syndrome]], [[Confidence]], [[Gratitude]]
+[[Communication]], [[Leadership]], [[Identity]], [[Exercise]], [[Grief]], [[Purpose]], [[Parenting]], [[Career]], [[Social media]], [[Ego]], [[Focus]], [[Creativity]], [[Mental health]], [[Confidence]], [[Anxiety]]

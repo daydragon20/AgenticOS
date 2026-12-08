@@ -21,4 +21,4 @@ afleveringen: 3
 - Alex begon drie keer vanaf nul met dezelfde route: leer adverteren, verkoop leads aan een bestaand bedrijf (bijvoorbeeld gym) voor de eerste zes weken omzet en houd het verschil; zo haalde hij 100.000 dollar in een maand. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `42:25`
 
 ## Verwant
-[[Depression]], [[Loneliness]], [[Social media]], [[Mentorship]], [[Hiring]], [[Entrepreneurship]], [[Psychedelics]], [[Deferred gratification]], [[Connection]], [[Remote work]], [[Autonomy]], [[Meaning]], [[Relationship]], [[Social prescribing]], [[Childhood trauma]]
+[[Loneliness]], [[Social media]], [[Depression]], [[Mentorship]], [[Entrepreneurship]], [[Hiring]], [[Psychedelics]], [[Meaning]], [[Cannabis legalization]], [[Materialism]], [[Outrage]], [[Remote work]], [[Extrinsic values]], [[Childhood trauma]], [[Antidepressants]]

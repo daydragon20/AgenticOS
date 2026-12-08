@@ -15,4 +15,4 @@ afleveringen: 2
 - Stonewalling is meestal geen koelheid maar overspoeling: de hartslag stijgt boven de 100, cortisol en adrenaline schieten omhoog en iemand klapt dicht (vecht-of-vluchtreactie). — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:27:23`
 
 ## Verwant
-[[Attachment style]], [[Trust]], [[Contempt]], [[Loneliness]], [[Four Horsemen]], [[Communication]], [[Turning toward]], [[Flooding]], [[Gender roles]], [[Physical touch]], [[Shared meaning]], [[Love maps]], [[Oxytocin]], [[Social epidemiology]], [[Attunement]]
+[[Attachment style]], [[Trust]], [[Loneliness]], [[Flooding]], [[Turning toward]], [[Contempt]], [[Four Horsemen]], [[Communication]], [[Love maps]], [[Gender roles]], [[Physical touch]], [[Accepting influence]], [[Shared meaning]], [[Repair attempt]], [[Oxytocin]]

@@ -14,4 +14,4 @@ afleveringen: 2
 - Ongeveer 80 procent van de studenten heeft volgens Huberman wel eens voorgeschreven stimulantia zonder recept gebruikt; dat noemt hij een recept voor burn-out en depressie, veel zorgelijker dan energiedrank, harde muziek of een workout. ⚠️ — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `2:41:40`
 
 ## Verwant
-[[Friendship]], [[Gratitude]], [[Emotional regulation]], [[Sleep]], [[Competition]], [[Addiction]], [[Relationships]], [[Attachment style]], [[Psychedelics]], [[Equity sharing]], [[Breathwork]], [[Anger]], [[Psychonautics]], [[Purpose]], [[Priorities]]
+[[Competition]], [[Relationships]], [[Emotional regulation]], [[Addiction]], [[Sleep]], [[Friendship]], [[Gratitude]], [[Parenting]], [[Jealousy]], [[Accountability]], [[Psychedelics]], [[Approval seeking]], [[Internal Family Systems]], [[Infidelity]], [[Intimacy]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Fictie lezen bouwt empathie en maakt je minder eenzaam of vreemd; Ury raadt mannen aan om boeken van vrouwen te lezen, gratis via de bibliotheek. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:15:29`
 
 ## Verwant
-[[Gender roles]], [[Alcohol]], [[Self-care]], [[Effort]], [[Generation Z]], [[Education]], [[Depression]], [[Trauma]], [[Male role model]], [[Emotional intelligence]], [[Men's group]], [[Gender gap in education]], [[Marriage]], [[Surplus value]], [[Social skills]]
+[[Parenting]], [[Screen time]], [[Attraction]], [[Rejection resilience]], [[Suicide]], [[Fatherlessness]], [[Discipline]], [[Single-parent household]], [[Listening]], [[Politics]], [[Motivation]], [[Social skills]], [[Dating paradox]], [[Mating gap]], [[Men's group]]

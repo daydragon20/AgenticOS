@@ -13,4 +13,4 @@ afleveringen: 1
 - Strategic automaticity is het doel van gewoontevorming en ook wat techbedrijven willen: gedrag zonder deliberatie. Yousef kreeg herhaaldelijk aanbiedingen (één met vier keer haar salaris) om haar onderzoek bij een techbedrijf in te zetten voor stickiness. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `1:48:05`
 
 ## Verwant
-[[Dopamine]], [[Brain break]], [[Focus sprint]], [[Neuroplasticity]], [[Switch cost]], [[Social connection]], [[Default settings]], [[Attentional residue]], [[Grayscale]], [[Chronotype]], [[Variable reward]], [[Cognitive bias]], [[Emotional avoidance]], [[Insight]], [[Signal versus noise]]
+[[Multitasking]], [[Most important tasks]], [[Rumination]], [[Social connection]], [[Default settings]], [[Chronotype]], [[Grayscale]], [[Parkinson's law]], [[VIP notifications]], [[Cognitive bias]], [[Meaning of life]], [[Short-form content]], [[Neuroplasticity]], [[Emotional avoidance]], [[Insight]]

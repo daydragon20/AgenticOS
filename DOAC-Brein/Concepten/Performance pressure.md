@@ -12,4 +12,4 @@ afleveringen: 1
 - Medicatie wordt vaak als prestatiedrug gebruikt door de academische druk, competitiviteit en perfectionisme van de moderne tijd. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `17:23`
 
 ## Verwant
-[[Primary attachment figure]], [[Fatherhood]], [[Depression]], [[Trauma]], [[Epigenetics]], [[Emotional regulation]], [[Attachment]], [[ADHD]], [[Hippocampus]], [[Amygdala]], [[Serotonin transporter gene]], [[ACE]], [[Parenting]], [[Stimulant medication]], [[Anxiety]]
+[[Parenting]], [[Hippocampus]], [[ACE]], [[Stimulant medication]], [[Self-awareness]], [[Divorce]], [[Primary attachment figure]], [[Attachment]], [[Sleep training]], [[Broken record technique]], [[Fight or flight]], [[Emotional regulation]], [[Trauma]], [[Amygdala]], [[Fatherhood]]

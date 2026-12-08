@@ -3,10 +3,10 @@ type: thema
 ---
 # Geld & beleggen
 
-46 afleveringen.
+62 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Compound interest]], [[Index fund]], [[Inflation]], [[Resilience]], [[Diversification]], [[Leverage]], [[Bitcoin]], [[Hiring]], [[Cryptocurrency]], [[Wealth tax]], [[Geopolitics]], [[Entrepreneurship]], [[Grief]], [[Social comparison]], [[Opportunity cost]], [[Dollar cost averaging]], [[Real estate]], [[Parenting]], [[Authenticity]], [[Product-market fit]], [[Ownership]], [[Delayed gratification]], [[Target date fund]], [[Mortgage]], [[Automation]], [[Passive income]], [[Universal basic income]], [[Inequality]], [[Mental health]], [[Alcohol]], [[Work-life balance]], [[Financial literacy]], [[Money psychology]], [[Imposter syndrome]], [[Networking]], [[Mentorship]], [[Mindset]], [[Company culture]], [[Regulation]]
+[[Artificial intelligence]], [[Compound interest]], [[Index fund]], [[Leverage]], [[Diversification]], [[Inflation]], [[Bitcoin]], [[Geopolitics]], [[Resilience]], [[Hiring]], [[Product-market fit]], [[Cryptocurrency]], [[Opportunity cost]], [[Real estate]], [[Wealth tax]], [[Passive income]], [[Universal basic income]], [[Grief]], [[Parenting]], [[Authenticity]], [[Leadership]], [[Mortgage]], [[Entrepreneurship]], [[Work-life balance]], [[Financial literacy]], [[Mentorship]], [[Regulation]], [[Ownership]], [[Social comparison]], [[Target date fund]], [[Social media]], [[Dollar cost averaging]], [[Prenuptial agreement]], [[Debt]], [[Automation]], [[Inequality]], [[Focus]], [[Job displacement]], [[Strait of Hormuz]], [[Delegation]]
 
 ## Afleveringen
 - [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]
@@ -27,6 +27,19 @@ type: thema
 - [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 - [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0578 - WW3 Expert This Could Trigger Global Starvation]]
+- [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]]
+- [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]]
+- [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]]
+- [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]]
+- [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]]
+- [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]]
+- [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]]
+- [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]]
+- [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]]
+- [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]]
+- [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
+- [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]]
 - [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
 - [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
 - [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
@@ -37,12 +50,15 @@ type: thema
 - [[0479 - World's No.1 Investing Expert The Big Shift Is Coming And This Investment]]
 - [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
 - [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]]
+- [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]]
 - [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
 - [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]]
 - [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]]
 - [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]]
 - [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]
+- [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]]
 - [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]]
+- [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]]
 - [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
 - [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]]
 - [[0274 - Ivan Toney I’m Finally Ready To Speak! The Truth About His Football Ban A]]
@@ -55,3 +71,12 @@ type: thema
 - [[0091 - Patricia Bright How She Made Her Millions]]
 - [[0087 - The Rise, The Fall & The Rebuild Of True Geordie]]
 - [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
+
+## ↓ Onderwerpen
+- [[Beleggen en investeren]]
+- [[Crypto risico en omvang]]
+- [[Geld sparen en financiën beheren]]
+- [[Geld, krediet en beginbudget]]
+- [[Huis kopen of huren]]
+- [[Schulden, krediet en inflatie]]
+- [[Werk, economie en systeemverandering]]

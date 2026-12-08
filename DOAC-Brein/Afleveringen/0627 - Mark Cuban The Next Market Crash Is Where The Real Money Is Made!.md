@@ -220,3 +220,19 @@ Cuban stelt dat succes in zaken komt van één ding echt goed worden, verkopen k
 
 ## Concepten
 [[Sales]], [[Focus]], [[Deliberate practice]], [[Delayed gratification]], [[Preparation]], [[Compound interest]], [[Market bubble]], [[Meme stock]], [[Bear market]], [[Debt bubble]], [[Artificial intelligence]], [[AI agents]], [[Creative destruction]], [[Cognitive dissonance]], [[Latency]], [[Hiring]], [[Company culture]], [[Complementary partner]], [[Leadership style]], [[Profitability]], [[Fundraising]], [[Analytics]], [[Insecurity]], [[Work-life balance]], [[Healthcare]], [[Autonomy]], [[Social media algorithm]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Partner die je aanvult]] *(9 afl.)*
+- [[Er echt zijn voor kinderen]] *(5 afl.)*
+- [[Vaardigheden gericht oefenen]] *(3 afl.)*
+- [[Blij werk of gewoon goed worden]] *(2 afl.)*
+- [[Schuldbubbel en stijgende rente]] *(2 afl.)*
+- [[Verkopen leren via koud bellen]] *(2 afl.)*
+- [[Smal beginnen, goed worden]] *(2 afl.)*
+- [[Eigen kosten dragen, op winst sturen]] *(2 afl.)*
+- [[AI ook defensief inzetten]] *(2 afl.)*
+- [[Geduldig zonder publiek]] *(2 afl.)*
+- [[Leiders kiezen op nederigheid]] *(2 afl.)*
+- [[Vrijheid is een misvatting]] *(2 afl.)*
+- [[Medewerkers met AI versterken]] *(2 afl.)*
+- [[Voorzichtig met AI-aandelen]] *(2 afl.)*

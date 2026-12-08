@@ -23,4 +23,4 @@ afleveringen: 1
 - **Voorbereiding op een uitval van stroom (twee weken)**: Stel je voor dat de elektriciteit een jaar uitvalt en toets hoe voorbereid je bent → Zorg voor voedsel en water → Bepaal in de winter hoe je warmte maakt en beperk je tot één kamer die je warm kunt houden → Zorg dat je gezin zich comfortabel voelt, niet alleen dat jullie overleven → Heb een papieren kaart bij je voor navigatie zonder telefoon — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]] `42:23`
 
 ## Verwant
-[[Confirmation bias]], [[Generalist skills]], [[Sycophantic AI]], [[Seed oil]], [[AI alignment]], [[Prepping]], [[Universal basic income]], [[Event horizon]], [[Adaptive landscape]], [[Vitamin D]], [[Insider information]], [[Collective intelligence]], [[Cartesian crisis]], [[Parenting]], [[Lab leak hypothesis]]
+[[Parenting]], [[Insider information]], [[AI alignment]], [[Solar storm]], [[Collective intelligence]], [[Confirmation bias]], [[Existential risk]], [[Seed oil]], [[Adaptive landscape]], [[Vitamin D]], [[Nuclear safety]], [[Universal basic income]], [[Mating strategy]], [[Artificial intelligence]], [[Prepping]]

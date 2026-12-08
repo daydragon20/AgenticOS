@@ -33,4 +33,4 @@ afleveringen: 2
 - De wandeling is voor de mentale gezondheid; je hebt daarnaast iets lichamelijk zwaars nodig (rennen, sprinten, tillen, spinning, vechtsport). Filosofen waren niet zacht: Grieken trainden worstelen, Romeinen de gymnasia, zenboeddhisten vechtkunsten. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]] `57:53`
 
 ## Verwant
-[[Gratitude]], [[Emotional regulation]], [[Parenting]], [[Grief]], [[Identity]], [[Attention]], [[Resilience]], [[Relationships]], [[Impulse control]], [[Projection]], [[Cognitive training]], [[Reputation]], [[Consequences]], [[Aging]], [[Mental toughness]]
+[[Parenting]], [[Relationships]], [[Emotional regulation]], [[Identity]], [[Attention]], [[Resilience]], [[Grief]], [[Gratitude]], [[Discipline]], [[Mental toughness]], [[Motivation]], [[Social comparison]], [[Personal branding]], [[Confidence]], [[Cognitive training]]

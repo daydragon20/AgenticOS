@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 14
 ---
 # Technology
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Technologie en AI zijn neutraal en onvermijdelijk; ze kunnen diagnose verbeteren en tijd voor creativiteit vrijmaken. — [[0241 - Stress Is Hurting You! 5 Proven Steps To Reverse Its Effects Deepak Chopr]]
@@ -31,9 +31,10 @@ afleveringen: 13
 - Als het bewustzijn fundamenteel is kun je technologie bouwen buiten ruimte-tijd: zoals in een spel de positie van de auto veranderd wordt door een registerwaarde te wijzigen, zou reizen naar Andromeda (2,4 miljoen lichtjaar) niet door ruimte-tijd hoeven te gaan. Atoombommen zouden vergeleken 'vuurwerk' zijn. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:26:29`
 - Spiritualiteit werd weggezet omdat physicalisme technologie oplevert en spiritualiteit niet; als een theorie met bewustzijn als basis technologie gaat opleveren, verschuift volgens Hoffman het voordeel naar wie ruimte-tijd niet fundamenteel noemt. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:57:13`
 - Als technologische beloftes (sociale media verbindt, mobiele telefoon geeft vrije tijd) vaak niet uitkwamen, is optimisme van tech-leiders niet te vertrouwen; zijn bericht hierover heet 'the broken promises'. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:00:29`
+- Tegen 2050 wordt een leisure-tijd van ca. 7 uur per dag tegenover 3 uur werk geprojecteerd; de gast verwacht dat overvloed en vrije tijd het grootste sociale probleem wordt omdat we ze besteden aan online entertainment, porno, games en chatbots. ⚠️ — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `20:44`
 - In slaap vallen met een podcast, tv of boek is meestal een cognitieve uitschakelaar die slaap later verstoort; los liever de oorzaak op (cognitief afschakelen) dan hem te maskeren. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `26:25`
 - Voor bed is niet blauw licht zelf het hoofdprobleem maar de prikkeling door zoeken naar nieuwigheid (social, spel, puzzel); tv, tablet, telefoon en lezen kunnen even storend zijn, afhankelijk van hoe boeiend de inhoud is. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `38:15`
 - AI-tools kunnen een bruikbaar startprogramma geven, maar persoonlijke begeleiding is juist weer populair omdat informatie nooit het probleem was; mensen betalen voor verbinding, verantwoording, echte verhalen en bewezen ervaring. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:56:40`
 
 ## Verwant
-[[Parenting]], [[Communication]], [[Leadership]], [[Happiness]], [[Stress]], [[Vulnerability]], [[Learning]], [[Sleep]], [[Entrepreneurship]], [[Relationships]], [[Social media]], [[Artificial intelligence]], [[Work-life balance]], [[Feedback]], [[Trauma]]
+[[Parenting]], [[Communication]], [[Stress]], [[Leadership]], [[Relationships]], [[Happiness]], [[Learning]], [[Sleep]], [[Social media]], [[Artificial intelligence]], [[Vulnerability]], [[Entrepreneurship]], [[Loneliness]], [[Trauma]], [[Work-life balance]]

@@ -10,4 +10,4 @@ afleveringen: 1
 - Nuchtere bloedsuiker als metabole marker, via bloedonderzoek. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]]
 
 ## Verwant
-[[Supplements]], [[Resistance training]], [[Visceral fat]], [[Blood pressure]], [[Sugar]], [[Metabolic health]], [[Triglycerides]], [[Insulin resistance]], [[Longevity]], [[Carnivore diet]], [[Cholesterol]], [[Gary Taubes]], [[Processed food]], [[Cardio]], [[Waist circumference]]
+[[Calories in calories out]], [[Atherosclerosis]], [[Sleep apnea]], [[Insulin resistance]], [[Metabolic health]], [[HDL cholesterol]], [[Cardio]], [[Triglycerides]], [[Blood pressure]], [[Whole food]], [[Resistance training]], [[Vegan diet]], [[Cholesterol]], [[Heart disease]], [[Sugar addiction]]

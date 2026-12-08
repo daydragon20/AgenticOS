@@ -13,4 +13,4 @@ afleveringen: 1
 - In de Oekraine-oorlog zijn drones dominant: een drone van 5.000 dollar kan een tank van 5 miljoen doden, en je voert oorlog vanuit een kantoor met koffie. Drone tegen drone wordt het nieuwe gevecht. — [[0403 - Ex Google CEO AI Is Creating Deadly Viruses! If We See This, We Must Turn]] `1:20:06`
 
 ## Verwant
-[[Fail fast]], [[Remote work]], [[Education]], [[Company culture]], [[Critical thinking]], [[Universal basic income]], [[Leadership]], [[Recommendation algorithm]], [[Intrapreneurship]], [[Reinforcement learning from human feedback]], [[Proliferation]], [[Biosecurity]], [[Cybersecurity]], [[Healthcare]], [[Emergent behavior]]
+[[Intrapreneurship]], [[Recommendation algorithm]], [[70-20-10 rule]], [[Leadership]], [[Emergent behavior]], [[Reinforcement learning from human feedback]], [[OKR]], [[Misinformation]], [[Remote work]], [[Healthcare]], [[Product-market fit]], [[Proliferation]], [[Future of work]], [[Social media]], [[Universal basic income]]

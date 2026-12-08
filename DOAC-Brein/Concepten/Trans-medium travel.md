@@ -13,4 +13,4 @@ afleveringen: 1
 - Onze multi-domein-voertuigen (zeevliegtuig, denk aan een compromis) kennen ontwerpcompromissen; UAP's zouden in lucht, water en misschien ruimte opereren zonder zulke compromissen. ⚠️ — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `28:25`
 
 ## Verwant
-[[Instantaneous acceleration]], [[Threat assessment]], [[AATIP]], [[Observables]], [[Pale blue dot]], [[Classified information]], [[Military-industrial complex]], [[Hypersonic velocity]], [[Pre-publication review]], [[Scale of the universe]], [[Sensor fusion]], [[UAP]], [[Anthropomorphism]], [[Intelligence sharing]], [[Open-mindedness]]
+[[Hypersonic velocity]], [[Sensor fusion]], [[Pre-publication review]], [[Pale blue dot]], [[Military-industrial complex]], [[Intelligence sharing]], [[Instantaneous acceleration]], [[Whistleblower protection]], [[Scale of the universe]], [[Observables]], [[AATIP]], [[Anthropomorphism]], [[Fear]], [[UAP]], [[Open-mindedness]]

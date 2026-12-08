@@ -165,3 +165,7 @@ Hoffman legt uit hoe Nike sterke merken bouwt: een heldere merkbasis (geloof, mi
 
 ## Concepten
 [[Branding]], [[Authenticity]], [[Storytelling]], [[Emotion]], [[Empathy]], [[Curiosity]], [[Risk taking]], [[Failure]], [[Creative collaboration]], [[Team culture]], [[Prototyping]], [[Brand identity]], [[Social impact]], [[Constraints]], [[Design]], [[Creativity]], [[Adoption]], [[Racism]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Straf en angst blokkeren innovatie]] *(2 afl.)*
+- [[Focus op klanten, niet op cool]] *(2 afl.)*

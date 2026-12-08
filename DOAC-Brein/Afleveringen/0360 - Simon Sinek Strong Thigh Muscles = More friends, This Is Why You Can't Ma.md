@@ -234,3 +234,21 @@ Simon Sinek stelt dat vriendschap het sterkste middel is tegen eenzaamheid, vers
 
 ## Concepten
 [[Friendship]], [[Loneliness]], [[Service]], [[Addiction]], [[Community]], [[Giving mindset]], [[Longevity]], [[Belonging]], [[Individualism]], [[Remote work]], [[Mental fitness]], [[Active listening]], [[Difficult conversation]], [[Conflict resolution]], [[Storytelling]], [[Public speaking]], [[Insecurity]], [[Validation]], [[Trust]], [[Residual beneficiary]], [[Consistency]], [[Student mindset]], [[Leadership]], [[Workplace culture]], [[Money as fuel]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Praten met vreemden]] *(5 afl.)*
+- [[Geef als giver]] *(4 afl.)*
+- [[Vertellen met verhaal eerst]] *(3 afl.)*
+- [[Alles opofferen aan werk]] *(3 afl.)*
+- [[Vaardigheden gericht oefenen]] *(3 afl.)*
+- [[Menselijke vaardigheden bewust leren]] *(3 afl.)*
+- [[Spreek en geef in meetings]] *(3 afl.)*
+- [[Vakantie zonder werk]] *(2 afl.)*
+- [[Wederzijds helpen]] *(2 afl.)*
+- [[Emotie wint van data]] *(2 afl.)*
+- [[Online radicalisering]] *(2 afl.)*
+- [[Vrienden inplannen als meeting]] *(2 afl.)*
+- [[Kies mensen die energie geven]] *(2 afl.)*
+- [[Gevoel over mensen vertrouwen]] *(2 afl.)*
+- [[Onzeker spreken stoot af]] *(2 afl.)*
+- [[Controleer adviseurs voor je tekent]] *(2 afl.)*

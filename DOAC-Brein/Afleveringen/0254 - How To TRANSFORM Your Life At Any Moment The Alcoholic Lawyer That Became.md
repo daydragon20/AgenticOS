@@ -179,3 +179,17 @@ Rich vertelt hoe hij van een alcoholverslaafde, gepeste jongen en advocaat een v
 
 ## Concepten
 [[Addiction]], [[Alcoholism]], [[Recovery]], [[Willingness]], [[Rock bottom]], [[Codependency]], [[Boundaries]], [[Comfort zone]], [[Discipline]], [[Boredom]], [[Digital addiction]], [[Work-life balance]], [[Obsession]], [[Intuition]], [[Habits]], [[Plant-based diet]], [[Endurance sport]], [[Burnout]], [[Sustainability]], [[Self-worth]], [[Partnership]], [[Mortality]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gedreven versus gesleept]] *(7 afl.)*
+- [[Discipline-vergelijking]] *(4 afl.)*
+- [[Kies uitdaging boven comfort]] *(3 afl.)*
+- [[Loop naar de crisis toe]] *(2 afl.)*
+- [[Hart en hoofd]] *(3 afl.)*
+- [[Lastige zaken zelf benoemen]] *(3 afl.)*
+- [[Afleiding en obsessie zonder bewaking]] *(2 afl.)*
+- [[Eerlijk over hoe je je voelt]] *(2 afl.)*
+- [[Verveling en stilte beschermen]] *(2 afl.)*
+- [[Experimenteer met voedingspatronen]] *(2 afl.)*
+- [[Taken loslaten aan talent]] *(2 afl.)*
+- [[Ruimte maken tegen afleiding]] *(2 afl.)*

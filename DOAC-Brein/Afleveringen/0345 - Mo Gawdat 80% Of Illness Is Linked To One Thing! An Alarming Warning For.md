@@ -224,3 +224,18 @@ Stress is de grootste pandemie van onze tijd en het wordt door versnelling (AI, 
 
 ## Concepten
 [[Stress]], [[Burnout]], [[Trauma]], [[Obsession]], [[Nuisance]], [[Noise]], [[Limit, learn, lesson]], [[Four modalities of stress]], [[Anticipation of threat]], [[Loss aversion]], [[Comfort zone]], [[Workaholism]], [[Boundaries]], [[Opportunity cost]], [[Scarcity vs abundance]], [[Artificial intelligence]], [[Scripts]], [[Attachment style]], [[Triggers]], [[Post-traumatic growth]], [[Body scan]], [[Minimalism]], [[Social connection]], [[Love]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerst aan jezelf werken]] *(8 afl.)*
+- [[Risico afwegen tegen rendement]] *(7 afl.)*
+- [[Meer menselijke verbondenheid]] *(7 afl.)*
+- [[Angst herduiden en kalmeren]] *(5 afl.)*
+- [[Prioriteer wat betekenis geeft]] *(4 afl.)*
+- [[Hulp zoeken bij angst]] *(4 afl.)*
+- [[Stresssignalen serieus nemen]] *(3 afl.)*
+- [[Selectief met controle en maxima]] *(3 afl.)*
+- [[Tijd voor wie je liefhebt]] *(3 afl.)*
+- [[Doel met intentie delen]] *(3 afl.)*
+- [[Stressdrempel en burnout]] *(2 afl.)*
+- [[Soorten stress en balans]] *(2 afl.)*
+- [[Je brein vertelt zelden waarheid]] *(2 afl.)*

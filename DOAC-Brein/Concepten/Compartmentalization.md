@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Compartmentalization
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volledig aanwezig zijn op werk en thuis volledig afschakelen, zoals zijn mede-oprichter Paul kon. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]]
@@ -14,6 +14,7 @@ afleveringen: 8
 - Therapietechniek om werk en eigenwaarde te scheiden zodat een mislukking niet alles instort. — [[0264 - Rita Ora “I Lived With Constant Anxiety”…After Being Signed By Jay-Z At 1]]
 - Gevoelens en trauma opzij zetten om door te gaan; Bartlett twijfelt of dat blijvend lukt. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
 - Informatie opsplitsen zodat de mol geen toegang heeft tot de nieuwe bronnen; sleutel van de shadow cell. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]]
+- Pijn en emoties afsplitsen; helpt onder druk te functioneren maar wordt een handicap in privéleven. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]]
 
 ## Advies
 - **Leer compartimentaliseren: volledig aanwezig op werk en daarna afschakelen.** — Het beschermt relaties en gezondheid en bevordert het besef dat je niet je bedrijf bent. — [[0086 - Monzo CEO On Death Threats, Depression & Digital Banking Wars - Tom Blomf]] `1:05:57`
@@ -30,6 +31,8 @@ afleveringen: 8
 - Hij kan goed compartimenteren, maar zijn vrouw zegt dat hij in zijn slaap vecht; Bartlett betwijfelt of verdringing blijvend werkt. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:01:32`
 - Informatie gaat in ringen rond een kleine kern: wie verder weg staat, krijgt steeds minder details (need to know). — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `21:11`
 - De CIA vroeg om een nieuwe vorm van spionage (nieuwe 'muizenval'), waarover enkel het lokale leiderschap geïnformeerd werd, zodat de mol geen toegang kreeg tot de nieuwe bronnen. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `26:53`
+- Wie misbruik overleeft is vaak goed in compartimentaliseren: een superkracht in gevaar (bij speciale eenheden vaak voorkomend, zegt hij) maar een handicap in het gezinsleven. ⚠️ — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `26:26`
+- Psychedelica zijn volgens Ferriss overschat, maar ze brachten bij hem emoties weer online na 20 jaar niet huilen; dat trok verdrongen herinneringen omhoog. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `29:02`
 
 ## Verwant
-[[Trust]], [[Leadership]], [[Communication]], [[Resilience]], [[Creativity]], [[Vulnerability]], [[Parenting]], [[Relationships]], [[Authenticity]], [[Anxiety]], [[Work ethic]], [[Fear of failure]], [[Grief]], [[Consistency]], [[Learning]]
+[[Trust]], [[Leadership]], [[Communication]], [[Resilience]], [[Parenting]], [[Vulnerability]], [[Relationships]], [[Creativity]], [[Authenticity]], [[Anxiety]], [[Fear of failure]], [[Consistency]], [[Social media]], [[Identity]], [[Work ethic]]

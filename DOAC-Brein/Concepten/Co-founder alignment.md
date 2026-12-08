@@ -16,4 +16,4 @@ afleveringen: 1
 - Misverstand met de engineers: de founders dachten dat ze fulltime zouden blijven, zij dachten alleen code over te dragen. Het contract gaf 37% van het bedrijf aan de engineers en 10% aan de angel (die 60.000 pond gaf); elke oprichter hield 17%. — [[0098 - Klarna Founder From $0 to $46 Billion Sebastian Siemiatkowski]] `36:36`
 
 ## Verwant
-[[Immigrant entrepreneurship]], [[Media scrutiny]], [[Money and happiness]], [[Alcoholism]], [[Remote work]], [[Company culture]], [[Self-confidence]], [[Challenge]], [[Forgiveness]], [[Crisis management]], [[Founder commitment]], [[Advisors]], [[Work-life balance]], [[Contracts]], [[Boundaries]]
+[[Parenting]], [[Positive spiral]], [[Boundaries]], [[Stress]], [[Alcoholism]], [[Inheritance]], [[Competition]], [[Learning by doing]], [[Benchmarking]], [[Remote work]], [[CTO]], [[Media scrutiny]], [[Work-life balance]], [[Challenge]], [[Crisis management]]

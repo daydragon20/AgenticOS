@@ -26,4 +26,4 @@ afleveringen: 1
 - **Cleansing route via neutraal land**: Reis van vriendelijk land eerst naar een neutraal land. → Wissel daar van identiteit (passportswap: zelf meebrengen, laten overhandigen of via cache). → Reis dan het doelland in; gebruik altijd dezelfde route zodat de vijand een 'pattern of life' ziet dat naar het neutrale land wijst. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `33:33`
 
 ## Verwant
-[[Counterintelligence]], [[Elicitation]], [[Cell model]], [[Trust]], [[Head trash]], [[Box breathing]], [[Ownership]], [[Stress management]], [[Espionage]], [[Risk assessment]], [[Rationalization]], [[Nationalism]], [[Hiring]], [[Political polarization]], [[Surveillance detection]]
+[[Risk assessment]], [[Living in the present]], [[Compartmentalization]], [[Need to know]], [[Double agent]], [[Head trash]], [[Trust]], [[Stress management]], [[Nationalism]], [[Ownership]], [[Rationalization]], [[Elicitation]], [[Espionage]], [[Counterintelligence]], [[Hiring]]

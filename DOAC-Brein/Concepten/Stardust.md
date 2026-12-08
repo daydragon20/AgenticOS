@@ -18,4 +18,4 @@ afleveringen: 2
 - Mensen hebben DNA gemeen met alle andere levensvormen; mensen en paddenstoelen hebben meer gemeen met elkaar dan met groene planten, omdat schimmels en dieren later splitsen in de levensboom. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `09:14`
 
 ## Verwant
-[[Meaning]], [[Curiosity]], [[Objective truth]], [[Social media]], [[Mortality]], [[Wisdom]], [[Cosmic perspective]], [[Emotion regulation]], [[Scientific method]], [[Emotional intelligence]], [[Marriage]], [[Altruism]], [[Cognitive bias]], [[Progress]], [[Passion]]
+[[Meaning]], [[Curiosity]], [[Cosmic perspective]], [[Social media]], [[Mortality]], [[Objective truth]], [[Wisdom]], [[Passion]], [[Science communication]], [[Life extension]], [[Emotional intelligence]], [[Marriage]], [[Pop culture scaffold]], [[Cognitive bias]], [[Active listening]]

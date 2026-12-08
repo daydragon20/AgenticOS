@@ -153,3 +153,16 @@ Enninful vertelt hoe angst voor zijn strenge vader, racisme, verborgen seksualit
 
 ## Concepten
 [[Imposter syndrome]], [[Workaholism]], [[Fear]], [[Loneliness]], [[Alcohol addiction]], [[Sobriety]], [[Spirituality]], [[Meditation]], [[Therapy]], [[PTSD]], [[Burnout]], [[Sleep]], [[Boundaries]], [[Mentorship]], [[Belonging]], [[Representation]], [[Racism]], [[Loyalty]], [[Perfectionism]], [[Grief]], [[Parenting]], [[Marriage]], [[Self-care]], [[Creativity]], [[Leadership]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Redenen om in therapie te gaan]] *(8 afl.)*
+- [[Gestructureerde steun zoeken]] *(5 afl.)*
+- [[Jonge talenten begeleiden]] *(3 afl.)*
+- [[Baan als hele identiteit]] *(3 afl.)*
+- [[Tijd met je ouders]] *(3 afl.)*
+- [[Rust na een gezondheidsschrik]] *(2 afl.)*
+- [[Zelfzorg en aanwezig zijn]] *(2 afl.)*
+- [[Jong succes maakt fragiel]] *(2 afl.)*
+- [[Toets wat je echt wilt]] *(2 afl.)*
+- [[Ongewenste plekken verlaten]] *(2 afl.)*
+- [[Gesprek buiten je kring]] *(2 afl.)*

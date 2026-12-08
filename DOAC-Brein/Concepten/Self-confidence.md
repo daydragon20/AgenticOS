@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Self-confidence
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zelfvertrouwen groeit volgens Krissy door bewijs van jezelf te verzamelen via consequent trainen; het trekt ook de juiste mensen aan. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -15,6 +15,7 @@ afleveringen: 8
 - Morgan noemt zelfvertrouwen en 'back yourself' de eerste basis van zijn succes. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]]
 - Geen product van affirmaties maar van een stapel onweerlegbaar bewijs (Hormozi-idee): vertrouwen komt uit gedane acties. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]]
 - Vertrouwen is geen voorwaarde maar uitkomst; je krijgt het door assertieve dingen te doen. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']]
+- Zelfvertrouwen komt uit bewijs en uit leren dat je alles kunt leren. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]]
 
 ## Advies
 - **Begin met trainen voor jezelf, niet om anderen te behagen.** — Het geeft een gevoel van controle en evidentie dat je iets kunt, wat zelfvertrouwen opbouwt. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `13:01`
@@ -31,6 +32,9 @@ afleveringen: 8
 - **Volg je passie vanaf je jeugd en verander niets aan je levenspad als het jouw droom is.** — Morgan zou niets veranderen: nieuws was zijn passie op vijfjarige leeftijd. — [[0137 - Piers Morgan Dealing With Repeat Failure, Death Threats & Regrets]] `1:12:35`
 - **Begin bij zelfvertrouwen met actie, niet met positief denken.** — Wie chronisch onzeker is, wordt door een negatief basispunt platgedrukt als hij met positiviteit begint. — [[0237 - Chris Williamson The Shocking New Research On Why Men And Women Are No Lo]] `24:15`
 - **Begin zinnen met woorden die de zin vooruit duwen, zoals 'omdat' en 'ik heb nodig'.** — Mensen met weinig zelfvertrouwen beginnen met aarzelende woorden; de juiste beginwoorden veranderen de uitkomst. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `22:50`
+- **Bepaal wie je over 3 en 5 jaar wilt zijn en leef ernaar.** — Het is een beslissing, geen manifestatie; zo mag je jezelf op elke leeftijd. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `37:26`
+- **Verbeter je zwakke punten in plaats van excuses te maken.** — Succesvolle mensen beperken excuses. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:29:44`
+- **Stop met escapisme zoals reality-tv en wees eerlijk tegen jezelf.** — Het laat je leven van een ander liken en maakt je hard voor jezelf. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:44:16`
 
 ## Inzichten
 - Zelfvertrouwen komt van binnen en niet van het oordeel van anderen; wie zich blijft aanpassen, gaat uiteindelijk door het masker heen of valt door de mand. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `08:19`
@@ -64,10 +68,16 @@ afleveringen: 8
 - Zelfvertrouwen is geen vooraf aanwezig gevoel maar de uitkomst van assertieve daden. Je kunt het niet oproepen zoals je verdriet of angst niet kunt oproepen; mensen met de meeste zelfverzekerdheid hebben het al gedaan. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `24:22`
 - Onzekerheid is luid en zelfvertrouwen is stil: onzekere mensen moeten alles zeggen en namen droppen om geloofwaardig te lijken, zekere mensen hebben niets te bewijzen en zeggen het minst. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `29:35`
 - Constant sorry zeggen voor dingen die geen fout zijn knaagt druppel voor druppel aan je zelfwaardering; vervang het door dankbaarheid ('bedankt voor het wachten'). — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `34:14`
+- Zelfvertrouwen kwam voor haar niet uit uitstraling maar uit het verzamelen van stats (bijvoorbeeld hoeveel mensen ze wierf), omdat resultaten niet af te pakken zijn, ongeacht of mensen je aardig vinden. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `15:32`
+- Een leven van geluk en toeval leidt tot twijfel; door je tijd te sturen maak je meer kansen mogelijk en krijg je betere mensen om je heen, omdat geweldige mensen tijd willen besteden aan mensen die geweldige dingen doen. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `28:36`
+- AI is een persoonlijke tutor: Natalie leerde er in twee jaar mee wat een opleiding zou kosten; iedereen kan leren wat hij wil, zonder speciale genen. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:26:09`
+- Ze dacht dat succesvolle mensen een geniaal gen hadden; ze worstelde met getallen onthouden, ontdekte dat iedereen zo'n zwak punt heeft en dat succesvolle mensen het aanpakken of negeren. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:28:42`
+- Vrouwen stellen lagere doelen dan mannen met slechtere prestaties; Natalie ziet het in haar team en laat vrouwen een Pinterest-bord maken met het leven dat ze willen. ⚠️ — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:31:16`
+- Zelf eerlijk en streng zijn over wat je goed en slecht doet leidt tot zelfwaardering; escapisme zoals reality-tv is even schadelijk als drugs omdat het het bouwen van je eigen leven vervangt. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `1:43:15`
 
 ## Protocollen
 - **Bank van successen opbouwen**: Maak een lijst van alle successen, ook uit andere situaties → Vraag per succes welke rol jij speelde in plaats van het toe te schrijven aan weer of team → Haal de eigenschappen en sterktes eruit die je daarvoor gebruikte → Roep die eigenschappen en herinneringen bewust op vóór een nieuwe uitdaging — [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]] `23:28`
 - **Zelfvertrouwen opbouwen met bouwstenen**: Begin met een haalbare uitdaging die je zelf kunt dragen → Laat het slagen een fundament zijn en leg de volgende uitdaging iets hoger → Houd de sprong tussen opeenvolgende uitdagingen realistisch, niet te groot → Bouw de vaardigheid die bij het doel hoort → Verhoog geleidelijk tot je einddoel (Fogle: eiland, Sahara-marathon, oceaan, Everest) — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `59:01`
 
 ## Verwant
-[[Authenticity]], [[Social media]], [[Regret]], [[Bullying]], [[Habit formation]], [[Intrinsic motivation]], [[Growth mindset]], [[Communication]], [[Relationships]], [[Parenting]], [[Friendship]], [[Depression]], [[Work-life balance]], [[Discipline]], [[Entrepreneurship]]
+[[Authenticity]], [[Social media]], [[Communication]], [[Bullying]], [[Habit formation]], [[Intrinsic motivation]], [[Regret]], [[Leadership]], [[Growth mindset]], [[Goal setting]], [[Relationships]], [[Parenting]], [[Discipline]], [[Work-life balance]], [[Depression]]

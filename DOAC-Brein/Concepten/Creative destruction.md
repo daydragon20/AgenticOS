@@ -16,4 +16,4 @@ afleveringen: 2
 - Creatieve destructie: nieuwe technologie vernietigt banen en maakt nieuwe, zoals na RCA in Terre Haute; het pad is pijnlijk, maar er komen nieuwe soorten banen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `40:01`
 
 ## Verwant
-[[Hiring]], [[Artificial intelligence]], [[Humanoid robot]], [[Consumer demand]], [[Energy grid]], [[Middle-out economics]], [[Universal basic income]], [[Mixed economy]], [[Oil price]], [[Campaign finance]], [[Populism]], [[Income inequality]], [[Interregnum]], [[Strait of Hormuz]], [[Capitalism]]
+[[Artificial intelligence]], [[Hiring]], [[Unemployment]], [[Drone warfare]], [[Robotics]], [[Trickle-down economics]], [[Socialism]], [[Midterm elections]], [[Data center]], [[Campaign finance]], [[Consumer demand]], [[Capitalism]], [[Middle-out economics]], [[Oil price]], [[Regulation]]

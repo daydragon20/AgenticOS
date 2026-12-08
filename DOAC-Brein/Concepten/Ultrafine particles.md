@@ -20,4 +20,4 @@ afleveringen: 1
 - Een houtkachel of open haard geeft ultrafijne deeltjes, stikstofdioxide en PAK's (kankerverwekkend) en kan rook de woning in sturen; in koude maanden verslechtert de binnenlucht doordat men minder ventileert en meer kaarsen en hout stookt. — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:42:58`
 
 ## Verwant
-[[Cosmetics]], [[Dust]], [[Detoxification]], [[Endocrine disruptor]], [[Habit]], [[Epigenetics]], [[Exercise]], [[Obesogen]], [[Precautionary principle]], [[Fragrance]], [[Cookware]], [[Matcha]], [[PFAS]], [[Microplastics]], [[Mitochondria]]
+[[Habit]], [[Microplastics]], [[Precautionary principle]], [[Stress]], [[Transgenerational toxicity]], [[Cookware]], [[Non-monotonic dose response]], [[Fragrance]], [[Allergy]], [[PFAS]], [[Carcinogen]], [[Glutathione]], [[Diet]], [[Vaping]], [[Matcha]]

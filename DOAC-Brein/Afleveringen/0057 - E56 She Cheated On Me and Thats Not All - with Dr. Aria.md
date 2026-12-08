@@ -206,3 +206,14 @@ Aria vertelt hoe zijn vrouw na vijf jaar huwelijk een affaire bekende en zwanger
 
 ## Concepten
 [[Emotional awareness]], [[Acceptance]], [[Grief]], [[Forgiveness]], [[Ego]], [[Cognitive defusion]], [[Prefrontal cortex]], [[Resilience]], [[Sense of self]], [[Monogamy]], [[Marriage]], [[Social script]], [[Enmeshment]], [[Desire]], [[Intimacy]], [[Infidelity]], [[Authenticity]], [[First principles thinking]], [[Love]], [[Mindfulness]], [[Attachment to outcomes]], [[Emotional regulation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Altijd de waarheid vertellen]] *(8 afl.)*
+- [[Geen haat of wraak]] *(4 afl.)*
+- [[Weggestopte emoties keren terug]] *(4 afl.)*
+- [[Vergeven pas na verwerking]] *(2 afl.)*
+- [[Elke emotie verwelkomen]] *(2 afl.)*
+- [[Realiteit opschrijven en naar leven]] *(2 afl.)*
+- [[Afstand nemen van gedachten]] *(2 afl.)*
+- [[Beweeg om je hoofd leeg te maken]] *(2 afl.)*
+- [[Druk om gevoelens te benoemen]] *(2 afl.)*

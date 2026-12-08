@@ -157,3 +157,20 @@ Krissy vertelt hoe ze van gepest, onzeker meisje met een moustache een onderneme
 
 ## Concepten
 [[Self-confidence]], [[Self-worth]], [[Bullying]], [[Exercise as therapy]], [[Discipline]], [[Habit formation]], [[Intrinsic motivation]], [[Entrepreneurship]], [[Work-life balance]], [[Romantic relationship]], [[Co-founder relationship]], [[Depression]], [[Suicidal ideation]], [[Community]], [[Social media]], [[Self-criticism]], [[Authenticity]], [[Immigration]], [[Gambling addiction]], [[Cultural differences]], [[Regret]], [[Presence]], [[Representation]], [[Brand building]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Kritiek niet laten bepalen]] *(6 afl.)*
+- [[Onzekerheid niet op partner afschuiven]] *(4 afl.)*
+- [[Geluk niet bij partner zoeken]] *(3 afl.)*
+- [[Zelfwaarde los van cijfers en lof]] *(3 afl.)*
+- [[Training inplannen op drukke dagen]] *(3 afl.)*
+- [[Pauze nemen bij opwinding]] *(4 afl.)*
+- [[Alles opofferen aan werk]] *(3 afl.)*
+- [[Cardio alleen is niet genoeg]] *(2 afl.)*
+- [[Trainen voor jezelf en je wil]] *(2 afl.)*
+- [[Online berichten en haat afhandelen]] *(2 afl.)*
+- [[Partner niet dwingen mee te gaan]] *(2 afl.)*
+- [[Afstand bij overanalyse]] *(2 afl.)*
+- [[Geduld en luisteren]] *(2 afl.)*
+- [[Leven naar sterfbedwaarden]] *(2 afl.)*
+- [[Geen mentaal advies zonder opleiding]] *(2 afl.)*

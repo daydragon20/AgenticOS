@@ -152,3 +152,15 @@ Druski vertelt hoe een moeilijke jeugd met een strenge, fysiek harde vader en ee
 
 ## Concepten
 [[Purpose]], [[Forgiveness]], [[Childhood trauma]], [[Hypervigilance]], [[Resilience]], [[Self-belief]], [[Consistency]], [[Avoidant attachment]], [[Fame]], [[Greatness]], [[Fulfillment]], [[Relationships]], [[Small steps]], [[Investing in yourself]], [[Self-awareness]], [[Solitude]], [[Comedy]], [[Rejection]], [[Healthy lifestyle]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vergeven voor jezelf]] *(7 afl.)*
+- [[Lachen om moeilijkheden]] *(6 afl.)*
+- [[Geld bezitten zonder bezeten te worden]] *(5 afl.)*
+- [[Groot doel in kleine stappen]] *(4 afl.)*
+- [[Samen zijn zonder afleiding]] *(3 afl.)*
+- [[Two-percenter]] *(2 afl.)*
+- [[Doelen met datum in agenda]] *(2 afl.)*
+- [[De berg achter de berg]] *(2 afl.)*
+- [[Wrok en zelfgekozen weerstand]] *(2 afl.)*
+- [[Maak zelf inkomen met een vaardigheid]] *(2 afl.)*

@@ -197,3 +197,16 @@ Peterson stelt dat een goed leven begint bij waarheid: niet liegen, je tekortkom
 
 ## Concepten
 [[Persona]], [[Authenticity]], [[Honesty]], [[Self-awareness]], [[Humility]], [[Meaning]], [[Goal setting]], [[Happiness]], [[Suffering]], [[Responsibility]], [[Negotiation]], [[Active listening]], [[Conflict resolution]], [[Remote work]], [[Alienation]], [[Conscientiousness]], [[Openness to experience]], [[Free speech]], [[Envy]], [[Purpose]], [[Habit]], [[Career]], [[Anxiety]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Onvoltooibaar doel kiezen]] *(3 afl.)*
+- [[Geen persona voor goedkeuring]] *(3 afl.)*
+- [[Yoga, kundalini en NSDR]] *(2 afl.)*
+- [[Dienen zonder verwachting]] *(3 afl.)*
+- [[Echte vragen en echt luisteren]] *(2 afl.)*
+- [[Vragen en gesprek bij relatieconflict]] *(3 afl.)*
+- [[Vragen over vervulling]] *(2 afl.)*
+- [[Analyseer het probleem concreet]] *(2 afl.)*
+- [[Waarom zit ik vast]] *(2 afl.)*
+- [[Voorwaarden voor tevredenheid in ruzie]] *(2 afl.)*
+- [[Technologie keert zich tegen je]] *(2 afl.)*

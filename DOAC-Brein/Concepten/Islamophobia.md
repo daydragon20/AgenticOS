@@ -14,4 +14,4 @@ afleveringen: 1
 - Na 9/11 verschoof racistisch taalgebruik naar vooroordelen op basis van geloof. Dat beïnvloedt ook of ouders hun kinderen in de politiek durven te laten gaan. — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `52:22`
 
 ## Verwant
-[[Mental fitness]], [[Work ethic]], [[Role model]], [[Remote work]], [[Online abuse]], [[Depression]], [[Authenticity]], [[Terrorism response]], [[Leadership]], [[Work-life balance]], [[Ambition]], [[Regret]], [[Mentoring]], [[Police reform]], [[Collective responsibility]]
+[[Role model]], [[Mentoring]], [[Air quality]], [[Emotion vs logic]], [[Leadership]], [[Remote work]], [[Family support]], [[Police reform]], [[Work-life balance]], [[Collective responsibility]], [[Online abuse]], [[Authenticity]], [[Public service]], [[Mental fitness]], [[Work ethic]]

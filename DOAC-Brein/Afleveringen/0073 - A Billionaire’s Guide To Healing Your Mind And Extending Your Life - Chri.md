@@ -210,3 +210,21 @@ Angermayer combineert een scherp zakelijk brein met een spirituele levensfilosof
 
 ## Concepten
 [[Psychedelics]], [[Psilocybin]], [[Ibogaine]], [[Addiction]], [[Mental health]], [[Longevity]], [[Aging]], [[Rejuvenation]], [[Sleep]], [[Intermittent fasting]], [[Alcohol]], [[Positive thinking]], [[Law of attraction]], [[Visualization]], [[Spirituality]], [[Purpose]], [[Love]], [[Community]], [[Personal responsibility]], [[Entrepreneurship]], [[Scaling]], [[Risk and return]], [[Work-life balance]], [[Bitcoin]], [[Inflation]], [[Technological change]], [[Nature]], [[Self-knowledge]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Slaap als eerste prioriteit]] *(22 afl.)*
+- [[Wekelijkse bewegingsdosis]] *(9 afl.)*
+- [[Risico afwegen tegen rendement]] *(7 afl.)*
+- [[Bouwen op je sterktes]] *(5 afl.)*
+- [[Intermittent fasting toepassen]] *(6 afl.)*
+- [[Alcohol niet als medicijn]] *(5 afl.)*
+- [[Doelen dagelijks visualiseren]] *(4 afl.)*
+- [[Visualisatie voor prestatie]] *(3 afl.)*
+- [[Eigen basis en omgeving]] *(3 afl.)*
+- [[Basisgedrag tegen veroudering]] *(3 afl.)*
+- [[Negatieve input beperken]] *(2 afl.)*
+- [[Gevoelige onderwerpen openlijk bespreken]] *(2 afl.)*
+- [[Werk als hobby]] *(2 afl.)*
+- [[Houd je leven open]] *(2 afl.)*
+- [[Veroudering via DNA-schakelaars]] *(2 afl.)*

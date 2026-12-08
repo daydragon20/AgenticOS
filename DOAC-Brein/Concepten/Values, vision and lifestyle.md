@@ -20,4 +20,4 @@ afleveringen: 1
 - **Waarden-, visie- en levensstijlgesprek**: Elke partner schrijft zijn waarden op (bijv. gezondheid, missie, vrienden, bewuste gesprekken, alleen-tijd) → Schrijf persoonlijke visie en visie voor de relatie (kinderen, trouwen, open relatie, familie) → Beschrijf levensstijl (reizen, thuis blijven, films, eten) → Bespreek ze één voor één (ongeveer drie uur) → Controleer alignment per categorie, niet 100% perfect — [[0134 - The Single Biggest Killer Of Relationships Lewis Howes]] `54:01`
 
 ## Verwant
-[[Vulnerability]], [[Priorities]], [[Authentic power]], [[Trauma]], [[Trust]], [[Personal responsibility]], [[Emotional regulation]], [[Inner peace]], [[Mission]], [[Codependency]], [[Public speaking]], [[Boundaries]], [[Therapy]], [[Masculinity]], [[Mortality]]
+[[Boundaries]], [[Mission]], [[Trust]], [[Public speaking]], [[Self-abandonment]], [[Vulnerability]], [[Preventive therapy]], [[Emotional regulation]], [[Trauma]], [[Inner peace]], [[Authentic power]], [[Therapy]], [[Mortality]], [[People pleasing]], [[Codependency]]

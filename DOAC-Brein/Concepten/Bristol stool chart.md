@@ -21,4 +21,4 @@ afleveringen: 1
 - Zwarte ontlasting door een bloeding ruikt vreselijk en lijkt op teer; dat onderscheidt het van zwarte ontlasting door Pepto-Bismol. — [[0312 - The Poo Scientist If Your Poo Looks Like This Go To A Doctor!, Your Gut H]] `1:22:53`
 
 ## Verwant
-[[Alcohol]], [[Serotonin]], [[Social connection]], [[Childhood trauma]], [[F-goals]], [[Colorectal cancer]], [[Estrobolome]], [[Gut microbiome]], [[Fecal microbiota transplant]], [[Short-chain fatty acids]], [[Ultra-processed food]], [[Fermented food]], [[Probiotics]], [[Chronic inflammation]], [[Gut transit time]]
+[[Semaglutide]], [[Gut barrier]], [[Calorie balance]], [[Social connection]], [[F-goals]], [[Gut-brain axis]], [[Gut transit time]], [[GLP-1]], [[Probiotics]], [[Childhood trauma]], [[Short-chain fatty acids]], [[Plant diversity]], [[Legumes]], [[Chronic inflammation]], [[Colorectal cancer]]

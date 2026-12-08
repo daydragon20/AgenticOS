@@ -180,3 +180,8 @@ Tyson laat zien hoe wetenschap je ego eerlijk houdt: we zijn gemaakt van sterren
 
 ## Concepten
 [[Big Bang]], [[Dark energy]], [[Dark matter]], [[Black hole]], [[Event horizon]], [[Escape velocity]], [[Time dilation]], [[Tidal force]], [[Exoplanet]], [[Extraterrestrial life]], [[Multiverse]], [[Simulation hypothesis]], [[Exponential growth]], [[Kessler syndrome]], [[Space debris]], [[Space law]], [[Scientific method]], [[Belief system]], [[Agnosticism]], [[Cognitive bias]], [[Meaning of life]], [[Curiosity]], [[Pay it forward]], [[Psychedelics]], [[Surface tension]], [[Scaling laws]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Anderen helpen en toelaten]] *(5 afl.)*
+- [[Pijn wordt wijsheid]] *(3 afl.)*
+- [[Bewust betekenis creëren]] *(2 afl.)*

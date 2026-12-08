@@ -13,4 +13,4 @@ afleveringen: 1
 - Het scenario pauzeert op AI van topexpert-niveau (2035) omdat veiligheidsargumenten voor verdere stappen onvoldoende zijn; in 2040 zouden robuust uitgelijnde AI's weer slimmer mogen worden. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `1:31:06`
 
 ## Verwant
-[[AI 2040 Plan A]], [[Intelligence explosion]], [[Neural network]], [[Pre-training]], [[AI alignment]], [[Race dynamics]], [[Citizens dividend]], [[AGI]], [[Reinforcement learning]], [[Loss of control]], [[Rationalization]], [[Inference]], [[Concentration of power]], [[Superintelligence]], [[AI regulation]]
+[[AI 2040 Plan A]], [[AI alignment]], [[Loss of control]], [[Lie detection]], [[AGI]], [[Intelligence explosion]], [[Neural network]], [[Technological unemployment]], [[Rationalization]], [[Forecasting]], [[Pre-training]], [[Recursive self-improvement]], [[Citizens dividend]], [[Existential risk]], [[AI regulation]]

@@ -202,3 +202,11 @@ James Watt vertelt hoe hij met zijn vriend Martin BrewDog opbouwde uit niets, me
 
 ## Concepten
 [[Entrepreneurship]], [[Stockdale paradox]], [[Constraint]], [[Community]], [[Crowdfunding]], [[Marketing]], [[Brand building]], [[Leadership]], [[Incentive alignment]], [[Company culture]], [[Radical transparency]], [[Accountability]], [[Empathy]], [[Finance]], [[Outsourcing]], [[Imposter syndrome]], [[Goal setting]], [[Anxiety]], [[Therapy]], [[Loneliness]], [[Sustainability]], [[Autism]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*
+- [[Redenen om in therapie te gaan]] *(8 afl.)*
+- [[Ademwerk tegen hypervigilantie]] *(6 afl.)*
+- [[Eigenaar zijn, niet huurder]] *(5 afl.)*
+- [[Teamleden beoordelen en meenemen]] *(3 afl.)*
+- [[Basis van persoonlijke financiën leren]] *(3 afl.)*

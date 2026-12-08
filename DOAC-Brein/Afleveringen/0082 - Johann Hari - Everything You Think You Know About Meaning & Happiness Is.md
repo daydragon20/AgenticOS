@@ -217,3 +217,15 @@ Depressie, angst en verslaving zijn in de kern signalen van onvervulde menselijk
 
 ## Concepten
 [[Addiction]], [[Rat Park]], [[Connection]], [[Loneliness]], [[Depression]], [[Anxiety]], [[Meaning]], [[Extrinsic values]], [[Intrinsic values]], [[Materialism]], [[Advertising]], [[Social media]], [[Algorithm]], [[Childhood trauma]], [[ACE study]], [[Shame]], [[Stigma]], [[Social prescribing]], [[Psychedelics]], [[Remote work]], [[Autonomy]], [[Deferred gratification]], [[Outrage]], [[Collective action]], [[Therapy]], [[Antidepressants]], [[Cannabis legalization]], [[Empathy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Praten met wie het oneens is]] *(9 afl.)*
+- [[Vervalst beeld en jaloezie]] *(4 afl.)*
+- [[Steun zoeken bij tegenslag]] *(4 afl.)*
+- [[Werk met energie kiezen]] *(3 afl.)*
+- [[Schaamte loslaten door erover te praten]] *(2 afl.)*
+- [[Niet meedoen aan algoritme-woede]] *(3 afl.)*
+- [[Verbondenheid bij leegte]] *(2 afl.)*
+- [[Wat is je overkomen]] *(2 afl.)*
+- [[Geluk zoeken in status en geld]] *(2 afl.)*
+- [[Statusjacht en verbondenheid]] *(2 afl.)*

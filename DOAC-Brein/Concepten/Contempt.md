@@ -38,4 +38,4 @@ afleveringen: 7
 - **Radicaal eigenaarschap**: Erken je aandeel, ook als het 10/90 is → Onderzoek je aannames en projecties → Praat door tot er geen restwrok is → Vraag om excuses voor alles wat nodig is → Neem verantwoordelijkheid om te leren — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `01:17:37`
 
 ## Verwant
-[[Communication]], [[Trust]], [[Loneliness]], [[Attachment style]], [[Gratitude]], [[Oxytocin]], [[Narcissism]], [[Active listening]], [[Anger]], [[Parenting]], [[Timing]], [[Relationships]], [[Role models]], [[Dating apps]], [[Purpose]]
+[[Communication]], [[Trust]], [[Loneliness]], [[Attachment style]], [[Gratitude]], [[Oxytocin]], [[Active listening]], [[Narcissism]], [[Parenting]], [[Role models]], [[Timing]], [[Anger]], [[Relationships]], [[Accountability]], [[Purpose]]

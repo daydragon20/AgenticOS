@@ -18,4 +18,4 @@ afleveringen: 1
 - Vroege negatieve ervaringen of speelplaatsbabbels kunnen mensen jaren meedragen, zeker als er geen corrigerende positieve ervaring volgt. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `1:08:54`
 
 ## Verwant
-[[Novelty]], [[Social support]], [[Vaginismus]], [[Health]], [[Trauma]], [[Asexuality]], [[Relationship]], [[Avoidance]], [[Fight-or-flight response]], [[Attachment]], [[Sex education]], [[Expectations]], [[Technology distraction]], [[Quality time]], [[Marriage]]
+[[Asexuality]], [[Performance anxiety]], [[Sexual motivation]], [[Sex therapy]], [[Intimacy]], [[Independence]], [[Fight-or-flight response]], [[Sexual frequency]], [[Self-awareness]], [[Health]], [[Arousal]], [[Attachment]], [[Sexual desire]], [[Work-life balance]], [[Novelty]]

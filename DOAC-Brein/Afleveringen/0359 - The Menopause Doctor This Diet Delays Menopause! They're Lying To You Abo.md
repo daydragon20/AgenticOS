@@ -220,3 +220,23 @@ Menopauze is geen eierstokkenkwestie alleen maar een neuro-endocriene overgang d
 
 ## Concepten
 [[Menopause]], [[Perimenopause]], [[Estrogen]], [[Neuroendocrine system]], [[Brain fog]], [[Hormone replacement therapy]], [[Women's Health Initiative]], [[Alzheimer's disease]], [[Amyloid plaque]], [[Glucose metabolism]], [[Mitochondria]], [[Glymphatic system]], [[Sleep]], [[Caffeine]], [[Alcohol]], [[Hydration]], [[Mediterranean diet]], [[Omega-3 fatty acids]], [[Antioxidant]], [[Endocrine disruptor]], [[Surgical menopause]], [[Zone 2 training]], [[Cardiorespiratory fitness]], [[Selective estrogen receptor modulator]], [[Grandmother hypothesis]], [[Amygdala]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Slaap als eerste prioriteit]] *(22 afl.)*
+- [[Late cafeïne verstoort slaap]] *(13 afl.)*
+- [[Alcohol minimaliseren of laten]] *(14 afl.)*
+- [[Gevarieerde mix van beweging]] *(10 afl.)*
+- [[Cafeïne alleen 's ochtends]] *(9 afl.)*
+- [[Omega-3 via voeding of supplement]] *(10 afl.)*
+- [[Wekelijkse bewegingsdosis]] *(9 afl.)*
+- [[Mediterraan eten]] *(7 afl.)*
+- [[Hormoontherapie vroeg bespreken]] *(6 afl.)*
+- [[Geen plastic bij eten]] *(4 afl.)*
+- [[Leefstijl rond de menopauze]] *(2 afl.)*
+- [[Overtraining verlaagt hormonen]] *(4 afl.)*
+- [[Drie fasen van de menopauze]] *(2 afl.)*
+- [[Supplementen alleen bijvullen]] *(3 afl.)*
+- [[Cholesterol wat je eet]] *(2 afl.)*
+- [[Stadia en symptoomschalen]] *(2 afl.)*
+- [[Niet te laat starten met hormoontherapie]] *(2 afl.)*
+- [[Alcohol verergert hersenklachten]] *(2 afl.)*

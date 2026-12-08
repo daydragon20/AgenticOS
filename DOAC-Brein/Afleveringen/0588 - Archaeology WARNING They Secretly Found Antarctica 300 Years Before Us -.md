@@ -170,3 +170,12 @@ Hancock stelt dat de mensheid een vergeten episode heeft: een zeevarende, astron
 
 ## Concepten
 [[Lost civilization]], [[Younger Dryas impact hypothesis]], [[Younger Dryas]], [[Precession of the equinoxes]], [[Great Pyramid of Giza]], [[Göbekli Tepe]], [[Hunter-gatherer]], [[Ancient maps]], [[Flood myth]], [[Shamanism]], [[Ayahuasca]], [[DMT]], [[Psychedelics]], [[Consciousness]], [[Amazon geoglyphs]], [[Terra preta]], [[Nationalism]], [[Hubris]], [[Outsider]], [[Grief]], [[Critical thinking]], [[Science]], [[Nuclear war]], [[Existential risk]], [[Marriage]], [[Mortality]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Misrekening als kernrisico]] *(4 afl.)*
+- [[Ayahuasca niet thuis of alleen]] *(2 afl.)*
+- [[Vertrouw bewijs boven stemmen]] *(2 afl.)*
+- [[Fouten herstellen en leren]] *(3 afl.)*
+- [[Ayahuasca voorbereid in kleine groep]] *(2 afl.)*
+- [[Creëer je leven, beheer het niet]] *(2 afl.)*
+- [[Gul zijn met liefde]] *(2 afl.)*

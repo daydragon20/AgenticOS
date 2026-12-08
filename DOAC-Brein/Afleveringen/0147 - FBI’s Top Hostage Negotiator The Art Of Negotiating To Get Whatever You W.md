@@ -183,3 +183,14 @@ Onderhandelen is geen gevecht maar samenwerking: je krijgt wat je wilt door de a
 
 ## Concepten
 [[Negotiation]], [[Active listening]], [[Labeling]], [[Mirroring]], [[Loss aversion]], [[Empathy]], [[Tactical empathy]], [[Drama triangle]], [[Guided discovery]], [[Slow thinking]], [[That's right]], [[Oxytocin]], [[Voice tone]], [[Reputation]], [[Post-traumatic growth]], [[Mentor advice]], [[Decision making]], [[Collaboration]], [[Emotion regulation]], [[Perspective]], [[Psychology]], [[Relationship]], [[Trauma]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Kleine beloftes aan jezelf]] *(7 afl.)*
+- [[Partner begrijpen en laten zien]] *(7 afl.)*
+- [[Niet liegen en leugenaars bevragen]] *(6 afl.)*
+- [[Vragen stellen in plaats van praten]] *(5 afl.)*
+- [[Ruimte om te verwerken]] *(4 afl.)*
+- [[Eerlijk met compassie]] *(3 afl.)*
+- [[Loop naar de crisis toe]] *(2 afl.)*
+- [[Labelen en spiegelen]] *(2 afl.)*
+- [[Slachtofferrol blokkeert]] *(2 afl.)*

@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Listening
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Tijd en aandacht geven is wat medewerkers het meest willen; wie denkt alles te weten, weet niets. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]]
 - Luisteren is dat de ander zich gehoord voelt, niet woorden horen en terugkaatsen; vraag 'ga door' en 'wat nog meer'. — [[0176 - Simon Sinek The Advice Young People NEED To Hear]]
 - Een vaardigheid die we niet leren, anders dan horen; vraagt aandacht, moeite en nieuwsgierigheid. — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]]
 - Notitieboekje bij zich, luisteren naar personeel en klanten en daarna actie. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]]
+- Drie delen: waarnemen, verwerken en terugkoppelen; geavanceerd luisteren gebruikt woorden om te tonen dat je hoorde. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]]
 
 ## Advies
 - **Neem mensen aan die beter zijn dan jij en luister naar hen.** — Wie denkt alles te weten, weet niets; tijd en aandacht is wat mensen van je willen. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `21:19`
@@ -23,6 +24,8 @@ afleveringen: 7
 - **Luister bij de eerste date naar wat iemand zegt wie hij is en wat hij wil.** — Mensen vertellen meteen wie ze zijn. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `1:30:57`
 - **Neem een notitieboekje mee en luister naar medewerkers en klanten.** — Luisteren is volgens hem een van de belangrijkste eigenschappen van een leider. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `38:06`
 - **Oefen conflictoplossing: luister en spiegel terug.** — Het voelt onnatuurlijk voor mannen, maar het is een leerbare vaardigheid die verbinding bouwt. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:41:07`
+- **Geef eerlijke maar tactvolle feedback aan wie niet luistert of 'yeah yeah' zegt.** — Mensen zijn zich vaak niet bewust van hun gedrag. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:07:50`
+- **Gebruik woorden om te laten zien dat je luistert.** — Knikken zegt niets over echt luisteren. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `2:04:14`
 
 ## Inzichten
 - Wat medewerkers het meest van je willen is je tijd en aandacht en in de kamer zijn waar beslissingen vallen, steeds meer dan geld of status. Ze moeten kunnen spreken zonder angst voor gevolgen. — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `21:19`
@@ -47,10 +50,15 @@ afleveringen: 7
 - Beste datingtip volgens Osman: de eerste date vertelt iemand wie hij is; alles daarna is terugkrabbelen, dus luister goed. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `1:30:57`
 - Een goede leider is een goede luisteraar: hij neemt een notitieboekje mee, luistert naar personeel en klanten, handelt en koppelt terug naar degene die het idee gaf. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `38:06`
 - Conflictoplossing met een vrouwelijke partner vraagt volgens de host de vaardigheid om lang te luisteren (soms wekelijks 60-90 minuten), notities te maken en terug te spiegelen; dat voelt onnatuurlijk maar kan worden geleerd. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:41:07`
+- Mensen die 'ja ja ja' zeggen om de spreker te onderbreken lijken niet te luisteren; dit maakt luisterende mensen onzichtbaar voor de spreker. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:07:19`
+- Mensen verwarren luisteren met instemming; validatie is niet instemming en kan voorafgaan aan onenigheid; zo stopt het 'kapotte plaat'-effect. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:58:32`
+- Luisteren is veel moeilijker dan het lijkt omdat onze geest dwaalt; charisma komt meer uit hoe je luistert en reageert dan uit wat je zegt. Een TED-talk over spreken kreeg ongeveer 40 miljoen views, die over luisteren een fractie (volgens Julian Treasure). ⚠️ — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:59:34`
+- Een CIA-spion (Mike Baker) kon in een taxi zeven weken doorbrengen met luisteren naar een chauffeur om te achterhalen wat de man motiveerde (zoon met knieblessure) en dan een voorstel te doen. ⚠️ — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `2:01:06`
+- Luisteren heeft drie delen: waarnemen, verwerken en terugkoppelen; gevorderd luisteren toont met woorden (valideren, bevestigen, vervolgvragen, parafraseren) dat je hoorde, niet alleen knikken. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `2:03:11`
 
 ## Protocollen
 - **Open besluitvorming voor grote beslissingen**: Bepaal de gezamenlijke visie of de beslissing → Betrek iedere betrokken groep, van commercie tot supportersgroep → Bespreek in een informele, conversationele sfeer → Neem de beslissing gezamenlijk en met plezier — [[0133 - Karren Brady How To Win At Entrepreneurship & Love (at the same time)]] `25:28`
 - **Extreem luisteren**: Laat de ander zijn emmer leegmaken → Gebruik alleen: 'ga door', 'vertel me meer', 'wat nog meer' → Repareer niets en corrigeer niets → Zoek de blokkade onder het probleem — [[0176 - Simon Sinek The Advice Young People NEED To Hear]] `19:11`
 
 ## Verwant
-[[Resilience]], [[Communication]], [[Parenting]], [[Leadership]], [[Entrepreneurship]], [[Empathy]], [[Dating]], [[Therapy]], [[Relationships]], [[Sales]], [[Work-life balance]], [[Gender pay gap]], [[Kindness]], [[Monogamy]], [[Trauma]]
+[[Resilience]], [[Communication]], [[Parenting]], [[Leadership]], [[Entrepreneurship]], [[Kindness]], [[Validation]], [[Empathy]], [[Loneliness]], [[Relationships]], [[Therapy]], [[Dating]], [[Gender pay gap]], [[Work-life balance]], [[Sales]]

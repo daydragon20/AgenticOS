@@ -163,3 +163,11 @@ David Moyes vertelt over zijn opvoeding in Glasgow rond de amateurploeg van zijn
 
 ## Concepten
 [[Team culture]], [[Winning habit]], [[Discipline]], [[Planning]], [[Hiring]], [[Effort]], [[Gut feeling]], [[Decision making]], [[Due diligence]], [[Leadership]], [[Praise]], [[Delivering bad news]], [[Organizational culture]], [[Succession]], [[Resilience]], [[Public criticism]], [[Work-life balance]], [[Relationships]], [[Longevity]], [[Spending money]], [[Team vs individual]], [[Owner interference]], [[Reputation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Partner begrijpen en laten zien]] *(7 afl.)*
+- [[Eigenaar zijn, niet huurder]] *(5 afl.)*
+- [[Ochtendvraag over bijdragen]] *(3 afl.)*
+- [[Slecht nieuws brengen]] *(2 afl.)*
+- [[Werken met mensen die je liefhebt]] *(2 afl.)*
+- [[Ruis rond kritiek afsluiten]] *(2 afl.)*

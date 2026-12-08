@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Sauna
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Stoomkamer of sauna enkele dagen per week; volgens Ahmed verhoogt dat waarschijnlijk de levensduur. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]]
@@ -12,6 +12,7 @@ afleveringen: 7
 - Warmtegewenning duurt voor vrouwen langer en de cyclus bepaalt de aanpak. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
 - Warmte-exposure die in Finse studies aan minder hart- en vaatsterfte is gekoppeld. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
 - Doelbewuste hittebelasting die matige aerobe inspanning nabootst en gekoppeld is aan lagere sterfte. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
+- Regelmatig saunagebruik hangt samen met minder hartziekte en langere levensduur in Finse studies. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]]
 - Infrarood of Fins; ziet de gast als 'lazy cardio' en herstelmiddel. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
 ## Advies
@@ -21,6 +22,7 @@ afleveringen: 7
 - **Gebruik de cold plunge op 15-16 graden Celsius.** — Vrouwen reageren anders op koude en hitte door onderhuids vet en vasoconstrictie. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `57:19`
 - **Ga vaker in de sauna en sluit af met een korte koude prikkel.** — Verhoogt de lichaamstemperatuur en interferonrespons; koude houdt de kern warm en kickt witte bloedcellen los. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:33:47`
 - **Gebruik een hete traditionele sauna of hot tub regelmatig.** — Bootst matige inspanning na en verbetert hart, bloeddruk, stemming en slaap. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:16:46`
+- **Ga regelmatig in de sauna.** — Minder hartziekte en vroegtijdig overlijden in Finse studies; mogelijk via hitteschokeiwitten. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `1:47:05`
 - **Prioriteer slaap voor herstel; gebruik sauna als aanvulling.** — Groeihormoon en IGF-1 pieken tijdens slaap. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:23:09`
 
 ## Inzichten
@@ -39,6 +41,7 @@ afleveringen: 7
 - Sauna 4-7 keer per week (± 20 minuten op 175-180 F) hing samen met 50% minder cardiovasculaire sterfte en 40% minder totale sterfte dan 1 keer per week. Sauna bootst matige aerobe inspanning na (hartslag, hartminuutvolume, bloedstroom) en kan trainingsvoordelen aanvullen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:16:46`
 - 15 minuten sauna na fietsen gaf in studies een grotere verbetering van cardiorespiratoire fitheid, cholesterol/lipiden en bloeddruk dan fietsen alleen. Ook een hot tub verbeterde de bloeddruk volgens een recente studie. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:18:22`
 - Sauna verhoogt groeihormoon 2- tot 16-voudig en IGF-2 (gekoppeld aan geheugen en leren in dierstudies). Het kan ook de stressweerbaarheid vergroten, en helpt slaap via groeihormoon en slaapverwekkende cytokines. Patrick repeteert daarom talks in de sauna. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:20:55`
+- Regelmatig saunagebruik hangt samen met minder hart- en vaatziekten en een langer leven (Finse mannen); het mechanisme is onbekend, hitteschokeiwitten zijn een kandidaat. — [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]] `1:47:05`
 - Slaap is herstel nummer één: groeihormoon en IGF-1 pieken, spieren groeien en de hersenen ruimen op. Sauna noemt ze 'lazy cardio' en verlies van oestrogeen maakt zoutregulatie slechter. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:23:09`
 
 ## Protocollen
@@ -48,4 +51,4 @@ afleveringen: 7
 - **Hittebehandeling bij depressie (Ashley Mason, onderzoek)**: Ga in een infrarood hot-bed (hoofd buiten) zodat de kerntemperatuur 1,5-2 graden stijgt. → Blijf er meer dan een uur in. → Combineer met CBT. → 4 of 8 rondes over 1-2 maanden. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `2:13:41`
 
 ## Verwant
-[[Sleep]], [[Vitamin D]], [[Insulin resistance]], [[Protein]], [[Circadian rhythm]], [[Cortisol]], [[Omega-3]], [[Dopamine]], [[Alcohol]], [[Exercise]], [[Depression]], [[Melatonin]], [[Dementia]], [[Creatine]], [[Gratitude]]
+[[Sleep]], [[Vitamin D]], [[Exercise]], [[Alcohol]], [[Insulin resistance]], [[Protein]], [[Cortisol]], [[Circadian rhythm]], [[Omega-3]], [[Dopamine]], [[Melatonin]], [[Depression]], [[Dementia]], [[Creatine]], [[Intermittent fasting]]

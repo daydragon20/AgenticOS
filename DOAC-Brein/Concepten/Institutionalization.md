@@ -13,4 +13,4 @@ afleveringen: 1
 - Op zijn 44e vrij had hij niets: geen auto, geld of kleren, en kende hij zijn kinderen en neefjes niet; zijn enige bezit waren zijn ouders. Hij kon aanvankelijk niet eens een hotdog bestellen en wilde terug naar de gevangenis. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `1:21:14`
 
 ## Verwant
-[[Moral disengagement]], [[Incentives]], [[Parental approval]], [[Guilt]], [[Authenticity]], [[Blue wall of silence]], [[Consequences]], [[Optimism bias]], [[Reintegration]], [[Social conformity]], [[Honesty]], [[Stress & anxiety]], [[Cognitive dissonance]], [[Motivation]], [[Addiction]]
+[[Moral disengagement]], [[Motivation]], [[Honesty]], [[Optimism bias]], [[Prison]], [[Corruption]], [[Police]], [[Authenticity]], [[Blue wall of silence]], [[Parental approval]], [[Reintegration]], [[Incentives]], [[Addiction]], [[Guilt]], [[Cognitive dissonance]]

@@ -12,4 +12,4 @@ afleveringen: 1
 - Experience goods (maaltijdboxen als Gousto/HelloFresh, de Quooker) zijn moeilijk vooraf te waarderen en pas na gebruik overtuigend; het marketingprobleem is hoe je mensen de eerste keer laat proberen. — [[0165 - The Marketing Secrets Apple & Tesla Always Use Rory Sutherland]] `12:36`
 
 ## Verwant
-[[Novelty]], [[Storytelling]], [[Customer service]], [[Remote work]], [[Habit]], [[Price elasticity]], [[Education]], [[Career]], [[Brand building]], [[Friction]], [[Counter-signaling]], [[Uncertainty]], [[Perceived value]], [[Innovation]], [[Placebo effect]]
+[[Habit]], [[Career]], [[Uncertainty]], [[Scarcity]], [[Data]], [[Friction]], [[Psychological moonshot]], [[Self-awareness]], [[Innovation]], [[Curiosity]], [[Customer service]], [[Customer need]], [[Remote work]], [[Perceived value]], [[Customer loyalty]]

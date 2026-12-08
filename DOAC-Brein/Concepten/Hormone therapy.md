@@ -28,4 +28,4 @@ afleveringen: 2
 - **Hormoontherapie stap voor stap (voorbeeldpatient)**: Start met vaginale hormonen bij droogte, pijn, UTI's → Voeg bij opvliegers, nachtzweet en botverlies estrogeen toe, met progesteron 's avonds als je een baarmoeder hebt → Voeg bij aanhoudend laag libido testosteron toe; verwacht 4-6 maanden voor effect → Controleer botdichtheid en bespreek gedeeld besluit — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `41:21`
 
 ## Verwant
-[[Menopause]], [[GLP-1]], [[Perimenopause]], [[Menstrual cycle]], [[Resistance training]], [[Omega-3]], [[Insulin resistance]], [[Protein]], [[Bone health]], [[Endometriosis]], [[Vitamin D]], [[Gut microbiome]], [[Hypothalamus]], [[Jet lag]], [[PCOS]]
+[[Menopause]], [[GLP-1]], [[Perimenopause]], [[Omega-3]], [[Sauna]], [[Creatine]], [[PCOS]], [[Q angle]], [[Insulin resistance]], [[Hypothalamus]], [[Iron]], [[Fasting]], [[Endometriosis]], [[Jet lag]], [[Vitamin D]]

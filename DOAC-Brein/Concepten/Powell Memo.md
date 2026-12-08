@@ -13,4 +13,4 @@ afleveringen: 1
 - Het Powell Memo van 1971 geldt voor Talarico als blauwdruk voor het terugdraaien van New Deal en Great Society: bedrijven bundelen krachten, steken enorme bedragen in de politiek van beide partijen, versterken hun stem in de media en benoemen sympathieke rechters. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `17:02`
 
 ## Verwant
-[[Labor union]], [[Job displacement]], [[AI dividend]], [[Immigration reform]], [[Artificial intelligence regulation]], [[Health care monopoly]], [[Systemic reform]], [[Crony capitalism]], [[Tax policy]], [[Loving your neighbor]], [[Term limits]], [[Faith]], [[Trickle-down economics]], [[Child tax credit]], [[Gerrymandering]]
+[[Artificial intelligence regulation]], [[Child tax credit]], [[AI dividend]], [[Gerrymandering]], [[Trickle-down economics]], [[Carried interest loophole]], [[Burnout]], [[Tax policy]], [[Checks and balances]], [[Faith]], [[Wealth inequality]], [[Term limits]], [[Crony capitalism]], [[Labor union]], [[Job displacement]]

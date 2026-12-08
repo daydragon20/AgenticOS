@@ -13,4 +13,4 @@ afleveringen: 1
 - Op zijn 18e maakte hij van maart tot augustus 1993 een turbulente periode door met 'vervorming' door wiet, schaamte en schuld omdat hij zijn moeder pijn deed. — [[0268 - will.i.am Opens Up “I Would Have Had Children 10 Years Ago!!!” Guilt, Sha]] `47:19`
 
 ## Verwant
-[[Creativity]], [[Education inequality]], [[Depression]], [[Relationship]], [[Mental health stigma]], [[ADHD]], [[Mentorship]], [[Future thinking]], [[Data ownership]], [[Humility]], [[Parenting]], [[Anxiety]], [[Likeness rights]], [[Competition]], [[Artificial intelligence]]
+[[Mental health stigma]], [[Parenting]], [[Future thinking]], [[Mentorship]], [[Competition]], [[Generative AI]], [[Likeness rights]], [[Education inequality]], [[Fatherhood]], [[Data ownership]], [[ADHD]], [[Anxiety]], [[Artificial intelligence]], [[Creativity]], [[Relationship]]

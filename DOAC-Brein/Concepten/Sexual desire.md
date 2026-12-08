@@ -31,4 +31,4 @@ afleveringen: 4
 - Polariteit (het spelen met macht en verschil) kan seksueel bevredigend zijn; Szal ziet bij professionele vrouwen vaak een voorkeur voor een vleugje dominantie of overgave. Het is persoonlijk en moet je bespreken. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:41:34`
 
 ## Verwant
-[[Novelty]], [[Trauma]], [[Mindfulness]], [[Communication]], [[Sleep]], [[Stress]], [[Testosterone]], [[Estrogen]], [[Cortisol]], [[Social support]], [[Vaginismus]], [[Health]], [[Asexuality]], [[Relationship]], [[Avoidance]]
+[[Novelty]], [[Mindfulness]], [[Trauma]], [[Communication]], [[Stress]], [[Sleep]], [[Testosterone]], [[Estrogen]], [[Cortisol]], [[Asexuality]], [[Performance anxiety]], [[Sexual motivation]], [[Sex therapy]], [[Intimacy]], [[Sexual self-confidence]]

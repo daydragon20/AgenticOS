@@ -197,3 +197,11 @@ Zitron stelt dat generatieve AI (LLM's) in de kern een con is: de bedrijven over
 
 ## Concepten
 [[Generative AI]], [[Large language model]], [[AI bubble]], [[Rot-com bubble]], [[Capital expenditure]], [[GPU]], [[Data center]], [[Token]], [[Subsidized pricing]], [[Annualized run rate]], [[Circular financing]], [[Hallucination]], [[Agentic AI]], [[Innovator's dilemma]], [[Dot-com bubble]], [[Venture capital]], [[Autonomous vehicle]], [[Job displacement]], [[Critical thinking]], [[Open source]], [[Relationships]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[AI-uitvoer controleren]] *(3 afl.)*
+- [[Verdienmodel en kosten van AI]] *(4 afl.)*
+- [[Meerdere perspectieven verzamelen]] *(2 afl.)*
+- [[Beloftes van techbedrijven wantrouwen]] *(2 afl.)*
+- [[Voorzichtig met AI-aandelen]] *(2 afl.)*
+- [[Gevolgen van een AI-crash]] *(2 afl.)*

@@ -14,4 +14,4 @@ afleveringen: 1
 - Belasting op AI-bedrijven vertraagt en bestuurt de technologie, maar vereist internationale coördinatie; bedrijven kunnen naar Dubai verhuizen, al blijft de concentratie van talent (Silicon Valley) voorlopig sterker. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `1:18:04`
 
 ## Verwant
-[[Open source]], [[Pessimism aversion trap]], [[Autonomous weapons]], [[Race condition]], [[Choke points]], [[Universal basic income]], [[Precautionary principle]], [[Public benefit corporation]], [[Transhumanism]], [[Proliferation]], [[Cybersecurity]], [[Superintelligence]], [[Containment]], [[Scaling laws]], [[Energy]]
+[[Mutually assured destruction]], [[Radical abundance]], [[Unemployment]], [[Precautionary principle]], [[Race condition]], [[Synthetic pathogens]], [[Public benefit corporation]], [[Pessimism aversion trap]], [[Quantum computing]], [[Containment]], [[Existential risk]], [[Autonomous weapons]], [[Transhumanism]], [[Regulation]], [[Proliferation]]

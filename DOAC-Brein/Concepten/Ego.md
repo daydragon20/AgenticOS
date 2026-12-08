@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 31
+afleveringen: 32
 ---
 # Ego
 
-*Komt voor in 31 aflevering(en).*
+*Komt voor in 32 aflevering(en).*
 
 ## Hoe gasten het zien
 - Woede ontstaat wanneer je vergroeit met je ego (mijn vrouw, mijn huis); je kunt je ego zien in plaats van het te zijn. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -25,6 +25,7 @@ afleveringen: 31
 - Zowel opgeblazen als zelfveroordelend ego (jezelf constant bezig houden) zijn egotisme; tegenslag dwingt je het ego onder ogen te zien. — [[0275 - The Discipline Expert The 4 Surprising & Easy Habits ALL High Achievers H]]
 - De oudste spirituele strijd: zolang je de zelf-wil en ego-bevrediging promoot word je nooit gelukkig; het ego wil uitkomsten en anderen beheersen. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]]
 - Hij noemt het zijn 'fault self': de stem van ambitie en ego die negatieve boodschappen geeft en prioriteiten vertroebelt. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
+- Winnen boven gelijk hebben; mensen aannemen die beter zijn dan jij (overlings in plaats van onderlings). — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]]
 - Alles over hoe iemand zichzelf ziet, ook bij mensen zonder groot ego; bijvoorbeeld Moeder Teresa wilde gezien worden als opofferend. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
 - Het deel dat vergelijkt (ahamkara); social media versterkt het en leidt tot minderwaardigheid. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]]
 - Een sterke kracht die in de militaire geschiedenis en in bedrijven tot fatale fouten leidt. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
@@ -47,6 +48,7 @@ afleveringen: 31
 - **Maak kunst vanuit intentie en laat de uitkomst los.** — Wie zijn identiteit op cijfers baseert is altijd teleurgesteld; berekenen werkt niet. — [[0244 - Macklemore How I Destroyed My Addiction & Overcame My Darkest Times]] `32:25`
 - **Luister zo lang mogelijk en actief, en stel je volgende vraag op basis van wat je net hoorde.** — Het geeft de beste vragen en het meeste inzicht in wat iemand nodig heeft. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `16:36`
 - **Beloof jezelf in een crisis welk leven je wilt en houd je eraan.** — Dat gaf hem richting na de diagnose van zijn zoon. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `46:40`
+- **Neem mensen aan die beter zijn dan jij.** — Een dirigent is groot door wie hij binnenhaalt. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:29:09`
 - **Zorg dat je geen ruzie hoeft te winnen: wees ervaren in het zoeken naar het juiste antwoord, niet in gelijk krijgen.** — Seniore ondernemers geven om succes, niet om hun oorspronkelijke hypothese. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `26:37`
 - **Vraag jezelf regelmatig af of jij de juiste persoon bent voor wat het bedrijf morgen nodig heeft.** — Randolph's stap terug als CEO was zijn slimste beslissing en leidde tot de renaissance van Netflix. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `46:01`
 - **Probeer te stoppen met jezelf bewijzen en vergelijken met anderen.** — Gevoelens van ontoereikendheid en competitie komen voort uit een te klein zelfbeeld. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `30:01`
@@ -117,6 +119,7 @@ afleveringen: 31
 - Hij noemt de negatieve innerlijke stem zijn 'fault self' (ego) en leerde dat hij kan beslissen er geen grip op toe te staan. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `41:34`
 - Voor de diagnose van zijn zoon leefde hij met een gordijn voor zijn ogen: ambitie, ego, meer macht en geld. In één moment verdween dat filter en zag hij wat belangrijk is. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `44:36`
 - In een toilet van het kinderziekenhuis beloofde hij: komen we hier doorheen, dan leef ik anders, vriendelijker en empathischer, en laat ik ego niet winnen. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `46:40`
+- Neem 'overlings', geen 'underlings': iedereen in zijn organisaties is beter dan hij in zijn taak; een dirigent speelt niet alle instrumenten. Winnen is belangrijker dan gelijk hebben. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:29:09`
 - De vier kernmotivaties zijn RICE: reward, ideology, coercion, ego. Rangorde van sterkte: ideologie, ego, beloning, dwang. Dwang werkt slecht: wie een pistool op je hoofd houdt, verliest je vertrouwen en krijgt het niet twee keer; ideologie houdt mensen lang bij je. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `49:16`
 - Mensen denken dat externe dingen (promotie, partner, geld) innerlijke problemen oplossen; maar het brein verplaatst de doelpalen steeds en blijvend geluk komt daar niet van. — [[0331 - The Male Psychology Doctor “There Is A Crisis Going On With Men!, “We’ve]] `03:06`
 - Extreme ownership is pijnlijk omdat je ego ertegen vecht, maar ook bevrijdend: als de problemen door jou komen, kun jij ze ook oplossen. Zo krijg je controle over je lot. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `16:38`
@@ -149,4 +152,4 @@ afleveringen: 31
 - **Spirituele oefening om een transcendente ervaring te laten gebeuren (volgens Dr. K)**: Doe ohm-chanting → Neem de yogahouding siddhasana aan met de linkerhiel tegen het perineum → Doe pranayama die de ademhaling sterk vertraagt → Pas dieet en ademhaling aan en bouw het vermogen op om metabole acidose te verdragen → Laat het ego los en zet je open; de ervaring zelf kun je niet afdwingen — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:46:43`
 
 ## Verwant
-[[Resilience]], [[Purpose]], [[Social media]], [[Relationships]], [[Leadership]], [[Identity]], [[Work-life balance]], [[Parenting]], [[Communication]], [[Empathy]], [[Mental health]], [[Emotional regulation]], [[Authenticity]], [[Motivation]], [[Entrepreneurship]]
+[[Resilience]], [[Purpose]], [[Relationships]], [[Social media]], [[Work-life balance]], [[Leadership]], [[Identity]], [[Parenting]], [[Empathy]], [[Mental health]], [[Communication]], [[Authenticity]], [[Emotional regulation]], [[Motivation]], [[Entrepreneurship]]

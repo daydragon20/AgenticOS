@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 24
+afleveringen: 29
 ---
 # Gut microbiome
 
-*Komt voor in 24 aflevering(en).*
+*Komt voor in 29 aflevering(en).*
 
 ## Hoe gasten het zien
 - Voeding voor darmbacteriën en vitaminen voor de darmwand als basis van zijn product. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]]
@@ -28,6 +28,10 @@ afleveringen: 24
 - De bacteriën in de darm maken neurotransmitters; kunstmatige zoetstoffen verlagen goede bacteriën. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
 - Darmflora die vasten kort ruimt en na heropbouw kan herstellen afhankelijk van het refeeding-dieet. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
 - De bacteriën en virussen in de darm die micronutriënten en korteketenvetzuren maken en de darmwand beschermen. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
+- Darmflora die oestrogeen helpt afbreken; voedt zich met vezels en wordt minder divers rond de overgang. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
+- Zij ziet vezels niet als noodzakelijk; vis en carnivoor kunnen de darmflora verbeteren. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]]
+- 38 biljoen microben in de dikke darm die de darmbarriere onderhouden, vezels verwerken en het immuunsysteem trainen; 60% van het gewicht van ontlasting is microbieel. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]]
+- 40-100 biljoen microben, vooral in de dikke darm, die voedsel afbreken, het immuunsysteem trainen en het brein beïnvloeden. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
 - Darmbacterien die als commensalen B-vitamines produceren in ruil voor vitamine D van de gastheer. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 - Darmbacteriën maken stoffen zoals korteketenvetzuren die genexpressie en hersenfunctie beïnvloeden. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -48,6 +52,9 @@ afleveringen: 24
 - **Eet veel vezels en een grote variatie aan groenten.** — Voedt een brede variatie goede darmbacteriën. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `53:29`
 - **Neem inuline met FOS en eet gefermenteerd voedsel.** — Voedt goede bacteriën en geeft postbiotica als K2 en korteketenvetzuren. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `51:56`
 - **Slaap 7 uur per nacht en beperk tijdzonewisselingen.** — Slecht slapen verstoort insuline, lever en darmmicrobioom. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `54:32`
+- **Eet planten- en vezelrijk en beperk ultrabewerkt voedsel.** — Verlaagt ontsteking en voedt het microbioom. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:37:37`
+- **Eet 30 verschillende planten per week.** — Verschillende chemicaliën voeden zoveel mogelijk goede microben. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `25:28`
+- **Gebruik resistent zetmeel voor darm en slaap.** — Verandert de vezelsamenstelling en voedt de microbiota; lijkt slaap te verbeteren. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `19:36`
 - **Neem na het opbouwen van vitamine D een B50-complex gedurende 3 maanden.** — Het geeft het microbioom de groeifactoren om weer zelf B's te maken. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:08:01`
 - **Eet gefermenteerd voedsel (kimchi, zuurkool, kefir, yoghurt) voor een gezonder microbioom.** — Het levert bacterien die B-vitamines en reuteri maken. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:34:26`
 - **Eet het dieet dat bij jou past en kijk hoe je darmen reageren.** — Je klachten tonen of je bacterien tevreden zijn. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:43:42`
@@ -146,6 +153,27 @@ afleveringen: 24
 - Als je darmen, voeding, vezels en supplementen aanpakt, stopt volgens hem de stijging van de calciumscore; de score moet niet blijven stijgen. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `47:22`
 - Vezels voeden goede bacteria; suiker voedt slechte en kan SIBO geven. Fermenteerd voedsel levert bacteriën en postbiotica zoals K2 en korteketenvetzuren. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `51:26`
 - Slechte tanden, mondbacteriën en chronische (schimmel)sinusitis worden gekoppeld aan aortaklepvernauwing, coronaire verkalking en kransslagaderziekte. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:15:09`
+- Je kunt niet uit een slecht dieet trainen: 100 calorieën per mijl hardlopen versus drie Thin Mints met 180 calorieën; ook bij elite-atleten telt de samenstelling van de voeding en suikerrijke gels kunnen de darmflora verstoren. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:25:09`
+- Ultrabewerkt voedsel (60% van het Amerikaanse dieet) is overwegend ontstekingsbevorderend; vezels, planten, fruit en groenten voeden het microbioom en verlagen ontsteking; dierlijk vlees heeft geen vezels en een carnivore dieet is niet microbioomvriendelijk. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:36:34`
+- In de laatste vier tot vijf jaar voor de menopauze neemt de diversiteit van het microbioom af; het microbioom helpt oestrogeen omzetten en uitscheiden, dus diversiteit van plantaardig voedsel is belangrijk. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:39:40`
+- Bosworth vindt vezels niet noodzakelijk voor een gezond microbioom; mensen met darmklachten verbeteren op carnivoor. Butyraat/bèta-hydroxybutyraat stimuleert GLP-1 en daar zorgt keto voor. ⚠️ — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:03:11`
+- De darm is een keten van drie verdedigingslagen: microben, darmbarriere en immuunsysteem. Als microben en barriere falen, moet het immuunsysteem aan en dat is ontsteking; herstel je de microben dan herstelt de barriere en koelt het immuunsysteem af. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `09:22`
+- Gas reist met de ontlasting: bij verstopping fermenteren microben alles wat ze tegenkomen (vezel, eiwit) met onbeperkte tijd, wat gas en opgeblazenheid geeft; na een goede ochtendstoelgang verdwijnt het. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `26:30`
+- 60% van het gewicht van ontlasting is microbieel. Oplosbare vezel in je drinken geeft een grotere, gezondere stoelgang omdat je de microben voedt en ze zich vermenigvuldigen. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `27:01`
+- Gas en opgeblazenheid hebben drie hoofdoorzaken: motiliteit (verstopping), een beschadigd microbioom dat vezels slecht verwerkt, en voeding zoals lactose en fructanen. Microben hebben ca. 60.000 enzymen die wij niet hebben. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `29:36`
+- Glyphosate (Roundup) wordt volgens de gast in de VS gebruikt om tarwe snel te laten drogen, staat niet op het etiket en blokkeert het shikimaatpad dat darmmicroben wel nodig hebben maar mensen niet; het verschuift de balans naar ontstekingsbacterien. Daarom zouden mensen in Italie tarwe wel verdragen. ⚠️ — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `32:11`
+- Het darmmicrobioom reageert snel: keuzes van vandaag zijn morgen zichtbaar, microben kunnen zich in ongeveer 20 minuten vermenigvuldigen en de barriere wordt elke 3-5 dagen vernieuwd. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `50:22`
+- Een studie met microbioom van mensen in Italie, Singapore en inheemse stammen (Boliviaanse Amazone, Maleisie) liet zien dat de stammen veel diverser waren en niet de leeftijdsgebonden toename van ontsteking vertoonden, deels door dagritme met de zon en sociale verbondenheid. ⚠️ — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `58:06`
+- Het microbioom van de moeder tijdens de zwangerschap voorspelt allergie bij het kind, en meer vezels tijdens de zwangerschap verlaagt de kans op allergische ziekte. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:20:25`
+- Antibiotica, flesvoeding en keizersnede zijn geassocieerd met een verhoogd risico op allergische, auto-immuun- en metabole ziekten bij kinderen. Moedermelk bevat 200+ menselijke melkoligosachariden (HMO's) die alleen de baby-microben voeden. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:21:26`
+- In een Finse studie van ~1.100 kinderen voorspelden antibioticagebruik in het eerste jaar, flesvoeding en een tekort aan korteketenvetzuur-producerende bacterien op 12 maanden wie allergie kreeg voor het vijfde jaar. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:22:29`
+- In een Stanford-studie (Gardner, Sonnenburg) vergrootte 8 weken gefermenteerd voedsel de diversiteit van het microbioom en verlaagde ontsteking. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:57:39`
+- Darmmicroben zijn zeer specifiek: sommige eten alleen bepaalde stoffen, bijvoorbeeld één soort die koffie afbreekt (in het transcript 'Lorenabacta') en daarbij stoffen maakt die mogelijk verklaren waarom koffie goed is voor het hart. Een gevarieerd dieet is als een dierentuin met zeldzame dieren die elk eigen voer nodig hebben. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `25:59`
+- Goede microben verdringen slechte door ze uit te hongeren; slechte microben leven van junkfood, slechte vetten en kunstmatige stoffen. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `28:06`
+- Zoe test microben met een nieuwe score op 100 gemeenschappelijke microben (50 goed, 50 slecht) omdat mensen maar ongeveer 20% van hun microben delen; diversiteit alleen is een slechtere maat. Gepubliceerd in Nature. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `33:24`
+- De dikke darm herbergt 99% van de microben en zet vezels om in korte-keten-vetzuren; de darm heeft een eigen zenuwstelsel ('tweede brein', eerder gevormd) en bevat 70% van de immuuncellen. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `37:33`
+- Additieven (emulgatoren, conserveermiddelen, gommen, kleurstoffen, smaakstoffen, kunstmatige zoetstoffen) zijn gemaakt om je te misleiden en schaden microben die dat nooit eerder in de natuur tegenkwamen. Zoe gebruikt nu een schaal nul/mild/matig/hoog risico. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `58:27`
+- Een lange nachtelijke vastenperiode geeft de darm rust, verbetert de darmwand (minder lek en ontsteking) en laat microben opruimen. In een Zoe-studie met meer dan 100.000 mensen haakte een derde af bij 14 uur, een derde bleef het na twee jaar doen en een derde deed het soms. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:08:22`
 - De acht B-vitamines worden door darmbacterien gemaakt (als groeifactoren) en door ons opgenomen; het microbioom is volgens de gast het productiesysteem van B-vitamines. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:01:16`
 - Het menselijk microbioom heeft ± 200 normale bacterien in vier groepen, waarvan we slechts ± 2% kennen, maar het genetische profiel van alle is bekend. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:02:50`
 - Vitamine D beinvloedt het microbioom (pas sinds 2020 onderzocht); in haar hypothese leveren mensen D en leveren bacterien in ruil de B-vitamines, als commensalen. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:05:24`
@@ -164,5 +192,9 @@ afleveringen: 24
 - De geboortewijze zaait het microbioom: vaginale geboorte geeft bacteriën uit de geboortekanaal; bij een keizersnede ontstaat het microbioom uit wat op de handschoen zit. Er wordt onderzoek gedaan naar het overbrengen van een swab. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:17:15`
 - Maagzuurremmers (PPI's) veranderen de pH van de darm en de bacteriën, kunnen de darmwand lekkend maken, waardoor ontstekingsstoffen de hersenen bereiken en microglia verschuiven. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:18:49`
 
+## Protocollen
+- **Acht regels voor darmgezondheid (Spector)**: Eet bewust → Eet 30 planten per week → Eet drie porties gefermenteerd voedsel per dag → Pivot je eiwit naar bonen, peulvruchten, paddenstoelen en volle granen → Denk kwaliteit, niet calorieën → Vermijd ultrabewerkt voedsel met hoog risico → Eet veel kleuren en bittere planten (polyfenolen) → Geef je darm rust: 12-14 uur nachtelijk vasten, eetvenster ongeveer 10 uur — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `24:58`
+- **Periodiek keto-reset (voorstel, niet bewezen)**: Ga elke drie tot zes maanden een paar dagen tot een week in ketose → Houd tijdens keto je darm gevoed, bijvoorbeeld met Daily 30 dat de ketose niet verstoort → Spector wil zichzelf later dit jaar testen; bewijs ontbreekt nog — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:16:42`
+
 ## Verwant
-[[Sleep]], [[Insulin resistance]], [[Exercise]], [[Ultra-processed food]], [[Ketogenic diet]], [[Depression]], [[Intermittent fasting]], [[Alcohol]], [[Circadian rhythm]], [[Visceral fat]], [[Cortisol]], [[Inflammation]], [[Protein]], [[Trauma]], [[Anxiety]]
+[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Ketogenic diet]], [[Exercise]], [[Ultra-processed food]], [[Inflammation]], [[Depression]], [[Circadian rhythm]], [[Visceral fat]], [[Vitamin D]], [[Alcohol]], [[Protein]], [[Cortisol]], [[Fiber]]

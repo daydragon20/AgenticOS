@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 19
 ---
 # Caffeine
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 19 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gevoeligheid is genetisch; een hoge halfwaardetijd, maar niet per se problematisch in de ochtend. — [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]]
@@ -21,6 +21,8 @@ afleveringen: 17
 - Werkt na ongeveer 15 minuten; gebruik strategisch met een dutje, en vermijd het in het vliegtuig. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
 - Pre-workout en cafeine zijn optioneel; bovengrens waar problemen beginnen is ongeveer 1000 mg per dag. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
 - Lijkt op adrenaline; matig goed, te veel houdt je in sympathische stand. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
+- Kafeïne 90 minuten na het wakker worden uitstellen om de natuurlijke ochtendcortisol en adenosine-systeem te respecteren. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]]
+- Blokkeert adenosine-receptoren; halfwaardetijd 6-8 uur; beter 90 minuten na ontwaken en niet na 14:00. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]]
 - Ergogeen hulpmiddel dat slaaptekort deels compenseert maar niet de volle prestatie terugbrengt; goed uitgerust plus cafeïne is het best. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 
 ## Advies
@@ -49,6 +51,11 @@ afleveringen: 17
 - **Hydrateer in het vliegtuig en pas alvast je slaap- en eetmomenten aan de nieuwe tijdzone aan.** — Uitdroging, cafeïne en alcohol verergeren jetlag en maken slapen lastiger. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:11:18`
 - **Begin met zo weinig cafeine als je nodig hebt en gebruik pre-workout alleen als je echt te weinig energie hebt.** — Niet iedereen heeft stimulantia nodig; bij veel energie is er geen reden. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `49:34`
 - **Beperk koffie tot één of twee kopjes per dag.** — Cafeïne houdt je sympathisch; de voordelen komen van vezels en polyfenolen. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:17:42`
+- **Stel kafeïne 90 minuten na het wakker worden uit.** — Het adenosinesysteem is in die eerste 90 minuten niet dominant; het voorkomt de middagdip volgens hem. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `36:51`
+- **Gebruik de nap-a-latte bij slaaptekort.** — Adenosine brandt weg tijdens de nap en de cafeïne blokkeert nieuwe adenosine; effect ± 4 uur. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `10:22`
+- **Drink eerst water, dan pas cafeïne.** — Je verliest bijna een liter in de nacht en cafeïne is plasdrijvend. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `17:37`
+- **Wacht 90 minuten na ontwaken met cafeïne.** — Adrenaline en cortisol zijn dan gedaald en cafeïne geeft meer effect. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `17:37`
+- **Stop met cafeïne rond 14:00.** — Voorkomt inslaapproblemen. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `26:23`
 - **Wees uitgerust én gecafeïneerd als je beste prestatie wilt, en vertrouw niet op cafeïne om slaaptekort goed te maken.** — Cafeïne brengt je terug naar normaal, niet naar het niveau van uitgerust plus cafeïne. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `35:41`
 
 ## Inzichten
@@ -99,6 +106,10 @@ afleveringen: 17
 - In het vliegtuig: hydrateren (uitdroging verergert jetlag), slaap- en maaltijdtijden alvast op de nieuwe tijdzone zetten, een reisslaapkit (oogmasker, oordoppen, noise cancelling koptelefoon, eigen kussen), cafeïne en alcohol minimaal houden. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:11:18`
 - Pre-workout en cafeine zijn optioneel; bovengrens waar gezondheidsproblemen kunnen beginnen is ongeveer 1000 mg cafeine per dag; sommige pre-workouts bevatten 250-550 mg per portie. Begin met zo weinig mogelijk dat je op gang helpt. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `49:34`
 - Cafeïne lijkt op adrenaline en houdt je in sympathische stand; koffie is vooral goed om oplosbare vezels en polyfenolen die de darmbacteriën voeden. Eén of twee koffie per dag is prima, zes is toxisch. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:17:11`
+- Cafeïne past bijna in dezelfde receptor als adenosine; het werkt pas na 25-30 minuten, dus een korte slaap vóór het kicken van de cafeïne brandt adenosine af en geeft meer effect. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `10:22`
+- Een nacht slapen kost bijna een liter water via de adem; cafeïne is plasdrijvend. Eerst hydrateren, dan pas cafeïne. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `16:35`
+- Cafeïne direct na ontwaken is zwak naast de hoge adrenaline en cortisol; na ± 90 minuten zijn die gedaald en geeft cafeïne een grotere boost. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `17:37`
+- Cafeïne heeft een halfwaardetijd van 6-8 uur; stop rond 14:00 zodat het om ± 22:00 grotendeels weg is. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `26:23`
 - Cafeïne herstelt prestatie bij slaaptekort naar normaal, maar niet naar het hogere niveau van uitgerust plus cafeïne; je voelt je even goed, maar presteert slechter (meta-analyse onder leiding van collega Ben House). — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `35:41`
 - Kafeïne van 200 tot 400 mg per dag hangt correlatief samen met minder dementie, niet causaal bewezen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `2:03:11`
 
@@ -108,6 +119,9 @@ afleveringen: 17
 - **Lugavere's ochtendroutine**: Wakker worden en direct de blinds open voor fel omgevingslicht → Bij het raam zitten, ook voor telefoon en e-mail → Ongeveer een uur wachten en dan koffie → Een gemengde maaltijd met eiwit en koolhydraten rond 10:30-11:00 → Kort daarna naar de sportschool — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `1:15:01`
 - **Cafeïne-reset**: Neem af en toe een week vrij van cafeïnehoudende koffie en drink decaf → Zie hoe het afhankelijkheid doorbreekt en gevoeligheid herstelt → Introduceer cafeïne daarna weer — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `1:20:11`
 - **Nappuccino**: Drink een cafeïnehoudende drank (bijvoorbeeld espresso) in de late ochtend of vroege middag. → Ga direct een dutje doen van 20 tot 30 minuten, met een wekker. → Zorg dat je binnen 5 tot 10 minuten inslaapt, voordat de cafeïne gaat werken (na ongeveer 15 minuten). → Word wakker: cafeïne en dutje werken samen en geven een paar uur extra alertheid. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `54:36`
+- **Ochtendroutine met weinig moeite en hoog rendement**: Laat de telefoon buiten de slaapkamer en gebruik een wekkerradio → Sta op en loop 5 tot 10 minuten buiten, zonder telefoon → Zoek zonlicht in je ogen als het kan → Stel kafeïne uit tot 90 minuten na het opstaan → Kies zo nodig een elektrolytendrank als eerste drank — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `33:14`
+- **Nap-a-latte**: Zwarte filterkoffie met ijsblokjes. → Drink snel. → Neem direct een nap van ± 25 minuten. → Effect ± 4 uur. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `10:22`
+- **Ochtendstart (hydrateer voor cafeïne)**: Opstaan. → Buiten zitten met 15 diepe ademhalingen. → 15 oz water drinken. → 15 minuten zon. → Pas na 90 minuten cafeïne. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:42:49`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Melatonin]], [[Longevity]], [[Trauma]], [[Depression]], [[Anxiety]], [[Sleep debt]], [[Vitamin D]], [[Gratitude]], [[Insulin resistance]], [[Protein]], [[Gut microbiome]], [[Cortisol]], [[Exercise]]
+[[Sleep]], [[Circadian rhythm]], [[Melatonin]], [[Alcohol]], [[Longevity]], [[Trauma]], [[Vitamin D]], [[Depression]], [[Cortisol]], [[Sleep debt]], [[Anxiety]], [[Adenosine]], [[Gratitude]], [[Insulin resistance]], [[Protein]]

@@ -110,4 +110,4 @@ afleveringen: 18
 - **Eilandoefening**: Stel je een onbewoond eiland voor met alleen je gezin → Niemand kan je huis, auto, kleding of sieraden zien → Noteer wat je zou kiezen: nut of status → Vergelijk met je huidige aankopen — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `06:15`
 
 ## Verwant
-[[Communication]], [[Authenticity]], [[Resilience]], [[Gratitude]], [[Regret]], [[Anxiety]], [[Loneliness]], [[Marketing]], [[Parenting]], [[Self-awareness]], [[Entrepreneurship]], [[Purpose]], [[Artificial intelligence]], [[Hedonic adaptation]], [[Compound interest]]
+[[Communication]], [[Authenticity]], [[Resilience]], [[Regret]], [[Gratitude]], [[Anxiety]], [[Parenting]], [[Loneliness]], [[Marketing]], [[Self-awareness]], [[Entrepreneurship]], [[Purpose]], [[Artificial intelligence]], [[Compound interest]], [[Hedonic adaptation]]

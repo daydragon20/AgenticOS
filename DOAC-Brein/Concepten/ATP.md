@@ -22,4 +22,4 @@ afleveringen: 2
 - Het lichaam maakt zelf 1-3 g creatine per dag, alleen in lever en brein; 95 procent staat in de spier en komt daar via het bloed. Voeding of supplement vult aan als je meer nodig hebt. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `05:39`
 
 ## Verwant
-[[Alzheimer's disease]], [[Confirmation bias]], [[Psychedelics]], [[Dopamine]], [[Serotonin]], [[Oxytocin]], [[Calorie hypothesis]], [[Sugar]], [[Exercise]], [[Metabolic Matrix]], [[Vaccines]], [[Non-nutritive sweetener]], [[Loneliness]], [[Ultra-processed food]], [[Amygdala]]
+[[Alzheimer's disease]], [[Calorie hypothesis]], [[Reactive oxygen species]], [[Non-nutritive sweetener]], [[Psychedelics]], [[Omega-3]], [[APOE4]], [[Stress]], [[Metabolic Matrix]], [[Loneliness]], [[Oxytocin]], [[Vagus nerve]], [[Confirmation bias]], [[Fructose]], [[Mitochondria]]

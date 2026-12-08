@@ -183,3 +183,15 @@ Neistat laat zien dat succes vooral voortkomt uit geduld: vijftien jaar falen en
 
 ## Concepten
 [[Patience]], [[Persistence]], [[Failure]], [[Plan B]], [[Luck]], [[Originality]], [[Authenticity]], [[Happiness]], [[Fame]], [[Validation seeking]], [[High agency]], [[Self-efficacy]], [[Fearlessness]], [[Privilege]], [[Hustle]], [[Compounding]], [[Burnout]], [[Entrepreneurship]], [[Management]], [[Exit]], [[Daily vlog]], [[Parenting]], [[Social media]], [[Creativity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezinstijd bewust inplannen]] *(9 afl.)*
+- [[Geluk als bijproduct van betekenis]] *(5 afl.)*
+- [[Sociale media schaden kinderen]] *(3 afl.)*
+- [[Train je geluk]] *(3 afl.)*
+- [[Plan B ondermijnt plan A]] *(2 afl.)*
+- [[Geduldig zonder publiek]] *(2 afl.)*
+- [[Falen als motor]] *(2 afl.)*
+- [[Verwacht niets van anderen]] *(2 afl.)*
+- [[Weg van likes en porno]] *(2 afl.)*
+- [[Waarom vragen aan kinderen]] *(2 afl.)*

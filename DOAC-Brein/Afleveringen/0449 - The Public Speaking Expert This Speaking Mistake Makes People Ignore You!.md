@@ -286,3 +286,17 @@ Je stem en lichaamstaal zijn geen vaste eigenschappen maar een reeks aanleerbare
 
 ## Concepten
 [[Communication skills]], [[Vocal image]], [[Vocal foundations]], [[Pitch variety]], [[Rate of speech]], [[Volume]], [[Tonality]], [[Pause]], [[Record and review]], [[Storytelling]], [[VAKS]], [[Body language]], [[Power sphere]], [[Executive presence]], [[Improvisation]], [[Yes and technique]], [[Small talk]], [[Rapport]], [[Mirroring]], [[Identity]], [[Contextual confidence]], [[Social anxiety]], [[Introversion]], [[Accent]], [[Filler words]], [[Nervousness]], [[Neutral ears]], [[Online presence]], [[Proxemics]], [[Kaizen]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vangnet en voorbereiding]] *(2 afl.)*
+- [[Het publiek lezen]] *(3 afl.)*
+- [[Ademwerk voor optreden]] *(2 afl.)*
+- [[Vaste tijd voor een plan]] *(2 afl.)*
+- [[Negatieve stemmen en sociale angst]] *(2 afl.)*
+- [[Presentatie met verhalen]] *(2 afl.)*
+- [[Toestemming en onderbrekingen]] *(2 afl.)*
+- [[Vocale basisprincipes]] *(2 afl.)*
+- [[Voorbereiding afstemmen op de rol]] *(2 afl.)*
+- [[Praten met emotionele resonantie]] *(2 afl.)*
+- [[Videobel-opstelling verbeteren]] *(2 afl.)*
+- [[Luistercues tonen]] *(2 afl.)*

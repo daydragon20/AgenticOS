@@ -223,3 +223,24 @@ De sleutel tot gezondheid en prestatie is een stabiel circadiaans ritme: elke da
 
 ## Concepten
 [[Circadian rhythm]], [[Sleep regularity]], [[Melatonin]], [[Circadian disruption]], [[Shift work]], [[Time-restricted eating]], [[Intermittent fasting]], [[Blue light]], [[Morning light]], [[Heart rate variability]], [[Sleep debt]], [[Executive function]], [[Psychological safety]], [[Social jet lag]], [[Alcohol]], [[Caffeine]], [[Parasympathetic nervous system]], [[Physiological sigh]], [[Zone 2 training]], [[Polarized training]], [[Sedentary behavior]], [[Values-based living]], [[Discipline equation]], [[Growth mindset]], [[Non-neutrality]], [[Gratitude]], [[Chronotype]], [[Growth hormone]], [[Motivation]], [[Oxytocin]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Late cafeïne verstoort slaap]] *(13 afl.)*
+- [[Koele donkere stille slaapkamer]] *(11 afl.)*
+- [[Wachten met ontbijt]] *(11 afl.)*
+- [[Laatste maaltijd ruim voor bed]] *(8 afl.)*
+- [[Elke dag zelfde opstaantijd]] *(9 afl.)*
+- [[Licht dimmen voor het slapen]] *(7 afl.)*
+- [[Eten op honger en moeheid]] *(8 afl.)*
+- [[Eiwit rond training]] *(7 afl.)*
+- [[Ademen tegen acute stress]] *(7 afl.)*
+- [[Alcohol niet als medicijn]] *(5 afl.)*
+- [[Daglicht kort na opstaan]] *(6 afl.)*
+- [[Overzicht ademtechnieken]] *(5 afl.)*
+- [[Eigen waarom onderzoeken]] *(4 afl.)*
+- [[Discipline-vergelijking]] *(4 afl.)*
+- [[Drie stappen voor betere slaap]] *(3 afl.)*
+- [[Omgeving bouwen op wie je wilt zijn]] *(2 afl.)*
+- [[Waarden boven doelen]] *(2 afl.)*
+- [[Eigen waarden als maatstaf]] *(2 afl.)*

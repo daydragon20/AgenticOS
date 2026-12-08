@@ -16,4 +16,4 @@ afleveringen: 1
 - AI-docenten, -artsen en -therapeuten kunnen goedkope en beter afgestemde zorg en onderwijs geven dan een leraar met 40 kinderen. Het onderwijs op school moet wel groepen kinderen houden onder menselijk toezicht, omdat de belangrijkste lessen vaak in de pauze worden geleerd. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `22:39`
 
 ## Verwant
-[[Anger]], [[Disgust]], [[Echo chamber]], [[Lifelong learning]], [[Strength]], [[Trust]], [[Democracy]], [[Meditation]], [[Simulation theory]], [[Automation]], [[Divide and rule]], [[Intimacy]], [[Trump]], [[Social media]], [[Polarization]]
+[[Accountability]], [[Meditation]], [[Intimacy]], [[Free speech]], [[Trust]], [[Misinformation]], [[Anger]], [[Simulation theory]], [[Information diet]], [[Divide and rule]], [[Strength]], [[Echo chamber]], [[Polarization]], [[Social media]], [[Alignment problem]]

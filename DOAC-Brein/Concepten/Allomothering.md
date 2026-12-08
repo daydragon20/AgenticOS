@@ -13,4 +13,4 @@ afleveringen: 1
 - Allomothering is de evolutionaire norm: voorouders voedden kinderen op met een heel dorp en wij besteden al eeuwen uit aan nannies. Een perfecte robotnanny met medische kennis en eindeloze vriendelijkheid zou volgens de gast beter zijn dan een nanny die 'het moet doen'. ⚠️ — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `50:59`
 
 ## Verwant
-[[Alcohol]], [[Autonomy]], [[Dating apps]], [[Honest signals]], [[Social connection]], [[Marriage]], [[Justice]], [[Evolutionary psychology]], [[Loneliness]], [[Fertility rate]], [[Anxiety]], [[Experiences vs possessions]], [[Habit formation]], [[Power]], [[Status]]
+[[Status]], [[Hunter-gatherers]], [[Neurodiversity]], [[Social connection]], [[Loneliness]], [[Justice]], [[Fertility rate]], [[Marriage]], [[Honest signals]], [[Autonomy]], [[Dating apps]], [[Anxiety]], [[Kindness]], [[Sexual selection]], [[Experiences vs possessions]]

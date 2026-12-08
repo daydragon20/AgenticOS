@@ -13,4 +13,4 @@ afleveringen: 1
 - Hij stelt dat fysica sinds 1973 stilstaat: de Lagrangiaan (het onderliggende generatieve object) is niet meer veranderd en niemand krijgt een Nobelprijs voor een nieuwe. ⚠️ — [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]] `01:33:32`
 
 ## Verwant
-[[Space colonisation]], [[Career]], [[Optimization]], [[Physics]], [[Hybrid warfare]], [[Peer review]], [[Negotiation]], [[Creativiteit]], [[Epstein]], [[Elon Musk]], [[Family]], [[Restricted data]], [[Covert influence operation]], [[Extra dimensions]], [[Nuclear weapons]]
+[[Covert influence operation]], [[Career]], [[Epstein]], [[Restricted data]], [[Elon Musk]], [[Optimization]], [[Hybrid warfare]], [[Meaning in life]], [[Creativiteit]], [[Space colonisation]], [[Artificial intelligence]], [[AI complementarity]], [[Extra dimensions]], [[Negotiation]], [[Large language model]]

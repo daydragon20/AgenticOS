@@ -19,4 +19,4 @@ afleveringen: 1
 - Met zulke krachtige tools verwacht Harari dat mensen zichzelf zullen veranderen; de vraag is of dat langzaam en verantwoord gebeurt. Het beste scenario is dat Homo sapiens vreedzaam en geleidelijk wordt vervangen door iets beters. ⚠️ — [[0315 - Yuval Noah Harari The Urgent Warning They Hope You Ignore, “More War Is C]] `1:05:21`
 
 ## Verwant
-[[Manipulation]], [[AI arms race]], [[Trust]], [[Global order]], [[Fiction (shared myths)]], [[Boredom]], [[Universal basic income]], [[Meditation]], [[Immortality]], [[War]], [[Intimacy]], [[Cooperation]], [[AI safety]], [[History]], [[Free will]]
+[[War]], [[Meditation]], [[Intimacy]], [[Trust]], [[Reskilling]], [[AI arms race]], [[Fiction (shared myths)]], [[Intelligence]], [[Free will]], [[Information diet]], [[Boredom]], [[Attention economy]], [[Cooperation]], [[Universal basic income]], [[Inequality]]

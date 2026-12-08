@@ -18,4 +18,4 @@ afleveringen: 1
 - Technologie is niet de oorzaak maar een hulpmiddel om aan innerlijk ongemak te ontsnappen; eerdere generaties hadden dezelfde morele paniek rond radio, tv en stripboeken. Wie met een vriend niet zonder telefoon kan, kan het ongemak van stilte of verveling niet aan. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `12:21`
 
 ## Verwant
-[[Emotion regulation]], [[Dopamine]], [[Schedule syncing]], [[Willpower]], [[Locus of control]], [[Trauma]], [[Procrastination]], [[Pre-commitment]], [[Timeboxing]], [[Psychological reactance]], [[Traction]], [[Ten-minute rule]], [[Reframing the trigger]], [[ADHD]], [[Prioritization]]
+[[Exposure therapy]], [[Schedule syncing]], [[Learned helplessness]], [[Loneliness]], [[Prioritization]], [[Chronic pain]], [[Burnout]], [[Distraction]], [[Confidence]], [[Sunk cost fallacy]], [[Timeboxing]], [[Trauma]], [[Ego depletion]], [[ADHD]], [[Traction]]

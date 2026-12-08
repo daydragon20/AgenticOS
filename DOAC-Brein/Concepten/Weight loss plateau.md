@@ -20,4 +20,4 @@ afleveringen: 1
 - **Dieetpauze**: Neem een week 'non-YOLO onderhoud': regels los maar niet losgeslagen → Doe dit elke 4-8 weken diëten of elke 5-10 pond verloren → Plan 2-3 maanden onderhoud tussen dieetfasen van 4-8 weken waar mogelijk — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:09:42`
 
 ## Verwant
-[[Resistance training]], [[Artificial sweeteners]], [[Visceral fat]], [[Caloric deficit]], [[Muscle memory]], [[Hormone replacement therapy]], [[Metabolic adaptation]], [[Insulin resistance]], [[Protein]], [[Added sugar]], [[Muscle protein synthesis]], [[Hypertrophy]], [[Discretionary calories]], [[Training to failure]], [[NEAT]]
+[[Artificial sweeteners]], [[Menopause]], [[Training to failure]], [[Creatine]], [[Added sugar]], [[PCOS]], [[NEAT]], [[Protein distribution]], [[Insulin resistance]], [[Metabolic adaptation]], [[Discretionary calories]], [[Priority]], [[Muscle memory]], [[Diet break]], [[Hormone replacement therapy]]

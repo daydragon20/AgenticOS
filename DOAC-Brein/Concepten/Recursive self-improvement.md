@@ -1,12 +1,13 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Recursive self-improvement
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
+- Het moment waarop AI het AI-onderzoek zelf automatiseert, bijvoorbeeld door miljoenen AI-onderzoekers te kopiëren, waardoor de vooruitgang explosief versnelt (fast takeoff). — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]]
 - AI-bedrijven laten AI het eigen onderzoek doen zodat AI steeds sneller beter wordt (intelligentie-explosie). — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - AI die zichzelf verbetert; Greene vindt het mogelijk maar is sceptisch dat de huidige LLM-aanpak onbeperkt blijft doorgroeien. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
 - AI doet zelf het onderzoek om de volgende, slimmere AI te maken, waardoor een zichzelf versnellende cyclus ontstaat die mensen niet meer kunnen volgen. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]]
@@ -15,6 +16,9 @@ afleveringen: 6
 - AI die AI-onderzoek doet en daardoor sneller beter wordt, met een steeds korter wordende verdubbeltijd. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]]
 
 ## Inzichten
+- De labs racen vooral naar het automatiseren van AI-onderzoek (recursive self-improvement): bij 100 miljoen gekopieerde AI-onderzoekers wordt de vooruitgang explosief. Daarom concurreren ze specifiek op programmeren; Claude 4.5 kon volgens Harris tot 30 uur ononderbroken complex programmeerwerk doen. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `21:50`
+- AI versnelt AI: nucleaire wapens verbeteren geen kernwapens, maar AI kan betere chips, supply chains, code en trainingsdata maken en zo zichzelf versterken. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `23:21`
+- Bij AI is er geen tijd voor 'we doen over tien jaar een studie'; omdat AI exponentieel groeit moet je ingrijpen vóór de schade, en de prikkels voorspellen de schade al. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `1:51:40`
 - Het plan van de bedrijven: eerst coderen automatiseren, dan het hele onderzoeksproces (ideeen, analyse, communicatie), zodat een leger AI's autonoom betere AI's maakt. Dat is gevaarlijk en een machtsgreep. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `19:34`
 - Greene is sceptisch over de exponentiële AI-groei: grote taalmodellen kunnen een plafond hebben; de curve kan afvlakken (asymptoot). Het is niet duidelijk dat meer geld en data altijd betere AI geven. ⚠️ — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:31:37`
 - Hij is sceptisch dat recursieve zelfverbetering al in 2029 echt gebeurt, maar het is mogelijk dat er geen plafond is, wat zowel opwindend als beangstigend is. ⚠️ — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:35:13`
@@ -35,4 +39,4 @@ afleveringen: 6
 - Verdubbelen in 1 jaar, dan 6 maanden, 3 maanden, 6 weken: het is een hyperbolische trend die in theorie naar oneindig gaat; in werkelijkheid begrensd door natuurkunde, maar zo kan AI binnen een jaar het maximum van de huidige hardware halen. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `39:02`
 
 ## Verwant
-[[AI alignment]], [[Superintelligence]], [[Existential risk]], [[Reward hacking]], [[Race dynamics]], [[Reinforcement learning]], [[AI regulation]], [[Technological unemployment]], [[Interpretability]], [[Artificial intelligence]], [[Large language model]], [[Agentic AI]], [[Deception]], [[AI agent]], [[Compute]]
+[[AI alignment]], [[Superintelligence]], [[Existential risk]], [[Universal basic income]], [[Reward hacking]], [[Sycophancy]], [[Narrow AI]], [[AI race]], [[Compute governance]], [[Technological unemployment]], [[AI regulation]], [[Interpretability]], [[Reinforcement learning]], [[Race dynamics]], [[Artificial intelligence]]

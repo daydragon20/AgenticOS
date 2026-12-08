@@ -13,4 +13,4 @@ afleveringen: 1
 - Schuldgevoel over inkomen: ze kan op een dag verdienen wat familieleden in een jaar verdienen, terwijl haar vader nog lange uren maakt. — [[0179 - Mel C The Harsh Reality Of Being In The World’s Biggest Girl Band]] `1:23:17`
 
 ## Verwant
-[[Control]], [[Depression]], [[Childhood trauma]], [[Body image]], [[Emotional suppression]], [[Guilt]], [[Fame]], [[Authenticity]], [[Social comparison]], [[Parenting]], [[Self-worth]], [[Therapy]], [[Intuition]], [[Eating disorder]], [[Resilience]]
+[[Parenting]], [[Eating disorder]], [[Divorce]], [[Social comparison]], [[Emotional suppression]], [[Childhood trauma]], [[Authenticity]], [[Binge eating]], [[Fame]], [[Body image]], [[Self-worth]], [[Therapy]], [[Control]], [[Exercise]], [[Perfectionism]]

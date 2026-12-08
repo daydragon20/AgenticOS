@@ -32,4 +32,4 @@ afleveringen: 4
 - Gewicht fungeerde als een barrière tegen intimiteit en seksuele aandacht; Steven noemt Johann Hari die een studie noemt waarbij gewichtsherwinning volgde nadat vrouwen werden lastiggevallen. Rebel herkent dat ze in de rol van de grappige dikke vriendin wilde blijven. ⚠️ — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:05:43`
 
 ## Verwant
-[[Self-esteem]], [[Attachment style]], [[Parenting]], [[Addiction]], [[Responsibility]], [[Connection]], [[Habit]], [[Depression]], [[Emotional regulation]], [[Cognitive reframing]], [[Curiosity]], [[Hardwired behavior]], [[Self-talk]], [[Identity]], [[Active listening]]
+[[Self-esteem]], [[Parenting]], [[Attachment style]], [[Addiction]], [[Habit]], [[Limiting belief]], [[Curiosity]], [[Rapid Transformational Therapy]], [[Subconscious mind]], [[Self-talk]], [[Responsibility]], [[Emotional regulation]], [[Active listening]], [[Visualization]], [[Identity]]

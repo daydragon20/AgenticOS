@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Comparison
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - We vergelijken onze binnenkant met andermans buitenkant, vooral in je twintigers en op sociale media. — [[0077 - Elizabeth Day Opens Up About Heartbreak, Miscarriage & Failure]]
@@ -13,6 +13,7 @@ afleveringen: 10
 - Nummer 1 en prijzen zijn vergelijkingsmaten; ze zeggen niet alles over waarde van muziek. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]]
 - Jezelf met anderen vergelijken noemt hij het ergste wat je kunt doen. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]]
 - Het onvermijdelijke vergelijken van je huidige leven met een eerdere piek (Wembley versus een halfvolle zaal). — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
+- Vergelijken is nuttig op kleine, concrete tactieken en schadelijk op grote levensonderdelen zoals huwelijk of vermogen. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]]
 - Vergelijken tussen kunstenaars noemt Rubin appels en peren; ieder doet iets anders, dus competitie is zinloos. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -24,6 +25,7 @@ afleveringen: 10
 - **Beheer verwachtingen en meet je werk niet alleen aan prijzen of nummer 1.** — Verwachtingen en vergelijking zijn dodelijk voor tevredenheid; je concurreert met je eigen succes. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]] `49:13`
 - **Vergelijk jezelf niet met anderen.** — Vergelijken en piekeren over onbelangrijke zaken haalt je uit het moment. — [[0250 - Jack Whitehall's Emotional Confession About His Dad, His Biggest Fear & H]] `35:23`
 - **Probeer een nieuwe definitie van succes te bouwen die niet op cijfers rust.** — Een cijfergedreven definitie verschuift steeds weer zodra je haar haalt. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:48:41`
+- **Vergelijk kleine dingen, niet grote.** — Bij grote dingen zie je slechts een deel en word je ongelukkig. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `31:29`
 - **Stop met vergelijken en kijk alleen naar wat jouw werk met jou en anderen doet.** — Competitie tussen kunstenaars is appels en peren. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `34:10`
 
 ## Inzichten
@@ -50,7 +52,9 @@ afleveringen: 10
 - Succes opnieuw definiëren is een voortdurende interne strijd. Hij wil voldoening boven cijfers, maar in een nummers- en concurrentiegedreven bedrijfstak trekken talloze prikkels hem terug; na een nummer 1 werd de lat meteen weer hoger. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `48:41`
 - Liam kwam naar de première van Louis' documentaire terwijl hij zelf worstelde; dat wordt gezien als iemand die zichzelf op de tweede plaats zet. Zijn lange lieve post werd na twee dagen verwijderd door kritiek van een klein, luidruchtig deel van de fans. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:36:21`
 - Zijn echte succesdefinitie is 'de nieuwe definitie van succes echt vanbinnen gaan geloven'; zodra hij die haalt (nummer 1) verschuift de lat weer. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:48:41`
+- Je kunt gedreven en tevreden tegelijk zijn, zoals een eikel die op elk stadium perfect is en toch gecodeerd is om te groeien; dit werkt het best als je werk past bij je sterke punten. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `28:55`
+- Vergelijken is een leraar van vaardigheden als je het smal toepast (tactieken, techniek) en een dief van vreugde als je het breed toepast (huwelijk, vermogen), omdat je dan maar een klein deel van het plaatje ziet. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `31:29`
 - Vergelijken is appels en peren: Michael Jackson is beter in Michael Jackson, Prince in Prince. Wie wat je het liefst hoort is aan jou; competitie tussen kunstenaars is een rare gedachte. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `34:10`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Identity]], [[Vulnerability]], [[Personal responsibility]], [[Failure]], [[Social media]], [[Growth mindset]], [[Confidence]], [[Anxiety]], [[Imposter syndrome]], [[Creativity]], [[Grief]], [[Communication]], [[Cancel culture]]
+[[Resilience]], [[Mental health]], [[Identity]], [[Confidence]], [[Vulnerability]], [[Failure]], [[Social media]], [[Personal responsibility]], [[Motivation]], [[Growth mindset]], [[Imposter syndrome]], [[Anxiety]], [[Relationships]], [[Cancel culture]], [[Creativity]]

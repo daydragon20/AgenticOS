@@ -21,4 +21,4 @@ afleveringen: 2
 - CEO's denken dat uitsterven mogelijk is, maar overtuigen zichzelf dat het waarschijnlijk goed komt en dat het erger is als zij niet bouwen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `42:48`
 
 ## Verwant
-[[Counterintelligence]], [[Elicitation]], [[Cell model]], [[Trust]], [[Head trash]], [[Box breathing]], [[Ownership]], [[Stress management]], [[Espionage]], [[Risk assessment]], [[Nationalism]], [[Hiring]], [[Political polarization]], [[Tradecraft]], [[Surveillance detection]]
+[[Risk assessment]], [[Living in the present]], [[Compartmentalization]], [[Need to know]], [[Double agent]], [[Head trash]], [[Trust]], [[Stress management]], [[Nationalism]], [[Ownership]], [[Elicitation]], [[Espionage]], [[Counterintelligence]], [[Hiring]], [[Geopolitics]]

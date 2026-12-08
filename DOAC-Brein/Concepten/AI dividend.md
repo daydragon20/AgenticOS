@@ -17,4 +17,4 @@ afleveringen: 1
 - Een AI-expert waarschuwde hem voor vijf triljonairs en 30 procent werkloosheid; hij wil investeren in wat alleen mensen kunnen (creativiteit, vindingrijkheid) met ondernemersgrants gefinancierd uit belasting op AI-bedrijven. ⚠️ — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `52:44`
 
 ## Verwant
-[[Labor union]], [[Job displacement]], [[Immigration reform]], [[Artificial intelligence regulation]], [[Health care monopoly]], [[Systemic reform]], [[Powell Memo]], [[Crony capitalism]], [[Tax policy]], [[Loving your neighbor]], [[Term limits]], [[Faith]], [[Trickle-down economics]], [[Child tax credit]], [[Gerrymandering]]
+[[Artificial intelligence regulation]], [[Child tax credit]], [[Gerrymandering]], [[Trickle-down economics]], [[Carried interest loophole]], [[Burnout]], [[Tax policy]], [[Checks and balances]], [[Faith]], [[Wealth inequality]], [[Term limits]], [[Crony capitalism]], [[Labor union]], [[Job displacement]], [[Immigration reform]]

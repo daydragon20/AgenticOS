@@ -195,3 +195,17 @@ Franzese vertelt hoe hij uit loyaliteit aan zijn vader (50 jaar cel, volgens hem
 
 ## Concepten
 [[Negotiation]], [[Active listening]], [[Sit-down]], [[Respect]], [[Punctuality]], [[Delegation]], [[Trust]], [[Personal responsibility]], [[Organized crime]], [[Omertà]], [[Tax fraud]], [[Racketeering]], [[Compartmentalization]], [[Trauma]], [[Betrayal]], [[Forgiveness]], [[Solitary confinement]], [[Prison survival]], [[Faith]], [[Marriage]], [[Identity]], [[Work-life balance]], [[Micromanagement]], [[Cash flow]], [[Wealth recovery]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*
+- [[Vertrouwen als bewijs]] *(4 afl.)*
+- [[Vertrouwen zorgvuldig delen]] *(5 afl.)*
+- [[Verleden bepaalt je niet]] *(3 afl.)*
+- [[Mensen richten en delegeren]] *(2 afl.)*
+- [[Praten in plaats van schermen]] *(2 afl.)*
+- [[Sit-down tussen partijen]] *(2 afl.)*
+- [[Eerst je eigen huis op orde]] *(2 afl.)*
+- [[Nooit twee keer missen]] *(2 afl.)*
+- [[Elke onderhandeling voorbereiden]] *(2 afl.)*
+- [[Familie eerst bij moeilijkheden]] *(2 afl.)*
+- [[Gezin en vrienden onder druk]] *(2 afl.)*

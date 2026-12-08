@@ -21,4 +21,4 @@ afleveringen: 1
 - **Reageren op een collega die je ondermijnt**: Beoordeel de groep op een schaal van 0 (alles politiek) tot 100 (puur resultaat); bij ongeveer 20 ga weg → Vraag of het de moeite waard is het persoonlijk te nemen → Optie 2: negeer het, werk hard en bewijs je zodat succes de wraak is → Optie 3: eenmalig gecontroleerd tegenschot (bv. reputatieschade) als afschrikking → Kies op basis van jouw aard, de situatie en de lange termijn — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:44:30`
 
 ## Verwant
-[[Groupthink]], [[Dopamine]], [[Manipulation]], [[Creativity]], [[Vulnerability]], [[Purpose]], [[Career change]], [[Human stupidity]], [[Health]], [[Testosterone]], [[Fear of success]], [[Adventure]], [[Revenge]], [[Career]], [[Skill acquisition]]
+[[Compound interest]], [[Appearance]], [[Parenting]], [[Skill acquisition]], [[Authoritarianism]], [[Groupthink]], [[Acting]], [[Career]], [[Life's task]], [[Embodiment]], [[Human stupidity]], [[Tribalism]], [[Motivation]], [[Social skills]], [[Emulation]]

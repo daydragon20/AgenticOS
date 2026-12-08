@@ -18,4 +18,4 @@ afleveringen: 2
 - Vrijheid van spreken en vrijheid van bereik zijn verschillend: je mag onzin zeggen, maar een platform hoeft die niet te verspreiden; Twitter's oude vak met 'experts zijn het hier niet mee eens' vindt hij een goede balans. LinkedIn eist burgerlijkheid, niet waarheid, en gebruikt echte identiteit. ⚠️ — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `1:23:56`
 
 ## Verwant
-[[Parenting]], [[Social media]], [[Ideology]], [[Responsibility]], [[Nuclear power]], [[Climate change]], [[Western civilization]], [[Stereotype threat]], [[Perception]], [[Tradeoff denialism]], [[Loneliness]], [[National debt]], [[Marxism]], [[Political correctness]], [[Trade-off]]
+[[Parenting]], [[Social media]], [[Western civilization]], [[National debt]], [[Nuclear power]], [[Tribalism]], [[Free speech]], [[Perception]], [[Loneliness]], [[Tradeoff denialism]], [[Capitalism]], [[Stereotype threat]], [[Responsibility]], [[Ideology]], [[Demoralization]]

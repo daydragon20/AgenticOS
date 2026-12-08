@@ -17,4 +17,4 @@ afleveringen: 1
 - Veel moderne ziekten komen uit mismatch: voorkeur voor vet en veel eten was handig bij calorieschaarste en is nu schadelijk. Saad noemt dat de top 8-9 doodsoorzaken van de WHO aan mismatch toe te schrijven zijn. Weten wat het mechanisme is, helpt bij weerstand. ⚠️ — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `1:37:29`
 
 ## Verwant
-[[Overconfidence bias]], [[Monogamy]], [[Humor]], [[Creativity]], [[Parental investment]], [[Pornography addiction]], [[Deontological ethics]], [[Equality of outcome]], [[Inclusive fitness]], [[Compensatory choice]], [[Scientific method]], [[Purpose and meaning]], [[Social connection]], [[Self-control]], [[Anti-fragility]]
+[[Equality of outcome]], [[Overconfidence bias]], [[Theory of mind]], [[Assortative mating]], [[Free speech]], [[Humor]], [[Self-awareness]], [[Social connection]], [[Self-control]], [[Openness to experience]], [[Deontological ethics]], [[Birth order]], [[Inclusive fitness]], [[Adaptation vs exaptation]], [[Pornography addiction]]

@@ -172,3 +172,21 @@ Seks en relaties zijn geen vanzelfsprekendheid en staan niet los van stress, gez
 
 ## Concepten
 [[Sexual desire]], [[Arousal]], [[Performance anxiety]], [[Communication]], [[Assumption]], [[Expectations]], [[Novelty]], [[Routine]], [[Pornography]], [[Sex education]], [[Fight-or-flight response]], [[Asexuality]], [[Intimacy]], [[Consensual non-monogamy]], [[Sexual self-confidence]], [[Vaginismus]], [[Work-life balance]], [[Marriage]], [[Shame]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Professionele hulp bij seksuele problemen]] *(7 afl.)*
+- [[Seksgesprek buiten de slaapkamer]] *(5 afl.)*
+- [[Gevoel benoemen en valideren]] *(4 afl.)*
+- [[Kwaliteitstijd met partner]] *(2 afl.)*
+- [[Kleine nieuwigheid in seks]] *(4 afl.)*
+- [[Partner niet alles laten zijn]] *(2 afl.)*
+- [[Afwijzing bespreken, niet aannemen]] *(3 afl.)*
+- [[Seks niet leren van porno]] *(3 afl.)*
+- [[Tijd steken in hechte banden]] *(2 afl.)*
+- [[Seksuele kennis vergroten]] *(2 afl.)*
+- [[Eerst vreugde van binnenuit]] *(2 afl.)*
+- [[Toestemming om te genieten]] *(2 afl.)*
+- [[Eén kleine verandering tegelijk]] *(2 afl.)*
+- [[Verlangen versus opwinding]] *(2 afl.)*
+- [[Geen kritiek rond seks]] *(2 afl.)*
+- [[Afwijzing niet persoonlijk nemen]] *(2 afl.)*

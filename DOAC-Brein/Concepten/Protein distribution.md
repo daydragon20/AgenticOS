@@ -19,4 +19,4 @@ afleveringen: 1
 - Voor wedstrijdbodybuilders is het zinvol eiwit over drie tot vier momenten te verdelen omdat ze zoveel mogelijk 'micro-anabole events' willen; voor de gewone bevolking is dit niet nodig. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `20:21`
 
 ## Verwant
-[[Resistance training]], [[Artificial sweeteners]], [[Visceral fat]], [[Caloric deficit]], [[Muscle memory]], [[Hormone replacement therapy]], [[Metabolic adaptation]], [[Insulin resistance]], [[Protein]], [[Added sugar]], [[Muscle protein synthesis]], [[Weight loss plateau]], [[Hypertrophy]], [[Discretionary calories]], [[Training to failure]]
+[[Artificial sweeteners]], [[Menopause]], [[Training to failure]], [[Creatine]], [[Added sugar]], [[Weight loss plateau]], [[PCOS]], [[NEAT]], [[Insulin resistance]], [[Metabolic adaptation]], [[Discretionary calories]], [[Priority]], [[Muscle memory]], [[Diet break]], [[Hormone replacement therapy]]

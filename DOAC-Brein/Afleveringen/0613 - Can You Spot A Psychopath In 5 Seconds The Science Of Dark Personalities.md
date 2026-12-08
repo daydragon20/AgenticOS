@@ -228,3 +228,19 @@ Donkere persoonlijkheidstrekken (psychopathie, machiavellisme, narcissisme, sadi
 
 ## Concepten
 [[Psychopathy]], [[Machiavellianism]], [[Narcissism]], [[Sadism]], [[Dark tetrad]], [[Grandiose narcissism]], [[Vulnerable narcissism]], [[Deception detection]], [[Duchenne smile]], [[Cognitive load]], [[Open-ended question]], [[Fundamental attribution error]], [[Gaslighting]], [[Boundaries]], [[Reward sensitivity]], [[Callous-unemotional traits]], [[Warmth and competence]], [[Parenting]], [[Negotiation]], [[Social connection]], [[Leadership]], [[Confidence versus competence]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Niet liegen en leugenaars bevragen]] *(6 afl.)*
+- [[Beide kanten horen]] *(5 afl.)*
+- [[Elke dag één klein ding]] *(4 afl.)*
+- [[Eerst gemeenschappelijke grond zoeken]] *(3 afl.)*
+- [[Typen narcisme]] *(3 afl.)*
+- [[Mensen niet willen veranderen]] *(3 afl.)*
+- [[Details en basislijn opmerken]] *(3 afl.)*
+- [[Grenzen vasthouden]] *(3 afl.)*
+- [[Dark tetrad]] *(3 afl.)*
+- [[Kritiek vragen en verpakken]] *(2 afl.)*
+- [[Kritiek en uitspraken toetsen]] *(2 afl.)*
+- [[Regels en grenzen vooraf]] *(2 afl.)*
+- [[Gaslighting vervormt en isoleert]] *(2 afl.)*
+- [[Warmte en competentie]] *(2 afl.)*

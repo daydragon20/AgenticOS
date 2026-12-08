@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Stress management
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bewust inputvrije momenten inbouwen om fysiologisch te ontspannen en de HRV te verbeteren. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]]
@@ -14,6 +14,7 @@ afleveringen: 2
 - **Bouw drie momenten per dag in zonder prikkels.** — Verlaagt stress en verbetert HRV; je lichaam heeft een fysiologisch 'klaar'-signaal nodig. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:22:08`
 - **Gebruik box breathing om te kalmeren onder stress.** — Verlaagt hartslag en cortisolverspreiding zodat je weer helder denkt. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:32:51`
 - **Herken head trash als subjectieve gedachten.** — Voorkomt dat je afgeleid raakt van de taak. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:32:20`
+- **Beweeg elke ochtend, hoe weinig je ook sliep.** — Het houdt geest, lichaam en ziel op orde bij zware druk. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `11:33`
 
 ## Inzichten
 - Voor HRV-verbetering begint Galpin bij first principles: eerst totale niet-specifieke stress verlagen (verborgen stressoren), dan stressresilience vergroten door stressmanagement. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:19:03`
@@ -27,4 +28,4 @@ afleveringen: 2
 - **Box breathing**: Adem in voor vier tellen. → Houd vier tellen vast. → Adem vier tellen uit. → Herhaal; combineer eventueel met visualisatie van het verloop. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `1:32:51`
 
 ## Verwant
-[[Nervous system]], [[Strength training]], [[Carbohydrate]], [[Reference range]], [[Assessment]], [[Blood glucose]], [[Testosterone]], [[First night effect]], [[SAID principle]], [[Sympathetic nervous system]], [[Grip strength]], [[Protein]], [[Bone health]], [[Intermittent fasting]], [[Hazard ratio]]
+[[Trust]], [[Communication]], [[Melatonin]], [[Respiratory rate]], [[Sympathetic nervous system]], [[Sleep debt]], [[Body recomposition]], [[Red light therapy]], [[Creatine]], [[Conditioning]], [[SAID principle]], [[Inflammation]], [[Carbohydrate]], [[Testosterone]], [[Adherence]]

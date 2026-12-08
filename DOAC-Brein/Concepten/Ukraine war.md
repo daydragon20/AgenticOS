@@ -16,4 +16,4 @@ afleveringen: 1
 - Het plan is om 90% van het vermogen in die steden uit te schakelen; dat kan een tot twee maanden duren. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `50:40`
 
 ## Verwant
-[[Cyber warfare]], [[Suicide terrorism]], [[Firebreak]], [[Instant Thunder]], [[Inspired terrorism]], [[Emergency preparedness]], [[Escalation trap]], [[Media and government]], [[Proxy war]], [[Insurrection Act]], [[Strait of Hormuz]], [[Political violence]], [[Sunk cost fallacy]], [[Air power]], [[Violent populism]]
+[[Air power]], [[Escalation trap]], [[World War III]], [[Violent populism]], [[Midterm elections]], [[Lame duck Congress]], [[Transfer of power]], [[Sunk cost fallacy]], [[Checks and balances]], [[Instant Thunder]], [[Suicide terrorism]], [[Insurrection Act]], [[Decision making]], [[Political violence]], [[Strait of Hormuz]]

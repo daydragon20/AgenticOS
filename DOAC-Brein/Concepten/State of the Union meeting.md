@@ -16,4 +16,4 @@ afleveringen: 1
 - **State of the Union meeting**: Begin met vijf waarderingen voor elkaar → Bespreek wat moet veranderen of beter → Sluit af met 'hoe kan ik je deze week liefde laten voelen?' — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:10:45`
 
 ## Verwant
-[[Attachment style]], [[Non-defensive listening]], [[Friendship]], [[Atone-Attune-Attach]], [[Trust]], [[Gratitude]], [[Contempt]], [[Positive to negative ratio]], [[Compatibility]], [[Self-esteem]], [[Loneliness]], [[Good enough relationship]], [[PTSD]], [[Longevity]], [[Narcissism]]
+[[Infidelity]], [[Attachment style]], [[Trust]], [[Loneliness]], [[PTSD]], [[Gaslighting]], [[Emotional connection]], [[Flooding]], [[Good enough relationship]], [[Compatibility]], [[Atone-Attune-Attach]], [[Positive to negative ratio]], [[Turning toward]], [[Perpetual problems]], [[Defensiveness]]

@@ -207,3 +207,12 @@ Aanleiding is de (in het gesprek als feit besproken, maar in de kern gerapportee
 
 ## Concepten
 [[Honeypot]], [[Espionage]], [[Social engineering]], [[Love bombing]], [[Information control]], [[Emotional dependency]], [[Isolation]], [[Gaslighting]], [[Mirroring]], [[Anchoring]], [[Body language]], [[Backstopping]], [[Deep cover]], [[Sleeper agent]], [[Sociopathy]], [[Motivation]], [[Reverse engineering]], [[Pillow talk]], [[Counterintelligence]], [[Due diligence]], [[Dissociation]], [[Archetype]], [[Manipulation]], [[Reciprocity]], [[Communication]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Voorzichtig met wie je toelaat]] *(4 afl.)*
+- [[Oogcontact dat bij jou past]] *(4 afl.)*
+- [[Aandacht en lichaamstaal]] *(3 afl.)*
+- [[Beweeg en anker voor spreken]] *(2 afl.)*
+- [[Gedrag en oordeel bij nieuwe partner]] *(2 afl.)*
+- [[Verbinding testen]] *(2 afl.)*
+- [[Alert op omgeving en achtervolging]] *(2 afl.)*

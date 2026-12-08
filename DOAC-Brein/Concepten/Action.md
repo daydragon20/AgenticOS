@@ -42,4 +42,4 @@ afleveringen: 6
 - **Slechtste idee eerst**: Verlaag je verwachtingen tot de grond → Schrijf drie slechtste regels, ideeën of zetten → Ga in beweging en laat de goede ideeën volgen — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `1:03:33`
 
 ## Verwant
-[[Career]], [[Habit]], [[Leadership]], [[Ego]], [[Communication]], [[Motivation]], [[Entrepreneurship]], [[Perfectionism]], [[Hedonic adaptation]], [[Meaning]], [[Self-esteem]], [[Public speaking]], [[Humility]], [[Parenting]], [[Confidence]]
+[[Career]], [[Habit]], [[Motivation]], [[Leadership]], [[Ego]], [[Perfectionism]], [[Communication]], [[Entrepreneurship]], [[Parenting]], [[Meaning]], [[Public speaking]], [[Confidence]], [[Social media]], [[Hedonic adaptation]], [[Self-esteem]]

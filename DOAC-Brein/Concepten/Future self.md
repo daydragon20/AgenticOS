@@ -15,4 +15,4 @@ afleveringen: 2
 - Mensen hebben moeite spijt te voorspellen omdat het langzaam opbouwt (dieet, vriendschappen); onze toekomstige zelf is een vreemde, en Seinfeld zegt dat zelfbeheersing empathie met je toekomstige zelf is. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:30:00`
 
 ## Verwant
-[[Dopamine]], [[Compound interest]], [[Inequality]], [[Happiness]], [[Comfort zone]], [[Wealth]], [[Investing mistakes]], [[Inflation]], [[Lifestyle bank]], [[Secular trend]], [[Niche market]], [[Conflict of interest]], [[Meaning]], [[Career]], [[Long-term investing]]
+[[Compound interest]], [[Inequality]], [[Dopamine]], [[Happiness]], [[Saving]], [[Wealth]], [[Smart contract]], [[Career]], [[Exponential growth]], [[Fractional reserve banking]], [[Investing]], [[Niche market]], [[Cryptocurrency]], [[Inflation]], [[Suicide]]

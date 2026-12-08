@@ -16,4 +16,4 @@ afleveringen: 1
 - Een derde van de relaties begint op werk; verbieden haalt een derde van de ontmoetingsplekken weg. Boven een bepaald senioriteitsniveau is het niet toegestaan, voor juniors wel. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:32:03`
 
 ## Verwant
-[[Alcohol]], [[Third places]], [[Remote work]], [[Wealth]], [[Purpose]], [[Male role model]], [[Networking]], [[Deaths of despair]], [[Exercise]], [[Universal basic income]], [[Culture]], [[Hypergamy]], [[Investing]], [[Diversification]], [[Loneliness]]
+[[Compound interest]], [[Parenting]], [[Accountability]], [[Attraction]], [[Wealth]], [[Investing]], [[Suicide]], [[Mentorship]], [[Motivation]], [[Diversification]], [[Grit]], [[Careers]], [[Sex robots]], [[Loneliness]], [[Education system]]

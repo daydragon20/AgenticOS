@@ -197,3 +197,15 @@ Gary Vaynerchuk vertelt dat zijn drijfveer is dat hij anderen blij wil maken en 
 
 ## Concepten
 [[Self-esteem]], [[Self-awareness]], [[Confidence]], [[Delusion]], [[Accountability]], [[Gratitude]], [[Validation seeking]], [[Insecurity]], [[Resilience]], [[Criticism]], [[Perspective]], [[Positivity]], [[Competitiveness]], [[Winning]], [[Privilege]], [[Status]], [[Materialism]], [[Regret]], [[Parenting]], [[Entrepreneurship]], [[Motivation]], [[Social media]], [[Family]], [[Happiness]], [[Communication]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Teamleden beoordelen en meenemen]] *(3 afl.)*
+- [[Rolmodel voor je kind]] *(5 afl.)*
+- [[Per decennium andere taak]] *(4 afl.)*
+- [[Proberen wat bij je past]] *(3 afl.)*
+- [[Tijd voor wie je liefhebt]] *(3 afl.)*
+- [[Eerlijk jezelf bevragen over ondernemen]] *(2 afl.)*
+- [[Bouwstenen van meerdere mensen]] *(2 afl.)*
+- [[Band met naasten behouden]] *(2 afl.)*
+- [[Audit van relaties en leven]] *(2 afl.)*
+- [[Anderen afkraken of veranderen]] *(2 afl.)*

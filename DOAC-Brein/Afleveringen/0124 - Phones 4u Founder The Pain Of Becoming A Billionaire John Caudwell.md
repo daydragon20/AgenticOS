@@ -179,3 +179,9 @@ John Caudwell groeide van autoverkoper en Michelin-monteur uit Stoke-on-Trent na
 
 ## Concepten
 [[Resilience]], [[Fairness]], [[Risk diversification]], [[Supplier dependency]], [[Commercial intellect]], [[Entrepreneurship]], [[Leadership]], [[Employee motivation]], [[Incentive design]], [[Ego]], [[Self-criticism]], [[Change management]], [[Delegation]], [[Burnout]], [[Philanthropy]], [[Purpose]], [[Work-life balance]], [[Generational trauma]], [[PANSPANDAS]], [[Lyme disease]], [[Negotiation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Rolmodel voor je kind]] *(5 afl.)*
+- [[Partner betrekken bij beslissingen]] *(3 afl.)*
+- [[Eigen kosten dragen, op winst sturen]] *(2 afl.)*
+- [[Succesfactoren van ondernemers]] *(2 afl.)*

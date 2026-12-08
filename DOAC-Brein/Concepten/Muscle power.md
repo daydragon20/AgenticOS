@@ -16,4 +16,4 @@ afleveringen: 1
 - Vermogen (kracht maal snelheid) is belangrijk; de term powerpenia beschrijft sneller dan normaal dalend vermogen, wat samenhangt met vallen en botbreuken na 60-65. Trainen op vermogen betekent een lichte tot matige last explosief bewegen; langzaam wordt je niet sterker of sneller. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:34:28`
 
 ## Verwant
-[[Sarcopenia]], [[Behavior change]], [[Energy management]], [[Fat loss]], [[Omega-3]], [[Sleep resilience]], [[SAID principle]], [[Exercise]], [[Wearable]], [[Grip strength]], [[Aging]], [[Vitamin D]], [[Progressive overload]], [[Longevity]], [[Coronary artery disease]]
+[[Omega-3]], [[Melatonin]], [[Stress]], [[Saturated fat]], [[Calorie counting]], [[Creatine]], [[SAID principle]], [[Inflammation]], [[Coronary artery disease]], [[Sleep apnea]], [[Sleep resilience]], [[Mitochondria]], [[Goal setting]], [[Vitamin D]], [[Energy management]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - **Zelfvertrouwen opbouwen**: Zoek een eerder moment waarin je echt goed was (bv. een touchdown) → Roep de emotie van dat moment op → Doe alsof je zelfverzekerd bent, ook lichamelijk → Bouw een track record van resultaten op — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `2:26:42`
 
 ## Verwant
-[[Groupthink]], [[Dopamine]], [[Manipulation]], [[Creativity]], [[Vulnerability]], [[Purpose]], [[Career change]], [[Human stupidity]], [[Health]], [[Testosterone]], [[Fear of success]], [[Adventure]], [[Revenge]], [[Career]], [[Skill acquisition]]
+[[Compound interest]], [[Appearance]], [[Parenting]], [[Skill acquisition]], [[Authoritarianism]], [[Groupthink]], [[Acting]], [[Career]], [[Life's task]], [[Embodiment]], [[Human stupidity]], [[Tribalism]], [[Motivation]], [[Social skills]], [[Emulation]]

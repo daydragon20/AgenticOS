@@ -1,22 +1,29 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 10
 ---
 # Gaslighting
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het gezin sprak over liefde en vrede terwijl thuis woede en een liefdeloos huwelijk heersten, wat verwarrend was voor een kind. — [[0276 - Rainn Wilson I was so unhappy during The Office! (Dwight Schrute)]]
 - Emotioneel misbruik waarbij iemand in een vertrouwensrelatie jouw waarneming, geheugen en realiteit ontkent tot je jezelf niet meer vertrouwt. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]]
 - Opzettelijk iemand laten twijfelen aan de eigen realiteit, vooral in gewelddadige relaties; niet elk verschil in herinnering. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]]
 - Beroemdheden die publiekelijk een perfecte relatie voorwenden terwijl die ten einde is, doen het publiek alsof. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]]
+- Misleiden, liegen, zondebokken aanwijzen en afleiden van wat er werkelijk speelt; ze past de term toe op de strategie van Trump. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]]
+- De ander laten twijfelen aan wat gebeurd is; belangrijk om te onderscheiden van gewoon niet luisteren of terugschuiven van schuld. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]]
+- Iemands realiteit proberen te veranderen zodat die aan zichzelf gaat twijfelen; onderscheiden van liegen en van oneerlijke beschuldiging. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]]
 - Patroon waarbij iemands ervaring of werkelijkheid wordt ontkend, zodat die persoon afhankelijk wordt van de ander. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]]
 - Het doelwit laten twijfelen aan zichzelf door herhaald half-ware of gedraaide beweringen, zodat hij makkelijker stuurbaar wordt. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
 
 ## Advies
 - **Bij gaslighting: ga niet in discussie en bewijs niets.** — Je gaat anders verder de glibberige helling af en de gaslighter wil je alleen overmeesteren, geen feiten bekijken. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:11:27`
 - **Laat je niet door de overtuiging 'ik ben een narcist' beïnvloeden als je vooral door een partner zo wordt genoemd.** — Veel mensen zijn gegaslight tot de overtuiging dat zij het probleem zijn. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `48:45`
+- **Blijf relentless gericht op wat er werkelijk gebeurt.** — Tegen een leider die een buitensporige uitspraak gebruikt om af te leiden helpt alleen consistente focus. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `54:00`
+- **Stop met labelen (narcist, gaslighter) voordat je een moeilijk gesprek ingaat.** — Labels maken beschuldigen makkelijk en blokkeren begrip. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `08:47`
+- **Reageer niet op de achtergrond van een gaslighter: zeg 'Ik herinner me dat anders' en blijf daar.** — Je staat in je waarheid in plaats van je door een ander te laten meetrekken. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `28:02`
+- **Beperk contact met een narcist en gebruik neutrale zinnen.** — Ze willen lof of een ruzie; zonder aanknopingspunt verdwijnt het spel. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `37:29`
 - **Betrek anderen bij je oordeel.** — Groepsoordelen over leugens en persoonlijkheid zijn nauwkeuriger; je krijgt bovendien een reality-check tegen gaslighting. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:38:06`
 
 ## Inzichten
@@ -30,13 +37,23 @@ afleveringen: 7
 - Gaslighting is opzettelijk iemand laten geloven dat hij of zij gek is of dat de realiteit anders is (bijv. spullen verstoppen, vooral in gewelddadige relaties); gewoon verschillende herinneringen na een conflict is geen gaslighting. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `1:33:44`
 - Cultuur wordt steeds meer voor een publiek ingericht; mensen verkopen een droom en zijn privé ongelukkig (ook beroemdheden die publiek verliefd zijn maar al gescheiden leven). De werkelijkheid is mooier dan de droom. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:43:41`
 - Beroemdheden voeren soms nepmoeilijkheden of financiële schijnrelaties op; het publiek wil geloven in sprookjes omdat het de pijn van scheidingsstatistieken verzacht. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:45:14`
+- De Trump-methode is volgens Harris een buitensporige uitspraak doen zodat de aandacht daarheen gaat (katten en honden eten), terwijl een plan voor lagere prijzen niet aan bod komt. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `51:55`
+- Tegen zo'n strategie werkt volgens Harris alleen onophoudelijk focus op wat er werkelijk gebeurt en de misleiding ontleden; mensen krijgen te horen dat hun nood komt door relatief machtelozen in plaats van door de machtigen. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `54:00`
+- Het label 'narcist' (of 'gaslighter') maakt het te makkelijk om te beschuldigen, waardoor je niet meer begrijpt wie iemand is en waarom hij zo is. Neem labels weg voordat je een moeilijk gesprek ingaat. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `08:47`
+- Gaslighting verschilt van liegen: het gaat erom de realiteit van de ander te veranderen, vaak uit zelfbescherming, en iedereen heeft het weleens gedaan. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `22:52`
+- Gaslighting wordt ook verkeerd gebruikt als excuus ('je zegt iets wat ik niet leuk vind'); dat kan zelf een vorm van gaslighting zijn. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `25:29`
+- De intentie onderscheidt gaslighting van een andere visie delen: wie controle over het narratief wil, is regisseur, producent en acteur van zijn eigen film; goede leugenaars overtuigen zichzelf. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `29:36`
+- Volgens Fisher zijn mensen met angstige gehechtheid, die co-regulatie nodig hebben, het vatbaarst voor gaslighting. ⚠️ — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `30:40`
+- Fisher meent dat vooral mannen vrouwen gaslighten in relaties; dit is zijn mening op basis van feedback en geen empirisch onderzoek. De host noemt onderzoek dat vrouwen vaker emotionele mishandeling en gaslighting melden, ook op het werk en bij medische zorg. ⚠️ — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `32:13`
 - Gaslighting is het ontkennen van iemands subjectieve werkelijkheid (gevoelens, herinnering, perceptie), niet het ontkennen van feiten; het maakt afhankelijk en wordt versterkt door isolatie, en mensen met hoge trekken keuren het goed. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:22:03`
 - Onderhandelen met iemand met hoge trekken in persoon leverde die persoon een veel beter deal op voor concertkaartjes, maar niet over tekst; tekst verwijdert charisma, geeft bedenktijd, een schriftelijk bewijs tegen gaslighting en fysieke afstand bij gevaar. — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `1:35:32`
 - Gaslighting laat het doelwit aan zichzelf twijfelen door herhaald een deels onware versie te brengen, bijvoorbeeld een uitspraak net iets anders te herformuleren zodat de ander zijn eigen standpunt niet meer vertrouwt. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:08:06`
 
 ## Protocollen
 - **Omgaan met gaslighting**: Stap terug en erken voor jezelf: dit is gebeurd zoals ik het ervaar. → Zeg niets tegen de gaslighter, of hooguit 'we hebben een andere ervaring'. → Toon geen bewijs (sms, e-mail, foto's) en discussieer niet. → Stop met engageren en noteer voor jezelf dat deze persoon dit kan. → Bij een niet-narcistische gaslighter (bijvoorbeeld in een bedrijf): spreek het wel aan. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `1:11:27`
+- **Omgaan met een narcist of gaslighter**: Beperk contact en blootstelling → Begrijp het spel 'praise or provoke' en speel het niet mee → Gebruik neutrale zinnen (genoteerd, begrepen, goed om te weten) → Achtervolg hun woorden niet en vul hun gaten niet — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `37:29`
+- **Gaslighting stoppen**: Vertraag het gesprek → Zeg 'ik herinner me dat anders' → Herhaal die zin en laat je niet in de discussie slepen — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `28:02`
 - **De vijf fasen van een honeypot-operatie**: Verzamel informatie over het doelwit: wat doet hij, waar komt hij, met wie praat hij. → Love bombing: oprechte complimenten over prestaties, delen van overeenkomsten, kleine gunst vragen. → Information control: zijn kring en agenda in kaart brengen en op dezelfde plekken verschijnen. → Emotionele afhankelijkheid: hem laten voelen dat hij met jou zijn beste versie is. → Isolatie: indirect de mensen met invloed op hem weghalen, en gaslighting: hem laten twijfelen aan zichzelf. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `22:54`
 
 ## Verwant
-[[Parenting]], [[Communication]], [[Gratitude]], [[Narcissism]], [[Surrender]], [[Meaning]], [[Trauma]], [[Authenticity]], [[Ego]], [[Social media]], [[Twelve-step program]], [[Addiction]], [[Shame]], [[Therapy]], [[Identity]]
+[[Communication]], [[Narcissism]], [[Parenting]], [[Leadership]], [[Authenticity]], [[Trauma]], [[Gratitude]], [[Boundaries]], [[Manipulation]], [[Grief]], [[Trust]], [[Twelve-step program]], [[Meaning]], [[Surrender]], [[Social media]]

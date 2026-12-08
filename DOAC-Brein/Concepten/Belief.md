@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Belief
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Om te kunnen opofferen moet je er vast in geloven dat de beloning komt. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]]
@@ -42,6 +42,8 @@ afleveringen: 6
 - Verandering vraagt bewustwording van onbewuste overtuigingen, gewoonten en emoties. Volgens Dispenza is rond het midden van het leven 95 procent van wie we zijn geprogrammeerd (houdingen, overtuigingen, gewoonten, emotionele reacties). ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `19:14`
 - Een overtuiging is een gedachte die je steeds opnieuw denkt. In meditatie kun je mentaal repeteren hoe je wilt zijn (bijv. met je ex of baas); herhaling installeert hardware en uiteindelijk software. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `33:23`
 - Een besluit tot verandering werkt als je het met zo'n sterke emotie neemt dat het een langetermijngeheugen wordt (weten waar en wanneer je koos). Dan geeft het lichaam geen waarschuwing meer dat je liegt. — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `43:17`
+- Het verhaal dat je jezelf vertelt (ik heb alles geprobeerd) is een geloof dat alles stuurt; achter dat verhaal zit je emotionele toestand. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `48:20`
+- Zelfde behoefte, andere regels: Osama bin Laden en de hulpverleners van 9/11 werden allebei door significantie gedreven; wat telt is het geloof over hoe je die vervult. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:02:37`
 - Zonder geloof maak je niets uit niets; geloof wordt gemeten in moeilijke tijden, als zelfs vrienden twijfelen en de telefoon niet rinkelt. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `30:41`
 
 ## Protocollen
@@ -49,4 +51,4 @@ afleveringen: 6
 - **Besluit tot verandering vastleggen**: Kies expliciet welk aspect van je identiteit je wilt veranderen → Neem de beslissing met intense emotie en onthoud wanneer en waar → Schrijf de keuzes op en herinner jezelf aan het waarom — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `43:17`
 
 ## Verwant
-[[Subconscious mind]], [[Purpose]], [[Work-life balance]], [[Hard work]], [[Leadership]], [[Resilience]], [[Metacognition]], [[Trauma]], [[Epigenetics]], [[Neuroplasticity]], [[Meditation]], [[Brain waves]], [[Stress response]], [[Heart coherence]], [[Mental rehearsal]]
+[[Leadership]], [[Resilience]], [[Subconscious mind]], [[Purpose]], [[Work-life balance]], [[Hard work]], [[Social media]], [[Meditation]], [[Metacognition]], [[Mental rehearsal]], [[Trauma]], [[Brain waves]], [[Neuroplasticity]], [[Epigenetics]], [[Heart coherence]]

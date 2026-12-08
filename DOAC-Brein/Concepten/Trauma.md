@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 94
+afleveringen: 101
 ---
 # Trauma
 
-*Komt voor in 94 aflevering(en).*
+*Komt voor in 101 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een ingrijpende gebeurtenis die later door vergelijkbare situaties opnieuw lichamelijke angst oproept; volgens Steven is de vraag niet wat er mis is met je, maar wat je is overkomen. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]]
@@ -69,6 +69,10 @@ afleveringen: 94
 - Volgens Wakeman de grootste drijver van verslaving; het gaat niet om de gebeurtenis maar om er alleen en verbroken van verbinding mee achterblijven. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]]
 - Wat iets traumatisch maakt is vaak het ontbreken van erkenning door een empathische getuige. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
 - Onderdrukte pijn bouwt druk op ('vulkaaneffect') en komt terug als innerlijke woede en zelfhaat. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
+- Het spraakgebied in het brein schakelt uit bij trauma, waardoor het in het lichaam blijft zitten en alleen met lichamelijke therapie los komt. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]]
+- Pijn uit het verleden, opgeslagen in het linker emotionele deel; bedoeld als informatie, problematisch zodra het een levensstijl wordt. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]]
+- Ervaring die je vermogen tot omgaan overstijgt en blijvend nawerkt, ook als je het je niet herinnert; houdt de amygdala en stressrespons aan. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]]
+- Vroegtijdige of complexe trauma en hechtingsproblemen verhogen verslavingskans, deels via epigenetica en dissociatie. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]]
 - Aanslagen of crises die een bevolking zo schokken dat die in zelfdestructieve reacties vervalt. — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]]
 
 ## Advies
@@ -115,6 +119,9 @@ afleveringen: 94
 - **Zoek actief; wees een verkenner om de hulp te vinden die werkt, en vertrouw je gevoel als iets niet helpt.** — Het meeste herstel is toevallig gevonden; de mainstream zit op een verkeerd spoor; geef jezelf niet de schuld als iets niet helpt. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:57:48`
 - **Zoek bij angst of depressie naar de relationele oorzaken, ook als er 'niets groots' gebeurde.** — Kleine-t-trauma's worden niet erkend maar zijn de oorzaak van veel angst en depressie. — [[0446 - Child Attachment Expert Hidden Dangers Of Daycare, It Might Be Causing Fu]] `18:25`
 - **Laat het verhaal los en voel het gevoel.** — Analyseren van het verleden maakte het voor de gast alleen erger; het gevoel in het lichaam is een gemakkelijke ingang. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:04:24`
+- **Voeg lichamelijke therapie toe aan praattherapie bij trauma en verlies.** — Trauma zit in het lichaam en het spraakgebied schakelt uit, dus praten bereikt het niet volledig. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `49:07`
+- **Behandel trauma met erkenning en troost in plaats van bestrijding.** — Trauma moet gehoord en vastgehouden worden om te transformeren. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:24:16`
+- **Neem bij trauma als wortel van de klachten professionele hulp, bijv. cognitieve gedragstherapie.** — Anders blijft het stresssysteem de darm verstoren. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:49:24`
 
 ## Inzichten
 - Tim Ferriss kreeg tijdens een ceremonie een beeld van verdrongen kindermisbruik; je weet niet wat je ontsluit, mooie of traumatische herinneringen, maar je kunt ervan leren. ⚠️ — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `51:08`
@@ -458,6 +465,18 @@ afleveringen: 94
 - Onderdrukte pijn werkt als een vulkaan: de druk leidt tot een terugslag in de vorm van innerlijke, zelfgerichte woede (de 'duivelsstem'). — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `17:42`
 - Het gaat er meer om de gevoelens te vergeven die incidenten opwekten dan de mensen zelf; en lijden kan als 'compost' dienen voor mentale transformatie. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:15:45`
 - Na COVID kreeg Hoffman hartproblemen: twee operaties, ER-bezoeken waarbij zijn hart herstart werd, en in 2021 een hartslag van 190 gedurende 30 uur waarna hij zijn vrouw gedag zei. Dat liet zijn gehechtheid aan zijn lichaam zien en haalde zijn ideeen uit de abstracte sfeer. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `52:47`
+- Trauma kwam lichamelijk terug: vanaf 4 oktober had ze zes tot zeven weken pijn over het hele lichaam, terwijl dat de dag was dat ze hem naar huis had gebracht om te sterven. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `13:23`
+- Trauma schakelt een hersengebied uit dat met spraak te maken heeft (stom van schrik, 'ik heb geen woorden'), dus praattherapie bereikt het resterende trauma niet en is lichaamswerk nodig. ⚠️ — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `14:25`
+- Trauma wordt volgens de 'serotonin hypothesis' in het lichaam vastgehouden via de vernauwing van capillairen en het nutrientenaanbod aan huid, fascia en spieren; fascia is een orgaan van belang, niet een overbodig weefsel. ⚠️ — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `46:34`
+- Fysieke activiteiten zoals dansen, zingen, trommelen, neuriën, chanten, massage, yoga en craniosacraal helpen trauma te lozen, wat voorouders al wisten (Griekse begrafenissen met jammeren en borstkloppen). — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `49:07`
+- Het werk met kindermisbruikzaken, waar jonge slachtoffers niet konden getuigen en een jury te weinig had, belastte haar zwaar; ze huilde in het toilet van de rechtbank. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `09:25`
+- Karakter 2 (links emotie): bewaart de pijn en trauma's uit het verleden en zoekt een reden voor een impulsieve reactie; draait op de achtergrond om je te beschermen als nieuwe informatie binnenkomt. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `50:13`
+- Trauma is bedoeld als informatie; het wordt problematisch wanneer je er een levensstijl van maakt en steeds hetzelfde circuit versterkt tot het automatisch draait. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:22:44`
+- Een trauma-reactie (bijvoorbeeld wegduiken voor iemand die lijkt op een dader) is passend, maar je kunt vervolgens met rechter nieuwsgierigheid kijken of de nieuwe persoon werkelijk gevaarlijk is. — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:23:45`
+- Een sympathische zenuwstelsel in overdrive offert de darm op; trauma houdt de amygdala aan, zet via CRH en cortisol de stressrespons aan, en verstoort darmmotiliteit en barriere. Trauma van voor het tweede levensjaar kan later gezondheidsklachten geven zonder herinnering. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:44:46`
+- Risicofactoren voor verslaving: ernstig kindertrauma (mogelijk epigenetisch), armoede, multigenerationeel trauma, werkloosheid, ontheemding, co-occurring psychiatrische stoornissen (bipolair, depressie, angst, schizofrenie) via zelfmedicatie. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `31:38`
+- Je hoeft de beschermende innerlijke stem uit je jeugd niet te bestrijden of te gehoorzamen; erken wat die voor je deed ('je mag stoppen met bang zijn') maar laat hem niet sturen. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `55:05`
+- Het consumeren van schokkende beelden kan het risico op PTSD verhogen via vicarieuze traumatisering, ook als je er niet bij was. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `11:20`
 - Jiang stelt dat elk gebied dat vroeger buitenstaander was, ook in het Westen, kan lijden: Westerlingen leefden bevoorrecht en beschermd; wat zij op tv zagen (politiek geweld, chaos, polarisatie) komt naar eigen land. Volgens hem is het Amerikaanse imperium zo ingericht dat de eigen bevolking het leed niet voelt. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `25:43`
 - Jiang beweert dat 9/11 bedoeld was om de Amerikaanse bevolking te traumatiseren tot zelfdestructief geweld; de twintig jaar oorlogen daarna kostten volgens hem fiscaal, in prestige en door corruptie veel aan de VS. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `58:06`
 - Een tweede 9/11 zou volgens Jiang geen vliegtuigen zijn maar een aanval op de financiële infrastructuur, waarna bankrekeningen leeg zijn. Dat zou mensen traumatiseren, omdat ze gewend zijn aan vliegtuigaanslagen. Steven wijst erop dat dit moeilijk uit te voeren is. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `1:00:11`
@@ -472,6 +491,7 @@ afleveringen: 94
 - **Een verborgen trauma openleggen en verwerken**: Herken dat er symptomen zijn (stemming, slaap, gedrag, verslaving) en vraag waarom. → Bouw het levensnarratief op: vorige generaties, ouders, broers en zussen, vroege ervaringen. → Spreek het trauma uit tegenover een veilig persoon of therapeut en voel schaamte en schuld zonder ze als waarheid te nemen. → Geef de gebeurtenis een nieuwe betekenis zodat schaamte naar de juiste plek gaat. → Herzie oude lessen en spreek negatieve zelfpraat tegen; herhaal tot de gedachte afneemt. → Verwacht triggers en reageer met nieuwsgierigheid, niet met zelfverwijt. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:22:11`
 - **Eerste sessie traumabehandeling (van der Kolk)**: Vraag wie de cliënt is, wat werkt, wat niet werkt en wat in de weg zit. → Maak samen een kaart en check regelmatig of het helpt. → Kijk waar de cliënt geagiteerd of afgesloten raakt en hoe lang hij kan focussen. → Bij chronische agitatie: eerst lichaam kalmeren (yoga, qigong, neurofeedback). → Pas daarna aan het specifieke trauma werken. — [[0420 - The Body Trauma Expert Medicating Kids Can Harm Brain Development! Eye Mo]] `1:22:23`
 - **Stappen van Szals eigen genezing**: Bewustzijn: meten van cortisol, glucose, insuline, HRV → Wat zegt de wetenschap voor deze meetwaarden → N=1-experimenten: proberen en meten → Trauma behandelen (psychedelic-assisted therapy, ademwerk) naast leefstijl — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `19:49`
+- **Trauma verzorgen**: Erken dat de pijn echt is en dat je haar niet kwijt kunt. → Bedank de pijn voor de informatie. → Laat karakter 4 je troosten: 'je bent geliefd, je bent oké'. → Stuur je energie naar andere delen van je brein en leven. → Gebruik de energie zo nodig constructief (bijvoorbeeld anderen helpen). — [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]] `1:24:16`
 
 ## Verwant
-[[Resilience]], [[Communication]], [[Parenting]], [[Purpose]], [[Addiction]], [[Happiness]], [[Anxiety]], [[Leadership]], [[Grief]], [[Therapy]], [[Sleep]], [[Self-awareness]], [[Mental health]], [[Relationships]], [[Vulnerability]]
+[[Resilience]], [[Communication]], [[Parenting]], [[Addiction]], [[Purpose]], [[Happiness]], [[Sleep]], [[Grief]], [[Self-awareness]], [[Anxiety]], [[Leadership]], [[Therapy]], [[Relationships]], [[Mental health]], [[Vulnerability]]

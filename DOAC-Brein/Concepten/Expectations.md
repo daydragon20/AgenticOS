@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 14
+afleveringen: 15
 ---
 # Expectations
 
-*Komt voor in 14 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - De kloof tussen verwachting en werkelijkheid, gevoed door films en porno, is de bron van veel relatieproblemen. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]]
@@ -17,6 +17,7 @@ afleveringen: 14
 - Geluk hangt af van hoe de werkelijkheid zich verhoudt tot je verwachting, niet van het object zelf. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]]
 - Geluk is het gat tussen verwachtingen en werkelijkheid; houd verwachtingen laag. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
 - Geluk is ingeloste verwachtingen; hoge verwachtingen werken tegen je. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
+- Gelukkig zijn is verwachtingen die worden ingelost (Mo Gawdat); onvervulde verwachtingen veroorzaken ongeluk. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]]
 
 ## Advies
 - **Haal verschillende behoeften bij verschillende mensen.** — Niemand is een eenhoorn. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `43:55`
@@ -34,6 +35,7 @@ afleveringen: 14
 - **Ga relaties aan met het uitgangspunt dat je de ander dient en niets verwacht.** — Behoeftigheid (te hoge verwachtingen) breekt liefde. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]] `25:17`
 - **Verlaag wat je wilt in plaats van alleen meer te verdienen.** — Er zijn maar twee wegen: meer opofferen of minder willen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `38:51`
 - **Leef in een 'humble bubble': houd je verwachtingen onder je eigen dak.** — Zodra je verwachtingen buiten je huis gaan, loopt het uit de hand. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `2:01:10`
+- **Vier successen en stuur je verwachtingen bij.** — Anders vlak succes weg; lage verwachtingen laten je het echt voelen. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:53:30`
 
 ## Inzichten
 - Er bestaat geen eenhoorn: wacht niet tot een partner alles is. Haal intellectuele gesprekken bij een vriend of broer, en houd van je partner om wat hij of zij wel heeft. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `43:55`
@@ -82,6 +84,7 @@ afleveringen: 14
 - Onvrede drijft vooruitgang: de technologie en geneeskunde van nu bestaat omdat mensen elke dag dachten 'het is niet genoeg'; als samenleving heb je dat nodig, maar op individueel niveau kun je het spel herkennen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `50:12`
 - Geluk is volgens Mo Gawdat dat je verwachtingen worden ingelost. Hoge verwachtingen werken tegen je (de stiltecoupé in de trein). Verwachtingen zijn een schuld die terugbetaald moet worden en zijn beter te sturen dan de beurs. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:56:30`
 - Iedereen heeft een getal in het hoofd waarop het goed zou zijn, meestal twee tot drie keer wat je nu hebt; het is een zelfgemaakte verwachtingskloof en een leugen. ⚠️ — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:59:37`
+- Mo Gawdat: geluk is verwachtingen die worden ingelost. Gouden-medaille-depressie ontstaat als succes niets blijkt te veranderen; Hughes oefent geforceerde dankbaarheid en zet zijn verwachting vooraf laag zodat hij van iets kan genieten. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:50:56`
 
 ## Verwant
-[[Therapy]], [[Self-awareness]], [[Resilience]], [[Hedonic adaptation]], [[Purpose]], [[Authenticity]], [[Communication]], [[Relationships]], [[Boundaries]], [[Happiness]], [[Gratitude]], [[Depression]], [[Trauma]], [[Mindfulness]], [[Self-esteem]]
+[[Therapy]], [[Self-awareness]], [[Authenticity]], [[Resilience]], [[Gratitude]], [[Purpose]], [[Relationships]], [[Hedonic adaptation]], [[Communication]], [[Boundaries]], [[Happiness]], [[Parenting]], [[Motivation]], [[Social comparison]], [[Mindfulness]]

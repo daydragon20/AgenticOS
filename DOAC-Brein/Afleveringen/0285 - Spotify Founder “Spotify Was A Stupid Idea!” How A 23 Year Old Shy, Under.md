@@ -163,3 +163,13 @@ Ek vertelt dat zijn jeugdhypothese over geluk (geld, status, clubs) faalde: na z
 
 ## Concepten
 [[Hedonic adaptation]], [[Purpose]], [[Status]], [[Belonging]], [[Introversion]], [[Innovation]], [[Deep work]], [[Perseverance]], [[Asymmetric bet]], [[Co-founder]], [[Culture]], [[Risk taking]], [[Competition]], [[Distribution]], [[Personalization]], [[Platform power]], [[Strengths-based development]], [[Generalist]], [[Networking]], [[Mentorship]], [[Self-awareness]], [[Fear of failure]], [[Work-life balance]], [[Romantic relationships]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vaste tijd voor partner]] *(7 afl.)*
+- [[Geluk als bijproduct van betekenis]] *(5 afl.)*
+- [[Zie kans in tegenslag en risico]] *(3 afl.)*
+- [[Wed op mensen en jezelf]] *(2 afl.)*
+- [[Onderzoek het probleem diep]] *(2 afl.)*
+- [[Kies je eigen route]] *(2 afl.)*
+- [[Tegengestelde types in je team]] *(2 afl.)*
+- [[Introspectie boven kopiëren]] *(2 afl.)*

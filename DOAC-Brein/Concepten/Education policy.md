@@ -14,4 +14,4 @@ afleveringen: 1
 - Een goede leraar maakt het verschil: kwaliteit, curriculum en meetbare resultaten (Ofsted-beoordelingen) zijn volgens Johnson cruciaal, ook omdat ouders moeten weten of een school levert. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `38:10`
 
 ## Verwant
-[[Zoonotic disease]], [[Humor]], [[Purpose]], [[Brexit]], [[Apology]], [[Infrastructure]], [[Democracy]], [[Self-esteem]], [[Leadership]], [[Political leadership]], [[Forgiveness]], [[Crisis management]], [[Cognitive bias]], [[Levelling up]], [[Coping mechanism]]
+[[Infrastructure]], [[Levelling up]], [[Accountability]], [[Equality of opportunity]], [[Leadership]], [[Humor]], [[Divorce]], [[Lockdown]], [[Coping mechanism]], [[Sibling rivalry]], [[Purpose]], [[Economic growth]], [[Crisis management]], [[Evidence-based policy]], [[Relationships]]

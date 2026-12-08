@@ -194,3 +194,14 @@ Palmer betoogt dat chronische psychische aandoeningen (depressie, angst, schizof
 
 ## Concepten
 [[Mitochondria]], [[Metabolic health]], [[Metabolic syndrome]], [[Ketogenic diet]], [[Ketone bodies]], [[Fasting]], [[Ultra-processed food]], [[Insulin resistance]], [[Oxidative stress]], [[Epigenetics]], [[Trauma]], [[Fight or flight]], [[Cortisol]], [[Inflammation]], [[Gut microbiome]], [[Depression]], [[Schizophrenia]], [[Bipolar disorder]], [[Autism]], [[ADHD]], [[Anxiety]], [[Caffeine]], [[Sugar]], [[Sleep]], [[Antidepressants]], [[Mental health epidemic]], [[Epilepsy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Cafeïne alleen 's ochtends]] *(9 afl.)*
+- [[Bloedsuiker stabiel houden]] *(8 afl.)*
+- [[Keto onder medische begeleiding]] *(5 afl.)*
+- [[Therapie volhouden]] *(5 afl.)*
+- [[Ultrabewerkt voedsel verminderen]] *(3 afl.)*
+- [[Suiker put mitochondriën uit]] *(3 afl.)*
+- [[Geen schuld of schaamte]] *(2 afl.)*
+- [[Oude traumareacties toetsen]] *(2 afl.)*
+- [[B12 en ijzer testen]] *(2 afl.)*

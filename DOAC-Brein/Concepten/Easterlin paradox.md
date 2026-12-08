@@ -14,4 +14,4 @@ afleveringen: 1
 - Mensen zijn een uniek samenwerkend dier doordat informatie delen niets kost, maar we blijven nulsomdieren bij status. Geld is de makkelijkste zichtbare route naar status, waardoor wie rijker is dan jij gelukkiger is, maar iedereen samen niet. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `18:59`
 
 ## Verwant
-[[Alcohol]], [[Autonomy]], [[Dating apps]], [[Honest signals]], [[Social connection]], [[Marriage]], [[Justice]], [[Evolutionary psychology]], [[Loneliness]], [[Fertility rate]], [[Anxiety]], [[Allomothering]], [[Experiences vs possessions]], [[Habit formation]], [[Power]]
+[[Status]], [[Hunter-gatherers]], [[Neurodiversity]], [[Social connection]], [[Loneliness]], [[Justice]], [[Fertility rate]], [[Marriage]], [[Honest signals]], [[Autonomy]], [[Allomothering]], [[Dating apps]], [[Anxiety]], [[Kindness]], [[Sexual selection]]

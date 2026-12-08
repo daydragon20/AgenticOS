@@ -23,4 +23,4 @@ afleveringen: 1
 - **Vermijd toxinen tijdens de zwangerschap**: Negen maanden geen cosmetica gebruiken → Het uitgespaarde geld besteden aan biologisch fruit uit de dirty dozen (bessen, appels, perziken, spinazie) → Daarna stap voor stap andere bronnen aanpakken (gasfornuis, zwarte plastics, teflonpannen) — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:27:32`
 
 ## Verwant
-[[Endocrine disruptor]], [[AI alignment]], [[Emerging markets]], [[Sperm count]], [[Economic inequality]], [[Market efficiency]], [[Momentum]], [[Diversification]], [[Value investing]], [[Microplastics]], [[Career risk]], [[Tragedy of the commons]], [[Social media]], [[Birth rate]], [[Social contract]]
+[[Microplastics]], [[Cryptocurrency]], [[AI alignment]], [[Diversification]], [[Bond]], [[Real estate]], [[Extrapolation]], [[Career risk]], [[Asset bubble]], [[Value investing]], [[Economic inequality]], [[Social media]], [[Artificial intelligence]], [[Social contract]], [[Fertility]]

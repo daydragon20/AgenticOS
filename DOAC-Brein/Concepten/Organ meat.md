@@ -18,4 +18,4 @@ afleveringen: 1
 - Bij zijn kinderen met ernstige allergie/astma verdween binnen ongeveer een week de ademnood na het schrappen van verwerkt voedsel, zaadoliën en vloeibare calorieën en het toevoegen van wild, biologisch voedsel van snuit tot staart. ⚠️ — [[0171 - Making $100 Million A Year Eating Raw Liver Liver King]] `37:09`
 
 ## Verwant
-[[Monogamy]], [[Rite of passage]], [[Beweging]], [[Wealth]], [[Seed oil]], [[EMF]], [[Emotional intelligence]], [[Cold exposure]], [[Mobility]], [[PANDAS]], [[Leadership]], [[Loneliness]], [[Fear of rejection]], [[Carnivore diet]], [[Sleep hygiene]]
+[[Parenting]], [[Extreme ownership]], [[Accountability]], [[Screen time]], [[Wealth]], [[Attraction]], [[Stress]], [[Ancestral health]], [[Public speaking anxiety]], [[Leadership]], [[Loneliness]], [[Emotional intelligence]], [[Fear of rejection]], [[Sleep hygiene]], [[Beweging]]

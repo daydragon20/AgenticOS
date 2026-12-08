@@ -247,3 +247,27 @@ Invloed en gezag komen niet van veel praten of aardig gevonden worden, maar van 
 
 ## Concepten
 [[Active listening]], [[Motivation]], [[Persuasion]], [[Warmth and competence]], [[Boundaries]], [[Conflict resolution]], [[Emotional regulation]], [[Lie detection]], [[Baseline]], [[Body language]], [[Eye contact]], [[Paralinguistics]], [[Contribution score]], [[Resilience]], [[Sovereignty]], [[Identity]], [[Victimhood]], [[Trauma]], [[Labeling theory]], [[Stereotype threat]], [[Imposter syndrome]], [[Parenting]], [[Screen time]], [[Exercise]], [[Accountability]], [[Leadership]], [[Social circle]], [[Fear]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Trauma niet als excuus gebruiken]] *(4 afl.)*
+- [[Afstand voor je reageert]] *(3 afl.)*
+- [[Geen persona voor goedkeuring]] *(3 afl.)*
+- [[RICE-kader voor beïnvloeding]] *(4 afl.)*
+- [[Oogcontact dat bij jou past]] *(4 afl.)*
+- [[Schermen en novelty beperken]] *(2 afl.)*
+- [[Motivatie van de ander ontdekken]] *(3 afl.)*
+- [[Niet te aardig zijn]] *(3 afl.)*
+- [[Fouten openlijk erkennen]] *(3 afl.)*
+- [[Rust na een gezondheidsschrik]] *(2 afl.)*
+- [[Geduldig in kleine stappen]] *(3 afl.)*
+- [[Leugens lezen met baseline]] *(3 afl.)*
+- [[Warmte plus competentie]] *(3 afl.)*
+- [[Een grensoverschrijding bespreken]] *(2 afl.)*
+- [[Angst onderdrukken of verlagen]] *(2 afl.)*
+- [[Spijt delen, niet beslissen]] *(2 afl.)*
+- [[Stemcoach inschakelen]] *(2 afl.)*
+- [[Warmte met grens combineren]] *(2 afl.)*
+- [[Discriminatie aanpakken met inzicht]] *(2 afl.)*
+- [[Gedrag per context aanpassen]] *(2 afl.)*
+- [[Beslissen op feiten]] *(2 afl.)*
+- [[Spreek alleen met waarde]] *(2 afl.)*

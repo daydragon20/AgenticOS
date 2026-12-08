@@ -194,3 +194,19 @@ Je hersenen veranderen van vorm door wat je doet (neuroplasticiteit), en je kunt
 
 ## Concepten
 [[Neuroplasticity]], [[Hippocampus]], [[Prefrontal cortex]], [[Exercise]], [[Growth factor]], [[Dementia]], [[Alzheimer's disease]], [[Memory]], [[Working memory]], [[Memory palace]], [[Amygdala]], [[Sleep]], [[Mediterranean diet]], [[Loneliness]], [[Social connection]], [[Meditation]], [[Anxiety]], [[Stress response]], [[Parasympathetic nervous system]], [[Social media]], [[Dopamine]], [[Grief]], [[Novelty]], [[Romantic love]], [[Self-experimentation]], [[Cold shower]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Zoek nieuwe dingen op]] *(9 afl.)*
+- [[Alcohol en slaapapneu schaden slaap]] *(8 afl.)*
+- [[Koffie slim drinken]] *(7 afl.)*
+- [[Gevolgen van slaaptekort]] *(7 afl.)*
+- [[Ademen tegen acute stress]] *(7 afl.)*
+- [[Mediterraan eten]] *(7 afl.)*
+- [[Sympathisch versus parasympathisch]] *(5 afl.)*
+- [[Ochtendroutines van experts]] *(4 afl.)*
+- [[Angst als wegwijzer]] *(3 afl.)*
+- [[Beginnende angst temperen]] *(2 afl.)*
+- [[Gemeenschap om je heen]] *(3 afl.)*
+- [[Isolatie en social media bij jongeren]] *(2 afl.)*
+- [[Aanraking en groet]] *(2 afl.)*
+- [[Beweeg en anker voor spreken]] *(2 afl.)*

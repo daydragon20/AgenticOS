@@ -232,3 +232,21 @@ Rijkdom ontstaat doordat je begrijpt hoe geld werkt en bezit opbouwt (bedrijf, v
 
 ## Concepten
 [[Asset]], [[Liability]], [[Cash flow]], [[Cash-on-cash return]], [[Opportunity cost]], [[Mortgage]], [[75-15-10 rule]], [[Credit-based economy]], [[Paycheck to paycheck]], [[Mindset]], [[Limiting belief]], [[Internal locus of control]], [[Financial fitness]], [[Real estate investing]], [[Index fund]], [[Compound interest]], [[Inflation]], [[Retirement]], [[Social Security]], [[Taxes]], [[Speculative assets]], [[Gold]], [[Entrepreneurship]], [[Recruitment]], [[Financial education]], [[Debt]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*
+- [[Geld bezitten zonder bezeten te worden]] *(5 afl.)*
+- [[Persoonlijke geldregels]] *(5 afl.)*
+- [[Koop geen huis dat je niet draagt]] *(3 afl.)*
+- [[Alles-in-crypto kost je alles]] *(3 afl.)*
+- [[Crypto beperken tot kleine post]] *(4 afl.)*
+- [[Geen status op krediet kopen]] *(3 afl.)*
+- [[Lezen voor wijsheid van anderen]] *(2 afl.)*
+- [[Koop alleen met alle kosten gedekt]] *(2 afl.)*
+- [[Eerste verhuurpand met 7 procent]] *(2 afl.)*
+- [[Doel voor het pensioen]] *(2 afl.)*
+- [[Uit loon-tot-loon komen]] *(2 afl.)*
+- [[Eenvoudig pad naar vermogen]] *(2 afl.)*
+- [[Plekken om te beleggen]] *(2 afl.)*
+- [[Pensioen als driepotenkruk]] *(2 afl.)*
+- [[Emotioneel handelen vernietigt rijkdom]] *(2 afl.)*

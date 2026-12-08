@@ -206,3 +206,19 @@ Duurzame motivatie komt niet uit beloningen of manifestatie maar uit autonomie, 
 
 ## Concepten
 [[Autonomy]], [[Mastery]], [[Purpose]], [[Intrinsic motivation]], [[If-then reward]], [[Persistence]], [[Manifestation]], [[Interrogative self-talk]], [[Perspective taking]], [[Mimicry]], [[Information asymmetry]], [[Sales]], [[Pitching]], [[Storytelling]], [[Chronotype]], [[Regret]], [[Counterfactual thinking]], [[Self-compassion]], [[Self-distancing]], [[Failure resume]], [[Bias for action]], [[Experimentation]], [[Choice architecture]], [[Social comparison]], [[Birth lottery]], [[Communication]], [[Circadian rhythm]], [[Creativity]], [[Social connection]], [[Leadership]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Praten met vertrouwden]] *(7 afl.)*
+- [[Vergelijk jezelf niet met anderen]] *(7 afl.)*
+- [[Vriendelijk voor jezelf en anderen]] *(5 afl.)*
+- [[Omgeving en vervanging boven wilskracht]] *(5 afl.)*
+- [[Terugspiegelen in ruzie]] *(3 afl.)*
+- [[Handelen boven perfect plan]] *(3 afl.)*
+- [[Jezelf vergeven en delen]] *(3 afl.)*
+- [[Autonomie, meesterschap, doel]] *(2 afl.)*
+- [[Instagram-leven vergelijken]] *(2 afl.)*
+- [[Zelfspraak en rol spelen voor spanning]] *(2 afl.)*
+- [[Open met een verhaal]] *(2 afl.)*
+- [[Dag plannen op chronotype]] *(2 afl.)*
+- [[Spijt delen, niet beslissen]] *(2 afl.)*
+- [[Maak een failure resume]] *(2 afl.)*

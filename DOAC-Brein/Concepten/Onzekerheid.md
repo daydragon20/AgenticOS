@@ -14,4 +14,4 @@ afleveringen: 1
 - Het zwaarst is niet het probleem zelf maar niet in controle zijn: bij een financieringsronde of productprobleem kan je iets doen, bij een overheidsinstituut ben je overgeleverd. Dat is een andere soort stress. — [[0088 - Deliveroo Founder - From £0 to £5 Billion Will Shu]] `56:51`
 
 ## Verwant
-[[Rider welzijn]], [[Identiteit en werk]], [[Beursgang]], [[Ontslag]], [[Ambitie]], [[Veerkracht]], [[Geld en geluk]], [[Concurrentie]], [[Rust nemen]], [[Marketing]], [[Emotieregulatie]], [[Dogfooding]], [[Relaties]], [[Verantwoordelijkheid]], [[Hiring]]
+[[Dogfooding]], [[Beperking als voordeel]], [[Rust nemen]], [[Emotionele connectie met eten]], [[Geld en geluk]], [[Iteratie]], [[Ambitie]], [[Gig economy]], [[Identiteit en werk]], [[Mentale gezondheid]], [[Klantinzicht]], [[Doorzettingsvermogen]], [[Timing]], [[Respect]], [[Antitrust-onderzoek]]

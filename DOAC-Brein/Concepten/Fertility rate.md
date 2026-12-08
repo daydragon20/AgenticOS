@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Fertility rate
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Geboortecijfers dalen wereldwijd met toenemende welvaart; Zuid-Korea is het uiterste geval. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
 - Dalende vruchtbaarheid omdat we niet evolueerden om kinderen te willen, maar om seks te willen. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
+- Dalende geboortecijfers zijn volgens de gast vooral een gevolg van onbetaalbaar wonen. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]]
 - Het dalende geboortecijfer wordt gezien als maatschappelijk risico en teken van verminderde hoop bij jongeren. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 
 ## Advies
@@ -25,9 +26,10 @@ afleveringen: 4
 - Elk geïndustrialiseerd, rijk land zit onder 2,1 kinderen per vrouw. De wereldbevolking piekt tussen 2070 en 2090 rond ruim 8 miljard; sommige landen (Oost-Azië, West-Europa) halveren richting 2100 en Japan sloopt huizen. Over 50 jaar zal het immigratiedebat omkeren. ⚠️ — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `45:50`
 - Hormoonverstorende stoffen in plastic en vervuiling verlagen mogelijk het aantal zaadcellen en daarmee de zin in seks; de gast noemt dit waarschijnlijk meer ecotoxicologie dan psychologie. ⚠️ — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `47:24`
 - Kinderen zijn in het moment even leuk als de was doen (onderzoek van Kahneman), maar achteraf de bron van de grootste voldoening door piekmomenten en identiteit. Haal dus de lasten weg (kinderopvang, kosten) om kinderen krijgen aantrekkelijker te maken. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `47:54`
+- Dalende geboortecijfers komen volgens hem door economische redenen: 35-jarigen die in de kelder bij hun ouders wonen kunnen geen gezin stichten. ⚠️ — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `54:01`
 - Kinderen krijgen was vroeger een fundament van het leven, nu een kroon (capstone) die perfecte condities vereist; de gast ziet dat als probleem omdat biologie niet wacht en omdat ouderschap een collectieve verantwoordelijkheid is. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `29:04`
 - De populatiebom-narratief uit de jaren '60 sloeg om in overcorrectie: een omgekeerde leeftijdscurve met te weinig jongeren leidt tot tekorten aan zorgverleners, innovators en economische stabiliteit. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `32:15`
 - De gast ziet dalende huwelijks- en geboortecijfers als teken van verminderde hoop en nihilisme onder jongeren, versterkt door algoritmische echokamers en politieke polarisatie. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `1:22:40`
 
 ## Verwant
-[[Dating apps]], [[Marriage]], [[Hypergamy]], [[Relationship satisfaction]], [[Habit formation]], [[Conflict resolution]], [[Monogamy]], [[Testosterone]], [[Oxytocin]], [[Pornography]], [[Attachment style]], [[Metacognition]], [[Emotional intelligence]], [[Limerence]], [[Contempt]]
+[[Marriage]], [[Dating apps]], [[Authenticity]], [[Conflict resolution]], [[Habit formation]], [[Relationship satisfaction]], [[Hypergamy]], [[Testosterone]], [[Oxytocin]], [[Pornography]], [[Monogamy]], [[Chronic stress]], [[Psychological well-being]], [[Self-actualization]], [[Metacognition]]

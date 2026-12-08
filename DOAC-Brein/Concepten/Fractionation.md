@@ -16,4 +16,4 @@ afleveringen: 1
 - Korte video-apps gebruiken fractionation: emotioneel op en neer bewegen verhoogt suggestibiliteit, waarna er een advertentie komt; hij beschermt zichzelf met schermtijdlimieten waarvan zijn vrouw de code heeft. ⚠️ — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:50:30`
 
 ## Verwant
-[[Novelty]], [[Dopamine]], [[Habit]], [[ACSS model]], [[Elicitation]], [[Composure]], [[Mindfulness]], [[Five Cs of behavior profiling]], [[Loneliness]], [[Blink rate]], [[Authority]], [[FATE model]], [[Social needs]], [[Confidence]], [[Discipline]]
+[[Habit]], [[Discipline]], [[Habituation]], [[PCP model]], [[Bystander effect]], [[Loneliness]], [[FATE model]], [[Blink rate]], [[Milgram experiment]], [[Elicitation]], [[Confidence]], [[Novelty]], [[Mindfulness]], [[Comfort]], [[Composure]]

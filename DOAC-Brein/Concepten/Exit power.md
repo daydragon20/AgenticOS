@@ -14,4 +14,4 @@ afleveringen: 1
 - Vrouwen starten ongeveer twee keer zo vaak als mannen een scheiding; dat is een teken van gezonde 'exit power' dankzij economische onafhankelijkheid, die tegelijk destabiliserend werkt voor mannen. ⚠️ — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:21:01`
 
 ## Verwant
-[[Dating apps]], [[Education]], [[Provider role]], [[Marriage]], [[Evolutionary psychology]], [[Loneliness]], [[Male therapists]], [[Gender gap]], [[Toxic masculinity]], [[Couples therapy]], [[Masculinity]], [[Gender equality]], [[Mature masculinity]], [[Male friendship]], [[Shoulder-to-shoulder communication]]
+[[Men's sheds]], [[Need to be needed]], [[Male friendship]], [[Role models]], [[Loneliness]], [[Marriage]], [[Couples therapy]], [[Overlapping distribution]], [[Male suicide]], [[Gender equality]], [[Mature masculinity]], [[Fatherhood]], [[Dating apps]], [[Algorithm]], [[Provider role]]

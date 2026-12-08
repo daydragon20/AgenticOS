@@ -37,4 +37,4 @@ afleveringen: 2
 - **Zes maanden buffer opbouwen**: Bepaal je maandelijkse uitgaven → Spaar elke maand wat kan, ook klein → Streef naar zes maanden levensonderhoud → Gebruik het om een goede baan te zoeken als je ontslagen wordt — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `30:30`
 
 ## Verwant
-[[Contentment]], [[Compound interest]], [[Social comparison]], [[Status]], [[Index fund]], [[Tariff]], [[Rapid growth]], [[Specialization of labor]], [[Recession]], [[Independence]], [[Housing]], [[Debt]], [[Regret]], [[Parenting]], [[Risk]]
+[[Compound interest]], [[Status]], [[Social comparison]], [[Index fund]], [[Contentment]], [[Parenting]], [[Independence]], [[Cryptocurrency]], [[Housing]], [[Rapid growth]], [[Tariff]], [[Specialization of labor]], [[Recession]], [[Margin of safety]], [[Artificial intelligence]]

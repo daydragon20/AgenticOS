@@ -16,4 +16,4 @@ afleveringen: 1
 - Wearables lezen de normale post-ovulatoire stijging van ademhaling en ruststand en daling van HRV als slecht herstel, ook al is het gezonde fysiologie. Vergelijk daarom folliculair met folliculair en luteaal met luteaal. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `1:57:01`
 
 ## Verwant
-[[Menstrual cycle]], [[Genitourinary syndrome of menopause]], [[Egg freezing]], [[Hormone replacement therapy]], [[Ovulation]], [[Hormonal contraception]], [[Amenorrhea]], [[Cold exposure]], [[Insulin resistance]], [[Estrogen]], [[Bone density]], [[Endometriosis]], [[Egg quality]], [[RED-S]], [[Inflammation]]
+[[Egg quality]], [[Menopause]], [[Hormonal contraception]], [[Genitourinary syndrome of menopause]], [[Bone density]], [[Inflammation]], [[PCOS]], [[RED-S]], [[Insulin resistance]], [[Ferritin]], [[Endometriosis]], [[Progesterone]], [[Ovulation]], [[Hormone replacement therapy]], [[Egg freezing]]

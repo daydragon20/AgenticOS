@@ -14,4 +14,4 @@ afleveringen: 1
 - Effect van matcha op kankercellen in het lab betekent niet direct een lager borstkankerrisico; de redenering is dat het je verdediging (immuniteit, bloedvaten, DNA) versterkt en stamcellen aanvalt. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `44:09`
 
 ## Verwant
-[[Alcohol]], [[Brown fat]], [[Visceral fat]], [[Sodium]], [[Angiogenesis]], [[Immunotherapy]], [[Added sugar]], [[Lycopene]], [[Gut microbiome]], [[Microplastics]], [[Food as medicine]], [[Inflammation]], [[Anti-angiogenic foods]], [[Mediterranean diet]], [[Cancer]]
+[[Sodium]], [[Mediterranean diet]], [[Microplastics]], [[Angiogenesis]], [[Added sugar]], [[Akkermansia]], [[Green tea]], [[Anti-angiogenic foods]], [[Inflammation]], [[Nitric oxide]], [[Immune system]], [[Health defense systems]], [[Vascular dementia]], [[Brown fat]], [[Immunotherapy]]

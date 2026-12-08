@@ -44,4 +44,4 @@ afleveringen: 2
 - Betekenis voor Bartlett komt van een taak, nieuwsgierigheid en leren; Dr. K wijst erop dat hij daarmee alle drie elementen van zelfdeterminatietheorie belichaamt, terwijl Alex en Greg vragen of tevredenheid in het moment genoeg is of leidt tot 'hevel' zoals in Prediker. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:58:12`
 
 ## Verwant
-[[Space colonisation]], [[Career]], [[Optimization]], [[Physics]], [[Hybrid warfare]], [[Peer review]], [[Negotiation]], [[Creativiteit]], [[Epstein]], [[Lagrangian]], [[Elon Musk]], [[Family]], [[Restricted data]], [[Covert influence operation]], [[Extra dimensions]]
+[[Covert influence operation]], [[Career]], [[Epstein]], [[Restricted data]], [[Elon Musk]], [[Optimization]], [[Hybrid warfare]], [[Lagrangian]], [[Creativiteit]], [[Space colonisation]], [[Artificial intelligence]], [[AI complementarity]], [[Extra dimensions]], [[Negotiation]], [[Large language model]]

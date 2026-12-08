@@ -221,3 +221,17 @@ Creatine is het meest onderzochte supplement en veel veiliger en veelzijdiger da
 
 ## Concepten
 [[Creatine]], [[ATP]], [[Creatine monohydrate]], [[Loading phase]], [[Creatinine]], [[Resistance training]], [[Lean mass]], [[Bone density]], [[Sarcopenia]], [[Brain bioenergetics]], [[Sleep deprivation]], [[Alzheimer's disease]], [[Depression]], [[Inflammation]], [[Menopause]], [[Protein]], [[Microdosing]], [[Third-party testing]], [[Aging]], [[Cardiovascular exercise]], [[Vegetarian diet]], [[Circadian rhythm]], [[Habit formation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Basis weekbeweging]] *(16 afl.)*
+- [[Late cafeïne verstoort slaap]] *(13 afl.)*
+- [[Wekelijkse bewegingsdosis]] *(9 afl.)*
+- [[Dagelijkse eiwit- en vezeldoelen]] *(9 afl.)*
+- [[Creatine hoger doseren voor brein]] *(5 afl.)*
+- [[Creatine voor spier en bot]] *(2 afl.)*
+- [[Creatine laden en onderhoud]] *(3 afl.)*
+- [[Nierfunctie bij creatinegebruik]] *(3 afl.)*
+- [[Creatinine-bloedtest en creatine]] *(3 afl.)*
+- [[Gereedschapskist-model van gezondheid]] *(2 afl.)*
+- [[Creatine werkt niet zonder training]] *(2 afl.)*
+- [[Creatine met keurmerk kiezen]] *(2 afl.)*

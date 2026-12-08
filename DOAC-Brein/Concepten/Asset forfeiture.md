@@ -13,4 +13,4 @@ afleveringen: 1
 - In de VS geldt het vermoeden van onschuld voor mensen maar niet voor bezit: via asset forfeiture kan de overheid je geld in beslag nemen en moet jij in een proces beweren dat je het legaal verdiende. Voor haar zou dat een bekentenis van een misdrijf betekend hebben. — [[0273 - How I Manipulated The World's Richest Men “They Lost $100 Million In One]] `56:30`
 
 ## Verwant
-[[Risk taking]], [[Manipulation]], [[Isolation]], [[Wealth]], [[Autonomy]], [[Purpose]], [[Trauma]], [[Substance abuse]], [[Emotional intelligence]], [[Trust]], [[Emotional regulation]], [[Negotiation]], [[Reputation]], [[Self-esteem]], [[Gambling addiction]]
+[[Parenting]], [[Accountability]], [[Wealth]], [[Trust]], [[Business model]], [[Public speaking]], [[Persistence]], [[Customer experience]], [[Emotional intelligence]], [[Risk taking]], [[Strategy]], [[Isolation]], [[Purpose]], [[Self-management]], [[Success]]

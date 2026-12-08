@@ -191,3 +191,14 @@ Drie gasten debatteren over AI-agents: optimist Masad ziet gelijke toegang tot k
 
 ## Concepten
 [[AI agent]], [[Vibe coding]], [[Complex systems]], [[Emergence]], [[Singularity]], [[AGI]], [[Job displacement]], [[High agency]], [[Generalist]], [[Moat]], [[Distribution]], [[Authenticity]], [[Collective action problem]], [[Hypernovelty]], [[Universal basic income]], [[Meaning]], [[Deepfake]], [[Autonomous weapons]], [[One-on-one tutoring]], [[Prototyping]], [[Misalignment]], [[Creation vs consumption]], [[Containment]], [[Lifelong learning]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[AI leren en bouwen]] *(12 afl.)*
+- [[AI inzetten in eigen werk]] *(5 afl.)*
+- [[Wees aanwezig in het moment]] *(3 afl.)*
+- [[Weg van likes en porno]] *(2 afl.)*
+- [[Adaptive landscape en vallei]] *(2 afl.)*
+- [[AI als tutor voor kinderen]] *(2 afl.)*
+- [[Expert of generalist]] *(2 afl.)*
+- [[Deepfake-scams herkennen]] *(2 afl.)*
+- [[AI-oplichters en misleiding]] *(2 afl.)*

@@ -141,3 +141,14 @@ Nick Jones bouwde Soho House op uit een mislukt eerste restaurant, door niet te 
 
 ## Concepten
 [[Dyslexia]], [[Simplicity]], [[Failure]], [[Customer feedback]], [[Word of mouth]], [[Membership]], [[Community]], [[Customer obsession]], [[Delegation]], [[Work-life balance]], [[Entrepreneurship]], [[Fundraising]], [[Hospitality]], [[Shyness]], [[Public company]], [[Imposter motivation]], [[Mentoring]], [[Leadership]], [[Innovation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Fouten gebruiken om te leren]] *(3 afl.)*
+- [[Creatief financieren zonder kapitaal]] *(3 afl.)*
+- [[Zeg ja tegen kansen]] *(3 afl.)*
+- [[Werk en thuis scheiden]] *(2 afl.)*
+- [[Je kunt niet overal zijn]] *(2 afl.)*
+- [[Merk bouwen via prestatie]] *(2 afl.)*
+- [[Vertrouwen herstellen en delegeren]] *(2 afl.)*
+- [[Volg waar je klanten zijn]] *(2 afl.)*
+- [[Fysieke community en informele raad]] *(2 afl.)*

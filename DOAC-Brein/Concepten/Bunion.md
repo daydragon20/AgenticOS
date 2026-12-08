@@ -19,4 +19,4 @@ afleveringen: 1
 - Wie een bunion of neuroom heeft, moet leren tenen te spreiden; bij zwakke voeten willen teen 2, 3 en 4 vaak niet spreiden, wat zenuwklachten in de voorvoet kan verklaren. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `50:26`
 
 ## Verwant
-[[Step count]], [[Micro walk]], [[Depression]], [[Zero drop]], [[Soleus]], [[Cushioning]], [[Progressive overload]], [[Proprioception]], [[Orthotics]], [[Foot strength]], [[Hallux rigidus]], [[Morton's neuroma]], [[Walking]], [[Plyometrics]], [[Dementia]]
+[[Ankle mobility]], [[Cushioning]], [[Morton's neuroma]], [[Soleus]], [[Big toe mobility]], [[Zero drop]], [[Kinetic chain]], [[Plantar fasciitis]], [[Micro walk]], [[Step count]], [[Walking]], [[Foot strength]], [[Hallux rigidus]], [[Toe box]], [[Orthotics]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Voor het eerst doet een dertigjarige het niet beter dan zijn ouders; dat veroorzaakt schaamte en woede, en iemand die dat vult kan tot lelijke plekken leiden. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `07:42`
 
 ## Verwant
-[[Alcohol]], [[Third places]], [[Remote work]], [[Wealth]], [[Purpose]], [[Male role model]], [[Networking]], [[Deaths of despair]], [[Exercise]], [[Universal basic income]], [[Culture]], [[Hypergamy]], [[Investing]], [[Diversification]], [[Loneliness]]
+[[Compound interest]], [[Parenting]], [[Accountability]], [[Attraction]], [[Wealth]], [[Investing]], [[Suicide]], [[Mentorship]], [[Motivation]], [[Diversification]], [[Grit]], [[Careers]], [[Sex robots]], [[Loneliness]], [[Education system]]

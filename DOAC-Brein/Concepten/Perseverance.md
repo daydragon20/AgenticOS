@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 9
 ---
 # Perseverance
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Doorzetten ('don't give up, be kind') als levensles die van kleine stappen komt. — [[0175 - 4 Moments On The Diary Of A CEO That Changed My Life]]
@@ -13,12 +13,17 @@ afleveringen: 7
 - Doorzetten is ook een kunst: weten wanneer iets futiel is en wanneer het de moeite waard is. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]]
 - Tien jaar clubs, labels en managers die nee zeiden; Bublé hield vol uit overtuiging dat hij live zou overtuigen als de juiste persoon hem zag. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - Hij maakte tien jaar video's terwijl bijna niemand keek en zegt dat stoppen nooit echt een optie was. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
+- Hart noemt doorzetten en afmaken wat je begint de belangrijkste les van zijn moeder; 13 jaar vol blijven hield hem in het spel terwijl de meesten na twee jaar afhaken. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
+- Volhouden komt door werk dat je echt leuk vindt; Honnold heeft een limietloze capaciteit voor klimmen. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]]
 
 ## Advies
 - **Geef meer als anderen opgeven.** — Zo bouw je de veerkrachtspier en onderscheid je jezelf. — [[0175 - 4 Moments On The Diary Of A CEO That Changed My Life]] `32:45`
 - **Zet door voorbij het punt waar het moeilijk en onprettig voelt.** — Onderzoek toont dat doorzetten meestal loont; moeilijk is vaak de eerste stap naar iets goeds. — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `26:15`
 - **Weeg doorzetten af op de kans en verdeling van uitkomsten.** — Een binaire uitkomst met ongelijke verdeling kan het waard zijn. — [[0285 - Spotify Founder “Spotify Was A Stupid Idea!” How A 23 Year Old Shy, Under]] `53:40`
 - **Zoek een passie die je niet in de steek laat, en wacht niet op toestemming om te beginnen, ook niet op je 44e.** — Passie laat je nooit in de steek, anders dan relaties of bedrijven. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `1:19:20`
+- **Maak af wat je begint voor je iets nieuws start.** — Wie steeds stopt voor een nieuw idee, maakt nooit iets af en bouwt niets op. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `44:33`
+- **Bereid je voor op je moment, ook al weet je niet wanneer het komt.** — Als je de bal laat vallen in het moment, verdwijnt het. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `37:51`
+- **Vergroot het werk dat je energie en zin geeft, en bouw het werk af dat je uitput.** — Je kunt dan veel langer volhouden dan anderen; dat is het pad naar meesterschap. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:05:34`
 
 ## Inzichten
 - Aan de start van BrewDog wilde niemand hun bier; iedereen zei dat het goedkoper, minder hoppig en met andere naam en verpakking moest. Ze luisterden niet en bleven falen op eigen voorwaarden zodat 'de stem' niet won. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]] `15:39`
@@ -49,9 +54,18 @@ afleveringen: 7
 - Zijn mentale gezondheid is geen feest. Langdurig ongemak verdragen (7 dagen begraven, 7 dagen op een onbewoond eiland) is volgens hem een van de diepste voordelen, juist omdat bijna niemand zo wil leven. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `48:47`
 - Als hij vermoeid is zegt hij: hoe ik me nu voel is waarom niemand anders doet wat ik doe. Door ongemak jaar na jaar door te staan ontstaat een voorsprong die anderen niet inhalen. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `49:19`
 - Stoppen als creator overweegt hij vaak, maar hij zegt dat hij nooit echt zou stoppen; hij vergelijkt YouTube met kolen in een trein gooien op een loopband die nooit vertraagt. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `55:34`
+- Hart kreeg van zijn moeder de les dat je niets begint wat je niet afmaakt; dat werd zijn motor om 13 jaar vol te houden. Zijn eerdere gewoonte om dingen met tegenzin af te maken liet hem inzien dat snel willen stoppen het probleem is, niet de moeilijkheid. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `01:02`
+- De meeste mensen haken af in jaar twee of drie of zodra het geld niet snel komt; wie blijft, is een zeldzaamheid. Scooter Braun vergeleek het met een rij voor een fastball-pitch voor een miljoen: de rij wordt kleiner omdat bijna niemand na een misser opnieuw aansluit. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `41:26`
+- Een carrière heeft vlakke periodes waarin je alleen met eten of 20 tot 25 dollar per optreden wordt betaald; de stagnatie hoort erbij. Vooruitgang kwam in sprongen: comedyfestival, holdingdeal, clubs, theaters, arena's en films. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `23:14`
+- Niemand heeft zoveel vertrouwen in jouw keuzes als jijzelf; als je wacht tot omstanders in je geloven, wacht je mogelijk eindeloos. Geld komt nooit snel, dus volg je eigen lijn. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `33:08`
+- Hart bleef omdat hij had gevonden wat hij wilde doen en geloofde dat er licht aan het eind van de tunnel was; hij hoefde alleen nog uit te zoeken hoe. Daarom verhuisde hij naar LA, om dicht bij de industrie, acteerlessen en betere concurrenten te komen. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `34:10`
+- Een doorbraakmoment kondig zich niet aan; je moet klaar zijn zodat je het raakt als het komt. Hij zag Kat Williams een perfecte set doen op de BET Comedy Awards en leerde dat voorbereiding zijn eigen moment zou maken. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `36:19`
+- Het grootste verschil tussen hem en anderen is volgens Honnold dat hij klimmen enorm graag doet; wie evenveel van iets houdt, werkt door elke aanleg heen. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `18:10`
+- Werk dat je energie geeft en zin om harder te proberen is het werk om te vergroten; werk dat je leeg laat en laat scrollen is een teken om af te bouwen. Zo blijf je langer volhouden dan anderen. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:04:01`
+- Grootheid is goed herhaald: wie veel goede dingen herhaalt maakt zo nu en dan toevallig iets groots; je weet vooraf niet welk record of project blijft staan (sommige van zijn snelheidsrecords duurden 15 jaar). — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:15:52`
 
 ## Protocollen
 - **Quit-or-stay vragen**: Is het moeilijk maar de moeite waard? Blijf → Is het onaangenaam en niet de moeite waard? Stop → Kun je het minder vervelend maken? Probeer dat eerst → Controleer of het gat tot je doel krimpt → Vraag naar de opportuniteitskosten — [[0260 - The Psychology Master The Colour That Makes You Attractive, How Your Name]] `26:15`
 
 ## Verwant
-[[Entrepreneurship]], [[Leadership]], [[Purpose]], [[Gratitude]], [[Hedonic adaptation]], [[Creativity]], [[Relationships]], [[Work-life balance]], [[Mentorship]], [[Company culture]], [[Team building]], [[Loneliness]], [[Anxiety]], [[Therapy]], [[Community]]
+[[Entrepreneurship]], [[Leadership]], [[Purpose]], [[Mentorship]], [[Communication]], [[Gratitude]], [[Relationships]], [[Hedonic adaptation]], [[Creativity]], [[Delegation]], [[Work-life balance]], [[Parenting]], [[Motivation]], [[Self-awareness]], [[Loneliness]]

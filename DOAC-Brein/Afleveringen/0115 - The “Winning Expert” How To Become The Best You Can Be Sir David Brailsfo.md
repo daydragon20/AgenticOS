@@ -200,3 +200,19 @@ Brailsford legt uit hoe je mensen en teams tot topprestaties brengt: begin bij i
 
 ## Concepten
 [[Marginal gains]], [[Compound interest]], [[Intrinsic motivation]], [[Ownership]], [[CORE model]], [[Process vs outcome]], [[Emotional hijack]], [[Choking under pressure]], [[Mental skills training]], [[Self-awareness]], [[Decision making]], [[Core values]], [[Team culture]], [[Success and complacency]], [[First principles thinking]], [[Resilience]], [[Fear of failure]], [[Habit formation]], [[Empathy]], [[Mortality awareness]], [[Performance]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Grote besluiten delen]] *(4 afl.)*
+- [[Pauzeren bij emotie]] *(2 afl.)*
+- [[Kernwaarden als kompas]] *(5 afl.)*
+- [[Succeservaringen en plan voor succes]] *(4 afl.)*
+- [[Droom scheiden van targets]] *(3 afl.)*
+- [[Motivatie van de ander ontdekken]] *(3 afl.)*
+- [[Hart en hoofd]] *(3 afl.)*
+- [[Uitstel verlengt de pijn]] *(3 afl.)*
+- [[Eigenaarschap geven aan mensen]] *(2 afl.)*
+- [[Emotionele knoppen en terugkeer]] *(2 afl.)*
+- [[Pijnlijke beslissing meteen nemen]] *(2 afl.)*
+- [[Wekelijks kleine verbeteringen]] *(2 afl.)*
+- [[Klachten niet uitstellen]] *(2 afl.)*
+- [[Uitslag en toekomst voeden angst]] *(2 afl.)*

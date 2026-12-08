@@ -184,3 +184,14 @@ Ronda vertelt hoe vroeg verlies (haar vader pleegde zelfmoord toen ze acht was),
 
 ## Concepten
 [[Suicide]], [[Grief]], [[Childhood trauma]], [[Childhood apraxia of speech]], [[Concussion]], [[Chronic traumatic encephalopathy]], [[Eating disorder]], [[Weight cutting]], [[Abusive coaching]], [[Power imbalance]], [[Boundaries]], [[Mastery]], [[Flow state]], [[Validation seeking]], [[Hedonic adaptation]], [[Dark side]], [[Burnout]], [[Depression]], [[Social media]], [[Professional wrestling]], [[IVF]], [[Miscarriage]], [[Fertility]], [[Creativity]], [[Regenerative agriculture]], [[Rumination]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vruchtbaarheid veiligstellen door invriezen]] *(4 afl.)*
+- [[Hard diëten eindigt in terugval]] *(3 afl.)*
+- [[Rust gunnen na een piek]] *(3 afl.)*
+- [[Openlijk praten over IVF en miskraam]] *(3 afl.)*
+- [[Partner die rust geeft]] *(2 afl.)*
+- [[Vermijding en bevestiging maken kwetsbaar]] *(2 afl.)*
+- [[Regie over hersengezondheid]] *(2 afl.)*
+- [[Opgaan in vakmanschap]] *(2 afl.)*
+- [[Meesterschap boven perfectionisme]] *(2 afl.)*

@@ -217,3 +217,17 @@ Bustamante legt uit hoe CIA-officieren mensen lezen en beinvloeden: motivatie en
 
 ## Concepten
 [[Manipulation]], [[Motivation]], [[RICE]], [[Ideology]], [[Ego]], [[Coercion]], [[Perception]], [[Perspective]], [[Intuition]], [[Lying]], [[Baseline]], [[Mirroring]], [[SADRAT]], [[Customer lifetime value]], [[Active listening]], [[Two-in-one technique]], [[Public, private and secret life]], [[Messaging and narrative]], [[Stress inoculation]], [[Fear]], [[Anxiety]], [[Moral flexibility]], [[Surveillance detection route]], [[Time]], [[Identity]], [[Childhood trauma]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerste stap belachelijk klein]] *(8 afl.)*
+- [[Kleine doses blootstelling]] *(6 afl.)*
+- [[Pauze bij hoge emoties]] *(4 afl.)*
+- [[Vragen stellen in plaats van praten]] *(5 afl.)*
+- [[RICE-kader voor beïnvloeding]] *(4 afl.)*
+- [[Eerst luisteren om te overtuigen]] *(3 afl.)*
+- [[Geduldig in kleine stappen]] *(3 afl.)*
+- [[Leugens lezen met baseline]] *(3 afl.)*
+- [[Labelen en spiegelen]] *(2 afl.)*
+- [[Perceptie versus perspectief]] *(2 afl.)*
+- [[Dwang en chantage zijn duur]] *(2 afl.)*
+- [[Ongelijk libido en hechting]] *(2 afl.)*

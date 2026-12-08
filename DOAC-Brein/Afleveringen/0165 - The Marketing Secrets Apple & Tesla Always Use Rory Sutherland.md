@@ -204,3 +204,11 @@ Waarde ontstaat in het hoofd net zo goed als in de fabriek: wat iets betekent, b
 
 ## Concepten
 [[Perceived value]], [[Framing]], [[Storytelling]], [[Signaling]], [[Counter-signaling]], [[Uncertainty]], [[Ikea effect]], [[Scarcity]], [[Friction]], [[Placebo effect]], [[Customer service]], [[Brand building]], [[Performance marketing]], [[Personal branding]], [[Personalization]], [[Psychological moonshot]], [[Habit]], [[Adoption curve]], [[Game theory]], [[Communication skills]], [[Reciprocity]], [[Customer loyalty]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vertellen met verhaal eerst]] *(3 afl.)*
+- [[Werken voor of tijdens studie]] *(3 afl.)*
+- [[Volg waar je klanten zijn]] *(2 afl.)*
+- [[Kwaliteit en authenticiteit bewaken]] *(2 afl.)*
+- [[Bellen in plaats van wegduiken]] *(2 afl.)*
+- [[Funnel en strategische emmers]] *(2 afl.)*

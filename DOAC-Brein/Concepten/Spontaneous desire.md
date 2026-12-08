@@ -20,4 +20,4 @@ afleveringen: 3
 - Verlangen is spontaan of responsief; mannen hebben vaker spontaan, vrouwen in langdurige relaties vaker responsief verlangen. Dat is normaal, niet kapot. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `26:26`
 
 ## Verwant
-[[Responsive desire]], [[Monogamy]], [[Dopamine]], [[Communication]], [[Orgasm gap]], [[Clitoris]], [[Foreplay]], [[Initiation]], [[Mindfulness]], [[Sleep]], [[Stress]], [[Compliment sandwich]], [[Consent]], [[Relationship]], [[Body image]]
+[[Responsive desire]], [[Initiation]], [[Foreplay]], [[Orgasm gap]], [[Dopamine]], [[Monogamy]], [[Clitoris]], [[Communication]], [[Stress]], [[Mindfulness]], [[Sleep]], [[Parenting]], [[Infidelity]], [[Performance anxiety]], [[Childhood experiences]]

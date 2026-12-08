@@ -13,4 +13,4 @@ afleveringen: 1
 - Oorlog heeft twee doelen: geld voor de wapenindustrie en afschrikking. Voor afschrikking is nucleair vermogen genoeg; China investeerde 30 jaar in industrie in plaats van oorlog, wat volgens Gawdat meer welvaart bracht. ⚠️ — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:48:26`
 
 ## Verwant
-[[Prosperity]], [[AI governance]], [[Minimum energy principle]], [[AI jobs]], [[Intelligence explosion]], [[Surveillance]], [[Truth]], [[Meaning]], [[Mutually assured prosperity]], [[Autonomous weapons]], [[Utopia]], [[Critical thinking]], [[Universal basic income]], [[Leadership]], [[Mindfulness]]
+[[AI platforms]], [[Invention of more]], [[Surveillance]], [[Accountability]], [[Meditation]], [[Meaning]], [[Robotics]], [[Leadership]], [[Entropy]], [[Self-awareness]], [[Journaling]], [[AGI]], [[Future]], [[Mutually assured prosperity]], [[Intelligence explosion]]

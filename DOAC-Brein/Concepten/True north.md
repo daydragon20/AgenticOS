@@ -14,4 +14,4 @@ afleveringen: 1
 - Je ware noorden: wie jong ervan afwijkt, merkt na 15 tot 20 jaar niet dat hij liegt; de wereld lijkt vreemd en je vult de kloof met verslavingen. Pas als je beseft dat jij niet klopt, kun je terugkeren. — [[0188 - Richard Osman The Untold Story Of A TV Legend's Addiction]] `06:11`
 
 ## Verwant
-[[Social support]], [[Monogamy]], [[Storytelling]], [[Creativity]], [[Acceptance]], [[Sales]], [[Trade-offs]], [[Purpose]], [[Luck]], [[Meaning]], [[Career]], [[Childhood trauma]], [[Mental health stigma]], [[Self-acceptance]], [[Reframing]]
+[[Mental health stigma]], [[Parenting]], [[Reframing]], [[Career]], [[Boundaries]], [[Meaning]], [[Listening]], [[Intentionality]], [[Introversion]], [[Curiosity]], [[Innovation]], [[Masking]], [[Self-acceptance]], [[Luck]], [[Purpose]]

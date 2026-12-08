@@ -23,4 +23,4 @@ afleveringen: 1
 - Met 100.000 dollar is het gevaar dat je denkt dat je geld hebt; Daniel stelt een deal voor met 10% schuld-voor-equity en 10% sweat equity met een ondernemer met netwerk en idee, zodat de eigenaar 80% houdt. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `02:02:14`
 
 ## Verwant
-[[Positioning]], [[Supply and demand]], [[Market positioning]], [[Sales]], [[P&L]], [[MOAT framework]], [[Offer]], [[Parasocial relationship]], [[Outreach]], [[Email marketing]], [[Networking]], [[Frameworks]], [[Financial engineering]], [[Franchise]], [[Proof]]
+[[First impression]], [[Arbitrage]], [[Status]], [[Mentorship]], [[Motivation]], [[Positioning]], [[Unfair advantage]], [[Pitching]], [[Total addressable market]], [[Friction]], [[Content creation]], [[Passive income]], [[Targeting]], [[Confidence]], [[Email marketing]]

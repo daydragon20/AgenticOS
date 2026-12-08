@@ -168,3 +168,13 @@ Metcalfe legt uit dat zijn bedrijven draaien op cultuur, vertrouwen en transpara
 
 ## Concepten
 [[Transparency]], [[Company culture]], [[Long-term thinking]], [[Failure]], [[Trust]], [[Hiring]], [[Generosity]], [[Customer service]], [[Childhood trauma]], [[Validation]], [[Fear of commitment]], [[Naivety]], [[Founder-led business]], [[Ambition]], [[Private equity]], [[Minority ownership]], [[Food waste]], [[Happiness]], [[Work-life balance]], [[Authority]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Beter dan jij aannemen (2)]] *(8 afl.)*
+- [[Team laten meebeslissen]] *(5 afl.)*
+- [[Transparant bij crisis en meningen]] *(3 afl.)*
+- [[Falen durven en doorzetten]] *(3 afl.)*
+- [[Afspraken met mede-oprichters vastleggen]] *(2 afl.)*
+- [[Leg afspraken schriftelijk vast]] *(2 afl.)*
+- [[Verlaat respectloze werkgever]] *(2 afl.)*
+- [[Zelf snel ter plaatse zijn]] *(2 afl.)*

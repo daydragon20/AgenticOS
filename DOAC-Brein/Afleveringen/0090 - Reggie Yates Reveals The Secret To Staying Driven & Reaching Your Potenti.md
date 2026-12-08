@@ -166,3 +166,19 @@ Reggie Yates vertelt hoe opgroeien in een Ghanese immigrantengezin op een Londen
 
 ## Concepten
 [[Shadow work]], [[Therapie]], [[Trigger]], [[Luisteren]], [[Empathie en begrip]], [[Intentie versus impact]], [[Cancel culture]], [[Platform en verantwoordelijkheid]], [[Vaderschap]], [[Mentorschap]], [[Impostersyndroom]], [[Klasse]], [[Immigrantenouders]], [[Intrinsieke motivatie]], [[Doel]], [[Manifesteren]], [[Relatie]], [[Zelfliefde]], [[Ego]], [[Leiderschap]], [[Mentale gezondheid]], [[Identiteit]], [[Familie en cultuur]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerst aan jezelf werken]] *(8 afl.)*
+- [[Werk kiezen op leren en liefde]] *(6 afl.)*
+- [[Een mentor kiezen en winnen]] *(4 afl.)*
+- [[Teams bouwen en delegeren]] *(5 afl.)*
+- [[Eerlijk over jezelf bij de start]] *(4 afl.)*
+- [[Leg je geluksidee niet op]] *(2 afl.)*
+- [[Therapeut voor patronen]] *(3 afl.)*
+- [[Vriendschap als anker]] *(3 afl.)*
+- [[Relatie als werk behandelen]] *(3 afl.)*
+- [[Écht goedmaken na kwetsen]] *(2 afl.)*
+- [[Niet elk argument winnen]] *(2 afl.)*
+- [[Verdediging die zelf schaadt]] *(3 afl.)*
+- [[Eerst luisteren in conflict]] *(2 afl.)*
+- [[Niet alles weten]] *(2 afl.)*

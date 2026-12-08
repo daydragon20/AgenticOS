@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 32
+afleveringen: 33
 ---
 # Decision making
 
-*Komt voor in 32 aflevering(en).*
+*Komt voor in 33 aflevering(en).*
 
 ## Hoe gasten het zien
 - Beoordeel beslissingen op de kwaliteit van het proces, niet op de uitkomst, want uitkomsten zijn mede geluk of pech. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
@@ -20,6 +20,7 @@ afleveringen: 32
 - Met de informatie die je hebt beslissen in plaats van wachten op perfecte data. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
 - Beslissingen nemen, ook foute, bouwt zelfvertrouwen op; neem geen beslissingen in een emotionele toestand. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
 - Neem besluiten met de beste beschikbare informatie, accepteer onzekerheid (Obama's 51%) en veroordeel jezelf niet achteraf. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
+- Beslissen met onvolledige informatie en je beslissing 'owne'; hindsight bias vermijden. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]]
 - Hij bepaalt vooraf het beste en slechtste scenario en vraagt zich bij twijfel af wat de zwarte superheld zou doen. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -59,6 +60,9 @@ afleveringen: 32
 - **Bouw een persoonlijke 'board of directors' voor grote beslissingen.** — Besluiten nemen is bedoeld als sociaal proces. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `53:59`
 - **Neem geen belangrijke beslissingen laat op de dag.** — Ruis loopt in de loop van de dag op. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `11:24`
 - **Neem beslissingen en vertrouw erop dat je het beste deed met de info die je had.** — Beslissen bouwt zelfvertrouwen; perfecte informatie bestaat niet. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:05:44`
+- **Gebruik het PLAN-model voor moeilijke gesprekken: Purpose, Listen, Ask, Next steps.** — Het houdt je op koers en vermindert piekeren achteraf. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `10:52`
+- **Neem een beslissing met de informatie die je hebt en eigen die als je niet in een emotionele toestand zit.** — Honderd procent zekerheid bestaat alleen achteraf; niet beslissen is vaak de slechtste keuze. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `59:41`
+- **Onderzoek je relatie met onzekerheid.** — Onzekerheid verlaagt het vermogen om te beslissen. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:00:12`
 - **Wees deliberaat én besluitvaardig.** — Dat zijn de twee eigenschappen die leiders in complexe tijden nodig hebben. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `17:28`
 - **Neem je besluit om een openbaar ambt te zoeken serieus, ook voor je gezin.** — Het gewicht is groot, vooral met kinderen. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `09:15`
 - **Bepaal bij elke beslissing het beste en slechtste scenario.** — Als je beide kent, voel je je beter bij elke onderneming. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:36:16`
@@ -120,6 +124,11 @@ afleveringen: 32
 - Zelfvertrouwen is niet alle informatie hoeven te hebben. Een beslissing mag niet 100% zeker zijn; je maakt de beste keuze met wat je weet en straft jezelf niet achteraf. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:05:44`
 - Wie bang is om een foute keuze te maken omdat hij er dom uit kan zien, is onzeker; wie zeker is, tolereert dat een keuze mis kan zijn. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:06:45`
 - Je hebt iemand in je binnenste kring nodig die je durft te corrigeren en wiens oordeel je vertrouwt; en bij 'rood zien' vraag je iemand om raad voor je beslist. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:52:19`
+- In een studie kochten studenten die wisten dat ze geslaagd of gezakt waren even vaak een vakantie, maar wie niet wist (scoringsstoring) kocht veel minder: onzekerheid vermindert het vermogen om te beslissen. Goede leiders beslissen bij lage zekerheid; Obama beschreef dat hij met ongeveer 51% zekerheid ging voor de Bin Laden-actie. ⚠️ — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `56:35`
+- Honderd procent zekerheid bestaat alleen achteraf. Een verkeerde beslissing is ervaring, een goede is bevestiging; zelf beslissen en 'owne' voorkomt hindsight bias. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `59:41`
+- Veel mensen kiezen de zekere ellende van nu boven de onzekerheid van veranderen (baan opzeggen), omdat ze onzekerheid vermijden. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:00:12`
+- O'Neal belde als politieagent de vader van een dronken 16-jarige in plaats van hem te laten arresteren; zijn vrouw zou het omgekeerde gedaan hebben. Het punt: beiden eigenden hun beslissing met de info van dat moment. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:01:14`
+- Spijt hoort bij wie je geworden bent: als je het anders had gedaan, was je iemand anders. O'Neal ziet geen beslissing die hij anders zou doen en gebruikt fouten om te leren in plaats van hindsight bias; Steven ziet spijt als bron van zelfinzicht. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `1:17:09`
 - Hij zou alleen kandideren als hij ziet wat het ambt op dat moment nodig heeft en wat hij daaraan toevoegt; een besluit om te kandideren weegt voor je gezin zwaarder sinds hij kinderen heeft. Op de vraag naar zijn inclinatie voor 2028 zei hij 'meer geneigd dan niet'. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `10:46`
 - Met psilocybine kreeg hij helderheid over zakelijke, familie- en relatieproblemen, inclusief de motieven van zakenpartners; hij geloofde dat het echt was. ⚠️ — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `55:17`
 - Tot het definitieve startsein is gegeven kan een president de koers nog omkeren, zegt Pape op basis van zijn adviezen aan het Witte Huis. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `26:37`
@@ -136,7 +145,8 @@ afleveringen: 32
 - **Een nieuwe baan evalueren**: Onderzoek het bedrijf. → Drink koffie met mensen in en rond het bedrijf en stel je eigen vragenlijst. → Schrijf een lijst met voor- en nadelen en wat gerepareerd moet worden en wat goed werkt. → Bespreek het met je partner als gezamenlijke beslissing. → Blik na enkele maanden terug op je aantekeningen en beoordeel wat je gedaan hebt. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `27:27`
 - **Beslissingstest uitbreiding of krimp**: Word stil en ga naar binnen → Stel de vraag: voelt deze keuze als iets groots of kleins → Ga af op gevoel van groei of verschrompeling — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `11:25`
 - **Regels uit de CIA voor bedrijven**: Definieer en communiceer de missie → Ken je risicobereidheid → Ken je werkomgeving → Beslis met de informatie die je hebt (ga van de X af) — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `26:56`
+- **PLAN-model voor moeilijke gesprekken**: P (Purpose): bepaal waarom je het gesprek voert en wat je doel is; dat bepaalt je tactiek en houdt je kalm als het ontspoort. → L (Listen): luister actief, let op woorden en non-verbaal gedrag en vernauw bewust je aandacht om niet af te dwalen. → A (Ask): stel vragen over wat je niet begrijpt of ziet veranderen; gebruik 'het lijkt alsof' in plaats van 'ik denk'. → N (Next steps): vraag hoe jullie dit samen kunnen oplossen en of een weg vooruit mogelijk is. — [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]] `10:52`
 - **Beslissen met beste en slechtste scenario**: Bepaal het beste denkbare resultaat → Bepaal het slechtst denkbare resultaat → Weet je dan nog niet wat te doen: vraag wat de held in jouw verhaal zou doen → Doe dat met opgeheven hoofd, alsof het goed afloopt — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:36:16`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Relationships]], [[Purpose]], [[Entrepreneurship]], [[Work-life balance]], [[Communication]], [[Empathy]], [[Career]], [[Happiness]], [[Parenting]], [[Motivation]], [[Mental health]], [[Creativity]], [[Family]]
+[[Leadership]], [[Resilience]], [[Relationships]], [[Purpose]], [[Entrepreneurship]], [[Work-life balance]], [[Empathy]], [[Communication]], [[Career]], [[Happiness]], [[Parenting]], [[Motivation]], [[Mental health]], [[Creativity]], [[Family]]

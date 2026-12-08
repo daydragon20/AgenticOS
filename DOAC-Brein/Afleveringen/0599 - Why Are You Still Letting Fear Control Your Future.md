@@ -268,3 +268,17 @@ Hormozi vat 14 jaar ondernemersadvies samen: beslis of je meer geeft om je eigen
 
 ## Concepten
 [[Long-term thinking]], [[Focus]], [[Patience]], [[Product-market fit]], [[Customer retention]], [[Pricing]], [[Value equation]], [[Van Westendorp price sensitivity]], [[Offer]], [[Decision-making]], [[Fear]], [[Incentives]], [[Operant conditioning]], [[Persuasion]], [[Hiring]], [[Delegation]], [[Market positioning]], [[Credibility]], [[Artificial intelligence]], [[Stakes]], [[Mental toughness]], [[Grief]], [[Subjective well-being]], [[Marketing]], [[Unscalable work]], [[Self-awareness]], [[Relationship]], [[Parenting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Denkwerk niet uitbesteden]] *(5 afl.)*
+- [[Zelf kiezen en toetsen]] *(3 afl.)*
+- [[Verdienmodel en kosten van AI]] *(4 afl.)*
+- [[Kies en investeer erin]] *(2 afl.)*
+- [[Waardevergelijking]] *(2 afl.)*
+- [[Optimaliseren op output kost]] *(2 afl.)*
+- [[Lage vaste lasten]] *(2 afl.)*
+- [[Volumespel en slechte retentie]] *(2 afl.)*
+- [[Bewijs van inspanning opbouwen]] *(2 afl.)*
+- [[Prijzen fors verhogen]] *(2 afl.)*
+- [[Denk aan de lange termijn]] *(2 afl.)*
+- [[Mileage en sunk costs]] *(2 afl.)*

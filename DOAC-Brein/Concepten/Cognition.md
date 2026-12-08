@@ -19,4 +19,4 @@ afleveringen: 3
 - Een klassieke studie gaf 20 g creatine voor een 90 minuten durende Stroop-test; dat verbeterde snelheid en cognitie statistisch significant. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `36:01`
 
 ## Verwant
-[[Cardiovascular disease]], [[Depression]], [[Insulin resistance]], [[Exogenous ketones]], [[Cancer]], [[Creatine]], [[Exercise]], [[Protein]], [[Sleep deprivation]], [[Loading phase]], [[Circadian rhythm]], [[Resistance training]], [[Muscle mass]], [[Aging]], [[Inflammation]]
+[[Resistance training]], [[Protein]], [[Exogenous ketones]], [[Cancer]], [[Sleep deprivation]], [[Creatine]], [[Loading phase]], [[Muscle mass]], [[Aging]], [[Depression]], [[Circadian rhythm]], [[Inflammation]], [[Cardiovascular disease]], [[Insulin resistance]], [[Exercise]]

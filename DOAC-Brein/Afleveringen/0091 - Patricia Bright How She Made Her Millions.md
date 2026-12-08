@@ -163,3 +163,12 @@ Patricia vertelt hoe een jeugd met een gedeporteerde vader en een moeder die kan
 
 ## Concepten
 [[Consistency]], [[Authenticity]], [[Intrinsic motivation]], [[Financial literacy]], [[Childhood trauma]], [[Fear of loss]], [[Therapy]], [[Immigrant mindset]], [[Work ethic]], [[Risk management]], [[Influencer]], [[Double standard]], [[Money psychology]], [[Boundaries]], [[Stalking]], [[Fame]], [[Personal branding]], [[Creator economy]], [[Gender bias]], [[Scaling]], [[Marriage]], [[Privilege]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Succes breed definiëren]] *(7 afl.)*
+- [[Authentieke toon volhouden]] *(3 afl.)*
+- [[Basis van persoonlijke financiën leren]] *(3 afl.)*
+- [[Hobby professionaliseren]] *(3 afl.)*
+- [[Niet alles weten]] *(2 afl.)*
+- [[Bouw overstappen geleidelijk op]] *(2 afl.)*
+- [[Werk en thuis scheiden]] *(2 afl.)*

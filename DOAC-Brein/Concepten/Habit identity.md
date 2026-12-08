@@ -14,4 +14,4 @@ afleveringen: 1
 - **Werk terug vanuit de persoon die je wilt worden.** — Duurzaam afvallers hebben vaak een nieuwe identiteit ontwikkeld. — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `20:24`
 
 ## Verwant
-[[Calorie deficit]], [[Randomized controlled trial]], [[Resistance training]], [[Load management]], [[Sarcopenia]], [[Visceral fat]], [[Basal metabolic rate]], [[Trauma]], [[Metabolic adaptation]], [[Mindfulness]], [[Hypertrophy]], [[Pain science]], [[Progressive overload]], [[Calorie tracking]], [[Gut microbiome]]
+[[Accountability]], [[Discipline]], [[Whey protein]], [[Fitness industry]], [[Creatine]], [[Motivation]], [[NEAT]], [[Healthy user bias]], [[Appetite regulation]], [[Metabolic adaptation]], [[Energy balance]], [[Basal metabolic rate]], [[Adherence]], [[Calorie deficit]], [[Failure]]

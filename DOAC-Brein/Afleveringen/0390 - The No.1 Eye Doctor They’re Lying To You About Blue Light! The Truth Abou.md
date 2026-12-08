@@ -208,3 +208,12 @@ Je ogen zijn een uitbreiding van je hersenen en een venster op je algehele gezon
 
 ## Concepten
 [[Myopia]], [[Pseudomyopia]], [[Presbyopia]], [[Cataract]], [[Macular degeneration]], [[Glaucoma]], [[Dry eye disease]], [[Meibomian gland dysfunction]], [[Blue light]], [[Red light therapy]], [[Omega-3]], [[Floaters]], [[Retinal detachment]], [[Eye exam]], [[Diabetic retinopathy]], [[Mediterranean diet]], [[UV protection]], [[Oxidative stress]], [[Screen time]], [[Sleep]], [[Stress]], [[Outdoor time]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Late cafeïne verstoort slaap]] *(13 afl.)*
+- [[Alcohol minimaliseren of laten]] *(14 afl.)*
+- [[Omega-3 laten meten]] *(3 afl.)*
+- [[Vis en bladgroente wekelijks]] *(2 afl.)*
+- [[Water, slaap en huid]] *(2 afl.)*
+- [[Zon vermijden of niet inkijken]] *(2 afl.)*
+- [[Risico's van rood licht]] *(2 afl.)*

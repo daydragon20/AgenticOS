@@ -121,3 +121,14 @@ Whitehall vertelt hoe hij via humor verbinding zoekt, hoe de afwijzing en de hog
 
 ## Concepten
 [[Imposter syndrome]], [[Work-life balance]], [[Workaholism]], [[Anxiety]], [[Approval]], [[Authenticity]], [[Resilience]], [[Fatherhood]], [[Emotional suppression]], [[Social media]], [[Comparison]], [[Criticism]], [[Social anxiety]], [[Parent-child relationship]], [[Collaboration]], [[Creativity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vergelijk jezelf niet met anderen]] *(7 afl.)*
+- [[Leer van falen, niet persoonlijk]] *(4 afl.)*
+- [[Creatief werk met eigen tijd]] *(2 afl.)*
+- [[Zeg het voor het te laat is]] *(3 afl.)*
+- [[Opgekropte emoties vergiftigen]] *(3 afl.)*
+- [[Aandachtig in het moment]] *(2 afl.)*
+- [[Drinken tegen angst]] *(2 afl.)*
+- [[Niet blijven malen na kritiek]] *(2 afl.)*
+- [[Karakteroordeel en reputatie]] *(2 afl.)*

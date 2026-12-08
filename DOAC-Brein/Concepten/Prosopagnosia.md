@@ -16,4 +16,4 @@ afleveringen: 1
 - Hij heeft prosopagnosie (gezichtsblindheid): hij herkent mensen niet terug, wat op minachting kan lijken. Hij onthoudt namen wel en gebruikt kleding of sieraden als houvast. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]] `41:17`
 
 ## Verwant
-[[Friendship]], [[Gold medal depression]], [[Depression]], [[Meaning]], [[Creativiteit]], [[Bipolar disorder]], [[Flow state]], [[Mania]], [[Acting]], [[Medication]], [[Self-identity]], [[Social media]], [[Therapy]], [[Art]], [[Free will]]
+[[Acting]], [[Gold medal depression]], [[Meaning]], [[Free speech]], [[Craft]], [[Bipolar disorder]], [[Free will]], [[Medication]], [[Flow state]], [[Mania]], [[Suicidal ideation]], [[Chronic illness]], [[Self-identity]], [[Creativiteit]], [[Social media]]

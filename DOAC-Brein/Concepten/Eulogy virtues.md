@@ -16,4 +16,4 @@ afleveringen: 1
 - Op de begrafenis van een moeder sprak niemand over haar carrière, alleen over haar als moeder. Via David Brooks' 'resume virtues' versus 'eulogy virtues' zag Attia dat zijn leven alleen op cv-deugden draaide. — [[0266 - The LIFE-EXTENSION Doctor The ONE thing that's increasing your chance of]] `28:16`
 
 ## Verwant
-[[Alcohol]], [[Sarcopenia]], [[Trauma]], [[Lifespan]], [[ApoB]], [[Zone 2 training]], [[Insulin resistance]], [[Muscle mass]], [[Beweging & sport]], [[Hazard ratio]], [[Eiwit]], [[Stability]], [[Compound interest]], [[Muscle strength]], [[Healthspan]]
+[[Compound interest]], [[Zone 2 training]], [[Beweging & sport]], [[Healthspan]], [[Rucking]], [[Atherosclerosis]], [[ApoB]], [[Insulin resistance]], [[Muscle mass]], [[Eiwit]], [[Cardiorespiratory fitness]], [[VO2 max]], [[Muscle strength]], [[Calorierestrictie]], [[Comfort crisis]]

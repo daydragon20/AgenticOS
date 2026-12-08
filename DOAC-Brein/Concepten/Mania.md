@@ -14,4 +14,4 @@ afleveringen: 1
 - Bij manie is de partner vaak meer in nood dan tijdens depressie; Fry had zelf een manische episode met visioenen waarbij zijn psychiater een kalmerend middel gaf en waarschuwde dat het een gevaarlijke dag was. — [[0201 - Stephen Fry “Lost, alone and I wanted to take my life”]] `1:11:30`
 
 ## Verwant
-[[Friendship]], [[Gold medal depression]], [[Depression]], [[Meaning]], [[Creativiteit]], [[Bipolar disorder]], [[Flow state]], [[Acting]], [[Medication]], [[Self-identity]], [[Social media]], [[Therapy]], [[Art]], [[Free will]], [[Chronic illness]]
+[[Acting]], [[Gold medal depression]], [[Meaning]], [[Free speech]], [[Craft]], [[Prosopagnosia]], [[Bipolar disorder]], [[Free will]], [[Medication]], [[Flow state]], [[Suicidal ideation]], [[Chronic illness]], [[Self-identity]], [[Creativiteit]], [[Social media]]

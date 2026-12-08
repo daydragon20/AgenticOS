@@ -17,4 +17,4 @@ afleveringen: 1
 - Rivaliteit is een afweging: motiveert enorm bij winst, maar levert ellende bij verlies; veel dingen zijn trade-offs. — [[0167 - The More Successful You Are The Longer You’ll Live Will Storr]] `1:26:46`
 
 ## Verwant
-[[Neoliberalism]], [[Storytelling]], [[Creativity]], [[Status game]], [[Trauma]], [[Career]], [[Social connection]], [[Personality]], [[Self-acceptance]], [[Self-esteem]], [[Leadership]], [[Spirituality]], [[Environment design]], [[Loneliness]], [[Dominance game]]
+[[Parenting]], [[Status]], [[Career]], [[Copy flatter conform]], [[Status game]], [[Leadership]], [[Inner critic]], [[Competition]], [[Loneliness]], [[Social connection]], [[Self-acceptance]], [[Personality]], [[Storytelling]], [[Male suicide]], [[Neoliberalism]]

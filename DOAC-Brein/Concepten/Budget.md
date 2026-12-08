@@ -14,4 +14,4 @@ afleveringen: 1
 - Een budget kijkt achterwaarts en volgt elke regel; het vertelt je niet of je genoeg hebt of wanneer je miljonair bent. Een conscious spending plan kijkt vooruit. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:23:09`
 
 ## Verwant
-[[Gender roles]], [[Identity spending]], [[Automatic investing]], [[Financial independence]], [[Mortgage]], [[Generosity]], [[Prenup]], [[Marriage]], [[Investing]], [[Diversification]], [[Children and money]], [[Housing]], [[Debt]], [[Opportunity cost]], [[Compound interest]]
+[[Compound interest]], [[Investing]], [[Generosity]], [[Automatic investing]], [[Housing]], [[Diversification]], [[Identity spending]], [[Financial independence]], [[Gender roles]], [[Prenup]], [[Fixed costs]], [[Children and money]], [[Marriage]], [[Index fund]], [[Relationships]]

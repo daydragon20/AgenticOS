@@ -157,3 +157,15 @@ James Bay vertelt hoe leegloop-tijd en jarenlang oefenen voor een lege zaal zijn
 
 ## Concepten
 [[Imposter syndrome]], [[Inner critic]], [[Idle time]], [[Creativiteit]], [[Deliberate practice]], [[10,000 hours]], [[Perfectionism]], [[Trauma]], [[Expectation]], [[Mental health]], [[Therapie]], [[Perspective]], [[Vulnerability]], [[Stiff upper lip]], [[Risk]], [[Attention]], [[Mortality]], [[Relationship]], [[Comparison]], [[Work ethic]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Arrival fallacy]] *(7 afl.)*
+- [[Geluk niet najagen]] *(3 afl.)*
+- [[Zeggen wat je zwaar valt]] *(2 afl.)*
+- [[De sprong wagen]] *(2 afl.)*
+- [[Verwachtingen beheren]] *(2 afl.)*
+- [[Publiek zeggen wat telt]] *(2 afl.)*
+- [[Zelf leren en oplossen]] *(2 afl.)*
+- [[Voorzichtig met oordeel van anderen]] *(2 afl.)*
+- [[Negatieve stemmen en sociale angst]] *(2 afl.)*
+- [[Snel succes is gevaarlijk]] *(2 afl.)*

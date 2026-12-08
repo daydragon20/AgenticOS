@@ -1,21 +1,25 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Supplements
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een optimaal dieet zou geen supplementen mogen vragen. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]]
 - Meestal niet nodig, niet gereguleerd, kunnen bijwerkingen en interacties hebben en leiden af van wat werkt. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
 - Overschat: slaap, stress, krachttraining en beweging zijn de grote rotsen. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
+- Voorkeur voor voeding eerst; supplementen waar voeding tekortschiet, en let op over-suppletie. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]]
 - Volgens de gast net zo gevaarlijk als medicijnen zonder kennis; alleen nemen bij een aanwijsbaar probleem en met logboek. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 
 ## Advies
 - **Verbeter herstel met voeding, hydratatie, mindfulness en vaste tijden.** — De verkeerde supplementen zijn erger dan geen; routine laat het lichaam sneller herstellen. — [[0189 - Whoop Founder How I Built A $3.6 BILLION Company & BEAT Apple! Will Ahmed]] `1:00:29`
 - **Gebruik alleen supplementen met een specifieke medische reden.** — Weinig bewijs, ongereguleerd, bijwerkingen en geldverspilling. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `58:51`
 - **Gebruik whey- of caseine-eiwit als het handig is, maar zie het als voedsel.** — Niet verplicht, wel handig. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:16:27`
+- **Neem magnesium en kies de vorm op je behoefte.** — Moeilijk te halen uit voeding; Unwin merkte minder spierkrampen en betere slaap. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:52:13`
+- **Neem vitamine D als je weinig zon krijgt.** — De meeste mensen krijgen te weinig zon. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:55:50`
+- **Neem niet meer supplementen dan nodig en baseer ze op bloedtests.** — Over-suppletie komt vaak voor, vooral met vitamine D. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:56:51`
 - **Probeer eerst gedragsmatige slaapmaatregelen en laat supplementen weg als die genoeg zijn.** — Als dat al werkt, is verder prutsen met supplementen overbodig. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:25:08`
 - **Neem geen supplementen, zeker geen vitamine D, als er niets mis met je is.** — Supplementen zijn volgens de gast net zo riskant als medicijnen. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:29:48`
 - **Houd een logboek bij van je klachten wanneer je begint met suppleren.** — Mensen vergeten dat klachten bestonden als ze weg zijn en denken dan dat het niet werkt. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:29:17`
@@ -34,8 +38,13 @@ afleveringen: 5
 - Pre-workout en cafeine zijn optioneel; bovengrens waar gezondheidsproblemen kunnen beginnen is ongeveer 1000 mg cafeine per dag; sommige pre-workouts bevatten 250-550 mg per portie. Begin met zo weinig mogelijk dat je op gang helpt. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `49:34`
 - Creatine laden is onnodig: met 20 g per dag zit je in 4-5 dagen op niveau, met 5 g per dag in 7-10 dagen; omdat je het maanden of levenslang neemt maakt dat niets uit. Creatine geeft ongeveer 2 kg waterretentie en helpt niet bij afvallen. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:14:52`
 - Supplementen zijn zwaar overschat en horen niet bij de top 10 van belangrijke dingen; de grote rotsen zijn voldoende slaap, stressbeheer, consequent krachttrainen en veel beweging. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:16:27`
+- Moderne gewassen bevatten minder zink en magnesium dan 100 jaar geleden doordat de bodem alleen stikstof krijgt; ook ouderdom en maagzuurremmers verminderen magnesiumopname. Daarom zijn tekorten volgens Unwin wijdverbreid. ⚠️ — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:50:41`
+- Screening helpt alleen als het leidt tot concrete acties; anders maakt het mensen alleen bang en belast het de zorg. Wat je wilt weten is waarop je kunt handelen. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:58:58`
 - Vitamines zijn een vorm van biohacking en even gevaarlijk als medicijnen; wie niet weet wat hij doet, krijgt dezelfde klachten terug of erger. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `19:19`
 - Studies met een vaste D-dosis (bijv. 4.000 IE) zonder bloedspiegel, seizoen of zonblootstelling gemeten zijn slecht opgezet, want hormonen horen in een smalle band te blijven. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `47:39`
 
+## Protocollen
+- **Magnesium kiezen**: Beslis of je darmen snel of traag zijn. → Bij verstopping: magnesiumcitraat. → Bij normale darmen en wens voor slaap of stemming: glycinaat of threonaat. → Voel zelf na enkele weken of het helpt (bloedmeting is niet betrouwbaar). — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:52:13`
+
 ## Verwant
-[[Sleep]], [[Longevity]], [[Gratitude]], [[Exercise]], [[Autonomic nervous system]], [[Recovery]], [[Motivation]], [[REM sleep]], [[Resilience]], [[Resistance training]], [[Sleep apnea]], [[Calories in calories out]], [[Trauma]], [[Gut microbiome]], [[Nicotine]]
+[[Sleep]], [[Longevity]], [[REM sleep]], [[Motivation]], [[Autonomic nervous system]], [[Behavior change]], [[Resilience]], [[Exercise]], [[Recovery]], [[Gratitude]], [[Calories in calories out]], [[Sleep apnea]], [[Insulin resistance]], [[Metabolic health]], [[Resistance training]]

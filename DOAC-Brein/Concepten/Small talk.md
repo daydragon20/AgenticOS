@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Small talk
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kleine gesprekken zijn te klein; hij pleit voor grote, diepere gesprekken. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]]
 - Te verdiepen door in standaardantwoorden 'broodkruimels' of haakjes naar eigen interesses achter te laten. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
 - Korte oppervlakkige uitwisseling waaruit relaties kunnen ontstaan; te sturen met kaders als 3-2-1 en FORD. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]]
+- Een belangrijk ritueel om te openen, maar de fout is er te lang blijven hangen. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]]
 - Oppervlakkig praten dat voor veel mensen dread geeft; Vanessa wil het verbeteren in plaats van overslaan. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 
 ## Advies
@@ -22,6 +23,7 @@ afleveringen: 5
 - **Houd drie tot vier vragen achter de hand, zoals wat doe je in je vrije tijd.** — Opent meer deuren en gaat voorbij statusvragen. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:40:47`
 - **Gebruik FORD om langer te praten: family, occupation, recreation, dreams.** — Het geeft meer onderwerpen en verdiept verbinding. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:46:00`
 - **Stel open vragen in small talk en zet een laag doel.** — Mensen vertellen graag hun verhaal; open vragen laten ze praten. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:41:22`
+- **Verlaat small talk snel.** — De fout is er te lang blijven. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `57:26`
 - **Vervang 'hoe gaat het' en 'wat doe je' door vragen die verhaal en emotie oproepen.** — Deze vragen zoeken het goede, doorbreken de automatische piloot en leveren verhalen en waarden op. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `09:46`
 - **Maak een duidelijk antwoord op 'Wat doe je?' met de formule 'ik doe X voor Y door Z'.** — Het brein wil een label om je in te plaatsen; te vaag of te lang oogt als een cv. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `39:16`
 - **Bereid antwoorden voor op de vragen die je het vaakst krijgt.** — Het voorkomt doodlopende antwoorden en maakt je gesprek een cadeau. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `2:19:32`
@@ -37,6 +39,7 @@ afleveringen: 5
 - FORD (family, occupation, recreation, dreams) geeft meer onderwerpen dan alleen beroep. Vooral de vraag naar dromen raakt mensen diep en maakt het gesprek anders dan alle andere. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:46:00`
 - Bij small talk vermijd je gesloten vragen die een ja of nee uitlokken; gebruik hoe, wat, wanneer, waar. Stel een laag doel zoals minstens drie vragen stellen of begrijpen waar de ander vandaan komt. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:40:51`
 - Mensen vertellen graag hoe ze ergens kwamen (een verhaal) en kijken liever vooruit dan terug; vraag dus 'hoe ben je hier gekomen' en 'waar kijk je naar uit' in plaats van 'wat deed je dit weekend'. — [[0452 - The Speaking Coach The One Word All Liars Use! Stop Saying This Word, It']] `1:43:26`
+- Small talk is geen vijand maar een sociaal ritueel; de fout is er te lang blijven hangen. Ga snel naar tailored en deep talk, maar niet te abrupt. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `57:26`
 - Wie probeert te impresseren in plaats van te ontdekken maakt gesprekken performatief; daardoor wordt small talk 'soul crushing'. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `04:37`
 - In haar speed-networkingexperimenten (500 deelnemers, drie experimenten, zes openers) waren 'hoe gaat het' en 'wat doe je' de slechtste openers omdat ze sociaal gescript zijn en op feiten stranden; de beste was 'wat was het hoogtepunt van je dag?'. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `07:11`
 - Een feit is een stopbord, een verhaal een deur: haal verhaal en emotie uit niveau 1 door vragen als 'wat is je persoonlijke passieproject?' of 'werk je aan iets spannends?'. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `12:54`
@@ -51,4 +54,4 @@ afleveringen: 5
 - **3-2-1 voor smalltalk**: Luister naar het onderwerp van de ander → Antwoord met drie stappen, twee soorten of een enkel ding → Rond kort af om niet in grote gesprekken te raken — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:39:46`
 
 ## Verwant
-[[Vulnerability]], [[Body language]], [[Boundaries]], [[Active listening]], [[Career]], [[Emotional intelligence]], [[Gratitude]], [[Authenticity]], [[Parenting]], [[People pleasing]], [[Resilience]], [[Relationships]], [[Sales]], [[Trauma]], [[Persuasion]]
+[[Vulnerability]], [[Boundaries]], [[Active listening]], [[Body language]], [[Parenting]], [[Career]], [[Emotional intelligence]], [[Relationships]], [[Authenticity]], [[People pleasing]], [[Resilience]], [[Gratitude]], [[Leadership]], [[Public speaking]], [[Self-awareness]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Spelers onthouden geen tactische meetings maar een enkele zin van een trainer die hen deed denken: voor deze man ga ik rennen. Kleine persoonlijke momenten wegen zwaarder dan systemen. — [[0263 - Frank Lampard Finally Speaks Out About What REALLY Happened At Chelsea (E]] `37:06`
 
 ## Verwant
-[[Work ethic]], [[Comfort zone]], [[Delegation]], [[Fear of failure]], [[Authenticity]], [[Leadership]], [[Squad size]], [[Bar raisers]], [[Coping mechanism]], [[Overthinking]], [[Boundaries]], [[Parenting]], [[Recruitment]], [[Grief]], [[Social media]]
+[[Parenting]], [[Fear of failure]], [[Boundaries]], [[Delegation]], [[Leadership]], [[Squad size]], [[Coping mechanism]], [[Team culture]], [[Comfort zone]], [[Relationships]], [[Authenticity]], [[Social media]], [[Work ethic]], [[Impostor syndrome]], [[Overthinking]]

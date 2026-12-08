@@ -194,3 +194,15 @@ Tyson laat zien dat we letterlijk van sterrenstof gemaakt zijn en dat dat een we
 
 ## Concepten
 [[Cosmic perspective]], [[Stardust]], [[Objective truth]], [[Mortality]], [[Meaning]], [[Wisdom]], [[Longevity escape velocity]], [[Simulation hypothesis]], [[Free will]], [[Religion]], [[God of the gaps]], [[Community]], [[Artificial intelligence]], [[Creativity]], [[Space exploration]], [[Black hole]], [[Extraterrestrial life]], [[Astrology]], [[Critical thinking]], [[Curiosity]], [[Basic research]], [[Regret]], [[Grief]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerlijke directe feedback]] *(5 afl.)*
+- [[Beide kanten horen]] *(5 afl.)*
+- [[Niet verliefd zijn op je ideeën]] *(2 afl.)*
+- [[Open ogen en blijven vragen]] *(3 afl.)*
+- [[Betekenis maken, niet zoeken]] *(2 afl.)*
+- [[Fouten herstellen en leren]] *(3 afl.)*
+- [[Data, informatie, kennis, wijsheid]] *(2 afl.)*
+- [[Sterfelijkheid als focus]] *(2 afl.)*
+- [[Onbekend blijft onbekend]] *(2 afl.)*
+- [[Citaten in context lezen]] *(2 afl.)*

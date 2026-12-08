@@ -16,4 +16,4 @@ afleveringen: 2
 - De toekomst volgens de natuurkunde (Empire State Building-metafoor): de zon zwelt en maakt leven onmogelijk, verre sterrenstelsels verdwijnen achter de horizon, de Aarde spiraalt in de dode zon, sterren in zwarte gaten, protonen vervallen, denken wordt onmogelijk wegens warmte, zwarte gaten verdampen. ⚠️ — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `1:57:33`
 
 ## Verwant
-[[Artificial intelligence]], [[Simulation hypothesis]], [[Consciousness]], [[Prosperity]], [[AI governance]], [[Minimum energy principle]], [[AI jobs]], [[Intelligence explosion]], [[Surveillance]], [[Truth]], [[Meaning]], [[Mutually assured prosperity]], [[Autonomous weapons]], [[Utopia]], [[Critical thinking]]
+[[Simulation hypothesis]], [[Artificial intelligence]], [[Consciousness]], [[AI platforms]], [[Invention of more]], [[Surveillance]], [[Accountability]], [[Meditation]], [[Meaning]], [[Robotics]], [[Leadership]], [[Self-awareness]], [[Journaling]], [[AGI]], [[Future]]

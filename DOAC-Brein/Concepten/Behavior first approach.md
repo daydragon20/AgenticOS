@@ -22,4 +22,4 @@ afleveringen: 1
 - **Gedrag-eerst om de keten om te draaien**: Besef dat sensatie, perceptie, emotie en gedachte je actie voorafgaan → Kies het gedrag van iemand die is wie jij wilt zijn → Voer het uit ook al heb je geen zin → Herhaal elke dag en laat je zelfbeeld meeverschuiven — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `30:53`
 
 ## Verwant
-[[Nervous system]], [[Responsibility]], [[Control]], [[Rock bottom]], [[Habit]], [[Trauma]], [[Career]], [[Courage]], [[Hope]], [[Expectations]], [[Estrogen]], [[ADHD]], [[Inner compass]], [[Women's health]], [[Longevity]]
+[[Courage]], [[Jealousy]], [[Habit]], [[Career]], [[Relationship patterns]], [[Boundaries]], [[Menopause]], [[Discipline]], [[Motivation]], [[Drive]], [[Women's health]], [[Temporal landmark]], [[Self-awareness]], [[Inner compass]], [[Change]]

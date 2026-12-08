@@ -19,4 +19,4 @@ afleveringen: 2
 - HbA1c: normaal onder 5,7%, prediabetes 5,7-6,4%, diabetes vanaf 6,5%. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `37:57`
 
 ## Verwant
-[[Dopamine]], [[Insulin resistance]], [[Cancer]], [[Sleep]], [[Ketogenic diet]], [[Continuous glucose monitor]], [[Menstrual cycle]], [[Alcohol]], [[Liver]], [[Oxytocin]], [[Protein]], [[Estrogen]], [[GABA]], [[Obesogen]], [[Estrobolome]]
+[[Insulin resistance]], [[Dopamine]], [[Cancer]], [[Ketogenic diet]], [[Sleep]], [[Continuous glucose monitor]], [[Semaglutide]], [[Caloric restriction]], [[Stem cell]], [[Liver]], [[Regenerative agriculture]], [[Apple cider vinegar]], [[Personalized health]], [[Fasting mimicking diet]], [[Loneliness]]

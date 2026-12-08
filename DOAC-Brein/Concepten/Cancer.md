@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 16
 ---
 # Cancer
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 16 aflevering(en).*
 
 ## Hoe gasten het zien
 - Borstkanker (2016), terugkeer als stadium vier, nu in 'uitstekende remissie'. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]]
@@ -66,6 +66,7 @@ afleveringen: 15
 - In het eigen muisonderzoek vertraagden exogene ketonen de uitgezaaide kanker en beperkten ze het gewichtsverlies (cachexie), doordat spiermassa behouden bleef. Humane klinische studies zien minder spierafbraak. ⚠️ — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `58:49`
 - Suiker en kanker: insuline is een groeifactor; insuline veroorzaakt mitochondriale dysfunctie en voedt de routes die kankercellen nodig hebben (pentosefosfaat, Randle-cyclus, de novo lipogenese); sommige tumoren zoals pancreaskanker hebben transketolase dat fructose naar glucose omzet; fructose zou delingssignalen geven. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:22:31`
 - Darmkanker verschijnt steeds jonger: de gemiddelde leeftijd was 50-55, nu zie je het in de 30-40; de gast schrijft het toe aan suiker. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:24:05`
+- Het lichaam maakt 3,8 miljoen cellen per seconde; het immuunsysteem moet afwijkende cellen steeds opruimen, wat een onmogelijk perfecte taak is en kanker verklaart. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `15:36`
 - Kanker en alle chronische ziekten zouden voortkomen uit schade aan de mitochondrien; als dat organel onder chronische stress ten onder gaat, ontstaat ofwel celdood (bijv. neuronen bij Parkinson) ofwel compenserende fermentatie met ongeremde groei (kanker). ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `00:31`
 - Verschillende oorzaken van kanker (carcinogenen, virussen, chronische ontsteking, intermitterende hypoxie, zeldzame kiemlijnmutaties) hebben een gemeenschappelijk mechanisme: ze beschadigen de energieproductie van de mitochondrien. Zo lost de gast de door Szent-Gyorgyi geformuleerde 'oncogene paradox' op. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `14:28`
 - Onder de elektronenmicroscoop zijn de mitochondrien in kankercellen vervormd met ontbrekende cristae ('spookmitochondrien'); structuur bepaalt functie, dus de energieproductie moet wel gestoord zijn. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `20:38`
@@ -80,4 +81,4 @@ afleveringen: 15
 - **Gepersonaliseerd kankervaccin (peptidevaccin)**: Neem een biopsie van de tumor en sequenceer het volledige genoom, plus normaal bloed/cellen → Laat AI/machine learning de normale mutaties aftrekken zodat ongeveer enkele honderden 'smoking gun'-mutaties overblijven → Kies mutaties en koppel ze aan elkaar (pearl necklace) → Print het als eiwit en injecteer het onder de huid om het eigen immuunsysteem te trainen — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:03:17`
 
 ## Verwant
-[[Exercise]], [[Sleep]], [[Ketogenic diet]], [[Microplastics]], [[Mitochondria]], [[Inflammation]], [[Dopamine]], [[Alzheimer's disease]], [[Insulin]], [[Insulin resistance]], [[Cortisol]], [[Intermittent fasting]], [[Communication]], [[Resilience]], [[Relationships]]
+[[Exercise]], [[Sleep]], [[Cortisol]], [[Ketogenic diet]], [[Microplastics]], [[Mitochondria]], [[Inflammation]], [[Diet]], [[Aging]], [[Dopamine]], [[Insulin]], [[Alzheimer's disease]], [[Gut microbiome]], [[Insulin resistance]], [[Intermittent fasting]]

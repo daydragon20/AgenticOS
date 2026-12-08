@@ -14,4 +14,4 @@ afleveringen: 1
 - Priestley: belasting is de kern van het ondernemerschapsprobleem in het VK; de toptarieven vallen er veel eerder in (2,5x gemiddeld loon) dan in de VS (6x). Talent houdt zijn inkomen bewust klein onder de 40%-grens. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `28:36`
 
 ## Verwant
-[[Echo chamber]], [[Inflation]], [[Net zero]], [[Education]], [[Age verification]], [[Young men]], [[Surplus value]], [[Bots]], [[Society]], [[Loneliness]], [[DEI]], [[Parenting]], [[Energy]], [[Section 230]], [[Social media]]
+[[Parenting]], [[Inflation]], [[Free speech]], [[Net zero]], [[Loneliness]], [[Young men]], [[Surplus value]], [[Section 230]], [[Age verification]], [[Meritocracy]], [[Echo chamber]], [[Social media]], [[Inequality]], [[Artificial intelligence]], [[DEI]]

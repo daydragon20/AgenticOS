@@ -19,4 +19,4 @@ afleveringen: 1
 - **Eén kleine verandering per uitdaging**: Kies een situatie die je met angst tegemoet gaat en met spijt verlaat → Kies één verandering (bijvoorbeeld langzamer en dieper ademen of handen vrij van je lichaam houden) → Voer die uit in de situatie → Herhaal en voeg later iets toe — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `37:07`
 
 ## Verwant
-[[Facial feedback]], [[Habit]], [[Depression]], [[Trust]], [[Embodied cognition]], [[Negotiation]], [[Bystander intervention]], [[Relaxation response]], [[Authenticity]], [[Culture]], [[Leadership]], [[Self-perception theory]], [[Behavioral approach system]], [[Longevity]], [[Public speaking]]
+[[Surge capacity]], [[Behavioral approach system]], [[Upward spiral]], [[Habit]], [[Status]], [[Attraction]], [[Self-perception theory]], [[Stress]], [[Workplace]], [[Trust]], [[Leadership]], [[Public speaking]], [[Sense of power]], [[Imposter syndrome]], [[Posttraumatic stress disorder]]

@@ -190,3 +190,15 @@ Mary Portas vertelt hoe vroeg verlies (haar moeder stierf toen ze 16 was, haar v
 
 ## Concepten
 [[Grief]], [[Authenticity]], [[Ego]], [[Intuition]], [[Meditation]], [[Kindness economy]], [[Remote work]], [[Social infrastructure]], [[Burnout]], [[Spirituality]], [[Resilience]], [[Joy]], [[Social media]], [[Consumerism]], [[Feminine energy]], [[Purpose]], [[Loneliness]], [[Divorce]], [[Gen Z]], [[Status symbols]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dagelijks mediteren]] *(7 afl.)*
+- [[Intuitie volgen]] *(6 afl.)*
+- [[Verdriet toestaan zonder opvrolijken]] *(5 afl.)*
+- [[Ego-gedreven leven]] *(3 afl.)*
+- [[Stoppen met te veel willen]] *(2 afl.)*
+- [[Eigen waarheid kiezen]] *(2 afl.)*
+- [[Missie voorbij geld]] *(2 afl.)*
+- [[Rouwen en ontspannen daten]] *(2 afl.)*
+- [[Waardeer wat je liefhebt]] *(2 afl.)*
+- [[Intuïtie en logica combineren]] *(2 afl.)*

@@ -154,3 +154,14 @@ Sam Harris vreest twee dingen: op korte termijn zorgt narrow AI (taalmodellen, d
 
 ## Concepten
 [[AI alignment]], [[Artificial general intelligence]], [[Narrow AI]], [[Substrate independence]], [[Misinformation]], [[Deepfake]], [[Epistemic crisis]], [[Provenance]], [[Social media]], [[Echo chamber]], [[Nuclear risk]], [[Universal basic income]], [[Humanities]], [[Honesty]], [[Belief change]], [[Trust in institutions]], [[Psychedelics]], [[Meditation]], [[Attention]], [[Death]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Sociale media beperken als suiker]] *(10 afl.)*
+- [[Soorten AI-risico]] *(7 afl.)*
+- [[Meditatie voor diep inzicht]] *(5 afl.)*
+- [[Loopbaan tegen AI wapenen]] *(4 afl.)*
+- [[Misrekening als kernrisico]] *(4 afl.)*
+- [[Bewering los van bron]] *(3 afl.)*
+- [[Leven los van werkidentiteit]] *(2 afl.)*
+- [[Dystopische tussenperiode vermijden]] *(2 afl.)*
+- [[Kleine leugens slijten vertrouwen]] *(2 afl.)*

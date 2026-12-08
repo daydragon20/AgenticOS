@@ -17,4 +17,4 @@ afleveringen: 1
 - Zijn voorspelling voor de komende maanden: de Verenigde Staten gaan met grondoperaties een eiland of deel van de kust in Iran in, mogelijk alleen symbolisch, zodra de economische crisis en de druk toenemen. ⚠️ — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:35:00`
 
 ## Verwant
-[[War powers]], [[Strait of Hormuz]], [[Strategic Petroleum Reserve]], [[Suicide terrorism]], [[Balance of power]], [[Refining capacity]], [[Air power]], [[Escalation trap]], [[Regional hegemon]], [[Geopolitics]], [[Domestic political violence]], [[Asymmetric warfare]], [[Oil supply shock]], [[Midterm elections]]
+[[Geopolitics]], [[Regional hegemon]], [[Air power]], [[Strategic Petroleum Reserve]], [[Refining capacity]], [[Escalation trap]], [[Domestic political violence]], [[Asymmetric warfare]], [[War powers]], [[Oil supply shock]], [[Balance of power]], [[Midterm elections]], [[Suicide terrorism]], [[Strait of Hormuz]]

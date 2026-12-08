@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 10
 ---
 # Algorithm
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - De wisselende voorkeuren van YouTube bepalen of een maker het goed doet, buiten zijn eigen schuld om. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]]
@@ -15,11 +15,15 @@ afleveringen: 8
 - De sociale-mediaalgoritmes beslissen als 'editors' wat mensen zien; Harari vindt hen verantwoordelijk, niet de menselijke gebruikers. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]]
 - Aanbevelingsalgoritmes belonen woede en polarisatie omdat dat betrokkenheid en advertentie-inkomsten oplevert. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
 - De aanbevelingsalgoritmen van TikTok tonen extreem emotionele inhoud en kunnen een echokamer versnellen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]]
+- Algoritmes tonen wat je bevestigt of bang maakt omdat dat advertenties verkoopt; een algoritme dat dissonantie zou tonen zou commercieel falen. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]]
+- Algoritmen programmeren mensen en versterken echo-kamers; weerstand erop is een morele plicht. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]]
 
 ## Advies
 - **Ga met het woede-algoritme om door niet mee te doen aan verontwaardiging en cruelty online.** — De algoritmes belonen woede en je wordt er zelf wreder van. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `1:40:26`
 - **Zet YouTube-aanbevelingen uit en kies chronologische feeds waar het kan.** — Dit haalt de motor weg die woede en negativiteit promoot. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]] `1:08:52`
 - **Leg je telefoon of laat je aandacht niet door algoritmes sturen; doe niet mee aan eindeloos scrollen op haat- en angstcontent.** — Algoritmes gebruiken je zwaktes tegen je in. — [[0382 - Yuval Noah Harari This Election Will Tear The Country Apart! AI Will Cont]] `40:27`
+- **Weersta het algoritme: doe meer live gesprekken, lange formats en zoek mensen die het met je oneens zijn.** — Algoritmen programmeren je en versterken echo-kamers; wie dezelfde set meningen als een groep heeft, heeft geen eigen mening. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:33:07`
+- **Beperk de tijd op je smartphone zodat je niet door een computer wordt geprogrammeerd.** — Bremmer's grootste zorg is dat mensen computerachtig worden, niet dat AI mensachtig wordt. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:29:28`
 
 ## Inzichten
 - Het werk van een YouTuber lijkt makkelijk maar kent geen vast inkomen, geen garantie en voortdurende druk: je weet niet hoe lang succes duurt en het algoritme verandert constant. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]] `04:10`
@@ -48,6 +52,12 @@ afleveringen: 8
 - Jongeren onder 25 besteden meer tijd aan TikTok dan aan alle omroepmedia samen; Galloway noemt dat een 'neural jack in the wet matter of our youth' en vergelijkt het met het toestaan dat het Kremlin CBS, NBC en ABC bezit. ⚠️ — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:11:17`
 - Porno kijken in matigheid is volgens Galloway niet per se kwaad (vergelijkbaar met alcohol of THC); een kleine groep gebruikt het meeste. Het gevaar is dat grote techbedrijven jonge mannen overtuigen dat een scherm met algoritme een redelijke vervanging is van een leven. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:38:29`
 - TikTok-algoritmen hebben een enorme spreiding in bereik (1.000 tot 10 miljoen views), tonen steeds emotionele inhoud en vormen een echokamer. Technologie versnelt invloedsoperaties die vroeger via journalisten of radio liepen. — [[0409 - Mike Baker (Ex-CIA Spy) China Is Preparing & We're Not Paying Attention!]] `01:48:49`
+- AI-aangedreven algoritmes tonen wat je bevestigt of bang maakt, want dat verkoopt advertenties; een algoritme dat dissonantie toonde zou commercieel falen, hoewel het goed zou zijn voor de democratie. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `26:28`
+- Het geopolitieke dilemma (als wij superintelligentie remmen, doet China het) wordt door Steven en Brown erkend als lastig; Brown kan zich niet losmaken van het geloof dat mensen meer goed dan hebzuchtig zijn. ⚠️ — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `28:01`
+- Technologie-elites zeggen dat kinderen coderen en natuurkunde moeten leren, maar danken hun eigen succes aan filosofie en stoicisme; ze vreest een denkklasse die geschiedenis leest terwijl de rest blijft scrollen. Steve Jobs hield kinderen zonder iPad en sprak aan tafel over kunst en geschiedenis. ⚠️ — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `31:09`
+- Bremmer is niet bang voor AGI maar voor mensen die computerachtig worden: wie al zijn tijd op de smartphone doorbrengt, wordt door een computer geprogrammeerd. Hij haat prediction markets omdat ze politiek tot een casino maken. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:29:28`
+- De digitale wereld is geen menselijke wereld; offline ontmoetingen zijn overwegend vriendelijk. Weerstand tegen het algoritme door live en lange gesprekken te doen helpt de samenleving. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:33:07`
+- Wie dezelfde opvattingen houdt terwijl de wereld verandert, heeft ongelijk; het algoritme wil juist niet dat je van mening verandert. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:34:40`
 
 ## Verwant
-[[Social media]], [[Loneliness]], [[Artificial intelligence]], [[Depression]], [[Relationship]], [[Anxiety]], [[Therapy]], [[Addiction]], [[Shame]], [[Cancel culture]], [[Resilience]], [[Exercise]], [[Collective action]], [[Empathy]], [[Mindfulness]]
+[[Social media]], [[Artificial intelligence]], [[Therapy]], [[Exercise]], [[Resilience]], [[Shame]], [[Loneliness]], [[Empathy]], [[Relationships]], [[Cancel culture]], [[Anxiety]], [[Relationship]], [[Addiction]], [[Depression]], [[Collective action]]

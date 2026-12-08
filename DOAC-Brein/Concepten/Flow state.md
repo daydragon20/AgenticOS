@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 11
 ---
 # Flow state
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Jake wil terugkijken op periodes waarin hij floweerde en onderzoeken wat hij toen at, sliep en met wie hij omging. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -16,6 +16,8 @@ afleveringen: 9
 - Toestand waarin je het zelf, de tijd en inspanning kwijt bent; ontstaat als uitdaging en vaardigheid op elkaar aansluiten. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]]
 - Zo opgaan in een taak dat je niets anders voelt en tijd vergeet; haar favoriete plek. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]]
 - Een hobby of werk waarin je volledig opgaat; niet alles hoeft een business te worden. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Momenten waarop je het meest levend voelt zijn je medicijn; zoek ze bewust op. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]]
+- Een lichte uitdaging in seks, zoals nieuwigheid, helpt volledig opgaan in het moment. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]]
 
 ## Advies
 - **Onderzoek je goede periodes en doe daar meer van.** — Richten op wat goed werkt levert meer op dan alleen problemen analyseren. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `07:46`
@@ -28,6 +30,8 @@ afleveringen: 9
 - **Zet destructieve mentale energie om in een creatief project.** — Het geeft flow en betekenis zonder dat je je prestaties hoeft te promoten. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:25:28`
 - **Vind iets waarin je volledig opgaat en leer vakmanschap.** — Flow en meesterschap geven blijvend plezier, onafhankelijk van publiek of roem. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:29:06`
 - **Laat hobby's hobby's blijven.** — Niet alles hoeft winstgevend te zijn. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `54:14`
+- **Zoek bewust de momenten op waarin je flow ervaart.** — Dat is je medicijn en je essentie. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `1:28:17`
+- **Voeg kleine nieuwigheid toe aan seks.** — Houdt seks in flow, net als routine afgewisseld met nieuwigheid. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `58:49`
 
 ## Inzichten
 - Jake's aanpak voor 2021: kijk naar de periodes waarin je floweerde en je geweldig voelde, en onderzoek wat je toen at, hoe je sliep, met wie je omging en wat je voedde; doe daar meer van. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `07:46`
@@ -47,6 +51,9 @@ afleveringen: 9
 - Haar favoriete plek is flow: volledig opgaan in een taak waarin niets anders bestaat; dat vindt ze nu in schrijven. — [[0340 - Ronda Rousey (Greatest Women's Fighter Ever) The Truth Behind My Fighting]] `1:29:06`
 - Wat voor anderen werk lijkt, voelt voor jou als spel: Carr werkt ruim 300 dagen per jaar op podia en ziet dat als een gelukkig leven. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `17:36`
 - Het hoeft niet meteen duidelijk te zijn wie je bent; probeer dingen uit, want in de juiste stroom voelt alles makkelijk. Wat je de hele tijd denkt, is waarschijnlijk je roeping; niet elke hobby hoeft een business te worden. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `53:11`
+- Een toestand van flow, wanneer je je het meest levend voelt, is je medicijn en de essentie van wie je bent; zoek zulke situaties bewust op. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `1:28:17`
+- Seksspeeltjes veroorzaken geen blijvende ongevoeligheid; trillingsgevoeligheid in de vingers herstelt na korte tijd. Ze voegen nieuwigheid toe. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `57:16`
+- Seks verdraagt een lichte uitdaging: net als in werkflow moet het niet te makkelijk en niet te moeilijk zijn; kleine veranderingen (andere kamer, kussen, houding) volstaan voor nieuwigheid. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `58:17`
 
 ## Protocollen
 - **Eigen goede periodes analyseren**: Kies een periode waarin je floweerde → Noteer wat je at en hoe je sliep → Noteer met wie je tijd doorbracht en wat je voedde → Doe daar bewust meer van — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `07:46`
@@ -54,4 +61,4 @@ afleveringen: 9
 - **Leren-lanceren-liefhebben jaarplan**: Kies iets om te leren. → Kies iets om te lanceren op basis van die vaardigheid. → Kies iets om lief te hebben. — [[0119 - Jay Shetty The 3 Simple Things A Happy Life Needs]] `1:21:44`
 
 ## Verwant
-[[Happiness]], [[Creativity]], [[Purpose]], [[Mindfulness]], [[Exercise]], [[Social media]], [[Resilience]], [[Sleep]], [[Childhood trauma]], [[Passion]], [[Regret]], [[Identity]], [[Mindset]], [[Burnout]], [[Relationships]]
+[[Happiness]], [[Creativity]], [[Purpose]], [[Mindfulness]], [[Resilience]], [[Exercise]], [[Sleep]], [[Social media]], [[Grief]], [[Passion]], [[Self-awareness]], [[Burnout]], [[Childhood trauma]], [[Relationships]], [[Authenticity]]

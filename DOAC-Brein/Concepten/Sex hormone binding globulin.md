@@ -13,4 +13,4 @@ afleveringen: 1
 - De pil verlaagt de lust op twee manieren: de estrogeenpiek ontbreekt en het eiwit SHBG stijgt, dat vrij testosteron bindt. Vrouwen op de pil hebben ongeveer 60% minder vrij testosteron dan natuurlijk cyclerende vrouwen. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]] `57:16`
 
 ## Verwant
-[[Menstrual cycle]], [[Parental investment]], [[Progestin]], [[Depression]], [[Hormonal contraception]], [[Testosterone]], [[Adolescent brain development]], [[Bateman's principle]], [[Estrogen]], [[Intrasexual competition]], [[Fertility awareness method]], [[Muscle growth]], [[Hypergamy]], [[Libido]], [[Father absence]]
+[[Hormonal contraception]], [[Fertility awareness method]], [[Immunocompetence]], [[Testosterone]], [[Copper IUD]], [[Mate preferences]], [[Sexual desire]], [[Progestin]], [[Testosterone in men]], [[Anxiety]], [[Bateman's principle]], [[Intrasexual competition]], [[Risk tolerance]], [[Estrogen]], [[Father absence]]

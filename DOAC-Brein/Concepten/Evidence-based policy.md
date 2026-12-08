@@ -15,4 +15,4 @@ afleveringen: 1
 - Johnson denkt dat lockdowns de curve hielpen afvlakken maar vindt het moeilijk te bepalen hoeveel de natuurlijke parabool deed. Op de vraag of de schade aan kinderen opwoog tegen de baten, zegt hij dat het VK het juiste deed. ⚠️ — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `01:28:19`
 
 ## Verwant
-[[Zoonotic disease]], [[Humor]], [[Education policy]], [[Purpose]], [[Brexit]], [[Apology]], [[Infrastructure]], [[Democracy]], [[Self-esteem]], [[Leadership]], [[Political leadership]], [[Forgiveness]], [[Crisis management]], [[Cognitive bias]], [[Levelling up]]
+[[Infrastructure]], [[Levelling up]], [[Accountability]], [[Education policy]], [[Equality of opportunity]], [[Leadership]], [[Humor]], [[Divorce]], [[Lockdown]], [[Coping mechanism]], [[Sibling rivalry]], [[Purpose]], [[Economic growth]], [[Crisis management]], [[Relationships]]

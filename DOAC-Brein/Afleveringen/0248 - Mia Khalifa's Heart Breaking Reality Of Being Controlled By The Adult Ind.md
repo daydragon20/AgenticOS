@@ -182,3 +182,15 @@ Khalifa legt uit hoe laag zelfbeeld, een grooming-achtige relatie vanaf haar zes
 
 ## Concepten
 [[Confidence]], [[Self-esteem]], [[People pleasing]], [[Boundaries]], [[Grooming]], [[Therapy]], [[Shame]], [[Anxiety]], [[Depression]], [[Antidepressants]], [[Self-forgiveness]], [[Internalized racism]], [[Colorism]], [[Contracts]], [[Adult entertainment industry]], [[Deepfake]], [[Social anxiety]], [[Resilience]], [[Social media]], [[Entrepreneurship]], [[Childhood experiences]], [[Instinct]], [[Loneliness]], [[Relationships]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vergeven voor jezelf]] *(7 afl.)*
+- [[Vaste tijd voor partner]] *(7 afl.)*
+- [[Vertrouwen als bewijs]] *(4 afl.)*
+- [[Therapie volhouden]] *(5 afl.)*
+- [[Grenzen vasthouden]] *(3 afl.)*
+- [[Contract eerst laten nakijken]] *(2 afl.)*
+- [[Omgeving veranderen bij stilstand]] *(3 afl.)*
+- [[Vertrouwen via trots]] *(2 afl.)*
+- [[Wanneer professionele hulp nodig is]] *(2 afl.)*
+- [[Steunsysteem bouwen]] *(2 afl.)*

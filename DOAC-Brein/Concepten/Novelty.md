@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 11
 ---
 # Novelty
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Nieuwigheid en spanning in een jonge relatie triggeren verlangen; in een lange relatie moet je dat bewust opzoeken. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]]
@@ -15,6 +15,7 @@ afleveringen: 10
 - Nieuwigheid en mysterie houden seksuele interesse in een relatie levend; afstand en afwezigheid helpen. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]]
 - Het onverwachte genereert focus in het zoogdierenbrein. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
 - Samen nieuwe dingen doen met een element van risico of onvoorspelbaarheid houdt relaties levend. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]]
+- Het onverwachte pakt automatisch de aandacht; focus komt vóór autoriteit, tribe en emotie. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]]
 
 ## Advies
 - **Verander elke keer een klein ding in je seksleven.** — Het is actionable en niet intimiderend, doorbreekt routine en houdt aandacht in het lichaam. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `27:23`
@@ -31,6 +32,8 @@ afleveringen: 10
 - **Doe regelmatig nieuwe dingen samen met je partner die een beetje risico of onvoorspelbaarheid hebben.** — Verlangen vraagt het onbekende; gewoonte geeft alleen vriendschap. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `06:47`
 - **Steek de creativiteit, aandacht, berichten en moeite die je in een affaire zou steken in je eigen relatie.** — De affaire bloeit door fantasie en aandacht, niet door de persoon. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `05:44`
 - **Zoek actief naar de nieuwigheid die er in je relatie al is.** — Nieuwigheid bestaat, maar je moet er zelf naar zoeken. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `19:11`
+- **Verander je omgeving om een overtuiging of gedrag te veranderen.** — Novelty kaapt de aandacht van het dierlijke brein en opent ruimte voor verandering. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `58:24`
+- **Verras je publiek ongeveer elke 10 seconden.** — Je concurreert met telefoons en het brein filtert bekend materiaal weg. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `59:58`
 
 ## Inzichten
 - Verlangen en opwinding zijn te onderscheiden: opwinding is de fysieke voorbereiding, verlangen de wens om seksueel te zijn. In een nieuwe relatie is verlangen hoog door nieuwigheid en onbekendheid; later ruilt dat voor routine en veiligheid, en daardoor zijn er minder prikkelende momenten. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `17:25`
@@ -55,10 +58,15 @@ afleveringen: 10
 - Een affaire wordt vaak ervaren als tegengif tegen 'deadheid' in de relatie. Als mensen 10% van de creatieve fantasie die ze in hun affaire steken in hun hoofdrelatie zouden steken, zou die er veel beter voor staan. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `05:44`
 - Gewoonte (zelfde café, zelfde strand) geeft vriendschap, warmte en tevredenheid, maar verlangen is willen wat je nog niet hebt en verkennen wat je nog niet kent. Stellen die samen nieuwe dingen doen met een element van risico, bijvoorbeeld een gesprek dat ze nooit voerden, houden aliveness. Dit verwijst naar het onderzoek van Eli Finkel (The All-or-Nothing Marriage). — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `06:47`
 - Door de relatie met anderen te zien wordt je partner weer nieuw: je raakt 'verkalkt' in een vaste manier van omgaan, en hoe anderen haar zien laat je haar opnieuw zien. Het zijn 'nieuwe cellen'. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `13:28`
+- Milgram-experiment (Yale 1962): Hughes zegt dat de focus eerder dan autoriteit het mechanisme is; volgorde van de hersenen is focus, autoriteit, tribe, emotie. ⚠️ — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `56:52`
+- Novelty kaapt aandacht (een stok die breekt bij de struik); je kunt er niet voor kiezen niet te reageren. Verander je omgeving om overtuigingen te veranderen. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `57:22`
+- Het brein heeft een wallpaper filter: bij een bekende route (de rat in de doolhof) daalt de hersenactiviteit; verrassing is nodig om aandacht te winnen, ook in marketing en podiumwerk. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `58:56`
+- Korte video's volgen een patroon: novelty, autoriteit, tribe-signaal, emotie en dan een advertentie. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:00:29`
 
 ## Protocollen
 - **Een kleine verandering per keer**: Kies een klein ding om te veranderen (licht, kleding, glijmiddel, sfeer, penetratie uitsluiten, speeltje) → Probeer dat de volgende keer → Herhaal met een ander klein ding → Houd intimiderende grote sprongen buiten beeld — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `28:54`
 - **Dishabituatie van je leven**: Neem een pauze van partner of iets leuks → Probeer nieuwe dingen samen (activiteiten, film, seks) → Verander van omgeving of beweeg → Leer iets nieuws en rouleer rollen op werk → Voer experimenten in leven uit, zoals een pauze van sociale media — [[0299 - No.1 Neuroscientist NEW Research Explains Why Life, Work & Your Sex Life]] `1:25:45`
+- **Short-form beïnvloedingspatroon herkennen**: Let op novelty die je aandacht trekt → Let op een autoriteitsfiguur → Let op een tribe-signaal (iedereen doet dit) → Let op een emotionele video → Na de emotie volgt een advertentie — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:00:29`
 
 ## Verwant
-[[Loneliness]], [[Communication]], [[Mindfulness]], [[Dopamine]], [[Trauma]], [[Relationship]], [[Attachment]], [[Social media]], [[Authenticity]], [[Intimacy]], [[Compromise]], [[Pornography]], [[Self-awareness]], [[Sexual desire]], [[Mental health]]
+[[Loneliness]], [[Communication]], [[Mindfulness]], [[Dopamine]], [[Attachment]], [[Authenticity]], [[Trauma]], [[Relationship]], [[Social media]], [[Identity]], [[Gratitude]], [[Cognitive dissonance]], [[Intimacy]], [[Self-awareness]], [[Sexual desire]]

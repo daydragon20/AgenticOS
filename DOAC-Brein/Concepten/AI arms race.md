@@ -22,4 +22,4 @@ afleveringen: 2
 - Alleen de VS kan nu superintelligentie bouwen; China heeft een fractie van de chips en blijft afhankelijk van distillatie (90% van het niveau voor een tiende van de kosten). Als de VS stopt, stopt China ook, dus er is meer tijd dan het lijkt. ⚠️ — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:50:11`
 
 ## Verwant
-[[AI safety]], [[Bioengineering]], [[Manipulation]], [[Trust]], [[Global order]], [[Fiction (shared myths)]], [[Boredom]], [[Universal basic income]], [[Meditation]], [[Immortality]], [[War]], [[Intimacy]], [[Cooperation]], [[History]], [[Free will]]
+[[AI safety]], [[War]], [[Meditation]], [[Intimacy]], [[Trust]], [[Reskilling]], [[Fiction (shared myths)]], [[Intelligence]], [[Free will]], [[Information diet]], [[Boredom]], [[Attention economy]], [[Cooperation]], [[Universal basic income]], [[Inequality]]

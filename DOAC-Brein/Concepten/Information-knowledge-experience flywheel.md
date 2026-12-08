@@ -21,4 +21,4 @@ afleveringen: 1
 - **CIA-leercyclus (educate, exercise, experience)**: Educate: leer de informatie of het framework → Exercise: oefen in een veilige, gecontroleerde ruimte tot het kennis is → Experience: ga erop uit en test het in de echte wereld → Gebruik de nieuwe informatie om opnieuw te leren (flywheel) — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `31:41`
 
 ## Verwant
-[[Sense making]], [[Sales]], [[Windows and doors]], [[Know-like-trust]], [[Conspiracy theory]], [[Social capital]], [[Trauma]], [[Courage]], [[Persuasion]], [[Negotiation]], [[Leadership]], [[Labeling theory]], [[Marketing]], [[Reciprocity]], [[Proxy war]]
+[[Courage]], [[Sense making]], [[Know-like-trust]], [[Leadership]], [[Perception vs perspective]], [[Get quiet]], [[Trauma]], [[Windows and doors]], [[Polarization]], [[Geopolitics]], [[RICE framework]], [[Sales]], [[Four Cs of influence]], [[Mortality]], [[Labeling theory]]

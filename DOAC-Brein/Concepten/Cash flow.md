@@ -38,4 +38,4 @@ afleveringen: 8
 - **Uitgavencheck op papier**: Pak papier, geen spreadsheet → Schrijf alles op dat je de laatste 90 dagen uitgaf → Schrijf al je inkomsten uit je portefeuille op → Vergelijk: geef je meer uit dan je verdient in 30 of 60 dagen? → Pas je uitgaven aan — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `54:22`
 
 ## Verwant
-[[Networking]], [[Trust]], [[Entrepreneurship]], [[Trauma]], [[Forgiveness]], [[Leadership]], [[Communication]], [[Product-market fit]], [[Resilience]], [[Relationships]], [[Delegation]], [[Active listening]], [[Mortgage]], [[Compound interest]], [[Index fund]]
+[[Trust]], [[Networking]], [[Entrepreneurship]], [[Leadership]], [[Product-market fit]], [[Relationships]], [[Trauma]], [[Resilience]], [[Forgiveness]], [[Communication]], [[Delegation]], [[Active listening]], [[Compound interest]], [[Index fund]], [[Mortgage]]

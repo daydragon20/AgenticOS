@@ -194,3 +194,20 @@ Bryan Johnson stelt dat de enige doelstelling van de mensheid in de 21e eeuw 'do
 
 ## Concepten
 [[Longevity]], [[Biological age]], [[Sleep]], [[Heart rate variability]], [[Caloric restriction]], [[Time-restricted eating]], [[NAD]], [[Plasma exchange]], [[Blueprint]], [[AI alignment]], [[Self-violence]], [[Social norms]], [[Depression]], [[Posture]], [[Hair loss]], [[Testosterone]], [[Alcohol]], [[Sugar]], [[Wearable]], [[Mortality]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Koele donkere stille slaapkamer]] *(11 afl.)*
+- [[Alcohol minimaliseren of laten]] *(14 afl.)*
+- [[Suiker weglaten]] *(9 afl.)*
+- [[Elke dag zelfde opstaantijd]] *(9 afl.)*
+- [[Eten op honger en moeheid]] *(8 afl.)*
+- [[Vezels en groentevariatie]] *(7 afl.)*
+- [[Omgeving en vervanging boven wilskracht]] *(5 afl.)*
+- [[Slaap als hefboom]] *(5 afl.)*
+- [[Basisregels slaaphygiëne]] *(3 afl.)*
+- [[Partner betrekken bij beslissingen]] *(3 afl.)*
+- [[Slaapzelfexperimenten]] *(2 afl.)*
+- [[Wearable en dagritme]] *(2 afl.)*
+- [[Sociale agenda beschermt slaap]] *(2 afl.)*
+- [[Haarbehoud-protocol]] *(2 afl.)*

@@ -28,4 +28,4 @@ afleveringen: 2
 - Ontkenning van de naderende dood is een van de ergste uitkomsten: een derde van de hospicepatiënten overlijdt binnen 7 dagen na opname. Kerr noemt dit medische schade omdat het hen agency, tijd en gesprekken ontneemt en de rouw van nabestaanden verergert. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `56:45`
 
 ## Verwant
-[[Acceptance]], [[Grief]], [[Slippage]], [[Marriage]], [[Child support]], [[Uncertainty]], [[Wedding]], [[Substance use]], [[Social comparison]], [[Parenting]], [[Alimony]], [[Gaslighting]], [[Identity]], [[Wealth structuring]], [[Communication]]
+[[Acceptance]], [[Grief]], [[Parenting]], [[Infidelity]], [[Uncertainty]], [[Divorce]], [[Social comparison]], [[Gaslighting]], [[Wedding]], [[Marriage]], [[Prenuptial agreement]], [[Alimony]], [[Wealth structuring]], [[Identity]], [[Substance use]]

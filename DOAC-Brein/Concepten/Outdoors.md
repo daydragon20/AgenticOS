@@ -18,4 +18,4 @@ afleveringen: 1
 - Een paar goede vrienden is beter dan veel vrienden, en een collectieve groep als een veteranenfitnessclub buiten in regen en modder werkt voor hem tegen aanhoudende angst. Hij heeft nooit iemand ontmoet zonder donkere momenten, noch een sterk persoon met een makkelijk verleden. — [[0155 - Bear Grylls Man VS Failure, Anxiety & Imposter Syndrome]] `45:15`
 
 ## Verwant
-[[Comfort zone]], [[Vulnerability]], [[Friendship]], [[Trauma]], [[Adaptability]], [[Gratitude]], [[Cold exposure]], [[Fame]], [[Authenticity]], [[Leadership]], [[Work-life balance]], [[Self-worth]], [[Confidence]], [[Grief]], [[Success]]
+[[Do your best]], [[Adaptability]], [[Leadership]], [[Imposter syndrome]], [[Vulnerability]], [[Success]], [[Work-life balance]], [[Confidence]], [[Comfort zone]], [[Relationships]], [[Authenticity]], [[Faith]], [[Fame]], [[Trauma]], [[Self-worth]]

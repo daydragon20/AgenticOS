@@ -271,3 +271,16 @@ Vroege specialisatie en de 10.000-uurregel geven snel resultaat maar ondermijnen
 
 ## Concepten
 [[Deliberate practice]], [[Match quality]], [[Sampling period]], [[Self-regulated learning]], [[Kind and wicked learning environments]], [[Transfer]], [[Explore-exploit tradeoff]], [[Hot streak]], [[Desirable difficulties]], [[Interleaving]], [[Spaced repetition]], [[Generation effect]], [[Hypercorrection effect]], [[Zeigarnik effect]], [[Task switching]], [[Attention]], [[Range]], [[Cognitive diversity]], [[Analogical thinking]], [[Trainability]], [[Relative age effect]], [[Einstellung effect]], [[Grit]], [[Creativity]], [[Artificial intelligence]], [[Constraints]], [[Openness to experience]], [[Psychological safety]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Zoek nieuwe dingen op]] *(9 afl.)*
+- [[Exploreren en exploiteren (2)]] *(5 afl.)*
+- [[Tegenspraak zoeken]] *(2 afl.)*
+- [[Proberen wat bij je past]] *(3 afl.)*
+- [[Schakelen verhoogt stress]] *(2 afl.)*
+- [[Zelf gokken en concluderen]] *(3 afl.)*
+- [[Gespreide herhaling (2)]] *(2 afl.)*
+- [[Detox van afleiding]] *(2 afl.)*
+- [[Nieuw koppelen aan bekend]] *(2 afl.)*
+- [[Opschrijven wat opkomt]] *(2 afl.)*
+- [[Niet naar oplossing springen]] *(2 afl.)*

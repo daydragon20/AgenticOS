@@ -16,4 +16,4 @@ afleveringen: 1
 - Mensen spiegelen elkaars lichaamstaal, behalve bij een machtsverschil: dan wordt de machtige dominanter en de minder machtige kleiner (complementariteit). Leiders moeten zich bewust zijn dat medewerkers nerveus kunnen zijn en dus open en ontspannen overkomen. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `44:58`
 
 ## Verwant
-[[Facial feedback]], [[Habit]], [[Depression]], [[Trust]], [[Embodied cognition]], [[Negotiation]], [[Bystander intervention]], [[Relaxation response]], [[Nudge]], [[Authenticity]], [[Culture]], [[Leadership]], [[Self-perception theory]], [[Behavioral approach system]], [[Longevity]]
+[[Surge capacity]], [[Behavioral approach system]], [[Upward spiral]], [[Habit]], [[Status]], [[Attraction]], [[Self-perception theory]], [[Stress]], [[Workplace]], [[Trust]], [[Leadership]], [[Public speaking]], [[Sense of power]], [[Imposter syndrome]], [[Posttraumatic stress disorder]]

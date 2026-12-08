@@ -18,4 +18,4 @@ afleveringen: 1
 - Een oorlog tegen terrorisme was volgens Vance niet existentieel zoals WO II voor Groot-Brittannië; leiders moeten eerlijk zijn over wat ze van jongeren vragen, anders is het vertrouwen weg. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `38:36`
 
 ## Verwant
-[[Attachment style]], [[Iraq War]], [[Fatherhood]], [[Surveillance]], [[Meaning]], [[Trust]], [[Gratitude]], [[Childhood trauma]], [[Guilt]], [[Leadership]], [[Christianity]], [[Mystical experience]], [[Automation]], [[Ambition]], [[Humility]]
+[[Parenting]], [[Surveillance]], [[Ambition]], [[Mystical experience]], [[Meaning]], [[Attachment style]], [[Immigration]], [[Trust]], [[Leadership]], [[Self-awareness]], [[Childhood trauma]], [[Christianity]], [[Geopolitics]], [[Predistribution]], [[Fatherhood]]

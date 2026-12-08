@@ -182,3 +182,12 @@ Vader worden verandert het mannelijke brein en lichaam meetbaar: de grijze stof 
 
 ## Concepten
 [[Fatherhood]], [[Gray matter]], [[Mentalizing network]], [[Neuroplasticity]], [[Facultative adaptation]], [[Testosterone]], [[Postpartum depression]], [[Oxytocin]], [[Alloparenting]], [[Maternal gatekeeping]], [[Weaponized incompetence]], [[Conflict resolution]], [[Validation]], [[Relationship satisfaction]], [[Cortisol]], [[Sleep hygiene]], [[Dad bod]], [[Brain age]], [[Paternity uncertainty]], [[Matrescence]], [[Fertility rate]], [[Parental leave]], [[Social support]], [[Monogamy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Als koppel voorbereiden op ouderschap]] *(3 afl.)*
+- [[Niet wachten op perfecte moment]] *(2 afl.)*
+- [[Erbij zijn bij de baby]] *(2 afl.)*
+- [[Baby's en ouders]] *(2 afl.)*
+- [[Voorbereiden op vaderschap]] *(2 afl.)*
+- [[Facultatieve vaderrol]] *(2 afl.)*
+- [[Gul zijn met liefde]] *(2 afl.)*

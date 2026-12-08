@@ -12,4 +12,4 @@ afleveringen: 1
 - Een hond nemen gaf zijn vader een doel, wandelingen en een band met zijn zoon; dieren helpen bij rouw en om het huis uit te komen. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `45:49`
 
 ## Verwant
-[[Supplements]], [[Homeostasis]], [[Burden of proof]], [[Shared decision making]], [[Depression]], [[Trauma]], [[Medication side effects]], [[Advance care planning]], [[Relationship]], [[Mental health stigma]], [[Loneliness]], [[Gut microbiome]], [[End-of-life care]], [[Evidence-based medicine]], [[Empathy]]
+[[Mental health stigma]], [[Parenting]], [[Behavioral activation]], [[Anaphylaxis]], [[Calorie balance]], [[Loneliness]], [[Nicotine]], [[Cognitive behavioral therapy]], [[Misinformation]], [[Lifestyle medicine]], [[Animal studies]], [[Probiotics]], [[Trust in science]], [[Gender bias]], [[Burden of proof]]

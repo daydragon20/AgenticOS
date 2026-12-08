@@ -22,4 +22,4 @@ afleveringen: 1
 - **Onderbrekingen voorkomen**: Sta op bij je punt → Vraag de groep vooraf om vijf minuten ongestoord → Zeg bij een onderbreking dat je later terugkomt op de vraag → Bij een hardnekkige onderbreker: privegesprek — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:42:23`
 
 ## Verwant
-[[Yes and technique]], [[Storytelling]], [[Filler words]], [[Small talk]], [[Volume]], [[Record and review]], [[Tonality]], [[Proxemics]], [[Rate of speech]], [[Rapport]], [[Introversion]], [[Accent]], [[Vocal foundations]], [[Public speaking]], [[Body language]]
+[[Contextual confidence]], [[Executive presence]], [[Volume]], [[Yes and technique]], [[Vocal foundations]], [[Introversion]], [[Public speaking]], [[Rapport]], [[Tonality]], [[Storytelling]], [[Accent]], [[Filler words]], [[Mirroring]], [[Social anxiety]], [[Neutral ears]]

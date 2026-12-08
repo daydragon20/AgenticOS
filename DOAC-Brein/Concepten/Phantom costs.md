@@ -16,4 +16,4 @@ afleveringen: 1
 - Het geloof dat een huis de beste belegging is komt uit decennia van maatschappelijke boodschap. Het 'oma kocht voor 100k en verkocht voor 1 miljoen'-verhaal vergeet onderhoud, inflatie, opportunity cost van de aanbetaling en rente. — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `16:08`
 
 ## Verwant
-[[Automatisering]], [[Emergency fund]], [[Impulsiviteit]], [[Rich life]], [[Carrière & werk]], [[Trader vs investor]], [[Prenup]], [[Opportunity cost]], [[Compound interest]], [[Scarcity of skills]], [[Income growth]], [[Status]], [[Target date fund]], [[Buy vs rent]], [[Diversificatie]]
+[[Compound interest]], [[Status]], [[Buy vs rent]], [[Cryptocurrency]], [[Automatisering]], [[Fees]], [[Prenup]], [[Impulsiviteit]], [[Index fund]], [[Emergency fund]], [[Target date fund]], [[Scarcity of skills]], [[Conscious spending plan]], [[Carrière & werk]], [[Rich life]]

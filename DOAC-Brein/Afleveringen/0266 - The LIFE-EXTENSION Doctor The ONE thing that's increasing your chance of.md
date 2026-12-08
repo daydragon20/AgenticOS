@@ -230,3 +230,23 @@ Attia stelt dat de moderne geneeskunde (Medicine 2.0) wel snelle sterfte (infect
 
 ## Concepten
 [[Medicine 3.0]], [[Healthspan]], [[Lifespan]], [[Fast death vs slow death]], [[Hazard ratio]], [[All-cause mortality]], [[VO2 max]], [[Cardiorespiratory fitness]], [[Muscle mass]], [[Muscle strength]], [[Sarcopenia]], [[Stability]], [[Lipoprotein(a)]], [[ApoB]], [[Atherosclerosis]], [[Insulin resistance]], [[Trauma]], [[Maladaptive behavior]], [[Eulogy virtues]], [[Slaap]], [[Calorierestrictie]], [[Intermittent fasting]], [[Eiwit]], [[Alcohol]], [[Hormoonvervangende therapie]], [[Zone 2 training]], [[Rucking]], [[Comfort crisis]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Basis weekbeweging]] *(16 afl.)*
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Eiwit bij elke maaltijd]] *(10 afl.)*
+- [[Alcohol en slaapapneu schaden slaap]] *(8 afl.)*
+- [[Sterke voeten, minimale schoenen]] *(3 afl.)*
+- [[Water boven frisdrank]] *(3 afl.)*
+- [[Testosteron legt eigen productie stil]] *(4 afl.)*
+- [[Energietekort op jouw manier]] *(2 afl.)*
+- [[Slaap en stress eerst]] *(3 afl.)*
+- [[Geleidelijk overstappen op barefoot]] *(3 afl.)*
+- [[VO2 max meten en trainen]] *(3 afl.)*
+- [[Trainingstijd vastleggen]] *(2 afl.)*
+- [[Zero-drankjes verstoren darm en angst]] *(2 afl.)*
+- [[Vriendelijke innerlijke stem]] *(2 afl.)*
+- [[Eenzijdige diëten schaden gezondheid]] *(2 afl.)*
+- [[Suikerdranken en tandglazuur]] *(2 afl.)*
+- [[Grenzen aan drinken en timing]] *(2 afl.)*
+- [[Rucking met rugzak]] *(2 afl.)*

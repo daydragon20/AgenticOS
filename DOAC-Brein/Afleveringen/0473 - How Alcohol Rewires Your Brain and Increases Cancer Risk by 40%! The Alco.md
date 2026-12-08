@@ -245,3 +245,13 @@ Verslaving is een medische aandoening (gebruik ondanks schade) die vooral door t
 
 ## Concepten
 [[Addiction]], [[Alcohol use disorder]], [[Adverse childhood experiences]], [[Trauma]], [[Social connection]], [[Cancer risk]], [[Alcohol unit]], [[J-shaped curve]], [[Liver disease]], [[Binge drinking]], [[Hangover]], [[Opioid system]], [[Dopamine]], [[Naltrexone]], [[Psilocybin]], [[GLP-1]], [[Motivational interviewing]], [[Craft]], [[Contingency management]], [[Stigma]], [[Person-first language]], [[Rat Park]], [[Recovery]], [[Neuroplasticity]], [[Habit change]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Geen zware maaltijd voor bed]] *(7 afl.)*
+- [[Een verslaafde naaste helpen]] *(8 afl.)*
+- [[Situaties waarin je niet drinkt]] *(5 afl.)*
+- [[Eenzaamheid en vergelijking]] *(4 afl.)*
+- [[Eigen basis en omgeving]] *(3 afl.)*
+- [[Minstens één stabiele volwassene]] *(3 afl.)*
+- [[Structuur boven wilskracht]] *(2 afl.)*
+- [[Praten over verandering]] *(2 afl.)*

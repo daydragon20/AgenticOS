@@ -1,20 +1,42 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 4
 ---
 # Escalation trap
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
+- Papes raamwerk: tactisch succes van bommen verandert de politiek bij vijand en aanvaller, waardoor je steeds verder wordt gezogen (fase 1 bombarderen, 2 regimewisseling, 3 grondtroepen en terugslag). — [[0562 - Are We Trapped In An Unwinnable War With Iran]]
+- Pape's model in vier fasen: Amerikaanse bombardementen en leiderschapsdoding, sterker terugslaand regime, grondoptie, en daarna de keuze tussen grondoorlog of Iran als vierde machtscentrum. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]]
 - Een oorlog waarin elke stap om te ontsnappen (bombardement, blokkade, deal) de dilemma's niet oplost, zodat een leider kiest tussen verlies erkennen of verder escaleren. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]]
 - Een sterke staat valt een zwakkere aan, boekt tactisch succes, maar de zwakkere wint macht (zoals controle over de Straat van Hormuz), waarna de aanvaller zich vernederd voelt en dieper inzet. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]]
 
 ## Advies
+- **Beoordeel een oorlog niet alleen op tactisch succes maar op de politieke gevolgen.** — Tactisch succes zonder strategisch succes leidt in de escalatiefuik. — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `03:09`
+- **Volg troepenbewegingen in plaats van uitspraken om te zien welke kant een conflict opgaat.** — Retoriek en onderhandelingsverhalen zijn onbetrouwbaar; de inzet van strijdkrachten geeft het beste signaal. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `01:13:28`
+- **Sla geen aannames over de oorlog in als 'tijdelijk' of 'snel opgelost'.** — Pape stelt dat de situatie slechter is dan een maand geleden doordat men geen deals nam toen ze nog bereikbaar waren. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `01:35:09`
 - **Pape zou een Amerikaanse president adviseren een meerjarige strategie te bouwen voor een beter machtsevenwicht in de regio, niet een snelle verkiezingsoverwinning.** — De druk op een verkiezingsoverwinning versterkt de escalatiefuik. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:30:13`
 - **Als je een leider of bestuurder bent, erken een verlies vroeg in plaats van het omkeren.** — Elke mislukte poging om het verlies te vermijden verhoogt de inzet. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `1:17:09`
 
 ## Inzichten
+- Bommen raken doelen maar veranderen ook de politiek: bij de vijand en bij de aanvaller. Slimme bommen hebben zo'n 90 procent tactisch succes, maar oorlog gaat over politiek en daarom begint daar de escalatiefuik. — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `03:09`
+- De VS zijn volgens Pape in een zelfgemaakte fuik beland en raken de controle kwijt omdat men sinds juni niet meer weet waar het nucleaire materiaal is; Iran bereidde zich op veerkracht en terugslag voor en wint het escalatiespel. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `07:54`
+- Een nieuwe leider moet geloofwaardig zijn en dus terugslaan, zoals een nieuwe topman een plan nodig heeft; daarom lanceerde Kadhafi na 1986 de aanslag op Pan Am 103 en stuurde Milosevic in 1999 troepen om Kosovaren te verdrijven. — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `18:21`
+- Fase 1 (juni): na de aanvallen op Fordow en Natanz sloeg Iran terug op Israël met vooral raketten en bracht ongeveer 3000 Israëliërs in het ziekenhuis. — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `20:55`
+- Fase 3: een beperkte grondinzet, bijvoorbeeld de 82nd Airborne (zo'n 5000 man) om de ruimte rond Fordow te beheersen. Het zoeken naar het begraven materiaal duurt weken en vraagt langdurige aanwezigheid; olievelden kunnen ook worden ingenomen. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `25:34`
+- Escalatie verloopt als een ratelslag met maanden schijnbare rust ertussen; het feit dat er tussen juni en februari een pauze was, betekent niet dat het voorbij was. — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `27:41`
+- Tactisch succes plus strategisch falen: de aanvaller bereikt zijn doelen maar de vijand houdt wat hij wilde ontnemen, en dat falen weegt in de tijd. — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `29:16`
+- Terugslag nadert het thuisland: ISIS met 30 tot 40 duizend strijders kon aanslagen inspireren (San Bernardino, Parijs); Iran is een staat van 92 miljoen, dus de kans is groot, vooral bij Amerikaanse grondtroepen. In Tsjetsjenië volgde na het doden van Dudajev binnen drie maanden de veel gewelddadiger Basajev. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `33:20`
+- Sinds Vietnam weten tegenstanders dat Amerika's zwakke plek politiek is: maak er een lange oorlog van. Zo wonnen Noord-Vietnam en de Taliban zonder veldslagen te winnen. — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `40:07`
+- Pape acht het waarschijnlijker dan niet dat de VS een beperkte grondinzet doen; verspreid materiaal is genoeg voor een Hiroshima-achtige bom in kleine ruimtes en hoeft niet geminiaturiseerd te worden. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `53:08`
+- Pape geeft 75 procent kans dat de VS grondtroepen inzetten om het verspreide materiaal te vinden; de overige 25 procent geldt als Iran het materiaal zou overdragen of Trump een deal sluit. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `59:55`
+- Hezbollah ontstond een maand na Israëls invasie van Zuid-Libanon in 1982 (78.000 soldaten, 3000 tanks en pantservoertuigen); groepen in een zee van mensen regenereren, waardoor de drang groeit om de bevolking te verdrijven. Gaza is volgens Pape zo in fase 3 beland. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `1:03:06`
+- Trump is volgens Pape een 'chaos kid' die opbloeit in chaos en media; maar in politiek geweld zijn er meer spelers (Israël, Iran) die hem kunnen vastzetten. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `1:09:52`
+- Venezuela bleef bij fase 1: Maduro werd weggenomen, het regime bleef en de olieontwikkeling stokte omdat oliebedrijven niet voor de VS wilden sterven; het toont wat gebeurt als men niet naar fase 2 gaat. ⚠️ — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `1:11:27`
+- Escalatietrap in vier fasen: (1) Amerikaanse bombardementen en leiderschapsdoding laten het regime sterker worden; (2) horizontale escalatie met afsluiting van Hormuz; (3) grondoptie om de Straat terug te nemen; (4) Iran als vierde machtscentrum. Na 40 dagen staan ze bij de keuze tussen fase 3 en fase 4. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `15:05`
+- Pape's voorspellingen zijn bewust beperkt tot 2-4 weken vooruit, omdat dat de grens is waarop oorlogsrisico stabiel in te schatten is; verder vooruit voorspellen noemt hij gokken. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `16:07`
+- Het staakt-het-vuren is de botsing van fase 3 en 4: er is geen terug naar 27 februari, en Iran geeft geen macht op. In de geschiedenis zag Pape nooit een land vrijwillig zijn machtspositie opgeven, ook de VS niet na 1945. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `52:42`
 - Het regime in Iran overleefde de openingsaanvallen (leider en ±137 topfiguren gedood) omdat luchtmacht alleen volgens Pape's modelwerk in de geschiedenis nooit een regime heeft laten vallen. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `03:06`
 - Het akkoord werd binnen 48 uur ondermijnd door de VS (raamakkoord in Libanon dat Israëlische aanwezigheid vastlegt, routes langs Iran door Hormuz zonder coördinatie, voorwaarden aan bevroren tegoeden). Daarop begon Iran weer te schieten. — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `16:05`
 - De keuze: een wereldwijde economische crisis riskeren, of Iran controle over Hormuz laten houden (en daarmee een precedent voor andere zee-engtes en niet-statelijke actoren scheppen). — [[0600 - URGENT UPDATE - Iran War Expert 70% Chance US Sends Troops To Iran THIS W]] `36:53`
@@ -33,5 +55,8 @@ afleveringen: 2
 - Leiders nemen dramatische risico's als ze aan de verliezende kant staan. — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `49:35`
 - Poetin zit zelf in een escalatiefuik: capitulatie betekent een vernedering en voor autoritaire leiders die grote oorlogen verliezen vaak de dood; daarom richt hij zich op energiecentrales in Kyiv, Charkiv en Odessa voor een donkere winter. ⚠️ — [[0630 - Iran War Expert If This Escalation Continues, 2027 Will Be Devastating!]] `50:08`
 
+## Protocollen
+- **De drie fasen van de escalatiefuik**: Fase 1: tactisch succes door bombardement van de nucleaire sites, maar het materiaal is niet gevonden en Iran slaat terug op Israël. → Fase 2: regimewisseling en horizontale escalatie: Iran slaat met drones op Golfstaten om de coalitie en bases weg te krijgen. → Fase 3: grondinzet om het materiaal te zoeken, met terugslag tot in het thuisland (aanslagen) en een langdurige aanwezigheid. — [[0562 - Are We Trapped In An Unwinnable War With Iran]] `20:55`
+
 ## Verwant
-[[Strait of Hormuz]], [[Suicide terrorism]], [[Air power]], [[Midterm elections]], [[War powers]], [[Strategic Petroleum Reserve]], [[Balance of power]], [[Refining capacity]], [[Military occupation]], [[Regional hegemon]], [[Geopolitics]], [[Domestic political violence]], [[Asymmetric warfare]], [[Oil supply shock]], [[Cyber warfare]]
+[[Strait of Hormuz]], [[Air power]], [[Suicide terrorism]], [[Horizontal escalation]], [[Sunk cost]], [[Political violence]], [[Oil supply shock]], [[Balance of power]], [[Midterm elections]], [[Nuclear proliferation]], [[Intelligence]], [[Escalation of commitment]], [[Enriched uranium]], [[Regime change]], [[Adaptive systems]]

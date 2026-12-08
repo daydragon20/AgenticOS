@@ -24,4 +24,4 @@ afleveringen: 2
 - Weinig kater betekent niet minder schade: mensen die alcohol snel afbreken of weinig merken lopen nog steeds risico op lever-, kanker-, hart- en slokdarmschade. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `50:12`
 
 ## Verwant
-[[Trauma]], [[Adverse childhood experiences]], [[Addiction]], [[Attachment style]], [[Alcohol]], [[Breathwork]], [[Strength training]], [[Detoxification]], [[Endocrine disruptor]], [[Morning light]], [[Hormone replacement therapy]], [[Behavior change]], [[Testosterone]], [[Sugar]], [[Women's health gap]]
+[[Trauma]], [[Adverse childhood experiences]], [[Addiction]], [[Sexual response]], [[Meditation]], [[Menopause]], [[Stress]], [[Women's health gap]], [[Attachment style]], [[Autonomic nervous system]], [[Precision medicine]], [[Homocysteine]], [[Testosterone]], [[Insulin resistance]], [[Methylation]]

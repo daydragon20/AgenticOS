@@ -15,4 +15,4 @@ afleveringen: 1
 - Creatine helpt indirect bij vetverlies: door meer vetvrije massa en een betere stofwisseling, niet door een direct vetverbrandend effect. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `1:02:52`
 
 ## Verwant
-[[Resistance training]], [[Sarcopenia]], [[Creatinine]], [[Microdosing]], [[Creatine monohydrate]], [[ATP]], [[Depression]], [[Vegetarian diet]], [[Rehabilitation]], [[Brain bioenergetics]], [[Protein]], [[Bone density]], [[Aging]], [[Kidney function]], [[Sleep deprivation]]
+[[Menopause]], [[Creatine]], [[Microdosing]], [[Bone density]], [[Inflammation]], [[Vegetarian diet]], [[Loading phase]], [[Concussion]], [[ATP]], [[Aging]], [[Resistance training]], [[Creatinine]], [[Alzheimer's disease]], [[Protein]], [[Brain bioenergetics]]

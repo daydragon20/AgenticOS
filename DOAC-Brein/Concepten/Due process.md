@@ -10,4 +10,4 @@ afleveringen: 1
 - Onafhankelijke beoordeling voordat je iemand straft; door Syed verdedigd als hoeksteen van de rechtsstaat. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]]
 
 ## Verwant
-[[Hedonic adaptation]], [[Conformity]], [[Initiative]], [[Wisdom of the crowd]], [[Echo chamber]], [[Habit]], [[Personal brand]], [[Meaning]], [[Complacency]], [[Career]], [[Hierarchy]], [[Social connection]], [[Skill acquisition]], [[Proactivity]], [[Fame]]
+[[Parenting]], [[Complex problems]], [[Skill acquisition]], [[Habit]], [[Career]], [[Meaning]], [[Disruption]], [[Bias]], [[Collective intelligence]], [[Hypothesis testing]], [[Motivation]], [[Leadership]], [[Public speaking]], [[Innovation]], [[Social connection]]

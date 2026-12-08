@@ -203,3 +203,15 @@ Simon vertelt openhartig dat hij zich eenzaam voelt en gebruikt dat om te laten 
 
 ## Concepten
 [[Loneliness]], [[Mental fitness]], [[Holding space]], [[Emotional suppression]], [[Vulnerability]], [[Co-creation]], [[Accountability]], [[Victimhood]], [[Feedback]], [[Dating apps]], [[Relationship compatibility]], [[ADHD]], [[Servant leadership]], [[Trust]], [[Meditation]], [[Balance]], [[Quarter-life crisis]], [[Purpose]], [[Infinite game]], [[Contempt]], [[Oxytocin]], [[Context]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Omgaan met ADHD]] *(10 afl.)*
+- [[Gevoelens voelen niet onderdrukken]] *(6 afl.)*
+- [[Verwarring tussen ouder en kind]] *(4 afl.)*
+- [[Apps plus echte ontmoetingen]] *(5 afl.)*
+- [[Delen hoe je je echt voelt]] *(5 afl.)*
+- [[Bel een vriend bij nood]] *(2 afl.)*
+- [[Partner niet straffen of misleiden]] *(2 afl.)*
+- [[Ruimte houden voor een vriend]] *(2 afl.)*
+- [[Extreem luisteren]] *(2 afl.)*
+- [[Checklist en lage zelfwaarde]] *(2 afl.)*

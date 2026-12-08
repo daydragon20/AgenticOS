@@ -150,3 +150,16 @@ Gabby Logan vertelt hoe de plotselinge dood van haar broer Daniel (hartstilstand
 
 ## Concepten
 [[Grief]], [[Trauma]], [[Avoidance]], [[Therapy]], [[Self-esteem]], [[Parenting]], [[Masculinity]], [[Mental health]], [[Alcohol]], [[Resilience]], [[Imposter syndrome]], [[Hard work]], [[Networking]], [[Menopause]], [[Hormone replacement therapy]], [[Prostate cancer]], [[Midlife crisis]], [[Marriage]], [[Communication]], [[Diversity]], [[Cardiac arrest]], [[Purpose]], [[Spontaneity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Situaties waarin je niet drinkt]] *(5 afl.)*
+- [[Hormoontherapie vroeg bespreken]] *(6 afl.)*
+- [[Perfectie bestaat niet]] *(4 afl.)*
+- [[Hulp na groot verlies]] *(4 afl.)*
+- [[Kwetsbaarheid en open gesprek]] *(2 afl.)*
+- [[Rouw laat zich niet versnellen]] *(3 afl.)*
+- [[Ruzie meteen bespreken]] *(2 afl.)*
+- [[Bellen in plaats van wegduiken]] *(2 afl.)*
+- [[Zelfvertrouwen en vrijheid]] *(2 afl.)*
+- [[Niet wachten op de ramp]] *(2 afl.)*
+- [[Relatie verrassend houden]] *(2 afl.)*

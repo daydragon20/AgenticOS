@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 20
 ---
 # Testosterone
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hormoon voor motivatie, spier en libido; bij vrouwen piekt het rond de ovulatie. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
@@ -21,6 +21,9 @@ afleveringen: 17
 - Hormoon van vitaliteit bij mannen en vrouwen; bij vrouwen het meest voorkomende hormoon in het lichaam, zij zijn er erg gevoelig voor. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
 - Hormoon dat in de populatie daalt, vooral door meer lichaamsvet en slechtere slaap. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]
 - Daalt bij langdurige relatie en vaderschap (tot ongeveer 30%), wat binding en zorgmotivatie ondersteunt. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
+- Mannelijk hormoon dat helpt visceraal vet te verbranden en spieren op te bouwen; daalt met leeftijd, slaaptekort en hormoonverstorende stoffen. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]]
+- Hormoon dat bij mannen spierbehoud ondersteunt maar vruchtbaarheid uitschakelt; Tatem controleert dit eerst bij klachten over energie en libido. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]]
+- Hormoon van verlangen, spieren, botten en energie; meer is niet altijd beter, receptoren raken verzadigd. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]]
 - Geen mannelijk hormoon; ook vrouwen maken het, het daalt al in de dertig en helpt libido, opwinding, orgasme en lichaamsbeeld. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - Testosteron daalt bij betrokken vaders gemiddeld zo'n 25%; een middenwaarde die kan meebewegen blijkt het gunstigst. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 
@@ -38,6 +41,9 @@ afleveringen: 17
 - **Laat testosteron meten als je depressief bent of klachten hebt, en overweeg behandeling bij klachten plus laag gehalte.** — Lage testosteron hangt samen met depressie, hartaanval, diabetes en botbreuken. — [[0427 - Sex & Infertility Expert You Need To Grow Your Sex Span! This Is Killing]] `1:13:51`
 - **Laat bij hoog cortisol je testosteron niet los van je cortisol; pak eerst cortisol aan.** — Wie veel cortisol maakt, maakt minder testosteron. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `50:13`
 - **Bescherm je slaapkwaliteit en slaap genoeg.** — Slaap stuurt hormonen, testosteron en insulinegevoeligheid aan. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `20:52`
+- **Begin niet bij 'welk peptide heb ik nodig' maar bij je probleem, en laat eerst je testosteron controleren bij klachten over energie en libido.** — Je loopt ook niet een bouwmarkt binnen met de vraag welk gereedschap je nodig hebt zonder te zeggen wat je wilt bouwen. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `49:46`
+- **Behoud spiermassa terwijl je afvalt met GLP-1: blijf weerstandstraining doen.** — Bij een groot calorietekort breekt het lichaam ook spier af, en spier is het metabool belangrijkste weefsel. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `43:36`
+- **Laat je zaad testen.** — Het is een biomarker voor algemene gezondheid en sterfterisico. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `01:25:05`
 - **Overweeg testosteron als je libido, opwinding en orgasme zijn gedaald.** — Testosteron daalt al in de dertig en helpt bij libido, opwinding, orgasme, tevredenheid en lichaamsbeeld. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `19:07`
 - **Bespreek andere anticonceptie als de pil je libido of seks verslechtert.** — De pil laat de eierstokken stilvallen en verlaagt testosteron. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `14:25`
 - **Bescherm slaap, beweging en sociaal contact in plaats van testosteron te willen optimaliseren.** — Dat verlaagt het risico op problemen veel beter dan jagen op een hormoonwaarde. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `15:03`
@@ -99,6 +105,22 @@ afleveringen: 17
 - Testosteron wordt gekoppeld aan succes bij mannen omdat het competitief maakt; een brede bovenbouw met smalle taille toont fitheid, geen buikvet en bescherm-/voorzieningsvermogen. ⚠️ — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `20:06`
 - Bij vaderschap daalt testosteron met tot ongeveer 30% (en al bij een langdurige relatie), omdat hoog testosteron bindingshormonen blokkeert en je focus op het gezin moet verleggen. Mannen met lager testosteron reageren zorgzamer op een huilende baby. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `53:03`
 - Testosteron blijft laag zolang je contact met je kind houdt (ook zonder samenwonen); bij verlies van contact stijgt het weer. Het is geen mannelijk-hormoon-met-grote-fysieke-impact. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `57:11`
+- Oestrogeen stuurt vetopslag naar heupen en billen in plaats van rond organen; bij daling in de peri-menopauze gaat vet binnen korte tijd naar de buik. Testosteron helpt visceraal vet te verbranden, dus de daling met leeftijd draagt bij bij mannen. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `13:24`
+- Mannelijk testosteron daalde volgens een aangehaald cijfer tot 20% in twintig jaar. Naast slaap, suiker en zink- en magnesiumtekort noemt de gast hormoonverstorende stoffen uit plastic als grote speler. ⚠️ — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `40:51`
+- De drie hoofdverstoorders zijn BPA, ftalaten en PFAS. BPA bootst oestrogeen na of blokkeert het en bindt aan androgeenreceptoren; ftalaten verstoren de testosteronproductie in de testes; PFAS raken schildklier en eierstokken en versnellen de menopauze met 1-2 jaar. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `42:24`
+- Ftalaten zitten in pvc, voedselverpakkingen en cosmetica, zijn vetoplosbaar en trekken in vette producten zoals kaas en vlees; ze verlagen testosteron en schaden spermakwaliteit, aantal en beweeglijkheid. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `45:59`
+- Bij snel afvallen met GLP-1 gaat het lichaam in catabolisme en breekt het ook spier af; spier is het metabool belangrijkste weefsel. Weerstandstraining met testosteron is nu de beste manier om spier te behouden, maar dat past niet bij mannen met kinderwens, want testosteron schakelt vruchtbaarheid uit. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `43:36`
+- Zware krachttraining van grote spiergroepen verhoogt testosteron bij regelmatig volhouden, en spierbehoud maakt erectiele disfunctie veel minder waarschijnlijk, ook voor verlangen en tevredenheid. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `22:34`
+- Chronische stress houdt cortisol hoog, dempt testosteron en houdt je in de sympathische stand zodat seks mentaal en lichamelijk niet lukt. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `41:14`
+- Slaaptekort tast hormonen aan: een week van 5 in plaats van 8 uur slaap verlaagt testosteron met 15 procent, zo veel als ongeveer 10 jaar veroudering. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `43:17`
+- Lage testosteron geeft vage klachten: vermoeidheid, hersenmist, somberheid, laag verlangen, erectieproblemen, meer vet en minder spier; receptoren zitten overal. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `44:18`
+- Het oplossen van slaapapneu kan testosteron met tot 200 ng/dL verhogen. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `44:50`
+- Het gemiddelde testosteronniveau daalde van rond 600 (late jaren 90) naar rond 450 (2015), ongeveer 25 procent, door hormoonverstorende stoffen, obesitas, diabetes en ultrabewerkt voedsel. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `01:09:06`
+- Een hoger testosteron is niet per se beter: gevoeligheid van receptoren verschilt (CAG-repeats), dus iemand van 500 kan prima zijn terwijl een ander met 900 normaal is; richt je op klachten, niet op een getal. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `01:11:10`
+- Te hoge testosteron (rond 1800 of meer) verdikt het bloed, kan hartspier verstijven en geeft acne en agressie; zodra receptoren verzadigd zijn helpt meer niet meer voor hersenen, botten of seks, alleen voor spiermassa. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `01:12:14`
+- Testosteron wordt deels omgezet in oestradiol, dat belangrijk is voor de botten; laag testosteron geeft dus ook osteoporose- en breukrisico. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `01:14:16`
+- Testosteron daalt gemiddeld ongeveer 1 procent per jaar; gezonde mensen worden er zelden hypogonadaal van, maar stress, slechte slaap en chemicaliën versnellen dat. Van de 20-40 procent mannen met lage waarden wordt maar zo'n 2 procent behandeld. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `01:17:52`
+- Zaadkwaliteit is een gezondheidsmarker: slechte zaadparameters gaan samen met hogere sterfte en een jongere sterfleeftijd, dosisafhankelijk. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `01:25:05`
 - Testosteron is geen mannelijk hormoon: vrouwen maken het en het daalt al in de dertig, niet pas bij de menopauze. Dat verklaart waarom libido, opwinding en zwelling van de clitoris rond 35 al kunnen afnemen. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `12:22`
 - De anticonceptiepil bevat zoveel kunsthormonen dat de eierstokken stilvallen en geen eigen estrogeen, progesteron en testosteron maken; daardoor kan testosteron dalen en libido of seksuele pijn ontstaan bij een deel van de gebruiksters. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `15:27`
 - Er is wereldwijde consensus dat testosteron helpt bij libido na de menopauze en er is ook data bij perimenopauze; het helpt ook bij opwinding, orgasme, tevredenheid en lichaamsbeeld. Het effect duurt 3 tot 6 maanden voordat het 'klikt'. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `18:37`
@@ -115,4 +137,4 @@ afleveringen: 17
 - **Hormoontherapie stap voor stap (voorbeeldpatient)**: Start met vaginale hormonen bij droogte, pijn, UTI's → Voeg bij opvliegers, nachtzweet en botverlies estrogeen toe, met progesteron 's avonds als je een baarmoeder hebt → Voeg bij aanhoudend laag libido testosteron toe; verwacht 4-6 maanden voor effect → Controleer botdichtheid en bespreek gedeeld besluit — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `41:21`
 
 ## Verwant
-[[Sleep]], [[Dopamine]], [[Insulin resistance]], [[Estrogen]], [[Menopause]], [[Cortisol]], [[Hormone replacement therapy]], [[Intermittent fasting]], [[Longevity]], [[Strength training]], [[Pornography]], [[Vitamin D]], [[Perimenopause]], [[Circadian rhythm]], [[Alcohol]]
+[[Sleep]], [[Insulin resistance]], [[Menopause]], [[Dopamine]], [[Estrogen]], [[Intermittent fasting]], [[Cortisol]], [[Pornography]], [[Hormone replacement therapy]], [[Vitamin D]], [[Circadian rhythm]], [[Longevity]], [[Protein]], [[Strength training]], [[Stress]]

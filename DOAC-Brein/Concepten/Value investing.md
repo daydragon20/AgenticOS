@@ -10,4 +10,4 @@ afleveringen: 1
 - Beleggen in aandelen die goedkoop lijken; Grantham was pionier met value en small cap. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 
 ## Verwant
-[[Endocrine disruptor]], [[AI alignment]], [[Emerging markets]], [[Sperm count]], [[Economic inequality]], [[Market efficiency]], [[Momentum]], [[Diversification]], [[Pesticide]], [[Microplastics]], [[Career risk]], [[Tragedy of the commons]], [[Social media]], [[Birth rate]], [[Social contract]]
+[[Microplastics]], [[Cryptocurrency]], [[AI alignment]], [[Diversification]], [[Bond]], [[Real estate]], [[Extrapolation]], [[Career risk]], [[Asset bubble]], [[Economic inequality]], [[Social media]], [[Artificial intelligence]], [[Social contract]], [[Fertility]], [[Resilience]]

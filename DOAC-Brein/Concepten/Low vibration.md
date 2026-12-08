@@ -17,4 +17,4 @@ afleveringen: 1
 - Persoonlijke zaken en drama horen niet bij het werk; wie steeds over zichzelf praat neemt van anderen. Een medewerker met slechte prestaties tast het team aan. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:04:12`
 
 ## Verwant
-[[Manipulation]], [[Acceptance]], [[Friendship]], [[Cognitive load]], [[Fear-based decision making]], [[Career]], [[Adaptability]], [[Procrastination]], [[Trust]], [[Psychological reactance]], [[Security]], [[Authenticity]], [[Leadership]], [[Paralinguistics]], [[Abuse]]
+[[Predators]], [[Abuse]], [[Career]], [[Boundaries]], [[Exposure therapy]], [[Paralinguistics]], [[Security]], [[Adaptability]], [[Trust]], [[Leadership]], [[Interrogation]], [[Perspective]], [[Confidence]], [[Self-regulation]], [[Relationships]]

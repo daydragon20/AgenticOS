@@ -24,4 +24,4 @@ afleveringen: 2
 - **Beleidsstap: laat jongens en mannen zien dat ze gezien worden**: Erken publiekelijk het probleem en toon empathie → Zeg dat we doorgaan met vrouwen en meisjes steunen → Voer een gezondheidsstrategie voor mannen in → Werf meer mannelijke leraren → Financier geestelijke zorg voor mannen — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:55:03`
 
 ## Verwant
-[[Risk taking]], [[Storytelling]], [[Bhagavad Gita]], [[Hustle culture]], [[Career]], [[Childcare]], [[Leadership]], [[Systemic change]], [[Hiring]], [[Boundaries]], [[Burn-out]], [[Failure]], [[Paid leave]], [[Social entrepreneurship]], [[Imposter syndrome]]
+[[Career]], [[Boundaries]], [[Childcare]], [[Burn-out]], [[Systemic change]], [[Leadership]], [[Imposter syndrome]], [[Risk taking]], [[Representation]], [[Bhagavad Gita]], [[Failure]], [[Storytelling]], [[Hiring]], [[Paid leave]], [[Hustle culture]]

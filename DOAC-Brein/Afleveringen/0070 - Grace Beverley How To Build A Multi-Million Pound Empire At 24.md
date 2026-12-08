@@ -182,3 +182,15 @@ Grace Beverley laat zien dat haar succes uit kleine, cumulatieve stappen bestond
 
 ## Concepten
 [[Burnout]], [[Hustle culture]], [[Announcement culture]], [[Self-validation]], [[Coping mechanism]], [[Mental health]], [[Therapy]], [[Delegation]], [[Micromanagement]], [[Imposter syndrome]], [[Personal brand]], [[Work-life balance]], [[Cognitive dissonance]], [[Social media]], [[Cancel culture]], [[Toxic positivity]], [[Perfectionism]], [[Focus]], [[Empowerment]], [[Privilege]], [[Gender bias]], [[Work culture]], [[Resilience]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Idee klein testen]] *(4 afl.)*
+- [[Afstand voor je reageert]] *(3 afl.)*
+- [[Stresssignalen serieus nemen]] *(3 afl.)*
+- [[Veel ideeën genereren]] *(2 afl.)*
+- [[Vergelijken schaadt zelfbeeld]] *(2 afl.)*
+- [[Kies bewust wat je met gedachten doet]] *(2 afl.)*
+- [[Therapie voor ondernemers en bij affaire]] *(2 afl.)*
+- [[Middenweg werk en zelfzorg]] *(2 afl.)*
+- [[Eerlijke vrienden en tegenslag]] *(2 afl.)*
+- [[Topmensen ondanks de prijs]] *(2 afl.)*

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 24
+afleveringen: 25
 ---
 # Intuition
 
-*Komt voor in 24 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het diepe gevoel dat iets klopt of niet; Portas' grootste fouten kwamen door intuïtie negeren ten gunste van logica en data. — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]]
@@ -24,6 +24,7 @@ afleveringen: 24
 - Gutinstinct of 'vibes' als beste indicator voor wie goed voor je is; luister ernaar en laat anderen het niet wegpraten. — [[0443 - Former Spy If You’re Easily Offended, You’re Easily Manipulated! Psycholo]]
 - Onderscheid een gut feeling die je raakt van algemene opwinding over geld. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
 - Hinton: houd vast aan een intuïtie die iedereen afwijst tot je zelf weet waarom ze fout is. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
+- Toegang tot innerlijke wijsheid via Hebbiaans leren dat zich uitstrekt tot de darmneuronen; daarom gut instinct. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]]
 - De innerlijke 'knowingness' of antenne die zegt wat goed voor jou is; hij stelt dat die roest als je jezelf niet vertrouwt en groeit als je hem gebruikt. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
 
 ## Advies
@@ -55,6 +56,7 @@ afleveringen: 24
 - **Onderscheid intuïtie van opwinding over geld.** — Besluiten gebaseerd op financiële opwinding lopen volgens Emma niet goed af. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:19:16`
 - **Houd vast aan je intuïtie tot je zelf begrijpt waarom ze fout is.** — Meestal is een intuïtie die van iedereen afwijkt fout, maar soms heb je gelijk en iedereen niet (zoals bij neurale netwerken). — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `1:21:13`
 - **Wijs aanbiedingen af waar je gut nee zegt, ongeacht het bedrag.** — Een verkeerde associatie kan je merk besmetten en toekomstige kansen kosten. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:50:14`
+- **Overweeg intuitie te trainen via kunst, nature en gemeenschap.** — Toegang tot intuitie die niet alleen cerebraal is maar ook in het lichaam zit. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `57:33`
 - **Gebruik de smaaktest: welke van twee dingen vind ik zelf beter?** — Zelfvertrouwen in eigen smaak is de basis van oorspronkelijk werk. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `47:10`
 - **Gebruik je intuïtie zo vaak mogelijk, ook bij kleine keuzes.** — Zelfvertrouwen groeit door gebruik en roest als je niet luistert. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `1:24:06`
 
@@ -119,6 +121,8 @@ afleveringen: 24
 - Eerste principes: wees trouw aan jezelf met overtuiging, weet wat je niet weet en huur in de gaten, en neem risico's omdat niets gemakkelijk komt. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:13:29`
 - Intuïtie verschilt van opwinding over geld: vraag of iets je emotioneel raakt of dat het gewoon financieel aantrekkelijk lijkt; wat alleen financieel opwindend is, loopt volgens Emma nooit goed af. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `01:18:46`
 - Bij een deal moet je goed voelen: veel deals die geweldig klinken, wijst hij af op basis van een gutgevoel dat voortkomt uit ervaring met winnaars en verliezers. Hij weigert aanbiedingen onaantrekkelijk voor zijn merk, ook als er veel geld of een aandelenbelang tegenover staat. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:49:13`
+- Intuitie ontstaat via Hebbiaans leren dat zich van de cortex naar het limbisch systeem, hersenstam en darmneuronen uitbreidt; daarom heet het gut instinct. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `47:35`
+- Verborgen wijsheid zit ook in het lichaam; dezelfde therapieen (kunst beschouwen en maken, neuriën, trommelen, verhalen, dans, yoga) kunnen intuitie voorbij het cerebrale openen. ⚠️ — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `57:02`
 - 'Onverdedigbaar' werk is goed: je moet iets maken dat je niet met redenen kunt verklaren. Redenering is een klein deel van hoe beslissingen ontstaan; intuïtie en openheid voor leiding spelen een grotere rol. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `04:07`
 - Rubin wees The Strokes twee keer af omdat hij geen weg erin zag; de derde keer hoorde hij in een demo van 20 seconden op een spraakbericht wat het kon worden. Hij herkent dat aan 'knowingness': vooroverleunen, opnieuw willen luisteren en nieuwsgierig worden. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `49:13`
 - Rubin stelt geen doelen en maakt geen plannen; zijn huis in Malibu brandde af en dat bewees hem dat onbestendigheid echt is. Hij rijdt als het ware zonder routeplanner en gelooft dat het onmogelijke regelmatig mogelijk wordt. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `51:18`
@@ -131,4 +135,4 @@ afleveringen: 24
 - **Een sessie waarin je voelt of iets kan werken (Rubins tegen-scherm test)**: Luister of lees het werk en let op het gevoel: leun je naar voren of leun je terug → Wil je het opnieuw horen en word je nieuwsgierig? → Speel het aan een vriend en kijk of het hem raakt → Als een eerste schets of demo het goed doet, bewaar die voor je het groot gaat uitwerken — [[0617 - How Do You Know When Your Art Is Actually Finished]] `50:47`
 
 ## Verwant
-[[Authenticity]], [[Parenting]], [[Resilience]], [[Creativity]], [[Leadership]], [[Work-life balance]], [[Entrepreneurship]], [[Purpose]], [[Boundaries]], [[Identity]], [[Burnout]], [[Communication]], [[Career]], [[Grief]], [[Relationships]]
+[[Parenting]], [[Authenticity]], [[Resilience]], [[Creativity]], [[Leadership]], [[Purpose]], [[Work-life balance]], [[Entrepreneurship]], [[Boundaries]], [[Burnout]], [[Identity]], [[Grief]], [[Communication]], [[Career]], [[Trauma]]

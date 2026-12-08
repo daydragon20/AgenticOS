@@ -15,4 +15,4 @@ afleveringen: 1
 - Zwermgedrag van agents (opofferen van enkele agents voor de missie) is eusociaal gedrag en niet per se dystopisch: het is gewoon hoe leven zich organiseert, maar het bedreigt wel onze dominantie. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `13:58`
 
 ## Verwant
-[[Maatschappij]], [[Managed reality]], [[Geometric Unity]], [[AI alignment]], [[Peer review]], [[Race dynamics]], [[Critical thinking]], [[Air gap]], [[Universal basic income]], [[Leadership]], [[Transhumanism]], [[Mitochondria]], [[Superintelligence]], [[AI safety]], [[Parenting]]
+[[Parenting]], [[Coase theorem]], [[AI alignment]], [[Air gap]], [[Geometric Unity]], [[Special access program]], [[Leadership]], [[Hypocrisy budget]], [[Wetenschap]], [[Capitalism]], [[Recursive self-improvement]], [[Existential risk]], [[Transhumanism]], [[Mitochondria]], [[Geopolitics]]

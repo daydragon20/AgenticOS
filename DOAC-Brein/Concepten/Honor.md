@@ -18,4 +18,4 @@ afleveringen: 1
 - Eer is niet handig maar moeilijk: je doet wat je beloofde. Liegen of verklikken ziet hij als onhonoreerbaar. — [[0192 - Dame Dash The Man That DISCOVERED & Built Jay-z & Kanye West!]] `54:26`
 
 ## Verwant
-[[Education]], [[Trauma]], [[Trust]], [[Leadership]], [[Ownership]], [[Independence]], [[Financial literacy]], [[Negativity]], [[Branding]], [[Hiring]], [[Parenting]], [[Focus]], [[Grief]], [[Therapy]], [[Art]]
+[[Parenting]], [[Branding]], [[Independence]], [[Money]], [[Trust]], [[Leadership]], [[Ownership]], [[Visualization]], [[Trauma]], [[Fatherhood]], [[Therapy]], [[Financial literacy]], [[Racism]], [[Negativity]], [[Focus]]

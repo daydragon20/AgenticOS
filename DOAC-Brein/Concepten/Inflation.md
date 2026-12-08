@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 14
 ---
 # Inflation
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Geldprintende overheden devalueren tegelijk alle grote valuta; cash is volgens hem de gevaarlijkste asset class voor tien jaar. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]]
@@ -13,6 +13,9 @@ afleveringen: 10
 - Kisin: het dagelijkse kostenniveau stijgt sterker dan de officiële cijfers laten zien. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]]
 - Priestley noemt schuld en geldcreatie als bron van waardevermindering; prijzen van voedsel en energie stijgen. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]]
 - Prijsstijging waardoor geld op een bankrekening met bijna geen rente in koopkracht verliest, zoals 3 procent inflatie bij 0,1 tot 0,5 procent rente. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
+- Door geldcreatie om begrotingstekorten te financieren daalt de waarde van geld; de gast stelt dat de geldhoeveelheid veel sneller groeide dan woningen en voedsel. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]]
+- Hogere olieprijzen drijven inflatie en rente op. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]]
+- Geld onder het matras verliest koopkracht: bij 3 procent halveert 20 jaar contant geld. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]]
 - Cash verliest door inflatie (± 3,5-4%) koopkracht; belast rendement over de lange termijn slecht. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 - Geld verliest koopkracht; Saylor rekent op ca. 7% per jaar voor de dollar, waardoor je bezit ten opzichte van schaarse gewilde activa kleiner wordt. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]]
 - Prijsstijging doordat de Federal Reserve schuld koopt en nieuwe dollars schept om overheidsuitgaven te financieren. — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]]
@@ -21,6 +24,8 @@ afleveringen: 10
 - **Behoud tactisch cash maar vermijd strategisch cash.** — Hij verwacht dat alle grote valuta's worden gedevalueerd. — [[0073 - A Billionaire’s Guide To Healing Your Mind And Extending Your Life - Chri]] `1:37:40`
 - **Zoek naar rijkdom als cash flow uit assets die je uitgaven overtreft, en reken je getal uit.** — Dit is een doel dat al vroeger bereikbaar is dan een pensioenleeftijd. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `2:04:01`
 - **Beleg in plaats van alleen te sparen op een bankrekening.** — Geld op de bank is een gegarandeerd verlies door inflatie. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:48:22`
+- **Sla geen aannames over de oorlog in als 'tijdelijk' of 'snel opgelost'.** — Pape stelt dat de situatie slechter is dan een maand geleden doordat men geen deals nam toen ze nog bereikbaar waren. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `01:35:09`
+- **Vermijd contant geld voor langetermijn en let op fees.** — Inflatie en fees eten rendement op. — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `01:09:20`
 - **Laat geen groot deel van je geld in cash staan.** — Inflatie van ± 3,5-4% per jaar en belasting maken cash tot slechtste lange-termijnbelegging. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `18:23`
 - **Spaar niet in valuta; koop schaarse, gewilde kapitaalactiva die robots en fabrieken niet oneindig kunnen maken.** — Valuta verliest ~7% of meer per jaar; kapitaalactiva bewaren koopkracht. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `16:35`
 
@@ -36,6 +41,15 @@ afleveringen: 10
 - Galloway verwacht dat tarieven, strenge immigratie en deficitaire uitgaven inflatoir werken; hij ziet de rente op tienjarige staatsobligaties als de 'volwassene' die dat zal begrenzen. ⚠️ — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]] `13:03`
 - Wie vooral spaart of alles uitgeeft doet het volgens de gasten fout: de gemiddelde bankrekening betaalt 0,1 tot 0,5 procent bij ongeveer 3 procent inflatie, wat bij een miljoen op de bank 25.000 aan koopkrachtverlies per jaar betekent. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:48:22`
 - Bedrijven met grote kasreserves verliezen koopkracht; Pal vindt dat zelfs Microsoft met cash en 3,5 procent rendement dom handelt omdat overnames, vastgoed en terugkopen door geldontwaarding duurder worden. Houd wel liquiditeit voor noodgevallen. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:49:25`
+- Geldhoeveelheid in Canada verdubbelde in tien jaar (1,4 naar 2,8 biljoen) tegen 13% meer woningen; hij noemt dit de reden dat dingen duurder worden, en het Cantillon-effect zorgt dat eerste ontvangers van nieuw geld profiteren. ⚠️ — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `42:38`
+- Canada zakte volgens de gast van 5e naar 25e in de wereldwijde geluksranglijst sinds 2015, deels door voedselprijzen die door verborgen belastingen (koolstofheffing, verbod op plastic) stijgen. ⚠️ — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `44:13`
+- Zijn principes voor AI: technologie moet mensen meer keuzevrijheid, betekenis en controle geven; kostenbesparingen moeten aan mensen doorgegeven worden en niet wegge-inflateerd worden door geld bij te drukken. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `1:03:20`
+- Olie is fungibel als water in een systeem: ook als de VS zelf geen olie uit Hormuz haalt, stijgt de prijs voor iedereen. Pape zag in Chicago de benzineprijs stijgen van 3,10 naar 4,60 dollar per gallon. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `01:01:31`
+- Hogere olieprijzen verhogen inflatie en rente; bij een tienjaarsrente van 4% die naar 5-7% gaat, stijgen de rentelasten op de 40 biljoen dollar Amerikaanse schuld sterk, wat leidt tot bezuinigingen op sociale zekerheid en Medicaid. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `01:02:34`
+- Europese publieke opinie keert zich tegen de VS omdat Trump's tariefbeleid en oorlog de olieprijs en economie raken; dit is nog maar het begin van de economische schade. Politici die Trump bijstaan riskeren verlies bij verkiezingen. — [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]] `01:27:24`
+- Trump kan niemand anders de schuld geven: dit is zijn oorlog en zijn economische neergang (benzine boven 4 dollar, diesel boven 5), terwijl hij tot nu toe nooit direct verantwoordelijk was voor een recessie. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `44:23`
+- Obligaties zijn riskanter dan gedacht voor langetermijnbeleggers: bij hoge inflatie worden ze verwoest, en aandelen zijn veiliger. ⚠️ — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `01:05:46`
+- Geld onder het matras verliest koopkracht: bij 3 procent inflatie halveert 20 jaar contant geld (10.000 wordt 5.336). — [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]] `01:11:55`
 - Cash lijkt veilig maar is op lange termijn de slechtste belegging: inflatie vreet het weg, rente is vergelijkbaar met inflatie en je betaalt er nog belasting over. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `18:23`
 - Obligaties zitten vast aan een rente; als inflatie en rente stijgen verlies je. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `22:31`
 - Ter illustratie van geldontwaarding: een acre aan het water in Miami Beach kostte 100 jaar geleden ca. $10.000 en nu $10-20 miljoen; dat komt overeen met ca. 7% waardeverlies per jaar van de dollar, wat het bedrag elke ~10 jaar halveert. ⚠️ — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `07:44`
@@ -47,4 +61,4 @@ afleveringen: 10
 - De Federal Reserve koopt de staatsschuld en schept daarvoor nieuwe dollars; dat is de bron van inflatie en volgens hem niet vol te houden. Het gevolg is een golf van socialisme omdat mensen alleen nog bij de overheid om meer geld kunnen aankloppen. ⚠️ — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `16:06`
 
 ## Verwant
-[[Entrepreneurship]], [[Artificial intelligence]], [[Bitcoin]], [[Compound interest]], [[Leverage]], [[Communication]], [[Cryptocurrency]], [[Inequality]], [[Time horizon]], [[Index fund]], [[Education]], [[Wealth tax]], [[Diversification]], [[Purpose]], [[Aging]]
+[[Entrepreneurship]], [[Artificial intelligence]], [[Compound interest]], [[Bitcoin]], [[Leverage]], [[Cryptocurrency]], [[Inequality]], [[Index fund]], [[Regulation]], [[Communication]], [[Time horizon]], [[Meritocracy]], [[Education]], [[Wealth tax]], [[Diversification]]

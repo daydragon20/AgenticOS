@@ -13,4 +13,4 @@ afleveringen: 1
 - Hof beschrijft een 76-jarige man met de ziekte van Lyme die met hem in 31 uur de Kilimanjaro beklom, tegen 5-9 dagen gebruikelijk; voor Hof bewijs van levenskracht. ⚠️ — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]] `17:30`
 
 ## Verwant
-[[Breathwork]], [[Comfort zone]], [[Autoimmune disease]], [[Purpose]], [[Trauma]], [[Personal responsibility]], [[Cold exposure]], [[Autonomic nervous system]], [[Mindfulness]], [[Meditation]], [[Carbon dioxide]], [[Grief]], [[Psychiatry]], [[Healthcare system]], [[Hormesis]]
+[[Meditation]], [[Stress]], [[Autonomic nervous system]], [[Immune system]], [[Purpose]], [[Healthcare system]], [[Autoimmune disease]], [[Comfort zone]], [[Mindfulness]], [[Trauma]], [[Cannabinoid receptors]], [[Psychiatry]], [[Intermittent fasting]], [[Resilience]], [[Interoception]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Authenticiteit is cruciaal en de stem is een oerprikkel: we zijn als baby afgestemd op stemmen en voelen of iemand authentiek is, daarom werkt audio zo intiem. — [[0316 - The Mental Health Doctor “Sitting Is Increasing Your Anxiety!”, Your Phon]] `39:09`
 
 ## Verwant
-[[Popcorn brain]], [[Toxic resilience]], [[Time blocking]], [[Hustle culture]], [[Expressive writing]], [[Exercise]], [[Diaphragmatic breathing]], [[Resilience rule of two]], [[Delayed stress reaction]], [[Media diet]], [[MOST goal]], [[Loneliness]], [[Emotional eating]], [[Doomscrolling]], [[Amygdala]]
+[[Multitasking]], [[Emotional eating]], [[Stress]], [[Self-efficacy]], [[Parasympathetic nervous system]], [[Delayed stress reaction]], [[Loneliness]], [[Expressive writing]], [[Brain drain]], [[Burnout]], [[Gut-brain axis]], [[Fight or flight]], [[Amygdala]], [[Media diet]], [[HPA axis]]

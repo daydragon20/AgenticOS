@@ -19,4 +19,4 @@ afleveringen: 3
 - Jiangs formule: technologische vooruitgang is gelijk aan specialisatie maal globalisering. Zonder vrije handel tussen gespecialiseerde landen stagneert innovatie, en handel rust op de dollar en op de Amerikaanse militaire dominantie op zee. ⚠️ — [[0615 - Professor Jiang Three Predictions On the Collapse of the World Order]] `07:52`
 
 ## Verwant
-[[Artificial intelligence]], [[Creativity]], [[Trauma]], [[Entrepreneurship]], [[Parenting]], [[Memory]], [[Dopamine]], [[Career]], [[Lifespan]], [[Mindfulness]], [[Thinking]], [[Public speaking]], [[Rejection]], [[Focus]], [[Failure]]
+[[Artificial intelligence]], [[Trauma]], [[Memory]], [[Parenting]], [[Creativity]], [[Entrepreneurship]], [[Career]], [[Risk taking]], [[Purpose]], [[Diet]], [[Authenticity]], [[Drugs]], [[Flow state]], [[Focus]], [[Community]]

@@ -21,4 +21,4 @@ afleveringen: 1
 - Over ongeveer 100 jaar zou vastgoed ruwweg inflatie hebben gevolgd, licht erboven; dat is verrassend omdat mensen inflatie en kosten niet meerekenen. ⚠️ — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `22:55`
 
 ## Verwant
-[[Automatisering]], [[Emergency fund]], [[Impulsiviteit]], [[Rich life]], [[Carrière & werk]], [[Trader vs investor]], [[Prenup]], [[Opportunity cost]], [[Compound interest]], [[Scarcity of skills]], [[Phantom costs]], [[Income growth]], [[Status]], [[Target date fund]], [[Diversificatie]]
+[[Compound interest]], [[Status]], [[Cryptocurrency]], [[Automatisering]], [[Phantom costs]], [[Fees]], [[Prenup]], [[Impulsiviteit]], [[Index fund]], [[Emergency fund]], [[Target date fund]], [[Scarcity of skills]], [[Conscious spending plan]], [[Carrière & werk]], [[Rich life]]

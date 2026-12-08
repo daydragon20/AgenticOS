@@ -20,4 +20,4 @@ afleveringen: 2
 - De CIA van vóór 9/11 was een weinig gecontroleerde, goed gefinancierde organisatie (Castro-baard, Bay of Pigs, MK Ultra); na de 9/11 Commission is het een grote bureaucratie met veel toezicht. Wangedrag zou door individuen komen, niet uit beleid (zoals Snowden of Aldrich Ames). ⚠️ — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `1:14:21`
 
 ## Verwant
-[[Disarmament]], [[Sole presidential authority]], [[Artificial intelligence]], [[Missile defense]], [[Investigative journalism]], [[Nuclear war]], [[Military-industrial complex]], [[Trust vs suspicion]], [[Mutually assured destruction]], [[Electromagnetic pulse]], [[Nuclear deterrence]], [[Strategic deception]], [[Continuity of government]], [[Mad king logic]], [[Empathy]]
+[[Disarmament]], [[Mutually assured destruction]], [[Artificial intelligence]], [[Nuclear war]], [[Continuity of government]], [[Military-industrial complex]], [[Empathy]], [[Electromagnetic pulse]], [[Nuclear winter]], [[Strategic deception]], [[Investigative journalism]], [[Sole presidential authority]], [[Nuclear deterrence]], [[Missile defense]], [[Nuclear triad]]

@@ -217,3 +217,16 @@ Trauma is geen verhaal maar een herinnerde, lichamelijke waarneming: het brein h
 
 ## Concepten
 [[Trauma]], [[Relational trauma]], [[Somatic therapy]], [[EMDR]], [[Neurofeedback]], [[Insula]], [[Amygdala]], [[Dorsolateral prefrontal cortex]], [[Trigger]], [[Yoga]], [[Psychedelic therapy]], [[MDMA]], [[Psychodrama]], [[ADHD]], [[Attachment]], [[Community]], [[Synchrony]], [[Mirror neuron]], [[Medication]], [[Body awareness]], [[Cognitive behavioral therapy]], [[Loneliness]], [[Parenting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Psychedelica alleen met begeleiding]] *(4 afl.)*
+- [[Lichaamsgerichte therapie bij trauma]] *(3 afl.)*
+- [[Wegen naar traumaherstel]] *(2 afl.)*
+- [[Er zijn voor je kind]] *(4 afl.)*
+- [[Big T en small t trauma]] *(3 afl.)*
+- [[Grenzen van therapie]] *(2 afl.)*
+- [[Trauma kan loskomen]] *(2 afl.)*
+- [[Herstel na conflict]] *(2 afl.)*
+- [[Lichaam kalmeren met beweging]] *(2 afl.)*
+- [[Risico van gezinssamenstelling]] *(2 afl.)*
+- [[Medicatie en het jonge brein]] *(2 afl.)*

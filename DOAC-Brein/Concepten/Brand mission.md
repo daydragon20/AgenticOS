@@ -17,4 +17,4 @@ afleveringen: 1
 - Een product wordt geloofwaardig als het uit een authentieke missie komt; haar eigen acne en de angst om in felle verlichting gezien te worden zitten achter Trinny London. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]] `1:05:19`
 
 ## Verwant
-[[Hedonic adaptation]], [[Ageism]], [[Creativity]], [[Post-traumatic stress disorder]], [[Career]], [[Persuasion]], [[Delegation]], [[Skincare]], [[Authenticity]], [[Meditation]], [[Work-life balance]], [[Personalisation]], [[Lymphatic drainage]], [[Grief]], [[Success]]
+[[Meditation]], [[Career]], [[Suicide]], [[Delegation]], [[Personalisation]], [[Sunscreen]], [[Relapse]], [[Imposter syndrome]], [[Success]], [[Ageism]], [[Work-life balance]], [[Fundraising]], [[Perseverance]], [[Authenticity]], [[Single parenting]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Het is geen moreel falen als je geen maat kunt houden met zulk voedsel: we zijn evolutionair gebouwd om calorierijk, zoet en zout voedsel te veel te eten omdat het ons beloningssysteem laat ontvlammen. Onze hersenen draaien nog op versie 1.0 uit tijden van schaarste, dus je vecht tegen miljoenen jaren evolutie. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `11:29`
 
 ## Verwant
-[[Attachment style]], [[Dopamine]], [[Visceral fat]], [[Depression]], [[Neuroplasticity]], [[Childhood trauma]], [[Insulin resistance]], [[Protein]], [[Added sugar]], [[Chronic stress]], [[Gut microbiome]], [[Norepinephrine]], [[Ultra-processed food]], [[Dietary fiber]], [[Cholesterol]]
+[[Nutritional psychiatry]], [[Mediterranean diet]], [[Chronic stress]], [[Satiety]], [[Melatonin]], [[Sauna]], [[Habituation]], [[Attachment style]], [[Added sugar]], [[Healthspan]], [[Healthy user bias]], [[Insulin resistance]], [[Childhood trauma]], [[Iron]], [[Nutrition]]

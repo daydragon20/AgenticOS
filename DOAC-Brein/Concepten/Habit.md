@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 34
+afleveringen: 37
 ---
 # Habit
 
-*Komt voor in 34 aflevering(en).*
+*Komt voor in 37 aflevering(en).*
 
 ## Hoe gasten het zien
 - Goede gewoonten vormen een cultuur, maar je moet eerst begrijpen wat je doet voordat je er een gewoonte van kunt maken. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]]
@@ -25,6 +25,7 @@ afleveringen: 34
 - Wat discipline ogenschijnlijk lijkt is een habit; discipline is slechts een theelepel aan het begin. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]]
 - Patronen ontstaan door continu herhaald gedrag; nieuwe patronen vorm je met dagelijkse consistente training. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]]
 - Gewoonten bepalen je leven; iets doen omdat het van je verwacht wordt is een slechte gewoonte. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
+- Een gedrag gekoppeld aan een context dat je consequent herhaalt; volgens Clear meestal een routine of ritueel, geen volledig automatisch reflex. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]]
 
 ## Advies
 - **Stel vragen als je iets niet begrijpt.** — Anders word je beoordeeld op onbegrip en voer je het verkeerd uit; je kunt pas een goede gewoonte vormen als je het begrijpt. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `10:20`
@@ -75,6 +76,11 @@ afleveringen: 34
 - **Verstoor je omgeving om oude scripts te doorbreken.** — Het brein volgt oude scripts in een identieke omgeving. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:45:15`
 - **Zoek de bron van je volgende ontwikkelstap door te kijken wat je afgelopen week en maand het meest stoorde.** — Een blokkade die je niet aanpakt blijft jaren terugkomen als hetzelfde patroon. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `2:21:45`
 - **Train nieuwe patronen elke dag consistent.** — Gewoonten bouwen op continue herhaling. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `33:28`
+- **Kies je ankergewoonten door te vragen wat een goede dag omvat.** — Deze gewoonten zitten upstream van veel andere goede dingen. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `33:02`
+- **Laat je gewoonten van vorm veranderen als je seizoen verandert.** — Een gewoonte is geen eeuwig bezit. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `36:40`
+- **Behandel gewoonten als levensstijl, niet als sprint.** — Gisteren geeft geen bonuspunten voor morgen. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `42:48`
+- **Maak liever een januari-voornemen van 4 weken dan een nieuwjaarsvoornemen van een jaar.** — Een heel leven abstinent lijkt onmogelijk, 30 dagen is haalbaar. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `53:57`
+- **Stel consistentie als doel en verklein wat 'succes' is op slechte dagen.** — Dagelijkse perfectie of een resultaatdoel zoals een sixpack loopt vaak stuk; momentum blijft zo behouden. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:13:43`
 
 ## Inzichten
 - Als je iets niet snapt dat je coach zegt, vraag het dan; anders word je beoordeeld op onbegrip en voer je het verkeerd uit. Je kunt pas een goede gewoonte vormen als je begrijpt wat het is. — [[0076 - Rio Ferdinand Reveals The Training Ground & Dressing Room Secrets That Ma]] `12:23`
@@ -166,6 +172,20 @@ afleveringen: 34
 - De eigenschappen achter het breken van een steen (consistentie, geduld, uithoudingsvermogen) vormen ook de basis om andere levensdoelen te realiseren. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:20:56`
 - Gewoon niet in het oude patroon blijven (bijvoorbeeld de volgende keer wel je hand opsteken) is de eenvoudigste uitbreiding van je comfortzone. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:53:22`
 - Een boek dat hij toevallig vond (The Greatest Salesman in the World) maakte hem bewust dat rechten studeren omdat het van je verwacht wordt een slechte gewoonte is. Dat bracht hem naar filmschool. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `25:38`
+- Resultaten zijn een achterlopende maatstaf van gewoonten: kennis weerspiegelt leergewoonten, bankrekening financiële gewoonten, rommel schoonmaakgewoonten. Verander de inputs en de outputs verschuiven vanzelf. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `03:37`
+- Een kleine gewoonte zoals de telefoon pakken is een opstap die bepaalt wat je het volgende uur doet. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `03:06`
+- Veel boeken zijn 'wat-te-doen'-boeken in plaats van 'hoe-te-doen'-boeken: ze zeggen dat je zelfverzekerd moet zijn, maar niet hoe. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `04:39`
+- Kies je eerste gewoonte door te zoeken naar wat upstream ligt van andere goede dingen: voor Clear is dat slaap, training en lezen; de training verbetert zijn focus, slaap en eetgedrag zonder dat hij daar gewoonten voor bouwde. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `33:02`
+- Systemen kunnen verlopen: wat een seizoen lang werkte, past niet meer als je situatie verandert. Gewoonten moeten van vorm veranderen, zoals Clears schrijfgewoonte van twee artikelen per week naar een boek naar een wekelijkse nieuwsbrief. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `36:40`
+- Een gewoonte opgeven die vroeger goed was maar niet meer past is een van de moeilijkste dingen; momenten als kinderen krijgen, nieuwe baan of lege nest zijn omslagpunten waarop gewoonten moeten veranderen. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `37:11`
+- Het getal 66 dagen komt uit één studie met een brede range: een glas water bij de lunch kost twee à drie weken, een dagelijkse hardloopronde na het werk zeven tot negen maanden. ⚠️ — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `42:17`
+- Gewoonten zijn geen finishlijn maar een levensstijl: stoppen betekent geen gewoonte meer; de dingen die ertoe doen zijn eindeloze gevechten waarbij gisteren geen bonuspunten voor morgen oplevert. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `42:48`
+- Voor een academicus is een gewoonte een automatisch, onbewust gedrag (tanden poetsen); wat we gewoonten noemen (sporten, schrijven) is eigenlijk een routine of ritueel dat nooit mindless wordt. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `43:49`
+- Na een tot twee maanden wordt een gewoonte makkelijker door drie krachten: je hebt de logistieke kosten opgelost (route, tas, waterfles), je bouwt vriendschappen en vertrouwdheid op ('territorium', naar Steven Pressfield) en je identiteit groeit mee. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `45:21`
+- Een gewoonte is een gedrag gebonden aan een context; het is makkelijker een nieuwe gewoonte te beginnen in een nieuwe context, bijvoorbeeld met een eigen 'journaling chair'. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `56:39`
+- Atomic heeft drie betekenissen: klein, een bouwsteen in een groter systeem, en een bron van enorme energie; kleine veranderingen stapelen tot krachtig resultaat. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `2:06:44`
+- Verslaving is een ziekte met dwangmatige overconsumptie ondanks schade; een slechte gewoonte of een passie is anders omdat ze niet consistent schade geven. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:04:21`
+- Wie eerst plezierige prikkels (koffie, schermen) neemt, heeft nergens meer heen en krijgt een come-down; wie met moeilijke dingen start krijgt beloning van competentie en voltooiing. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:05:53`
 
 ## Protocollen
 - **Ideeën omzetten in actie (action cycle, Frese)**: Laat nooit een idee zonder actie → Plan concrete eerste stappen zoals bellen, schrijven of aanbieden → Herhaal tot het routine wordt — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:07:47`
@@ -182,4 +202,4 @@ afleveringen: 34
 - **Zoek je volgende ontwikkelblokkade**: Vraag wat je het meest stoorde de afgelopen week of maand → Onderzoek wat of wie die emotie triggert → Bepaal in welk levensgebied het speelt (zaken, gezin, relatie) → Zet al je energie op een oplossing — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `2:21:45`
 
 ## Verwant
-[[Resilience]], [[Anxiety]], [[Confidence]], [[Career]], [[Leadership]], [[Communication]], [[Motivation]], [[Sleep]], [[Parenting]], [[Relationships]], [[Mental health]], [[Gratitude]], [[Curiosity]], [[Social media]], [[Exercise]]
+[[Resilience]], [[Confidence]], [[Anxiety]], [[Motivation]], [[Relationships]], [[Sleep]], [[Parenting]], [[Career]], [[Leadership]], [[Communication]], [[Social media]], [[Exercise]], [[Mental health]], [[Addiction]], [[Gratitude]]

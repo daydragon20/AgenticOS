@@ -213,3 +213,16 @@ Pal stelt dat het financiële systeem jongeren benadeelt: lonen stijgen niet, hu
 
 ## Concepten
 [[Debasement]], [[Bitcoin]], [[Ethereum]], [[Solana]], [[Blockchain]], [[Smart contract]], [[Fractional reserve banking]], [[Lifestyle bank]], [[Secular trend]], [[Expertise]], [[Leverage]], [[Meme coin]], [[Self-custody]], [[Inflation]], [[Everything Code]], [[Artificial intelligence]], [[Agentic AI]], [[Digital scarcity]], [[Future self]], [[Loneliness]], [[Gambling]], [[Compound interest]], [[Dollar cost averaging]], [[Housing]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Crypto vermijden of klein houden]] *(7 afl.)*
+- [[Geld bezitten zonder bezeten te worden]] *(5 afl.)*
+- [[Stap buiten je comfortzone]] *(6 afl.)*
+- [[Het juiste moment kiezen]] *(5 afl.)*
+- [[Crypto beperken tot kleine post]] *(4 afl.)*
+- [[Huis is uitgave, geen belegging]] *(4 afl.)*
+- [[Markt waar je vaardigheid schaars is]] *(3 afl.)*
+- [[Klein beginnen met crypto]] *(2 afl.)*
+- [[Tien jaar boven twee jaar]] *(2 afl.)*
+- [[Expert of generalist]] *(2 afl.)*
+- [[Hardwarewallet voor bewaring]] *(2 afl.)*

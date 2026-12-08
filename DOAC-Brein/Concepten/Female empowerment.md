@@ -18,4 +18,4 @@ afleveringen: 1
 - Geld geeft veiligheid en maakt het mogelijk om te genieten, maar haar nalatenschap, vrouwelijke empowerment, is belangrijker; campagnes tonen nu elke vrouw (transgender, geamputeerd, slank en curvy). — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `1:02:05`
 
 ## Verwant
-[[Sexual abuse]], [[Comfort zone]], [[Financial independence]], [[Purpose]], [[Customer feedback]], [[Trauma]], [[Courage]], [[Networking]], [[Trust]], [[Childhood trauma]], [[IVF]], [[Forgiveness]], [[Leadership]], [[Optimism bias]], [[Opportunity]]
+[[Parenting]], [[Courage]], [[Child protection]], [[Passion]], [[Emotional support]], [[Shyness]], [[Trust]], [[Financial independence]], [[Optimism bias]], [[Public speaking]], [[Leadership]], [[Innovation]], [[Customer feedback]], [[Naivety as advantage]], [[Sexual abuse]]

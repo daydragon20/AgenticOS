@@ -14,4 +14,4 @@ afleveringen: 1
 - Door het succes van Beast Games stromen volgens hem honderden miljoenen naar creators; Amazon noemde het hun grootste unscripted show en er kwamen ± 700.000 nieuwe kijkers per dag. ⚠️ — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:31:10`
 
 ## Verwant
-[[After-action review]], [[Productivity]], [[Purpose]], [[Experimentation]], [[Company culture]], [[Social impact]], [[Production]], [[Networking]], [[Gratitude]], [[Exercise]], [[Reinvesting]], [[Leadership]], [[Ownership]], [[Environment]], [[Mentorship]]
+[[Parenting]], [[Product design]], [[Online criticism]], [[Attention to detail]], [[Mentorship]], [[Child labor]], [[Motivation]], [[Leadership]], [[Crohn's disease]], [[Creator economy]], [[Ownership]], [[Purpose]], [[Burnout]], [[Perseverance]], [[Relationships]]

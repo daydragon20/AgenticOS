@@ -194,3 +194,15 @@ Volgens Harari is AI de eerste technologie die zelfstandig beslist en ideeen bed
 
 ## Concepten
 [[Artificial intelligence]], [[Alignment problem]], [[Algorithm]], [[Information network]], [[Democracy]], [[Polarization]], [[Social media]], [[Free speech]], [[Intimacy]], [[Misinformation]], [[Information diet]], [[Trust]], [[Bureaucracy]], [[Automation]], [[Consciousness]], [[Simulation theory]], [[Echo chamber]], [[Meditation]], [[Personalized education]], [[Accountability]], [[Divide and rule]], [[Fear]], [[Disgust]], [[Trump]], [[Strength]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Niet meedoen aan algoritme-woede]] *(3 afl.)*
+- [[Bron van boosheid onderzoeken]] *(3 afl.)*
+- [[Informatiedieet]] *(2 afl.)*
+- [[Buiten tijd en Kirtan Kriya]] *(2 afl.)*
+- [[Intelligentie is geen bewustzijn]] *(2 afl.)*
+- [[Vaardigheden combineren]] *(2 afl.)*
+- [[Rivalen in plaats van vijanden]] *(2 afl.)*
+- [[AI als tutor voor kinderen]] *(2 afl.)*
+- [[Verifieer wie je spreekt online]] *(2 afl.)*
+- [[Misalignment en betekeniscrisis]] *(2 afl.)*

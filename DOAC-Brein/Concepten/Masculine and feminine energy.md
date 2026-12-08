@@ -13,4 +13,4 @@ afleveringen: 1
 - De wereld lijdt aan hypermasculiniteit: een overmaat aan analytisch denken, discipline en controle die doorslaat in agressie en koppigheid, terwijl zorgende, intuïtieve eigenschappen ontbreken. — [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]] `1:51:23`
 
 ## Verwant
-[[Control]], [[Acceptance]], [[Neuroplasticity]], [[Happiness equation]], [[Gratitude]], [[Personal responsibility]], [[Expectations]], [[Unconditional love]], [[Mindfulness]], [[Leadership]], [[Inner voice]], [[Cognitive distortion]], [[Ambition]], [[Negativity bias]], [[Grief]]
+[[Present moment]], [[Leadership]], [[Inner voice]], [[Negativity bias]], [[Stoicism]], [[Relationships]], [[Mindfulness]], [[Neuroplasticity]], [[Social media]], [[Artificial intelligence]], [[Algorithm]], [[Acceptance]], [[Control]], [[Resilience]], [[Expectations]]

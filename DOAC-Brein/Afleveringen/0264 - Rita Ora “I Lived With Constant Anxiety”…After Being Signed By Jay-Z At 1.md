@@ -154,3 +154,18 @@ Rita Ora vertelt hoe de vluchtelingenachtergrond van haar ouders haar een extrem
 
 ## Concepten
 [[Resilience]], [[Fear of loss]], [[Work ethic]], [[Anxiety]], [[Panic attack]], [[Therapy]], [[Impostor syndrome]], [[Compartmentalization]], [[Authenticity]], [[Longevity]], [[Ownership]], [[Authority]], [[Craft]], [[Consistency]], [[Sacrifice]], [[Attachment style]], [[Exercise]], [[Meditation]], [[Fasting]], [[Media]], [[Grief]], [[Immigrant mindset]], [[Trust]], [[Creativity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Redenen om in therapie te gaan]] *(8 afl.)*
+- [[Zoek nieuwe dingen op]] *(9 afl.)*
+- [[Vaste vriendengroep]] *(5 afl.)*
+- [[Hoe angst werkt]] *(3 afl.)*
+- [[Geen persona voor goedkeuring]] *(3 afl.)*
+- [[Ochtendbeweging]] *(4 afl.)*
+- [[Zwijgen en vermijden verergert]] *(3 afl.)*
+- [[Vrienden vallen af door carrière]] *(3 afl.)*
+- [[Experts en kritiek toetsen]] *(3 afl.)*
+- [[Zelfwaarde aan werk gekoppeld]] *(3 afl.)*
+- [[Zelfwaarde ontkoppelen van uitkomst]] *(2 afl.)*
+- [[Liefde zeggen voor het te laat is]] *(2 afl.)*
+- [[Beloftes geloven en overdrijven]] *(2 afl.)*

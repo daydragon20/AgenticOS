@@ -229,3 +229,17 @@ Sinek stelt dat iedereen een vast 'why' heeft dat uit de opvoeding komt en altij
 
 ## Concepten
 [[Why]], [[Trauma]], [[Individualism]], [[Maslow's hierarchy of needs]], [[Service]], [[Accountability]], [[Listening]], [[Holding space]], [[Human skills]], [[Fear]], [[Honesty]], [[Expectation management]], [[Quiet quitting]], [[Resilience]], [[Remote work]], [[Work culture]], [[Feedback]], [[Salary negotiation]], [[Monogamy]], [[Jealousy]], [[Vulnerability]], [[Gender differences in leadership]], [[Leadership]], [[Career]], [[Infinite game]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Moeilijke gesprekken aangaan]] *(5 afl.)*
+- [[Pauzeren bij emotie]] *(2 afl.)*
+- [[Relatie als werk behandelen]] *(3 afl.)*
+- [[Werk en leven als gesprek]] *(3 afl.)*
+- [[Partner betrekken bij beslissingen]] *(3 afl.)*
+- [[Cultuur vroeg beschrijven]] *(2 afl.)*
+- [[Slecht nieuws brengen]] *(2 afl.)*
+- [[Eerst delen voor je beslist]] *(2 afl.)*
+- [[Jaloezie in de liefde]] *(2 afl.)*
+- [[Wederzijds helpen]] *(2 afl.)*
+- [[Toets wat je echt wilt]] *(2 afl.)*
+- [[Extreem luisteren]] *(2 afl.)*

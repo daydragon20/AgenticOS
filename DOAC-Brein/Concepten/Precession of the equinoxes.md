@@ -14,4 +14,4 @@ afleveringen: 1
 - Vermenigvuldig de hoogte van de Grote Piramide met 43.200 en je krijgt de poolstraal van de Aarde; de omtrek van de basis maal 43.200 geeft de equatoriale omtrek. 43.200 hoort bij een reeks veelvouden van 72 die in mythen wereldwijd voorkomt en in verband staat met de precessie (25.920 jaar). Hancock vindt dit geen toeval en ziet er kennis in die voor 2.000 jaar geleden niet zou mogen bestaan. ⚠️ — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `41:28`
 
 ## Verwant
-[[Ayahuasca]], [[Psychedelics]], [[Younger Dryas impact hypothesis]], [[Outsider]], [[Lost civilization]], [[DMT]], [[Critical thinking]], [[Terra preta]], [[Marriage]], [[Flood myth]], [[Nationalism]], [[Grief]], [[Mortality]], [[Göbekli Tepe]], [[Existential risk]]
+[[Psychedelics]], [[Göbekli Tepe]], [[DMT]], [[Shamanism]], [[Nationalism]], [[Marriage]], [[Existential risk]], [[Flood myth]], [[Ancient maps]], [[Amazon geoglyphs]], [[Outsider]], [[Hubris]], [[Terra preta]], [[Mortality]], [[Younger Dryas impact hypothesis]]

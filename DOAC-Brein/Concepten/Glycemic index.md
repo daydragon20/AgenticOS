@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Glycemic index
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Maat voor hoe snel koolhydraten de bloedsuiker verhogen; hoge GI-voeding activeert verslavingsgebieden in de hersenen. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]]
 - Meet effect van 50 g koolhydraten op bloedsuiker; glycemische lading is relevanter. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
 - Mate waarin voedsel de bloedsuiker verhoogt; netto koolhydraten tellen, niet de verpakking. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
+- Vergelijkt hoe sterk een koolhydraat de bloedsuiker laat stijgen ten opzichte van pure glucose (=100). — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]]
 
 ## Advies
 - **Eet gewoon vers fruit en let op de glycemische lading, niet op de GI.** — Het verbetert gewicht en bloedsuiker en vermindert ziektes. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:52:15`
@@ -22,6 +23,7 @@ afleveringen: 3
 - Labels als 'keto friendly' en 'zero sugar' kunnen misleiden: fabrikanten vervangen suiker door maltitol of maltodextrine, die glucose even snel laten stijgen. Twee producten met dezelfde label gaven volgens de gast heel verschillende reacties. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `24:23`
 - Veel mensen onderschatten sap, wit brood en bagels, wit rijst, aardappelen in elke vorm, pasta en ontbijtgranen. De gast vindt de meeste granen zelfs erger dan de eerder genoemde producten; zoete aardappel geeft minder respons maar nog steeds een sterke. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:20:44`
 - Droog fruit concentreert suikers en geeft sneller en hoger glucose dan vers fruit; de gast eet het alleen bij gevaarlijk lage bloedsuiker. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:23:18`
+- Glycemische load voorspelt beter dan glycemische index wat een portie met je bloedsuiker doet, omdat het naar de dichtheid van suiker in de portie kijkt. Voorbeeld: watermelon bevat veel water, dus je moet er veel van eten om bij een reep chocolade uit te komen. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `15:09`
 
 ## Verwant
-[[Dopamine]], [[Sleep]], [[Insulin resistance]], [[Ketogenic diet]], [[Question-behavior effect]], [[Habit replacement]], [[Cue]], [[New Year's resolution]], [[Thought suppression]], [[Extrinsic motivation]], [[Marshmallow experiment]], [[Goal setting]], [[Willpower depletion]], [[Intrinsic motivation]], [[Cognitive dissonance]]
+[[Insulin resistance]], [[Ketogenic diet]], [[Dopamine]], [[Sleep]], [[Metabolic health]], [[Insulin]], [[Type 2 diabetes]], [[Continuous glucose monitor]], [[Willpower depletion]], [[New Year's resolution]], [[Stress]], [[Delayed gratification]], [[Extrinsic motivation]], [[Intrinsic motivation]], [[Thought suppression]]

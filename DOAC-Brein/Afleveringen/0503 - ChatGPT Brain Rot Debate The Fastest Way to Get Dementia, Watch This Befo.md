@@ -254,3 +254,28 @@ Beide experts waarschuwen dat grote taalmodellen als ChatGPT je brein verzwakken
 
 ## Concepten
 [[Cognitive load]], [[Brain reserve]], [[Use it or lose it]], [[Cognitive debt]], [[Large language model]], [[Dementia]], [[Alzheimer's disease]], [[Spacing effect]], [[Procrastination]], [[Memory consolidation]], [[Basal ganglia]], [[Prefrontal cortex]], [[Limbic system]], [[Dopamine]], [[Social media]], [[Artificial intimacy]], [[Loneliness]], [[Exercise]], [[BRIGHT MINDS]], [[Artificial sweeteners]], [[Gut microbiome]], [[Sleep]], [[Omega-3 fatty acids]], [[ADHD]], [[Depression]], [[Negativity bias]], [[Multitasking]], [[Heart rate variability]], [[Hope]], [[Epigenetics]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Omgaan met ADHD]] *(10 afl.)*
+- [[Omega-3 via voeding of supplement]] *(10 afl.)*
+- [[Elke dag in beweging]] *(8 afl.)*
+- [[AI voor saai werk]] *(3 afl.)*
+- [[Moeilijke gesprekken aangaan]] *(5 afl.)*
+- [[Beginnen met korte ademwerkroutine]] *(5 afl.)*
+- [[15-seconden-ademhaling bij paniek]] *(3 afl.)*
+- [[Goed of slecht voor mijn brein]] *(3 afl.)*
+- [[Porno en het brein]] *(3 afl.)*
+- [[Slapen en leren]] *(2 afl.)*
+- [[Kunstmatige zoetstoffen mijden]] *(2 afl.)*
+- [[Gebruik het of verlies het]] *(2 afl.)*
+- [[Bright Minds in aflevering 294 en 503]] *(2 afl.)*
+- [[Medicatie en hoofdletsel]] *(2 afl.)*
+- [[Leren terwijl je beweegt]] *(2 afl.)*
+- [[Gezond en vaak seks voor conceptie]] *(2 afl.)*
+- [[Positieve dagstart en avondvraag]] *(2 afl.)*
+- [[Denken niet uitbesteden]] *(2 afl.)*
+- [[Omgang met AI en AI-bedrijven]] *(2 afl.)*
+- [[Slaap voor kinderen en studenten]] *(2 afl.)*
+- [[AI laten toetsen]] *(2 afl.)*
+- [[Ruil en schade van technologie]] *(2 afl.)*
+- [[Medicijnen en dementierisico]] *(2 afl.)*

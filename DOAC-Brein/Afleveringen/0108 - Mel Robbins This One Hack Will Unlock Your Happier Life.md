@@ -217,3 +217,17 @@ Mel Robbins legt uit hoe trauma, angst en negatieve gedachtepatronen in lichaam 
 
 ## Concepten
 [[Anxiety]], [[Trauma]], [[Nervous system]], [[Fight or flight]], [[Panic attack]], [[Dissociation]], [[Habit]], [[5 Second Rule]], [[High Five Habit]], [[Self-compassion]], [[Self-esteem]], [[Behavioral activation]], [[Affirmation]], [[Visualization]], [[Procrastination]], [[Reappraisal]], [[Cortisol]], [[Dopamine]], [[Stuck]], [[Purpose]], [[Psychological safety]], [[Gratitude]], [[Emotional regulation]], [[Medication]], [[Self-forgiveness]], [[Resilience]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Nervositeit herlabelen als opwinding]] *(4 afl.)*
+- [[Weggestopte emoties keren terug]] *(4 afl.)*
+- [[Controle over werk en balans]] *(4 afl.)*
+- [[Lichaamsgerichte therapie bij trauma]] *(3 afl.)*
+- [[Gedachten uitspreken zonder oordeel]] *(3 afl.)*
+- [[Afleiding en iets leuks]] *(2 afl.)*
+- [[Handel als je toekomstige zelf]] *(2 afl.)*
+- [[Het proces visualiseren]] *(2 afl.)*
+- [[Patronen doorbreken en zenuwen herduiden]] *(2 afl.)*
+- [[Patronen herkennen en doorbreken]] *(2 afl.)*
+- [[Signalen horen bij behoeften]] *(2 afl.)*
+- [[Angst en eten beïnvloeden elkaar]] *(2 afl.)*

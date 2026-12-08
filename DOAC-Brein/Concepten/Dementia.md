@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 15
 ---
 # Dementia
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Neurodegeneratieve aandoening die jaren tot decennia ontstaat en daarom volgens Lugavere vermijdbaar is. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]]
@@ -15,6 +15,10 @@ afleveringen: 11
 - Multifactoriele aandoening waarbij onder meer amyloidophoping, verstoorde glucosestofwisseling en ontsteking een rol spelen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
 - Naar schatting 50% van de mensen boven 85 krijgt een diagnose; preventie via leren, beweging en de brain-risicofactoren. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
 - Zijn moeder verloor haar familie uit het geheugen; dat deed zusters meer dan hem. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
+- Vrouwen hebben meer risico door hormonale en sociale redenen; lactaatproductie en brein-metabolisme spelen een rol. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
+- Overkoepelende term voor verlies van cognitieve vermogens; Alzheimer is de meest voorkomende oorzaak, CTE is er ook een. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]]
+- Neemt toe, ook na correctie voor leeftijd; Alzheimer (eiwitplaques) en vasculaire dementie (verstopte hersenvaten, ongeveer een derde) zijn de hoofdtypen. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
+- Hersenstructuur degenereert altijd en bij Alzheimer sneller; nieuwe paden bouwen verzacht het effect. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]]
 - Overkoepelende term voor het falen van cognitieve functies op meerdere gebieden; Alzheimer is de meest voorkomende vorm. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
 ## Advies
@@ -23,6 +27,8 @@ afleveringen: 11
 - **Begin met wandelen als eerste hersenbescherming.** — In een studie bij 65-plussers hadden mensen met drie of meer wandelingen per week 30 procent minder kans op dementie in de komende 5-6 jaar; het is nooit te laat om te beginnen. — [[0353 - The Exercise Neuroscientist The Shocking Link Between Exercise And Dement]] `19:08`
 - **Kauw rustig en eet niet te veel snelle, bewerkte voeding.** — Kauwen stimuleert hippocampusactiviteit (dierstudies). — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:04:25`
 - **Beperk je gps-gebruik waar het kan en oefen navigeren zonder.** — Bescherm hippocampus en ruimtelijk geheugen. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:04:56`
+- **Flos regelmatig.** — Slechte mondhygiëne verdubbelt het dementierisico (ontsteking via mondmicroben). — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `39:44`
+- **Houd je brein actief tot je dood om dementie te vertragen.** — De structuur van het brein degenereert altijd; nieuwe paden zorgen dat je nog van A naar B kunt als delen uitvallen. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `1:23:25`
 
 ## Inzichten
 - Neurodegeneratieve en andere chronische aandoeningen ontstaan niet van de ene op de andere dag maar over jaren tot decennia. Dat betekent dat we veel invloed hebben op hoe we ouder worden. — [[0223 - The No.1 Health Expert The One Food (WE ALL EAT) That's Slowly Hurting Us]] `08:20`
@@ -55,10 +61,24 @@ afleveringen: 11
 - Overmatig gebruik van GPS verzwakt de hippocampus en ruimtelijk geheugen; Amen ziet dementerende mensen nu minder verdwalen door Siri, waardoor diagnoses later komen. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:04:56`
 - Chronisch achtergrondlawaai (verkeer, stadsgezoem) verhoogt subtiel cortisol en verslechtert werkgeheugen en aandacht, vooral bij kinderen en ouderen, ook als je het niet meer opmerkt. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:09:06`
 - Amen sluit af met: hij kiest ervoor de achteruitgang van zijn lichaam te vertragen in plaats van te versnellen, en ziet alzheimerpreventie ook als preventie van kanker, hartziekte en diabetes. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `1:30:44`
+- Sociale contacten en hersenstimulatie in de 40-60-jaarsleeftijd bepalen volgens een gerontoloog hoe je het laatste decennium van je leven doorbrengt. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:13:14`
+- Een MRI-studie (Hal Hershfield) toonde dat mensen hun toekomstige zelf over tien jaar in het brein als een vreemde zien; daarom werken adviezen beter via korte-termijn prestatie en cognitie dan via verre toekomstbelofte. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:16:53`
+- Hoge-intensiteitswerk produceert lactaat, een voorkeursbrandstof voor hart en hersenen; vrouwen hebben minder glycolytische (lactaatproducerende) vezels en verliezen die met de leeftijd, en brein-glucosemetabolisme verandert in de overgang, wat mogelijk met dementierisico samenhangt. ⚠️ — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:18:27`
+- Zorgen voor een ouder met dementie verhoogt het eigen risico met 60% (los van genetica, door stress) en vrouwen zijn vaker mantelzorger en tegelijk werkend. ⚠️ — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:21:34`
+- Slaapapneu wordt bij vrouwen vaak gemist omdat de symptomen stiller zijn dan bij mannen; meer dan 50% van de vrouwen blijft ongediagnosticeerd, met meer Alzheimer en kortere levensduur. ⚠️ — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `2:26:52`
+- Jonge sporters hebben al symptomen: depressie, emotionele labiliteit, prikkelbaarheid, impulsiviteit, slecht oordeel, agressie en een kort lontje. Geheugenverlies kan zelfs al jong optreden; gewoonlijk komen symptomen 4 tot 10 jaar later en worden ze bij ouder worden cognitief, tot dementie. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `10:24`
+- Dementie is de overkoepelende term; Alzheimer is de meest voorkomende oorzaak. Andere oorzaken: Parkinson met Lewy-lichaampjes, frontotemporale degeneratie, PSP en CTE. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `45:21`
+- Ziektes als Alzheimer en CTE nemen volgens McKee niet toe; het bewustzijn neemt toe. Vroeger noemde men het 'seniele dementie'. Het is abnormaal ouder worden, niet normaal. — [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]] `47:59`
+- Zijn moeder (93) heeft vasculaire dementie na een beroerte; dat maakte Spector bewust van de dementie-epidemie. Dementie neemt toe, ook na correctie voor een oudere bevolking; gezondheidsduur is niet meegegroeid met levensduur. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `04:09`
+- Er zijn twee hoofdvormen: Alzheimer (eiwitplaques en -klitten, lokale ontsteking) en vasculaire dementie (verstopte hersenslagaders, verspreid, ongeveer een derde van alle dementie). Hoge bloeddruk maakt arteriën stijver en vergroot vasculair risico. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `06:47`
+- Bij elke hersenziekte die is onderzocht speelt het immuunsysteem een rol; 40 jaar focus op serotonine en dopamine zat volgens hem op het verkeerde spoor. De kern is ontsteking gekoppeld aan stofwisseling, met slecht beheerste bloedsuiker als grote factor bij dementie. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `18:11`
+- Genetica verklaart weinig van hersenziekten: een Zweedse studie met miljoenen broers/zussen vond geen enkel gen, alleen een algemene gevoeligheid ('P-factor') voor elke hersenziekte. Ook risicofactoren overlappen. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `19:14`
+- Mondhygiëne telt: wie niet flost verdubbelt het dementierisico. Ontstoken tandvlees laat ontstekingsminnende microben ontstaan die vermoedelijk via de mond naar het brein gaan. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `39:44`
+- In de Religious Orders Study hadden sommige nonnen hersenen vol Alzheimer maar geen geheugenproblemen, omdat ze tot hun dood sociale uitdaging, spelletjes en taken hadden. Dit heet cognitieve reserve. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `14:08`
 - Mensen die geestelijk en lichamelijk actief en sociaal verrijkt blijven, kunnen plaques en tangles hebben zonder dementie (Masud Husain). — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:46:43`
 - Kafeïne van 200 tot 400 mg per dag hangt correlatief samen met minder dementie, niet causaal bewezen. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `2:03:11`
 - Als je 85 wordt is de kans op dementie, meestal Alzheimer, bijna een muntworp (hoog 40%); Alzheimer is de derde doodsoorzaak in de VS en volgens Perlmutter grotendeels voorkombaar. Vrouwen hebben twee keer zoveel risico als mannen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `06:42`
 - Dementie is de overkoepelende term; onder de vormen vallen Alzheimer, vasculaire dementie (slechte bloedtoevoer), Lewy body en frontotemporale dementie. Ze delen één mechanisme: ontregeling van het immuunsysteem van de hersenen. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `05:08`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Depression]], [[Melatonin]], [[Circadian rhythm]], [[Neuroplasticity]], [[Protein]], [[Alzheimer's disease]], [[Vitamin D]], [[Prefrontal cortex]], [[Mitochondria]], [[Dopamine]], [[Insulin resistance]], [[Gut microbiome]], [[Mediterranean diet]]
+[[Sleep]], [[Exercise]], [[Depression]], [[Circadian rhythm]], [[Melatonin]], [[Neuroplasticity]], [[Gut microbiome]], [[Social connection]], [[Alzheimer's disease]], [[Inflammation]], [[Vitamin D]], [[Insulin resistance]], [[Protein]], [[Ketogenic diet]], [[Alcohol]]

@@ -10,4 +10,4 @@ afleveringen: 1
 - Het toepassen van evolutietheorie en data op gezondheid en ziekte. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]]
 
 ## Verwant
-[[Social support]], [[Dysevolution]], [[Dopamine]], [[Sarcopenia]], [[Strength training]], [[Play]], [[Mismatch disease]], [[Depression]], [[Retirement]], [[Senescence]], [[Sugar]], [[Commitment contract]], [[Muscle mass]], [[Steps]], [[Physical activity]]
+[[Senescence]], [[Workplace]], [[Blood sugar]], [[Physical activity]], [[Commitment contract]], [[Inflammation]], [[Muscle mass]], [[Weight loss]], [[Diet]], [[Plantar fasciitis]], [[Running]], [[Prevention]], [[Hyperbolic discounting]], [[Aging]], [[Steps]]

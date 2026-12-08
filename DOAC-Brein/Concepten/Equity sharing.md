@@ -16,4 +16,4 @@ afleveringen: 1
 - Hij gaf royaal aandelen weg (bijvoorbeeld 10.000 aandelen aan een vriend-acteur) zodat veel mensen om hem heen meewonnen bij de verkoop. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `35:30`
 
 ## Verwant
-[[Attachment style]], [[Psychedelics]], [[Breathwork]], [[Anger]], [[Psychonautics]], [[Friendship]], [[Purpose]], [[Priorities]], [[Networking]], [[Trust]], [[Apology]], [[Gratitude]], [[Emotional regulation]], [[Delegation]], [[Internal Family Systems]]
+[[Parenting]], [[Jealousy]], [[Accountability]], [[Psychedelics]], [[Approval seeking]], [[Internal Family Systems]], [[Infidelity]], [[Intimacy]], [[Delegation]], [[Vision]], [[Customer development]], [[Attachment style]], [[Politics]], [[Trust]], [[Role models]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Eva moet al een neiging tot zonde hebben gehad om te zondigen, dus de Val verklaart de zondige natuur niet; Greg antwoordt dat vrijheid iets kan initiëren zonder deterministische oorzaak. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `2:15:48`
 
 ## Verwant
-[[Psychedelics]], [[Default mode network]], [[Genetic fallacy]], [[Gnosis]], [[Acceptance]], [[Purpose]], [[Logotherapy]], [[Problem of suffering]], [[Dharma]], [[Meditation]], [[Death denial]], [[Moral intuition]], [[Active vs passive challenges]], [[Prayer]], [[Ego]]
+[[Genetic fallacy]], [[Prayer]], [[Problem of suffering]], [[Psychedelics]], [[Meditation]], [[Naturalism]], [[Active vs passive challenges]], [[Panpsychism]], [[Purpose]], [[Meaning-making]], [[Gnosis]], [[Alexithymia]], [[Meaning in life]], [[Death denial]], [[Default mode network]]

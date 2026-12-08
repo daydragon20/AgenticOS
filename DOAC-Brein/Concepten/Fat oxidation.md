@@ -21,4 +21,4 @@ afleveringen: 1
 - **Gecontroleerde keto-prestatiestudie**: Zelfde atleten op hoogkoolhydraat- en daarna laagkoolhydraatdieet (gerandomiseerd) → Controleer calorieën, lichaamssamenstelling en activiteit → Laat vier weken adapteren → Test 6x800 meter sprints en meet vet- en koolhydraatverbranding boven 85% VO2max — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `49:24`
 
 ## Verwant
-[[Individual variability]], [[Dopamine]], [[Ketone bodies]], [[Metabolic health]], [[Exercise]], [[Type 1 diabetes]], [[Insulin resistance]], [[Muscle mass]], [[HbA1c]], [[Obesity]], [[Ultra-processed food]], [[Alzheimer's disease]], [[Cognition]], [[Exogenous ketones]], [[Type 2 diabetes]]
+[[HbA1c]], [[Cognition]], [[Individual variability]], [[Cardiovascular disease]], [[Insulin resistance]], [[Type 1 diabetes]], [[Muscle mass]], [[Metabolic health]], [[GLP-1]], [[Fasting]], [[Dopamine]], [[Insulin]], [[Glucose]], [[Alzheimer's disease]], [[Exogenous ketones]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Veel mensen die zich niet genoeg voelden, bewijzen zichzelf jaren door succes en komen pas daarna uit hun onzekerheid; de onderliggende vraag verandert van bewijzen naar wat is mijn potentieel. — [[0259 - The Brain Coach To The World's Top Leaders & Billionaires! 10 Steps To Ne]] `34:40`
 
 ## Verwant
-[[Zeigarnik effect]], [[Breathwork]], [[Creativity]], [[Purpose]], [[Habit]], [[Lifelong learning]], [[Cognitive types]], [[Procrastination]], [[Neuroplasticity]], [[Reticular activating system]], [[Sugar]], [[Omega-3]], [[Six thinking hats]], [[Mindfulness]], [[Environment]]
+[[Zeigarnik effect]], [[Habit]], [[Six thinking hats]], [[Omega-3]], [[Methods]], [[Stress]], [[Limiting beliefs]], [[Motivation]], [[Mnemonics]], [[Speed reading]], [[Air pollution]], [[Habit stacking]], [[Skill]], [[Reticular activating system]], [[Cognitive types]]

@@ -22,4 +22,4 @@ afleveringen: 1
 - **Emotional buttons maken**: Merk wanneer je een positieve emotie voelt (vrede, liefde, verbinding) en pauzeer. → Vraag wat er gebeurt: welke gedachten, mensen en handelingen leidden hierheen. → Schrijf de formule op in je telefoon of computer. → Koppel er een prikkel aan (video, zin, muziek, persoon). → Lees de lijst elke ochtend, schrijf hem soms opnieuw uit en speel instrumentale muziek. → Gebruik de knop bij weerstand (bijvoorbeeld om naar training te gaan). — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `14:37`
 
 ## Verwant
-[[Hedonic adaptation]], [[Attachment style]], [[Connection]], [[Vulnerability]], [[Acceptance]], [[Purpose]], [[Habit]], [[Locus of control]], [[Trauma]], [[Trust]], [[Hope]], [[Personal responsibility]], [[Authenticity]], [[Insecurity]], [[Curiosity]]
+[[Habit]], [[Attraction]], [[Stress]], [[Attachment style]], [[Trust]], [[Curiosity]], [[Daily criteria]], [[Vulnerability]], [[Chronic pain]], [[Purpose]], [[Burnout]], [[Confidence]], [[Relationships]], [[Growth mindset]], [[Authenticity]]

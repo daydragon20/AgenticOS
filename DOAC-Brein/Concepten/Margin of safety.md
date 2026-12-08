@@ -29,4 +29,4 @@ afleveringen: 2
 - **Startup naast een baan**: Behoud je baan en zorg voor een stabiele kasstroom → Presteer net boven ontslagniveau en gebruik je vrije tijd en reistijd voor je bedrijf → Kloon een bestaand model en laat een prototype aan echte klanten zien → Luister naar waar de klant echt pijn heeft en bouw dat uit → Meet je funnel (brieven, gesprekken, afsluitingen) → Zeg pas op als de kasstroom ruim voldoende is, met een terugweg naar je oude werkgever — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `10:56`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Tariff]], [[Rapid growth]], [[Specialization of labor]], [[Recession]], [[Contentment]], [[Independence]], [[Housing]], [[Debt]], [[Regret]], [[Social comparison]], [[Parenting]], [[Status]], [[Risk]]
+[[Compound interest]], [[Index fund]], [[Parenting]], [[Status]], [[Independence]], [[Cryptocurrency]], [[Housing]], [[Rapid growth]], [[Social comparison]], [[Tariff]], [[Savings]], [[Specialization of labor]], [[Recession]], [[Contentment]], [[Artificial intelligence]]

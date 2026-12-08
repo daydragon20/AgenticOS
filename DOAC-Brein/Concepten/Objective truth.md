@@ -23,4 +23,4 @@ afleveringen: 2
 - Je kunt politici niet beschuldigen zonder naar de kiezers te kijken; als opvoeder wil hij kiezers onderwijzen en niet vijanden maken, zoals zijn ouders zeiden bij beelden van de burgerrechtenbeweging. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:51:37`
 
 ## Verwant
-[[Meaning]], [[Curiosity]], [[Stardust]], [[Social media]], [[Mortality]], [[Wisdom]], [[Cosmic perspective]], [[Emotion regulation]], [[Scientific method]], [[Emotional intelligence]], [[Marriage]], [[Altruism]], [[Cognitive bias]], [[Progress]], [[Passion]]
+[[Meaning]], [[Curiosity]], [[Stardust]], [[Cosmic perspective]], [[Social media]], [[Mortality]], [[Wisdom]], [[Passion]], [[Science communication]], [[Life extension]], [[Emotional intelligence]], [[Marriage]], [[Pop culture scaffold]], [[Cognitive bias]], [[Active listening]]

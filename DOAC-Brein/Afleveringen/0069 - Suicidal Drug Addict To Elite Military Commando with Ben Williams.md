@@ -180,3 +180,13 @@ Ben beschrijft hoe een onrustige jeugd, geweld en drugs hem tot zelfmoordgedacht
 
 ## Concepten
 [[Sense of purpose]], [[Addiction]], [[Suicidal ideation]], [[Courage]], [[Role model]], [[Commando mindset]], [[Core values]], [[Integrity]], [[Cheerfulness]], [[Excellence]], [[Marginal gains]], [[ARA framework]], [[Resilience]], [[PTSD]], [[Decompression]], [[Emotional regulation]], [[Childhood trauma]], [[Masculinity]], [[Validation]], [[Striving]], [[Participation trophy]], [[Entitlement]], [[Mental health at work]], [[Running]], [[Identity]], [[Startup funding]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Praten met vertrouwden]] *(7 afl.)*
+- [[Lachen om moeilijkheden]] *(6 afl.)*
+- [[Weggestopte emoties keren terug]] *(4 afl.)*
+- [[Geen impulsieve reactie]] *(3 afl.)*
+- [[Eerlijk over talent]] *(2 afl.)*
+- [[Plan je volgende stap vroeg]] *(2 afl.)*
+- [[Waardenlijsten als kompas]] *(2 afl.)*
+- [[Vergelijk met wie het slechter heeft]] *(2 afl.)*

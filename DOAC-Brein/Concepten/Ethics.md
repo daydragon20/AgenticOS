@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Ethics
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Boden trok zich terug uit een financieringsdeal omdat een oprichter van het investerende fonds niet de reputatie had die Starling wilde. — [[0107 - Starling Bank Building a $1.5 Billion Business Against The Odds Anne Bode]]
 - AI leert zijn waarden van hoe wij ons gedragen; wij zijn de rolmodellen. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]]
 - Vierde vaardigheid: ethiek versterken zodat AI leert wat menselijkheid is. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
+- Kiriakou noemt ethiek en rechtsstaat het belangrijkste dat verloren ging na 2001. — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]]
 
 ## Advies
 - **Investeer in ethische, goede AI.** — Dat is winstgevender dan een kleine of enkel disruptieve oplossing. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `1:25:11`
@@ -31,9 +32,10 @@ afleveringen: 5
 - Investeren in ethische AI is winstgevender: de toothbrush test van Google (los een echt probleem dat een miljard mensen twee keer per dag gebruiken). — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `1:26:14`
 - Zijn enige antwoord tot nu toe: wees een goede ouder voor AI en leef; de grote vraag hoe te voorkomen dat mensen de technologie misbruiken blijft open. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `1:53:15`
 - Elke technologie versterkt menselijke capaciteiten; AI versterkt nu vooral het kwaad dat mensen kunnen doen, omdat de waardenset van de mensheid niet is opgewassen tegen de technologie. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `05:12`
+- Na 2001 deed de VS wat het wilde ondanks wetten: waterboarding was ooit strafbaar (1946, 1968) en werd in 2002 plots legaal. Een CIA-station chief kan de mensenrechten-agenda ondermijnen. ⚠️ — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]] `1:37:02`
 
 ## Protocollen
 - **Vier vaardigheden voor het AI-tijdperk (T-C-T-E)**: Tool: leer AI kennen en gebruiken. → Connection: investeer in menselijke connectie en compassie. → Truth: stel alles in twijfel en doorzie slogans. → Ethics: versterk ethiek zodat AI menselijkheid leert. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:06:15`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Work-life balance]], [[Parenting]], [[Social media]], [[Communication]], [[Artificial intelligence]], [[Mentorship]], [[Entrepreneurship]], [[Gender bias]], [[Imposter syndrome]], [[Gratitude]], [[Habit]], [[Learning]], [[Mental health]]
+[[Work-life balance]], [[Resilience]], [[Leadership]], [[Parenting]], [[Social media]], [[Communication]], [[Artificial intelligence]], [[Mentorship]], [[Gender bias]], [[Imposter syndrome]], [[Entrepreneurship]], [[Gratitude]], [[Habit]], [[Vulnerability]], [[Happiness]]

@@ -243,3 +243,27 @@ Goede seks in een langdurige relatie ontstaat niet vanzelf: de hormonen van het 
 
 ## Concepten
 [[Sex drive]], [[Spontaneous desire]], [[Responsive desire]], [[Foreplay]], [[Clitoris]], [[Orgasm gap]], [[Vibrator]], [[Otherness]], [[Communication]], [[Compliment sandwich]], [[Sexless relationship]], [[Infidelity]], [[Body image]], [[Sexual confidence]], [[Initiation]], [[Honeymoon phase]], [[Porn]], [[Performance anxiety]], [[Menopause]], [[Sensate focus]], [[Monogamy]], [[Childhood experiences]], [[Dating]], [[Artificial intelligence]], [[Consent]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerlijk praten over seks]] *(12 afl.)*
+- [[Professionele hulp bij seksuele problemen]] *(7 afl.)*
+- [[Porno verslaat en vervormt]] *(8 afl.)*
+- [[Seksgesprek buiten de slaapkamer]] *(5 afl.)*
+- [[Partner begrijpen en laten zien]] *(7 afl.)*
+- [[Spontaan en responsief verlangen]] *(5 afl.)*
+- [[Kleine nieuwigheid in seks]] *(4 afl.)*
+- [[Partnerbeeld en -waarde bijstellen]] *(4 afl.)*
+- [[Modellen van liefde en monogamie]] *(3 afl.)*
+- [[Specifiek doel met waarom]] *(3 afl.)*
+- [[Seksverval vroeg bespreken]] *(2 afl.)*
+- [[Eerst zij, dan hij]] *(2 afl.)*
+- [[Druk en seksloosheid]] *(3 afl.)*
+- [[AI-partners en seksrobots mijden]] *(3 afl.)*
+- [[Seksuele kennis vergroten]] *(2 afl.)*
+- [[Aantrekkelijk blijven voor elkaar]] *(2 afl.)*
+- [[Afstand en hereniging plannen]] *(2 afl.)*
+- [[Vrouw eerst laten komen]] *(2 afl.)*
+- [[Alternatief bieden bij een verzoek]] *(2 afl.)*
+- [[Stap voor stap bij ontbrekende seks]] *(2 afl.)*
+- [[Andere partner bij blokkade]] *(2 afl.)*
+- [[Een seksloze periode doorbreken]] *(2 afl.)*

@@ -25,4 +25,4 @@ afleveringen: 1
 - **Sekslevenbucketlist**: Print de lijst met 48 ideeën en bekijk de video. → Beiden markeren per idee A (zeker wil), B (doe ik voor jou) of C (nu niet). → Begin met de A's van beiden. → Kijk na een tijd opnieuw naar B en C. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `52:56`
 
 ## Verwant
-[[Libido vs desire vs arousal]], [[Oxytocin]], [[Sex education]], [[Body image]], [[Non-monogamy]], [[Sexual biohacking]], [[Platinum rule]], [[Erectile tissue]], [[Pelvic floor]], [[Ejaculatory choice]], [[Yoni massage]], [[Couples therapy]], [[Mercy sex]], [[Arousal]], [[Communication]]
+[[Mercy sex]], [[Libido vs desire vs arousal]], [[Expanded orgasm]], [[Non-monogamy]], [[Arousal]], [[Platinum rule]], [[Ejaculatory choice]], [[Oxytocin]], [[Dissociation]], [[STI testing]], [[Couples therapy]], [[Foreplay]], [[Sexual trauma]], [[Yoni massage]], [[Body image]]

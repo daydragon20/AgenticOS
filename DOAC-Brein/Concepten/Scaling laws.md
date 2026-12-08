@@ -18,4 +18,4 @@ afleveringen: 2
 - Een 'petrischaal-simulatie' werkt niet omdat natuurwetten per schaal verschillen; je kunt microbengedrag niet gewoon opschalen naar mensen. — [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]] `1:21:55`
 
 ## Verwant
-[[Open source]], [[Pessimism aversion trap]], [[Autonomous weapons]], [[Race condition]], [[Choke points]], [[Universal basic income]], [[Precautionary principle]], [[Public benefit corporation]], [[Transhumanism]], [[Proliferation]], [[Cybersecurity]], [[Superintelligence]], [[Containment]], [[Energy]], [[Quantum computing]]
+[[Mutually assured destruction]], [[Radical abundance]], [[Unemployment]], [[Precautionary principle]], [[Race condition]], [[Synthetic pathogens]], [[Public benefit corporation]], [[Pessimism aversion trap]], [[Quantum computing]], [[Containment]], [[Existential risk]], [[Autonomous weapons]], [[Transhumanism]], [[Regulation]], [[Proliferation]]

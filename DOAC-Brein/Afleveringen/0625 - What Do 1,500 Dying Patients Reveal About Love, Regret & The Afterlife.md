@@ -176,3 +176,9 @@ Na ruim dertig jaar hospicewerk stelt Kerr dat sterven veel minder pijnlijk en a
 
 ## Concepten
 [[Death]], [[End-of-life dreams and visions]], [[Hospice care]], [[Delirium]], [[Grief]], [[Consciousness]], [[Spirituality]], [[Regret]], [[Relationships]], [[Meaning of life]], [[Post-traumatic growth]], [[Hope]], [[Acceptance]], [[Palliative care]], [[Sleep]], [[Longevity]], [[Healthspan]], [[Loneliness]], [[Forgiveness]], [[Happiness]], [[Children and death]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Relaties boven hustle]] *(3 afl.)*
+- [[Laatste-dag-vraag]] *(2 afl.)*
+- [[Voel simpele momenten]] *(2 afl.)*
+- [[Healthspan boven lifespan]] *(2 afl.)*

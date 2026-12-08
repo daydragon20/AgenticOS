@@ -25,4 +25,4 @@ afleveringen: 2
 - Elektrolyten met veel natrium: sinds 2019-2020 neemt Heaton ze consequent en zegt sindsdien niet ziek te zijn geweest, geen energiedips, slechte slaap of hoofdpijn te hebben. Het is een persoonlijke ervaring en geen studie; hij lanceert er een merk voor (Cadence). ⚠️ — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:34:35`
 
 ## Verwant
-[[Work-life balance]], [[Calling]], [[Networking]], [[Fame]], [[Investing]], [[Mentorship]], [[Self-worth]], [[Consistency]], [[Imposter syndrome]], [[Communication]], [[Gang violence]], [[Mindset]], [[Presence]], [[Resilience]], [[Legacy]]
+[[Work-life balance]], [[Investing]], [[Consistency]], [[Mentorship]], [[Presence]], [[Imposter syndrome]], [[Property]], [[Fame]], [[Fatherhood]], [[Gang violence]], [[Self-worth]], [[Obsession]], [[Networking]], [[Resilience]], [[Legacy]]

@@ -202,3 +202,19 @@ Buttigieg waarschuwt dat de Amerikaanse democratie en de Amerikaanse droom op he
 
 ## Concepten
 [[American dream]], [[Inequality]], [[Wealth tax]], [[Capital gains tax]], [[National debt]], [[Stein's law]], [[Artificial intelligence]], [[Regulation]], [[Public dividend]], [[Electoral College]], [[Gerrymandering]], [[Proportional representation]], [[Campaign finance]], [[Identity and work]], [[Glass box transparency]], [[Credibility]], [[Policy entrepreneur]], [[Founder mindset]], [[Time stewardship]], [[National service]], [[Coming out]], [[Billionaire power]], [[Dialogue across divides]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Praten met wie het oneens is]] *(9 afl.)*
+- [[Beter dan jij aannemen (2)]] *(8 afl.)*
+- [[Glass box en black box]] *(4 afl.)*
+- [[Investeer in vriendschappen]] *(4 afl.)*
+- [[AI en cybercriminaliteit]] *(3 afl.)*
+- [[AI-beleid op school en werk]] *(3 afl.)*
+- [[Werkloosheid en belasting door AI]] *(2 afl.)*
+- [[Praten in plaats van isoleren]] *(2 afl.)*
+- [[Doen wat je zegt]] *(2 afl.)*
+- [[Bewust vergelijken en beslissen]] *(2 afl.)*
+- [[Verantwoordelijkheid geeft betekenis]] *(2 afl.)*
+- [[Wie profiteert van AI]] *(2 afl.)*
+- [[Ongelijkheid aanpakken via belasting]] *(2 afl.)*
+- [[Een oorlog beginnen is makkelijker dan stoppen]] *(2 afl.)*

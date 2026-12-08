@@ -13,4 +13,4 @@ afleveringen: 1
 - Kinderen leren als ze goed presteren (25 punten in een basketbalwedstrijd) dat ze geliefd zijn en bij slecht presteren niet; dat veroorzaakt later onbewust goedkeuring zoeken bij mentors, partners en bazen. — [[0242 - How I Built A $400 Million Company With Joe Rogan! (Incredible Story) Aub]] `15:39`
 
 ## Verwant
-[[Attachment style]], [[Psychedelics]], [[Equity sharing]], [[Breathwork]], [[Anger]], [[Psychonautics]], [[Friendship]], [[Purpose]], [[Priorities]], [[Networking]], [[Trust]], [[Apology]], [[Gratitude]], [[Emotional regulation]], [[Delegation]]
+[[Parenting]], [[Jealousy]], [[Accountability]], [[Psychedelics]], [[Internal Family Systems]], [[Infidelity]], [[Intimacy]], [[Delegation]], [[Vision]], [[Customer development]], [[Attachment style]], [[Politics]], [[Trust]], [[Role models]], [[Radical ownership]]

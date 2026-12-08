@@ -30,4 +30,4 @@ afleveringen: 3
 - **Partner screenen over tijd**: Wees minstens twee jaar samen voordat je trouwt → Observeer reactie bij hoogte- en dieptepunten → Check op de dark tetrad en op 'geen inspanning' → Zie of ze meewerken aan therapie, luisteroefeningen of vertrouwensoefeningen — [[0321 - Paul Brunson The 7030 Body Shape Is Scientifically The Most Sexy, The ONE]] `1:53:10`
 
 ## Verwant
-[[Active listening]], [[Attachment style]], [[Marriage]], [[Conflict resolution]], [[Contempt]], [[Narcissism]], [[Responsibility]], [[Free association]], [[Education]], [[Meaning]], [[Trauma]], [[Carrière & werk]], [[Small steps]], [[Evil]], [[Listening in business]]
+[[Active listening]], [[Attachment style]], [[Marriage]], [[Conflict resolution]], [[Narcissism]], [[Contempt]], [[Exposure therapy]], [[Meaning]], [[Small steps]], [[Honesty]], [[Free association]], [[Bullying]], [[Responsibility]], [[Trauma]], [[Carrière & werk]]

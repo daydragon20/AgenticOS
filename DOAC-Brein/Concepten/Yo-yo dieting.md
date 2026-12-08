@@ -14,4 +14,4 @@ afleveringen: 1
 - Binnen een jaar na stoppen komt 70% van het verloren gewicht terug (klinische trials); de meeste gebruikers moeten het dus levenslang blijven nemen. Of tolerantie ontstaat is onzeker; bariatrische chirurgie laat zien dat men een paar jaar licht terugkrijgt en dan stabiliseert. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]] `1:34:55`
 
 ## Verwant
-[[Sarcopenia]], [[Addiction transfer]], [[Reward system]], [[Trauma]], [[Muscle mass]], [[Adverse childhood experiences]], [[Bariatric surgery]], [[Suicide risk]], [[Obesity]], [[Diet culture]], [[Ultra-processed food]], [[Pancreatitis]], [[Longevity]], [[Obesogenic environment]], [[Nutrition]]
+[[Semaglutide]], [[Comfort eating]], [[Satiety]], [[Thyroid cancer]], [[Public health policy]], [[Eating disorder]], [[Diet culture]], [[Suicide risk]], [[Muscle mass]], [[Gut health]], [[GLP-1]], [[Obesogenic environment]], [[Trauma]], [[Unknown unknowns]], [[Nutrition]]

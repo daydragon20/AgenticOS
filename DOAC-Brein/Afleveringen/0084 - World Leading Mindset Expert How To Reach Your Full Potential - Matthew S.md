@@ -208,3 +208,17 @@ Succes is niet talent hebben maar het beste uit jezelf halen: een growth mindset
 
 ## Concepten
 [[Growth mindset]], [[Fixed mindset]], [[Psychological safety]], [[Cognitive diversity]], [[Failure]], [[Perfectionism]], [[Hypothesis testing]], [[Minimum viable product]], [[Initiative]], [[Habit]], [[Self-esteem]], [[Resilience]], [[Praise for effort]], [[Leadership]], [[Humility]], [[Social media]], [[Conformity]], [[Wisdom of the crowd]], [[Fundamental attribution error]], [[Hedonic adaptation]], [[Innovation]], [[Six Sigma]], [[Cancel culture]], [[Due process]], [[Proactivity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Praten met wie het oneens is]] *(9 afl.)*
+- [[Nederig en zelfverzekerd]] *(4 afl.)*
+- [[Sociale media actief leren]] *(3 afl.)*
+- [[Veerkracht boven zelfvertrouwen]] *(2 afl.)*
+- [[Ideeën testen als wetenschapper]] *(3 afl.)*
+- [[Hybride leiderschap vertrouwen en kritiek]] *(3 afl.)*
+- [[Psychologische veiligheid opbouwen]] *(2 afl.)*
+- [[Prijs inzet, niet talent]] *(2 afl.)*
+- [[Toastmasters oefenen]] *(2 afl.)*
+- [[Fixed versus growth mindset]] *(2 afl.)*
+- [[Jong succes maakt fragiel]] *(2 afl.)*
+- [[Straf en angst blokkeren innovatie]] *(2 afl.)*

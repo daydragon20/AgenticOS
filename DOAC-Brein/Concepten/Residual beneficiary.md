@@ -23,4 +23,4 @@ afleveringen: 1
 - **Telefoonvrij weekend voor koppels**: Spreek af dat jullie elkaars telefoon vasthouden → Neem foto's met elkaars telefoon → Zelfs naar toilet gaat de telefoon mee → Verwacht ontwenning de eerste dag, daarna verbinding — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:11:01`
 
 ## Verwant
-[[Mental fitness]], [[Storytelling]], [[Friendship]], [[Remote work]], [[Trust]], [[Giving mindset]], [[Insecurity]], [[Service]], [[Validation]], [[Leadership]], [[Loneliness]], [[Longevity]], [[Difficult conversation]], [[Public speaking]], [[Individualism]]
+[[Consistency]], [[Trust]], [[Money as fuel]], [[Leadership]], [[Public speaking]], [[Loneliness]], [[Workplace culture]], [[Student mindset]], [[Remote work]], [[Giving mindset]], [[Difficult conversation]], [[Service]], [[Validation]], [[Storytelling]], [[Active listening]]

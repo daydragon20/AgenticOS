@@ -180,3 +180,11 @@ Keating legt uit hoe we weten dat het heelal een begin had (roodverschuiving, Bi
 
 ## Concepten
 [[Big Bang]], [[Redshift]], [[Cosmic inflation]], [[Scientific method]], [[Agnosticism]], [[Faith]], [[Gratitude]], [[Prayer]], [[Simulation hypothesis]], [[Irreducible complexity]], [[Fermi paradox]], [[Panspermia]], [[Astrology]], [[Correlation vs causation]], [[Infinite game]], [[Imposter syndrome]], [[Meaning of life]], [[Experimentation]], [[Connection]], [[Ambiguity tolerance]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Back yourself]] *(4 afl.)*
+- [[Eindig versus oneindig spel]] *(3 afl.)*
+- [[Worstelen met God]] *(3 afl.)*
+- [[Verlies erkennen en loslaten]] *(2 afl.)*
+- [[Waarom vragen aan kinderen]] *(2 afl.)*

@@ -251,3 +251,20 @@ Aanleiding is het Britse 'Lost Boys'-rapport (Centre for Social Justice, maart 2
 
 ## Concepten
 [[Masculinity]], [[Loneliness]], [[Male role model]], [[Fatherlessness]], [[Hypergamy]], [[Mating gap]], [[Online dating]], [[Emotional intelligence]], [[Men's group]], [[Pornography]], [[Rejection resilience]], [[Kindness]], [[Economic viability]], [[Provider, protector, procreator]], [[Surplus value]], [[Gender gap in education]], [[Gender roles]], [[Dating paradox]], [[Birth rate]], [[Mental health]], [[Social media]], [[Fiction reading]], [[Exercise]], [[Alcohol]], [[Single-parent household]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Pornogebruik beperken of stoppen]] *(8 afl.)*
+- [[Praten met vertrouwden]] *(7 afl.)*
+- [[Afwijzing bewust oefenen]] *(3 afl.)*
+- [[Respect in kleine details]] *(3 afl.)*
+- [[Drie dingen die vrouwen willen]] *(3 afl.)*
+- [[Pijlers van mannelijkheid]] *(3 afl.)*
+- [[Porno en AI als valstrik]] *(3 afl.)*
+- [[Compassie voor je verleden]] *(2 afl.)*
+- [[Dating als trechter]] *(2 afl.)*
+- [[Daten en tegenstrijdige neigingen]] *(2 afl.)*
+- [[Conflictoplossing als fundament]] *(2 afl.)*
+- [[Tweede date geven]] *(2 afl.)*
+- [[Houding en manieren verzorgen]] *(2 afl.)*
+- [[Surplus value]] *(2 afl.)*
+- [[Vaderrol vanaf dag één]] *(2 afl.)*

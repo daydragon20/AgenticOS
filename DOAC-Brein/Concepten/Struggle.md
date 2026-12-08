@@ -23,4 +23,4 @@ afleveringen: 2
 - Waarde zit in het verhaal en de investering: je koopt niet de Mona Lisa of het boek maar het verhaal van het maken; celebrities zoeken de paparazzi om hun verhaal relevant te houden. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `55:27`
 
 ## Verwant
-[[Gratitude]], [[Leadership]], [[Social media]], [[Artificial intelligence]], [[Self-discipline]], [[Keeping promises to yourself]], [[Preferred indifferents]], [[Acceptance]], [[Meaning]], [[Procrastination]], [[Emotional regulation]], [[Unconditional love]], [[Mindfulness]], [[Parenting]], [[Ego]]
+[[Leadership]], [[Social media]], [[Artificial intelligence]], [[Gratitude]], [[Parenting]], [[Self-discipline]], [[Meaning]], [[Obstacle is the way]], [[Dichotomy of control]], [[Self-awareness]], [[Journaling]], [[Common good]], [[Success]], [[Perspective]], [[Stoicism]]

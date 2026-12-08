@@ -13,4 +13,4 @@ afleveringen: 1
 - Hij besprak de aanvoerdersband eerst met Maguire voor hij ja zei. Maguire zei dat Bruno het verdiende; Bruno hield hem als leider betrokken bij beslissingen. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `1:01:21`
 
 ## Verwant
-[[Fearlessness]], [[Work ethic]], [[Autonomy]], [[Leadership]], [[Manager relationship]], [[Media misrepresentation]], [[Stability]], [[Loyalty]], [[Parenting]], [[Criticism]], [[Growth mindset]], [[Character]], [[Recruitment]], [[Focus]], [[Respect]]
+[[Parenting]], [[Media misrepresentation]], [[Data-driven feedback]], [[Leadership]], [[Character]], [[Fearlessness]], [[Respect]], [[Family support]], [[Role balance]], [[Social media discipline]], [[Growth mindset]], [[Loyalty]], [[Autonomy]], [[Manager relationship]], [[Work ethic]]

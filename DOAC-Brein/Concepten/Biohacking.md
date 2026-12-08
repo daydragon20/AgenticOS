@@ -16,4 +16,4 @@ afleveringen: 1
 - Biohacking is niet bedoeld om 120 te worden, maar om de jaren tussen 30 en 70 in een jongere, krachtigere staat te houden. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `1:17:13`
 
 ## Verwant
-[[Age discrimination]], [[Hair loss]], [[Comfort zone]], [[Luck]], [[Social connection]], [[Personal responsibility]], [[Objectivity]], [[Upward social comparison]], [[Obesity]], [[Insight]], [[Longevity]], [[Cholesterol]], [[Low-carb diet]], [[NAD]], [[Performance anxiety]]
+[[Infidelity]], [[Performance anxiety]], [[Self-awareness]], [[Social connection]], [[Black box thinking]], [[Luck]], [[Comfort zone]], [[Cancel culture]], [[Objectivity]], [[Father-child relationship]], [[Inequality]], [[Insight]], [[Cholesterol]], [[Autophagy]], [[Intermittent fasting]]

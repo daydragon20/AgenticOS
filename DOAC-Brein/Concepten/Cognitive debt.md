@@ -15,4 +15,4 @@ afleveringen: 1
 - Als je een essay laat schrijven door AI en het alleen leest, wordt de informatie niet gecodeerd, omdat de hippocampus niet betrokken is; interactie met het materiaal is nodig. In de studie had de ChatGPT-groep bijna twee keer minder activiteit in geheugengebieden en kon 83% hun net geschreven tekst niet citeren (cijfers door de host voorgelezen). ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `16:05`
 
 ## Verwant
-[[Use it or lose it]], [[Artificial sweeteners]], [[Dopamine]], [[Cognitive load]], [[Depression]], [[Procrastination]], [[Hope]], [[Epigenetics]], [[Brain reserve]], [[ADHD]], [[Loneliness]], [[Gut microbiome]], [[Memory consolidation]], [[Negativity bias]], [[Alzheimer's disease]]
+[[Brain reserve]], [[Artificial sweeteners]], [[Multitasking]], [[Omega-3 fatty acids]], [[Artificial intimacy]], [[Loneliness]], [[Negativity bias]], [[Limbic system]], [[Basal ganglia]], [[Hope]], [[ADHD]], [[Social media]], [[Use it or lose it]], [[Memory consolidation]], [[Dopamine]]

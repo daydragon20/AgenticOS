@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 17
 ---
 # Inequality
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Mensen die laag beginnen (entitlement points) zouden samen moeten optrekken; zij hebben verschillende hoeveelheden kracht om door te zetten. — [[0079 - Russell Kane How To Build Confidence & Stay Young]]
@@ -13,6 +13,8 @@ afleveringen: 15
 - Welvaart is geconcentreerd in de top 1%; zonder die top zou de huishoudinkomensgroei in de VS achterblijven bij die van Frankrijk, aldus een door hem aangehaalde econoom. — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]]
 - Welvaart is volgens Galloway ongelijk verdeeld; mensen voelen prijsstijgingen sterker dan loonstijgingen. — [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]]
 - Rijken worden rijker, armen houden de status quo; gevoelsmatig kan 'op de plaats' als vallen voelen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
+- Grote ongelijkheid leidt volgens de gast tot demagogen en oorlog; na oorlogen volgt een periode van meer gelijkheid die we daarna vergeten. — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]]
+- Rijkdom uit AI concentreert zich bij een klein aantal bedrijven, wat woede veroorzaakt. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]]
 - Hanauer: extreme ongelijkheid leidt tot een politiestaat of revolutie en breekt wederkerigheid; Priestley: toxisch voor de economie, tenzij mensen kunnen deelnemen aan het kapitalisme. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 - Rijke mensen worden veel rijker terwijl de gemiddelde burger stagneert; relatieve armoede is wat mensen haten, ook met iPhones. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - Extreme ongelijkheid in rijkdom leidt tot ongelijkheid van macht en daarmee tot maatschappelijke 'aardbevingen' zoals politiek geweld en verlies van vertrouwen. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]]
@@ -54,6 +56,13 @@ afleveringen: 15
 - Statistieken over gemiddelde lonen zeggen weinig over de ervaring van individuele gezinnen; het kan statistisch goed gaan terwijl huur, studie en woon-werkverkeer het individu zwaar maken. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:04:34`
 - Rijken worden rijker; armen blijven grofweg gelijk; als een deel van de samenleving rijker wordt voelt op de plaats blijven als vallen. — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:06:39`
 - Een samenleving wordt gevaarlijk als zo'n derde van de bevolking wakker wordt met het gevoel dat het niet werkt; Housel denkt dat we daar dichtbij zijn en dat sociale media het honderd keer erger maken. ⚠️ — [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]] `1:09:15`
+- Mensen die van dag tot dag leven kunnen een prijsschok niet opvangen; bij een echte schaarste werkt geld niet meer als verdeelmechanisme voor voedsel. — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `24:16`
+- Oorlog ontstaat volgens de gast vaak uit ongelijkheid: in de Grote Depressie leidde economische ineenstorting en 25% werkloosheid in Duitsland tot steun voor Hitler (bij deflatie, niet inflatie). Na de oorlog dwong de angst voor fascisme of communisme tot meer gelijkheid, tot we dat vergaten. ⚠️ — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `25:51`
+- Het Amerikaanse aanvalsplan was volgens de gast gebaseerd op onderschatting van de tegenstander; rijkdom maakt mensen ook losgekoppeld van de realiteit en van hoe moeilijk iets is. — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `28:58`
+- Als de wereld zichzelf opblaast, komt dat door mensen en politiek: de technologie wordt onmenselijk ingezet en de voordelen worden gevangen door een klein aantal bedrijven die hun eigen regels schrijven. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:14:26`
+- Drie systemen hebben elk een zwakte: de VS (private sector vangt regelgeving, veel groei, ongelijkheid), China (staat vangt de private sector, groei maar geen stem), Europa (sociaal contract maar te veel regels en te weinig groei). Het probleem is de extremiteit. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:17:32`
+- Mensen stemmen voor simpele dingen: zorg, kansen voor hen en hun gezin, geen wanhoop. Als mensen in hun eigen land geen droom meer kunnen creeren, komen ze in opstand. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:19:06`
+- Zonder toegang ontstaat een kloof tussen mensen die AI als hoofdrelatie inzetten (hybride individuen) en mensen die we niet meer als mens behandelen; dit is onaanvaardbaar. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:25:49`
 - Het aandeel van de top 1% in het Amerikaanse nationale inkomen groeide van circa 8,5% in 1980 naar circa 22% in 2007, terwijl het aandeel van de onderste 50% daalde van circa 18% naar 12%. Doorgetrokken leidt dat volgens Hanauer rekenkundig tot revolutie, want een kapitalistische democratie houdt het niet vol als de top 45-50% krijgt en de helft onderaan 5%. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `04:41`
 - Hanauer ziet het grootste probleem niet bij belasting maar bij lonen: de mediane voltijdwerker verdient zo'n 60.000 dollar, maar zou bij gelijk gebleven aandeel in de economie sinds 1975 bijna 120.000 verdienen. Het verschil, biljoenen per jaar, gaat naar de rijksten. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `12:25`
 - Ongelijkheid is meer dan een economisch ongemak: het sloopt de wederkerigheidsnormen die sociale cohesie mogelijk maken. Wie niets bezit, heeft geen reden om eigendomsrechten te respecteren. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `43:07`
@@ -76,4 +85,4 @@ afleveringen: 15
 - Ongelijkheid of geen vooruitgang: dat is de afweging. Vrije markten pushen de grens, maar de voordelen komen niet gelijk aan; het lijkt op ongelijkheid terwijl de technologie later bij iedereen komt (gouden gans). — [[0611 - David Friedberg US Decline and Why Socialism Is Coming Next]] `37:42`
 
 ## Verwant
-[[Artificial intelligence]], [[Loneliness]], [[Parenting]], [[Social media]], [[Mental health]], [[Self-awareness]], [[Gratitude]], [[Masculinity]], [[Leadership]], [[Resilience]], [[Relationships]], [[Trust]], [[Empathy]], [[Happiness]], [[Compound interest]]
+[[Artificial intelligence]], [[Parenting]], [[Loneliness]], [[Social media]], [[Self-awareness]], [[Mental health]], [[Gratitude]], [[Masculinity]], [[Leadership]], [[Relationships]], [[Resilience]], [[Trust]], [[Empathy]], [[Universal basic income]], [[Happiness]]

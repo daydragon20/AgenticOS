@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 6
 ---
 # Inner child
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het kind in jezelf behouden en verbeelding koesteren in plaats van wegduwen. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]]
@@ -19,6 +19,7 @@ afleveringen: 5
 - **Gebruik een foto van jezelf als kind om je schaamte te verminderen.** — Het hielp Crews te zien dat hij, net als elk kind, in de kern goed is, en schaamte los te laten. — [[0138 - Terry Crews How My Porn Addiction Nearly Ended My Marriage]] `1:19:12`
 - **Troost je jonge zelf in een visualisatie of hypnose als verlatingsangst of oude pijn blijft hangen.** — Het deed bij haar de verlatingsangst afsluiten en gaf het gevoel dat ze oke zou zijn. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `32:09`
 - **Praat met je innerlijke kind.** — Het geeft inzicht in je gedrag; het is eng maar helend. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:09:29`
+- **Erken de stem uit je jeugd zonder hem het stuur te geven.** — Het beschermde je vroeger maar houdt je nu tegen om hulp te vragen. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `55:05`
 
 ## Inzichten
 - Een enkel inzicht in therapie over een familiegrapje uit zijn jeugd liet hem zien dat hij zijn hele leven dat karakter speelde. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `18:38`
@@ -34,10 +35,11 @@ afleveringen: 5
 - Tijdens covid, een jaar geïsoleerd in Montreal zonder zijn kinderen, huilde hij bijna elke dag zonder reden; hij ziet het als het jonge kind dat niet de goedkeuring kreeg die het nodig had. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:06:21`
 - Hij leerde zijn 'inner child' te ontmoeten; het gesprek is eng omdat het alles zegt wat je lang niet wilde horen: stop met voor te wenden, wees mens. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:09:29`
 - Henry beeldt de ideale mens als een koorddanser die met zijn innerlijke kind in balans blijft tussen hoofd en hart; hij liet dit tatoeëren. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:14:47`
+- Je hoeft de beschermende innerlijke stem uit je jeugd niet te bestrijden of te gehoorzamen; erken wat die voor je deed ('je mag stoppen met bang zijn') maar laat hem niet sturen. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `55:05`
 
 ## Protocollen
 - **Inner-child-heling met therapeut**: Kies een foto van jezelf op een leeftijd waarop een wond ontstond (bijv. 5 jaar) → Praat in een mentale of spirituele omgeving met die jongere versie van jezelf → Kijk naar en knuffel die jongere versie en integreer hem met je volwassen zelf (herparenteren) → Als je getriggerd raakt: herken de wond en zeg dat je er als volwassene bent en het kunt verwerken → Geruststellen met adem, wandeling of gesprek in plaats van verslaving of reactie → Ga over naar de volgende fase (11-12 jaar) met een nieuwe foto — [[0134 - The Single Biggest Killer Of Relationships Lewis Howes]] `1:05:24`
 - **Inner-child hypnose voor verlatingsangst**: Ga in hypnose naar de herinnering waar de angst begon (kind in de keuken bij oma). → Pak je jonge zelf bij de hand en breng haar naar haar favoriete plek in de tuin (de eik). → Laat haar zitten en troost haar alsof ze je eigen kind is. → Zeg haar dat alles goed komt en wijs op wie je nu bent. → Breng haar terug en kijk haar een laatste keer aan voordat je terugkeert. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `32:09`
 
 ## Verwant
-[[People pleasing]], [[Therapy]], [[Addiction]], [[Vulnerability]], [[Trauma]], [[Boundaries]], [[Masculinity]], [[Legacy]], [[Purpose]], [[Fame]], [[Parenting]], [[Happiness]], [[Perfectionism]], [[Relationships]], [[Communication]]
+[[People pleasing]], [[Therapy]], [[Addiction]], [[Vulnerability]], [[Trauma]], [[Masculinity]], [[Parenting]], [[Boundaries]], [[Legacy]], [[Communication]], [[Self-awareness]], [[Purpose]], [[Relationships]], [[Fame]], [[Social media]]

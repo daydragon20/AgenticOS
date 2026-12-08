@@ -218,3 +218,16 @@ Chesky vertelt hoe een eenzame, anders-voelende jeugd en een verslaving aan werk
 
 ## Concepten
 [[Loneliness]], [[Work addiction]], [[Hedonic adaptation]], [[Validation]], [[Friendship]], [[Regret]], [[Time perspective]], [[Startup]], [[Product-market fit]], [[Word of mouth]], [[Creativity]], [[Data-driven decision making]], [[Founder mode]], [[Company culture]], [[Leadership]], [[Crisis management]], [[Layoff]], [[Industrial design]], [[Service design]], [[Mentorship]], [[Purpose]], [[Belonging]], [[Introspection]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Nieuwsgierig in plaats van oordelen]] *(7 afl.)*
+- [[Zeg wat mensen betekenen]] *(4 afl.)*
+- [[Intuitie oefenen in kleine keuzes]] *(4 afl.)*
+- [[Contact houden met naasten]] *(3 afl.)*
+- [[Succes lost niets in je op]] *(2 afl.)*
+- [[Optimistisch interpreteren]] *(3 afl.)*
+- [[Oude en nieuwe vrienden]] *(2 afl.)*
+- [[Iets van jezelf bouwen]] *(2 afl.)*
+- [[Teamnormen en platte organisatie]] *(2 afl.)*
+- [[Plannen op tien jaar]] *(2 afl.)*
+- [[Cultuur terugredeneren]] *(2 afl.)*

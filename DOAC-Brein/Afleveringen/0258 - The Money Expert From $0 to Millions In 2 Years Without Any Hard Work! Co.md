@@ -217,3 +217,14 @@ Sanchez wil mensen van huurder naar eigenaar brengen: koop kleine, winstgevende 
 
 ## Concepten
 [[Business acquisition]], [[Seller financing]], [[Deal structuring]], [[Earn-out]], [[Ownership]], [[Skin in the game]], [[Boring business]], [[Personal P&L review]], [[Sweat equity]], [[Motivated seller]], [[Money mindset]], [[Delayed gratification]], [[Compound interest]], [[Content marketing]], [[Networking]], [[Mentorship]], [[Who not how]], [[Goal setting]], [[A players]], [[Social comparison]], [[Identity change]], [[Fear]], [[Outbound sales]], [[Divorce]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Content over je vakgebied]] *(3 afl.)*
+- [[Erkenning en skin in the game]] *(2 afl.)*
+- [[Nieuwe gemeenschap zoeken]] *(2 afl.)*
+- [[A-, B- en C-spelers (2)]] *(2 afl.)*
+- [[Eerst een deal leren doen]] *(2 afl.)*
+- [[Saai bedrijf overnemen van stoppende eigenaar]] *(2 afl.)*
+- [[Zes maanden als kader]] *(2 afl.)*
+- [[Doelen met datum in agenda]] *(2 afl.)*
+- [[Bedrijf kopen met tijd en kennis]] *(2 afl.)*

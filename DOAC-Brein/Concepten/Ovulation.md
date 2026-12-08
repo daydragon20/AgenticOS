@@ -25,4 +25,4 @@ afleveringen: 2
 - **Vruchtbaar venster berekenen**: Bepaal je gemiddelde cycluslengte (dag 1 = eerste bloedingsdag) → Trek 14 af voor de verwachte ovulatiedag → Het venster is de 5 dagen ervoor plus de ovulatiedag → Of: elke dag/om de dag seks zonder tracken bij regelmatige cyclus — [[0356 - The Pregnancy Doctor Pregnancy Halves Every Year After 32! If You Want 2+]] `1:16:02`
 
 ## Verwant
-[[Menstrual cycle]], [[Egg freezing]], [[Insulin resistance]], [[Estrogen]], [[Endometriosis]], [[Egg quality]], [[Inflammation]], [[PCOS]], [[Menopause]], [[Sleep]], [[Progesterone]], [[Alcohol]], [[Relationship]], [[Miscarriage]], [[Exercise]]
+[[Egg quality]], [[Menopause]], [[Inflammation]], [[PCOS]], [[Insulin resistance]], [[Endometriosis]], [[Progesterone]], [[Egg freezing]], [[Estrogen]], [[Sleep]], [[Menstrual cycle]], [[Embryo banking]], [[Ovarian reserve]], [[Sperm health]], [[Stress]]

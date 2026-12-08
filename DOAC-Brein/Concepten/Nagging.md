@@ -17,4 +17,4 @@ afleveringen: 1
 - Een patiënt of familielid beter laten worden vraagt loslaten: als je het eigenaarschap van hun probleem teruggeeft, krijgen ze agency; mensen veranderen pas bij een eigen moment van helderheid. Zijn relatie met zijn broer verbeterde toen hij stopte met zorgen over wat hij at. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:27:44`
 
 ## Verwant
-[[Calorie deficit]], [[Food industry]], [[Willpower]], [[Food environment]], [[Depression]], [[Marketing to children]], [[Dietary supplement]], [[Gene-environment interaction]], [[Poverty]], [[Energy density]], [[Obesity]], [[Gut microbiome]], [[Ultra-processed food]], [[Food addiction]], [[Parenting]]
+[[Parenting]], [[Satiety]], [[Food industry]], [[Marketing to children]], [[Energy density]], [[Calorie deficit]], [[Food addiction]], [[Artificial sweetener]], [[Poverty]], [[Whole food]], [[Willpower]], [[Gut microbiome]], [[Exercise]], [[Constrained energy expenditure]], [[Dietary supplement]]

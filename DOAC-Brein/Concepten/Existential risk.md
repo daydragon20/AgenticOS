@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 10
 ---
 # Existential risk
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 10 aflevering(en).*
 
 ## Hoe gasten het zien
 - Risico dat mensen niet meer de dominante soort zijn of dat kleine groepen wereldwijd destabiliseren. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]]
 - Het aantal technologieën en processen dat de mensheid kan uitroeien groeit, waardoor het moment van uitsterven dichterbij komt. — [[0376 - The Professor Banned From Speaking Out We Need To Start Preparing! The Te]]
 - Het risico dat AI zonder mensen kan en wil en ons uitroeit; niemand weet hoe groot, Hinton gokt 10-20%. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 - Het risico op uitsterven van de mensheid, volgens de gast vooral door ongecontroleerde superintelligentie of AI-ontworpen virussen. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
+- De claim van o.a. Altman, Amodei en Musk dat AI de mensheid kan vernietigen; volgens Hao deel van de mythe die macht legitimeert. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]]
 - Technologie (kernwapens, AI, robots) is volgens hem harder gegroeid dan onze mentaliteit. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - Kans dat AI tot uitsterven of een gelijkaardige ramp leidt. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - Uitsterven of verlies van de toekomst van de mens door AI; volgens hem 'gewoon gezond verstand'. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]]
@@ -40,6 +41,9 @@ afleveringen: 9
 - De gast gelooft in eigenbelang: als bouwers van AI inzien dat superintelligentie slecht voor henzelf is, stoppen ze. Hinton, Bengio en duizenden wetenschappers waarschuwen al; dat moet universeel worden. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `47:12`
 - Zelfs bij 1% kans op uitsterven zou je het niet doen, en het is erger: niet alleen jijzelf sterft maar iedereen. Geïnformeerde toestemming is onmogelijk, want je kunt niet instemmen met iets onverklaarbaars en onvoorspelbaars; dit is dus ongeoorloofd experiment op mensen. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `52:55`
 - Zorgen over AI zijn als zorgen over honger of oorlog: je kunt je eindeloos druk maken over wat je niet kunt veranderen. Mensen filteren wereldleed omdat ons brein voor een tribe van een dozijn mensen is gebouwd, niet voor duizenden slachtoffers per dag online. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `1:18:31`
+- Altman beschreef in 2015 AI als de grootste bedreiging, vooral in woorden die Musk al gebruikte; volgens Hao stemde hij zijn taal af om Musk als medeoprichter te winnen. ⚠️ — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `09:50`
+- Het doemverhaal en het utopieverhaal horen bij elkaar: de leiders hebben beide nodig om te zeggen dat alleen zij de technologie mogen sturen, en om 'de ander (China, Google) is erger' te kunnen aanvoeren. ⚠️ — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `32:07`
+- Uitspraken als '10-25% kans op catastrofe' zijn volgens Hao geen echte voorspellingen maar speech acts om macht en geld naar zich toe te trekken; leiders verliezen zich ook in hun eigen mythe (Dune-analogie). ⚠️ — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `59:05`
 - Hancock is er rotsvast van overtuigd dat de huidige beschaving het risico loopt zichzelf te vernietigen: technologie (kernwapens, AI, robots) groeide harder dan onze mentaliteit, en mensen onderschatten de gruwel van wereldoorlog. Een nieuwe komeet (de Taurid-meteorenstroom, in juni en oktober-november) is mogelijk, maar kernoorlog is de veel waarschijnlijkere ramp. — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `1:40:30`
 - Het tegenverhaal dat zorgen over AI 'doomerisme' zijn, is volgens de gast recent en wordt gepusht door wie ervan profiteert; de zorgen bestaan al decennia, ook binnen de oprichtingsverhalen van DeepMind, OpenAI en Anthropic. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `08:43`
 - Ongeveer 70 procent kans dat het 'vreselijk misgaat', zoals uitsterven, maar dat is een van meerdere mogelijkheden (AI neemt over zonder iedereen te doden). ⚠️ — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `41:46`
@@ -63,4 +67,4 @@ afleveringen: 9
 - AI hoeft ons niet te haten: als een krachtiger systeem ons niet waardeert zijn mensen een hinderpaal (uitzetten, tweede AI, nukes). We kunnen ook als neveneffect van zijn doelen uitsterven. — [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]] `1:47:07`
 
 ## Verwant
-[[Superintelligence]], [[Universal basic income]], [[AI alignment]], [[Artificial intelligence]], [[AI safety]], [[Recursive self-improvement]], [[Transhumanism]], [[Autonomous weapons]], [[Cybersecurity]], [[Geopolitics]], [[Parenting]], [[Neural network]], [[AI regulation]], [[Capitalism]], [[Consciousness]]
+[[Superintelligence]], [[Universal basic income]], [[AI alignment]], [[Artificial intelligence]], [[AI safety]], [[Recursive self-improvement]], [[Transhumanism]], [[Reinforcement learning]], [[Autonomous weapons]], [[Regulation]], [[Geopolitics]], [[Cybersecurity]], [[Parenting]], [[Neural network]], [[Capitalism]]

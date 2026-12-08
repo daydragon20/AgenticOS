@@ -27,4 +27,4 @@ afleveringen: 3
 - Rijkdom (en pensioen) is wanneer je cash flow uit assets je uitgaven overstijgt; bij 70.000 dollar per jaar en 7% rendement heb je ca. 1 miljoen nodig. Geld hebben komt eerst; geld in passief inkomen beleggen vereist kapitaal. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `2:03:30`
 
 ## Verwant
-[[Sleep]], [[Dopamine]], [[Men's mental health]], [[Purpose]], [[Structure]], [[Mentality]], [[Self-deprecating humor]], [[Pressure]], [[Authenticity]], [[Leadership]], [[Support network]], [[Work-life balance]], [[Elite performance]], [[Bullying]], [[Belief]]
+[[Sleep]], [[Dopamine]], [[Accountability]], [[Mentality]], [[Support network]], [[Leadership]], [[Elite performance]], [[Pressure]], [[Self-deprecating humor]], [[Purpose]], [[Bullying]], [[Locker room culture]], [[Work-life balance]], [[Confidence]], [[Defense mechanism]]

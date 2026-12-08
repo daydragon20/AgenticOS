@@ -217,3 +217,17 @@ De meeste mensen hebben een verkeerd beeld van seks en verlangen: ze wachten tot
 
 ## Concepten
 [[Sexual desire]], [[Spontaneous desire]], [[Responsive desire]], [[Sexual currency]], [[Sexual script]], [[Orgasm gap]], [[Mindfulness]], [[Attention]], [[Stress]], [[Arousal non-concordance]], [[Communication]], [[Sexual satisfaction]], [[Sex frequency]], [[Initiation]], [[Pressure]], [[Long-term relationship]], [[Parenthood]], [[Mental load]], [[Sleep]], [[Monogamy]], [[Open relationship]], [[Novelty]], [[Conditions for good sex]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerlijk praten over seks]] *(12 afl.)*
+- [[Professionele hulp bij seksuele problemen]] *(7 afl.)*
+- [[Moeilijke gesprekken aangaan]] *(5 afl.)*
+- [[Spontaan en responsief verlangen]] *(5 afl.)*
+- [[Intimiteit inplannen, geen seks]] *(2 afl.)*
+- [[Sexual currency opbouwen]] *(2 afl.)*
+- [[Koerscorrecties en routine benoemen]] *(2 afl.)*
+- [[Schakelen verhoogt stress]] *(2 afl.)*
+- [[Eerlijk verdelen]] *(2 afl.)*
+- [[Wrok en minachting onderscheiden]] *(2 afl.)*
+- [[Stap voor stap bij ontbrekende seks]] *(2 afl.)*
+- [[Zeg wat je niet durft]] *(2 afl.)*

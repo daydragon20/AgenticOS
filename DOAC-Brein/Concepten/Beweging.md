@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Beweging
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 
@@ -17,6 +17,7 @@ afleveringen: 3
 - Een studie uit Engeland zou tonen dat racketsporten (tennis, tafeltennis, badminton, pickleball) de langste levensduur geven en voetbal en football de laagste. ⚠️ — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `14:12`
 - Loopsnelheid voorspelt levensduur: wie op 80 drie mijl per uur loopt heeft 90% kans om 90 te worden; bij één mijl per uur is die kans 90% dat je het niet haalt. Beweging verhoogt bloedtoevoer, BDNF, serotonine en dopamine. ⚠️ — [[0294 - The ADHD Doctor “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have]] `1:35:55`
 - Fitnessdoelen worden zelfdestructief als ze het einddoel zijn: wie in september zijn spieren heeft maar geen extra aandacht krijgt, ervaart de arrival fallacy. Een beter einddoel is intrinsiek, zoals lang leven met je gezin. — [[0317 - No. 1 Happiness Expert If Your Friends Get Divorced So Will You! Single F]] `33:03`
+- Vrouwen die veel trainen, te weinig eten en niet bijtanken kunnen hormonen (FSH, LH) verstoren en amenorroe krijgen; de gast overkwam dit zelf in haar vroege twintig tijdens marathonwerk. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `33:36`
 
 ## Verwant
-[[Loneliness]], [[Leadership]], [[Screen time]], [[Parenting]], [[Relationships]], [[Dopamine]], [[Serotonin]], [[Gratitude]], [[Cortisol]], [[Prefrontal cortex]], [[Happiness]], [[Monogamy]], [[Rite of passage]], [[Wealth]], [[Seed oil]]
+[[Loneliness]], [[Parenting]], [[Screen time]], [[Leadership]], [[Relationships]], [[Omega-3]], [[Inflammation]], [[Vitamin D]], [[Dopamine]], [[Happiness]], [[Cortisol]], [[Serotonin]], [[Prefrontal cortex]], [[Sleep]], [[Gratitude]]

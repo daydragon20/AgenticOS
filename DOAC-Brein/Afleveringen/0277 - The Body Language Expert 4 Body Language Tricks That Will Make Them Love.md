@@ -198,3 +198,15 @@ Lichaamstaal werkt in twee richtingen: ze zegt iets tegen anderen en ook tegen j
 
 ## Concepten
 [[Body language]], [[Power pose]], [[Embodied cognition]], [[Facial feedback]], [[Relaxation response]], [[Behavioral approach system]], [[Sense of power]], [[Imposter syndrome]], [[Self-affirmation]], [[Self-story]], [[Authenticity]], [[Deception detection]], [[Complementarity]], [[Nudge]], [[Upward spiral]], [[Surge capacity]], [[Trust]], [[Bullying]], [[Bystander intervention]], [[Eye contact]], [[Posttraumatic stress disorder]], [[Depression]], [[Scarcity mindset]], [[Status]], [[Active listening]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Elke dag in beweging]] *(8 afl.)*
+- [[Beheersbaar van onbeheersbaar scheiden]] *(5 afl.)*
+- [[Zelfbedrog en eigen waarde]] *(4 afl.)*
+- [[Rustig en eerlijk bespreken]] *(3 afl.)*
+- [[Veel oefenen voor publiek]] *(3 afl.)*
+- [[Eén kleine verandering tegelijk]] *(2 afl.)*
+- [[Eerst luisteren in conflict]] *(2 afl.)*
+- [[Nieuw bewijs verzamelen]] *(2 afl.)*
+- [[Macht-met in plaats van macht-over]] *(2 afl.)*
+- [[Overambitieuze doelen en deadlines]] *(2 afl.)*

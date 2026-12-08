@@ -14,4 +14,4 @@ afleveringen: 1
 - Recente data zouden laten zien dat patiënten met de hoogste LDL tot hun negentig leven; de vraag of je LDL moet verlagen is volgens hem niet simpel. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:36:49`
 
 ## Verwant
-[[Toxins]], [[Visceral fat]], [[Coronary calcium score]], [[Depression]], [[Advanced glycation end products]], [[Omega-3]], [[Exercise]], [[Food]], [[Insulin resistance]], [[Leaky gut]], [[Statin]], [[Fatty liver]], [[Mindfulness]], [[Gut microbiome]], [[Dietary fiber]]
+[[Stem cell]], [[Omega-3]], [[Fatty liver]], [[Advanced glycation end products]], [[Toxins]], [[Resistant starch]], [[Inflammation]], [[Atherosclerosis]], [[Insulin resistance]], [[Vagus nerve]], [[Hyperinsulinemia]], [[Fasting]], [[Statin]], [[Mindfulness]], [[Lang leven]]

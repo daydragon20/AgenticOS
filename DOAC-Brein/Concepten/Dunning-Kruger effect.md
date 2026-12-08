@@ -16,4 +16,4 @@ afleveringen: 1
 - Het is verleidelijk één boeman te zoeken (additief, olie, suiker); de waarheid is complexer. Wie genuanceerd praat zit dichter bij de realiteit; wie 'op de top van Mount Stupid' predikt wijst één oorzaak aan. — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `1:40:10`
 
 ## Verwant
-[[Alcohol]], [[Strength training]], [[Visceral fat]], [[Marginal decade]], [[Testosterone]], [[Insulin resistance]], [[Muscle mass]], [[Grip strength]], [[Estrogen]], [[Protein]], [[Bone density]], [[Dynamic neuromuscular stabilization]], [[Injury prevention]], [[Osteoporosis]], [[Heart rate recovery]]
+[[Osteoporosis]], [[Injury prevention]], [[Healthspan]], [[Bone density]], [[Heart rate recovery]], [[Testosterone]], [[Insulin resistance]], [[Zone 2]], [[Muscle mass]], [[Fuel partitioning]], [[Centenarian decathlon]], [[VO2 max]], [[Marginal decade]], [[Electrolytes]], [[Aromatization]]

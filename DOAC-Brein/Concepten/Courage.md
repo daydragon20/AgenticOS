@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 12
 ---
 # Courage
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Ben is moed niet gevechtsbereidheid maar de eerste stap zetten, zoals je moeder vertellen dat je toch het leger in wilt. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
 - Moed komt eerst en vertrouwen volgt; door stappen buiten je comfortzone te zetten bouw je bewijs op. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]]
 - Definitie: doen wat je vreest; verschil tussen ondernemers en aspirant-ondernemers. — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]]
 - Moed is handelen ondanks angst; je bent pas een lafaard als angst je gedrag van je doel afdraait. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
+- De bereidheid om je volledig te laten zien als je de uitkomst niet kunt voorspellen; zonder onzekerheid, risico en blootstelling is er geen moed. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]]
 - Moed is besmettelijk; vragen stellen en standpunt innemen valt vaak mee. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 
 ## Advies
@@ -46,12 +47,18 @@ afleveringen: 11
 - Je bent pas lafaard als je angst je gedrag van je doel af laat sturen; moed is handelen ondanks angst. Hormozi is banger voor het etiket lafaard dan voor falen. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `11:20`
 - Het winnende idee voor 2025 is de moed om jezelf te zijn; je moet vaak een diluted versie vermijden want 'verdunning' wordt het werk van iedereen. Elk groot effect roept een even grote tegenkracht op. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `39:34`
 - Een wrestlingmatch in Mali leerde hem dat je 'groot' wordt door de uitdaging aan te gaan, niet door te winnen. Beide partijen hielden respect voor elkaar, zelfs jaren later. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:18:14`
+- Het belangrijkste onderzoeksresultaat van 25 jaar: angst houdt ons niet tegen om moedig te zijn, het pantser dat we aantrekken uit zelfbescherming doet dat. Iedereen is bang; gevaarlijk is waar je naar grijpt en hoe dat je van liefde, verbondenheid en je waarden afvoert. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:21:51`
+- Het tegenovergestelde van moed is niet angst maar pantser, oftewel zelfbescherming. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:25:05`
+- Vulnerability is het gevoel bij onzekerheid, risico en emotionele blootstelling. Zonder dat drietal is er geen moed: bij special forces in Fort Bragg kon niemand een voorbeeld van moed zonder die elementen noemen, en de Seattle Seahawks zeiden hetzelfde. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:04:29`
+- Moed is aanwezig zijn en alles geven wanneer je de uitkomst niet kunt voorspellen; als je weet hoe het afloopt, is het geen moed. Voorbeeld: als eerste ik hou van je zeggen. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:06:04`
+- Vier vaardigheden van moed uit haar grounded-theory-onderzoek: waarden kennen, begrijpen wat je in de weg zit bij kwetsbaarheid, vertrouwen opbouwen en zelfvertrouwen, en opstaan na falen. Ze zijn meetbaar en leerbaar; 165.000 mensen in 45 landen doorliepen het. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:26:08`
 - Coming out: hij erkende het pas ver in zijn twintigers omdat hij wilde dat het niet waar was; het proces eindigde met het vertellen aan een vriend toen hij burgemeester werd. Het keerpunt was de brief die hij schreef voor het geval hij niet terug zou komen uit Afghanistan: 'ik weet niet wat het is om verliefd te zijn'. Hij beloofde zichzelf het aan te pakken bij veilige terugkeer. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:46:04`
 - Zijn show draait om geen angst voor vragen en niet te tribaal zijn; hij kan zeggen dat hij fouten maakt en verbetert publiekelijk. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:24:31`
 - Moed is besmettelijk: je kunt over controversiële zaken praten en het valt meestal mee met de reacties. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:26:03`
 
 ## Protocollen
 - **Eerste stap uit een verslaving en leegte (Bens route)**: Herinner je wat je als kind wilde worden; ga zitten met de vraag wat je echt wilt. → Vertel het aan iemand die dichtbij staat en zoek steun (bij hem moeder en vriendin). → Gooi de middelen weg en begin direct met kleine gezonde stappen: hardlopen, gezond eten, opruimen. → Begin een concreet traject met een einddoel (sollicitatie, selectie) en werk eraan met fysieke training. → Haal de eerste mijlpaal en erken die voor jezelf. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `31:06`
+- **Vier vaardigheden van moed**: Identificeer en begrijp je kernwaarden. → Begrijp wat je in de weg zit om met kwetsbaarheid om te gaan en leer er constructief doorheen te gaan. → Bouw vertrouwen op, ook zelfvertrouwen: een van de eerste slachtoffers van falen. → Leer opstaan na falen en teleurstelling en manage je eigen bounce. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:26:08`
 
 ## Verwant
-[[Resilience]], [[Trauma]], [[Leadership]], [[Work-life balance]], [[Happiness]], [[Parenting]], [[Addiction]], [[Purpose]], [[Grief]], [[Career]], [[Marketing]], [[Therapy]], [[Decision making]], [[Entrepreneurship]], [[Responsibility]]
+[[Resilience]], [[Leadership]], [[Parenting]], [[Work-life balance]], [[Trauma]], [[Happiness]], [[Grief]], [[Therapy]], [[Addiction]], [[Purpose]], [[Communication]], [[Career]], [[Decision making]], [[Marketing]], [[Entrepreneurship]]

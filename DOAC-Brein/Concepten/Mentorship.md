@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 34
+afleveringen: 38
 ---
 # Mentorship
 
-*Komt voor in 34 aflevering(en).*
+*Komt voor in 38 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een mentor vragen werkt als je hun belangen begrijpt en bijna niets vraagt en iets teruggeeft. — [[0103 - 6 BEST Pieces Of Business Advice That Made Me Millions]]
@@ -29,6 +29,7 @@ afleveringen: 34
 - Oudere artiesten (Chuck D, Big Daddy Kane) gaven hem kennis; hij geeft dat nu door aan jonge artiesten. — [[0302 - Busta Rhymes His Death Stopped My Career! Busta Rhymes Finally Opens Up A]]
 - Humberto Gatica, Paul Anka en Ryan Reynolds gaven hem cruciale adviezen op kantelmomenten. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - Mensen als Peter Waterman en advocaat Tony Russell namen hem onder hun hoede nadat hij liet zien dat hij werk wilde verzetten. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
+- Vraag niet om een mentor maar om advies en bouw zo een band. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]]
 - Randolph's missie nu: anderen helpen hun kans op succes als ondernemer te vergroten. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
 - Mentoren verwerf je door kleine vragen, snelle opvolging en aantoonbare impact (follow-through). — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]
 - Je hebt geen mentor nodig, wel modellen van mensen voor je waarvan je gedrag kunt nabootsen. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
@@ -36,6 +37,9 @@ afleveringen: 34
 - Mentoring is de rode draad in Michelle's vreugde; ouders, Valerie en Barack waren haar mentoren. — [[0466 - Former First Lady (Michelle Obama) This Is A Scam! People Were Running Fr]]
 - Zoek geen mentor, maar stel vragen aan wie er om je heen is en gebruik iedereen in je omgeving als leermeester. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
 - Kies werk op basis van wie je leert; goede leiders laten je fouten zelf herstellen. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
+- Succes begint vaak bij iemand die je het gevoel gaf dat je bijzonder was; samenleving moet kinderen dat signaal geven en de middelen erbij. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]]
+- Adviezen van mensen als Scooter Braun en Chris Rock sturen zijn keuzes. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
+- Zoek een meester, werk er jaren voor en leer; begin niet meteen zelf de wereld te redden. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]]
 - Prince leerde hem dat onafhankelijkheid het waardevolste bezit van een artiest is. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -67,6 +71,8 @@ afleveringen: 34
 - **Als je een machtig iemand moet overtuigen: toon wat je al hebt, vraag één kans en beloof dat je daarna nooit meer vraagt.** — Het is een kleine, afgebakende vraag die confrontatieschuwe mensen kunnen inwilligen. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `32:12`
 - **Win een mentor door te laten zien dat je bereid bent het werk te doen.** — Wie slimmer is, neemt je onder zijn hoede als je werk wilt verzetten. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `46:34`
 - **Zoek iemand die slimmer is dan jij en laat zien dat je werkt.** — Slim zijn is de juiste mentor vinden. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:47:43`
+- **Begin met werk dat een beetje geld oplevert met een plan.** — De beste manier om veel te verdienen is beginnen met weinig. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `41:54`
+- **Vraag advies in plaats van een mentor.** — Een mentor vragen is intimiderend; advies groeit uit tot een band. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `47:05`
 - **Koppel je als jonge starter aan de grootste, meest succesvolle persoon die je kunt bereiken en lever hem of haar zoveel mogelijk waarde.** — Echte competentie en honger zijn zeldzaam; wie veel middelen heeft, mist vooral mensen. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `24:56`
 - **Zoek rijke mensen in concentrische cirkels, beginnend bij wie je fysiek kunt bereiken.** — Minder concurrentie en lagere inzet; beroemdheden worden bestookt, een anonieme rijke eigenaar niet. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `27:02`
 - **Stel mentoren één korte vraag en laat daarna zien wat je ermee deed.** — Follow-through is zeldzaam; mensen voelen zich zo geïnvesteerd in jouw succes. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `31:14`
@@ -80,6 +86,11 @@ afleveringen: 34
 - **Laat je team experimenteren en leer ze wat je weet.** — De schoolbus-test: blijft het bedrijf bestaan zonder jou? — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `2:01:32`
 - **Kies tussen werken voor een topondernemer of zelf bouwen.** — Minder risico en snellere leercurve; partnerschap overslaat een deel van de rij. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `46:34`
 - **Bouw je netwerk via evenementen van banken en accountantskantoren.** — Jonge ambitieuze mensen worden vaak uitgenodigd en krijgen zo mentoren. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `49:11`
+- **Loop opgericht binnen in kamers waar je de enige bent, en denk aan de mensen die trots op je zijn.** — Het herinnert je aan wie je bent en verhindert dat je krimpt. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `21:28`
+- **Breid je materiaal en visie uit naar een breder publiek.** — Chris Rock zei: de wereld is groter dan je buurt; zo hoef je je werk nergens aan te passen. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:26:12`
+- **Als je een dream-job wilt: zoek mensen die je bewondert en help hen praktisch.** — Zo word je langzaam kerndeel van hun team. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `1:48:17`
+- **Zoek een meester en werk 5 jaar voor hem of haar voordat je zelf begint.** — Je weet niet wat je niet weet; mensen met ideeën missen vaak mensenvaardigheden. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:13:48`
+- **Als je eigenaar wilt worden van een droom, plan een persoonlijk contact en toon je werk.** — Een goede mentor kan de deur openen. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `1:20:19`
 
 ## Inzichten
 - Leer van mensen die verder zijn en neem kansen aan zonder je onzeker te voelen over een ondergeschikte rol; wie te onzeker is om te leren of te steunen blijft kleiner. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `58:33`
@@ -135,6 +146,10 @@ afleveringen: 34
 - Zijn advocaat zei dat de ineenstorting het beste was wat hem kon overkomen en dat hij beter mede-eigenaar van een label kon worden; BMG nam hem aan met een jaar de tijd om aan verkoopcijfers te voldoen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `42:24`
 - Peter Waterman was het belangrijkste moment van zijn carriere; hij kwam bijna elke dag langs in zijn studio, zette thee en keek hoe hij werkte, anderhalf jaar lang. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `46:34`
 - Slim zijn is iemand vinden die slimmer is dan jij en bereid is je onder zijn hoede te nemen; laat zien dat je bereid bent het werk te doen. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:47:43`
+- Groei lost veel op: een middelmatige medewerker bij een groeiend bedrijf (Google) deed het beter dan een goede bij een krimpend bedrijf (General Motors). Check of een bedrijf groeit, of iemand emotioneel investeert, of je leert en of de stad vitaal is. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `42:57`
+- Een goede vraag om advies is kort, heeft een persoonlijke connectie, is specifiek en je durft opnieuw te mailen; vraag niet 'wil je mijn mentor zijn' maar 'mag ik je advies' (koffie of 10-15 minuten). Zo bouw je de relatie. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `47:05`
+- Een voorbeeld: een bericht met een foto van de ontmoeting en een kwetsbare vraag kreeg een ja. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `52:12`
+- Bij Google ging volgens de gast 80% van de aanbiedingen aan een kandidaat met een voorspreker binnen het bedrijf (op 200 cv's, 20 uitgenodigd). ⚠️ — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:05:07`
 - Zijn vader (beleggingsadviseur, risicomijdend) overleed een week voor de dotcom-crash en miste zo dat hij gelijk had over de onzinwaarderingen. Hij had Randolph's werk daarvoor nooit begrepen en de speech voor de dvd-fabrikanten liet hem voor het eerst zien waar zijn zoon goed in was. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:15:55`
 - Zijn vaders leven liet zien dat je jezelf trouw kunt blijven en tevreden zijn zonder trends te volgen. Zijn 'Randolph rules of success' waren geen businesstips maar dat je een fatsoenlijk mens kunt zijn en toch slagen: doe 10% meer dan gevraagd, wees prompt, klaag niet, uit alleen constructieve kritiek, geen meningen zonder feiten. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `1:19:04`
 - In je twintiger jaren hoort de focus op leren te liggen, niet op verdienen: zie je salaris als geld dat kennis in je hoofd stopt en leer bij iemand van wie je het leven later wilt. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `10:46`
@@ -158,6 +173,10 @@ afleveringen: 34
 - Een mentor die vragen terugspeelt ('wat denk jij?') leert zelfredzaamheid en het hebben van een standpunt en een back-upplan. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:50:39`
 - Voor snel geld zonder kapitaal zijn er twee wegen: werken voor de beste ondernemer en leren (minder risico, midden rendement) of zelf bouwen (hoog risico, hoogste rendement); partnerschap kan het voorste deel van de rij overslaan. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `46:34`
 - Vaardigheden veranderen met de tijd (adverteren toen, AI nu); vraag mensen een niveau hoger welke skills je nodig hebt. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `50:14`
+- Harris groeide op tussen ouders die aan de burgerrechtenbeweging verbonden waren; elke boodschap thuis was dat je belangrijk bent en een plicht hebt om bij te dragen. Dat vormde haar dienstbare, rechtvaardigheidsgerichte loopbaan. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `05:15`
+- Kamer binnenlopen waar je de enige bent die er zo uitziet of zo ervaring heeft: kin omhoog, schouders naar achteren, en denk aan alle mensen die er niet zijn en trots op je zijn. Verwacht niet dat je waarde niet wordt gezien. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `21:28`
+- Bijna iedereen die succes heeft, had minstens een iemand die hem of haar overtuigde dat hij bijzonder was; dat geloof, met middelen erbij, maakt een samenleving sterker. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `23:34`
+- Zoek een meester en werk jaren voor hem of haar voor je zelf begint; mensen met een goed idee missen vaak mensenvaardigheden, en zijn organisatie startte pas toen een operationeel talent (Stefan, ex-Apple) kwam. — [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]] `2:13:48`
 - Prince leerde hem dat artiesten uiteindelijk onafhankelijk willen zijn: wie begint als zijn eigen enige geloofde, verkoopt stukken van zijn onafhankelijkheid zodra anderen investeren. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:14:22`
 
 ## Protocollen
@@ -166,8 +185,9 @@ afleveringen: 34
 - **Het perfecte bericht aan iemand van wie je iets wilt**: Vraag zo weinig mogelijk → Bied vooraf iets van waarde, ook als het symbolisch is → Erken hun drukte en tijdsgebrek → Doe onderzoek (interesses, hond, club) en toon dat → Bied aan een dag mee te kijken of een klein klusje te doen — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `1:02:32`
 - **Eén kans vragen bij een machtig persoon**: Zorg dat je al iets concreets hebt (vier of vijf songs/demo's) → Vraag een persoonlijk gesprek op een rustige plek → Vraag niets meer dan één kans om bij de besluitvormer te pitchen → Beloof dat je nooit meer vraagt als het nee is → Bied aan nuttig werk voor hem te doen — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `31:41`
 - **Het opbouwen van een mentorrelatie**: Zoek wie het beste is in je vak. → Neem contact op en kom regelmatig langs. → Doe nuttig werk (thee zetten, kijken, leren). → Laat zien dat je bereid bent te werken zonder betaling. → Vraag na verloop van tijd om samenwerking. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `46:34`
+- **Een goede e-mail om advies**: Wees kort → Maak een persoonlijke connectie (zelfde universiteit, ontmoeting, gemeenschappelijke vriend) → Stel een scherpe, kleine vraag of vraag een call van 10-15 minuten → Herinner na een paar dagen vriendelijk → Laat je niet ontmoedigen bij geen reactie — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `49:08`
 - **Mentorschap door micro-follow-up**: Stel een kort specifieke vraag over een keuze die iemand maakte → Zeg dat een zin genoeg is en dat ze niet hoeven te antwoorden → Pas het antwoord toe → Meld enkele weken later wat je ermee gedaan hebt en bedank → Herhaal over maanden tot jaren — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `31:14`
 - **Een medewerker opleiden voor tien jaar**: Kies iemand die coachbaar en geobsedeerd is en een lange carrière ziet. → Besteed jarenlang uren per dag aan hem (voorbeeld Tyler: 5-6 uur per dag, ± 4 jaar). → Betaal steeds meer naarmate hij waardevoller wordt. → Laat hem het werk doen waar jij zelf maar 5% van je tijd aan kunt besteden. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `25:00`
 
 ## Verwant
-[[Resilience]], [[Parenting]], [[Work-life balance]], [[Leadership]], [[Imposter syndrome]], [[Entrepreneurship]], [[Purpose]], [[Authenticity]], [[Mental health]], [[Hiring]], [[Happiness]], [[Communication]], [[Networking]], [[Creativity]], [[Empathy]]
+[[Resilience]], [[Parenting]], [[Leadership]], [[Work-life balance]], [[Imposter syndrome]], [[Entrepreneurship]], [[Purpose]], [[Authenticity]], [[Communication]], [[Mental health]], [[Social media]], [[Happiness]], [[Hiring]], [[Networking]], [[Creativity]]

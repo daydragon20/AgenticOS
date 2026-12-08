@@ -29,4 +29,4 @@ afleveringen: 4
 - Rijst bevat arseen en andere zware metalen; weken in water en het water weggooien helpt. Afkoelen en later opwarmen maakt resistent zetmeel, met minder insuline-effect. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:07:23`
 
 ## Verwant
-[[Insulin resistance]], [[Cortisol]], [[Inflammation]], [[Sleep]], [[Omega-3]], [[Dopamine]], [[Testosterone]], [[Vitamin D]], [[Autophagy]], [[Fasting]], [[Circadian rhythm]], [[Intermittent fasting]], [[Depression]], [[ADHD]], [[Obesity]]
+[[Insulin resistance]], [[Cortisol]], [[Omega-3]], [[Inflammation]], [[Sleep]], [[Testosterone]], [[Fasting]], [[Vitamin D]], [[Dopamine]], [[Autophagy]], [[Intermittent fasting]], [[Circadian rhythm]], [[Loneliness]], [[ADHD]], [[Heart rate variability]]

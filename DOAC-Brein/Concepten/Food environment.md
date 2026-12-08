@@ -1,17 +1,20 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Food environment
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - De omgeving met goedkope, verwerkte en altijd beschikbare calorieen die ons feest-hongerbrein overvraagt. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
 - De structuur om ons heen (goedkoop, beschikbaar, gemarket UPF) die gewicht bepaalt, meer dan individuele keuze. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]]
+- Omgeving vol goedkoop, ultrabewerkt voedsel dwingt tot trucs en nieuwe gewoonten. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
 
 ## Advies
 - **Eet minder suiker, minder vlees en meer groenten als algemene lijn.** — Hierover is bijna iedereen het eens. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `17:05`
+- **Eet bewust en stop even om te denken wat je eet.** — Regel 1 van zijn acht darmregels. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `24:58`
+- **Haal junkfood uit je omgeving en verander je eerste maaltijd.** — Wilskracht verliest van een voedselomgeving die tegen je werkt; de eerste maaltijd is het makkelijkst te sturen. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `1:33:28`
 
 ## Inzichten
 - Onze hersenen zijn gebouwd voor een omgeving van schaarste en feest-hongersnood. We leven nu in permanente overvloed: goedkope, verwerkte, altijd beschikbare calorieen, waardoor het brein zich natuurlijk gedraagt maar de omgeving fout is. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `28:29`
@@ -27,4 +30,4 @@ afleveringen: 2
 - Zijn eigen tweelingbroer nam 30 kilo toe nadat hij met stress naar Boston verhuisde en boven een burgerzaak woonde, terwijl Chris in het stabiele VK niet aankwam: zelfde genen, andere omgeving en toeval. — [[0292 - The Junk Food Doctor This Food Is Worse Than Smoking! & This Diet Prevent]] `1:05:24`
 
 ## Verwant
-[[Obesity]], [[Satiety]], [[Resistance training]], [[Fruit juice]], [[MC4R]], [[Muscle mass]], [[Protein]], [[Added sugar]], [[Weight stigma]], [[Caloric availability]], [[Veganism]], [[Metabolism]], [[Leptin]], [[Alkaline diet]], [[BMI]]
+[[Satiety]], [[Fiber]], [[Ketogenic diet]], [[Obesity]], [[Gut microbiome]], [[Depression]], [[Ultra-processed food]], [[Body positivity]], [[Fruit juice]], [[Added sugar]], [[Veganism]], [[Gluten intolerance]], [[Leptin]], [[Muscle mass]], [[Set point]]

@@ -27,4 +27,4 @@ afleveringen: 1
 - **Warm-up voor krachttraining**: Core-stabilisatie (DNS) in baby-posities → 90/90 of shinbox voor heupactivatie → Springen en voetwerk → Zeer lichte gewichten (leg extension, leg curl) → Meer springen, lunges en heen en weer bewegen — [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]] `33:59`
 
 ## Verwant
-[[Alcohol]], [[Strength training]], [[Visceral fat]], [[Marginal decade]], [[Dunning-Kruger effect]], [[Testosterone]], [[Insulin resistance]], [[Muscle mass]], [[Grip strength]], [[Estrogen]], [[Protein]], [[Bone density]], [[Dynamic neuromuscular stabilization]], [[Osteoporosis]], [[Heart rate recovery]]
+[[Osteoporosis]], [[Healthspan]], [[Bone density]], [[Heart rate recovery]], [[Testosterone]], [[Insulin resistance]], [[Zone 2]], [[Muscle mass]], [[Fuel partitioning]], [[Centenarian decathlon]], [[VO2 max]], [[Marginal decade]], [[Electrolytes]], [[Aromatization]], [[Grip strength]]

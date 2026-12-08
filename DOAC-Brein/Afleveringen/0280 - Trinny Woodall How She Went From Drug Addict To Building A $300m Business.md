@@ -197,3 +197,15 @@ Trinny vertelt hoe ze van verslaving en een leven waarin binnen en buiten niet m
 
 ## Concepten
 [[Addiction]], [[Recovery]], [[Relapse]], [[Imposter syndrome]], [[Authenticity]], [[Grief]], [[Suicide]], [[Post-traumatic stress disorder]], [[Entrepreneurship]], [[Ageism]], [[Perseverance]], [[Fundraising]], [[Customer retention]], [[Personalisation]], [[Persuasion]], [[Brand mission]], [[Community]], [[Success]], [[Hedonic adaptation]], [[Work-life balance]], [[Delegation]], [[Meditation]], [[Skincare]], [[Sunscreen]], [[Lymphatic drainage]], [[Single parenting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Succes breed definiëren]] *(7 afl.)*
+- [[Gevoelens voelen niet onderdrukken]] *(6 afl.)*
+- [[Hulp na groot verlies]] *(4 afl.)*
+- [[Tijd voor stilte]] *(4 afl.)*
+- [[Investeerders zelf kiezen]] *(2 afl.)*
+- [[Herstelnetwerk opbouwen]] *(2 afl.)*
+- [[Oude en nieuwe vrienden]] *(2 afl.)*
+- [[Pitch met bewezen bewijs]] *(2 afl.)*
+- [[Neem initiatief bij terugtrekkers]] *(2 afl.)*
+- [[Water, slaap en huid]] *(2 afl.)*

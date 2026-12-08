@@ -3,10 +3,10 @@ type: thema
 ---
 # Gezondheid & lichaam
 
-105 afleveringen.
+119 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Cortisol]], [[Circadian rhythm]], [[Stress]], [[Alcohol]], [[Gut microbiome]], [[Ultra-processed food]], [[Protein]], [[Dopamine]], [[Inflammation]], [[Exercise]], [[Menopause]], [[Ketogenic diet]], [[Vitamin D]], [[Trauma]], [[Caffeine]], [[Alzheimer's disease]], [[Depression]], [[Fasting]], [[Hormone replacement therapy]], [[Mitochondria]], [[Testosterone]], [[Omega-3]], [[GLP-1]], [[Meditation]], [[Muscle mass]], [[Visceral fat]], [[Estrogen]], [[Sarcopenia]], [[Breathwork]], [[Resilience]], [[Heart rate variability]], [[Sugar]], [[Obesity]], [[Fiber]], [[Creatine]], [[Anxiety]], [[Resistance training]]
+[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Circadian rhythm]], [[Cortisol]], [[Gut microbiome]], [[Alcohol]], [[Inflammation]], [[Stress]], [[Ketogenic diet]], [[Ultra-processed food]], [[Protein]], [[Vitamin D]], [[Dopamine]], [[Menopause]], [[Alzheimer's disease]], [[Exercise]], [[Trauma]], [[Testosterone]], [[GLP-1]], [[Caffeine]], [[Fasting]], [[Visceral fat]], [[Mitochondria]], [[Omega-3]], [[Creatine]], [[Depression]], [[Hormone replacement therapy]], [[Fiber]], [[Muscle mass]], [[Estrogen]], [[Resistance training]], [[Melatonin]], [[Sarcopenia]], [[Meditation]], [[Sugar]], [[Glymphatic system]], [[Sleep apnea]], [[Insulin]], [[PCOS]]
 
 ## Afleveringen
 - [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
@@ -19,6 +19,20 @@ type: thema
 - [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 - [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]]
+- [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]]
+- [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]]
+- [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]]
+- [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]]
+- [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]]
+- [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
+- [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
+- [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]]
+- [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]]
+- [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]]
+- [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]]
+- [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]]
+- [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
 - [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 - [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 - [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
@@ -114,3 +128,38 @@ type: thema
 - [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]]
 - [[0158 - Michael Pollan How To Change Your Mind]]
 - [[0065 - The Secret To A Good Nights Sleep with Stephanie Romiszewski]]
+
+## ↓ Onderwerpen
+- [[Afvallen en dieetvalkuilen]]
+- [[Bloedwaarden, tests en lichaamscontrole]]
+- [[Eetpatroon en eetgewoonten]]
+- [[Evolutie, overleving en mismatch]]
+- [[GLP-1-middelen en insulineresistentie]]
+- [[Gezond eten en darmen]]
+- [[Gezonde basis voeding, vasten, training]]
+- [[Gezondheid als levensstijl]]
+- [[Gezondheid, diagnose en behandeling]]
+- [[Gifstoffen, plastic en verzorgingsproducten]]
+- [[Hormonen, cyclus en seksuele gezondheid]]
+- [[Ketose, keto en metabole therapie]]
+- [[Koffie en cafeïne]]
+- [[Kou, hitte en vasten]]
+- [[Kracht, mobiliteit en lichaamsbeheersing]]
+- [[Kritisch omgaan met gezondheidsadvies]]
+- [[Lichaamsgrenzen, overbelasting en herstel]]
+- [[Lichaamsmodellen en metabolisme]]
+- [[Lichaamsrisico's en onveilige ingrepen]]
+- [[Licht en slaapomgeving]]
+- [[Melatonine, zon, ogen en huid]]
+- [[Mond, microbioom en leefomgeving]]
+- [[Risico's en waarschuwingen bij voeding]]
+- [[Rustpraktijken, training en korte gewoontes]]
+- [[Schoenen, kleding en wearables]]
+- [[Slaap]]
+- [[Stress en lichaam]]
+- [[Suiker, sap en bloedsuiker]]
+- [[Training en bewegingsgewoontes]]
+- [[Vitamines, omega-3 en supplementen]]
+- [[Water, mineralen en lucht]]
+- [[Zaad, planten en supplementen]]
+- [[Ziekterisico's en medische waarschuwingen]]

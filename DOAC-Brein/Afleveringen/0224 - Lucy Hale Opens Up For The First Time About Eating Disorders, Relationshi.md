@@ -154,3 +154,18 @@ Lucy Hale vertelt dat vroeg succes en een druk werkleven haar echte problemen (l
 
 ## Concepten
 [[Eating disorder]], [[Self-worth]], [[Addiction]], [[Sobriety]], [[People pleasing]], [[Impostor syndrome]], [[Inner child work]], [[Attachment style]], [[Codependency]], [[Control]], [[Coping mechanism]], [[Authenticity]], [[Social media]], [[Digital detox]], [[Self-compassion]], [[Identity]], [[Manifestation]], [[Positive affirmation]], [[Childhood trauma]], [[Resilience]], [[Hedonic adaptation]], [[Gratitude]], [[Joy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Partner die je aanvult]] *(9 afl.)*
+- [[Sociale media beperken als suiker]] *(10 afl.)*
+- [[Situaties waarin je niet drinkt]] *(5 afl.)*
+- [[Je eigen verhaal eerlijk delen]] *(5 afl.)*
+- [[Telefoon en klok 's nachts]] *(4 afl.)*
+- [[Geluk versus plezier en vreugde]] *(2 afl.)*
+- [[Snel succes is gevaarlijk]] *(2 afl.)*
+- [[Vriendelijk tegen jezelf praten]] *(2 afl.)*
+- [[Vriendelijke innerlijke stem]] *(2 afl.)*
+- [[Compassie voor je verleden]] *(2 afl.)*
+- [[Laat gedachten en verwachtingen los]] *(2 afl.)*
+- [[Leegte vullen of vernieuwen]] *(2 afl.)*

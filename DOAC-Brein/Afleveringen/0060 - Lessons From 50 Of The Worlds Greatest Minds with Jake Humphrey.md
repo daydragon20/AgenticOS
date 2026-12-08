@@ -224,3 +224,15 @@ Jake vergelijkt met Steven wat uit gesprekken met hoogpresteerders terugkomt: de
 
 ## Concepten
 [[Mistakes]], [[Self-awareness]], [[Anxiety]], [[Present moment]], [[Happiness]], [[Hustle culture]], [[Consistency]], [[Passion]], [[Burnout]], [[Survivorship bias]], [[Social comparison]], [[Authenticity]], [[Social media]], [[Podcasting]], [[Ownership]], [[Procrastination]], [[Networking]], [[Probabilistic thinking]], [[Flow state]], [[Childhood trauma]], [[Intrinsic motivation]], [[Representation]], [[Failure]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Arrival fallacy]] *(7 afl.)*
+- [[Angst herduiden en kalmeren]] *(5 afl.)*
+- [[Je eigen verhaal eerlijk delen]] *(5 afl.)*
+- [[Eerst zelf onderzoeken]] *(4 afl.)*
+- [[Vervalst beeld en jaloezie]] *(4 afl.)*
+- [[Catastrofale schade berekenen en verzekeren]] *(2 afl.)*
+- [[Begin nu met je podcast]] *(2 afl.)*
+- [[Iets van jezelf bouwen]] *(2 afl.)*
+- [[Passie en levenstaak zoeken]] *(2 afl.)*
+- [[Doelen consequent halen]] *(2 afl.)*

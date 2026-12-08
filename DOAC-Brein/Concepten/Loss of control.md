@@ -16,4 +16,4 @@ afleveringen: 2
 - Het standaardverloop lijkt op het kiezen van een nieuwe soort die ons niet meer nodig heeft: breinen die we niet kunnen doorgronden, slimmer dan wij, in charge, met lichamen. Interpretability en alignment-onderzoek kunnen dat veranderen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `1:10:24`
 
 ## Verwant
-[[Self-fulfilling prophecy]], [[Journey vs destination]], [[Building blocks]], [[Relationship]], [[Fame]], [[Mindfulness]], [[Altruism]], [[Couples therapy]], [[Failure]], [[Panic attack]], [[Risk management]], [[Human connection]], [[Skill]], [[Education system]], [[Urban living]]
+[[Jealousy]], [[Fear of failure]], [[Independence]], [[Education system]], [[Preventive therapy]], [[Purpose]], [[Narrative control]], [[Authenticity]], [[Mood]], [[Hedonic adaptation]], [[Self-confidence]], [[Human connection]], [[Default state]], [[Death anxiety]], [[Social connection]]

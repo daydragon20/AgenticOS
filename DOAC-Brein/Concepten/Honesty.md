@@ -107,4 +107,4 @@ afleveringen: 18
 - **Eerlijke feedback bij emotionele ander**: Zeg in het moment iets waars en steunends → Wacht tot de adrenaline weg is → Bel de volgende dag en geef rationele feedback — [[0176 - Simon Sinek The Advice Young People NEED To Hear]] `1:39:12`
 
 ## Verwant
-[[Anxiety]], [[Relationships]], [[Communication]], [[Purpose]], [[Authenticity]], [[Social media]], [[Happiness]], [[Resilience]], [[Identity]], [[Self-awareness]], [[Mindfulness]], [[Leadership]], [[Mental health]], [[Grief]], [[Trust]]
+[[Relationships]], [[Anxiety]], [[Communication]], [[Purpose]], [[Authenticity]], [[Social media]], [[Happiness]], [[Resilience]], [[Self-awareness]], [[Identity]], [[Leadership]], [[Mindfulness]], [[Mental health]], [[Grief]], [[Trust]]

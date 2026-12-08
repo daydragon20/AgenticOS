@@ -16,4 +16,4 @@ afleveringen: 1
 - Volgens Stan Tatkin (PACT) kan een onveilige relatie veilig worden als beiden willen werken, en kan trauma ook in de relatie genezen. Je hoeft dus niet eerst 'compleet' te zijn. — [[0257 - Queer Eye Star Opens Up About Hitting Rock Bottom Jonathan Van Ness]] `34:33`
 
 ## Verwant
-[[Rock bottom]], [[Sexual abuse]], [[Vulnerability]], [[Creativity]], [[Methamphetamine]], [[Window of tolerance]], [[Trauma]], [[Internal Family Systems]], [[12-step program]], [[Authenticity]], [[Secure attachment]], [[Sex positivity]], [[Mindfulness]], [[Intersex]], [[Negativity bias]]
+[[Sex positivity]], [[Internal Family Systems]], [[Boundaries]], [[Escapism]], [[Politics]], [[Negativity bias]], [[Vulnerability]], [[Sexual abuse]], [[Rock bottom]], [[Relationships]], [[Authenticity]], [[Mindfulness]], [[Window of tolerance]], [[Allyship]], [[Trauma]]

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 74
+afleveringen: 78
 ---
 # Work-life balance
 
-*Komt voor in 74 aflevering(en).*
+*Komt voor in 78 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Steven past de traditionele opvatting niet op wie van zijn werk houdt; werk is voor hem een hobby en dus 'life life balance'. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]]
@@ -57,16 +57,19 @@ afleveringen: 74
 - Isaacson kiest bewust voor balans en een huwelijk van bijna 40 jaar; Musk doet dat niet. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
 - Tourschema van drie weken op, twee weken af, afgestemd op de filmplanning van zijn vrouw. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]]
 - Henry vlucht in werk uit angst om thuis onhandig te zijn; zoekt een balans. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]]
+- Volgens de gast vaak gepredikt door mensen die eerst enorm hard werkten; belangrijker is of werk een asset opbouwt. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]]
 - Heaton noemt het onzin voor wie iets groots wil bouwen; hij kiest voor volledige toewijding met de erkende prijs. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
 - Na zijn zoon: geen e-mail na 17.30-18.00, geen telefoon, drie dagen weekend. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - Bewust grenzen stellen, zoals elke dinsdag om 5 uur vertrekken voor een date night, en dit voordoen aan het team. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
 - Je bedrijf weerspiegelt je privéleven; zet dat eerst op orde. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
 - In een competitieve startup vaak niet haalbaar; wees eerlijk over de verwachtingen bij het aannemen. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]]
+- Seizoenen van sprints en rust in plaats van continu balans. — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]]
 - Hormozi ziet werk, liefde en geluk als één geheel en kiest hard werk als doel. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
 - Volgens Emma is balans jouw eigen verantwoordelijkheid, niet die van de werkgever, en extreem succes vraagt extra inzet. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]]
 - Telefoons en AI halen de natuurlijke grens tussen werk en thuis weg, waardoor druk toeneemt. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]]
 - Hinton heeft spijt dat hij te weinig tijd met zijn vrouw en jonge kinderen doorbracht door obsessie met werk. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
 - Een strikt onderscheid tussen 'Louis op werk' en 'Louis als vader/vriend'. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
+- Balans is volgens haar een illusie; richt je op een leven in lijn met je prioriteiten. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]]
 - Zakelijke drukte kan een gezin kosten; kinderen weten wanneer je er wel of niet echt bent. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]]
 - Cuban heeft spijt van gemiste kleine momenten met zijn kinderen. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
@@ -131,6 +134,7 @@ afleveringen: 74
 - **Bepaal bewust welke balans werk-leven jij wilt en betaal niet de prijs van een ander.** — De donkere kant van succes zit in de lichte kant verweven. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:18:42`
 - **Pas je werkritme aan op je gezin: plan afwezigheid samen met je partner vooraf.** — Zo laat hij met daden zien dat gezin voorgaat, ook al kost het geld. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `05:44`
 - **Zeg nee tegen werk als je gezinstijd kunt kiezen.** — Werk is een vluchtroute voor ongemak thuis. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:40:02`
+- **Kies werk dat tegelijk een asset opbouwt.** — Dan wordt hard werk een keuze en geen uitputting. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:49:31`
 - **Wees gebalanceerd en stuur bij met feedback van je omgeving.** — Elke eigenschap die tot het uiterste gaat wordt een probleem. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:30:30`
 - **Stel grenzen aan e-mail en telefoon.** — Je hoort alleen wat belangrijk is en je bent gelukkiger. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:23:15`
 - **Probeer het uit om vier dagen te werken of een drie-daagse weekend te nemen.** — Het maakt volgens hem weinig verschil voor het resultaat. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:28:28`
@@ -139,6 +143,7 @@ afleveringen: 74
 - **Zet eerst je privéleven op orde.** — Je zaak is een weerspiegeling van je privéleven en beide beïnvloeden elkaar. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `2:01:33`
 - **Wees bij werving eerlijk over werkdruk.** — Wie in een competitieve markt zit, kan niet met een normaal tempo winnen; mensen mogen kiezen. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `1:07:11`
 - **Als je met je hoofd bij werk bent thuis: wees eerlijk en vraag om uitstel in plaats van te zeggen 'jij begrijpt het niet'.** — Partners moeten in elkaar en elkaars werk geloven; gaslighten schaadt op lange termijn. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:46:51`
+- **Bepaal bij welke omvang je tevreden bent voordat je gaat schalen.** — Een klein bedrijf kan zeer vervullend en winstgevend zijn; het grotere vraagt dat je van business en technologie houdt. — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `53:42`
 - **Beheers je eigen werk-privebalans in plaats van die bij de werkgever neer te leggen.** — Het is jouw verantwoordelijkheid en kan binnen flexibele uren. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `29:19`
 - **Kijk of je tijd verdeelt over wie het belangrijkst voor je is.** — Waar je tijd naartoe gaat bepaalt de relatie; urgentie is vaak nep. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:42:26`
 - **Verberg apps die je onbewust opent.** — Gebruik daalde sterk omdat openen een bewuste keuze werd. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:10:25`
@@ -147,6 +152,8 @@ afleveringen: 74
 - **Bouw een leven dat niet afhangt van werk als identiteit.** — Werk als levensdoel noemt hij een capitalistische leugen. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `01:26:36`
 - **Scheid scherp wie je op werk bent en wie je thuis bent.** — Het beschermt tegen het opgaan in je werkidentiteit en maakt je aanwezig voor je gezin. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `53:47`
 - **Maak als je veel werkt expliciet tijd voor familie en zelfzorg, nu en niet later.** — Jonge mensen onderschatten de waarde ervan; het wordt pas zichtbaar met leeftijd. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:54:23`
+- **Combineer hard werken met bewust gezinstijd.** — Hard werken en flexibiliteit sluiten elkaar niet uit. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `53:02`
+- **Streef naar een leven dat past bij je prioriteiten in plaats van naar balans.** — Het leven is te onvoorspelbaar om evenwicht vast te houden. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `1:25:42`
 - **Wees er echt voor je kinderen, niet alleen fysiek aanwezig.** — Kinderen merken wanneer je er wel en niet bent. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:31:17`
 - **Plan tijd voor wat je leuk vindt voordat het te laat is.** — Mensen worden softer met de leeftijd en stellen uit. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:20:57`
 - **Wees er voor je kinderen bij, ook bij kleine momenten.** — Cuban heeft er spijt van en verliet Shark Tank en de Mavs mede daarom. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:24:22`
@@ -283,6 +290,8 @@ afleveringen: 74
 - De prijs van Musks succes is voor Isaacson te hoog; ieder moet zelf bepalen welke balans werk-leven past, en de goede en slechte eigenschappen van topmensen zijn niet te scheiden. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:18:42`
 - Zijn vader was als visser weken weg en liet briefjes achter; Bublé herhaalt als artiest hetzelfde patroon maar kan de reden niet meer 'brood op tafel' noemen, dus antwoordt hij met actie in plaats van woorden. — [[0309 - Michael Bublé I Will NEVER Be Carefree Again!, Cancer Diagnosis, Dealing]] `05:12`
 - Als vader vlucht hij in werk en reizen omdat thuis onbekend en ongemakkelijk voelt; dat is een comfortzone ondanks dat het gezin dat het minst zou moeten zijn. — [[0314 - Thierry Henry (EXCLUSIVE) I Cried Every Single Day, Dealing With Depressi]] `1:37:20`
+- Werk-privebalans wordt vaak gepredikt door wie eerst enorm veel werkte; mensen boven 100.000 werken doorgaans ongeveer 55 uur per week. Wie werk als vervelend ziet, vindt 55 uur toxisch, wie werk als creatief en bevredigend ziet niet. ⚠️ — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:47:55`
+- Hard werk dat geen asset bouwt (Uber-chauffeur 16 uur) put uit en wordt toxisch; hard werk dat tegelijk een asset bouwt (podcast op YouTube, aandelen in je bedrijf, reputatie, vaardigheid, renovatie) wordt uiteindelijk een keuze. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:49:31`
 - Hij en zijn vrouw (ook CIA) stapten in 2014 op, vooral voor het gezin: 12 tot 16-urige werkdagen in een afgeschermde ruimte lieten geen plek voor hun kind van 1. — [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]] `1:48:59`
 - Tien jaar lang had hij geen leven buiten Represent; zondagen waren zijn slechtste dagen en hij vulde weekenden met zinloos werk. Pas achteraf zag hij dat hij eenzaam was. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:07:03`
 - Dating gaf Heaton schuldgevoel en iets dat op angst leek, omdat vier uur met iemand 'verloren' werktijd voelt. Hij noemt het een zelfopgelegde gevangenis die hij leert los te laten; Steven legt attachment styles uit. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:11:43`
@@ -302,6 +311,7 @@ afleveringen: 74
 - Werk-privébalans is in een competitieve startup niet realistisch; alleen een kleine startup zonder concurrentie of een bedrijf met onaantastbare contracten kan het zich veroorloven. Concurrenten serveren diner op kantoor. ⚠️ — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `1:03:03`
 - Kies je spel: een Olympische zwemmer die slechts twee uur per dag wil trainen wint niet. Wees bij het aannemen eerlijk over de werkdruk en compenseer met aandelen; veel vroege LinkedIn-medewerkers hoeven niet meer te werken. ⚠️ — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `1:06:39`
 - Een gesprek over 'je bent niet voluit aanwezig' hoort bij zijn relatie; je leert de werkgedachten wegzetten of eerlijk te vragen om morgen aanwezig te zijn. Oprichters die hun partner gaslighten ('ik doe dit voor ons') creëren een langetermijnprobleem; beiden moeten in elkaars werk geloven. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:46:51`
+- Er zijn seizoenen: tien jaar lang had Priestley geen balans omdat werk zijn behoeften (significantie, variatie, zekerheid, groei) vervulde; met een gezin ontstond het werk-sprint-en-rust-ritme. — [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]] `56:47`
 - Hormozi koos 'hard werken is het doel': de beste dagen waren die waarop hij sportte, iets maakte en met mensen werkte die hij mag. Werk, liefde en geluk zijn voor hem één. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:50:14`
 - Een baas zei: de sleutel tot geluk is zoveel mogelijk van die goede dagen achter elkaar leven; Hormozi's vakantiegevoel is dat het voor anderen is, 'en dat is ook oké'. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `3:01:38`
 - In een sollicitatie noemt 'wat is jullie werk-privebalans' een rode vlag voor Emma: balans is jouw probleem. Hun screeningenquête laat zien dat ongeveer 33 procent van het publiek balans kiest boven opties als perfect werk, concurrentie verslaan of anderen inspireren. — [[0467 - The Woman That Makes Millionaires They're Lying About Work Life Balance!]] `29:19`
@@ -319,6 +329,9 @@ afleveringen: 74
 - Een scherp onderscheid tussen werk-ik en niet-werk-ik (vader, vriend, partner) helpt hem; als vader is hij geen zanger. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `53:47`
 - Als vader worstelde hij met foto's: hij weigert fans altijd als hij bij zijn zoon is, maar dat botste met de kindness die hij Freddy wil leren, dus hij moest het uitleggen. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:41:59`
 - Op de afsluitende vraag antwoordt hij dat hij de belangrijkste dingen niet perfect heeft geprioriteerd: als jonge man was hij niet in het hoofd om het belang van zelfzorg en familietijd te zien, alles nieuws leek aantrekkelijker. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `1:53:52`
+- Hard werken en flexibiliteit gaan samen: hij eet vast met zijn gezin van 6 tot 8 en checkt om 21:30 en 5:30 mail; het kent trade-offs. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `53:02`
+- Ze kiest bewust voor haar kinderen boven een terugkeer naar de politiek; er is een beperkte periode voordat ze het huis verlaten. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `56:45`
+- Balans is een illusie: je bent één griep van je kind verwijderd van onbalans. Streef naar een leven dat past bij je prioriteiten, met meer dagen waarop dat lukt dan niet. — [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]] `1:25:42`
 - Zakelijk succes kan een gezin kosten: kinderen merken of je er echt bent, ook als je speelt met een trein terwijl je hoofd bij het werk is. Hij voelt schuld en wil nauwer met zijn kinderen verbonden zijn. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:29:08`
 - Bartlett: afwezigheid uit noodzaak (ouders die werken om te voeden) is anders dan afwezigheid uit overvloed. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `1:33:27`
 - Vakantie kost hem een paar dagen om af te schakelen en aan het eind wil hij weer aan het werk. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `1:18:50`
@@ -333,4 +346,4 @@ afleveringen: 74
 - **Vrienden inplannen als meeting**: Plan een vriend in de agenda midden op de dag, bijvoorbeeld 16:00 thee → Verlaat het kantoor alsof je naar een meeting gaat → Annuleer niet omdat er een telefoontje wacht → Geef het dezelfde weging als werkafspraken en vraag je af of werk echt vandaag moet — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:42:26`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Authenticity]], [[Happiness]], [[Parenting]], [[Imposter syndrome]], [[Purpose]], [[Social media]], [[Mental health]], [[Hiring]], [[Company culture]], [[Grief]], [[Anxiety]], [[Delegation]]
+[[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Authenticity]], [[Parenting]], [[Happiness]], [[Purpose]], [[Imposter syndrome]], [[Hiring]], [[Social media]], [[Mental health]], [[Company culture]], [[Grief]], [[Relationships]], [[Self-awareness]]

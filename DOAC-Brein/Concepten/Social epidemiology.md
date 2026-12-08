@@ -18,4 +18,4 @@ afleveringen: 1
 - Kinderen van gescheiden ouders leven gemiddeld vier jaar korter; wie zelf ook scheidt leeft gemiddeld acht jaar korter. ⚠️ — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `11:26`
 
 ## Verwant
-[[Attachment style]], [[Gender roles]], [[Physical touch]], [[Shared meaning]], [[Love maps]], [[Oxytocin]], [[Trust]], [[Attunement]], [[Contempt]], [[Conflict management]], [[Bid for connection]], [[Loneliness]], [[Accepting influence]], [[Commitment]], [[Compromise]]
+[[Love maps]], [[Attachment style]], [[Trust]], [[Loneliness]], [[Gender roles]], [[Physical touch]], [[Accepting influence]], [[Shared meaning]], [[Repair attempt]], [[Oxytocin]], [[Flooding]], [[Compromise]], [[Active listening]], [[Commitment]], [[Gridlock]]

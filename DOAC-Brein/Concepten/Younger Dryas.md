@@ -14,4 +14,4 @@ afleveringen: 1
 - De gangbare verklaring voor de Younger Dryas is dat gletsjermeren in Noord-Amerika overstroomden en de Golfstroom afsneden. Hancock betwist dat niet, maar zegt dat het niet verklaart hoe snel en rampzalig de verandering was; niemand betwist dat de Younger Dryas een ramp was. ⚠️ — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `14:29`
 
 ## Verwant
-[[Ayahuasca]], [[Psychedelics]], [[Younger Dryas impact hypothesis]], [[Outsider]], [[Lost civilization]], [[DMT]], [[Critical thinking]], [[Terra preta]], [[Marriage]], [[Precession of the equinoxes]], [[Flood myth]], [[Nationalism]], [[Grief]], [[Mortality]], [[Göbekli Tepe]]
+[[Psychedelics]], [[Göbekli Tepe]], [[DMT]], [[Shamanism]], [[Nationalism]], [[Precession of the equinoxes]], [[Marriage]], [[Existential risk]], [[Flood myth]], [[Ancient maps]], [[Amazon geoglyphs]], [[Outsider]], [[Hubris]], [[Terra preta]], [[Mortality]]

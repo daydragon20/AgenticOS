@@ -18,4 +18,4 @@ afleveringen: 2
 - Door hefboomwerking oefent 1 lb extra lichaamsgewicht ongeveer 9 lb extra druk uit op het kniegewricht; 10% gewichtsverlies verlaagt de belasting en pijn merkbaar. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]] `57:08`
 
 ## Verwant
-[[Sarcopenia]], [[Sugar]], [[Muscle mass]], [[Social support]], [[Dysevolution]], [[Dopamine]], [[Strength training]], [[Play]], [[Mismatch disease]], [[Depression]], [[Retirement]], [[Senescence]], [[Commitment contract]], [[Steps]], [[Physical activity]]
+[[Muscle mass]], [[Sugar]], [[Sarcopenia]], [[Senescence]], [[Workplace]], [[Blood sugar]], [[Physical activity]], [[Commitment contract]], [[Inflammation]], [[Weight loss]], [[Diet]], [[Plantar fasciitis]], [[Running]], [[Prevention]], [[Hyperbolic discounting]]

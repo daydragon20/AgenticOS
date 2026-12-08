@@ -27,4 +27,4 @@ afleveringen: 1
 - Een baas kon een moord bevelen zonder moeite; wie de opdracht kreeg moest het uitvoeren. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `1:20:56`
 
 ## Verwant
-[[Wealth recovery]], [[Prison survival]], [[Trauma]], [[Trust]], [[Personal responsibility]], [[Delegation]], [[Negotiation]], [[Marriage]], [[Forgiveness]], [[Sit-down]], [[Work-life balance]], [[Punctuality]], [[Cash flow]], [[Micromanagement]], [[Respect]]
+[[Compartmentalization]], [[Delegation]], [[Wealth recovery]], [[Tax fraud]], [[Trust]], [[Respect]], [[Cash flow]], [[Work-life balance]], [[Marriage]], [[Punctuality]], [[Faith]], [[Active listening]], [[Trauma]], [[Racketeering]], [[Solitary confinement]]

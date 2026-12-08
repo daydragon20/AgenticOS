@@ -263,3 +263,17 @@ Bratton stelt dat slechte seks bijna altijd een kennisprobleem is en geen defect
 
 ## Concepten
 [[Dissociation]], [[Sexual trauma]], [[Mercy sex]], [[Orgasm gap]], [[Foreplay]], [[Platinum rule]], [[Arousal]], [[Libido vs desire vs arousal]], [[Erectile tissue]], [[Yoni massage]], [[Expanded orgasm]], [[Ejaculatory choice]], [[Pelvic floor]], [[Oxytocin]], [[Cortisol]], [[Safety and novelty]], [[Radical honesty]], [[Non-monogamy]], [[Sex education]], [[Communication]], [[Body image]], [[Sexual biohacking]], [[Pornography]], [[STI testing]], [[Couples therapy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Professionele hulp bij seksuele problemen]] *(7 afl.)*
+- [[Modellen van liefde en monogamie]] *(3 afl.)*
+- [[Seks niet leren van porno]] *(3 afl.)*
+- [[Vertel je trauma aan een veilig persoon]] *(3 afl.)*
+- [[Erotische blauwdrukken]] *(2 afl.)*
+- [[Druk en seksloosheid]] *(3 afl.)*
+- [[Beweging, slaap, onbewerkt eten]] *(3 afl.)*
+- [[Verlangen versus opwinding]] *(2 afl.)*
+- [[Gezondheids- en liefdestaaltests]] *(2 afl.)*
+- [[Kom uit je hoofd]] *(2 afl.)*
+- [[Fantasie expliciet bespreken]] *(2 afl.)*
+- [[Waarheid met liefde vertellen]] *(2 afl.)*

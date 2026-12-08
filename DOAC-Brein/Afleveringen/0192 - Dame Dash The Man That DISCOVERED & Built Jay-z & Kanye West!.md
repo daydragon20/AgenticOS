@@ -165,3 +165,11 @@ Dame Dash vertelt hoe hij vanaf zijn vierde besloot zich nooit meer door een and
 
 ## Concepten
 [[Ownership]], [[Independence]], [[Visualization]], [[Honor]], [[Grief]], [[Fear]], [[Trauma]], [[Therapy]], [[Fatherhood]], [[Education]], [[Entrepreneurship]], [[Branding]], [[Focus]], [[Leadership]], [[Trust]], [[Resilience]], [[Racism]], [[Mindset]], [[Art]], [[Hiring]], [[Negativity]], [[Money]], [[Financial literacy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Je woord houden ondanks kosten]] *(4 afl.)*
+- [[Gedachten uitspreken zonder oordeel]] *(3 afl.)*
+- [[Zakelijke vriendschappen met voorzichtigheid]] *(2 afl.)*
+- [[Therapeut met gedeelde achtergrond]] *(2 afl.)*
+- [[Kalm blijven, geen negativiteit]] *(2 afl.)*
+- [[Visualiseren en succes najagen]] *(2 afl.)*

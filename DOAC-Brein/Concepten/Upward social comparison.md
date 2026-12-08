@@ -14,4 +14,4 @@ afleveringen: 1
 - Je kunt rijk zijn en dat niet merken: vergelijken met wie meer heeft leidt tot ongeluk; ook mensen met miljoenen zitten in de schulden omdat ze luxe blijven kopen. Russell is goed in genieten van wat hij heeft en wordt niet ongelukkig als hij niet verder komt. — [[0079 - Russell Kane How To Build Confidence & Stay Young]] `11:22`
 
 ## Verwant
-[[Age discrimination]], [[Hair loss]], [[Comfort zone]], [[Luck]], [[Social connection]], [[Personal responsibility]], [[Objectivity]], [[Obesity]], [[Biohacking]], [[Insight]], [[Longevity]], [[Cholesterol]], [[Low-carb diet]], [[NAD]], [[Performance anxiety]]
+[[Infidelity]], [[Performance anxiety]], [[Self-awareness]], [[Social connection]], [[Black box thinking]], [[Luck]], [[Biohacking]], [[Comfort zone]], [[Cancel culture]], [[Objectivity]], [[Father-child relationship]], [[Inequality]], [[Insight]], [[Cholesterol]], [[Autophagy]]

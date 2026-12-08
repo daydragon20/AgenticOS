@@ -28,4 +28,4 @@ afleveringen: 3
 - **Geldstroom automatiseren**: Loon komt op je betaalrekening → Automatisch door naar spaarrekeningen per doel (vakantie, autoaanbetaling) → Automatisch naar de beleggingsrekening (5-10% van netto-inkomen) → Vrij besteden zonder schuldgevoel → Creditcard elke maand automatisch volledig aflossen — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `10:29`
 
 ## Verwant
-[[Compound interest]], [[Target date fund]], [[Index fund]], [[Prenup]], [[Opportunity cost]], [[Cryptocurrency]], [[Money psychology]], [[Diversification]], [[Automatisering]], [[Emergency fund]], [[Impulsiviteit]], [[Rich life]], [[Carrière & werk]], [[Trader vs investor]], [[Scarcity of skills]]
+[[Compound interest]], [[Index fund]], [[Target date fund]], [[Cryptocurrency]], [[Prenup]], [[Money psychology]], [[Opportunity cost]], [[Diversification]], [[Status]], [[Buy vs rent]], [[Automatisering]], [[Phantom costs]], [[Fees]], [[Impulsiviteit]], [[Emergency fund]]

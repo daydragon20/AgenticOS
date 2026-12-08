@@ -256,3 +256,18 @@ Bijna alle sport- en voedingsrichtlijnen zijn gebaseerd op data van jonge mannen
 
 ## Concepten
 [[Sex differences]], [[Menstrual cycle]], [[Hypothalamus]], [[Low energy availability]], [[Fasting]], [[Resistance training]], [[Protein]], [[Creatine]], [[Vitamin D]], [[Iron]], [[Omega-3]], [[Gut microbiome]], [[Insulin resistance]], [[Perimenopause]], [[Menopause]], [[Hormone therapy]], [[ACL injury]], [[Q angle]], [[Cold plunge]], [[Sauna]], [[Sleep]], [[Circadian rhythm]], [[Jet lag]], [[Cortisol]], [[Bone health]], [[PCOS]], [[Endometriosis]], [[GLP-1]], [[Ketogenic diet]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Afvallen via voeding, sport als aanvulling]] *(15 afl.)*
+- [[Laatste maaltijd ruim voor bed]] *(8 afl.)*
+- [[Eiwit bij elke maaltijd]] *(10 afl.)*
+- [[Eiwit rond training]] *(7 afl.)*
+- [[Hormoontherapie vroeg bespreken]] *(6 afl.)*
+- [[Cyclusfasen en cyclussynchroon leven]] *(3 afl.)*
+- [[Creatine monohydraat zonder laden]] *(2 afl.)*
+- [[Omega-3 laten meten]] *(3 afl.)*
+- [[Koud water bij endometriose]] *(2 afl.)*
+- [[Lage energiebeschikbaarheid en schildklier]] *(3 afl.)*
+- [[Ozempic en terugkerend gewicht]] *(2 afl.)*
+- [[Hormoontherapie voorkomt geen dementie]] *(2 afl.)*

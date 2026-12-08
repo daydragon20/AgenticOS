@@ -14,4 +14,4 @@ afleveringen: 1
 - Bustamante schat 30% kans op een kernexplosie (in welke vorm ook) tijdens ons leven, tegenover 15 tot 20% twee jaar eerder; een niet-staatsactor is het meest waarschijnlijk, dankzij transnationale dreigingen en niet traceerbare cryptobetalingen. ⚠️ — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `1:37:31`
 
 ## Verwant
-[[Tactical nuclear weapon]], [[Launch on warning]], [[Autonomous weapons]], [[Media literacy]], [[Information warfare]], [[Unipolar world]], [[Proxy war]], [[Nuclear winter]], [[Civic literacy]], [[Polarization]], [[Rare earth minerals]], [[Cognitive dissonance]], [[Dead hand system]], [[Nuclear attribution]], [[Open-source intelligence]]
+[[Uranium enrichment]], [[Launch on warning]], [[Open-source intelligence]], [[Rare earth minerals]], [[Dead hand system]], [[Unipolar world]], [[Nuclear threshold state]], [[Intelligence]], [[Nuclear attribution]], [[MIRV]], [[Autonomous weapons]], [[Polarization]], [[Media literacy]], [[Civic literacy]], [[Nuclear deterrence]]

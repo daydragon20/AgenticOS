@@ -13,4 +13,4 @@ afleveringen: 1
 - Steven maakt het onderscheid tussen gedreven worden door intrinsieke motivatie en gesleept worden door onzekerheid of de behoefte aan validatie; op een gegeven moment moet je het stuur pakken. — [[0221 - Richard Hammond The heartbreaking conversation that I am STILL avoiding!]] `17:40`
 
 ## Verwant
-[[Post-traumatic amnesia]], [[Purpose]], [[Luck]], [[Technology and brain]], [[Career]], [[Compensation]], [[Procrastination]], [[Avoidance]], [[Authenticity]], [[Mindfulness]], [[Loneliness]], [[Regret]], [[Work addiction]], [[Parenting]], [[Survivor guilt]]
+[[Parenting]], [[Career]], [[Traumatic brain injury]], [[Work addiction]], [[Loneliness]], [[Imposter syndrome]], [[Masking]], [[Technology and brain]], [[Luck]], [[Purpose]], [[Survivor guilt]], [[Post-traumatic amnesia]], [[Authenticity]], [[Avoidance]], [[Mindfulness]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Het ontbreekt de physicalistische theorieen (bijvoorbeeld geintegreerde informatie) aan een concreet patroon voor een ervaring; Hoffman zegt op conferenties dat ze 'nul punten' hebben. Maar de spirituele kant heeft zelf ook nog geen fysica afgeleid. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:16:41`
 
 ## Verwant
-[[Ethics of technology]], [[Creativity]], [[Acceptance]], [[Non-attachment]], [[Trauma]], [[Physicalism]], [[Evolution by natural selection]], [[Dreaming]], [[Perception]], [[Meditation]], [[Spirituality]], [[Active inference]], [[Christianity]], [[Simulation theory]], [[Society]]
+[[Meditation]], [[Perception]], [[Curiosity]], [[Non-attachment]], [[Ethics of technology]], [[Simulation theory]], [[Spacetime]], [[Suffering]], [[Conscious agent theory]], [[Christianity]], [[Meaning of life]], [[Dreaming]], [[Trauma]], [[Artificial intelligence]], [[Evolution by natural selection]]

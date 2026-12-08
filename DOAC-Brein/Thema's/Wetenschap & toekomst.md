@@ -3,10 +3,10 @@ type: thema
 ---
 # Wetenschap & toekomst
 
-39 afleveringen.
+51 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Universal basic income]], [[Existential risk]], [[Superintelligence]], [[Consciousness]], [[AI alignment]], [[Recursive self-improvement]], [[Sleep]], [[Autonomous weapons]], [[Simulation hypothesis]], [[Meditation]], [[Curiosity]], [[Job displacement]], [[Large language model]], [[AI safety]], [[Free will]], [[Cancer]], [[Mitochondria]], [[Microplastics]], [[Religion]], [[Geopolitics]], [[Circadian rhythm]], [[Psychedelics]], [[Meaning]], [[Scientific method]], [[Polarization]], [[Social media]], [[Mortality]], [[Ultra-processed food]], [[Exercise]], [[AGI]], [[Creativity]], [[Cybersecurity]], [[Deepfake]], [[Mutually assured destruction]], [[Big Bang]], [[Meaning of life]], [[AI agent]], [[Humanoid robot]], [[Bitcoin]]
+[[Artificial intelligence]], [[Universal basic income]], [[Consciousness]], [[Existential risk]], [[Superintelligence]], [[AI alignment]], [[Strait of Hormuz]], [[Autonomous weapons]], [[AI safety]], [[Simulation hypothesis]], [[Recursive self-improvement]], [[Sleep]], [[Religion]], [[Geopolitics]], [[Meditation]], [[Spirituality]], [[Curiosity]], [[Polarization]], [[Social media]], [[Exercise]], [[AGI]], [[Job displacement]], [[Creativity]], [[Regulation]], [[Cybersecurity]], [[Large language model]], [[Unemployment]], [[Mutually assured destruction]], [[Free will]], [[Nuclear deterrence]], [[Cancer]], [[Mitochondria]], [[Microplastics]], [[Big Bang]], [[Meaning of life]], [[Humanoid robot]], [[Bitcoin]], [[AI regulation]], [[Capitalism]], [[Purpose]]
 
 ## Afleveringen
 - [[0637 - He Turned Down $200 Million To Warn You They Hid The 60-Page AI Report!]]
@@ -23,8 +23,20 @@ type: thema
 - [[0596 - Neil deGrasse Tyson Aliens, Simulation Theory and Black Holes]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
+- [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]]
+- [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]]
+- [[0578 - WW3 Expert This Could Trigger Global Starvation]]
+- [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]]
+- [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]]
+- [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]]
+- [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]]
+- [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]]
+- [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]]
+- [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]]
+- [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]]
 - [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
 - [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
+- [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]]
 - [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]]
 - [[0493 - Eric Weinstein (Ex-Harvard Physicist) The Collapse Has Already Started! J]]
 - [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]

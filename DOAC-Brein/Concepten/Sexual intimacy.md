@@ -34,4 +34,4 @@ afleveringen: 2
 - **Seksuele routine doorbreken via een droom**: Begin niet met een verwijt of 'waarom doe je dat nooit'. → Zeg dat je een gekke droom over je partner had en laat die vragen wat het was. → Vertel wat je zou willen proberen. → Gebruik de ruimte om terug te krabbelen of verder te praten. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `1:31:15`
 
 ## Verwant
-[[Communication]], [[Attachment style]], [[Gender roles]], [[Physical touch]], [[Shared meaning]], [[Love maps]], [[Oxytocin]], [[Trust]], [[Social epidemiology]], [[Attunement]], [[Contempt]], [[Conflict management]], [[Bid for connection]], [[Loneliness]], [[Accepting influence]]
+[[Communication]], [[Love maps]], [[Attachment style]], [[Trust]], [[Loneliness]], [[Gender roles]], [[Physical touch]], [[Accepting influence]], [[Shared meaning]], [[Repair attempt]], [[Oxytocin]], [[Social epidemiology]], [[Flooding]], [[Compromise]], [[Active listening]]

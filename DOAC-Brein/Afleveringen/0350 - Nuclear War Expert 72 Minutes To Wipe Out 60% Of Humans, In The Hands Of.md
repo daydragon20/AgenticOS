@@ -190,3 +190,9 @@ Jacobsen beschrijft minuut voor minuut hoe een kernoorlog zou beginnen en eindig
 
 ## Concepten
 [[Nuclear war]], [[Nuclear deterrence]], [[Mutually assured destruction]], [[Sole presidential authority]], [[Nuclear triad]], [[Nuclear winter]], [[Missile defense]], [[Electromagnetic pulse]], [[Continuity of government]], [[Artificial intelligence]], [[Mad king logic]], [[Strategic deception]], [[Military-industrial complex]], [[Disarmament]], [[Trust vs suspicion]], [[Conspiracy theory]], [[Investigative journalism]], [[Empathy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Technologie keert zich tegen je]] *(2 afl.)*
+- [[Redenen boven verhaal]] *(2 afl.)*
+- [[Open zijn voor de slechterik]] *(2 afl.)*
+- [[Complotten zonder bewijs afwijzen]] *(2 afl.)*

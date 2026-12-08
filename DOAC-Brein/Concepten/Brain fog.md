@@ -1,13 +1,14 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Brain fog
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Gevoel dat het brein niet aanslaat: geheugen, concentratie, aandacht en woordvinding lijden; tot ± 62 procent van de vrouwen in de overgang. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]]
+- Traag brein door ophoping van 'afval' bij hoge insuline; verbetert volgens haar met ketonen. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]]
 
 ## Inzichten
 - Oestrogeen speelt een rol in elk orgaan; symptomen variëren van geen tot catastrofaal. Bij Davina waren brain fog en vergeetachtigheid het ergst. — [[0210 - Davina McCall “I was doing cocaine with my mum at 15!”]] `1:23:24`
@@ -17,6 +18,7 @@ afleveringen: 2
 - Hormoontherapie is nu alleen goedgekeurd voor vasomotorische klachten (hete vlagen, nachtzweten); off-label wordt het voor slaap en milde depressie gebruikt. Voor hersenmist is het niet aanbevolen, hoewel Mosconi vindt dat dit onderzocht moet worden. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `50:37`
 - Vroege tekenen van de overgang: eerst slecht doorslapen (dalend progesteron), mogelijk hersenmist rond de cyclus; in de late perimenopauze komen hete vlagen, nachtzweten, stemmingswisselingen, huilbuien en vergeetachtigheid. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `54:45`
 - Na de overgang herstelt de hersenmist bij veel vrouwen in een U-vorm: cognitie daalt tijdens de transitie, komt daarna meestal terug (vaak iets lager dan eerder), maar bij sommige vrouwen blijft ze dalen. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `1:05:38`
+- Ketonen zijn schonere brandstof met minder afvalproducten en werken als antioxidant waar het nodig is (in de cel); ze passeren de bloed-hersenbarrière ook bij insulineresistente hersenen die moeilijk glucose opnemen. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `23:41`
 
 ## Verwant
-[[Hormone replacement therapy]], [[Estrogen]], [[Menopause]], [[Attachment style]], [[Fear of abandonment]], [[Breast cancer]], [[Self-care]], [[Ageing]], [[Terminal illness]], [[Purpose]], [[Hypnosis]], [[Trauma]], [[Career]], [[Positive thinking]], [[Touch]]
+[[Menopause]], [[Hormone replacement therapy]], [[Estrogen]], [[Mitochondria]], [[Alzheimer's disease]], [[Career]], [[Narcotics Anonymous]], [[Boundaries]], [[Self-discovery]], [[Attachment style]], [[Hypothyroidism]], [[Free speech]], [[Breast cancer]], [[Touch]], [[Purpose]]

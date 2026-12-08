@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 20
 ---
 # Humility
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Open staan voor dat je het mis hebt tijdens het evalueren en reviewen, zodat je blijft verbeteren. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]]
@@ -19,6 +19,7 @@ afleveringen: 18
 - Erkennen dat je niet alles weet en hulp durven vragen; volgens Jocko de hoofdreden van zijn succes. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]]
 - Beginnen waar je bent, ook met een beschamend kleine eerste stap. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]]
 - Leren van wie het oneens is, success leaves clues. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
+- Succes en falen zijn deels geluk; wees nederig bij succes en vergevingsgezind bij falen. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]]
 - Zijn grootmoeder waarschuwde hem niet 'te groot voor zijn broek' te worden; macht of titel maakt je niet beter dan anderen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 
 ## Advies
@@ -42,6 +43,8 @@ afleveringen: 18
 - **Herstel eigen fouten door ze te erkennen en relaties actief te repareren.** — Zo ontdek je wie je bent. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `46:36`
 - **Gebruik mentors die je eerlijk zeggen wat je moet veranderen.** — Zij zagen wat hij zelf niet zag. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `43:57`
 - **Luister naar iemand die je eerlijk confronteert als je je rol niet waarmaakt.** — Zij zag wat hij zelf niet zag. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `43:57`
+- **Verontschuldig je als eerste en toon nederigheid als een gesprek gespannen is.** — De ander heeft weinig keuze dan te kalmeren, en het opent de weg naar een gesprek zonder het groot te maken. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `34:12`
+- **Wees nederig bij succes en vergeef jezelf bij falen.** — Een groot deel van succes en falen ligt buiten je controle; mensen betreuren later vooral hoe boos ze waren. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:42:58`
 - **Wees dankbaar en blijf nederig, ook als je succes of een titel hebt.** — Dankbaarheid scheidt volgens hem goede mensen van worstelende mensen; hoogmoed maakt besturen onmogelijk. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:40:56`
 - **Wees coachbaar als je in een nieuw vak begint.** — Zo leer je sneller en verdien je vertrouwen. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:00:14`
 
@@ -87,6 +90,8 @@ afleveringen: 18
 - Als jonge burgemeester ontbrak emotionele volwassenheid: scheiding, verlies van zijn moeder, drinken en een buitenechtelijke relatie. Een vriendin dwong hem de rol van burgemeester ook echt te spelen. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `43:25`
 - Fouten toegeven en herstellen is waar je ontdekt wie je bent; hij schrijft er een memoir over, 'Young Man in a Hurry'. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `46:05`
 - Democraten raakten volgens hem uit contact; hij zocht daarom gesprekken met tegenstanders (Charlie Kirk, Bannon, Gingrich) om te leren hoe zij succesvol zijn. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `56:58`
+- Als iemand je agressief benadert, helpt een oprechte verontschuldiging ('als ik iets zei waardoor je je zo voelde, sorry') om de spanning te laten zakken en een lastig gesprek te openen; Sexton gebruikt dit als truc in onderhandelingen en past het toe op relaties. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `34:12`
+- Niets is ooit zo goed of zo slecht als het lijkt. Succes en falen zijn deels toeval: wees nederig bij succes, vergeef jezelf bij falen. Aan het eind van het leven zijn mensen niet teleurgesteld over wat er gebeurde maar over hoe boos ze erover waren. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:42:27`
 - Zijn omslag naar Trump ging uit van wat hij van buiten zag: hij had Trump als falende president voorspeld, vond dat instituten (leger, wetenschappers in de pandemie) niet meer deugden en zag dat hij ongelijk had. ⚠️ — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:06:58`
 - Het verschil tussen goede mensen en mensen die worstelen is volgens hem een goed gevoel van dankbaarheid; zijn grootmoeder zei hem ook niet te groot voor zijn broek te worden, omdat een titel je niet beter maakt en je dan niet meer democratisch kunt besturen. — [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]] `1:40:25`
 - Hij benaderde Paramount proactief voor analistenwerk en liet weten coachbaar te zijn, anders dan veel mensen met een ego uit een andere carrière. — [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]] `1:00:14`
@@ -96,4 +101,4 @@ afleveringen: 18
 - **Klein beginnen als je leven een puinhoop is**: Zit op de rand van je bed en bepaal wat niet klopt → Kies een klein ding dat je kunt en wilt fixen → Zorg dat de taak rekt maar haalbaar is → Herhaal; voortgang stapelt exponentieel — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:27:46`
 
 ## Verwant
-[[Entrepreneurship]], [[Resilience]], [[Leadership]], [[Parenting]], [[Work-life balance]], [[Focus]], [[Career]], [[Communication]], [[Motivation]], [[Mental health]], [[Mentorship]], [[Imposter syndrome]], [[Self-awareness]], [[Gratitude]], [[Grief]]
+[[Parenting]], [[Resilience]], [[Entrepreneurship]], [[Leadership]], [[Communication]], [[Work-life balance]], [[Focus]], [[Self-awareness]], [[Grief]], [[Career]], [[Motivation]], [[Mental health]], [[Mentorship]], [[Imposter syndrome]], [[Purpose]]

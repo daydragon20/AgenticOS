@@ -16,4 +16,4 @@ afleveringen: 1
 - Veiligheid en vrijheid zijn paradoxen die je beheert, geen problemen die je oplost. Het gaat om steeds het gewicht verplaatsen en spelen met de polen; elk systeem (relatie, bedrijf) moet stabiliteit én verandering combineren, anders fossiliseert of ontregelt het. — [[0305 - Esther Perel (Love & Sex Expert) Why Men Love Porn More Than Their Partne]] `57:02`
 
 ## Verwant
-[[Sexual communication]], [[Novelty]], [[Play]], [[Ambiguous loss]], [[Trauma]], [[Conflict]], [[Relationship]], [[Attachment]], [[Pursuer-distancer dynamic]], [[Loneliness]], [[Interdependence]], [[Sexual desire gender bias]], [[Desire]], [[Gender socialization]], [[Free play]]
+[[Outsourcing of needs]], [[Infidelity]], [[Sexual desire gender bias]], [[Conflict]], [[Loneliness]], [[Negative sentiment override]], [[Figure-eight loop]], [[Attachment]], [[Novelty]], [[Uncertainty tolerance]], [[Pursuer-distancer dynamic]], [[Trauma]], [[Maintenance sex]], [[Eroticism]], [[Interdependence]]

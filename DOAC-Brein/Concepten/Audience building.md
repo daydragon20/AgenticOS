@@ -21,4 +21,4 @@ afleveringen: 1
 - Het live evenement 'Diary of a CEO Live' verkocht de Albert Hall van Manchester uit met duizenden bezoekers; Steven noemt het een van de krachtigste avonden van zijn leven en gaat touren door vijf Britse steden. — [[0094 - How I Make $1.2 Million A Year From This Podcast]] `28:32`
 
 ## Verwant
-[[Vulnerability]], [[Autonomy]], [[Habit]], [[Networking]], [[Cold outreach]], [[Team building]], [[Quality standards]], [[Authenticity]], [[Monetization]], [[Compound interest]], [[Consistency]], [[Journaling]], [[Podcast growth]], [[Content marketing]], [[Sponsorship]]
+[[Compound interest]], [[Reach versus depth]], [[Habit]], [[Consistency]], [[Self-awareness]], [[Journaling]], [[Vulnerability]], [[Quality standards]], [[Authenticity]], [[Team building]], [[Autonomy]], [[Networking]], [[Sponsorship]], [[Cold outreach]], [[Monetization]]

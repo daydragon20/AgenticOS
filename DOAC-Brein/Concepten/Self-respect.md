@@ -34,4 +34,4 @@ afleveringen: 3
 - **Briefje dat je niet verstuurt**: Als iemand je boos maakt, open dan je notities-app. → Schrijf je reactie alsof je een brief aan de ander schrijft. → Verstuur niets en laat het los. — [[0083 - Liam Payne Opens Up About His Darkest Moments, Failed Relationships & Ent]] `13:27`
 
 ## Verwant
-[[Parenting]], [[Social media]], [[Creativity]], [[Purpose]], [[Meditation]], [[Therapy]], [[Addiction]], [[Happiness]], [[Perfectionism]], [[Relationships]], [[Mental health]], [[Storytelling]], [[Forgiveness]], [[Anxiety]], [[Empathy]]
+[[Parenting]], [[Social media]], [[Meditation]], [[Purpose]], [[Relationships]], [[Therapy]], [[Perfectionism]], [[Happiness]], [[Creativity]], [[Addiction]], [[Mental health]], [[Storytelling]], [[Anxiety]], [[Empathy]], [[Forgiveness]]

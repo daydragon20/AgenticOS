@@ -36,4 +36,4 @@ afleveringen: 5
 - **Dollar cost averaging**: Kies een vast maandbedrag (bijvoorbeeld 500 dollar) → Beleg altijd, ook in dalingen → Zie dalingen als koopkansen → Zo daalt je gemiddelde instap en haal je emotie weg — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `44:06`
 
 ## Verwant
-[[Compound interest]], [[Index fund]], [[Leverage]], [[Time horizon]], [[Cryptocurrency]], [[Wealth]], [[Risk]], [[Endurance]], [[Resilience]], [[Dopamine]], [[Inflation]], [[Blockchain]], [[Self-custody]], [[Bitcoin]], [[Artificial intelligence]]
+[[Compound interest]], [[Index fund]], [[Leverage]], [[Time horizon]], [[Cryptocurrency]], [[Wealth]], [[Resilience]], [[Endurance]], [[Risk]], [[Inflation]], [[Blockchain]], [[Self-custody]], [[Artificial intelligence]], [[Dopamine]], [[Bitcoin]]

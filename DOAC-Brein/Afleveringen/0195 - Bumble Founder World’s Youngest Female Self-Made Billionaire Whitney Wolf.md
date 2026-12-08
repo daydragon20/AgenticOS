@@ -191,3 +191,14 @@ Whitney Wolfe Herd vertelt hoe ze uit een strenge, door mannen gedomineerde geme
 
 ## Concepten
 [[Authenticity]], [[Social belonging]], [[Self-compassion]], [[Risk taking]], [[Opportunity]], [[Product-market fit]], [[Network effect]], [[Guerrilla marketing]], [[Naivety]], [[First principles thinking]], [[Brand building]], [[Influencer marketing]], [[Trauma]], [[Loneliness]], [[Depression]], [[Cyberbullying]], [[Resilience]], [[Purpose]], [[Work-life balance]], [[Vulnerability]], [[Leadership]], [[Perspective taking]], [[Gender equality]], [[Women's safety online]], [[Nature vs nurture]], [[Postpartum depression]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerlijke kwetsbaarheid als leider]] *(5 afl.)*
+- [[Verhalen als hefboom]] *(6 afl.)*
+- [[Beide kanten horen]] *(5 afl.)*
+- [[Telefoon uitzetten en grijstinten]] *(4 afl.)*
+- [[Niet direct op crisis reageren]] *(3 afl.)*
+- [[Echte versus performatieve kwetsbaarheid]] *(3 afl.)*
+- [[Alcohol bij depressie]] *(2 afl.)*
+- [[Angst herduiden als vastberadenheid]] *(2 afl.)*
+- [[Vriendelijk tegen jezelf praten]] *(2 afl.)*

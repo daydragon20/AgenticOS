@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Menstrual cycle
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - 28-32 dagen, met een eerste helft (estrogeen) en tweede helft (progesteron); afstemmen van werk, eten en relaties op de cyclus. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
@@ -14,6 +14,7 @@ afleveringen: 8
 - De cyclus van ongeveer 28 dagen met een vruchtbaar venster van dag 9 tot 15, waarin lust, partnervoorkeur en gedrag van vrouwen meebewegen. — [[0408 - Oestrogen Expert Birth Control Changes Who You Are...Would You Still Love]]
 - 28-daagse cyclus (21-40 dagen is normaal) met een laagwaardige hormoonfase tot ovulatie en een hoogwaardige fase daarna, die brandstof, temperatuur, slaap en training beinvloedt. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
 - De maandelijkse hormooncyclus als vitaal teken van de algehele gezondheid; hoort voorspelbaar te zijn binnen enkele dagen, doorgaans 25 tot 35 dagen. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
+- Fasen met verschillende energie en prestatie; de experts waarschuwen voor absolute regels en pleiten voor luisteren naar het eigen lichaam. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
 - Het vrouwelijke lichaam scant voeding als veiligheidssignaal; te weinig eten kan de cyclus stilleggen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
 ## Advies
@@ -30,6 +31,8 @@ afleveringen: 8
 - **Volg lengte en patroon van je bloeding en pauzeer bij veranderingen.** — Vroege indicator van lage energiebeschikbaarheid of perimenopauze, voor amenorroe en botverlies. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `1:21:57`
 - **Volg je cyclus en leer je eigen normaal kennen, inclusief wanneer je eisprong valt en hoe lang je luteale fase is.** — Dan zie je afwijkingen vroeg (korte luteale fase, kortere cycli). — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `26:34`
 - **Ga naar een arts als je menstruatie structureel onregelmatig is of wegblijft.** — Het is een van de grootste vroege waarschuwingen voor hormonale en systemische problemen. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `31:11`
+- **Maak krachttraining de kern van je training in elke levensfase.** — Spier opbouwen en gebruiken is de belangrijkste factor voor effect; consistentie telt. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `06:14`
+- **Plan je zwaarste sessies op dagen dat je je het beste voelt.** — Je haalt dan de trainingsmetrics voor de benodigde prikkel. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `07:16`
 - **Vast niet lang; sluit de eetdag 2-3 uur voor het slapen en eet 's ochtends.** — Lange vasten kunnen de cyclus uitschakelen en maken genoeg eten moeilijk. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `28:10`
 
 ## Inzichten
@@ -70,6 +73,9 @@ afleveringen: 8
 - Het leerboekgrafiekje van de cyclus toont geen dagelijkse pulsen en geen effect op spier, bot en brein; er bestaat geen vaste 'normaal', elke vrouw moet haar eigen normaal leren kennen. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `25:02`
 - Een onregelmatige cyclus is een van de grootste vroege waarschuwingssignalen voor hormonele of systemische problemen. Zonder te meten wanneer de eisprong valt, ontdek je een te korte luteale fase niet, ook al lijkt de cyclus regelmatig. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `31:11`
 - Een duidelijke verandering in de hoeveelheid bloed ten opzichte van je eigen normaal, die aanhoudt, is relevant; een lichte periode kan wijzen op te weinig estrogeen of litteken in de baarmoeder (na curettage, miskraam, IUD of operatie). — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `54:57`
+- Trainen op cyclusfase is genuanceerd: voor veel vrouwen zijn dag 6-14 (stijgend oestrogeen) de sterkste, vlak na de ovulatie kan het wisselen en dag 24-27 (PMS) is vaak zwaar. Maar wie niet weet wanneer hij ovuleert, kan het niet exact plannen, dus de kern is krachttraining ongeacht fase. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `05:12`
+- Rond ovulatie voelen sommige vrouwen zich onverslaanbaar en anderen vlak door de dalende oestrogeenproductie als de follikel breekt; mittelschmerz (pijn in het midden van de cyclus) kan uitschakelend zijn. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `08:49`
+- Absolute cyclus-regels op sociale media kloppen niet; veel vrouwen die hun cyclus onderdrukken kennen hun normale veranderingen niet en leren daarom niet luisteren naar hun lichaam. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `10:54`
 - Een gezond vetpercentage bij vrouwen is volgens de gast ongeveer 18-25%; essentieel vet is 10-13%. Zij stond op 11% bij een figure-wedstrijd, verloor haar menstruatie en kreeg hormonale problemen; ondertussen kreeg ze complimenten terwijl ze ongezond was. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `07:19`
 - Het vrouwelijk lichaam is gevoeliger voor voedselbeschikbaarheid: de eierstokken (ongeveer 100.000 mitochondriën per eicel) scannen of het veilig is zwanger te worden. Te vaak of te lang vasten kan een hongersignaal geven en de eisprong uitschakelen. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `27:40`
 
@@ -81,4 +87,4 @@ afleveringen: 8
 - **Warmte-acclimatisatie voor vrouwen**: Hoge hormoonfase: 9 dagen achter elkaar sauna, geen primer nodig → Lage hormoonfase: 5 minuten erin, eruit, weer erin; 9 dagen achter elkaar → Mannen kunnen 7 dagen achter elkaar — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]] `08:51`
 
 ## Verwant
-[[Insulin resistance]], [[Cortisol]], [[Estrogen]], [[Menopause]], [[Sleep]], [[Progesterone]], [[Intermittent fasting]], [[PCOS]], [[Hormone replacement therapy]], [[Vitamin D]], [[Perimenopause]], [[Circadian rhythm]], [[Bone density]], [[Ketogenic diet]], [[Endometriosis]]
+[[Insulin resistance]], [[Cortisol]], [[Menopause]], [[Estrogen]], [[Sleep]], [[Intermittent fasting]], [[Progesterone]], [[Vitamin D]], [[Perimenopause]], [[Circadian rhythm]], [[Bone density]], [[PCOS]], [[Muscle mass]], [[Endocrine disruptors]], [[Hormone replacement therapy]]

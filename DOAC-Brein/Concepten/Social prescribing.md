@@ -20,4 +20,4 @@ afleveringen: 1
 - **Sociale voorschrift voor milde tot matige depressie**: Onderzoek of de persoon eenzaam is en losgekoppeld van de natuur. → Schrijf (als arts) of kies (zelf) concrete verbindingsactiviteiten voor. → Laat dit de eerste suggestie zijn voordat naar medicatie wordt gegrepen. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]] `1:05:48`
 
 ## Verwant
-[[Psychedelics]], [[Deferred gratification]], [[Connection]], [[Remote work]], [[Autonomy]], [[Depression]], [[Meaning]], [[Relationship]], [[Childhood trauma]], [[Outrage]], [[Rat Park]], [[Extrinsic values]], [[Loneliness]], [[Anxiety]], [[Social media]]
+[[Psychedelics]], [[Meaning]], [[Loneliness]], [[Cannabis legalization]], [[Materialism]], [[Outrage]], [[Remote work]], [[Extrinsic values]], [[Childhood trauma]], [[Antidepressants]], [[Rat Park]], [[Collective action]], [[Autonomy]], [[Deferred gratification]], [[Anxiety]]

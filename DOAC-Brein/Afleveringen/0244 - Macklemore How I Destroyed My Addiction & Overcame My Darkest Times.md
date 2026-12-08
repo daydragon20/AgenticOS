@@ -180,3 +180,12 @@ Macklemore vertelt hoe drank en drugs op zijn 14e begonnen als ontsnapping uit z
 
 ## Concepten
 [[Addiction]], [[Surrender]], [[Rock bottom]], [[Relapse]], [[Twelve-step program]], [[Al-Anon]], [[Rehab]], [[Enabling]], [[Trauma]], [[Shame]], [[Spiritual practice]], [[Service]], [[Ego]], [[Authenticity]], [[Creativity]], [[Meaning]], [[Happiness]], [[Gratitude]], [[Social media]], [[Instant gratification]], [[Victimhood]], [[Fear of missing out]], [[Family communication]], [[Fentanyl]], [[ADHD]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Een verslaafde naaste helpen]] *(8 afl.)*
+- [[Sociale media als je huis]] *(6 afl.)*
+- [[Geluk als bijproduct van betekenis]] *(5 afl.)*
+- [[Gestructureerde steun zoeken]] *(5 afl.)*
+- [[Dagelijks gebed en devotie]] *(5 afl.)*
+- [[Niet wachten op crisis]] *(3 afl.)*
+- [[Publiek zeggen wat telt]] *(2 afl.)*

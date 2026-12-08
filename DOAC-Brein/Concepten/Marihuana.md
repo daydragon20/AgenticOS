@@ -13,4 +13,4 @@ afleveringen: 1
 - Marihuana is volgens Amen niet onschuldig: elk hersengebied van gebruikers is minder actief, de hippocampus wordt minder actief en tieners die gebruiken hebben in hun twintiger jaren vaker angst, depressie en suïcide. Het is voor sommigen nuttig medicijn, maar niet onschadelijk. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `22:02`
 
 ## Verwant
-[[Psychedelics]], [[Dopamine]], [[Alcohol]], [[Breathwork]], [[Purpose]], [[Trauma]], [[Conscientiousness]], [[Omega-3]], [[Hope]], [[Epigenetics]], [[Childhood trauma]], [[Insulin resistance]], [[Brain reserve]], [[Hippocampus]], [[ADHD]]
+[[Parenting]], [[Brain reserve]], [[Hippocampus]], [[Psychedelics]], [[Meditation]], [[Omega-3]], [[Stress]], [[Saffron]], [[Negativity bias]], [[Inflammation]], [[Hearing]], [[Insulin resistance]], [[Purpose]], [[Childhood trauma]], [[Antidepressants]]

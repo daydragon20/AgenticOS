@@ -1,16 +1,18 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Sleeper agent
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
+- Iemand die van jongs af is opgeleid als iemand van een andere nationaliteit en jaren later wordt geactiveerd. — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]]
 - Een agent die jarenlang een gewoon leven leidt en pas wordt geactiveerd als de dienst hem nodig heeft. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
 
 ## Inzichten
+- Een slaperagent is van jongs af opgeleid als Amerikaan met een gestolen identiteit van een overleden baby, werkt jaren een gewoon beroep en wordt later geactiveerd. Alleen Rusland doet dit volgens hem. ⚠️ — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]] `52:24`
 - Slapende agenten leven jaren onopgemerkt (voorbeeld: een lerares in Arlington en Jack Barsky in Brooklyn die uit de activering stapte en zich bij de FBI meldde). — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:46:21`
 
 ## Verwant
-[[Manipulation]], [[Isolation]], [[Counterintelligence]], [[Archetype]], [[Pillow talk]], [[Deep cover]], [[Espionage]], [[Emotional dependency]], [[Reciprocity]], [[Backstopping]], [[Honeypot]], [[Body language]], [[Love bombing]], [[Gaslighting]], [[Mirroring]]
+[[Motivation]], [[Counterintelligence]], [[Sociopathy]], [[Surveillance]], [[National debt]], [[Intelligence agency]], [[Access agent]], [[Torture]], [[Vulnerability]], [[Whistleblowing]], [[Ethics]], [[Metadata]], [[Digital privacy]], [[Self-pity]], [[Multipolar world]]

@@ -44,4 +44,4 @@ afleveringen: 4
 - **Gesprek over seks voeren**: Kies een plek buiten de slaapkamer en niet vlak voor/na seks. → Neem een setting zonder oogcontact (autorit, wandeling). → Gebruik ik-boodschappen: wat voel ik, wat vind ik opwindend, wat wil ik. → Accepteer dat de ander kan schrikken en herhaal het gesprek over tijd. → Haal eventueel een seksuoloog erbij. — [[0338 - The Better-Sex Doctor The Link Between Masturbating & Prostate Cancer! Th]] `20:47`
 
 ## Verwant
-[[Loneliness]], [[Pornography]], [[Sleep]], [[Attachment style]], [[Marriage]], [[Longevity]], [[Boundaries]], [[Communication]], [[Paradox of choice]], [[Resilience]], [[Relationships]], [[Trauma]], [[Infidelity]], [[Responsive desire]], [[Alcohol]]
+[[Loneliness]], [[Pornography]], [[Sleep]], [[Boundaries]], [[Attachment style]], [[Marriage]], [[Relationships]], [[Resilience]], [[Paradox of choice]], [[Longevity]], [[Communication]], [[Infidelity]], [[Trauma]], [[Responsive desire]], [[Parenting]]

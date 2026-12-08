@@ -24,4 +24,4 @@ afleveringen: 3
 - Hoe je spreekt weegt zwaarder dan wat je zegt: een diepere, eigen stem en autoriteit. Ze cultiveert dat ook bij haar dochter door voor te doen. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:12:23`
 
 ## Verwant
-[[Leadership]], [[Boundaries]], [[Body language]], [[Confidence]], [[Communication]], [[Relationships]], [[Trauma]], [[Victimhood]], [[Parenting]], [[Anxiety]], [[Lie detection]], [[Habits]], [[Fear]], [[Resilience]], [[Exercise]]
+[[Boundaries]], [[Leadership]], [[Confidence]], [[Relationships]], [[Communication]], [[Body language]], [[Parenting]], [[Lie detection]], [[Trauma]], [[Anxiety]], [[Exercise]], [[Resilience]], [[Fear]], [[Habits]], [[Victimhood]]

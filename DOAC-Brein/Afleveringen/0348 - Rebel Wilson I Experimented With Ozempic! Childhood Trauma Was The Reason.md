@@ -166,3 +166,8 @@ Rebel Wilson vertelt hoe een gewelddadige, emotioneel afstandelijke vader, extre
 
 ## Concepten
 [[Self-esteem]], [[Shyness]], [[Childhood trauma]], [[Emotional eating]], [[Emotional processing]], [[Weight loss]], [[Body positivity]], [[Typecasting]], [[Ozempic]], [[Workaholism]], [[Fertility]], [[Late bloomer]], [[Trade-offs]], [[Creative arts]], [[Dark side]], [[Dating]], [[Defamation]], [[Workplace humiliation]], [[Public speaking]], [[Parenting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Emotioneel negeren schaadt]] *(2 afl.)*
+- [[Emotioneel eten aanpakken]] *(2 afl.)*
+- [[Gedreven of meegesleept]] *(2 afl.)*

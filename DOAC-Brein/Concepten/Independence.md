@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 11
+afleveringen: 13
 ---
 # Independence
 
-*Komt voor in 11 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Door zich als kind buiten het zicht van zijn vader bezig te houden (tekenen) ontwikkelde hij onafhankelijkheid en creativiteit. — [[0078 - Jim Chapman Overcoming Failure Anxiety, Finding Love & Life-Changing Ther]]
@@ -15,6 +15,8 @@ afleveringen: 11
 - Controle over je tijd, werk en leven; het kernwaardedoel van geld en sparen. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
 - Eubank koos ervoor zijn carrière zelf te sturen om uit de schaduw van zijn vader te komen. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
 - Pure onafhankelijkheid zonder dat iemand op je rekent maakt mannen ongelukkig; we willen en moeten aangewezen zijn en gebruikt worden. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
+- Extreme zelfredzaamheid uit jeugdbehoeften kan succes opleveren maar bouwt een slotgracht die verbinding in de weg staat. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]]
+- Wie niet ontslagen kan worden, heeft de plicht boven de ruzie te staan en niet bij te draaien. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]]
 - Eigen werk zelf financieren en alleen licenseren behoudt eigendom en onderhandelingsmacht, zoals Prince hem leerde. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -29,6 +31,8 @@ afleveringen: 11
 - **Spaar zoveel mogelijk als symbool van onafhankelijkheid.** — Dat maakt sparen makkelijker dan sparen voor een auto. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:36:35`
 - **Beheer je verwachtingen om onafhankelijk te worden.** — Onafhankelijkheid hangt af van verwachtingen, niet alleen van geld. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `33:23`
 - **Schrijf een brief als je iets belangrijks moet zeggen en een gesprek altijd wordt onderbroken.** — Zo kan de boodschap volledig aankomen. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `32:15`
+- **Weersta het algoritme: doe meer live gesprekken, lange formats en zoek mensen die het met je oneens zijn.** — Algoritmen programmeren je en versterken echo-kamers; wie dezelfde set meningen als een groep heeft, heeft geen eigen mening. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:33:07`
+- **Wees authentiek en trek je niet terug uit angst om te ergeren, als je onafhankelijk bent.** — Onafhankelijkheid is een verantwoordelijkheid; terugkrabbelen is wat mainstream media in problemen brengt. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:32:35`
 - **Behoud je onafhankelijkheid en eigendom zolang mogelijk.** — Wie investeerders binnenhaalt, verkoopt stukken van zijn onafhankelijkheid. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:15:23`
 
 ## Inzichten
@@ -71,6 +75,10 @@ afleveringen: 11
 - Pure onafhankelijkheid (hotel, geld, motor) werd in zijn late twintiger jaren ontworteling: als elke dag zaterdag is, zoek je naar weerstand en geloof. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `41:15`
 - Jonge mannen worstelen met suïcide; Steven noemt dat afwijzing en het gevoel overbodig te zijn terugkomt in afscheidsbrieven. McConaughey ziet de oplossing in een onsterfelijke uitdaging (geloof, beter zelf, waardigheid, kinderen) die zin geeft. ⚠️ — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:19:49`
 - Wie een hoger doel heeft (God of het beter zelf) heeft meer rust, moed en nederigheid; risico's nemen wordt makkelijker omdat je minder bang bent voor de dood. Steven ziet dat mensen die niet 'opladderen' van zelf naar familie naar het transcendente verloren lijken. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:33:24`
+- Een jeugd met een alcoholische vader en een moeder die er alleen voor stond maakte Sexton extreem zelfstandig en bang om hulp te vragen; die eigenschap bouwde zijn carrière maar werd ook zijn grootste obstakel in relaties. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `50:55`
+- Kinderen van alcoholisten ontwikkelen vaak een dwang om alles te controleren omdat de verzorger onvoorspelbaar was, plus extreme onafhankelijkheid. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `59:14`
+- Extreem onafhankelijke mensen hebben vaak moeite met relaties omdat ze 'een kasteel met slotgracht' hebben gebouwd. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `59:46`
+- Wie onafhankelijk is en niet ontslagen kan worden (zoals Steven als podcaster), heeft de plicht om niet bij te draaien voor de 50% die je haat, en moet authentiek blijven in plaats van terugkrabbelen zoals mainstream media. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:32:03`
 - Prince leerde hem dat artiesten uiteindelijk onafhankelijk willen zijn: wie begint als zijn eigen enige geloofde, verkoopt stukken van zijn onafhankelijkheid zodra anderen investeren. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:14:22`
 - Door zijn specials zelf te betalen kon hij de beste regisseur, producent en locatie kiezen, ze licenseren aan HBO of Comedy Central voor een maand en daarna de rechten terug voor dvd-verkoop. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:15:53`
 - Hij was dankbaar dat niemand in hem geloofde, want daardoor bleef het product van hem. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:16:25`
@@ -79,4 +87,4 @@ afleveringen: 11
 - **Sparen als onafhankelijkheid**: Zie sparen als stukje onafhankelijkheid → Bouw ruimte voor fouten (buffer, geen schulden) → Spaar extra als het goed gaat → Beheer verwachtingen — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:20:28`
 
 ## Verwant
-[[Resilience]], [[Mental health]], [[Grief]], [[Communication]], [[Parenting]], [[Relationship]], [[Authenticity]], [[Work-life balance]], [[Self-awareness]], [[Trust]], [[Social media]], [[Therapy]], [[Money]], [[Hiring]], [[Regret]]
+[[Resilience]], [[Mental health]], [[Communication]], [[Parenting]], [[Grief]], [[Self-awareness]], [[Authenticity]], [[Social media]], [[Work-life balance]], [[Trauma]], [[Relationship]], [[Money]], [[Trust]], [[Therapy]], [[Endurance]]

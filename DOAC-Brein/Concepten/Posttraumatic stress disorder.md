@@ -17,4 +17,4 @@ afleveringen: 1
 - Oud-militairen met PTSS die expansieve yoga-houdingen en ademhaling leerden, meldden (zelfrapportage) een jaar later dat ze weer werk, woning en relaties hadden (onderzoek van Emma Seppälä, Yale); herstelt gevoel van macht en handelingsvermogen. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `20:21`
 
 ## Verwant
-[[Facial feedback]], [[Habit]], [[Depression]], [[Trust]], [[Embodied cognition]], [[Negotiation]], [[Bystander intervention]], [[Relaxation response]], [[Nudge]], [[Authenticity]], [[Culture]], [[Leadership]], [[Self-perception theory]], [[Behavioral approach system]], [[Longevity]]
+[[Surge capacity]], [[Behavioral approach system]], [[Upward spiral]], [[Habit]], [[Status]], [[Attraction]], [[Self-perception theory]], [[Stress]], [[Workplace]], [[Trust]], [[Leadership]], [[Public speaking]], [[Sense of power]], [[Imposter syndrome]], [[Bullying]]

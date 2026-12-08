@@ -13,4 +13,4 @@ afleveringen: 1
 - Taalmodellen zijn volgens Hoffman 'dommer dan komkommers': ze berekenen enorme hoeveelheden correlaties zonder te begrijpen. Hij ziet meer in active inference (Karl Friston), waarin intelligentie is verrassing te minimaliseren met een goed wereldmodel. ⚠️ — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `1:51:26`
 
 ## Verwant
-[[Ethics of technology]], [[Hard problem of consciousness]], [[Creativity]], [[Acceptance]], [[Non-attachment]], [[Trauma]], [[Physicalism]], [[Evolution by natural selection]], [[Dreaming]], [[Perception]], [[Meditation]], [[Spirituality]], [[Christianity]], [[Simulation theory]], [[Society]]
+[[Meditation]], [[Perception]], [[Curiosity]], [[Non-attachment]], [[Ethics of technology]], [[Simulation theory]], [[Spacetime]], [[Suffering]], [[Conscious agent theory]], [[Christianity]], [[Meaning of life]], [[Dreaming]], [[Trauma]], [[Artificial intelligence]], [[Evolution by natural selection]]

@@ -22,4 +22,4 @@ afleveringen: 2
 - Zetmeel verlaagt cortisol doordat glucose beschikbaar is, wat slaap helpt, energie geeft, trillen bij chronische stress kan stoppen en bij sommigen autoimmuunklachten vermindert. ⚠️ — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `42:20`
 
 ## Verwant
-[[Mitochondria]], [[Fruit juice]], [[Sugar]], [[Soleus muscle]], [[Food order]], [[Post-meal walk]], [[Cravings]], [[Glucose spike]], [[Acetic acid]], [[Calorie counting]], [[Inflammation]], [[PCOS]], [[Vegetable starter]], [[Vinegar]], [[Savory breakfast]]
+[[Mitochondria]], [[Calorie counting]], [[Fruit juice]], [[Vinegar]], [[Cravings]], [[Inflammation]], [[PCOS]], [[Whole fruit]], [[Acetic acid]], [[Vegetable starter]], [[Soleus muscle]], [[Glucose spike]], [[Fiber]], [[Insulin]], [[Calorie]]

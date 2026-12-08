@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 22
+afleveringen: 23
 ---
 # Pornography
 
-*Komt voor in 22 aflevering(en).*
+*Komt voor in 23 aflevering(en).*
 
 ## Hoe gasten het zien
 - Porno is niet ontworpen als educatie; wie het zo gebruikt krijgt een vertekend beeld, al biedt het ook herkenning voor wie buiten de norm valt. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]]
@@ -27,6 +27,7 @@ afleveringen: 22
 - Frictieloze porn ondermijnt de drive om mensen te ontmoeten en uitdaging te zoeken. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]]
 - Veel porno en solo-seks kunnen ertoe leiden dat je alleen op je eigen respons afstemt, wat partnerseks bemoeilijkt. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
 - Moderne video-porno als supernormale prikkel die echte seks minder aantrekkelijk maakt. — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]]
+- Schadelijk vooral bij compulsief gebruik of schuldgevoel, niet door de hoeveelheid zelf; gezamenlijk kijken hangt samen met meer tevredenheid. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]]
 - Niet per se slecht, maar kan verwachtingen vervormen en bij veel gebruik desensitiseren of vertrouwen schaden als het verborgen wordt. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 
 ## Advies
@@ -44,6 +45,7 @@ afleveringen: 22
 - **Schrijf op wat porno met je doet en wat je liever wilt, om te stoppen.** — Zonder duidelijk waarom heb je geen wilskracht; de what-the-hell-rationalisatie is zelfvernietiging. — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:10:01`
 - **Herken dat pornografie je programmeert en zoek echte, belichaamde ervaringen in de wereld.** — Ontlichaming en verlies van betovering maken je kleiner; echte liefde, ook voor drie maanden, maakt je menselijker. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:10:31`
 - **Beperk porn en kijk eerlijk naar het effect.** — Frictieloze porn neemt de drive weg om mensen te ontmoeten. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:03:18`
+- **Onderzoek je relatie tot porno als je er compulsief of schuldig mee omgaat.** — Het gevoel erbij bepaalt de schade, niet de hoeveelheid. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `51:04`
 
 ## Inzichten
 - Leren over seks uit porno is als leren autorijden door The Fast and the Furious te kijken: porno is niet als educatie gemaakt. — [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]] `21:38`
@@ -102,6 +104,10 @@ afleveringen: 22
 - Een erectie met een partner vraagt afstemming en resonantie. Wie altijd alleen is, kent alleen zijn eigen fysiologische reacties. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `19:20`
 - Perel zegt dat porngebruik niet alles of niets is: het hangt af van de hoeveelheid en wat er verder in je leven is. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]] `19:51`
 - Perry: moderne video-porno is een supernormale prikkel die echte seks minder aantrekkelijk maakt (junkfood-vergelijking) en erectiestoornissen kan geven; het is een onethische industrie. ⚠️ — [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]] `2:00:30`
+- Mensen worden seksloos door afleiding: telefoons, apps en eindeloos scrollen nemen de ruimte en mentale aandacht weg die seks nodig heeft; opwinding vraagt tijd en energie en gebeurt niet op commando. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `04:04`
+- Een erectie die je met porn wel krijgt maar niet met een partner heeft meerdere oorzaken: geen prestatiedruk, en gewenning aan één stimulus (bijv. stevige vuistgreep) die een partner niet kan nabootsen. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `31:26`
+- Porngebruik is niet problematisch door de hoeveelheid maar door het gevoel erover: compulsief gebruik om negatieve emoties te ontvluchten, of schuld en schaamte, veroorzaken de meeste disfunctie. Samen kijken hangt samen met meer relatietevredenheid. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `50:03`
+- Dagelijks masturberen kan de refractaire periode (op oudere leeftijd soms anderhalve dag) zo vol maken dat je moeite hebt met zaadlozing bij je partner. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `52:35`
 - Porno is gemaakt voor mannelijke vraag en vervormt verwachtingen; vrouwen denken dat ze kapot zijn omdat ze niet door penetratie klaarkomen, terwijl een vibrator of hand prima werkt. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `1:05:41`
 - Of porno schadelijk is hangt van het stel en het gebruik af; als je alleen met porno kunt opgewonden raken of als gebruik verborgen wordt, kan dat schaden. Meta-analyses (door de host aangehaald) koppelen solo-porno aan lagere relatie- en seksuele tevredenheid. ⚠️ — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `1:08:15`
 
@@ -109,4 +115,4 @@ afleveringen: 22
 - **Stoppen met porno**: Schrijf uitputtend op wat het met je doet → Vraag je af of dat is wat je wilt en wie je wilt zijn → Schrijf op wat je in plaats daarvan wilt → Zoek mensen die je verantwoordelijk houden → Oefen en let op de what-the-hell-gedachte — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:10:01`
 
 ## Verwant
-[[Communication]], [[Loneliness]], [[Trauma]], [[Resilience]], [[Relationships]], [[Marriage]], [[Parenting]], [[Happiness]], [[Dating apps]], [[Hypergamy]], [[Masculinity]], [[Testosterone]], [[Intimacy]], [[Self-awareness]], [[Sex therapy]]
+[[Communication]], [[Loneliness]], [[Trauma]], [[Relationships]], [[Resilience]], [[Marriage]], [[Parenting]], [[Testosterone]], [[Happiness]], [[Dating apps]], [[Sleep]], [[Dopamine]], [[Hypergamy]], [[Masculinity]], [[Sex therapy]]

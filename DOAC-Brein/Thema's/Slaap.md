@@ -3,15 +3,20 @@ type: thema
 ---
 # Slaap
 
-28 afleveringen.
+33 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Circadian rhythm]], [[Heart rate variability]], [[Caffeine]], [[Melatonin]], [[Alcohol]], [[Intermittent fasting]], [[Omega-3]], [[REM sleep]], [[Stress]], [[Protein]], [[Cortisol]], [[Vitamin D]], [[Sleep apnea]], [[Gratitude]], [[Sleep debt]], [[Sleep hygiene]], [[Blue light]], [[Dopamine]], [[Gut microbiome]], [[Chronotype]], [[Glymphatic system]], [[Inflammation]], [[Anxiety]], [[Insomnia]], [[Prefrontal cortex]], [[Breathwork]], [[Cold exposure]], [[Ultra-processed food]], [[Dietary fiber]], [[Neuroplasticity]], [[Adenosine]], [[Longevity]], [[Depression]], [[Supplement]], [[Psychedelics]], [[Meditation]], [[Sauna]], [[Visceral fat]], [[Insulin resistance]]
+[[Sleep]], [[Circadian rhythm]], [[Melatonin]], [[Caffeine]], [[Heart rate variability]], [[Cortisol]], [[Alcohol]], [[Vitamin D]], [[Glymphatic system]], [[Intermittent fasting]], [[Sleep apnea]], [[Omega-3]], [[REM sleep]], [[Gut microbiome]], [[Insomnia]], [[Sleep debt]], [[Sleep hygiene]], [[Stress]], [[Protein]], [[Chronotype]], [[Inflammation]], [[Gratitude]], [[Blue light]], [[Dopamine]], [[Adenosine]], [[Time-restricted eating]], [[VO2 max]], [[Anxiety]], [[Prefrontal cortex]], [[Breathwork]], [[Cold exposure]], [[Ultra-processed food]], [[Dietary fiber]], [[Visceral fat]], [[Neuroplasticity]], [[Insulin resistance]], [[Deep sleep]], [[Alzheimer's disease]], [[Muscle mass]], [[Longevity]]
 
 ## Afleveringen
 - [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
+- [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]]
+- [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
+- [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]]
+- [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]]
+- [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
 - [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
 - [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
 - [[0459 - Anti-Aging Expert (Peter Attia) Anti-aging Cure No One Talks About! 50% C]]

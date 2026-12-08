@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Sympathetic nervous system
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - De vecht-of-vluchtstand van het zenuwstelsel; kortstondig nuttig, maar chronisch schadelijk. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]]
@@ -16,6 +16,7 @@ afleveringen: 2
 - CO2-fysiologie: alle metabolisme produceert CO2, en niet zuurstoftekort maar CO2-opbouw veroorzaakt de 'luchthonger' bij het inhouden van je adem. CO2 drijft ademhaling en pH-regulatie en stuurt het zenuwstelsel naar sympathische activatie (alert, vernauwde blik), terwijl lage CO2 je ontspannen en lethargisch maakt. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `58:19`
 - We hebben nu meer arousal in ons dagelijks leven dan ooit (werk, podcasts, muziek, tv). Er moeten bewust momenten komen zonder zintuiglijke input om te decomprimeren. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:20:36`
 - Training met hoge intensiteit bovenop een veeleisende baan houdt mensen in sympathische drive; rustiger, langer duurwerk verhoogt HRV vaak op termijn. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:30:26`
+- Een sympathische zenuwstelsel in overdrive offert de darm op; trauma houdt de amygdala aan, zet via CRH en cortisol de stressrespons aan, en verstoort darmmotiliteit en barriere. Trauma van voor het tweede levensjaar kan later gezondheidsklachten geven zonder herinnering. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:44:46`
 
 ## Verwant
-[[Carbon dioxide]], [[Longevity]], [[Heart rate variability]], [[Sleep]], [[Breathwork]], [[Autoimmune disease]], [[Diaphragm]], [[Asthma]], [[Email apnea]], [[Cognitive performance]], [[CO2 tolerance]], [[Industrial food]], [[Diaphragmatic breathing]], [[ADHD]], [[Nasal breathing]]
+[[Sleep]], [[Longevity]], [[Parasympathetic nervous system]], [[Heart rate variability]], [[Carbon dioxide]], [[Melatonin]], [[Vitamin D]], [[Aging]], [[Protein]], [[Circadian rhythm]], [[Respiratory sinus arrhythmia]], [[BOLT score]], [[CO2 tolerance]], [[Asthma]], [[Stress]]

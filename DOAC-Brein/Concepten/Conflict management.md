@@ -34,4 +34,4 @@ afleveringen: 2
 - **Gewenst-gedrag klacht in drie stappen**: Beschrijf wat je voelt ('ik ben boos/overstuur'). → Beschrijf de situatie neutraal ('de keuken is een puinhoop'). → Zeg wat je positief nodig hebt ('ik zou het fijn vinden als je me helpt met de afwas'). — [[0337 - The Gottman Doctors Women Tend to Be More Unhappily Married, 96% Of Non-C]] `30:23`
 
 ## Verwant
-[[Attachment style]], [[Loneliness]], [[Communication]], [[Gender roles]], [[Physical touch]], [[Shared meaning]], [[Love maps]], [[Oxytocin]], [[Trust]], [[Social epidemiology]], [[Attunement]], [[Contempt]], [[Bid for connection]], [[Accepting influence]], [[Commitment]]
+[[Attachment style]], [[Loneliness]], [[Communication]], [[Love maps]], [[Trust]], [[Gender roles]], [[Physical touch]], [[Accepting influence]], [[Shared meaning]], [[Repair attempt]], [[Oxytocin]], [[Social epidemiology]], [[Flooding]], [[Compromise]], [[Active listening]]

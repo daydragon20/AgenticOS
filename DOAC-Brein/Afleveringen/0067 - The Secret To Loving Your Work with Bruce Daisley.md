@@ -182,3 +182,17 @@ Werk is veel meer dan taken: het plezier en de motivatie komen vooral uit verbon
 
 ## Concepten
 [[Remote work]], [[Collective effervescence]], [[Burnout]], [[Ego depletion]], [[Decision fatigue]], [[Resilience]], [[Loneliness]], [[Affect]], [[Autonomy]], [[Social connection]], [[Default mode network]], [[Creativity]], [[Employee engagement]], [[Team size]], [[Career]], [[Corporate culture]], [[Meaning and purpose]], [[Childhood trauma]], [[Regulation]], [[Content moderation]], [[Happiness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Doel bereikt, leegte volgt]] *(4 afl.)*
+- [[Niet mailen onder stress]] *(2 afl.)*
+- [[Controle over werk en balans]] *(4 afl.)*
+- [[Creatieve drang een uitlaatklep geven]] *(4 afl.)*
+- [[Plan je dag op energie]] *(2 afl.)*
+- [[Minder kleine beslissingen]] *(2 afl.)*
+- [[Verbondenheid bij leegte]] *(2 afl.)*
+- [[Langeafstandsrelatie dagelijks bellen]] *(2 afl.)*
+- [[Eigenaarschap geven aan mensen]] *(2 afl.)*
+- [[Carrièreladder geeft geen geluk]] *(2 afl.)*
+- [[Creatief denken door loslaten]] *(2 afl.)*
+- [[Autonomie, meesterschap, doel]] *(2 afl.)*

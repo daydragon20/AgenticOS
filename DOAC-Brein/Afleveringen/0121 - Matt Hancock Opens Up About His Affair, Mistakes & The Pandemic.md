@@ -140,3 +140,6 @@ Hancock blikt terug op het leiden van de gezondheidszorg in de pandemie: weinig 
 
 ## Concepten
 [[Decision-making under uncertainty]], [[Leadership]], [[Psychological safety]], [[Empathy]], [[Expertise vs representation]], [[Misinformation]], [[Hindsight bias]], [[Public communication]], [[Authenticity]], [[Accountability]], [[Herd immunity]], [[Vaccine development]], [[Dyslexia]], [[Stress]], [[Elitism]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*

@@ -280,3 +280,31 @@ Ongeveer 70% van hoe je veroudert wordt bepaald door leefstijl, niet door genen.
 
 ## Concepten
 [[Healthspan]], [[Cardiorespiratory fitness]], [[HIIT]], [[Norwegian 4x4]], [[Lactate]], [[BDNF]], [[Hippocampus]], [[Dementia]], [[APOE4]], [[Glymphatic system]], [[Vitamin D]], [[Magnesium]], [[Triage theory]], [[Omega-3 index]], [[Omega-3]], [[Ketosis]], [[Beta-hydroxybutyrate]], [[Metabolic flexibility]], [[Creatine]], [[Autophagy]], [[Intermittent fasting]], [[Time-restricted eating]], [[Insulin resistance]], [[Glycation]], [[Sauna]], [[Red light therapy]], [[Microplastics]], [[Bisphenol A]], [[Choline]], [[Sulforaphane]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Basis weekbeweging]] *(16 afl.)*
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Regelmatig sauna gebruiken]] *(9 afl.)*
+- [[Laatste maaltijd ruim voor bed]] *(8 afl.)*
+- [[Omega-3 via voeding of supplement]] *(10 afl.)*
+- [[Eiwit rond training]] *(7 afl.)*
+- [[Eten en training voor spiermassa]] *(8 afl.)*
+- [[Creatine hoger doseren voor brein]] *(5 afl.)*
+- [[Gefermenteerd voedsel en fermenteerbare vezel]] *(5 afl.)*
+- [[Vruchtbaarheid veiligstellen door invriezen]] *(4 afl.)*
+- [[Geen plastic drinkflessen]] *(4 afl.)*
+- [[Noorse 4x4]] *(4 afl.)*
+- [[Vitamine D bij donkere huid en winter]] *(3 afl.)*
+- [[Zeewier, paddenstoelen en visolie]] *(2 afl.)*
+- [[Basis multivitamine]] *(3 afl.)*
+- [[Noorse 4x4 als standaard]] *(3 afl.)*
+- [[Magnesium aanvullen]] *(3 afl.)*
+- [[Langere eetpauze, schrap snacks]] *(2 afl.)*
+- [[Zittend leven is dodelijk]] *(2 afl.)*
+- [[GKI als maat voor ketonenvoordeel]] *(2 afl.)*
+- [[Tien minuten boven 10.000 stappen]] *(2 afl.)*
+- [[Rood licht met mate]] *(2 afl.)*
+- [[Sluipende tekorten en schade]] *(2 afl.)*
+- [[BPA-vrij garandeert niets]] *(2 afl.)*
+- [[Creatine werkt niet zonder training]] *(2 afl.)*

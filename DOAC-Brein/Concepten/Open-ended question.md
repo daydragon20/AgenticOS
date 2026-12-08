@@ -38,4 +38,4 @@ afleveringen: 3
 - **Leugens ontmaskeren met vragen**: Stel een open vraag in plaats van een gesloten vraag → Vraag naar details en 'vertel me meer' → Let op de hoeveelheid en verifieerbaarheid van de details ten opzichte van hun normale verhaal → Let op zichtbare denkinspanning als bevestiging, niet als bewijs → Vraag onverwachte vervolgvragen — [[0613 - Can You Spot A Psychopath In 5 Seconds The Science Of Dark Personalities]] `16:03`
 
 ## Verwant
-[[Leadership]], [[Sales]], [[Trauma]], [[Persuasion]], [[Negotiation]], [[Amygdala]], [[Boundaries]], [[Parenting]], [[Communication]], [[Deception detection]], [[Sense making]], [[Windows and doors]], [[Know-like-trust]], [[Conspiracy theory]], [[Social capital]]
+[[Leadership]], [[Trauma]], [[Sales]], [[Negotiation]], [[Persuasion]], [[Parenting]], [[Boundaries]], [[Amygdala]], [[Deception detection]], [[Communication]], [[Courage]], [[Sense making]], [[Know-like-trust]], [[Perception vs perspective]], [[Get quiet]]

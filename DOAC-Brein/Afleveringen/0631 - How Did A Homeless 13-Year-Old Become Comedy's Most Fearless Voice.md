@@ -208,3 +208,13 @@ Katt Williams vertelt over een jeugd met zware mishandeling door zijn ouders, ve
 
 ## Concepten
 [[Resilience]], [[Forgiveness]], [[Victim mindset]], [[Self-worth]], [[Deliberate practice]], [[Rejection]], [[Persistence]], [[Independence]], [[Intellectual property]], [[Risk]], [[Storytelling]], [[Decision making]], [[Fear of failure]], [[Faith]], [[Reading]], [[Humor]], [[Child abuse]], [[Homelessness]], [[Sales]], [[Time]], [[Purpose]], [[Mentorship]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vergeven voor jezelf]] *(7 afl.)*
+- [[Ga door pijn heen]] *(4 afl.)*
+- [[Zelfbedrog en eigen waarde]] *(4 afl.)*
+- [[Risico is wat je niet ziet]] *(3 afl.)*
+- [[Levensnarratief met verhaalboog]] *(3 afl.)*
+- [[Afwijzing als cijferspel]] *(2 afl.)*
+- [[Opgaan in vakmanschap]] *(2 afl.)*
+- [[Experimenteer en herstart]] *(2 afl.)*

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 9
 ---
 # Commitment
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Geef een relatie volledig in plaats van het einde te verwachten; dat maakt liefde sterker. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
@@ -27,6 +27,8 @@ afleveringen: 7
 - **Doe wat je doet niet half.** — Volledige inzet maakt het zinvol en geeft hefboom. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `30:20`
 - **Stap uit iets wat goed betaalt maar je ziel niet voedt.** — Kwantiteit zonder kwaliteit houdt je gevangen; de afwijzing stuurt een signaal naar de markt. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:40:43`
 - **Blijf je voornemen zonder te aarzelen uitspreken tot anderen meegaan.** — Intentie en niet-aarzelen overtuigen anderen. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:49:36`
+- **Houd je relatie levend met drie verbintenissen.** — Geen geheim, maar zo hielden zij 38 jaar vol zonder voorbeeld van een gezonde relatie. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:40:03`
+- **Stop met managen van je leven en begin met het creeren ervan.** — Creeren maakt levend; managen veroorzaakt stress. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:47:49`
 
 ## Inzichten
 - Als kind geloofde Joe niet in trouw; sinds hij een gezin heeft, gelooft hij dat een oud echtpaar op een bank mogelijk is en wil hij dat zelf. — [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]] `31:04`
@@ -54,9 +56,11 @@ afleveringen: 7
 - Hij stapte weg uit de romcom omdat het kwantiteit zonder kwaliteit was en hij weerstand zocht. Met de komst van zijn eerste kind wilde hij iets dat hem bang maakte. Hij weigerde bedragen van $8 tot $14,5 miljoen en 20 maanden later kwamen de dramaaanbiedingen. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:40:12`
 - Hij denkt (zonder bewijs) dat zijn weigering van $14,5 miljoen Hollywood overtuigde dat hij niet bluft en niet te koop is, wat hem aantrekkelijker maakte voor dramarollen. ⚠️ — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:42:49`
 - Door vol te houden dat Dallas Buyers Club in oktober zou beginnen, zonder te aarzelen, geloofde uiteindelijk iedereen het en kwam de film er. Dit is niet 'fake it till you make it' maar intentie; woorden zijn momentaan, intentie is momentous. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:49:05`
+- Hun huwelijk (38 jaar) rust op drie verbintenissen: blijven opdagen, niet geloven dat het makkelijk hoort te zijn, en hulp vragen. Ze lezen samen, proberen nieuwe tools en willen nooit uitgeleerd zijn. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:40:03`
+- Minder stress door te stoppen met managen en te creeren; leef met vaste kernwaarden en burn your boats zodat het brein niet kan terugkeren. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:47:18`
 
 ## Protocollen
 - **Commitment in plaats van motivatie**: Zet emotie opzij → Plan wat er moet gebeuren → Zeg tegen je chimp dat hij mee mag, maar je begint nu → Begin; motivatie volgt de actie → Stop als je lichaam het vraagt — [[0215 - The Mindset Doctor The Secret Man Behind The World's Top Performers Steve]] `1:55:00`
 
 ## Verwant
-[[Communication]], [[Empathy]], [[Purpose]], [[Trauma]], [[Trust]], [[Authenticity]], [[Forgiveness]], [[Parenting]], [[Social media]], [[Grief]], [[Hedonic adaptation]], [[Connection]], [[Depression]], [[Meaning]], [[Marriage]]
+[[Communication]], [[Empathy]], [[Parenting]], [[Trust]], [[Social media]], [[Resilience]], [[Grief]], [[Meaning]], [[Purpose]], [[Relationships]], [[Authenticity]], [[Trauma]], [[Forgiveness]], [[Connection]], [[Love]]

@@ -13,4 +13,4 @@ afleveringen: 1
 - Wetten (bureaucratie) beschermen mensen; ze moeten soms worden vereenvoudigd maar pushback van bureaucratie kan je ook scherper maken. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `35:37`
 
 ## Verwant
-[[Responsibility]], [[Democratic Party]], [[Conflict of interest]], [[Education]], [[Courage]], [[Government]], [[Capital gains tax]], [[Stein's law]], [[Billionaire power]], [[Credibility]], [[Democracy]], [[Security]], [[Leadership]], [[Foreign policy]], [[Alliances]]
+[[Parenting]], [[Courage]], [[Stein's law]], [[National debt]], [[Credibility]], [[Gerrymandering]], [[Security]], [[Leadership]], [[Bias for action]], [[Proportional representation]], [[Glass box transparency]], [[Competition]], [[Alliances]], [[Founder mindset]], [[Campaign finance]]

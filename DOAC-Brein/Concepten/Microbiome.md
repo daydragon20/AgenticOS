@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Microbiome
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - De bacteriën, gisten en parasieten in de darm; ze sturen neurotransmitters, immuunsysteem, spijsvertering, hormoonomzetting en zelfs trek. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]]
@@ -13,6 +13,7 @@ afleveringen: 8
 - Bacteriën in mond en darm die nuttig zijn; mondwater kan ook goede bacteriën doden. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]]
 - De 100 biljoen darmbacterien die vezels als voedsel nodig hebben; bij gebrek eten ze de beschermende slijmlaag op en ontstaat ontsteking. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]]
 - Speelt een kleine rol bij afvallen; supplementen geven praktisch onbeduidende effecten. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
+- Darmbacteriën; Bikman vindt het onderzoek te onzeker om er zware conclusies aan te verbinden. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]]
 
 ## Advies
 - **Eet meer soepen en stoofpotten op basis van de GAPS-aanpak als darm-rust.** — Het 'voorverteert' voedsel en geeft de darm een proverbiale siësta, waardoor darm-ontsteking kalmeert; goed bij darmproblemen, angst, depressie, vermoeidheid. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `55:33`
@@ -40,10 +41,11 @@ afleveringen: 8
 - Niet-voedende zoetstoffen veranderen het microbioom; zonder voeding eten bacterien de slijmlaag van de darm op, waardoor de darm lek wordt en endotoxinen in het bloed komen. Dat geeft systemische ontsteking, mentale problemen, cognitieve achteruitgang en vroegtijdig overlijden. ⚠️ — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `33:14`
 - Vezels zijn essentieel voor het microbioom, niet voor jou: ze voeden diverse bacterien die de darmbarriere (slijmlaag, tight junctions) in stand houden. Voorouders aten 50 tot 100 gram vezels per dag, de USDA adviseert 25 gram en Amerikanen eten ongeveer 12 gram. — [[0351 - The Glucose Expert The Only Proven Way To Lose Weight Fast! Health Expert]] `1:22:42`
 - Het darmmicrobioom speelt een kleine rol bij afvallen; supplementen die het 'repareren' geven statistische maar praktisch onbeduidende effecten op gewicht. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `47:48`
+- Bij een carnivoor-casestudie van één man veranderde het microbioom niet na het schrappen van planten. Bikman vindt dat diversiteit niet bewezen goed is en dat microbioomonderzoek een black box is. ⚠️ — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:57:18`
 
 ## Protocollen
 - **Darmvriendelijke soepen en stoofpotten (GAPS-geïnspireerd)**: Kies vezelrijke groenten naar smaak → Voeg eiwit toe: kip, grasgevoerd rund, vis of plantaardig → Kies bouillon: bot, galangal/gember of zeewier → Kook alles zacht en batch-kook voor de week → Voeg langzaam gefermenteerd voedsel toe (zuurkool, kimchi, kefir) — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `55:33`
 - **Vijf leefstijlveranderingen na 40 (Menopause Reset)**: Vasten → Voeding cycleren (keto in eerste helft, natuurlijke koolhydraten in tweede helft) → Microbioom verzorgen (bladgroenten, noten, zaden, olijven, chocolade) → Toxische belasting verlagen → Stoppen met rushen: meer rust, meditatie, yoga, vakantie en nee zeggen — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:30:35`
 
 ## Verwant
-[[Insulin resistance]], [[Intermittent fasting]], [[Cortisol]], [[Gut-brain axis]], [[Evolutionary mismatch]], [[Autophagy]], [[Stress]], [[Sleep]], [[Visceral fat]], [[Artificial sweeteners]], [[Breathwork]], [[Dairy]], [[Sugar]], [[Adverse childhood experiences]], [[Meditation]]
+[[Insulin resistance]], [[Intermittent fasting]], [[Autophagy]], [[Cortisol]], [[Visceral fat]], [[Gut-brain axis]], [[Evolutionary mismatch]], [[Muscle mass]], [[Stress]], [[Sleep]], [[Longevity]], [[Ketogenic diet]], [[Artificial sweeteners]], [[Protein]], [[Chronic stress]]

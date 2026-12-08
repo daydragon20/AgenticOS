@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 14
 ---
 # Sarcopenia
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Spierverlies bij veroudering dat tot frailty en een vicieuze cirkel van minder bewegen leidt. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]]
@@ -17,6 +17,7 @@ afleveringen: 13
 - Verlies van spiermassa met veroudering. — [[0369 - The Healthy Ageing Doctor Doing This For 30s Will Burn More Fat Than A Lo]]
 - Verlies van spiermassa bij veroudering; type 2-vezels verdwijnen als je niet traint. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]]
 - Je verliest na je 50e tot 8-10% kracht per decennium; krachttraining vertraagt dat sterk. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
+- Spierverlies met de leeftijd (ongeveer 7 procent per decennium na 40), dat seksuele disfunctie waarschijnlijker maakt. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]]
 - Leeftijdsgebonden verlies van spiermassa en -kracht; ongeveer 1 procent spier per jaar na het 40e levensjaar bij mensen die niet trainen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Versnelde afname van spiermassa en spierkracht met leeftijd; naast powerpenia. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 
@@ -27,6 +28,7 @@ afleveringen: 13
 - **Doe krachttraining minimaal drie keer per week, minstens 20 minuten.** — Voorkomt sarcopenie, metabole problemen, ontsteking en pre-diabetes. — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `01:22:11`
 - **Bescherm spier met krachttraining en eiwit zolang je GLP-1 gebruikt of afvalt.** — Spier is de basis van insulinegevoeligheid en zonder deze twee niet-onderhandelbaren eet je gewoon 'minder slecht voedsel'. — [[0365 - The Ozempic Expert Ozempic Transforms Your Gut Microbiome! People Are Bei]] `50:24`
 - **Gebruik krachttraining met als doel spieropbouw, vooral na je 50e.** — Vertraagt het verlies van 8-10% kracht per decennium en beperkt valrisico. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `45:40`
+- **Doe regelmatig zware krachttraining van grote spiergroepen.** — Houdt testosteron en spiermassa op peil en verlaagt kans op erectiele disfunctie met factor drie. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `22:34`
 - **Doe krachttraining minstens twee dagen per week, bij voorkeur met het hele lichaam.** — Het is volgens Candow de beste enkele vorm van beweging voor spier, bot en langer gezond leven. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `50:00`
 - **Train op vermogen (snelheid) als je ouder wordt.** — Verlies aan vermogen verhoogt val- en breukrisico. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:36:00`
 
@@ -45,9 +47,10 @@ afleveringen: 13
 - Voor cardio en spier zijn beide belangrijk, maar er is geen vervanging voor weerstandstraining; cardio geeft niet dezelfde prikkel en behoudt de grote type 2-vezels niet. — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `51:26`
 - Een goede training voor langleven is veelzijdig: spieropbouw/kracht, balans, reactie, mobiliteit, plus voeding, slaap en herstel. Eén element alleen is niet genoeg. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `44:37`
 - Je verliest na 50 tot 8-10% kracht per decennium; krachttraining met als doel spier opbouwen vertraagt dat sterk. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `45:40`
+- Zware krachttraining van grote spiergroepen verhoogt testosteron bij regelmatig volhouden, en spierbehoud maakt erectiele disfunctie veel minder waarschijnlijk, ook voor verlangen en tevredenheid. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `22:34`
 - Creatinegebruik verbetert ook functionele vaardigheden bij ouderen zoals opstaan uit stoel, bed of auto. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `18:37`
 - Na je 40e verlies je ongeveer 1 procent spiermassa per jaar zonder training, kracht soms 1-3 procent; krachttraining laat dat afvlakken, en het is nooit te laat om te starten (ook op 80 of 100). — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `51:33`
 - Vermogen (kracht maal snelheid) is belangrijk; de term powerpenia beschrijft sneller dan normaal dalend vermogen, wat samenhangt met vallen en botbreuken na 60-65. Trainen op vermogen betekent een lichte tot matige last explosief bewegen; langzaam wordt je niet sterker of sneller. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:34:28`
 
 ## Verwant
-[[Protein]], [[Muscle mass]], [[Insulin resistance]], [[Sleep]], [[Exercise]], [[Intermittent fasting]], [[Creatine]], [[Strength training]], [[Inflammation]], [[Trauma]], [[Progressive overload]], [[Longevity]], [[Dopamine]], [[Sugar]], [[Aging]]
+[[Protein]], [[Muscle mass]], [[Sleep]], [[Insulin resistance]], [[Exercise]], [[Intermittent fasting]], [[Creatine]], [[Inflammation]], [[Dopamine]], [[Strength training]], [[Trauma]], [[Fiber]], [[Resistance training]], [[Progressive overload]], [[Stress]]

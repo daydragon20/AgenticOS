@@ -203,3 +203,22 @@ Ben Fogle legt uit dat zijn avonturen niet uit een drang naar adrenaline komen m
 
 ## Concepten
 [[Self-confidence]], [[Self-fulfilling prophecy]], [[Growth mindset]], [[Imposter syndrome]], [[Labels]], [[Narrative control]], [[Conformity]], [[Journey vs destination]], [[Hedonic adaptation]], [[Social comparison]], [[Social media]], [[Online anonymity]], [[Failure]], [[Intrinsic motivation]], [[Preventive therapy]], [[Conflict resolution]], [[Anxiety]], [[Grief]], [[Simplicity]], [[Nature therapy]], [[Cultural appropriation]], [[Polarisation]], [[Education system]], [[Mental health]], [[Exercise]], [[Regret]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Zoek nieuwe dingen op]] *(9 afl.)*
+- [[Altijd de waarheid vertellen]] *(8 afl.)*
+- [[Zelfvertrouwen in kleine stappen]] *(5 afl.)*
+- [[Eigen verhaal bezitten]] *(4 afl.)*
+- [[Vervalst beeld en jaloezie]] *(4 afl.)*
+- [[Natuur voor ideeën en aanwezigheid]] *(4 afl.)*
+- [[Leef niet naar andermans beeld]] *(3 afl.)*
+- [[Werken voor of tijdens studie]] *(3 afl.)*
+- [[Ambitieuze doelen met echte vaardigheid]] *(2 afl.)*
+- [[Vereenvoudig je leven]] *(2 afl.)*
+- [[Kleine gezonde vergelijkingscontext]] *(2 afl.)*
+- [[Andere cultuur uitproberen]] *(2 afl.)*
+- [[Trollen met rust laten]] *(2 afl.)*
+- [[Preventieve relatietherapie]] *(2 afl.)*
+- [[Negatieve verwachting zet op mislukking]] *(2 afl.)*
+- [[Doel puur voor goedkeuring]] *(2 afl.)*
+- [[Gevoelige ideeën met zorg delen]] *(2 afl.)*

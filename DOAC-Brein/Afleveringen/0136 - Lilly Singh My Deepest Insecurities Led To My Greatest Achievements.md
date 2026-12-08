@@ -173,3 +173,12 @@ Lilly Singh vertelt hoe de afwijzing die ze als tweede dochter in een Indiase fa
 
 ## Concepten
 [[Chip on the shoulder]], [[Proving yourself]], [[Obsessive personality]], [[Disruption]], [[Enoughness]], [[Labels]], [[Identity]], [[Relevance]], [[Energy management]], [[Compromise]], [[Criticism]], [[Anxiety]], [[Panic attack]], [[Breathwork]], [[Meditation]], [[Nervous system]], [[Foundation]], [[Self-love]], [[Forgiveness]], [[Friendship]], [[Commitment]], [[Empathy]], [[Cancel culture]], [[Intuition]], [[Authenticity]], [[Purpose]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Partner die je aanvult]] *(9 afl.)*
+- [[Meditatietechnieken in de praktijk]] *(8 afl.)*
+- [[Ademen tegen acute stress]] *(7 afl.)*
+- [[Identiteit niet in titel of rol]] *(3 afl.)*
+- [[Adviezen van buitenstaanders negeren]] *(3 afl.)*
+- [[Compromis met vaste grenzen]] *(2 afl.)*
+- [[Eigen relatieregels ontwerpen]] *(2 afl.)*

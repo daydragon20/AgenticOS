@@ -18,4 +18,4 @@ afleveringen: 5
 - Zijn vader leefde 30 jaar langer dan voorspeld na bypass door gewichtsverlies van 185 naar 135 pond en een schoon dieet zonder alcohol. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:49:46`
 
 ## Verwant
-[[Sleep]], [[Alcohol]], [[Protein]], [[Gut microbiome]], [[Insulin resistance]], [[Autophagy]], [[Intermittent fasting]], [[Fiber]], [[Circadian rhythm]], [[Cancer]], [[Glycation]], [[Stem cell]], [[Memory]], [[Ketosis]], [[Omega-3]]
+[[Sleep]], [[Protein]], [[Gut microbiome]], [[Alcohol]], [[Insulin resistance]], [[Autophagy]], [[Intermittent fasting]], [[Fiber]], [[Circadian rhythm]], [[Stem cell]], [[Glycation]], [[Cancer]], [[Memory]], [[Omega-3]], [[Depression]]

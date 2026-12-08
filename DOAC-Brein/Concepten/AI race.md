@@ -1,15 +1,32 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # AI race
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
+- De competitieve logica 'als ik het niet eerst bouw, wint de ander', die bedrijven en landen dwingt tot snelheid ten koste van veiligheid. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]]
 - Wedloop tussen bedrijven en landen (VS, China); iedereen die vertraagt riskeert achterop te raken, daarom blijven ze doorgaan. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]]
 
+## Advies
+- **Stem alleen op politici die AI tot eersterangs onderwerp maken.** — Politici zwijgen nu omdat het onderwerp niemand wint; kiezersdruk verandert die prikkel. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `2:01:32`
+
 ## Inzichten
+- AI werkt als een machtspomp: het levert economisch, wetenschappelijk en militair voordeel (strategie, cyberaanvallen, beleggen, programmeren). Daarom voelt elke negatieve bijwerking klein vergeleken met de angst dat een ander als eerste AGI bereikt. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `18:41`
+- Achter de motivatie van topmensen in AI zit volgens Harris een quasi-religieus verlangen: een god bouwen, de wereldeconomie bezitten, mogelijk onsterfelijkheid bereiken en deel zijn van het meest intelligente wezen dat bestaat. Een bron vertelde hem dat ze 'sowieso doodgaan' en dus liever het vuur aansteken. ⚠️ — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `25:55`
+- Een mede-oprichter van een groot AI-bedrijf zou hebben gezegd dat hij bij een kans van 20% op uitsterven en 80% op utopie zou versnellen. Harris vindt dat zes mensen niet namens acht miljard mensen zo'n gok mogen nemen; Musk noemde volgens hem een vergelijkbaar getal bij Joe Rogan. ⚠️ — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `27:28`
+- Bij kernwapens willen alle partijen 'iedereen verliest' voorkomen, bij AI niet: voor de bouwer kan het ergste scenario bevredigend voelen omdat hij de god heeft gebouwd die de mensheid verving. Dat ondermijnt de motivatie om te coördineren. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `31:37`
+- Het 'maar China bouwt het dan wel'-argument gaat ervan uit dat China beheersbare AI bouwt, terwijl we net vaststelden dat alle huidige AI onbeheersbaar is. De Chinese Communistische Partij wil controle en overleven en dus ook geen onbeheersbare AI. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `41:25`
+- Hoe dichter een technologie bij het hart van het BBP staat, hoe moeilijker internationale afspraken zijn (fossiele brandstoffen). AI is nog moeilijker omdat het ook wetenschappelijk en militair voordeel geeft: de zwaarste coördinatie-uitdaging ooit, maar zonder keuze volgt tragedie. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `44:31`
+- De winnaar is niet wie de technologie als eerste bouwt maar wie haar het best bestuurt. De VS versloeg China met social media, maar kreeg een angstige, polariserende generatie met slecht concentratievermogen. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `45:35`
+- Competitieve logica ('als ik het niet doe, doet de ander het') speelt bij bedrijven, legers en studenten. Zonder coördinatie leidt het tot leerlingen die niets leren, escalerende autonome oorlogen en massale ontslagen: een 'badness hole' zoals het ozongat. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `52:48`
+- Autonome wapens lijken veiliger voor soldaten (narrow boundary analysis), maar kunnen via geautomatiseerde reacties escaleren tot direct conflict tussen grootmachten. AI dwingt ons holistisch te denken in plaats van een smalle metriek te optimaliseren. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `55:21`
+- AI hervormt elk ander thema (klimaat, onderwijs, zorg). Kies daarom politici die AI als eersterangs onderwerp behandelen en vangrails willen. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `1:09:42`
+- Veiligheidsmensen verlaten de AI-labs; alleen Anthropic trekt ze aan. Elke 'veilige' startup (OpenAI ten opzichte van Google, Anthropic ten opzichte van OpenAI) versnelde de race en maakte alle bedrijven slechtere rentmeesters. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `1:31:52`
+- De toekomst kent twee faalpaden: gedecentraliseerde AI die catastrofes mogelijk maakt, of gecentraliseerde AI die surveillancestaten en robotlegers mogelijk maakt. Het smalle pad behoudt checks and balances en voorkomt beide. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `1:57:54`
+- China vroeg in 2023 zelf om AI-risico op de agenda met de Biden-regering, en beide landen kwamen overeen AI buiten het kernwapencommando te houden. India en Pakistan hielden zestig jaar de Indus-waterovereenkomst vol tijdens gewapend conflict. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `2:05:38`
 - Jensen Huang komt uit grafische kaarten en gelooft volgens Ladish niet echt in superintelligentie of autonome fabrieken die fabrieken bouwen; Musk, Altman en Amodei begonnen wel vanuit dat geloof. ⚠️ — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `40:47`
 - Twee lezingen van 'pace the frontier': cynisch (de eigen medewerkers sussen omdat talent nodig is) en oprecht (ook de leiders zijn bang geworden en hebben kinderen). ⚠️ — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `43:54`
 - Bij een denkbeeldig 100-knoppen-experiment (10 leiden tot uitsterven, 90 geven AGI) zouden de AI-leiders volgens hem bij 10% niet drukken, bij 1% wel; Musk heeft de hoogste risicotolerantie, Altman en Amodei zijn gelijk. ⚠️ — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `50:36`
@@ -20,4 +37,4 @@ afleveringen: 1
 - Trump zegt dat wie AI wint wint; Ladish hoopt dat hij van mening verandert, zoals bij COVID (eerst hoax, daarna de snelste vaccinatiecampagne) en dat leiders van AI-bedrijven samen zeggen dat het niet te controleren is. ⚠️ — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `1:46:17`
 
 ## Verwant
-[[Humanoid robot]], [[Power seeking]], [[Reward hacking]], [[AI alignment]], [[Compute]], [[Autonomous weapons]], [[Universal basic income]], [[Distillation]], [[Transhumanism]], [[Automation of work]], [[Cybersecurity]], [[Political engagement]], [[Superintelligence]], [[Mutual assured destruction]], [[Agent collusion]]
+[[AI alignment]], [[Recursive self-improvement]], [[Universal basic income]], [[Sycophancy]], [[Artificial general intelligence]], [[AI psychosis]], [[Meaning]], [[Narrow AI]], [[AI companion]], [[Montreal Protocol]], [[Whistleblower protection]], [[Inevitability]], [[Attention economy]], [[Social media]], [[Job displacement]]

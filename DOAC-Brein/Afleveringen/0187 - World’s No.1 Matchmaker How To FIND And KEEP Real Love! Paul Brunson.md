@@ -225,3 +225,27 @@ Goede relaties vragen vaardigheden die je kunt leren: je hechtingsstijl kennen, 
 
 ## Concepten
 [[Attachment style]], [[Emotional intimacy]], [[Love languages]], [[Bids]], [[Quality time]], [[Conflict resolution]], [[Boundaries]], [[Feedback loop]], [[Weak ties]], [[Loneliness]], [[Social connection]], [[Compatibility]], [[Decide versus slide]], [[Physical attraction]], [[Chemistry]], [[Erotic blueprint]], [[Paradox of choice]], [[Dating apps]], [[Gratitude]], [[Presence]], [[Quality over quantity]], [[Resilience]], [[Marriage]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vaste tijd voor partner]] *(7 afl.)*
+- [[Emoties toelaten zonder te worden]] *(7 afl.)*
+- [[Dankbaar beginnen aan de dag]] *(4 afl.)*
+- [[Aanwezig bij je gezin]] *(5 afl.)*
+- [[Seks als taal]] *(4 afl.)*
+- [[Het juiste moment kiezen]] *(5 afl.)*
+- [[Eenzaamheid en vergelijking]] *(4 afl.)*
+- [[Perfectie bestaat niet]] *(4 afl.)*
+- [[Veilig gehechte partner]] *(4 afl.)*
+- [[Clitorale stimulatie centraal]] *(3 afl.)*
+- [[Seks niet leren van porno]] *(3 afl.)*
+- [[Eerst aan jezelf werken (2)]] *(3 afl.)*
+- [[Eerste date kort en nuchter]] *(2 afl.)*
+- [[Testament opstellen]] *(2 afl.)*
+- [[Hechtingsstijlen en veiligheid versus avontuur]] *(3 afl.)*
+- [[Erotische blauwdrukken]] *(2 afl.)*
+- [[Partner niet straffen of misleiden]] *(2 afl.)*
+- [[Starten vanuit voelbaar probleem]] *(2 afl.)*
+- [[Criteria beperken]] *(2 afl.)*
+- [[Regels en grenzen vooraf]] *(2 afl.)*
+- [[Triggers aanpakken voor de relatie]] *(2 afl.)*
+- [[Gesprek voeren, niet wegrennen]] *(2 afl.)*

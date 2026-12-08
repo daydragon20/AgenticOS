@@ -210,3 +210,12 @@ Paine ziet een wereld die richting een derde wereldoorlog schuift doordat contin
 
 ## Concepten
 [[Continentalism]], [[Maritime order]], [[Rules-based order]], [[Compounding wealth]], [[Negative objective]], [[Pivotal error]], [[Death ground]], [[Limited vs unlimited objectives]], [[Problem vs situation]], [[Sanctions]], [[Alliance system]], [[Norms]], [[American hubris]], [[Half-court tennis]], [[Opportunity cost]], [[Levels of war]], [[Disinformation]], [[Deterrence]], [[Democratic core]], [[Nuclear proliferation]], [[Monopsony]], [[Economic growth]], [[Dictatorship]], [[Institution building]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dagelijks lezen als gewoonte]] *(3 afl.)*
+- [[Probleem versus situatie]] *(2 afl.)*
+- [[Valse gedachten vervangen door feiten]] *(2 afl.)*
+- [[Weten wat je zegt en bijstellen]] *(2 afl.)*
+- [[Dictator verwijderen zonder plan]] *(2 afl.)*
+- [[Bondgenoten en democratie niet slopen]] *(2 afl.)*
+- [[Een oorlog beginnen is makkelijker dan stoppen]] *(2 afl.)*

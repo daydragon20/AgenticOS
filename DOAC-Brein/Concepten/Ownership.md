@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 13
 ---
 # Ownership
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Wat bezit je na jaren werken voor anderen? Jake merkte: niets, en dat dreef hem naar een eigen podcast. — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
@@ -17,6 +17,7 @@ afleveringen: 12
 - Codie ziet eigendom als de enige weg naar vrijheid; wie niets bezit, laat anderen over zijn leven beslissen. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]
 - Eigenaar worden van bezittingen in plaats van alleen loon verdienen, omdat vermogenswinst lager belast wordt dan loon. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
 - De eigenaar-CEO moet zijn bedrijf terugnemen als hij fouten ziet. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]]
+- Niet alleen gezicht of ambassadeur zijn maar eigenaar worden van merken en bedrijven; daar zit volgens Hart het echte geld. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
 - Priestley: kapitalisme draait om bezit; iedereen moet een huis, een bedrijf en aandelen kunnen bezitten. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 
 ## Advies
@@ -33,6 +34,7 @@ afleveringen: 12
 - **Word eigenaar in plaats van alleen loontrekker.** — Vermogenswinst wordt lager belast dan loon. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `44:09`
 - **Leer je team extreme ownership en geen excuses.** — Veel dat buiten je controle leek, had je met meer nadenken toch kunnen beïnvloeden. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `20:48`
 - **Neem eigenaarschap terug als je bedrijf fouten laat zien.** — Niemand geeft zoveel om het bedrijf als de eigenaar; 16 maanden uitstel kostte $730.000. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `2:28:38`
+- **Gebruik je zichtbaarheid of expertise om eigenaar te worden, niet alleen ambassadeur.** — Het echte geld zit in bezit en langdurige opbrengst. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `28:59`
 - **Bouw bezit op: een huis, een bedrijf en aandelen in snelgroeiende bedrijven.** — Wie alleen arbeid verkoopt, concurreert met technologie en verliest dat. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `24:23`
 - **Neem niet automatisch aandelenopties als compensatie voor medewerkers.** — Hanauer zag dat het in de praktijk mislukt. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `33:15`
 
@@ -60,6 +62,9 @@ afleveringen: 12
 - Wie veel loon verdient (advocaat, chiropractor) betaalt 45 tot 52% belasting, maar wie bedrijven koopt en verkoopt betaalt veel minder over de winst. De 25 rijkste Amerikanen betalen volgens de spreker ongeveer 8%. ⚠️ — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `40:02`
 - Als je jong bent, wordt 500 dollar op je 21e op latere leeftijd ongeveer 10.000; word eigenaar in plaats van alleen loontrekker en bouw een leger van kapitaal dat voor je werkt. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `44:09`
 - De eerste executive-hire kostte Andrew ongeveer $730.000 in 16 maanden; hij bleef fouten wegverklaren ('dit is schalen') tot het bedrijf op nul stond, en nam daarna het bedrijf terug en werd in drie maanden weer winstgevend. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `2:28:05`
+- Jonge talenten, bijvoorbeeld in de muziek, zijn prooi voor haaien die als eerste met een mooi verhaal komen. Wie de zakelijke kant leert, kan zelf een kleine versie van de machine bouwen en eigenaar worden. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:07:31`
+- Het is niet het ergste om vroeg te worden genaaid: veel artiesten leerden de zaken kennen en bouwden eigen labels. Je kunt een grote partij gebruiken om een kleinere eigen machine onder de hare te bouwen. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:08:31`
+- Je topmoment keert niet terug; Jay-Z dient als voorbeeld van het loslaten van je piek en het bouwen op variaties, merken en andere talenten (Rocafella, Ace of Spades, 40/40 Club), zodat de waarde in assets en eigendom zit. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:13:42`
 - Technologie heeft tussenpersonen weggesneden (videotheek naar Netflix, cd-winkel naar Spotify) en de waarde van arbeid verlaagd doordat werk makkelijk te outsourcen of te automatiseren is. Met AI en robots daalt die waarde verder; de oplossing is volgens Priestley bezit, niet alleen betere arbeidsvoorwaarden. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `23:21`
 - Aandelenopties voor iedere medewerker werken vaak niet: 90% van de werknemers heeft directe zorgen, waardeert opties niet en kiest cash als het kan. Bezit begint bij genoeg loon om te sparen. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `33:15`
 - Drie eigendomsmodellen: (1) een sovereign wealth fund waarin natuurlijke bezittingen voor alle burgers worden gehouden (Noorwegen, Singapore); (2) aandelen op naam van elke pasgeborene die 18 jaar kunnen groeien; (3) de financialization van huizen terugdraaien, want ongeveer de helft van de huiswaarde is speculatie. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `36:23`
@@ -69,4 +74,4 @@ afleveringen: 12
 - **Eigendomsprogramma voor burgers (Priestley)**: Richt een sovereign wealth fund op voor natuurlijke en strategische bezittingen → Geef elke pasgeborene aandelen die 18 jaar kunnen groeien → Stop de financialization van woningen door grote fondsen → Maak het eenvoudig om een huis, een bedrijf en aandelen te bezitten — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]] `36:23`
 
 ## Verwant
-[[Resilience]], [[Leadership]], [[Hiring]], [[Networking]], [[Compound interest]], [[Trust]], [[Authenticity]], [[Focus]], [[Communication]], [[Entrepreneurship]], [[Decision making]], [[Mindset]], [[Burnout]], [[Mental health]], [[Work ethic]]
+[[Leadership]], [[Resilience]], [[Hiring]], [[Networking]], [[Focus]], [[Communication]], [[Compound interest]], [[Trust]], [[Mentorship]], [[Burnout]], [[Authenticity]], [[Decision making]], [[Mental health]], [[Mindset]], [[Entrepreneurship]]

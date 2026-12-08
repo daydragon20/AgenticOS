@@ -24,4 +24,4 @@ afleveringen: 3
 - Content is een net en een hengel vangt één vis; met dezelfde tijd vang je 300 vissen. Het is pull versus push. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `1:09:47`
 
 ## Verwant
-[[Compound interest]], [[Authenticity]], [[Social comparison]], [[Consistency]], [[Intrinsic motivation]], [[Networking]], [[Hedonic adaptation]], [[Quitting]], [[Time blocking]], [[Productivity]], [[Counterfactual impact]], [[Procrastination]], [[Journey before destination]], [[Gratitude]], [[Friction]]
+[[Compound interest]], [[Consistency]], [[Social comparison]], [[Authenticity]], [[Intrinsic motivation]], [[Networking]], [[Accountability]], [[Status]], [[Money]], [[Effective altruism]], [[Friction]], [[Two-minute rule]], [[Extrinsic motivation]], [[Counterfactual impact]], [[Journey before destination]]

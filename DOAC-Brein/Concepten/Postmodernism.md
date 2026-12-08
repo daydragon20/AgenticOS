@@ -15,4 +15,4 @@ afleveringen: 2
 - We zien de wereld door een verhaal, niet als losse feiten; materialistisch reductionisme was feitelijk fout. Postmodernisten zagen dat, maar concludeerden verkeerd: geen verenigend verhaal (leidt tot oorlog), hedonisme (niet duurzaam) en alles is macht (tyranniseer je vrouw en kijk hoe dat gaat). Het goede verhaal is vrijwillige zelfopoffering. ⚠️ — [[0428 - Jordan B Peterson You Need To Listen To Your Wife! We've Built A Lonely &]] `1:42:22`
 
 ## Verwant
-[[Overconfidence bias]], [[Monogamy]], [[Humor]], [[Creativity]], [[Parental investment]], [[Pornography addiction]], [[Deontological ethics]], [[Equality of outcome]], [[Inclusive fitness]], [[Compensatory choice]], [[Scientific method]], [[Purpose and meaning]], [[Social connection]], [[Self-control]], [[Anti-fragility]]
+[[Equality of outcome]], [[Overconfidence bias]], [[Theory of mind]], [[Assortative mating]], [[Free speech]], [[Humor]], [[Self-awareness]], [[Social connection]], [[Self-control]], [[Openness to experience]], [[Deontological ethics]], [[Birth order]], [[Inclusive fitness]], [[Adaptation vs exaptation]], [[Pornography addiction]]

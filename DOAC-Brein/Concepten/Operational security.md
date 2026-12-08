@@ -29,4 +29,4 @@ afleveringen: 1
 - **Noodcommunicatieplan voor partners (combo plan)**: Maak een gedeeld niet-attribueerbaar e-mailaccount. → Schrijf een conceptmail (nooit verzenden) als levensteken. → Spreek vaste tijdvensters af: 8, 12, 24, 48 uur. → Na elk venster controleert de ander het concept; bij natuurramp ook ontmoetingsplek via dezelfde weg. — [[0506 - Former CIA Spies The CIA Tried To Ban This Story! We're Leaving The US by]] `59:04`
 
 ## Verwant
-[[Counterintelligence]], [[Elicitation]], [[Cell model]], [[Trust]], [[Head trash]], [[Box breathing]], [[Ownership]], [[Stress management]], [[Espionage]], [[Risk assessment]], [[Rationalization]], [[Nationalism]], [[Hiring]], [[Political polarization]], [[Tradecraft]]
+[[Risk assessment]], [[Living in the present]], [[Compartmentalization]], [[Need to know]], [[Double agent]], [[Head trash]], [[Trust]], [[Stress management]], [[Nationalism]], [[Ownership]], [[Rationalization]], [[Elicitation]], [[Espionage]], [[Counterintelligence]], [[Hiring]]

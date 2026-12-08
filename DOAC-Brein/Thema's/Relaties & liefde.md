@@ -3,10 +3,10 @@ type: thema
 ---
 # Relaties & liefde
 
-155 afleveringen.
+167 afleveringen.
 
 ## Kernconcepten
-[[Loneliness]], [[Resilience]], [[Authenticity]], [[Trauma]], [[Grief]], [[Vulnerability]], [[Social media]], [[Anxiety]], [[Parenting]], [[Active listening]], [[Gratitude]], [[Therapy]], [[Empathy]], [[Self-awareness]], [[Attachment style]], [[Work-life balance]], [[Purpose]], [[Imposter syndrome]], [[Marriage]], [[Addiction]], [[Pornography]], [[Identity]], [[Boundaries]], [[Artificial intelligence]], [[Depression]], [[Communication]], [[Leadership]], [[Sleep]], [[Forgiveness]], [[People pleasing]], [[Mental health]], [[Conflict resolution]], [[Dopamine]], [[Trust]], [[Stress]], [[Infidelity]], [[Friendship]], [[Happiness]], [[Meditation]], [[Masculinity]]
+[[Loneliness]], [[Authenticity]], [[Resilience]], [[Vulnerability]], [[Trauma]], [[Grief]], [[Social media]], [[Active listening]], [[Anxiety]], [[Parenting]], [[Attachment style]], [[Gratitude]], [[Self-awareness]], [[Imposter syndrome]], [[Therapy]], [[Empathy]], [[Work-life balance]], [[Purpose]], [[Marriage]], [[Addiction]], [[Pornography]], [[Boundaries]], [[Communication]], [[Leadership]], [[Sleep]], [[Identity]], [[Artificial intelligence]], [[Depression]], [[People pleasing]], [[Trust]], [[Dopamine]], [[Forgiveness]], [[Mental health]], [[Conflict resolution]], [[Stress]], [[Narcissism]], [[Emotional regulation]], [[Infidelity]], [[Friendship]], [[Alcohol]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -20,6 +20,17 @@ type: thema
 - [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0576 - Money Expert Buying A House Is A Mistake! Becoming Rich is Simple But You]]
+- [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]]
+- [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]]
+- [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]]
+- [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]]
+- [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]]
+- [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]]
+- [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]]
+- [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]]
+- [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]]
+- [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]]
 - [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
 - [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
 - [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
@@ -60,6 +71,7 @@ type: thema
 - [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]]
 - [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
 - [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
+- [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]]
 - [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
 - [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]]
 - [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
@@ -164,3 +176,13 @@ type: thema
 - [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
 - [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
 - [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]]
+
+## ↓ Onderwerpen
+- [[Boosheid en conflict]]
+- [[Kinderwens en gezin plannen]]
+- [[Mannelijkheid, online leven en daten]]
+- [[Partner kiezen en relatie onderhouden]]
+- [[Porno en de gevolgen]]
+- [[Relaties en huwelijk onderhouden]]
+- [[Seks en intimiteit in relaties]]
+- [[Vrouwen, vrouwelijkheid en gelijkheid]]

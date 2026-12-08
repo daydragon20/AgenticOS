@@ -84,4 +84,4 @@ afleveringen: 17
 - **Ideale eerste date (neurochemisch)**: Kies een activiteit met aanraking en beweging, bijvoorbeeld dansen in een stel → Zorg dat er gelachen wordt, bijvoorbeeld een comedyshow → Ga daarna iets pittigs eten (curry) voor extra endorfine → Laat beide partijen dezelfde chemie ervaren — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `22:09`
 
 ## Verwant
-[[Cortisol]], [[Loneliness]], [[Dopamine]], [[Empathy]], [[Monogamy]], [[Social connection]], [[Communication]], [[Neuroplasticity]], [[Sleep]], [[Active listening]], [[Gratitude]], [[Purpose]], [[Contempt]], [[Metacognition]], [[Intermittent fasting]]
+[[Cortisol]], [[Loneliness]], [[Dopamine]], [[Empathy]], [[Social connection]], [[Monogamy]], [[Communication]], [[Neuroplasticity]], [[Sleep]], [[Active listening]], [[Gratitude]], [[Purpose]], [[Contempt]], [[Metacognition]], [[Intermittent fasting]]

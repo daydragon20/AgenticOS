@@ -19,4 +19,4 @@ afleveringen: 1
 - **Iteratief beslissen over een baanwissel**: Werk je cv bij. → Bekijk LinkedIn en vacatures. → Ga na welke kwalificaties je zou kunnen halen. → Begin met solliciteren. → Bouw relaties op. → Pas aan tot er een betere aanbieding is; niet impulsief opzeggen. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `53:08`
 
 ## Verwant
-[[Detachment]], [[Emotion regulation]], [[Dopamine]], [[Dichotomy of leadership]], [[Purpose]], [[Habit]], [[Company culture]], [[Trauma]], [[Career]], [[Conflict]], [[Reversible decisions]], [[Balance]], [[Gratitude]], [[Delegation]], [[Exercise]]
+[[Extreme ownership]], [[Habit]], [[Career]], [[Exposure therapy]], [[Delegation]], [[Discipline]], [[Self-deception]], [[Speed]], [[Motivation]], [[Uncertainty]], [[Nostalgia]], [[Grit]], [[Rumination]], [[Bias for action]], [[Public speaking]]

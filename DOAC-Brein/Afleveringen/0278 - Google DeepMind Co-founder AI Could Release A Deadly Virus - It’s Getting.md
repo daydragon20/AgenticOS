@@ -185,3 +185,10 @@ AI en gelijktijdige golven in synthetische biologie en robotica gaan enorme voor
 
 ## Concepten
 [[Artificial intelligence]], [[Containment]], [[Pessimism aversion trap]], [[Precautionary principle]], [[Proliferation]], [[Omni-use technology]], [[Race condition]], [[Scaling laws]], [[Large language model]], [[Synthetic biology]], [[Synthetic pathogens]], [[Choke points]], [[Public benefit corporation]], [[Nation state]], [[Regulation]], [[Short-termism]], [[Quantum computing]], [[Transhumanism]], [[Deepfake]], [[Cybersecurity]], [[Autonomous weapons]], [[Radical abundance]], [[Universal basic income]], [[Unemployment]], [[Existential risk]], [[Mutually assured destruction]], [[Open source]], [[Superintelligence]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[AI-gesprek en kritische sparring]] *(6 afl.)*
+- [[Angst als energie en AI]] *(2 afl.)*
+- [[AI ook defensief inzetten]] *(2 afl.)*
+- [[Exponentiële AI-risico's]] *(2 afl.)*
+- [[Zelfverbeterende AI en wapens]] *(2 afl.)*

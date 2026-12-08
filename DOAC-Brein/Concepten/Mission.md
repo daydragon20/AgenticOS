@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 5
 ---
 # Mission
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 5 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een doel boven jezelf (bij Howes 100 miljoen levens per week helpen) dat richting geeft aan ja en nee zeggen. — [[0134 - The Single Biggest Killer Of Relationships Lewis Howes]]
@@ -18,6 +18,7 @@ afleveringen: 4
 - **Koppel je passie aan een missie die groter is dan jezelf.** — Volgens Isaacson volgt geluk uit kennen van jezelf en je waarden. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]] `1:27:36`
 - **Denk in tien jaar en niet in de komende twee à drie jaar.** — Succes 'van de ene op de andere dag' duurt vaak tien jaar. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `17:42`
 - **Ga all-in op iets dat je zelf bezit in plaats van op veel kleine belangen.** — Heaton ziet mensen met veel kleine belangen nergens slagen. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:22:05`
+- **Bouw een missie in je bedrijf die meer is dan geld en trek de beste mensen aan.** — Zonder missie zijn volhouden en mensen werven onhoudbaar. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:44:46`
 - **Als je een ondernemer bent, stel je missie vast voordat je investeerders kiest.** — Anders kan het je gebeuren zoals het hem gebeurde. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:27:34`
 
 ## Inzichten
@@ -42,6 +43,7 @@ afleveringen: 4
 - Zijn identiteit en werk zijn één; dat kost: een slechte productlancering raakt zijn zelfvertrouwen een paar dagen, hij praat erover met CEO Spenny en laat het gaan door naar de lange termijn (10 jaar) te kijken. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:05:28`
 - Hard werken is alles; veel mensen hebben in te veel bedrijven een klein belang en slagen nergens. Ga all-in op iets dat je zelf bezit. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:22:05`
 - Een exitstrategie bij beginnende ondernemers ('over drie jaar verkoop ik voor zes miljard') werkt nooit volgens Heaton; wie slaagt gelooft in een missie voor altijd. Verschil tussen een bedrijf en een missie. — [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]] `1:37:12`
+- Een duurzaam bedrijf moet meer zijn dan een geldmachine; het heeft een missie nodig die mensen aantrekt, en leiders die slimmer zijn dan jij. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:44:15`
 - Neumann dacht als 21-jarige dat geld het gat van zijn kindertijd zou vullen; zijn vrouw zei dat geld najagen niet werkt, en dat je je superkracht moet koppelen aan iets betekenisvols voor de wereld. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `20:20`
 - Eerst een grote visie, dan terug naar basis: wat doe ik eerst, tweede, derde. Je moet tegelijk ver dromen en met de bezem beginnen. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `27:02`
 - Een missie groter dan jezelf maakt urgentie vanzelfsprekend en een team dat samen in dezelfde richting rent is bijna niet te stoppen. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `36:21`
@@ -49,4 +51,4 @@ afleveringen: 4
 - Om signaal van ruis te scheiden: keer terug naar de missie en heb een praktijk zoals meditatie; aanbiedingen buiten je missie zijn een waarschuwing. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:15:14`
 
 ## Verwant
-[[Trauma]], [[Leadership]], [[Loneliness]], [[Work-life balance]], [[Hiring]], [[Burnout]], [[Vulnerability]], [[Priorities]], [[Authentic power]], [[Values, vision and lifestyle]], [[Trust]], [[Personal responsibility]], [[Emotional regulation]], [[Inner peace]], [[Codependency]]
+[[Leadership]], [[Hiring]], [[Trauma]], [[Legacy]], [[Loneliness]], [[Burnout]], [[Work-life balance]], [[Discipline]], [[Belief]], [[Focus]], [[Resilience]], [[Boundaries]], [[Trust]], [[Public speaking]], [[Self-abandonment]]

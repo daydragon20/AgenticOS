@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 30
+afleveringen: 32
 ---
 # Perfectionism
 
-*Komt voor in 30 aflevering(en).*
+*Komt voor in 32 aflevering(en).*
 
 ## Hoe gasten het zien
 - Grace is hard voor zichzelf bij fouten en noemt haar innerlijke criticus Miss Trunchbull uit Matilda. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]]
@@ -31,6 +31,8 @@ afleveringen: 30
 - Streven naar perfect in gezondheid is een toxische illusie; goed is genoeg. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
 - Zijn 'purity bubble': hoge persoonlijke normen verwachten van de wereld leidt tot teleurstelling. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]]
 - Mik op perfectie en accepteer dat de werkelijkheid eronder uitkomt; richt je liever op een A en maak een C dan op een C en maak een F. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
+- Harris houdt zichzelf aan een zeer hoge norm en lag in de 107 dagen elke nacht wakker met de vraag wat ze nog meer had kunnen doen. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]]
+- Perfect is de vijand van goed; liever proberen, falen en leren dan niet beginnen. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]]
 - 98 uit 100 is mooi, maar de ontbrekende 2% laat zien dat er nog iets te verbeteren valt. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
 - Heeft niets met kwaliteit te maken (kwaliteit is voldoen aan spec); het is verstoppen omdat je nooit hoeft uit te brengen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - Werk blijven verfijnen uit zorg voor kwaliteit; anders dan uitstel dat uit angst om te publiceren komt. — [[0617 - How Do You Know When Your Art Is Actually Finished]]
@@ -57,6 +59,7 @@ afleveringen: 30
 - **Streef naar goed in plaats van perfect in je gezondheid.** — Perfectionisme veroorzaakt angst die zelf toxisch is. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]] `26:32`
 - **Verlaag je verwachtingen van anderen en pas dat dagelijks toe.** — Een 'purity bubble' maakt je steeds teleurgesteld in mensen. — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `2:54:32`
 - **Mik op perfectie en ontvang de werkelijkheid vriendelijk.** — Het ideaal tilt je prestatie hoger dan laag mikken. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:05:47`
+- **Zet een stap, hoe klein ook, in plaats van te wachten op het perfecte plan.** — Het is altijd beter een stap te zetten dan niet; kleine stappen zijn niet beschamend. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:14:50`
 
 ## Inzichten
 - Grace is hard voor zichzelf en heeft een innerlijke Miss Trunchbull uit Matilda die steeds meer eist. Fouten raken haar daardoor hard. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]] `1:36:08`
@@ -128,6 +131,9 @@ afleveringen: 30
 - Hij dacht vroeger dat hij de beste van de klas moest zijn; hij besefte dat niemand overal de beste is en dat obsessie met beste zijn ten koste gaat van andere dingen. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:17:23`
 - Mik op een A en krijg een C is beter dan mik op een C en krijg een F. Ga voor perfectie, accepteer dat de werkelijkheid eronder komt, en zie wat je allemaal won door het proberen. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:05:16`
 - Een niet-gesloten kloof tussen verwachting en resultaat (expectation gap) drijft grote makers naar het volgende werk; je komt nooit aan en dat is het hele punt. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:07:19`
+- Haar sterkte en zwakte tegelijk: ze lost problemen op en gaat meteen door naar het volgende zonder stil te staan bij wat ze bereikte. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `08:21`
+- De druk is in omvang veranderd maar haar persoonlijke verantwoordelijkheidsgevoel niet; ze is perfectionistisch en dacht tijdens de 107 dagen elke nacht na over wat ze nog meer had kunnen doen. — [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]] `12:04`
+- Het is altijd beter een stap te zetten dan geen; laat perfect niet de vijand van goed zijn. — [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]] `1:14:50`
 - Zijn vader wilde niet dat hij voetballer werd maar een beter mens en student; alles wat hij deed moest hij voor 100% doen. Bij 98 op 100 moet je de ontbrekende 2% zien als iets om te verbeteren. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `04:40`
 - Perfectionisme heeft niets met kwaliteit te maken (kwaliteit is voldoen aan spec; een Toyota Celica uit 1998 had hogere kwaliteit dan een Rolls-Royce); perfect is onbereikbaar en dus een manier om nooit uit te brengen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:29:30`
 - Perfectionisten werken door omdat het beter moet worden (Tom Petty werkte 2,5 jaar aan Wildflowers); uitstellers wachten uit angst om te publiceren en hoe langer ze wachten, hoe zwaarder de verwachting. — [[0617 - How Do You Know When Your Art Is Actually Finished]] `2:27:29`
@@ -137,4 +143,4 @@ afleveringen: 30
 - **Doelcijfer voor je werk**: Stel voor elk project een doelcijfer (bijvoorbeeld 6,5 voor een korte post, 9 voor een boek). → Werk tot het doel is bereikt. → Ga door naar het volgende of naar een moeilijker taak. — [[0324 - Adam Grant The Surprising New Research On Procrastination, Perfectionism]] `30:38`
 
 ## Verwant
-[[Resilience]], [[Creativity]], [[Parenting]], [[Therapy]], [[Leadership]], [[Social media]], [[Mental health]], [[Happiness]], [[Imposter syndrome]], [[Addiction]], [[Communication]], [[Relationship]], [[Burnout]], [[Self-awareness]], [[Loneliness]]
+[[Resilience]], [[Parenting]], [[Creativity]], [[Therapy]], [[Leadership]], [[Imposter syndrome]], [[Social media]], [[Mental health]], [[Happiness]], [[Communication]], [[Addiction]], [[Burnout]], [[Relationship]], [[Self-awareness]], [[Grief]]

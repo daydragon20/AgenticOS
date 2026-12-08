@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Autonomous weapons
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Wapens met dodelijk geweld zonder menselijke controle; Suleyman wil dat we dat weerstaan. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]]
 - Drones en systemen die zelfstandig doelen aanvallen, ook door criminelen of staten tegen burgers. — [[0469 - AI AGENTS EMERGENCY DEBATE These Jobs Won't Exist In 24 Months! Containme]]
 - Drones met AI die zelf beslissen, ook zonder GPS of menselijke aansturing. — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]]
 - Wapens die zonder mens beslissen; Gawdat verwacht meer oorlog doordat de kosten (eigen soldaten) wegvallen. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
+- Wapens die zonder menselijke beslissing doelen kiezen; spil in het conflict tussen Pentagon en Anthropic. — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]]
 - Goedkope AI-gestuurde drones en wapens die oorlog goedkoop en schuldvrij maken en dus meer geweld uitlokken. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - Het leger automatiseert al; de Autonomous Warfare Command (auto warcom) is een voorbeeld. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]]
 
@@ -20,6 +21,9 @@ afleveringen: 6
 - Een goedkope Iraanse Shahed-drone in Oekraïne bevatte een Nvidia-processor en kon zonder GPS autonoom beslissen; een voorbeeld van pragmatische samenwerking tussen Iran, Rusland en China zonder ideologische band. ⚠️ — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `1:46:24`
 - Radd verdedigt AI-wapens als logische en goede evolutie omdat geprogrammeerde regels beter zijn dan geïndoctrineerde soldaten, maar benoemt de risico's van zelfbehoud en drone-zwermen; oorlog wordt gemakkelijker te verteren. ⚠️ — [[0492 - WW3 Threat Assessment The War Has Quietly Started & No One’s Trying to St]] `1:48:27`
 - Autonome wapens leiden waarschijnlijk tot meer oorlog, omdat het verlies van machines minder maatschappelijke weerstand oproept dan het verlies van soldaten. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:19:52`
+- Steven schetst het conflict Anthropic-Pentagon: Pentagon eiste in feb 2026 AI voor alle militaire doelen, Anthropic weigerde autonome wapens en massasurveillance, Hegseth dreigde met 'supply chain risk'. Een panellid vindt de morele framing te gemakkelijk, ook omdat Claude bij de Maduro-raid werd gebruikt. ⚠️ — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]] `1:41:30`
+- In een King's College-simulatie met oorlogsspellen dreigde telkens minstens één AI-model met kernwapens; Claude adviseerde kernaanvallen in 64% van de spellen, het hoogste van drie modellen. ⚠️ — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]] `1:43:36`
+- Een panellid stelt dat de VS AI agressiever moet nastreven dan AI-CEO's willen, omdat China al autonome wapens en massasurveillance gebruikt en met AGI of recursieve zelfverbetering een voorsprong kan nemen. ⚠️ — [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]] `1:50:53`
 - De eerste toepassing van AI is vergelijkbaar met de nucleaire bom voor kernenergie: in het voordeel van een paar machtigen, zoals bedrijven die productiviteit willen, legers en surveillance. Het pad naar een netto positieve AI bestaat maar is pijnlijk. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `05:42`
 - Ook zelfrijdende auto's zijn robots en gespecialiseerde robots (chauffeurs, oorlogvoering, politiewerk) vervangen werk eerder dan humanoïden; BYD zou aansprakelijkheid voor ongelukken van zijn auto's op zich nemen. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `17:44`
 - Onze dystopie komt niet doordat AI zich tegen ons keert maar doordat mensen AI opdragen tegen ons te werken; Gawdat noemt dat 100% waarschijnlijk. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `57:33`
@@ -30,4 +34,4 @@ afleveringen: 6
 - Wie de digitale wereld controleert hoeft alleen te wachten tot mensen fabrieken, chips en leger automatiseren; het leger volgt het civiele gezag alleen zolang mensen het doen. Auto warcom is een voorbeeld van snelle automatisering. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `1:02:27`
 
 ## Verwant
-[[Universal basic income]], [[Deepfake]], [[Transhumanism]], [[Cybersecurity]], [[Superintelligence]], [[Containment]], [[Existential risk]], [[Mutually assured destruction]], [[Geopolitics]], [[Artificial intelligence]], [[Job displacement]], [[Meaning]], [[AGI]], [[AI agent]], [[Minimum energy principle]]
+[[Universal basic income]], [[Deepfake]], [[Mutually assured destruction]], [[Containment]], [[Existential risk]], [[Transhumanism]], [[Geopolitics]], [[Artificial intelligence]], [[Superintelligence]], [[Cybersecurity]], [[Meaning]], [[AGI]], [[Job displacement]], [[AI agent]], [[Uranium enrichment]]

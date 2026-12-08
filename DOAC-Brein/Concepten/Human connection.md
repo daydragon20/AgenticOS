@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Human connection
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ons ingebouwde stressresilientiemechanisme; goed contact verandert hoe het lichaam met stress omgaat. — [[0122 - World Leading Psychologist How To Detach From Overthinking & Anxiety Dr J]]
 - Het enige wat volgens hem op middellange termijn niet te vervangen is. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]]
 - De vaardigheid die volgens Gawdat het langst waardevol blijft: liefhebben, compassie, mensen echt raken. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
+- Liefde, verantwoordelijkheid en menselijke aanraking behouden waarde, ook als machines veel werk doen. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]]
 - Het onderscheidende wat mensen houden: gevoel, lived experience en resonantie, bijvoorbeeld verpleegkundigen, counselors en live optredens. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 
 ## Advies
@@ -19,6 +20,8 @@ afleveringen: 7
 - **Blijf de meester van menselijke verbinding terwijl je AI leert beheersen.** — Dat is wat niet vervangen wordt. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `1:45:25`
 - **Investeer dubbel in echte menselijke connectie.** — De mensen die het best connecten, houden volgens Gawdat het langst werk; connectie is de grootste vaardigheid van de komende 10 jaar. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:06:46`
 - **Leef nu volledig en geef prioriteit aan wat telt.** — De wereld wordt herdefinieerd in economie, werk en connectie. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:07:17`
+- **Investeer in je menselijkheid in plaats van een specifieke baan.** — Dat deel van ons blijft, en menselijke aanraking krijgt meer waarde naarmate andere vaardigheden geautomatiseerd worden. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `1:30:05`
+- **Leer kinderen over fragiele zaken in kleine doses en zonder zware last.** — Het bewaart hun onschuld maar geeft hen handelingsvermogen. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `1:33:15`
 - **Kies werk dat draait om menselijke verbinding.** — Menselijke resonantie en lived experience blijven een basisvaluta en kunnen AI niet echt vervangen. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:13:37`
 
 ## Inzichten
@@ -41,4 +44,4 @@ afleveringen: 7
 - **Vier vaardigheden voor het AI-tijdperk (T-C-T-E)**: Tool: leer AI kennen en gebruiken. → Connection: investeer in menselijke connectie en compassie. → Truth: stel alles in twijfel en doorzie slogans. → Ethics: versterk ethiek zodat AI menselijkheid leert. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:06:15`
 
 ## Verwant
-[[Social media]], [[Mindfulness]], [[Happiness]], [[Meditation]], [[Universal basic income]], [[Artificial intelligence]], [[Stress]], [[Purpose]], [[Anxiety]], [[Identity]], [[Confidence]], [[Grief]], [[Intrinsic motivation]], [[Mental health]], [[Echo chamber]]
+[[Social media]], [[Happiness]], [[Mindfulness]], [[Meditation]], [[Universal basic income]], [[Artificial intelligence]], [[Purpose]], [[Authenticity]], [[Confidence]], [[Echo chamber]], [[Anxiety]], [[Identity]], [[Intrinsic motivation]], [[Stress]], [[Labels]]

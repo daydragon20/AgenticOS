@@ -17,4 +17,4 @@ afleveringen: 1
 - Plyometrie (springen) kan de hardloopeconomie ook met 2-4% verhogen; stapel therapieën: springtraining, kracht en een trainingsschoen met brede teenruimte. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `41:35`
 
 ## Verwant
-[[Step count]], [[Micro walk]], [[Depression]], [[Zero drop]], [[Soleus]], [[Cushioning]], [[Progressive overload]], [[Proprioception]], [[Orthotics]], [[Foot strength]], [[Hallux rigidus]], [[Morton's neuroma]], [[Walking]], [[Dementia]], [[Plantar fasciitis]]
+[[Ankle mobility]], [[Cushioning]], [[Morton's neuroma]], [[Soleus]], [[Big toe mobility]], [[Zero drop]], [[Kinetic chain]], [[Plantar fasciitis]], [[Micro walk]], [[Step count]], [[Walking]], [[Foot strength]], [[Bunion]], [[Hallux rigidus]], [[Toe box]]

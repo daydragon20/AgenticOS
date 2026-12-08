@@ -12,4 +12,4 @@ afleveringen: 1
 - Tijdens de lockdown is veel structuur en betekenis (kantoor, club, voetbal, familie) weggevallen. Het is nu je eigen verantwoordelijkheid om betekenis te creëren; Steven neemt daarom op zaterdag en zondag dj-lessen via Zoom en leest filosofie. — [[0071 - Extremely Honest Q&A]] `21:38`
 
 ## Verwant
-[[Hedonic adaptation]], [[Sales]], [[Acceptance]], [[Comfort zone]], [[Depression]], [[Gratitude]], [[Earning potential]], [[Envy]], [[Carrière]], [[Prioritization]], [[Ambition]], [[Geluk]], [[Social comparison]], [[Compounding]], [[Discipline]]
+[[Discipline]], [[Geluk]], [[Self-awareness]], [[Imposter syndrome]], [[Prioritization]], [[Social comparison]], [[Compounding]], [[Comfort zone]], [[Relationships]], [[Meaning of life]], [[Goal setting]], [[Optimism]], [[Sales]], [[Impatience]], [[Hedonic adaptation]]

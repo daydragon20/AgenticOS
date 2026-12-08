@@ -208,3 +208,18 @@ Volgens Shi Heng Yi lijden mensen aan keuzeoverload, doelen die voortkomen uit e
 
 ## Concepten
 [[Five hindrances]], [[RAIN method]], [[Awareness]], [[Discipline]], [[Habit]], [[Identity]], [[Attachment]], [[Comfort zone]], [[Pain tolerance]], [[Virtue]], [[Self-mastery]], [[Focus]], [[Peace]], [[Present moment]], [[Fear]], [[Parenting]], [[Grief]], [[Qi cultivation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Voorzichtig met wie je toelaat]] *(4 afl.)*
+- [[Verwarring tussen ouder en kind]] *(4 afl.)*
+- [[Persoonlijke geldregels]] *(5 afl.)*
+- [[Angst onderzoeken als signaal]] *(4 afl.)*
+- [[Ochtendroutines van gasten]] *(4 afl.)*
+- [[Stappen van leerlingschap]] *(3 afl.)*
+- [[Emotie oefenen en snel verwerken]] *(4 afl.)*
+- [[Selectief met controle en maxima]] *(3 afl.)*
+- [[Veilige plek zonder oordeel]] *(3 afl.)*
+- [[Dagelijkse wilskracht trainen]] *(2 afl.)*
+- [[Kleine stappen uit comfortzone]] *(2 afl.)*
+- [[Vak dagelijks oefenen]] *(2 afl.)*
+- [[Licht of zwaar toetsen]] *(2 afl.)*

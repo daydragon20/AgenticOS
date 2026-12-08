@@ -3,10 +3,10 @@ type: thema
 ---
 # Ondernemen & startups
 
-101 afleveringen.
+110 afleveringen.
 
 ## Kernconcepten
-[[Work-life balance]], [[Entrepreneurship]], [[Resilience]], [[Leadership]], [[Hiring]], [[Company culture]], [[Authenticity]], [[Product-market fit]], [[Imposter syndrome]], [[Delegation]], [[Social media]], [[Self-awareness]], [[Focus]], [[Mentorship]], [[Purpose]], [[Failure]], [[Loneliness]], [[Burnout]], [[Artificial intelligence]], [[Anxiety]], [[Grief]], [[Parenting]], [[Community]], [[Therapy]], [[Sales]], [[Happiness]], [[Gratitude]], [[Sleep]], [[Innovation]], [[Competition]], [[Empathy]], [[Relationships]], [[Mental health]], [[Risk taking]], [[Compound interest]], [[Remote work]], [[Hedonic adaptation]], [[Depression]], [[Ownership]], [[Networking]]
+[[Work-life balance]], [[Entrepreneurship]], [[Resilience]], [[Leadership]], [[Hiring]], [[Product-market fit]], [[Company culture]], [[Authenticity]], [[Imposter syndrome]], [[Delegation]], [[Artificial intelligence]], [[Self-awareness]], [[Focus]], [[Mentorship]], [[Purpose]], [[Social media]], [[Failure]], [[Burnout]], [[Parenting]], [[Loneliness]], [[Grief]], [[Anxiety]], [[Therapy]], [[Sales]], [[Community]], [[Goal setting]], [[Happiness]], [[Gratitude]], [[Sleep]], [[Innovation]], [[Competition]], [[Empathy]], [[Relationships]], [[Mental health]], [[Ownership]], [[Risk taking]], [[Compound interest]], [[Remote work]], [[Trust]], [[Ego]]
 
 ## Afleveringen
 - [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
@@ -19,6 +19,13 @@ type: thema
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
+- [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]]
+- [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]]
+- [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]]
+- [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]]
+- [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]]
+- [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
+- [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]]
 - [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
 - [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]]
 - [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]]
@@ -32,6 +39,7 @@ type: thema
 - [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
 - [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
 - [[0431 - EMERGENCY DEBATE What Trump’s Return Really Means for America & The Real]]
+- [[0430 - The Money Making Expert The 7,11,4 Hack That Turns $1 Into $10K Per Month]]
 - [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
 - [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]]
 - [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]]
@@ -45,6 +53,7 @@ type: thema
 - [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - [[0336 - George Heaton (Represent Founder) From My Garden Shed To $100m Business E]]
 - [[0330 - CIA Spy Leave The USA Before 2030!, Why You Shouldn't Trust Your Gut!, I]]
+- [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]]
 - [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]]
 - [[0306 - Casey Neistat (The Untold Story) I was a homeless dad at 15 & had $200k d]]
 - [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
@@ -110,3 +119,15 @@ type: thema
 - [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
 - [[0002 - E2 Happiness, Meditation & Weird Wins]]
 - [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]]
+
+## ↓ Onderwerpen
+- [[Bedrijfsmodel, hefboom en vermogen]]
+- [[Een bedrijf starten of kopen]]
+- [[Eerlijk verkopen en valideren]]
+- [[Geld, ondernemen en overheidsrisico]]
+- [[Klanten en bedrijf laten groeien]]
+- [[Netwerk, community en controle]]
+- [[Ondernemerschap en bedrijfsbasis]]
+- [[Prijs, kosten en afwegingen]]
+- [[Product en merk bouwen]]
+- [[Tienregels en spreiding]]

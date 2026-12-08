@@ -1,20 +1,22 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Oral microbiome
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - De verzameling van ongeveer 700 bacteriesoorten (zo'n twee miljard bacterien) in de mond; het tweede grootste en meest diverse microbioom na de darm en makkelijker te veranderen. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]]
 - Bacteriën in de mond die voedingsnitraat omzetten naar nitriet en NO; mensen kunnen dat zelf niet. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
+- Microben in de mond; slechte mondhygiëne en ontstoken tandvlees kunnen ontsteking in het brein bevorderen. — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
 
 ## Advies
 - **Overweeg een waterflosser, probiotica of plak-verminderende supplementen om plak te beperken.** — Probiotica brengen goede bacterien in de mond als het milieu (voeding, prebiotica) klopt. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `1:23:27`
 - **Overweeg een speekseltest van je orale microbioom, inclusief genetische risico's en gingipaine.** — Maakt zichtbaar welke stammen, ontsteking en genetische mutaties je hebt en wat je moet doen. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `1:08:54`
 - **Gebruik geen antiseptisch mondwater.** — Het doodt NO-producerende mondbacteriën; volgens de gast steeg de bloeddruk binnen zeven dagen. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `44:03`
 - **Laat tandinfecties onderzoeken, vooral als je een ernstige ziekte hebt.** — Volgens de gast kunnen stille infecties ziekte bevorderen (niet bewezen). — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `48:26`
+- **Flos regelmatig.** — Slechte mondhygiëne verdubbelt het dementierisico (ontsteking via mondmicroben). — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `39:44`
 
 ## Inzichten
 - Na de darm is het orale microbioom het tweede grootste en meest diverse microbioom, en het is makkelijker te veranderen. Je beinvloedt het bij elke ademhaling, hap en zoen, en bacterien uit de mond reizen mee naar de rest van het lichaam. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `02:37`
@@ -34,9 +36,10 @@ afleveringen: 2
 - De gast gebruikt acupunctuur-meridianen en 'circuit breakers' als analogie: elke tand zou verbonden zijn met een orgaansysteem en een geïnfecteerde tand zou 'voltage' afsnijden. Er is geen wetenschappelijk bewijs gepresenteerd. ⚠️ — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `50:11`
 - Steven noemt een NYU-studie met speekselmonsters van meer dan 160.000 mensen over 15 jaar, die enkele tientallen bacteriesoorten koppelde aan een tot 50% hoger risico op hoofd-halskanker. ⚠️ — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `53:04`
 - Neusademhaling activeert het NO-enzym in de bijholten, verwijdt luchtwegen en longslagaders en verlaagt de bloeddruk; mondademhaling omzeilt dit en verandert het orale microbioom (pH, zuurstof) zodat NO daalt. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `1:14:56`
+- Mondhygiëne telt: wie niet flost verdubbelt het dementierisico. Ontstoken tandvlees laat ontstekingsminnende microben ontstaan die vermoedelijk via de mond naar het brein gaan. ⚠️ — [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]] `39:44`
 
 ## Protocollen
 - **Onderzoek naar mouthwash en bloeddruk (studie van de gast)**: Gezonde jongeren met normale bloeddruk nemen 7 dagen twee keer per dag antiseptisch mondwater. → Meet bloeddruk en tongschraapsels op dag 1 en dag 7. → Stop vier dagen en meet opnieuw. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]] `44:40`
 
 ## Verwant
-[[Erectile dysfunction]], [[Sugar]], [[Alzheimer's disease]], [[Systemic disease]], [[Genetic predisposition]], [[Tooth decay]], [[Xylitol]], [[Porphyromonas gingivalis]], [[Fusobacterium nucleatum]], [[Tooth erosion]], [[Gingivitis]], [[Pregnancy]], [[Mouth breathing]], [[Chronic inflammation]], [[Smoking]]
+[[Probiotic]], [[Alzheimer's disease]], [[Erectile dysfunction]], [[Sugar]], [[Sleep]], [[Dry mouth]], [[Systemic disease]], [[Gingivitis]], [[Green tea]], [[Cardiovascular disease]], [[Periodontitis]], [[Fusobacterium nucleatum]], [[Rheumatoid arthritis]], [[Smoking]], [[Pregnancy]]

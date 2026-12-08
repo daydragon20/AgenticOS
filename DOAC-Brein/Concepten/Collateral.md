@@ -13,4 +13,4 @@ afleveringen: 1
 - Een zeepbel ontstaat als een revolutionaire technologie investeerders aantrekt die de prijs vergeten en lenen om mee te doen; bij het springen werkt de collateral in omgekeerde richting. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `04:06`
 
 ## Verwant
-[[Productivity]], [[Inflation]], [[Education]], [[Career]], [[Big cycle]], [[Adaptability]], [[Debt cycle]], [[Capital controls]], [[Personality]], [[Diversification]], [[Strait of Hormuz]], [[Capitalism]], [[Gold]], [[Bitcoin]], [[Geopolitics]]
+[[Unemployment]], [[Career]], [[Inflation]], [[Adaptability]], [[Diversification]], [[Debt cycle]], [[Interest rate]], [[Bubble]], [[Wealth gap]], [[Personality]], [[Big cycle]], [[Capitalism]], [[Capital controls]], [[Leverage]], [[Productivity]]

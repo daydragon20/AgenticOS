@@ -20,4 +20,4 @@ afleveringen: 1
 - **The Barbarian**: 70 pond kettlebell in elke hand → 70 pond in een rugzak → 120 pond op een slee → 20 pond enkelgewichten → Leg een mijl af, neem de tijd die nodig is, gaat niet opgeven — [[0171 - Making $100 Million A Year Eating Raw Liver Liver King]] `1:08:09`
 
 ## Verwant
-[[Monogamy]], [[Beweging]], [[Wealth]], [[Seed oil]], [[EMF]], [[Emotional intelligence]], [[Cold exposure]], [[Mobility]], [[PANDAS]], [[Organ meat]], [[Leadership]], [[Loneliness]], [[Fear of rejection]], [[Carnivore diet]], [[Sleep hygiene]]
+[[Parenting]], [[Extreme ownership]], [[Accountability]], [[Screen time]], [[Wealth]], [[Attraction]], [[Stress]], [[Ancestral health]], [[Public speaking anxiety]], [[Leadership]], [[Loneliness]], [[Emotional intelligence]], [[Fear of rejection]], [[Sleep hygiene]], [[Beweging]]

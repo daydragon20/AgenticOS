@@ -144,3 +144,14 @@ Ashley groeide op met een vader die in en uit de gevangenis zat, voelde zich noo
 
 ## Concepten
 [[Father absence]], [[Anger]], [[Belonging]], [[Imposter syndrome]], [[Perfectionism]], [[Grief]], [[Forgiveness]], [[Rejection]], [[Resilience]], [[Workaholism]], [[Self-worth]], [[Emotional communication]], [[Couples therapy]], [[Intergenerational trauma]], [[Fatherhood]], [[Reputation]], [[Typecasting]], [[Method acting]], [[Inner voice]], [[Directing]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vergeven voor jezelf]] *(7 afl.)*
+- [[Er zijn voor je kind]] *(4 afl.)*
+- [[Afstandelijkheid wordt doorgegeven]] *(2 afl.)*
+- [[Zelfwaarde aan werk gekoppeld]] *(3 afl.)*
+- [[Wrok schaadt jezelf]] *(2 afl.)*
+- [[Moeilijke periode zonder werk]] *(2 afl.)*
+- [[Karakteroordeel en reputatie]] *(2 afl.)*
+- [[Reparatie en mediator]] *(2 afl.)*
+- [[Voorbereiding afstemmen op de rol]] *(2 afl.)*

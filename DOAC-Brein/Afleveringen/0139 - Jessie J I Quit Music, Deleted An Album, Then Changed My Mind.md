@@ -152,3 +152,13 @@ Jessie J vertelt hoe een leven vol ziekte, roem en verlies haar leerde dat het l
 
 ## Concepten
 [[Grief]], [[Miscarriage]], [[Fame]], [[Anxiety]], [[Identity]], [[Intuition]], [[Perspective]], [[Humor]], [[Chronic illness]], [[Endometriosis]], [[Plant-based diet]], [[Burnout]], [[Authenticity]], [[Team building]], [[Boundaries]], [[Privacy]], [[Loneliness]], [[Vulnerability]], [[Social support]], [[Gratitude]], [[Pandemic]], [[Men's mental health]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Kritiek niet laten bepalen]] *(6 afl.)*
+- [[Intuitie volgen]] *(6 afl.)*
+- [[Verdriet onder ogen zien]] *(5 afl.)*
+- [[Anderen helpen en toelaten]] *(5 afl.)*
+- [[Privéleven privé houden]] *(3 afl.)*
+- [[Motivatie en missie van het team]] *(3 afl.)*
+- [[Identiteit in relatie of merk]] *(3 afl.)*
+- [[Rouw ruimte geven]] *(2 afl.)*

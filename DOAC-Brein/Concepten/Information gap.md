@@ -18,4 +18,4 @@ afleveringen: 1
 - Schrijf op welke vragen je het vaakst krijgt en bedenk antwoorden die ook een cadeau voor de ander zijn (verhaal of haak), zodat je geen doodlopende weg creëert, zoals een vriend die geen smaak of reuk heeft en dat gebruikt als gespreksopener. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `2:19:32`
 
 ## Verwant
-[[Dopamine]], [[Small talk]], [[Vulnerability]], [[Luck]], [[Locus of control]], [[Archetype]], [[Dream building]], [[Curiosity]], [[Loneliness]], [[Introversion]], [[Behavioral interviewing]], [[Warmth and competence]], [[Boundaries]], [[Redemption narrative]], [[Growth mindset]]
+[[Conversation]], [[Self-narrative]], [[Redemption narrative]], [[Warmth and competence]], [[Boundaries]], [[Introversion]], [[Curiosity]], [[Loneliness]], [[Vulnerability]], [[Luck]], [[Charisma]], [[Growth mindset]], [[Eye contact]], [[Active listening]], [[Dream killing]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Als je je gedraagt alsof je een koning bent, geloven anderen het; Columbus overtuigde de Spaanse koningen van zijn adelstand. Het werkt alleen als je uiteindelijk resultaten levert. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `2:24:36`
 
 ## Verwant
-[[Groupthink]], [[Dopamine]], [[Manipulation]], [[Creativity]], [[Vulnerability]], [[Purpose]], [[Career change]], [[Human stupidity]], [[Health]], [[Testosterone]], [[Fear of success]], [[Adventure]], [[Revenge]], [[Career]], [[Skill acquisition]]
+[[Compound interest]], [[Parenting]], [[Skill acquisition]], [[Authoritarianism]], [[Groupthink]], [[Acting]], [[Career]], [[Life's task]], [[Embodiment]], [[Human stupidity]], [[Tribalism]], [[Motivation]], [[Social skills]], [[Emulation]], [[Politics]]

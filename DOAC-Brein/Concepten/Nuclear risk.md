@@ -13,4 +13,4 @@ afleveringen: 1
 - Het risico van een ongelukkige atoomoorlog is niet nieuw: een Sovjet-onderofficier negeerde in de jaren tachtig een radarmelding van vier raketten omdat een echte eerste aanval er meer zou bevatten. Deepfakes en automatisering vergroten dit gevaar. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]] `49:25`
 
 ## Verwant
-[[Psychedelics]], [[Echo chamber]], [[Trust in institutions]], [[AI alignment]], [[Universal basic income]], [[Meditation]], [[Belief change]], [[Narrow AI]], [[Honesty]], [[Social media]], [[Artificial general intelligence]], [[Death]], [[Substrate independence]], [[Attention]], [[Deepfake]]
+[[Artificial general intelligence]], [[Psychedelics]], [[Meditation]], [[AI alignment]], [[Narrow AI]], [[Honesty]], [[Misinformation]], [[Belief change]], [[Echo chamber]], [[Social media]], [[Universal basic income]], [[Attention]], [[Deepfake]], [[Epistemic crisis]], [[Death]]

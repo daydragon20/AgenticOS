@@ -17,4 +17,4 @@ afleveringen: 1
 - Uit de AREDS-groep (ca. 4.000 mensen, 9 jaar gevolgd; recente publicatie in een voedingstijdschrift): Mediterraan eten met bladgroente en vette vis verkleint het risico dat maculadegeneratie verergert. 2,7 portie bladgroente per week = 25% minder progressie; 2 porties vette vis per week = 21%; beide samen = 41%. — [[0390 - The No.1 Eye Doctor They’re Lying To You About Blue Light! The Truth Abou]] `1:05:23`
 
 ## Verwant
-[[Presbyopia]], [[UV protection]], [[Glaucoma]], [[Myopia]], [[Diabetic retinopathy]], [[Outdoor time]], [[Floaters]], [[Retinal detachment]], [[Screen time]], [[Oxidative stress]], [[Meibomian gland dysfunction]], [[Stress]], [[Eye exam]], [[Mediterranean diet]], [[Pseudomyopia]]
+[[Mediterranean diet]], [[Screen time]], [[Omega-3]], [[Stress]], [[Red light therapy]], [[Meibomian gland dysfunction]], [[Myopia]], [[Outdoor time]], [[Dry eye disease]], [[UV protection]], [[Eye exam]], [[Blue light]], [[Retinal detachment]], [[Diabetic retinopathy]], [[Oxidative stress]]

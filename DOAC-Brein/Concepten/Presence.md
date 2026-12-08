@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 9
+afleveringen: 11
 ---
 # Presence
 
-*Komt voor in 9 aflevering(en).*
+*Komt voor in 11 aflevering(en).*
 
 ## Hoe gasten het zien
 - Touwtjespringen en trainen dwingen aanwezigheid af, wat meditatie voor haar niet doet. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
@@ -13,6 +13,7 @@ afleveringen: 9
 - Volledig aanwezig zijn in gezinsmomenten, telefoon weg. — [[0187 - World’s No.1 Matchmaker How To FIND And KEEP Real Love! Paul Brunson]]
 - Aanwezig zijn met kinderen en in het moment; zich volledig onderdompelen vertraagt de tijd. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]]
 - Het hier-en-nu bewustzijn dat kinderen hebben (lantern consciousness) en dat volwassenen beschermen moeten. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]]
+- Volledig aanwezig zijn met je aandacht; voor Fisher de hoogste vorm van authenticiteit. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]]
 
 ## Advies
 - **Train juist als je het druk hebt, als het ene moment voor jezelf.** — Het dwingt aanwezigheid en geeft rust aan een constant actief hoofd. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `01:26:27`
@@ -25,6 +26,9 @@ afleveringen: 9
 - **Laat je emoties toe en oefen huilen en lachen.** — Emoties tonen wat je belangrijk vindt, en intens voelen vertraagt de tijd. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `1:04:23`
 - **Werk aan aanwezigheid in plaats van altijd aan werk denken.** — Het is moeilijk te balanceren, maar tijd vliegt voorbij. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `1:01:16`
 - **Zorg dat je een kind laat leven in het heden en leg geen toekomstdruk op.** — Aanwezigheid beschermen is een verantwoordelijkheid van volwassenen die van een kind houden. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `1:19:19`
+- **Wees echt aanwezig en laat je telefoon weg.** — Een telefoon trekt de verbinding slap; de ander voelt zich minder belangrijk. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:58:06`
+- **Geef juist aandacht aan mensen onderaan in een groep.** — Het meest onopvallende gebaar is het meest memorabel en bouwt 'onzichtbare PR'. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:48:19`
+- **Neem ook in de relatie meer momenten om gewoon naast elkaar te zijn zonder te praten.** — Soms staan woorden in de weg en telt alleen nabijheid. — [[0554 - World No.1 Divorce Lawyer This Is A Sign You’ll Divorce In 10 Years!]] `2:02:21`
 
 ## Inzichten
 - Touwtjespringen en trainen dwingen aanwezigheid af: als je niet aanwezig bent, word je geraakt. Meditatie lukt haar niet, want dan denkt ze aan haar to-dolijst. — [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]] `01:25:54`
@@ -41,9 +45,17 @@ afleveringen: 9
 - Emoties toelaten vertraagt de tijd. Hij huilde en lachte van zijn 30e tot 44e niet; emoties moet je oefenen omdat ze tonen wat belangrijk voor je is. — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `1:04:23`
 - Angst is wat zich voelt als in een te hete sauna, een deken die over je ligt en vaak gaat over toekomst of verleden; het heden is het tegengif. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `40:31`
 - Kinderen moeten zo lang mogelijk in het heden leven; wie een kind naar toekomst of verleden trekt werkt tegen hun welzijn. Volwassenen moeten die aanwezigheid (lantern consciousness) beschermen. — [[0229 - Cole Sprouse My Narcissistic Mum Sacrificed My Childhood For Fame!]] `1:19:19`
+- Aura of 'in the pocket' zijn betekent handelen in overeenstemming met je waarden, zonder haast, zonder iets te bewijzen; onzekere mensen noemen namen, vragen om directe vriendschap en bewijzen hun rijkdom. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `20:18`
+- Aandacht voor anderen valt op: mensen letten op hoe je iemand anders behandelt; presence is de hoogste vorm van authenticiteit. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:37:26`
+- Iemand met meer macht die aandacht geeft aan mensen onderaan (zoals een chairman die een uur met elke medewerker zat) wordt onevenredig gewaardeerd. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:42:07`
+- Het opvallendste en dus meest memorabele is wat anderen overslaan: de technicus bedanken, namen kennen. Zinloze absurditeit definieert je meer dan nuttige praktijk (de klimmuur in de sportschool). — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:45:14`
+- Grote gesprekken doen er zelden toe, kleine met onbekenden wel; 'onzichtbare PR' wordt opgebouwd in momenten die onbelangrijk lijken. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:47:16`
+- Een telefoon, zelfs omgedraaid op tafel, verzwakt verbinding en geeft de ander 'toestemming' ook te scrollen; hij fungeert als emotionele fopspeen. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:58:06`
+- Specifiek zijn bij verdriet en bij complimenten maakt je geloofwaardig en memorabel; een gast herinnerde zich maanden later een specifiek aanbod na de Palisades-brand. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:21:38`
 
 ## Protocollen
 - **Tijd vertragen (Galloways twee tricks)**: Duik volledig in wat je kind leuk vindt, ook als het cheesy voelt, juich luid en doe over the top mee → Leun in je emoties: registreer en absorbeer echte emoties, ook de rommelige kant → Oefen huilen en lachen; het vertoont wat belangrijk is voor je — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `1:03:51`
+- **Rode draad-oefening voor aanwezigheid**: Houd samen een rood touw strak → Praat; pak je telefoon → Voel hoe de lijn slap wordt en hoe het voelt → Merk op dat de ander loslaat — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:57:05`
 
 ## Verwant
-[[Social media]], [[Mental health]], [[Work-life balance]], [[Entrepreneurship]], [[Leadership]], [[Parenting]], [[Communication]], [[Relationships]], [[Creativity]], [[Loneliness]], [[Resilience]], [[Authenticity]], [[Regret]], [[Self-worth]], [[Community]]
+[[Social media]], [[Communication]], [[Parenting]], [[Leadership]], [[Mental health]], [[Work-life balance]], [[Authenticity]], [[Entrepreneurship]], [[Relationships]], [[Emotional regulation]], [[Creativity]], [[Boundaries]], [[Loneliness]], [[Resilience]], [[Self-worth]]

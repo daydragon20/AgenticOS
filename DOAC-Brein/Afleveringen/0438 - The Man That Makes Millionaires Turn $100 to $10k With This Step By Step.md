@@ -306,3 +306,21 @@ Het zwaarste voor beginnende ondernemers is niet een tactiek maar de moed om fou
 
 ## Concepten
 [[Fear]], [[Courage]], [[Entrepreneur life cycle]], [[Focus]], [[Leverage]], [[Personal brand]], [[Hiring]], [[Training]], [[Company culture]], [[Feedback]], [[Delayed gratification]], [[Equity]], [[Customer success]], [[Core four]], [[Experimentation]], [[Skill acquisition]], [[Procedural knowledge]], [[Mentorship]], [[Founder mode]], [[First principles]], [[Opportunity cost]], [[Prioritization]], [[Time management]], [[Product-market fit]], [[Failure tolerance]], [[Responsibility]], [[Happiness]], [[Work-life balance]], [[Storytelling]], [[Learning]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Het juiste moment kiezen]] *(5 afl.)*
+- [[Drie P's voor een bedrijfsidee]] *(2 afl.)*
+- [[Haters versus je eigen identiteit]] *(3 afl.)*
+- [[De R's van klantsucces]] *(2 afl.)*
+- [[Vooraf plannen en concrete feedback]] *(2 afl.)*
+- [[Autonomie en jezelf blijven]] *(2 afl.)*
+- [[Ambitie los van verwachting]] *(2 afl.)*
+- [[Bepaal zelf wat winnen is]] *(2 afl.)*
+- [[Funnel en strategische emmers]] *(2 afl.)*
+- [[Plannen op tien jaar]] *(2 afl.)*
+- [[Scenarioplanning bij beslissingen]] *(2 afl.)*
+- [[References van wereldklasse]] *(2 afl.)*
+- [[Zes maanden buffer]] *(2 afl.)*
+- [[Kernelementen van beleggers]] *(2 afl.)*
+- [[Educator of entertainer kiezen]] *(2 afl.)*
+- [[Rol- en persoonskeuze CEO]] *(2 afl.)*

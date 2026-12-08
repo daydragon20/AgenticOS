@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Metabolism
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Stofwisseling; volgens Yeo daalt die pas rond het 60e jaar, en is vooral gekoppeld aan hoeveel spiermassa je hebt. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]]
@@ -23,9 +23,10 @@ afleveringen: 3
 - Met intermittent fasting zakt insuline, dus bij 1500 calorieen eten blijft het lichaam 2000 verbranden en haalt het 500 uit lichaamsvet; teruggaan naar 2000 geeft dan geen gewichtstoename. Het verschil zit in het hormoonsignaal, niet in de calorieen. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `29:24`
 - De 'hongermodus'-mythe klopt niet: na 4 dagen niet eten steeg het verbruik van 2000 naar 2200 calorieen per dag. Bij vasten stijgen sympathische activatie, cortisol en groeihormoon, waardoor je geactiveerd bent, zoals een hongerige wolf. — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `41:18`
 - Extra spiermassa verbrandt maar weinig extra calorieen; het gewicht zelf bepaalt het energieverbruik meer dan spiermassa. Spier is er voor gezondheid, uiterlijk en functie, niet als calorie-oven. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:12:19`
+- Het metabolisme is 's ochtends het sterkst: dezelfde maaltijd om 7:45 geeft betere bloedsuiker- en bloedvetcontrole dan om 15:00. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:17:19`
 
 ## Protocollen
 - **Insuline-voorbeeld: dezelfde 1500 calorieen, andere uitkomst**: Eet 1500 calorieen verspreid over de hele dag met veel koolhydraten: insuline blijft hoog en je verbruik zakt mee → Eet dezelfde 1500 calorieen met intermittent fasting: insuline daalt → Het lichaam verbrandt 2000 en haalt 500 uit lichaamsvet → Terug naar 2000 geeft geen gewichtstoename — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `29:24`
 
 ## Verwant
-[[Intermittent fasting]], [[Resistance training]], [[Protein]], [[Weight stigma]], [[Obesity]], [[Leptin]], [[Satiety]], [[Genetics]], [[Longevity]], [[Calories in calories out]], [[Fruit juice]], [[MC4R]], [[Food environment]], [[Muscle mass]], [[Added sugar]]
+[[Protein]], [[Intermittent fasting]], [[Longevity]], [[Satiety]], [[Leptin]], [[Weight stigma]], [[Resistance training]], [[Fiber]], [[Genetics]], [[Obesity]], [[Calories in calories out]], [[Exercise]], [[Breakfast]], [[Cortisol]], [[Trauma]]

@@ -16,4 +16,4 @@ afleveringen: 1
 - Strikte onthouding (nee zeggen) werkt averechts door psychologische reactantie: je gaat rumineren en voelt meer drang. De 10-minutenregel geeft je het gevoel van controle. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `18:03`
 
 ## Verwant
-[[Emotion regulation]], [[Dopamine]], [[Schedule syncing]], [[Willpower]], [[Locus of control]], [[Trauma]], [[Procrastination]], [[Pre-commitment]], [[Timeboxing]], [[Psychological reactance]], [[Traction]], [[Reframing the trigger]], [[ADHD]], [[Prioritization]], [[Loneliness]]
+[[Exposure therapy]], [[Schedule syncing]], [[Learned helplessness]], [[Loneliness]], [[Prioritization]], [[Internal triggers]], [[Chronic pain]], [[Burnout]], [[Distraction]], [[Confidence]], [[Sunk cost fallacy]], [[Timeboxing]], [[Trauma]], [[Ego depletion]], [[ADHD]]

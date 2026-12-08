@@ -237,3 +237,21 @@ De menstruatiecyclus is een vitaal teken voor de gezondheid van het hele lichaam
 
 ## Concepten
 [[Menstrual cycle]], [[Estrogen]], [[Progesterone]], [[Luteal phase]], [[Follicular phase]], [[Ovulation]], [[PCOS]], [[Insulin resistance]], [[Inflammation]], [[Endometriosis]], [[Hormonal contraception]], [[Amenorrhea]], [[RED-S]], [[Ferritin]], [[Bone density]], [[Egg freezing]], [[Egg quality]], [[Perimenopause]], [[Menopause]], [[Hormone replacement therapy]], [[Wearables]], [[Cold exposure]], [[Genitourinary syndrome of menopause]], [[Sleep]], [[Cortisol]], [[Circadian rhythm]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Te weinig eten stopt menstruatie]] *(8 afl.)*
+- [[Zwaar, krachtig en uit de benen]] *(5 afl.)*
+- [[Slaap, stress en vriendschap]] *(4 afl.)*
+- [[Vasten en dieet verstoren slaap]] *(3 afl.)*
+- [[Vaginaal estrogeen bij klachten]] *(4 afl.)*
+- [[Aanpak bij PCOS]] *(4 afl.)*
+- [[Rust, eiwit en slaap voor spier]] *(3 afl.)*
+- [[Menstruatieklachten laten onderzoeken]] *(3 afl.)*
+- [[Koud water bij endometriose]] *(2 afl.)*
+- [[Eten bij insulineresistentie]] *(3 afl.)*
+- [[Wearable en dagritme]] *(2 afl.)*
+- [[Menopauze-toolkit]] *(2 afl.)*
+- [[Stoppen met anticonceptie en schadelijke gewoontes]] *(2 afl.)*
+- [[Niet te laat starten met hormoontherapie]] *(2 afl.)*
+- [[Valideren en reset vragen]] *(2 afl.)*
+- [[Wearable voor trends]] *(2 afl.)*

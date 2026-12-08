@@ -13,4 +13,4 @@ afleveringen: 1
 - Portas ziet de kracht van het vrouwelijke als millennia onderdrukt (alfa-mannelijke wereld); zachte vaardigheden zoals liefde en vriendelijkheid worden de nieuwe 'power skills'. Ze herkende dat jonge mannen hun creativiteit en gevoeligheid moeten onderdrukken om te slagen. ⚠️ — [[0085 - Mary Portas - How To Stop Living A Life That Isn't True To You]] `01:09:43`
 
 ## Verwant
-[[Anger]], [[Creativity]], [[Acceptance]], [[Remote work]], [[Social infrastructure]], [[Purpose]], [[Productivity]], [[Company culture]], [[Government]], [[High street]], [[Suppression]], [[Gratitude]], [[Emotional regulation]], [[Joy]], [[Authenticity]]
+[[Parenting]], [[Meditation]], [[Boundaries]], [[Stress]], [[Gen Z]], [[Somatic]], [[Presence]], [[Leadership]], [[Patience]], [[Kindness economy]], [[Loneliness]], [[Divorce]], [[Innovation]], [[Business crisis]], [[Joy]]

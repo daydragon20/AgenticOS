@@ -16,4 +16,4 @@ afleveringen: 1
 - Fidelity clauses (financiele straf bij ontrouw) zijn volgens Sexton een slecht idee: ontrouw definieren is lastig, ontrouw straft zichzelf al en een financiele boete gaat niemand tegenhouden. — [[0352 - The Divorce Expert 86% of People Who Divorce Remarry! Why Sex Is Causing]] `33:44`
 
 ## Verwant
-[[Assets and liabilities]], [[Divorce]], [[Impermanence]], [[Postnuptial agreement]], [[Marriage]], [[Mindfulness]], [[Money and power]], [[Social comparison]], [[Commitment]], [[Grief]], [[Gender differences]], [[Open relationship]], [[Love]], [[Communication]], [[Soulmate]]
+[[Attraction]], [[Infidelity]], [[Preventative maintenance]], [[Divorce]], [[Impermanence]], [[Social comparison]], [[Money and power]], [[Marriage]], [[Mindfulness]], [[Postnuptial agreement]], [[Prenuptial agreement]], [[Soulmate]], [[Gender differences]], [[Commitment]], [[Sex in relationships]]

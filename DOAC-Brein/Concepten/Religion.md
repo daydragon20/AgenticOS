@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 13
 ---
 # Religion
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - God als definitie van wat het meest fundamenteel gediend moet worden; ieder handelt ten opzichte van een goed. — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]]
@@ -16,6 +16,7 @@ afleveringen: 12
 - Volgens de gast beschrijven alle religies in essentie een simulatie met een superintelligente maker. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
 - Volgens hem afgeleid van het Latijnse 're-ligare': opnieuw verbinden, herstel; niet de exclusieve, commerciële vorm. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]]
 - Een bindende kracht van groepsdenken en ritueel die de mensheid sinds begrafenissen in fossielen heeft gedefinieerd. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
+- Volgens Kaku een sociale lijm die tribes bijeen houdt en een leidraad voor goed leven biedt. — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]]
 - Een verdienstesysteem waarin je goede daden de slechte moeten overtreffen; volgens Lennox is dat het tegendeel van het christendom. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - Een structuur die existentiële angst voor de dood stilt, geen verklaring van de werking van de wereld. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]]
 
@@ -60,6 +61,8 @@ afleveringen: 12
 - Rituelen en gemeenschap zijn sterke bindmiddelen; de waarde van kerken ligt wellicht meer in het wekelijks samenkomen dan in specifieke gebeden. Nu mensen onafhankelijker en eenzamer worden, wordt dat gemis zichtbaar. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `28:17`
 - Mogelijk komt het geluk van religieuze mensen door gemeenschap en regelmatig contact met geliefden, niet door het geloof zelf; die variabelen zijn niet los te zien. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:41:19`
 - Gelovigen zijn atheïst ten opzichte van elke religie behalve hun eigen; een atheïst gaat maar één religie verder. — [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]] `1:42:20`
+- Religie fungeert volgens Kaku als lijm: toen mensen intelligenter werden en de leider gingen betwisten, hield 'God' de stam bijeen. Genesis ziet hij als een mooi sprookje en metafoor, evolutie als lineaire voortgang. ⚠️ — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]] `39:30`
+- Oorlog ervaren in het leger maakte Kaku bewust dat de tegenstander ook een moraal en religie heeft; het leerde hem dat je moet geloven in menselijke goedheid en dat mensen kwaad kunnen doen, en dat je moet vechten voor wat je juist acht. — [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]] `55:06`
 - Religie is voor Lennox een weegschaal: goede daden moeten de slechte overtreffen. Het christendom is het tegendeel: acceptatie komt aan het begin, niet als beloning, en dat maakt vrij om te leven. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `32:55`
 - Het argument dat 91% van de volwassenen het geloof van opvoeding behoudt (en 99% van moslims en hindoes) geldt ook voor atheïsme. Peter Singer, zelf atheïstisch opgevoed, behield het geloof van zijn ouders, zei Lennox in een debat. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `43:21`
 - Een goed en vriendelijk leven is volgens Lennox niet waar God om draait; hij biedt vergeving en nieuwe kracht, omdat wij zonder die kracht niet leven zoals we zouden moeten, bijvoorbeeld afgemeten aan de Bergrede. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `57:26`
@@ -71,4 +74,4 @@ afleveringen: 12
 - Bijna-doodervaringen verklaart hij met de verbeeldingskracht van het brein; hij ziet geen voorbeeld waar een bovennatuurlijke verklaring beter is dan een logische. — [[0607 - Are We Living In A Simulation The Physics That Proves We Might Be]] `37:28`
 
 ## Verwant
-[[Meaning]], [[Creativity]], [[Artificial intelligence]], [[Loneliness]], [[Grief]], [[Parenting]], [[Marriage]], [[Identity]], [[Resilience]], [[Mental health]], [[Career]], [[Communication]], [[Social media]], [[Simulation hypothesis]], [[Attachment style]]
+[[Artificial intelligence]], [[Meaning]], [[Creativity]], [[Resilience]], [[Loneliness]], [[Parenting]], [[Grief]], [[Simulation hypothesis]], [[Marriage]], [[Identity]], [[Mental health]], [[Career]], [[Communication]], [[Social media]], [[Longevity]]

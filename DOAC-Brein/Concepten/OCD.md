@@ -22,4 +22,4 @@ afleveringen: 2
 - De nachten zijn het ergst: hij ziet zonsopgang als een eierwekker en zit vast in een cirkel van angst en tijdsrituelen (de telefoon pas uit op het kwartier). — [[0127 - Jaackmaate The Untold Story Of My Battle With Health Anxiety & OCD]] `1:16:26`
 
 ## Verwant
-[[Social media]], [[Imposter syndrome]], [[Sleep]], [[Anger]], [[Alcohol]], [[Purpose]], [[Career]], [[Self-deprecating humor]], [[Authenticity]], [[Comedy]], [[Parental relationship]], [[Boundaries]], [[Podcasting]], [[Therapy]], [[Content creation]]
+[[Imposter syndrome]], [[Social media]], [[Sleep]], [[Career]], [[Boundaries]], [[Money]], [[Content creation]], [[Purpose]], [[Self-deprecating humor]], [[Anger]], [[Burnout]], [[Parental relationship]], [[Authenticity]], [[Comedy]], [[Fatherhood]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Doel dat steunt op het overleven van je dood is volgens Dr. K ego-gedreven; de diepste zin komt juist zonder die wens, zoals het paperclips maken en daarmee tevreden zijn. ⚠️ — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `1:14:44`
 
 ## Verwant
-[[Psychedelics]], [[Default mode network]], [[Genetic fallacy]], [[Gnosis]], [[Acceptance]], [[Purpose]], [[Logotherapy]], [[Problem of suffering]], [[Dharma]], [[Meditation]], [[Moral intuition]], [[Active vs passive challenges]], [[Prayer]], [[Ego]], [[Alexithymia]]
+[[Genetic fallacy]], [[The Fall]], [[Prayer]], [[Problem of suffering]], [[Psychedelics]], [[Meditation]], [[Naturalism]], [[Active vs passive challenges]], [[Panpsychism]], [[Purpose]], [[Meaning-making]], [[Gnosis]], [[Alexithymia]], [[Meaning in life]], [[Default mode network]]

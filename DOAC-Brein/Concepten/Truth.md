@@ -40,4 +40,4 @@ afleveringen: 2
 - **Vier vaardigheden voor het AI-tijdperk (T-C-T-E)**: Tool: leer AI kennen en gebruiken. → Connection: investeer in menselijke connectie en compassie. → Truth: stel alles in twijfel en doorzie slogans. → Ethics: versterk ethiek zodat AI menselijkheid leert. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]] `02:06:15`
 
 ## Verwant
-[[Meaning]], [[Communication]], [[Matthew principle]], [[Adventure]], [[Cohabitation]], [[Marriage]], [[Hypergamy]], [[Loneliness]], [[Self-consciousness]], [[Individualism]], [[Short-term mating]], [[Humility]], [[Narcissism]], [[Confidence]], [[Postmodernism]]
+[[Meaning]], [[Communication]], [[Hedonism]], [[Loneliness]], [[Adventure]], [[Marriage]], [[Confidence]], [[Short-term mating]], [[Suffering]], [[Faith]], [[Postmodernism]], [[Conflict avoidance]], [[Identity]], [[Fertility]], [[Self-consciousness]]

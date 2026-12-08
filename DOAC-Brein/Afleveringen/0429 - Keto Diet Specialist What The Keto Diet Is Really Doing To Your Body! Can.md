@@ -194,3 +194,16 @@ Ede stelt dat de echte drijvers van veel psychische klachten hersenontsteking, o
 
 ## Concepten
 [[Metabolic psychiatry]], [[Ketogenic diet]], [[Ketosis]], [[Insulin resistance]], [[Insulin]], [[Neuroinflammation]], [[Oxidative stress]], [[Metabolic flexibility]], [[Keto flu]], [[Electrolytes]], [[Ultra-processed food]], [[Refined carbohydrates]], [[Seed oils]], [[Carnivore diet]], [[Dietary fibre]], [[Elimination diet]], [[ADHD]], [[Bipolar disorder]], [[Continuous glucose monitor]], [[Ketone meter]], [[Cortisol]], [[Nutrition epidemiology]], [[Intermittent fasting]], [[Food addiction]], [[Epilepsy]], [[Weight loss]], [[Vegan diet]], [[Gut microbiome]], [[Anxiety]], [[Behavior change]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vaste eettijden en vroeg stoppen]] *(9 afl.)*
+- [[Omgaan met ADHD]] *(10 afl.)*
+- [[Continue glucosemeter gebruiken]] *(9 afl.)*
+- [[Keto onder medische begeleiding]] *(5 afl.)*
+- [[Keto aanpassen aan gewicht en prestatie]] *(4 afl.)*
+- [[Stapsgewijze start met keto]] *(5 afl.)*
+- [[Ketonen en glucose meten]] *(4 afl.)*
+- [[Insulineresistentie laten meten]] *(4 afl.)*
+- [[Hoe lang ketose volhouden]] *(4 afl.)*
+- [[Afwegen en weglaten]] *(2 afl.)*
+- [[Keto en medicatie gevaarlijk]] *(2 afl.)*

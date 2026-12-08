@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 5
+afleveringen: 7
 ---
 # Immune system
 
-*Komt voor in 5 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het aangeboren afweersysteem dat volgens Hof getraind en bewust gestuurd kan worden. — [[0362 - Wim Hof They’re Lying To You About Disease & Inflammation!]]
@@ -24,6 +24,8 @@ afleveringen: 5
 - Kanker die je kunt voelen (bijvoorbeeld 1 cm in de borst) heeft al ongeveer een miljard cellen en vraagt 100 miljoen bloedvaten; je hebt dus een goede immuunrespons nodig, niet alleen chemo of hormoontherapie. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `12:31`
 - Chronische stress verlaagt het immuunsysteem, verhoogt bloeddruk, put de bloedvaten uit en beschadigt DNA; een beetje stress is juist goed, maar aanhoudende stress laat de afweer inzakken. — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `22:58`
 - Li's moeder (80) had stadium-4-endometriumkanker; met drie immunotherapie-behandelingen in negen weken, een aangepast dieet en wat bestraling ging ze van stadium 4 naar stadium 0 zonder chemo, en is 10-11 jaar later gezond (genoemd als individueel geval). ⚠️ — [[0471 - We Can Now Reverse Stage 4 Cancer & These Foods Are Spreading It! Dr. Wil]] `1:00:09`
+- Het lichaam maakt 3,8 miljoen cellen per seconde; het immuunsysteem moet afwijkende cellen steeds opruimen, wat een onmogelijk perfecte taak is en kanker verklaart. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `15:36`
+- Glutamine voedt immuuncellen en darmcellen; bij duursporters verminderde het luchtweginfecties. De gast neemt het zelf en merkt minder ziekte, maar erkent een mogelijk placebo-effect. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:39:19`
 
 ## Verwant
-[[Breathwork]], [[Meditation]], [[Sleep]], [[ADHD]], [[Spirituality]], [[Loneliness]], [[Anxiety]], [[Resilience]], [[Stress]], [[Mental health]], [[Sodium]], [[Purpose]], [[Inflammation]], [[Cortisol]], [[Trauma]]
+[[Sleep]], [[Meditation]], [[Loneliness]], [[Breathwork]], [[Omega-3]], [[Inflammation]], [[Cortisol]], [[Trauma]], [[Intermittent fasting]], [[Gut microbiome]], [[Stress]], [[ADHD]], [[Anxiety]], [[Breastfeeding]], [[Resilience]]

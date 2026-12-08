@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 25
+afleveringen: 26
 ---
 # Shame
 
-*Komt voor in 25 aflevering(en).*
+*Komt voor in 26 aflevering(en).*
 
 ## Hoe gasten het zien
 - Schaamte over zijn tweets en het publieke oordeel, die hij eerst wegstopte. — [[0072 - Jack Maynard The Untold Story How Being Thrown Out The Jungle Changed My]]
@@ -27,6 +27,7 @@ afleveringen: 25
 - Een oerreactie die gedrag bijstuurt; bij trauma ontstaat reflexmatige schaamte die doet verbergen en isoleert. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]]
 - Schaamte over geldzaken houdt stellen weg van openheid; het niet bespreken maakt het erger. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]]
 - Onderliggende schaamte komt zijwaarts uit als perfectionisme, goedkeuring zoeken of redden. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]]
+- In haar jeugd werd met veel schaamte opgevoed, vooral rond uiterlijk en stoer zijn. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]]
 - Schaamte moet je ontvangen om te werken; je kunt besluiten hem niet te accepteren. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 
 ## Advies
@@ -110,6 +111,9 @@ afleveringen: 25
 - Schaamte over weinig geld of schuld is wijdverspreid; je bent niet minder waard door minder geld. Wees zelf degene die geld ter sprake brengt, en als je schulden hebt, is een plan om ze af te betalen aantrekkelijk. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `32:38`
 - Verlegen en 'onzichtbaar' zijn was zijn manier om veilig te zijn; het resultaat was dat er niets gebeurde: geen nieuwe vrienden, geen connectie. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `12:52`
 - Houpert doet sinds enkele jaren ongeveer elk kwartaal psychedelische reizen; daarmee verwerkte hij seksueel misbruik op zijn 10e en de schaamte die zich uitte als perfectionisme, goedkeuring zoeken en anderen redden. ⚠️ — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:59:45`
+- Brown groeide op in Texas in een gezin met armoede, verslaving en onvoorspelbaarheid; ze werd hypervigilant en beschermde als oudste haar broers en zussen (codenaam Sister Superior). — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `03:08`
+- Haar therapeut zei in het eerste huwelijksjaar dat Steve haar veel meer mocht dan zijzelf; dat was lastig omdat je je dan niet gezien voelt door iemand die je goed kent. Dat dwong haar eerst zichzelf te leren waarderen. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `09:20`
+- Jonge meisjes beschermen tegen bedreigingen van hun zelfbeeld is niet alleen een ouderlijke taak; de boodschappen van overal om hen heen zijn als vergif in de lucht. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `13:34`
 - Schaamte moet je ontvangen om hem te voelen; je mag besluiten hem niet te accepteren en zeggen 'dit is niet voor jou'. Neem het serieus, niet persoonlijk. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `32:11`
 
 ## Protocollen
@@ -118,4 +122,4 @@ afleveringen: 25
 - **Een verborgen trauma openleggen en verwerken**: Herken dat er symptomen zijn (stemming, slaap, gedrag, verslaving) en vraag waarom. → Bouw het levensnarratief op: vorige generaties, ouders, broers en zussen, vroege ervaringen. → Spreek het trauma uit tegenover een veilig persoon of therapeut en voel schaamte en schuld zonder ze als waarheid te nemen. → Geef de gebeurtenis een nieuwe betekenis zodat schaamte naar de juiste plek gaat. → Herzie oude lessen en spreek negatieve zelfpraat tegen; herhaal tot de gedachte afneemt. → Verwacht triggers en reageer met nieuwsgierigheid, niet met zelfverwijt. — [[0335 - The Childhood Trauma Doctor Your Childhood Trauma Changes The Shape Of Yo]] `1:22:11`
 
 ## Verwant
-[[Trauma]], [[Addiction]], [[Authenticity]], [[Therapy]], [[Boundaries]], [[Anxiety]], [[Resilience]], [[Relationships]], [[Social media]], [[Communication]], [[Self-awareness]], [[Purpose]], [[Happiness]], [[Mental health]], [[Grief]]
+[[Trauma]], [[Addiction]], [[Therapy]], [[Authenticity]], [[Boundaries]], [[Resilience]], [[Relationships]], [[Anxiety]], [[Communication]], [[Social media]], [[Self-awareness]], [[Purpose]], [[Happiness]], [[Grief]], [[Vulnerability]]

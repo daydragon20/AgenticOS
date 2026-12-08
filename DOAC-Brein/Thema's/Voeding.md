@@ -3,10 +3,10 @@ type: thema
 ---
 # Voeding
 
-65 afleveringen.
+74 afleveringen.
 
 ## Kernconcepten
-[[Insulin resistance]], [[Sleep]], [[Intermittent fasting]], [[Gut microbiome]], [[Ultra-processed food]], [[Ketogenic diet]], [[Cortisol]], [[Protein]], [[Omega-3]], [[Circadian rhythm]], [[Fasting]], [[Inflammation]], [[Sugar]], [[Visceral fat]], [[Dopamine]], [[Mitochondria]], [[Exercise]], [[Fiber]], [[Alcohol]], [[Vitamin D]], [[Alzheimer's disease]], [[Muscle mass]], [[Resistance training]], [[Autophagy]], [[Menopause]], [[Sarcopenia]], [[Creatine]], [[Caffeine]], [[Hormone replacement therapy]], [[GLP-1]], [[Depression]], [[Obesity]], [[Continuous glucose monitor]], [[Insulin]], [[PCOS]], [[Stress]], [[Anxiety]], [[Added sugar]], [[Chronic inflammation]], [[Estrogen]]
+[[Insulin resistance]], [[Sleep]], [[Intermittent fasting]], [[Gut microbiome]], [[Ketogenic diet]], [[Ultra-processed food]], [[Cortisol]], [[Inflammation]], [[Protein]], [[Circadian rhythm]], [[Omega-3]], [[Visceral fat]], [[Fasting]], [[Vitamin D]], [[Mitochondria]], [[Alzheimer's disease]], [[Creatine]], [[Sugar]], [[Fiber]], [[Menopause]], [[Exercise]], [[Muscle mass]], [[Resistance training]], [[Alcohol]], [[Dopamine]], [[Autophagy]], [[Insulin]], [[GLP-1]], [[Continuous glucose monitor]], [[PCOS]], [[Hormone replacement therapy]], [[Sarcopenia]], [[Ketosis]], [[Depression]], [[Caffeine]], [[Estrogen]], [[Obesity]], [[Chronic inflammation]], [[Stress]], [[Anxiety]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -16,6 +16,15 @@ type: thema
 - [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]]
+- [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]]
+- [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]]
+- [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
+- [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
+- [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]]
+- [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]]
+- [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]]
+- [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
 - [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 - [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
 - [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
@@ -74,3 +83,9 @@ type: thema
 - [[0209 - Doctor Tim Spector The Shocking New Truth About Weight Loss, Calories & D]]
 - [[0171 - Making $100 Million A Year Eating Raw Liver Liver King]]
 - [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
+
+## ↓ Onderwerpen
+- [[Ketose, keto en metabole therapie]]
+- [[Misleidende claims en denkkaders]]
+- [[Risico's en waarschuwingen bij voeding]]
+- [[Suiker, sap en bloedsuiker]]

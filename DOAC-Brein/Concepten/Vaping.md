@@ -21,4 +21,4 @@ afleveringen: 3
 - Vape-vloeistoffen zijn niet getest voor inademing (smaakstoffen zijn bedoeld om te eten); de gezondheidseffecten zijn nu na 10-15 jaar slecht bekend en volgens haar zeker niet gezond. Het effect van shisha vergeleek Steven met 100 sigaretten. ⚠️ — [[0405 - No.1 Toxicologist Stop Using Scented Candles! These Products Were Making]] `1:38:50`
 
 ## Verwant
-[[Exercise]], [[Relationship]], [[Loneliness]], [[Nutrition]], [[Grief]], [[Sleep]], [[Fertility]], [[Stress]], [[Supplements]], [[Homeostasis]], [[Burden of proof]], [[Shared decision making]], [[Depression]], [[Trauma]], [[Medication side effects]]
+[[Exercise]], [[Loneliness]], [[Nutrition]], [[Relationship]], [[Sleep]], [[Grief]], [[Stress]], [[Fertility]], [[Mental health stigma]], [[Parenting]], [[Behavioral activation]], [[Anaphylaxis]], [[Calorie balance]], [[Nicotine]], [[Cognitive behavioral therapy]]

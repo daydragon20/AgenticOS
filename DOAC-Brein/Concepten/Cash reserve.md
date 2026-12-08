@@ -16,4 +16,4 @@ afleveringen: 1
 - Cuban speelt defensief: geld in verschillende landen en minder geïnvesteerd dan hij had gekund, in Buffett-stijl afwachten. Hij kan wat verliezen maar wil de tijd geven. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `55:30`
 
 ## Verwant
-[[Sales]], [[Profitability]], [[People skills]], [[Productivity]], [[Autonomy]], [[Wealth]], [[Company culture]], [[Career]], [[Private credit]], [[Critical thinking]], [[Debt bubble]], [[Fame]], [[Insecurity]], [[Analytics]], [[Innovation]]
+[[Compound interest]], [[Meme stock]], [[Parenting]], [[Skill development]], [[Wealth]], [[Career]], [[Motivation]], [[Leadership style]], [[Diversification]], [[Market bubble]], [[Self-awareness]], [[Interest rate]], [[Innovation]], [[Latency]], [[Intelligence]]

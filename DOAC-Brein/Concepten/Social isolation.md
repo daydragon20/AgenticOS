@@ -24,4 +24,4 @@ afleveringen: 3
 - We worden minder comfortabel met intimiteit: je kunt alles vanaf de bank, na COVID is bijeenkomen minder aantrekkelijk en je mist de chemie (endorfine) die je naar buiten drijft, wat meer vermijdend gedrag geeft. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `01:43:10`
 
 ## Verwant
-[[Purpose]], [[Marriage]], [[Loneliness]], [[Inflammation]], [[Social media]], [[Relationships]], [[Kindness]], [[Testosterone]], [[ADHD]], [[Longevity]], [[Mental health]], [[Social fitness]], [[Vulnerability]], [[Weak ties]], [[Autonomy]]
+[[Loneliness]], [[Inflammation]], [[Purpose]], [[Marriage]], [[Relationships]], [[Social media]], [[Kindness]], [[Testosterone]], [[ADHD]], [[Mental health]], [[Longevity]], [[Meditation]], [[Career]], [[Multitasking]], [[Stress]]

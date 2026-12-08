@@ -172,3 +172,14 @@ Saint John vertelt hoe haar leven meerdere keren in vlammen opging (staatsgreep,
 
 ## Concepten
 [[Intuition]], [[Success]], [[Sunday scaries]], [[Destiny]], [[Selfishness]], [[Leadership]], [[Psychological safety]], [[Failure]], [[Reputation]], [[Grief]], [[Suicide]], [[Survivor's guilt]], [[Mental health]], [[Preeclampsia]], [[Forgiveness]], [[Marriage]], [[Interracial relationship]], [[Storytelling]], [[Marketing]], [[Trust]], [[Career]], [[Titles]], [[Self-worth]], [[Curiosity]], [[Resilience]], [[Parenting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Succes breed definiëren]] *(7 afl.)*
+- [[Intuitie volgen]] *(6 afl.)*
+- [[Zelfkennis als basis]] *(3 afl.)*
+- [[Niet impulsief opzeggen]] *(3 afl.)*
+- [[Experts en kritiek toetsen]] *(3 afl.)*
+- [[Je hele zelf meenemen]] *(2 afl.)*
+- [[Loopbaankeuze niet op titel]] *(2 afl.)*
+- [[Vergeven als het einde nadert]] *(2 afl.)*
+- [[Partner met mentale last]] *(2 afl.)*

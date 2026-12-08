@@ -23,4 +23,4 @@ afleveringen: 2
 - Huilen kan manipulatie zijn: wie een slachtofferrol inneemt maakt het onmogelijk om iets te bespreken, en de ander wordt het slachtoffer. ⚠️ — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `01:21:10`
 
 ## Verwant
-[[Vulnerability]], [[Productivity]], [[Trauma]], [[Impermanence]], [[Relationship]], [[Emotional regulation]], [[Delegation]], [[Craving]], [[Healing]], [[Meditation]], [[Compassion]], [[Dating]], [[Compassionate design]], [[Screen time]], [[Identity]]
+[[Vulnerability]], [[Screen time]], [[Meditation]], [[Delegation]], [[Self-love]], [[Self-awareness]], [[Impermanence]], [[Healing]], [[Vipassana]], [[Craving]], [[Distraction]], [[Compassion]], [[Dissatisfaction]], [[Equanimity]], [[Emotional regulation]]

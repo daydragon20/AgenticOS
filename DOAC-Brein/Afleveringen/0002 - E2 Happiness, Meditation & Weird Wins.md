@@ -147,3 +147,11 @@ Steven stelt dat mensen vaak plezier verwarren met geluk: geld koopt plezier, ma
 
 ## Concepten
 [[Happiness]], [[Pleasure]], [[Hedonic adaptation]], [[Gratitude]], [[Money]], [[Company culture]], [[Firing]], [[Forgiveness]], [[Control]], [[Philanthropy]], [[Self-development]], [[Nonconformity]], [[Discomfort]], [[Meditation]], [[Mindfulness]], [[Anxiety]], [[Depression]], [[Entrepreneurship]], [[Loneliness]], [[Relationships]], [[Social media]], [[Authenticity]], [[Leadership]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Vergeven voor jezelf]] *(7 afl.)*
+- [[Blijven mediteren bij een drukke geest]] *(6 afl.)*
+- [[Je eigen verhaal eerlijk delen]] *(5 afl.)*
+- [[Geld en geluk uit elkaar]] *(4 afl.)*
+- [[Bewust wrijving toevoegen]] *(2 afl.)*

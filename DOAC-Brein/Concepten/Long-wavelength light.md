@@ -19,4 +19,4 @@ afleveringen: 1
 - Groen reflecteert infrarood licht; in de natuur krijg je meer langgolvig licht. Een Zweedse studie zou laten zien dat meer zonlicht samenhangt met langer leven, zelfs rokers met veel zon leefden langer dan niet-rokers zonder zon. ⚠️ — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `20:10`
 
 ## Verwant
-[[Stress tolerance]], [[Starch]], [[Top-down inhibition]], [[Purpose]], [[Peptides]], [[Neuroplasticity]], [[Gratitude]], [[Exercise]], [[Protein]], [[Meditation]], [[Spirituality]], [[Morning sunlight]], [[Vitamin D]], [[Physiological sigh]], [[Anterior midcingulate cortex]]
+[[Prayer]], [[Meditation]], [[Omega-3]], [[Melatonin]], [[Top-down inhibition]], [[Creatine]], [[Self-testing]], [[NEAT]], [[Alpha-GPC]], [[Starch]], [[Muscle]], [[Purpose]], [[Stress tolerance]], [[Vagus nerve]], [[GLP-1]]

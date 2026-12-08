@@ -3,10 +3,10 @@ type: thema
 ---
 # Lang leven & veroudering
 
-59 afleveringen.
+70 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Alcohol]], [[Protein]], [[Circadian rhythm]], [[Gut microbiome]], [[Alzheimer's disease]], [[Inflammation]], [[Vitamin D]], [[Cortisol]], [[Dopamine]], [[Menopause]], [[Sarcopenia]], [[Ultra-processed food]], [[Mitochondria]], [[Exercise]], [[Longevity]], [[Visceral fat]], [[Fasting]], [[PCOS]], [[Estrogen]], [[Muscle mass]], [[GLP-1]], [[Omega-3]], [[Autophagy]], [[Ketogenic diet]], [[Dementia]], [[Testosterone]], [[Hormone replacement therapy]], [[Creatine]], [[Obesity]], [[Menstrual cycle]], [[Heart rate variability]], [[Stress]], [[Healthspan]], [[Fiber]], [[Strength training]], [[Cancer]], [[VO2 max]]
+[[Sleep]], [[Insulin resistance]], [[Intermittent fasting]], [[Alcohol]], [[Circadian rhythm]], [[Inflammation]], [[Gut microbiome]], [[Alzheimer's disease]], [[Protein]], [[Vitamin D]], [[Ketogenic diet]], [[Cortisol]], [[Menopause]], [[Mitochondria]], [[GLP-1]], [[Ultra-processed food]], [[Visceral fat]], [[Fasting]], [[Dopamine]], [[Exercise]], [[PCOS]], [[Sarcopenia]], [[Creatine]], [[Omega-3]], [[Longevity]], [[Autophagy]], [[Estrogen]], [[Testosterone]], [[Muscle mass]], [[Dementia]], [[Hormone replacement therapy]], [[Ketosis]], [[Melatonin]], [[Insulin]], [[Fiber]], [[VO2 max]], [[Obesity]], [[Glymphatic system]], [[Menstrual cycle]], [[Magnesium]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -17,6 +17,17 @@ type: thema
 - [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]]
+- [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]]
+- [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]]
+- [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]]
+- [[0565 - Can You Really Reverse Aging The 8-Week Test That Made Cells 75% Younger]]
+- [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
+- [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
+- [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]]
+- [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]]
+- [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]]
+- [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]]
 - [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 - [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
 - [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]

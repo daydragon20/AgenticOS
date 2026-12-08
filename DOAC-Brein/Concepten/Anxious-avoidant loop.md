@@ -17,4 +17,4 @@ afleveringen: 1
 - Onbeschikbaar zijn verhoogt de waargenomen waarde (social proof en schaarste), en Logan's gedachte bij de Burning Man-man was 'als hij mij niet wil, moet hij beter zijn dan ik'. Gezonder is: ik wil dat de persoon die ik kies mij ook kiest. — [[0293 - The Love Expert Why Women Are Addicted To Fk Boys & Why You Should Have A]] `21:17`
 
 ## Verwant
-[[Attachment style]], [[Hedonic adaptation]], [[Dopamine]], [[Alcohol]], [[Storytelling]], [[Vulnerability]], [[Dating like a scientist]], [[Dating apps]], [[Pet peeve vs deal breaker]], [[Gratitude]], [[Maximizer]], [[Decide, don't slide]], [[Protest behavior]], [[Authenticity]], [[Secure attachment]]
+[[Intimacy]], [[Protest behavior]], [[Attachment style]], [[Relationshopping]], [[Psychologie]], [[Ick]], [[Negativity bias]], [[Post-date eight]], [[Dating environment]], [[Vulnerability]], [[Distraction]], [[Storytelling]], [[Authenticity]], [[Flooding]], [[Slow burn]]

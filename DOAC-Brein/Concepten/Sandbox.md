@@ -14,4 +14,4 @@ afleveringen: 1
 - Een box om GPT-3 te bevatten was makkelijk; voor GPT-6 wordt het erg moeilijk; GPT-9 is niet in te schatten. Je kunt iets dat veel slimmer is dan jezelf niet blijven insluiten, zoals chimpansees mensen niet kunnen opsluiten. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `28:26`
 
 ## Verwant
-[[Humanoid robot]], [[Power seeking]], [[Reward hacking]], [[AI alignment]], [[Compute]], [[Autonomous weapons]], [[Universal basic income]], [[Distillation]], [[Transhumanism]], [[Automation of work]], [[Cybersecurity]], [[Political engagement]], [[Superintelligence]], [[Mutual assured destruction]], [[Agent collusion]]
+[[Compute]], [[AI alignment]], [[Political engagement]], [[AI race]], [[Power seeking]], [[Recursive self-improvement]], [[Existential risk]], [[Autonomous weapons]], [[Transhumanism]], [[Agent collusion]], [[Reward hacking]], [[Universal basic income]], [[Interpretability]], [[Superintelligence]], [[AI agent]]

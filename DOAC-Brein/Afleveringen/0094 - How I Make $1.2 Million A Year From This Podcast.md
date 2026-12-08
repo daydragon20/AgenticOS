@@ -169,3 +169,10 @@ Steven legt open hoe zijn podcast werkt en hoeveel hij verdient: ruim 1,2 miljoe
 
 ## Concepten
 [[Consistency]], [[Compound interest]], [[Podcast growth]], [[Audience building]], [[Quality standards]], [[Sponsorship]], [[Monetization]], [[Authenticity]], [[Autonomy]], [[Intrinsic motivation]], [[Reach versus depth]], [[Journaling]], [[Self-awareness]], [[Communication skills]], [[Vulnerability]], [[Networking]], [[Content marketing]], [[Cold outreach]], [[Team building]], [[Habit]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dagboek voor patronen]] *(3 afl.)*
+- [[Sponsors die bij je passen]] *(2 afl.)*
+- [[Autonomie en jezelf blijven]] *(2 afl.)*
+- [[Podcast als verbinding]] *(2 afl.)*
+- [[Geen inhoud zonder inzicht]] *(2 afl.)*

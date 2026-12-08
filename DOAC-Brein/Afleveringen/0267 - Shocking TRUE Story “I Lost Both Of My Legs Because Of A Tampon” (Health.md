@@ -143,3 +143,10 @@ Lauren vertelt hoe een gewone, heftige menstruatie in 2012 uitliep op TSS-1, lev
 
 ## Concepten
 [[Toxic shock syndrome]], [[Tampon safety]], [[Sepsis]], [[Amputation]], [[Prosthetics]], [[Hyperbaric oxygen therapy]], [[Suicidal ideation]], [[Acceptance]], [[Resilience]], [[Vulnerability]], [[Peer support]], [[Purpose]], [[Forgiveness]], [[Disability stigma]], [[Women's health advocacy]], [[Healthcare inequality]], [[Family trauma]], [[Depression]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Boosheid als brandstof]] *(3 afl.)*
+- [[Vier kleine overwinningen]] *(3 afl.)*
+- [[Menstruatieklachten laten onderzoeken]] *(3 afl.)*
+- [[Overgave en tijd geven]] *(2 afl.)*
+- [[Zelf om hulp vragen]] *(2 afl.)*

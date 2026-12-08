@@ -1,14 +1,15 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Wealth inequality
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Stevenson: groeiende vermogensongelijkheid perst de middenklasse uit huizen, energie en bezit en laat levensstandaard dalen. Priestley noemt het een scoreboard met een oorzaak, volgens hem technologie. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]]
 - AI vergroot de kloof tussen rijk en arm; een grote kloof maakt samenlevingen nasty. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]]
+- Grote vermogensverschillen en oligarchen ondermijnen het vertrouwen in een democratie; gelijkere landen zijn stabieler en gelukkiger. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]]
 - Drie mannen bezitten volgens Talarico meer dan de hele middenklasse; hij ziet dat als morele en economische sluiting. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]]
 
 ## Advies
@@ -25,6 +26,8 @@ afleveringen: 3
 - Stevenson wijst erop dat de middenklasse de kunst en cultuur steunt; nu bezoeken vooral rijken het theater, mode is ofwel goedkoop wegwerp ofwel luxe omdat de economie voor wie geld heeft produceert. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `2:02:22`
 - Rijke families houden hun vermogen vaak niet vast: volgens Priestley zouden er 16.000 extra miljardairs zijn als de rijkste families van 1900 hun geld hadden behouden; wealth succession is moeilijk. Stevenson: twee wereldoorlogen en de Holocaust herverdeelden vermogen in de 20e eeuw en dat wil niemand opnieuw. ⚠️ — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `2:08:32`
 - AI vergroot de kloof tussen rijk en arm; grote kloof maakt samenlevingen nasty (ommuurde wijken, massale gevangenissen). Het IMF waarschuwt maar heeft geen beleid. — [[0483 - Godfather of AI I Tried to Warn Them, But We’ve Already Lost Control! Geo]] `54:21`
+- Geluk hangt samen met democratie, stabiliteit en welvaart; Scandinavische landen zijn het gelukkigst. In een autocratie kunnen burgers geen invloed uitoefenen (bijvoorbeeld op een ziekenhuis in plaats van bombardementen), wat frustratie veroorzaakt. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `27:31`
+- Democratieen in de tweede helft van de twintigste eeuw gingen richting gelijkheid; de gelukkigste landen zijn relatief gelijk met grote welvaartsstaten. Tech-oligarchen met meer macht dan politici die ook informatie organiseren zijn een bedreiging; sommigen zijn daardoor anti-democratisch geworden. — [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]] `1:24:34`
 - Extreme vermogens voelen voor hem als spirituele ziekte wanneer één op vijf Texaanse kinderen in armoede leeft; hij ziet dat als humaniseren, niet demoniseren van miljardairs. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `28:20`
 - Veel succesvolle miljardairs studeerden op door de gemeenschap gefinancierde scholen en gebruikten gemeenschappelijke infrastructuur; Tesla kreeg overheidsinvesteringen. Daarom moet succes iets teruggeven en een ladder laten voor wie volgt. ⚠️ — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `29:23`
 - Werkende Texanen betalen als percentage van hun inkomen meer dan de rijksten in de staat, omdat de belastingregels zijn herschreven door wie toegang kon kopen. ⚠️ — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `34:36`
@@ -33,4 +36,4 @@ afleveringen: 3
 - Zijn diagnose van het verlies van de Democraten: vijftig jaar stagnerende lonen waren draaglijk dankzij goedkope goederen; toen inflatie kwam zaten mensen tussen stagnerende lonen en stijgende kosten en zochten ze iemand die hielp. Dat was volgens hem een redelijke reactie. ⚠️ — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `57:23`
 
 ## Verwant
-[[Wealth tax]], [[Job displacement]], [[Remote work]], [[Inflation]], [[Personal agency]], [[Technology disruption]], [[Housing affordability]], [[Middle class]], [[Economic freedom]], [[Capital flight]], [[Government spending]], [[Social mobility]], [[Wealth creation]], [[Austerity]], [[Inheritance tax]]
+[[Wealth tax]], [[Job displacement]], [[Gerrymandering]], [[Inflation]], [[Capital flight]], [[Monetary policy]], [[Technology disruption]], [[Education system]], [[Baby boomers]], [[Personal brand]], [[Profit shifting]], [[Social mobility]], [[Remote work]], [[Economic freedom]], [[Monopoly]]

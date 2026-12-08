@@ -16,4 +16,4 @@ afleveringen: 1
 - Er is een kloof tussen impuls en actie; in elk moment staat je op een splitsing tussen reactie en respons, en meditatie laat je pauzeren en kiezen. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:26:35`
 
 ## Verwant
-[[Celibacy]], [[Dopamine]], [[Acceptance]], [[Retreat]], [[Non-attachment]], [[Purpose]], [[Trauma]], [[Neuroplasticity]], [[Mindfulness]], [[Forgiveness]], [[Meditation]], [[Compassion]], [[Desire]], [[Self-compassion]], [[Grief]]
+[[Meditation]], [[Inner critic]], [[Retreat]], [[Purpose]], [[Burnout]], [[Compassion]], [[Suffering]], [[Mindfulness]], [[Trauma]], [[Neuroplasticity]], [[Dopamine]], [[Acceptance]], [[Attention]], [[Emptiness]], [[Fear]]

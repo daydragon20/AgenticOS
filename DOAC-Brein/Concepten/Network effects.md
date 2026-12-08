@@ -18,4 +18,4 @@ afleveringen: 2
 - Het kernrisico van LinkedIn was dat het pas waarde had bij miljoenen leden. Hoffman wist dat van 1000 vroege gebruikers er 10-100 het nut zagen en anderen uitnodigden; de netwerkeffecten kwamen later en de eerste versie (openbaar cv met zoeken) gaf ook waarde zonder dat leden terugkwamen. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `35:30`
 
 ## Verwant
-[[Networking]], [[Leadership]], [[Parenting]], [[Communication]], [[Product-market fit]], [[Resilience]], [[Sexual abuse]], [[Comfort zone]], [[Financial independence]], [[Female empowerment]], [[Purpose]], [[Customer feedback]], [[Trauma]], [[Courage]], [[Trust]]
+[[Parenting]], [[Leadership]], [[Product-market fit]], [[Networking]], [[Resilience]], [[Communication]], [[Courage]], [[Child protection]], [[Passion]], [[Emotional support]], [[Shyness]], [[Trust]], [[Financial independence]], [[Optimism bias]], [[Public speaking]]

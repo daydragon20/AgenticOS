@@ -185,3 +185,13 @@ Perry stelt dat de pil en de seksuele revolutie vooral een kleine groep aantrekk
 
 ## Concepten
 [[Sexual revolution]], [[Contraception]], [[Sex differences]], [[Casual sex]], [[Monogamy]], [[Polygamy]], [[Hypergamy]], [[Dating apps]], [[Intuition]], [[Oxytocin]], [[Marriage]], [[Divorce]], [[Stepparent]], [[Pornography]], [[Addiction]], [[Fertility rate]], [[Testosterone]], [[Peer pressure]], [[Consent]], [[Gender roles]], [[Attraction]], [[Parenting]], [[Mimetic behavior]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Pornogebruik beperken of stoppen]] *(8 afl.)*
+- [[Voorzichtig met wie je toelaat]] *(4 afl.)*
+- [[Porno ontworpen om te haken]] *(2 afl.)*
+- [[Wachten met seks]] *(2 afl.)*
+- [[Zwangerschap is niet risicoloos]] *(2 afl.)*
+- [[Alcohol en grenzen bij daten]] *(2 afl.)*
+- [[Risico van gezinssamenstelling]] *(2 afl.)*
+- [[Gevaarlijke en verborgen patronen]] *(2 afl.)*

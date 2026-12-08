@@ -218,3 +218,19 @@ Pelz stelt dat niet alle voedsel veilig is en dat chemicalien, obesogenen en sui
 
 ## Concepten
 [[Intermittent fasting]], [[Metabolic switching]], [[Ketone]], [[Ketogenic diet]], [[Semaglutide]], [[Obesogen]], [[Stem cell]], [[Autophagy]], [[Insulin resistance]], [[HbA1c]], [[Glycation]], [[Gut microbiome]], [[Estrobolome]], [[Estrogen]], [[Progesterone]], [[Menstrual cycle]], [[Cortisol]], [[Oxytocin]], [[Hormonal hierarchy]], [[Thyroid]], [[Liver]], [[Protein]], [[Alcohol]], [[Regenerative agriculture]], [[Processed food]], [[Continuous glucose monitor]], [[Feast-famine cycling]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vaste eettijden en vroeg stoppen]] *(9 afl.)*
+- [[Continue glucosemeter gebruiken]] *(9 afl.)*
+- [[Geen sap en suikerig ontbijt]] *(8 afl.)*
+- [[Dagelijkse eiwit- en vezeldoelen]] *(9 afl.)*
+- [[Te weinig eten stopt menstruatie]] *(8 afl.)*
+- [[Tijdsgebonden eten en maaltijden overslaan]] *(5 afl.)*
+- [[Tekorten aanvullen bij je dieet]] *(2 afl.)*
+- [[Hormonale hiërarchie]] *(3 afl.)*
+- [[Cyclusfasen en cyclussynchroon leven]] *(3 afl.)*
+- [[Vloeibare calorieën verhogen insuline]] *(3 afl.)*
+- [[Honger en lichaam kennen]] *(2 afl.)*
+- [[Darmen met pre- en probiotica]] *(2 afl.)*
+- [[Eten afstemmen op vruchtbaarheid]] *(2 afl.)*
+- [[Gereedschapskist-model van gezondheid]] *(2 afl.)*

@@ -17,4 +17,4 @@ afleveringen: 1
 - De corruptie van nu zit volgens Dowd hoog in de top (budgetten, macht), terwijl hij zelf corruptie op straatniveau deed; systematische drugscorruptie is nu zeldzaam, het is eerder hit-and-miss. ⚠️ — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `1:26:27`
 
 ## Verwant
-[[Moral disengagement]], [[Incentives]], [[Parental approval]], [[Guilt]], [[Authenticity]], [[Blue wall of silence]], [[Consequences]], [[Optimism bias]], [[Reintegration]], [[Social conformity]], [[Honesty]], [[Stress & anxiety]], [[Cognitive dissonance]], [[Motivation]], [[Institutionalization]]
+[[Moral disengagement]], [[Motivation]], [[Honesty]], [[Optimism bias]], [[Prison]], [[Corruption]], [[Authenticity]], [[Blue wall of silence]], [[Parental approval]], [[Institutionalization]], [[Reintegration]], [[Incentives]], [[Addiction]], [[Guilt]], [[Cognitive dissonance]]

@@ -18,4 +18,4 @@ afleveringen: 2
 - Hij vertrok binnen twaalf uur na een surveillance detection route en kocht tickets naar meerdere bestemmingen om niet gevolgd te worden. — [[0620 - Are You Opening A Door To Hell When You Take Psychedelics]] `45:53`
 
 ## Verwant
-[[Work-life balance]], [[Family]], [[Geopolitics]], [[Entrepreneurship]], [[Ideology]], [[Messaging and narrative]], [[Manipulation]], [[Sales]], [[Public, private and secret life]], [[Customer lifetime value]], [[Career]], [[Coercion]], [[Lying]], [[Trust]], [[RICE]]
+[[Work-life balance]], [[Geopolitics]], [[Family]], [[Entrepreneurship]], [[Parenting]], [[Career]], [[Motivation]], [[Lying]], [[Trust]], [[Perception]], [[SADRAT]], [[Messaging and narrative]], [[Perspective]], [[Childhood trauma]], [[Action]]

@@ -22,4 +22,4 @@ afleveringen: 1
 - Veel stemmen (ouders, kinderen, de pestkop op het schoolplein) tellen niet allemaal; je moet kiezen welke stem je dient en de rest vergeven. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:49:42`
 
 ## Verwant
-[[The Dip]], [[Gordian knot]], [[Purpose]], [[Locus of control]], [[Stuck]], [[Traction]], [[Sunk cost]], [[Cul-de-sac]], [[Authenticity]], [[Marketing]], [[Affiliation]], [[Regret]], [[Tension]], [[Pick yourself]], [[Loss aversion]]
+[[Status]], [[Resistance]], [[Consistency]], [[Tension]], [[Imposter syndrome]], [[Purpose]], [[Pick yourself]], [[Cul-de-sac]], [[Authenticity]], [[Smallest viable audience]], [[Affiliation]], [[Sunk cost]], [[Traction]], [[Practice]], [[Loss aversion]]

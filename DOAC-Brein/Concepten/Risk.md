@@ -1,16 +1,17 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 17
 ---
 # Risk
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - De grootste kosten zitten in geen sprong nemen; risico is vaak verkeerd begrepen. — [[0166 - James Bay Imposter Syndrome, Trauma & Controlling The Voice In Your Head]]
 - Risico is wat overblijft als je denkt aan alles gedacht te hebben; het onvoorziene. — [[0296 - The Savings Expert “Do Not Buy A House!”, How To Turn £100 Into £1.5m Wit]]
 - Overmatige schulden via aandelen en leningen leidden tot bijna een faillissement. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - Veel mannen kunnen niet zeggen 'dit is genoeg' en nemen te veel risico. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]]
+- Bach waarschuwt dat jong veel risico nemen (meme coins, opties) vaak leidt tot verlies en stoppen met beleggen. — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]]
 - Risico zit in wedden op iets waar je geen invloed op hebt; wedden op jezelf is volgens hem geen risico. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]]
 
 ## Advies
@@ -21,6 +22,8 @@ afleveringen: 16
 - **Wees niet snel rijk willen worden; neem een horizon van vijf tot tien jaar.** — Wie snel rijk wil worden neemt te veel risico en verliest alles. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `1:41:03`
 - **Beschouw risico als kans.** — Dat risicovenster geeft je een voorsprong voor de concurrentie komt. — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `2:29:41`
 - **Wees voorzichtig met risico en leer 'genoeg' zeggen.** — Jesse Livermore en hedgefondsen blies het zo op. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:03:26`
+- **Blijf automatisch beleggen bij een beurscorrectie.** — Er komt zeker een terugval; wie dan stopt mist het herstel. — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `1:15:11`
+- **Neem niet veel risico alleen omdat je jong bent.** — Een mislukte riskante belegging laat mensen stoppen; wie snel rijk wil worden blijft blut. — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `1:16:15`
 
 ## Inzichten
 - Het product werd vijf keer juridisch onmogelijk genoemd; de zesde jurist wilde het doen voor 150.000 pond, terwijl ze 50.000 pond op de bank hadden. Ze zetten de hele toekomst van het bedrijf in op deze onbeproefde constructie. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]] `21:51`
@@ -54,8 +57,11 @@ afleveringen: 16
 - Veel mannen kunnen niet zeggen 'dit is genoeg' en nemen steeds meer risico; hedgefondsen springen daardoor vaak. Vrouwen halen soms lagere rendementen maar springen niet uit elkaar. ⚠️ — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:03:26`
 - Jesse Livermore werd viermaal (omgerekend) miljardair en ging evenzoveel keer failliet; hij kon niet 'genoeg' zeggen en pleegde uiteindelijk zelfmoord. Winst behouden is het doel. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:04:26`
 - Zorg dat geen enkele slechte uitkomst definieert wie je bent. Je krijgt slechte uitkomsten bij risico; een investering die failliet gaat kan dezelfde dag worden opgevolgd door een beursgang met 400 keer rendement. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `35:31`
+- Beleggen moet saai zijn: wie op een feestje opgewonden over zijn beleggingen praat, doet iets mis. De meeste handelaren verliezen geld; indexfondsen zijn beter. — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `12:53`
+- Optimisme is een voorwaarde om meer te verdienen; Bach is liever optimist die ongelijk krijgt dan pessimist die gelijk heeft. — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `1:02:42`
+- De komende 10 jaar zijn volgens Bach de grootste kans om vermogen te bouwen door AI (beurswinsten vorig jaar komen daaruit), maar mensen verliezen banen, dus de verschillen worden groter. ⚠️ — [[0550 - Early Retirement Expert A House Vs Stocks, Here's The Truth!]] `1:33:51`
 - Risico en grootsheid horen bij elkaar; zonder balanceren op het koord is er geen echte grootheid. — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:27:28`
 - Het enige echte risico is wedden op iets waar je geen invloed op hebt; wedden op jezelf is nul risico omdat je zelf kunt doen wat nodig is (harder werken, excuses maken, scherp zijn). — [[0631 - How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice]] `1:27:59`
 
 ## Verwant
-[[Happiness]], [[Resilience]], [[Leadership]], [[Entrepreneurship]], [[Parenting]], [[Communication]], [[Motivation]], [[Work-life balance]], [[Compound interest]], [[Anxiety]], [[Relationships]], [[Storytelling]], [[Career]], [[Artificial intelligence]], [[Marketing]]
+[[Happiness]], [[Resilience]], [[Leadership]], [[Entrepreneurship]], [[Parenting]], [[Compound interest]], [[Motivation]], [[Communication]], [[Work-life balance]], [[Anxiety]], [[Relationships]], [[Career]], [[Storytelling]], [[Artificial intelligence]], [[Debt]]

@@ -3,10 +3,10 @@ type: thema
 ---
 # Hersenen & mentale gezondheid
 
-192 afleveringen.
+210 afleveringen.
 
 ## Kernconcepten
-[[Sleep]], [[Anxiety]], [[Resilience]], [[Depression]], [[Trauma]], [[Therapy]], [[Grief]], [[Social media]], [[Addiction]], [[Authenticity]], [[Meditation]], [[Purpose]], [[Dopamine]], [[Loneliness]], [[Parenting]], [[Gratitude]], [[Mental health]], [[Stress]], [[Work-life balance]], [[Alcohol]], [[Cortisol]], [[Imposter syndrome]], [[Vulnerability]], [[Burnout]], [[Exercise]], [[Neuroplasticity]], [[ADHD]], [[Circadian rhythm]], [[Identity]], [[Gut microbiome]], [[Happiness]], [[Insulin resistance]], [[Boundaries]], [[Childhood trauma]], [[Shame]], [[Intermittent fasting]], [[Creativity]], [[Alzheimer's disease]], [[Self-awareness]], [[Mindfulness]]
+[[Sleep]], [[Anxiety]], [[Resilience]], [[Trauma]], [[Depression]], [[Therapy]], [[Social media]], [[Grief]], [[Addiction]], [[Authenticity]], [[Purpose]], [[Dopamine]], [[Gratitude]], [[Loneliness]], [[Meditation]], [[Stress]], [[Parenting]], [[Alcohol]], [[Mental health]], [[Cortisol]], [[Neuroplasticity]], [[Work-life balance]], [[Vulnerability]], [[Exercise]], [[Imposter syndrome]], [[Circadian rhythm]], [[Burnout]], [[ADHD]], [[Identity]], [[Gut microbiome]], [[Insulin resistance]], [[Alzheimer's disease]], [[Boundaries]], [[Happiness]], [[Inflammation]], [[Childhood trauma]], [[Creativity]], [[Ketogenic diet]], [[Shame]], [[Intermittent fasting]]
 
 ## Afleveringen
 - [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
@@ -18,12 +18,30 @@ type: thema
 - [[0595 - UFC Legend Dustin Poirier I Lost My Mind. I’ll Never Let It Happen Again]]
 - [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
+- [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]]
+- [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]]
+- [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]]
+- [[0561 - Christianity Expert The Historical Case for Jesus]]
+- [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]]
+- [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]]
+- [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
+- [[0551 - I Met An Uncontacted Tribe They Killed My Friend!]]
+- [[0549 - The Microbiome Doctor Doctors Were Wrong! The 3 Foods You Should Eat For]]
+- [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]]
+- [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]]
+- [[0540 - This Is The Fastest Way To Get Dementia...The 6 Science-Backed Brain Fixe]]
+- [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]]
+- [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]]
+- [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]]
+- [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]]
+- [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]]
 - [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 - [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 - [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
 - [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
 - [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
 - [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]]
 - [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]]
 - [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]]
 - [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
@@ -201,3 +219,23 @@ type: thema
 - [[0059 - Eddie Hearn on Selling Matchroom For 5 Billion]]
 - [[0058 - How She Built Her Confidence, and Then an Empire with Krissy Cela]]
 - [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
+
+## ↓ Onderwerpen
+- [[ADHD, autisme en kinderen]]
+- [[Ademwerk en ademhalingstechnieken]]
+- [[Alcohol, roken en verslaving]]
+- [[Brein beschermen tegen verval]]
+- [[Bubbels, licht en kosmos]]
+- [[Dagelijkse consistentie en routine]]
+- [[Dopamine en brein-chemie]]
+- [[Kinderen beschermen en aandacht geven]]
+- [[Lichaamsrisico's en onveilige ingrepen]]
+- [[Medicatie, middelen en psychose]]
+- [[Medicijnen, supplementen en psychedelica]]
+- [[Meditatie en spirituele praktijk]]
+- [[Mentale gezondheid en crisis]]
+- [[Natuur, wandelen en comfortzone]]
+- [[Psychedelica, fantasieen en dromen]]
+- [[Slaap, stilte en dagritme]]
+- [[Therapie en hulp zoeken]]
+- [[Trauma, pijn en herstel]]

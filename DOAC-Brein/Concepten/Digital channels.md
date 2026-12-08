@@ -12,4 +12,4 @@ afleveringen: 1
 - Studieadvies in AI-tijdperk: bestudeer digitale intelligentie, digitale activa en digitale kanalen (YouTube, X, Instagram) in plaats van wat je ouders deden; MrBeast kan 100 miljoen abonnees halen, wat een Broadway-acteur niet haalt. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `48:22`
 
 ## Verwant
-[[Keeping promises]], [[Creativity]], [[Inflation]], [[Abundance]], [[Purpose]], [[Moat]], [[Education]], [[Exercise]], [[Credibility]], [[Applied statistics]], [[Domain expertise]], [[Preferred stock]], [[Diversification]], [[Fiat currency]], [[Scarcity]]
+[[Compound interest]], [[Status hierarchy]], [[First-mover advantage]], [[Credibility]], [[Inflation]], [[Diversification]], [[Scarcity]], [[Digital transformation]], [[Capital asset]], [[Real estate]], [[Purpose]], [[Product-market fit]], [[Failure]], [[Index fund]], [[Convertible bond]]

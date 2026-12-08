@@ -242,3 +242,16 @@ Pabrai legt uit dat ondernemen bijna zonder risico kan als je bestaande ideeen k
 
 ## Concepten
 [[Dhandho]], [[Cloning]], [[Mental model]], [[Risk management]], [[Rapid prototyping]], [[Customer feedback]], [[Pain point]], [[Sales funnel]], [[Law of large numbers]], [[Compound interest]], [[Rule of 72]], [[Index fund]], [[Dollar cost averaging]], [[Moat]], [[Offering gap]], [[Givers and takers]], [[Recruiting]], [[Integrity]], [[Leverage]], [[Circle the wagons]], [[Cost discipline]], [[Customer lock-in]], [[Margin of safety]], [[Resilience]], [[Leadership]], [[Happiness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vrije tijd vrijmaken]] *(3 afl.)*
+- [[Geef als giver]] *(4 afl.)*
+- [[Snel afscheid van wie niet past]] *(3 afl.)*
+- [[Haal takers uit je leven]] *(3 afl.)*
+- [[Vroeg beginnen met sparen]] *(2 afl.)*
+- [[Snel naar echte klanten]] *(2 afl.)*
+- [[Geen schulden en geen verkoop]] *(2 afl.)*
+- [[Startup kiezen naast of na een baan]] *(2 afl.)*
+- [[Onzichtbaar werk waarderen]] *(2 afl.)*
+- [[Aannemen op integriteit en oordeel]] *(2 afl.)*
+- [[Dagen bewust besteden]] *(2 afl.)*

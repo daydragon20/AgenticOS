@@ -19,4 +19,4 @@ afleveringen: 3
 - Als kind van 8 werd hij misbruikt door de ex-vrouw van een neef; hij herkende het niet als misbruik omdat jongens het als vroege actie zagen, tot hij Tyler Perry erover zag huilen en later in therapie de gevolgen zag. — [[0354 - Charlamagne tha God Opens Up About His Depression & Childhood Trauma!]] `12:34`
 
 ## Verwant
-[[Grief]], [[Resilience]], [[Relationships]], [[Trauma]], [[Childhood trauma]], [[Parenting]], [[People pleasing]], [[Authenticity]], [[Therapy]], [[Comfort zone]], [[Financial independence]], [[Female empowerment]], [[Purpose]], [[Customer feedback]], [[Courage]]
+[[Relationships]], [[Resilience]], [[Grief]], [[Parenting]], [[Childhood trauma]], [[Trauma]], [[People pleasing]], [[Authenticity]], [[Therapy]], [[Courage]], [[Child protection]], [[Passion]], [[Emotional support]], [[Shyness]], [[Trust]]

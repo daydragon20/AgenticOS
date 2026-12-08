@@ -13,4 +13,4 @@ afleveringen: 1
 - Raketverdediging is een fantasie: de VS heeft 44 onderscheppers tegen duizenden kernkoppen. Veel kernkoppen zijn MIRV's met lokvogels. Het is 'een kogel met een kogel raken' op ~500 mijl hoogte (14.000 mph tegen 20.000 mph) met een succespercentage van 40-55% in geënsceneerde tests. — [[0350 - Nuclear War Expert 72 Minutes To Wipe Out 60% Of Humans, In The Hands Of]] `58:50`
 
 ## Verwant
-[[Disarmament]], [[Sole presidential authority]], [[Artificial intelligence]], [[Investigative journalism]], [[Conspiracy theory]], [[Nuclear war]], [[Military-industrial complex]], [[Trust vs suspicion]], [[Mutually assured destruction]], [[Electromagnetic pulse]], [[Nuclear deterrence]], [[Strategic deception]], [[Continuity of government]], [[Mad king logic]], [[Empathy]]
+[[Disarmament]], [[Mutually assured destruction]], [[Artificial intelligence]], [[Nuclear war]], [[Continuity of government]], [[Military-industrial complex]], [[Conspiracy theory]], [[Empathy]], [[Electromagnetic pulse]], [[Nuclear winter]], [[Strategic deception]], [[Investigative journalism]], [[Sole presidential authority]], [[Nuclear deterrence]], [[Nuclear triad]]

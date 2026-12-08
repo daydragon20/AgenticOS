@@ -25,4 +25,4 @@ afleveringen: 4
 - In een studie bij ± 60-plussers zorgde een jaar aerobe training (3x per week 30 min op 70-75% maximale hartslag) dat de hippocampus 1-2% groeide, terwijl de rekoefeningen-controlegroep 1-2% kromp. Het is dus nooit te laat om te beginnen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `42:57`
 
 ## Verwant
-[[Depression]], [[Neuroplasticity]], [[BDNF]], [[Purpose]], [[Sleep]], [[Glymphatic system]], [[Intermittent fasting]], [[Alcohol]], [[Hippocampus]], [[Dementia]], [[Sedentary behavior]], [[Tantra]], [[Trauma]], [[Love languages]], [[Personal growth]]
+[[Neuroplasticity]], [[Depression]], [[BDNF]], [[Purpose]], [[Glymphatic system]], [[Intermittent fasting]], [[Sleep]], [[Hippocampus]], [[Alcohol]], [[Sedentary behavior]], [[Dementia]], [[Meditation]], [[Self-narrative]], [[Negativity bias]], [[Personal growth]]

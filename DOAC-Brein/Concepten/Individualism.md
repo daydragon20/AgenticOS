@@ -28,4 +28,4 @@ afleveringen: 6
 - Moderne samenlevingen zijn individualistischer: vrouwen zijn niet meer financieel afhankelijk van huwelijk, vriendinnen en gekozen familie zijn vaak de kernrelaties en romantische of ouderlijke liefde krijgt minder prioriteit. Machin verwacht dat het huwelijk blijft bestaan als ritueel. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `11:16`
 
 ## Verwant
-[[Leadership]], [[Loneliness]], [[Communication]], [[Mental health]], [[Conflict resolution]], [[Storytelling]], [[Trauma]], [[Career]], [[Social connection]], [[Self-esteem]], [[Parenting]], [[Addiction]], [[Perfectionism]], [[Monogamy]], [[Remote work]]
+[[Leadership]], [[Loneliness]], [[Mental health]], [[Communication]], [[Conflict resolution]], [[Parenting]], [[Career]], [[Social connection]], [[Storytelling]], [[Trauma]], [[Self-esteem]], [[Perfectionism]], [[Addiction]], [[Jealousy]], [[Remote work]]

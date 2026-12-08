@@ -16,4 +16,4 @@ afleveringen: 1
 - Een PR-bedrijf met 85% kleine ondernemers vond dat 15% (startups die fondsen wilden ophalen) de duurste pakketten kocht en bleef. Door alleen daarop te richten, konden de prijzen 10x omhoog en stegen de responspercentages. — [[0235 - The Man That Makes Millionaires How To Turn $1,000 Into $100 Million! Ale]] `01:23:32`
 
 ## Verwant
-[[Hedonic adaptation]], [[Market selection]], [[Impulse control]], [[Value equation]], [[Sales]], [[Offer]], [[Autonomy]], [[Skill stacking]], [[Input-output thinking]], [[Finite and infinite games]], [[Expectation]], [[Deliberate practice]], [[Capital]], [[Leverage]], [[Negative motivation]]
+[[Market selection]], [[Finite and infinite games]], [[Capital]], [[Skill stacking]], [[Input-output thinking]], [[Impulse control]], [[Leverage]], [[Autonomy]], [[Negative motivation]], [[Sales]], [[Hedonic adaptation]], [[Empathy]], [[Expectation]], [[Value equation]], [[Resilience]]

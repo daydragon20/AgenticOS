@@ -200,3 +200,11 @@ MrBeast legt uit hoe extreme obsessie, hoge risicotolerantie en jarenlang doorze
 
 ## Concepten
 [[Obsession]], [[Perseverance]], [[Risk tolerance]], [[Virality]], [[Hiring]], [[Company culture]], [[Scaling a business]], [[Online criticism]], [[Mental health]], [[Burnout]], [[Experimentation]], [[After-action review]], [[Ethical sourcing]], [[Child labor]], [[Attention to detail]], [[First principles thinking]], [[Mentorship]], [[Crohn's disease]], [[Relationships]], [[Opportunity cost]], [[Environment]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Zwakste pijler eerst]] *(4 afl.)*
+- [[Moeilijke originele ideeën opzoeken]] *(3 afl.)*
+- [[Team voor de lange termijn]] *(2 afl.)*
+- [[Overbelasting en vermoeidheid]] *(2 afl.)*
+- [[Ongemak als signaal herformuleren]] *(2 afl.)*
+- [[Omgeving waar je schaars bent]] *(2 afl.)*

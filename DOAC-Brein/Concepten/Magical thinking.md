@@ -13,4 +13,4 @@ afleveringen: 1
 - Magisch denken is denken voorbij het voor de hand liggende: geloven dat je dingen kunt waar je onvoldoende voor gekwalificeerd bent omdat niemand ooit gekwalificeerd is. — [[0239 - NastyGal Founder I Was A Stripper! A Shoplifter! Then Built A $400m Busin]] `1:31:13`
 
 ## Verwant
-[[Depression]], [[Pre-existing condition]], [[Leadership]], [[ADHD]], [[Rebellion]], [[Angel investing]], [[Founder-market fit]], [[Marketing]], [[Authority]], [[Hiring]], [[Valuation]], [[Self-criticism]], [[Venture capital]], [[Failure]], [[First principles thinking]]
+[[Leadership]], [[Valuation]], [[Imposter syndrome]], [[Product validation]], [[Self-criticism]], [[Reverse engineering]], [[Imposter advantage]], [[Product-market fit]], [[Failure]], [[Brand]], [[Venture capital]], [[Pre-existing condition]], [[ADHD]], [[Authority]], [[Resilience]]

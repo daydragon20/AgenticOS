@@ -16,4 +16,4 @@ afleveringen: 1
 - Er is nog veel onderwijs nodig over consent; sommige meisjes verwachten op de universiteit aangerand te worden, en mannen zijn vaak naïef over wat consent betekent. — [[0100 - Ann Summers CEO The Heartbreaking Story Of One Of Britain’s Richest Women]] `28:01`
 
 ## Verwant
-[[Sexual abuse]], [[Comfort zone]], [[Financial independence]], [[Female empowerment]], [[Purpose]], [[Customer feedback]], [[Trauma]], [[Courage]], [[Networking]], [[Trust]], [[Childhood trauma]], [[IVF]], [[Forgiveness]], [[Leadership]], [[Optimism bias]]
+[[Parenting]], [[Courage]], [[Child protection]], [[Passion]], [[Emotional support]], [[Shyness]], [[Trust]], [[Financial independence]], [[Optimism bias]], [[Public speaking]], [[Leadership]], [[Innovation]], [[Customer feedback]], [[Naivety as advantage]], [[Sexual abuse]]

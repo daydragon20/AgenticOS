@@ -12,4 +12,4 @@ afleveringen: 1
 - Mike Barton (korpschef Durham) wil dat elke agent-in-spe een jaar een bedrijf start, en generaal Stanley McChrystal duwde beslissingsbevoegdheid in Irak naar beneden, wat de snelheid en het succes van operaties tegen al-Qaida verhoogde. Passieve ketens zonder initiatief zijn minder effectief. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:12:55`
 
 ## Verwant
-[[Hedonic adaptation]], [[Conformity]], [[Initiative]], [[Wisdom of the crowd]], [[Echo chamber]], [[Habit]], [[Personal brand]], [[Meaning]], [[Complacency]], [[Career]], [[Hierarchy]], [[Social connection]], [[Skill acquisition]], [[Proactivity]], [[Fame]]
+[[Parenting]], [[Complex problems]], [[Skill acquisition]], [[Habit]], [[Career]], [[Meaning]], [[Disruption]], [[Bias]], [[Collective intelligence]], [[Hypothesis testing]], [[Motivation]], [[Leadership]], [[Public speaking]], [[Innovation]], [[Social connection]]

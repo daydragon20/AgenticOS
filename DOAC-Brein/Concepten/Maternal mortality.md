@@ -14,4 +14,4 @@ afleveringen: 1
 - Een doula (Mars) herinnerde haar eraan dat ze zelf ook in de statistiek zat; het programma ging niet over haar maar over de vrouwen die haar hun verhaal toevertrouwden, dus zette ze door. — [[0118 - Rochelle Humes Learning To Be At Peace With Uncertainty]] `01:01:27`
 
 ## Verwant
-[[Control]], [[Nuance]], [[Acceptance]], [[Purpose]], [[Priorities]], [[Career]], [[Procrastination]], [[Trust]], [[Childhood]], [[Security]], [[Colorism]], [[Self-acceptance]], [[Authenticity]], [[Fame]], [[Composure]]
+[[Parenting]], [[Ambition]], [[Childhood]], [[Career]], [[Passion]], [[Boundaries]], [[Branding]], [[Money]], [[Security]], [[Trust]], [[Honesty]], [[Teamwork]], [[Gender double standard]], [[Self-acceptance]], [[Purpose]]

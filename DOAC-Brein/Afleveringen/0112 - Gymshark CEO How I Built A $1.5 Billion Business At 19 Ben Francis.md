@@ -208,3 +208,17 @@ Ben Francis legt uit hoe hij Gymshark groeide door veel vragen te stellen, zich 
 
 ## Concepten
 [[Self-awareness]], [[360 feedback]], [[Public speaking]], [[Founder-led company]], [[Hiring]], [[Strengths]], [[Delegation]], [[Glass box CEO]], [[Resilience]], [[Failure]], [[Cancel culture]], [[Bootstrapping]], [[Company culture]], [[Remote work]], [[Brand]], [[Direct-to-consumer]], [[Work-life balance]], [[Masculinity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Beter dan jij aannemen (2)]] *(8 afl.)*
+- [[Bouwen op je sterktes]] *(5 afl.)*
+- [[Er echt zijn voor kinderen]] *(5 afl.)*
+- [[Luisteren naar naasten]] *(4 afl.)*
+- [[Niet roekeloos ondernemen]] *(3 afl.)*
+- [[Glass box en black box]] *(4 afl.)*
+- [[Werk hard en slim]] *(2 afl.)*
+- [[Veel oefenen voor publiek]] *(3 afl.)*
+- [[Niet impulsief opzeggen]] *(3 afl.)*
+- [[Zwaktes aanpakken en dekken]] *(2 afl.)*
+- [[Falen niet vrezen]] *(2 afl.)*
+- [[Succes maakt blind]] *(2 afl.)*

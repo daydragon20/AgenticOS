@@ -29,4 +29,4 @@ afleveringen: 3
 - **Impulsief of emotioneel eten onderbreken**: Benoem het patroon hardop bij de aanleiding, bijvoorbeeld na een zware werkdag → Plak een briefje bij de snoepkast: heb ik honger of ben ik overstuur? → Plaats een kleine barriere, zoals een slot dat je moet openen → Kijk achteraf wat de aanleiding was en bedenk een extra barriere — [[0333 - The Calories Expert Health Experts Are Wrong About Calories! The Surprisi]] `15:16`
 
 ## Verwant
-[[Self-worth]], [[Exercise]], [[Motivation]], [[Control]], [[Depression]], [[Working-class background]], [[Childhood trauma]], [[Body image]], [[Emotional suppression]], [[Guilt]], [[Fame]], [[Authenticity]], [[Social comparison]], [[Parenting]], [[Therapy]]
+[[Self-worth]], [[Exercise]], [[Motivation]], [[Parenting]], [[Eating disorder]], [[Divorce]], [[Social comparison]], [[Emotional suppression]], [[Childhood trauma]], [[Authenticity]], [[Fame]], [[Body image]], [[Therapy]], [[Control]], [[Perfectionism]]

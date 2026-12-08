@@ -1,13 +1,14 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Male fertility
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zaadkwaliteit en testosteron als venster op de algehele gezondheid; vruchtbaarheid is een teamsport van beide partners. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]]
+- Sperma-aantal en -kwaliteit dalen sinds 1973; microplastics en toxines spelen mee, maar metabole ziekte is de belangrijkste beïnvloedbare factor. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]]
 
 ## Advies
 - **Laat een volledige vruchtbaarheidscheck doen en laat ook je partner testen.** — Bij ongeveer de helft van onvruchtbare stellen speelt de man mee; vruchtbaarheid is een teamsport. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `37:53`
@@ -25,9 +26,12 @@ afleveringen: 1
 - Een vruchtbaarheidsconsult is vaak het eerste doktersbezoek van een man; het is dus een kans om bloeddruk, bloedsuiker en cholesterol te laten controleren. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:18:20`
 - Er is nog geen door de FDA goedgekeurde therapie voor mannelijke onvruchtbaarheid, terwijl de problemen toenemen. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:25:04`
 - Zaadkwaliteit kan een barometer zijn voor algehele gezondheid; vaders worden ouder met meer comorbiditeit (hoge bloeddruk, hoge vetten, obesitas) wat mogelijk transgenerationele effecten op kinderen heeft. Het risico is klein. — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `1:26:05`
+- Een jonge man met obesitas en laag sperma-aantal vermenigvuldigde zijn aantal tien keer en kwam in het normale bereik na 100 lb afvallen met tirzepatide, training en voeding. Tatem ziet de metabole ziekte als de echte oorzaak, niet de hormoonbalans die slechts het symptoom is. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `22:16`
+- Het sperma-aantal en de kwaliteit zijn sinds 1973 gedaald; dat is volgens Tatem echt en niet alleen een meetverschil. Leidende oorzaken zijn microplastics en toxines, maar de grootste beïnvloedbare factor is insulineresistentie en obesitas. ⚠️ — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `1:08:59`
+- Metabole ziekte is de grootste boosdoener van de gezondheidszorg: hartziekte, slechte doorbloeding, erectiestoornissen en kanker hangen ermee samen. Vroeg GLP-1-peptiden voor beginnend overgewicht kan dit mogelijk voorkomen. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `1:10:01`
 
 ## Protocollen
 - **Standaard mannelijke vruchtbaarheidsevaluatie**: Bespreek leefstijl: sauna, hot tub, beweging, medicatie, operaties en medische aandoeningen → Lichamelijk onderzoek van de teelballen en omliggende structuren → Zaadanalyse: volume, aantal, beweeglijkheid en vorm → Hormoontest: testosteron en de aansturende hormonen van de voortplantingsas → Partner laten onderzoeken (vruchtbaarheid is een teamsport) → Behandel gevonden oorzaken (varicocele, bloeddruk, medicatie, gewicht) en meet opnieuw na ongeveer 2-3 maanden — [[0349 - The Fertility Expert Delaying Having Kids Is Impacting Your Future Childr]] `37:53`
 
 ## Verwant
-[[Alcohol]], [[Endocrine disruptor]], [[Testosterone]], [[Antioxidants]], [[Erectile dysfunction]], [[Sperm count]], [[Prostate cancer]], [[Obesity]], [[Heat exposure]], [[Paternal age]], [[Microplastics]], [[Peyronie's disease]], [[Pelvic floor]], [[Testosterone replacement therapy]], [[Sleep]]
+[[Testosterone]], [[GLP-1]], [[Erectile dysfunction]], [[Sleep]], [[Microplastics]], [[Replacement rate]], [[Paternal age]], [[Testosterone replacement therapy]], [[Peyronie's disease]], [[Prostate cancer]], [[Antioxidants]], [[Alcohol]], [[Exercise]], [[Sperm count]], [[Testicular cancer]]

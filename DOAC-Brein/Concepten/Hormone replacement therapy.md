@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 14
 ---
 # Hormone replacement therapy
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - HRT kan oestrogeen, progesteron en testosteron omvatten; zij voelde zich er weer zichzelf door. — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]]
@@ -19,6 +19,7 @@ afleveringen: 13
 - Testosteron en oestrogeen activeren NO-productie, zolang het enzym functioneel is. — [[0461 - The Silenced Scientist The Cure For Alzheimer's Already Exists! Doctors A]]
 - HRT/TRT alleen bij symptomen en een trend over tijd, in overleg met een arts; eerst leefstijl. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
 - Estradiol (meestal pleister), progesteron en soms testosteron in lage doses; gezien als bouwsteen naast leefstijl. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
+- Hormoontherapie als steun en signaal; geen bewijs uit grote RCT's dat het dementie voorkomt, wel mogelijk risicoverlaging tot 30%. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
 - Helpt bij slaap, stemming en opvliegers, maar gaat niet voor je trainen; combineren met leefstijl. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 
 ## Advies
@@ -31,6 +32,7 @@ afleveringen: 13
 - **Bespreek HRT met een arts als je overgangsklachten hebt.** — Bewijs voor symptoomverlichting is sterk; mogelijk gunstig voor bloeddruk, cholesterol en buikvet. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:51:40`
 - **Beslis over HRT of testosteron pas bij symptomen en op basis van een trend.** — Een enkele test kan misleidend zijn en leefstijl herstelt vaak waarden. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `39:31`
 - **Begin vroeg met preventie in perimenopauze (35 tot 45): lage dosis estrogeen overwegen, krachttraining, eiwit, slaap.** — Dit is het venster voor preventie van botverlies, spierverlies, hart en brein. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:15:24`
+- **Bespreek hormoontherapie met je arts vanaf ± 40 jaar.** — Vermindert opvliegers en slaapverstoring en ondersteunt spier en bot; mogelijk tot 30% lager Alzheimer-risico. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `49:49`
 
 ## Inzichten
 - Menopauze kan vrouwen met topcarrières doen stoppen door angst, lage eigenwaarde en hersenmist. Een hedgefondsvriendin nam testosteron om haar baan niet kwijt te raken; vrouwen hebben testosteron nodig dat daalt in de midlife. ⚠️ — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]] `56:08`
@@ -64,6 +66,8 @@ afleveringen: 13
 - Slechts ± 4% van de in aanmerking komende vrouwen gebruikt FDA-goedgekeurde hormoontherapie (VS, 2023). ⚠️ — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:16:26`
 - Vaginaal estrogeen in lage dosis is niet systemisch, beïnvloedt het borstkankerrisico niet, helpt tegen chronische urineweginfecties en tegen verzakking en is op elke leeftijd bruikbaar. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:27:24`
 - Testosteron bij vrouwen kan verlangen, initiatief en vermoedelijk spier- en botbehoud verbeteren; vrouwen met van nature hogere testosteron hebben minder broosheid op latere leeftijd. ⚠️ — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:21:41`
+- Hormoontherapie: geen grote RCT's die bewijzen dat het dementie voorkomt (gast is 'Zwitserland'), maar het is gelinkt aan tot 30% minder Alzheimer. Waarschijnlijk niet door oestrogeen alleen maar doordat het opvliegers en nachtzweten stopt, slaap herstelt en spier en bot ondersteunt. ⚠️ — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `47:16`
+- Het Women's Health Initiative joeg vrouwen weg van hormoontherapie uit angst voor borstkanker: gebruik zakte van 40% naar 4%. Het hartrisico van vrouwen verdrievoudigt rond de overgang. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `50:20`
 - Medicijnen, ook hormoontherapie, worden vaak met voordelen gekoppeld en bijwerkingen ontkend; hormonen helpen slaap, stemming en opvliegers maar gaan niet voor je trainen of grenzen stellen. Combineer menopauzale hormoontherapie met leefstijl. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `1:22:07`
 
 ## Protocollen
@@ -71,4 +75,4 @@ afleveringen: 13
 - **Hormoonsteun in de overgang (voorbeeld van Vonda Wright)**: Estradiol via een pleister (twee keer per week) → Extra half milligram oraal estradiol 's nachts als pleisterabsorptie laag is → Orale micronized progesteron wegens baarmoeder → Testosteron in lage dosis (gel) → Combineer met krachttraining, cardio, eiwit en slaap — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:18:33`
 
 ## Verwant
-[[Menopause]], [[Insulin resistance]], [[Estrogen]], [[Sleep]], [[Testosterone]], [[Perimenopause]], [[Intermittent fasting]], [[Vitamin D]], [[Cortisol]], [[Protein]], [[Alcohol]], [[Trauma]], [[Communication]], [[Happiness]], [[Menstrual cycle]]
+[[Menopause]], [[Estrogen]], [[Insulin resistance]], [[Sleep]], [[Testosterone]], [[Vitamin D]], [[Intermittent fasting]], [[Cortisol]], [[Perimenopause]], [[Resistance training]], [[Dopamine]], [[Circadian rhythm]], [[Creatine]], [[Protein]], [[Alzheimer's disease]]

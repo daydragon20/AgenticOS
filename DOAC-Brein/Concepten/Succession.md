@@ -29,4 +29,4 @@ afleveringen: 4
 - De uitgaven van Liverpool zijn niet exceptioneel verrassend: verandering kost tijd en iedereen moet zich aanpassen; je kunt geen geld uitgeven en automatisch kampioen worden. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:26:36`
 
 ## Verwant
-[[Leadership]], [[Resilience]], [[Career]], [[Work-life balance]], [[Persistence]], [[Decision making]], [[Hiring]], [[Discipline]], [[Team culture]], [[Due diligence]], [[Authenticity]], [[Communication]], [[Attachment style]], [[Self-care]], [[Sacrifice]]
+[[Leadership]], [[Resilience]], [[Career]], [[Persistence]], [[Work-life balance]], [[Decision making]], [[Discipline]], [[Due diligence]], [[Team culture]], [[Hiring]], [[Authenticity]], [[Communication]], [[Mental health stigma]], [[Courage]], [[Parenting]]

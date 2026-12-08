@@ -30,4 +30,4 @@ afleveringen: 2
 - **Initiatief wisselen bij ongelijke drive**: Zeg dat je ook de sexy partner wilt zijn. → Vraag je partner even niet te initiëren. → Initieer duidelijk en niet te subtiel. → Wissel rollen (dominant en onderdanig) voor meer variatie. — [[0247 - The No.1 Sex Expert How To Have Great Sex EVERY Time! (And Fix Bad Sex) -]] `53:50`
 
 ## Verwant
-[[Monogamy]], [[Spontaneous desire]], [[Communication]], [[Orgasm gap]], [[Responsive desire]], [[Compliment sandwich]], [[Dopamine]], [[Consent]], [[Relationship]], [[Body image]], [[Honeymoon phase]], [[Sexual confidence]], [[Otherness]], [[Porn]], [[Sex drive]]
+[[Spontaneous desire]], [[Orgasm gap]], [[Monogamy]], [[Communication]], [[Responsive desire]], [[Parenting]], [[Infidelity]], [[Performance anxiety]], [[Childhood experiences]], [[Menopause]], [[Sensate focus]], [[Otherness]], [[Honeymoon phase]], [[Vibrator]], [[Consent]]

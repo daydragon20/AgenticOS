@@ -21,4 +21,4 @@ afleveringen: 1
 - **Opbouw van stappen bij chronische hielpijn**: Meet de basislijn aan stappen en stel geen angstlimiet in. → Begin met 5 minuten wandelen (circa 500 stappen), enkele keren per dag. → Bouw geleidelijk op richting 5000 en 7500 stappen per dag. → Versterk intussen de voet en zorg voor passende schoenen; houd wekelijks drie goede dingen bij. — [[0476 - Your Toes Can Predict If You'll Die Early And Heres's How To Fix Your Pla]] `15:59`
 
 ## Verwant
-[[Step count]], [[Depression]], [[Zero drop]], [[Soleus]], [[Cushioning]], [[Progressive overload]], [[Proprioception]], [[Orthotics]], [[Foot strength]], [[Hallux rigidus]], [[Morton's neuroma]], [[Walking]], [[Plyometrics]], [[Dementia]], [[Plantar fasciitis]]
+[[Ankle mobility]], [[Cushioning]], [[Morton's neuroma]], [[Soleus]], [[Big toe mobility]], [[Zero drop]], [[Kinetic chain]], [[Plantar fasciitis]], [[Step count]], [[Walking]], [[Foot strength]], [[Bunion]], [[Hallux rigidus]], [[Toe box]], [[Orthotics]]

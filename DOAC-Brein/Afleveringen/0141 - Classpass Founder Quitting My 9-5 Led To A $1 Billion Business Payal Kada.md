@@ -207,3 +207,13 @@ Een leven dat je leeft naar de verwachtingen van anderen (dokter, advocaat, trou
 
 ## Concepten
 [[Purpose]], [[Expectations]], [[Conformity vs rebellion]], [[Product-market fit]], [[Mission obsession]], [[Vanity metrics]], [[Failure]], [[Community]], [[Confidence]], [[Reputation]], [[Financial runway]], [[Goal setting]], [[Delegation]], [[Loneliness]], [[Therapy]], [[Subscription model]], [[Customer discovery]], [[Risk taking]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Zoek nieuwe dingen op]] *(9 afl.)*
+- [[Zelfvertrouwen in kleine stappen]] *(5 afl.)*
+- [[Eigen waarom onderzoeken]] *(4 afl.)*
+- [[Ongemak bij werk dat ertoe doet]] *(2 afl.)*
+- [[Doelen uit je prioriteiten]] *(2 afl.)*
+- [[Nieuwe gemeenschap zoeken]] *(2 afl.)*
+- [[Snel naar echte klanten]] *(2 afl.)*
+- [[CEO-rol uit handen geven]] *(2 afl.)*

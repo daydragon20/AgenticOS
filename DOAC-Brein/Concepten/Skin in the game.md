@@ -16,4 +16,4 @@ afleveringen: 1
 - Iedereen zou eigendom moeten hebben maar niet iedereen wil oprichter zijn; geef 'skin in the game', ook aan assistenten, via carry of omzet. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `1:21:42`
 
 ## Verwant
-[[Sales]], [[Who not how]], [[Personal P&L review]], [[Boring business]], [[Networking]], [[Delayed gratification]], [[Leadership]], [[Ownership]], [[Business acquisition]], [[A players]], [[Mentorship]], [[Sweat equity]], [[Seller financing]], [[Compound interest]], [[Social comparison]]
+[[Compound interest]], [[Mentorship]], [[Outbound sales]], [[Motivated seller]], [[Leadership]], [[Divorce]], [[Sweat equity]], [[Business acquisition]], [[Social comparison]], [[Ownership]], [[Goal setting]], [[Deal structuring]], [[Who not how]], [[Boring business]], [[Sales]]

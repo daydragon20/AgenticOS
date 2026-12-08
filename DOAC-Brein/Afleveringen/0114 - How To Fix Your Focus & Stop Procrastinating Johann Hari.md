@@ -206,3 +206,17 @@ Hari stelt dat we een echte aandachtscrisis hebben, die niet komt door persoonli
 
 ## Concepten
 [[Attention]], [[Attention crisis]], [[Flow state]], [[Pre-commitment]], [[Task switching]], [[Surveillance capitalism]], [[Attention economy]], [[Social media]], [[Algorithm]], [[Negativity bias]], [[Sleep]], [[Local sleep]], [[Four-day work week]], [[Reading]], [[Screen inferiority]], [[Nutrition]], [[Ultra-processed food]], [[Play]], [[Exercise]], [[Business model]], [[Mindfulness]], [[Collective action]], [[Anger]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Telefoon buiten de slaapkamer]] *(7 afl.)*
+- [[Gevolgen van slaaptekort]] *(7 afl.)*
+- [[Algoritmes belonen woede]] *(4 afl.)*
+- [[Overwerken en onderbrekingen stoppen]] *(2 afl.)*
+- [[Laat kinderen vrij spelen en bewegen]] *(3 afl.)*
+- [[Multitasken kost fouten]] *(3 afl.)*
+- [[Telefoon uit de slaapkamer]] *(3 afl.)*
+- [[Pre-commitment]] *(2 afl.)*
+- [[Bewust media kiezen]] *(2 afl.)*
+- [[Vierdaagse werkweek]] *(2 afl.)*
+- [[Eet wat voorouders aten]] *(2 afl.)*
+- [[Barrières tegen verleiding]] *(2 afl.)*

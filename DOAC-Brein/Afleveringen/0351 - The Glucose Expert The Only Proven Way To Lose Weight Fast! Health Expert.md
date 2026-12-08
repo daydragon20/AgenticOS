@@ -203,3 +203,18 @@ Lustig stelt dat calorieen niet het probleem zijn: de toxiciteit van fructose (d
 
 ## Concepten
 [[Fructose]], [[Glucose]], [[Insulin resistance]], [[Insulin]], [[Leptin]], [[Dopamine]], [[Serotonin]], [[Addiction]], [[Mitochondria]], [[Fatty liver]], [[Visceral fat]], [[Microbiome]], [[Fiber]], [[Short-chain fatty acids]], [[Ultra-processed food]], [[Added sugar]], [[Artificial sweeteners]], [[Obesogens]], [[Endocrine disruptors]], [[Metabolic syndrome]], [[Calorie]], [[Corporate interference]], [[Amygdala]], [[Cortisol]], [[Free will]], [[Omega-3]], [[Metabolic Matrix]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eet fruit, drink geen sap]] *(12 afl.)*
+- [[Suiker weglaten]] *(9 afl.)*
+- [[Geen sap en suikerig ontbijt]] *(8 afl.)*
+- [[Dagelijkse eiwit- en vezeldoelen]] *(9 afl.)*
+- [[Wat je bij vetverlies laat]] *(4 afl.)*
+- [[Dagelijkse limiet toegevoegde suiker]] *(6 afl.)*
+- [[Echt voedsel eten]] *(3 afl.)*
+- [[Diabetes en koolhydraten verlagen]] *(3 afl.)*
+- [[Metabolic Matrix voor voedsel]] *(2 afl.)*
+- [[Echt contact boven digitaal]] *(2 afl.)*
+- [[BPA, ftalaten en teflon]] *(2 afl.)*
+- [[Plezier versus geluk]] *(2 afl.)*
+- [[Labels niet vertrouwen]] *(2 afl.)*

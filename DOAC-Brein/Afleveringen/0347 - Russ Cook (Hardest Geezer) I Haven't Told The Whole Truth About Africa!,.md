@@ -162,3 +162,13 @@ Russ Cook vertelt hoe hij van een rebelse tiener met gokverslaving, drankcultuur
 
 ## Concepten
 [[Resilience]], [[Responsibility]], [[Sense of progress]], [[Gambling addiction]], [[Rock bottom]], [[Role model]], [[Avoidant attachment]], [[Emotional suppression]], [[Family relationships]], [[Teamwork]], [[Leadership]], [[Risk taking]], [[Networking]], [[Fear]], [[Fame]], [[Routine]], [[Normality]], [[Ultra running]], [[Mental health]], [[Gratitude]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Verantwoordelijkheid boven slachtofferschap]] *(15 afl.)*
+- [[Gevoelens delen met naasten]] *(4 afl.)*
+- [[Wat is het ergste dat kan gebeuren]] *(4 afl.)*
+- [[Rust plannen voor uitputting]] *(3 afl.)*
+- [[Zeg het voor het te laat is]] *(3 afl.)*
+- [[Stap voor stap naar marathon]] *(3 afl.)*
+- [[Langeafstandsrelatie dagelijks bellen]] *(2 afl.)*
+- [[Gedreven of meegesleept]] *(2 afl.)*

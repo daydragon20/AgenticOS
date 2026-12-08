@@ -36,4 +36,4 @@ afleveringen: 4
 - **Craving-visualisatie**: Stel je voor dat je drinkt tot verzadiging → Visualiseer de uren daarna: slechte indruk, junkfood 's nachts, kater, geen training → Vraag wat het je oplevert en keer terug naar je doel — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:46:04`
 
 ## Verwant
-[[Accountability]], [[Happiness]], [[Resilience]], [[Representation]], [[Sobriety]], [[Therapy]], [[Attachment style]], [[Nuance]], [[Vulnerability]], [[Locus of control]], [[Trauma]], [[Fear of success]], [[Love languages]], [[Victimhood]], [[Personal responsibility]]
+[[Accountability]], [[Representation]], [[Resilience]], [[Happiness]], [[Sobriety]], [[Therapy]], [[Intimacy]], [[Attachment style]], [[Honesty]], [[Self-awareness]], [[Vulnerability]], [[Fear of success]], [[Healing]], [[Regret]], [[Tantric sex]]

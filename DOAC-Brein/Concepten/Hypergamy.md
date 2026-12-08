@@ -34,4 +34,4 @@ afleveringen: 8
 - Ongeveer 75% van de vrouwen vindt economische levensvatbaarheid belangrijk, tegen 25% van de mannen; 50-80% van de vrouwen zou geen man kiezen die korter is dan zij (Chris Williamson 'high heels effect'). Galloway verklaart dit instinctief. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `31:12`
 
 ## Verwant
-[[Loneliness]], [[Pornography]], [[Marriage]], [[Communication]], [[Attraction]], [[Dating apps]], [[Habit formation]], [[Motivation]], [[Relationships]], [[Parenting]], [[Addiction]], [[Resilience]], [[Narcissism]], [[Authenticity]], [[Social skills]]
+[[Loneliness]], [[Pornography]], [[Marriage]], [[Communication]], [[Attraction]], [[Motivation]], [[Relationships]], [[Dating apps]], [[Habit formation]], [[Parenting]], [[Resilience]], [[Addiction]], [[Narcissism]], [[Discipline]], [[Social skills]]

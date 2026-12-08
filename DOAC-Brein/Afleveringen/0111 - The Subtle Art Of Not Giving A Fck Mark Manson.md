@@ -187,3 +187,25 @@ Mark Manson legt uit dat hoogtepunten (geld, seks, status, reizen) geen geluk zi
 
 ## Concepten
 [[Hedonic adaptation]], [[Geluk]], [[Personal responsibility]], [[Waarom-vraag]], [[Self-esteem]], [[Vulnerability]], [[Honesty]], [[Generosity]], [[Community]], [[Anxiety]], [[Expectations]], [[Existential crisis]], [[Kantiaanse ethiek]], [[Identity]], [[Boundaries]], [[Hustle culture]], [[Victimhood]], [[Status]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerst aan jezelf werken]] *(8 afl.)*
+- [[Onzekerheid niet op partner afschuiven]] *(4 afl.)*
+- [[Geluksvergelijking werkelijkheid min verwachting]] *(6 afl.)*
+- [[Geld uitgeven aan anderen]] *(4 afl.)*
+- [[Vaste vriendengroep]] *(5 afl.)*
+- [[Eerst zelf onderzoeken]] *(4 afl.)*
+- [[Volmondig ja of nee]] *(2 afl.)*
+- [[Eerlijke klankborden zoeken]] *(3 afl.)*
+- [[Verantwoordelijkheid is geen schuld]] *(3 afl.)*
+- [[Waarom doe ik dit]] *(2 afl.)*
+- [[Slachtofferverhaal loslaten]] *(2 afl.)*
+- [[Bewust kiezen waarop je focust]] *(2 afl.)*
+- [[Angst onderdrukken of verlagen]] *(2 afl.)*
+- [[Emotiebeheer als vaardigheid]] *(2 afl.)*
+- [[Diepere problemen aanpakken]] *(2 afl.)*
+- [[Highs zijn geen geluk]] *(2 afl.)*
+- [[Verliefdheid is geen bewijs]] *(2 afl.)*
+- [[Misleidende marketing]] *(2 afl.)*
+- [[Betrokken, niet onder de indruk]] *(2 afl.)*
+- [[Snel succes en leegte]] *(2 afl.)*

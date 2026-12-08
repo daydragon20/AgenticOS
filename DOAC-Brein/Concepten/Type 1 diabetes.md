@@ -20,4 +20,4 @@ afleveringen: 1
 - Een analyse bij meer dan 46.000 mensen met type 1 toonde dat in ruim 70% van de meldingen met zeer koolhydraatarm eten de glucose volledig te normaliseren was. ⚠️ — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `37:25`
 
 ## Verwant
-[[Individual variability]], [[Dopamine]], [[Ketone bodies]], [[Metabolic health]], [[Exercise]], [[Insulin resistance]], [[Muscle mass]], [[HbA1c]], [[Obesity]], [[Ultra-processed food]], [[Alzheimer's disease]], [[Cognition]], [[Exogenous ketones]], [[Fat oxidation]], [[Type 2 diabetes]]
+[[HbA1c]], [[Cognition]], [[Individual variability]], [[Cardiovascular disease]], [[Insulin resistance]], [[Muscle mass]], [[Metabolic health]], [[GLP-1]], [[Fat oxidation]], [[Fasting]], [[Dopamine]], [[Insulin]], [[Glucose]], [[Alzheimer's disease]], [[Exogenous ketones]]

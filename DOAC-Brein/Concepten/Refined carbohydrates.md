@@ -18,4 +18,4 @@ afleveringen: 2
 - Voedsel kan stress veroorzaken en stress kan eten uitlokken: bij gezonde tienerjongens verviervoudigde adrenaline 4 tot 5 uur na gesuikerde cola, bij suikervrije cola niet. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:11:08`
 
 ## Verwant
-[[Insulin resistance]], [[ADHD]], [[Anxiety]], [[Cortisol]], [[Breathwork]], [[Social isolation]], [[Toxins]], [[Blue zones]], [[Sodium]], [[Biomarkers]], [[Strength training]], [[Purpose]], [[Habit]], [[Testosterone]], [[MTHFR]]
+[[Insulin resistance]], [[ADHD]], [[Anxiety]], [[Cortisol]], [[Sodium]], [[Catecholamine]], [[Habit]], [[Glycemic profile]], [[Omega-3]], [[SHBG]], [[Toxins]], [[Homocysteine]], [[Loneliness]], [[Inflammation]], [[Testosterone]]

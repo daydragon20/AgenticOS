@@ -12,4 +12,4 @@ afleveringen: 1
 - In haar worm-onderzoek (C. elegans) verdubbelde het verlagen van insulinesignalering de levensduur van ± 15 naar 30 dagen, en de wormen waren ook gezonder. Dat leidde tot haar focus op wat leefstijl (suiker) met die route doet. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `55:58`
 
 ## Verwant
-[[Vitamin K]], [[Lifespan]], [[DNA damage]], [[Sulforaphane]], [[Muscle protein synthesis]], [[Amyloid]], [[Veganism]], [[BDNF]], [[Growth hormone]], [[Mitochondria]], [[Lactate]], [[Cognition]], [[Multivitamin]], [[Glutathione]], [[Ketosis]]
+[[APOE4]], [[Sauna]], [[Veganism]], [[Traumatic brain injury]], [[Mitophagy]], [[DNA damage]], [[Bisphenol A]], [[Folate]], [[Causation]], [[Mitochondria]], [[Pregnancy]], [[Pesticides]], [[Neuroplasticity]], [[Beta-hydroxybutyrate]], [[Resistance training]]

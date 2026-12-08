@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Perimenopause
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Overgangsfase vanaf ongeveer 40 met schommelend estrogeen en dalend progesteron; hersenen moeten herkalibreren. — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]]
@@ -13,6 +13,7 @@ afleveringen: 7
 - Jaren van wisselende oestrogeen/progesteron voor de menopauze (vanaf ongeveer 35 tot gemiddeld 52), met slaap-, stemming-, lichaamssamenstelling- en cholesterolveranderingen. — [[0426 - The Exercise & Nutrition Scientist The Truth About Exercising On Your Per]]
 - Overgangsfase die typisch tussen 35 en 45 begint, met sterk schommelende hormonen en 100+ mogelijke symptomen. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
 - Overgangsfase van gemiddeld 7 tot 10 jaar vóór de menopauze met onvoorspelbare hormonen, vaak al vanaf midden dertig. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
+- Overgangsfase waarin oestrogeen fluctueert; herstel gaat moeilijker en volume versus intensiteit moet bewust gekozen worden. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
 - Overgangsperiode van ongeveer 10 jaar (rond 35-45) waarin hormonen schommelen en klachten beginnen. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 
 ## Advies
@@ -51,6 +52,7 @@ afleveringen: 7
 - Perimenopauze is nauwelijks onderzocht: PubMed geeft ± 1,2 miljoen artikelen voor zwangerschap, ± 99.000 voor menopauze en ± 8.000 voor perimenopauze; er is geen grootschalige studie naar behandeling. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:52:06`
 - Het midden van de overgang is het gevaarlijkst voor de geestelijke gezondheid: +40% mentale klachten en een verdubbeling van SSRI-recepten tijdens de transitie; vroeg in perimenopauze werken hormonen volgens de panelleden beter dan een SSRI, na de menopauze niet meer. ⚠️ — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:58:48`
 - Een lage dosis estradiol via pleister geeft stabiliteit zonder de eisprong te onderdrukken en kan de chaotische schommelingen dempen; menopauze definiëren op 12 maanden zonder menstruatie laat vrouwen onnodig lijden. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `3:01:22`
+- In de vruchtbare jaren kun je met veel wegkomen dankzij hormonen; in perimenopauze en menopauze moet je volume versus intensiteit afwegen en polariseren (echt zwaar en echt laag) omdat herstel zonder oestrogeen-ontstekingsremming moeilijker is. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `12:28`
 - Perimenopauze begint vaak tussen 35 en 45 en duurt ongeveer 10 jaar; symptomen zijn divers (temperatuur, vermoeidheid, geheugen, droge ogen, jeuk, gewrichtspijn, onregelmatige menstruatie, seksuele pijn, UTI's). — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `23:16`
 - Slaapproblemen en angst in de perimenopauze kunnen verband houden met dalend progesteron; sommigen beginnen daarom met progesteron, maar oestrogeen helpt ook en er is geen standaard voor iedereen. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `24:17`
 
@@ -58,4 +60,4 @@ afleveringen: 7
 - **Vijf leefstijlveranderingen na 40 (Menopause Reset)**: Vasten → Voeding cycleren (keto in eerste helft, natuurlijke koolhydraten in tweede helft) → Microbioom verzorgen (bladgroenten, noten, zaden, olijven, chocolade) → Toxische belasting verlagen → Stoppen met rushen: meer rust, meditatie, yoga, vakantie en nee zeggen — [[0256 - The Miracle Doctor EVERYONE should start Fasting right now! (NEW SCIENCE)]] `1:30:35`
 
 ## Verwant
-[[Menopause]], [[Estrogen]], [[Hormone replacement therapy]], [[Insulin resistance]], [[Sleep]], [[Testosterone]], [[Vitamin D]], [[Cortisol]], [[Circadian rhythm]], [[Menstrual cycle]], [[Progesterone]], [[Intermittent fasting]], [[Genitourinary syndrome of menopause]], [[Women's Health Initiative]], [[Gut microbiome]]
+[[Menopause]], [[Estrogen]], [[Insulin resistance]], [[Sleep]], [[Hormone replacement therapy]], [[Vitamin D]], [[Circadian rhythm]], [[Testosterone]], [[Intermittent fasting]], [[Cortisol]], [[Menstrual cycle]], [[Gut microbiome]], [[Muscle mass]], [[Progesterone]], [[Resistance training]]

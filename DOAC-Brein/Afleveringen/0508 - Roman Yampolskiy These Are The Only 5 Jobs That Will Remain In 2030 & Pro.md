@@ -175,3 +175,10 @@ Yampolskiy stelt dat we razendsnel naar AGI en superintelligentie gaan, terwijl 
 
 ## Concepten
 [[AI safety]], [[Superintelligence]], [[Artificial general intelligence]], [[Narrow AI]], [[AI alignment]], [[Technological unemployment]], [[Technological singularity]], [[Black box]], [[Existential risk]], [[Humanoid robot]], [[Simulation hypothesis]], [[Longevity]], [[Longevity escape velocity]], [[Bitcoin]], [[Universal basic income]], [[Religion]], [[Informed consent]], [[Loyalty]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Smalle AI in plaats van superintelligentie]] *(2 afl.)*
+- [[Superintelligentie als meta-oplossing]] *(2 afl.)*
+- [[Loyaliteit en cultuur op werk]] *(2 afl.)*
+- [[Superintelligentie niet uitzetbaar]] *(2 afl.)*
+- [[Omscholen is geen garantie]] *(2 afl.)*

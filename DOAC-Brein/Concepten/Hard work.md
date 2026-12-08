@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 14
 ---
 # Hard work
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 14 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hij kent geen enkel voorbeeld van iemand die zeer succesvol werd zonder hard te werken, ook sporters, chefs en pianisten niet. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]]
@@ -17,6 +17,7 @@ afleveringen: 13
 - Leerde van Will Smith dat je niet de getalenteerdste hoeft te zijn als je het meeste werkt en doorgaat als anderen gaan slapen. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]]
 - Je moet uren maken om goed te worden; later moet je jezelf niet kapotmaken. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]]
 - Randolph noemt hard werken als succesverhaal een mythe; focus op de juiste problemen maakt vrijwel al het verschil. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]]
+- Volgens de gast de belangrijkste leerbare levensvaardigheid: focus, niet ontmoedigd raken door falen en blijven proberen; dit verschilt elite-atleten van niet-elite. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]]
 - Hard werken betreft het bedrijf, jezelf, je relatie en je kinderen; je kunt niet maar half erin zitten. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]]
 
 ## Advies
@@ -33,6 +34,8 @@ afleveringen: 13
 - **Doe het alsof er geen andere optie is in plaats van het te proberen.** — Wie het leeft en erin opgaat wordt gezien als de basketballer of bokser, niet als iemand die het probeert. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `38:07`
 - **Werk harder dan de rest van de kamer.** — Je hoeft niet het getalenteerdst te zijn als je het meeste werkt. — [[0283 - Nick Cannon How I ACCIDENTALLY Built A $1.3 Billion Business & My Ex-Wife]] `20:54`
 - **Kies goed op welke problemen je focust en 'ren niet voor elk vliegtuig'.** — De meeste details beslissen niet de uitkomst; de juiste focus maakt 99% van het verschil. — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `58:37`
+- **Leer hard werken en leer het je kinderen.** — Het is de belangrijkste en leerbare vaardigheid; het voordeel stapelt zich op in de tijd. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `51:28`
+- **Combineer hard werken met bewust gezinstijd.** — Hard werken en flexibiliteit sluiten elkaar niet uit. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `53:02`
 - **Als je een belofte wilt houden, definieer die van tevoren precies.** — Zo kun je woord houden zonder uitzonderingen. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `1:32:48`
 
 ## Inzichten
@@ -71,8 +74,15 @@ afleveringen: 13
 - Geef anderen niet de schuld als het misgaat, vertrouw je instinct en heb een sterke werkethos. — [[0358 - Simon Cowell Opens Up About His Heartbreaking Loss, losing them was the h]] `1:45:39`
 - Hard werken als oorzaak van succes is een mythe of in elk geval niet het belangrijkste. Het is nodig in sommige fasen (jong, geen idee wat je doet, fondsenwerving, overnames), zoals sprinten bij een massale triatlonwaterstart, maar niet permanent. ⚠️ — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `54:54`
 - Rennen voor het vliegtuig maakt zelden verschil: het toestel is vertraagd of al weg. Ondernemers die 's nachts fonts nakijken verliezen de deal niet daarom; die verloren ze weken eerder door ontbrekende fundamenten. Slim kiezen waar je op focust maakt 99% van het verschil. ⚠️ — [[0372 - Former Netflix CEO “They're Lying To You About Hard Work!” Building a $27]] `58:04`
+- De gast zegt dat zijn jeugd (alles verliezen na de revolutie in Iran, zien hoe zijn vader eronder leed) hem een gevoel geeft nooit veilig te zijn; dat drijft hem om te bouwen en nooit iets als vanzelfsprekend te nemen. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `05:13`
+- Een geweldig persoon herken je aan succes, eer, loyaliteit, woord houden en slecht nieuws ook zeggen, plus talent en hard werken. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `19:22`
+- Bij Uber is hij expliciet over harde verwachtingen: je werkt je rot, presteert niet dan hoor je het en wordt je weggeduwd, maar je krijgt veel eigen verantwoordelijkheid en impact. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `48:50`
+- Hard werken is volgens hem de belangrijkste vaardigheid voor jongeren, belangrijker dan programmeur of arts worden; topatleten verschillen van de rest doordat ze keihard en gedisciplineerd werken, en het voordeel stapelt zich op. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `51:28`
+- Hard werken en flexibiliteit gaan samen: hij eet vast met zijn gezin van 6 tot 8 en checkt om 21:30 en 5:30 mail; het kent trade-offs. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `53:02`
+- Hard werken is een geleerde vaardigheid (focus, niet ontmoedigd raken, volhouden); hij noemt het Uber-waarde 'embrace the grind'. Hij heeft geen voorbeeld van iemand die van niet-harde werker een echte harde werker werd. ⚠️ — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `54:34`
+- Hij bereikte zijn positie door open te blijven voor kansen en geluk te benutten; niemand die succesvol was, kwam er zonder hard werken. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:37:02`
 - Hard werken is het belangrijkste, maar ook aan jezelf, je relatie en je kinderen; je kunt niet 80 of 90 procent erin zitten, het is 100 procent of het werkt niet. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `44:36`
 - Wanneer je 100 procent erin zit is er geen tijd voor twijfel en angst; dat kan ook met een open agenda, zoals Buffett, zolang je volledig aanwezig bent. — [[0619 - Adam Neumann The Real Story Behind WeWork and a $4 Billion Cab Ride]] `45:39`
 
 ## Verwant
-[[Resilience]], [[Work-life balance]], [[Parenting]], [[Purpose]], [[Anxiety]], [[Imposter syndrome]], [[Mental health]], [[Creativity]], [[Grief]], [[Happiness]], [[Identity]], [[Social media]], [[Therapy]], [[Empathy]], [[Leadership]]
+[[Resilience]], [[Work-life balance]], [[Parenting]], [[Purpose]], [[Anxiety]], [[Imposter syndrome]], [[Mental health]], [[Leadership]], [[Happiness]], [[Creativity]], [[Grief]], [[Identity]], [[Social media]], [[Empathy]], [[Therapy]]

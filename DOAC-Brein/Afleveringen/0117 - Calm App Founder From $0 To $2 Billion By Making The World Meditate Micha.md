@@ -217,3 +217,19 @@ Acton Smith vertelt hoe hij met Firebox, Perplex City en Moshi Monsters opbouwde
 
 ## Concepten
 [[Mindfulness]], [[Meditation]], [[Amygdala]], [[Prefrontal cortex]], [[Reactivity]], [[Attention]], [[Sleep]], [[Sleep story]], [[Burnout]], [[Stress]], [[Product-market fit]], [[Business model]], [[Storytelling]], [[Pivot]], [[Subscription pricing]], [[Timing]], [[Deep work]], [[Empathy]], [[Active listening]], [[Mental health]], [[Psychedelics]], [[Leadership]], [[Ego]], [[Work-life balance]], [[Pain]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Slaap als eerste prioriteit]] *(22 afl.)*
+- [[Luister meer dan je praat]] *(7 afl.)*
+- [[Vier pijlers in balans]] *(5 afl.)*
+- [[Aanwezig bij je gezin]] *(5 afl.)*
+- [[Pas naar bed als slaperig]] *(3 afl.)*
+- [[Jarenlang voorbereiden voor ondernemen]] *(3 afl.)*
+- [[Telefoon en klok 's nachts]] *(4 afl.)*
+- [[Terugspiegelen in ruzie]] *(3 afl.)*
+- [[Respons kiezen in plaats van reflex]] *(3 afl.)*
+- [[Afstand nemen met vakantie]] *(3 afl.)*
+- [[Identiteit gelijk aan je bedrijf]] *(3 afl.)*
+- [[Mind-body training]] *(2 afl.)*
+- [[Luisteren naar pijnsignalen]] *(2 afl.)*
+- [[Relatie lost problemen niet op]] *(2 afl.)*

@@ -217,3 +217,19 @@ Galloway beargumenteert dat jongeren, en vooral jonge mannen, het zwaar hebben d
 
 ## Concepten
 [[U-curve of happiness]], [[Loneliness]], [[Community]], [[Depression]], [[Imposter syndrome]], [[Grit]], [[Online dating]], [[Masculinity]], [[Physical fitness]], [[Presence]], [[Emotions]], [[Kindness]], [[Self-compassion]], [[Partner choice]], [[Economic security]], [[Branding]], [[Advertising]], [[Innovation]], [[Dopamine]], [[Mortality]], [[Parenting]], [[Mentorship]], [[Gender gap in education]], [[Leadership]], [[Data visualization]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Partnerkeuze als grote beslissing]] *(4 afl.)*
+- [[Iets groters dan jezelf]] *(3 afl.)*
+- [[Jezelf vergeven en delen]] *(3 afl.)*
+- [[Koffie als sociaal moment]] *(3 afl.)*
+- [[Respect in kleine details]] *(3 afl.)*
+- [[Uitnodigingen aannemen]] *(2 afl.)*
+- [[Doorzetting en hard werken]] *(3 afl.)*
+- [[Drie dingen die vrouwen willen]] *(3 afl.)*
+- [[Geen afgedwongen vergeving of excuus]] *(2 afl.)*
+- [[Dagelijks zweten]] *(2 afl.)*
+- [[Angst voor geldgebrek sturen laten]] *(2 afl.)*
+- [[Oprecht specifiek compliment]] *(2 afl.)*
+- [[Nuchter gesprek met zakenpartner]] *(2 afl.)*
+- [[Isolatie en social media bij jongeren]] *(2 afl.)*

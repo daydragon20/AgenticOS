@@ -13,4 +13,4 @@ afleveringen: 1
 - **Geef jezelf een 'hypocrisiebudget', luiheidsbudget en jaloeziebudget en blijf daarbinnen.** — Wie alles wil schrappen wat menselijk is faalt; je moet soms liegen om in systemen te passen. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:50:50`
 
 ## Verwant
-[[Maatschappij]], [[Managed reality]], [[Geometric Unity]], [[AI alignment]], [[Peer review]], [[Race dynamics]], [[Critical thinking]], [[Air gap]], [[Universal basic income]], [[Leadership]], [[Transhumanism]], [[Mitochondria]], [[Superintelligence]], [[AI safety]], [[Parenting]]
+[[Parenting]], [[Coase theorem]], [[AI alignment]], [[Air gap]], [[Geometric Unity]], [[Special access program]], [[Leadership]], [[Wetenschap]], [[Capitalism]], [[Recursive self-improvement]], [[Existential risk]], [[Transhumanism]], [[Mitochondria]], [[Geopolitics]], [[Normalization of deviance]]

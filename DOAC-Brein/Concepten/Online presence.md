@@ -22,4 +22,4 @@ afleveringen: 1
 - **Online setup**: Zet de camera zo dat je torso zichtbaar is → Gebruik drie-puntsverlichting (key, fill, hair) → Gebruik een externe camera van minimaal 1080p → Gebruik een externe microfoon → Zorg voor stabiel wifi — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:16:26`
 
 ## Verwant
-[[Yes and technique]], [[Storytelling]], [[Filler words]], [[Small talk]], [[Volume]], [[Pause]], [[Record and review]], [[Tonality]], [[Proxemics]], [[Rate of speech]], [[Rapport]], [[Introversion]], [[Accent]], [[Vocal foundations]], [[Public speaking]]
+[[Contextual confidence]], [[Executive presence]], [[Volume]], [[Yes and technique]], [[Vocal foundations]], [[Introversion]], [[Public speaking]], [[Rapport]], [[Tonality]], [[Storytelling]], [[Accent]], [[Pause]], [[Filler words]], [[Mirroring]], [[Social anxiety]]

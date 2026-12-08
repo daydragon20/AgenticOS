@@ -153,3 +153,11 @@ Gewoonten zijn diep ingeprente hersenpaden (cue, routine, beloning) die nooit ec
 
 ## Concepten
 [[Habit loop]], [[Basal ganglia]], [[Cue]], [[Dopamine]], [[Stress]], [[Delayed gratification]], [[Marshmallow experiment]], [[Willpower depletion]], [[Intrinsic motivation]], [[Extrinsic motivation]], [[Question-behavior effect]], [[Cognitive dissonance]], [[Thought suppression]], [[Habit replacement]], [[New Year's resolution]], [[Sleep]], [[Glycemic index]], [[Goal setting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Slaap als eerste prioriteit]] *(22 afl.)*
+- [[Omgeving en vervanging boven wilskracht]] *(5 afl.)*
+- [[Loslaten voor iets nieuws]] *(3 afl.)*
+- [[Stress en terugval op gewoonten]] *(3 afl.)*
+- [[Gewoonte inplannen en belonen]] *(2 afl.)*
+- [[Voornemens kort en expliciet]] *(2 afl.)*

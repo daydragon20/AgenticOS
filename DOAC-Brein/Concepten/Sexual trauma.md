@@ -20,4 +20,4 @@ afleveringen: 1
 - **Trauma opschrijven en vertellen**: Schrijf elke seksuele wond, onrecht en pijn op. → Vertel het aan een traumatherapeut die het getuigt. → Combineer met somatische therapie (niet voor iedereen geschikt). — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `19:06`
 
 ## Verwant
-[[Safety and novelty]], [[Libido vs desire vs arousal]], [[Oxytocin]], [[Sex education]], [[Body image]], [[Non-monogamy]], [[Sexual biohacking]], [[Platinum rule]], [[Erectile tissue]], [[Pelvic floor]], [[Ejaculatory choice]], [[Yoni massage]], [[Couples therapy]], [[Mercy sex]], [[Arousal]]
+[[Mercy sex]], [[Safety and novelty]], [[Libido vs desire vs arousal]], [[Expanded orgasm]], [[Non-monogamy]], [[Arousal]], [[Platinum rule]], [[Ejaculatory choice]], [[Oxytocin]], [[Dissociation]], [[STI testing]], [[Couples therapy]], [[Foreplay]], [[Yoni massage]], [[Body image]]

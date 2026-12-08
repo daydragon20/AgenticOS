@@ -14,4 +14,4 @@ afleveringen: 1
 - ADHD is zeer erfelijk maar bij jager-verzamelaars nauwelijks merkbaar: je kunt je moeilijk concentreren als je je verveelt en goed als je geïnteresseerd bent. Het is vooral een modern probleem van stilzitten en luisteren. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:00:18`
 
 ## Verwant
-[[Alcohol]], [[Autonomy]], [[Dating apps]], [[Honest signals]], [[Social connection]], [[Marriage]], [[Justice]], [[Evolutionary psychology]], [[Loneliness]], [[Fertility rate]], [[Anxiety]], [[Allomothering]], [[Experiences vs possessions]], [[Habit formation]], [[Power]]
+[[Status]], [[Hunter-gatherers]], [[Social connection]], [[Loneliness]], [[Justice]], [[Fertility rate]], [[Marriage]], [[Honest signals]], [[Autonomy]], [[Allomothering]], [[Dating apps]], [[Anxiety]], [[Kindness]], [[Sexual selection]], [[Experiences vs possessions]]

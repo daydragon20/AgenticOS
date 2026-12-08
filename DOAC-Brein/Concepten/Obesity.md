@@ -91,4 +91,4 @@ afleveringen: 16
 - Meer dan de helft van Amerika heeft prediabetes, 90% of meer heeft een meting die op verminderde metabole gezondheid wijst, ongeveer 68% heeft obesitas en rond 20% van de kinderen. Dit vindt de gast het bewijs dat we nooit zo ongezond waren. ⚠️ — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:22:15`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Dopamine]], [[Longevity]], [[Insulin resistance]], [[Ultra-processed food]], [[Cortisol]], [[GLP-1]], [[Addiction]], [[Ketogenic diet]], [[Satiety]], [[Trauma]], [[Loneliness]], [[Fasting]], [[Testosterone]]
+[[Sleep]], [[Exercise]], [[Dopamine]], [[Longevity]], [[Insulin resistance]], [[Ultra-processed food]], [[Cortisol]], [[GLP-1]], [[Addiction]], [[Satiety]], [[Ketogenic diet]], [[Trauma]], [[Loneliness]], [[Fasting]], [[Testosterone]]

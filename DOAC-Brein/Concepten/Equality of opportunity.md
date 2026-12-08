@@ -14,4 +14,4 @@ afleveringen: 1
 - Beleidsmakers kiezen tussen een culturele aanval op succesvolle instituties of het verspreiden van kansen zoals in Amerika. Johnson kiest het tweede en wijst op de hogere groei van de VS. — [[0392 - (EXCLUSIVE) Boris Johnson They Were Looking at Engineering The Virus And]] `31:22`
 
 ## Verwant
-[[Zoonotic disease]], [[Humor]], [[Education policy]], [[Purpose]], [[Brexit]], [[Apology]], [[Infrastructure]], [[Democracy]], [[Self-esteem]], [[Leadership]], [[Political leadership]], [[Forgiveness]], [[Crisis management]], [[Cognitive bias]], [[Levelling up]]
+[[Infrastructure]], [[Levelling up]], [[Accountability]], [[Education policy]], [[Leadership]], [[Humor]], [[Divorce]], [[Lockdown]], [[Coping mechanism]], [[Sibling rivalry]], [[Purpose]], [[Economic growth]], [[Crisis management]], [[Evidence-based policy]], [[Relationships]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Pal ziet het VK als economisch achterwaterland: regulering joeg bankieren, advertising en creatieve industrie weg, talent uit Oxford en Cambridge vertrekt naar de VS, en demografische krimp (weinig kinderen) beperkt groei. ⚠️ — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `2:03:24`
 
 ## Verwant
-[[Financial independence]], [[Sales]], [[Bankruptcy]], [[Dividend]], [[Inflation]], [[Dollar cost averaging]], [[Mortgage]], [[Networking]], [[Active vs passive investing]], [[Currency debasement]], [[Debt payoff]], [[Risk-adjusted return]], [[Diversification]], [[Expense tracking]], [[Compound interest]]
+[[Compound interest]], [[Risk-adjusted return]], [[Cryptocurrency]], [[Inflation]], [[Diversification]], [[Financial independence]], [[Real estate]], [[Bankruptcy]], [[Passive income]], [[Currency debasement]], [[Index fund]], [[Leverage]], [[Mortgage]], [[Sales]], [[Delayed gratification]]

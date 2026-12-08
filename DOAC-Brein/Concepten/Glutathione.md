@@ -22,4 +22,4 @@ afleveringen: 3
 - Een ketogeen dieet kan, samen met de ketonen die vasten en lange inspanning produceren, de hersenen beschermen. Beta-hydroxybutyraat is zuinigere brandstof voor neuronen dan glucose en laat glucose naar de pentosefosfaatroute gaan die glutathion (belangrijkste hersenantioxidant) maakt. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:16:43`
 
 ## Verwant
-[[Mitochondria]], [[Detoxification]], [[Endocrine disruptor]], [[Exercise]], [[Microplastics]], [[Cancer]], [[Fertility]], [[Brain]], [[Stress]], [[Alcohol]], [[Insulin resistance]], [[Vitamin D]], [[Fiber]], [[Metabolic flexibility]], [[Circadian rhythm]]
+[[Mitochondria]], [[Microplastics]], [[Stress]], [[Detoxification]], [[Fertility]], [[Cancer]], [[Exercise]], [[Brain]], [[Endocrine disruptor]], [[Insulin resistance]], [[Metabolic flexibility]], [[Vitamin D]], [[Fiber]], [[Intermittent fasting]], [[Alcohol]]

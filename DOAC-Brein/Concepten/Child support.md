@@ -14,4 +14,4 @@ afleveringen: 1
 - Kinderalimentatie in New York is herzienbaar elke 3 jaar bij 30% inkomensverandering; percentages zijn 17% (1 kind), 25% (2), 29% (3), 31% (4) van het bruto-inkomen. Rechters hebben veel discretie, bv. bij beroemdheden met beveiligingskosten. — [[0398 - The Divorce Expert Slippage Is Tearing Marriages Apart! If Kids Are Your]] `2:18:21`
 
 ## Verwant
-[[Acceptance]], [[Slippage]], [[Marriage]], [[Uncertainty]], [[Wedding]], [[Substance use]], [[Social comparison]], [[Parenting]], [[Alimony]], [[Gaslighting]], [[Hospice care]], [[Grief]], [[Identity]], [[Wealth structuring]], [[Communication]]
+[[Parenting]], [[Infidelity]], [[Uncertainty]], [[Divorce]], [[Social comparison]], [[Gaslighting]], [[Wedding]], [[Marriage]], [[Prenuptial agreement]], [[Alimony]], [[Wealth structuring]], [[Identity]], [[Acceptance]], [[Hospice care]], [[Substance use]]

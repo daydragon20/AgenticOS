@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Chronic inflammation
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Ontsteking is normaal en nodig bij acute verwonding, maar chronisch geworden is het een brandend bosbrand dat samenhangt met autoimmuunziekten, diabetes type 2, kanker, hartziekte en angst/depressie. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]]
@@ -13,6 +13,7 @@ afleveringen: 7
 - Laaggradige ontsteking en stollingsfactoren die volgens hem hartziekte aandrijven, onder meer bij chronische stress. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
 - Laaggradige, vaak onopgemerkte ontsteking in de mond die ontstekingsstoffen naar de rest van het lichaam stuurt. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]]
 - Ontsteking die blijft bestaan omdat de oorzaak (vaak in de darm) niet wordt aangepakt. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]]
+- Het immuunsysteem staat 24/7 aan terwijl dat niet nodig is; verborgen, laaggradig, met vage klachten als vermoeidheid, slecht slapen, huidklachten en pijntjes. Volgens de gast gekoppeld aan zo'n 130 ziektes. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]]
 - Aanhoudende ontsteking die het vermogen van mitochondrien om energie te maken aantast en kankerrisico verhoogt. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 
 ## Advies
@@ -44,7 +45,11 @@ afleveringen: 7
 - Ontsteking is een gezonde reactie en geen vijand: witte bloedcellen (neutrofielen, 'marines') ruimen op en gaan terug naar de kazerne. Pas als de rommel blijft binnenstromen wordt het chronische ontsteking die hulp nodig heeft. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:07:23`
 - De meeste chronische ontstekingen beginnen in de darm, omdat daar de meeste vreemde stof binnenkomt en het grootste deel van het immuunsysteem zit, millimeters van de darmwand. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:10:26`
 - Hart- en vaatziekten zijn volgens Mills een vorm van langdurige ontsteking, niet alleen vet, cholesterol en bloeddruk; dit wordt volgens hem steeds meer door cardiologen aanvaard. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `1:38:03`
+- Chronische laaggradige ontsteking kan onzichtbaar blijven voor arts en patient en uit zich in vermoeidheid, concentratieproblemen, slecht slapen, pijntjes en huidklachten. Je kunt dun en fit zijn en toch ontsteking hebben (bodybuilders met darmproblemen). — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `04:08`
+- Immuuncellen sturen cytokines uit als communicatiesignalen; die zetten een cascade in gang die weefsel beschadigt. Ontsteking in de lever heet hepatitis; in de hersenen is het geassocieerd met depressie, Alzheimer en Parkinson. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `10:54`
+- Kurkuma/curcumine remt een specifiek cytokine en past volgens de gast bij mensen met chronische ontsteking; maar te veel supplement kan problemen geven. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:07:27`
+- In een Stanford-studie (Gardner, Sonnenburg) vergrootte 8 weken gefermenteerd voedsel de diversiteit van het microbioom en verlaagde ontsteking. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:57:39`
 - Chronische stress verhoogt corticosteroiden, bloedsuiker en ontsteking; kortdurende woede is niet erg, maar chronische stress gecombineerd met slecht eten en weinig bewegen belast de mitochondrien. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `40:46`
 
 ## Verwant
-[[Insulin resistance]], [[Chronic stress]], [[Ultra-processed food]], [[Sleep]], [[Fasting]], [[Alcohol]], [[Breathwork]], [[Sugar]], [[Meditation]], [[Microbiome]], [[Gut-brain axis]], [[Evolutionary mismatch]], [[Intermittent fasting]], [[Social connection]], [[Gut microbiome]]
+[[Insulin resistance]], [[Sleep]], [[Chronic stress]], [[Alcohol]], [[Gut microbiome]], [[Ultra-processed food]], [[Cancer]], [[Fasting]], [[Exercise]], [[Meditation]], [[Gut-brain axis]], [[Intermittent fasting]], [[Microbiome]], [[Sugar]], [[Breathwork]]

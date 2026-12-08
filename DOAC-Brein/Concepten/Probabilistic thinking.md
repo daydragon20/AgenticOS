@@ -21,4 +21,4 @@ afleveringen: 1
 - **Kansdenken bij een crisis (Steven)**: Houd het probleem voor je uit in plaats van erin te vallen → Schat de kans op schade van het risico zelf (hier minder dan 1 op 100) → Schat de kans op schade van je emotionele reactie (alle klanten bellen) → Zoek een alternatief dat de kans op schade naar nul brengt (mail met advies om tweestapsverificatie aan te zetten) — [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]] `11:55`
 
 ## Verwant
-[[Hedonic adaptation]], [[Social influence]], [[Purpose]], [[Hustle culture]], [[Journey vs destination]], [[Networking]], [[Procrastination]], [[Emotional regulation]], [[Childhood trauma]], [[Reputation]], [[Authenticity]], [[Culture]], [[Mindfulness]], [[Leadership]], [[Ownership]]
+[[Mistakes]], [[Passion]], [[Positivity]], [[Present moment]], [[Consistency]], [[Discipline]], [[Money]], [[Motivation]], [[Mentoring]], [[Honesty]], [[Leadership]], [[Self-awareness]], [[Character]], [[Competition]], [[Prioritization]]

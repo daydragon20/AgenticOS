@@ -16,4 +16,4 @@ afleveringen: 1
 - T-vormig leiderschap betekent diepte in een vakgebied en breedte in het bedrijf. Breedte bijleren is makkelijker dan diepte; een generalist zonder diepe expertise brengt te weinig waarde en inspireert minder, wat de frustratie met middenmanagement verklaart. — [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]] `53:42`
 
 ## Verwant
-[[Founder liquidity]], [[Creativity]], [[Remote work]], [[Company culture]], [[Career]], [[Rapid prototyping]], [[Hierarchy]], [[Public company]], [[Leadership]], [[Innovation]], [[Core values]], [[Hiring]], [[Product design]], [[Parenting]], [[Focus]]
+[[Parenting]], [[Product design]], [[Career]], [[Platform strategy]], [[Public company]], [[Iteration]], [[Leadership]], [[Founder liquidity]], [[Self-awareness]], [[Innovation]], [[Competition]], [[Hierarchy]], [[Imposter syndrome]], [[Remote work]], [[Product-market fit]]

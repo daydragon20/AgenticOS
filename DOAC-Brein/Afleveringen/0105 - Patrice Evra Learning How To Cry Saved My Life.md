@@ -167,3 +167,13 @@ Evra groeide op in armoede in een groot gezin, werd op zijn dertiende seksueel m
 
 ## Concepten
 [[Toxic masculinity]], [[Trauma]], [[Safe space]], [[Child sexual abuse]], [[Shame]], [[Vulnerability]], [[Emotional intelligence]], [[Active listening]], [[Conflict resolution]], [[Fatherhood]], [[Winning mentality]], [[Pressure]], [[Leadership]], [[Resilience]], [[Racism]], [[Forgiveness]], [[Addiction]], [[Authority]], [[Identity]], [[Self-care]], [[Mental health]], [[Football]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Excuses aanbieden]] *(7 afl.)*
+- [[Conflicten in de relatie]] *(4 afl.)*
+- [[Dag zonder telefoon]] *(3 afl.)*
+- [[Kinderen gevoelens laten voelen]] *(3 afl.)*
+- [[Vertel je trauma aan een veilig persoon]] *(3 afl.)*
+- [[Onuitgesproken trauma werkt door]] *(3 afl.)*
+- [[Droom volgen ondanks twijfel]] *(2 afl.)*
+- [[Ruzie bijleggen zonder winnen]] *(2 afl.)*

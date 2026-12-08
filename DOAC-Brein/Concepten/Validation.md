@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 15
+afleveringen: 18
 ---
 # Validation
 
-*Komt voor in 15 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Erkenning zoeken via geweld en uiterlijk (portier, steroïden) in plaats van innerlijke waarde. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
@@ -18,6 +18,9 @@ afleveringen: 15
 - Bewondering lijkt op liefde maar is een beker met een gat: je moet steeds meer doen om dezelfde vulling te voelen. — [[0288 - Airbnb CEO “IT WAS SO DARK WE NEARLY DIED!”. I Was Lonely, Deeply Sad & W]]
 - Zoeken naar bevestiging buiten zichzelf (partner, huwelijk, carrière); Jada 'detoxte' hiervan. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]]
 - Zoeken naar bevestiging verklaart extreme online invloeders; valideer liever anderen. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
+- Erkennen wat de ander voelt ('het is logisch dat je je zo voelt') voordat je iets anders doet; niet gelijk aan instemming. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]]
+- Het gevoel van de ander erkennen voordat je zelf reageert; het is herstel, geen zwakte. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]]
+- Snel en goedkoop testen of mensen iets willen (bijv. een wachtlijst) voordat je alles inzet. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]]
 - Je partner laten merken dat je begrijpt waar hij of zij vandaan komt neemt spanning uit een conflict. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]]
 
 ## Advies
@@ -32,6 +35,12 @@ afleveringen: 15
 - **Verwacht niet dat je partner je gelukkig maakt; werk aan je eigen relatie met jezelf.** — Het is onmogelijk voor een ander om je geluk te maken en wrok is het gevolg. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:21:03`
 - **Detox van externe validatie en perfectionisme.** — Niemand kan aan perfectie voldoen; het is niet waar. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:23:07`
 - **Valideer andere mensen in plaats van bevestiging te zoeken.** — Niemand denkt aan jou; valideren maakt je rijker. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:30:51`
+- **Valideer eerst het gevoel van de ander.** — De ander voelt zich veilig en gehoord. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `38:17`
+- **Vraag door na een vreemd standpunt.** — Je leert iets en houdt het gesprek in gang. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `39:19`
+- **Draai je aandacht om naar begrip als je wilt overtuigen.** — Overtuiging gebeurt over de tijd bij mensen die je vertrouwen. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:57:32`
+- **Valideer eerst en leg je frustratie later op tafel.** — Het geeft het gevoel gehoord te worden; vaak verdwijnt dan ook je frustratie. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:00:59`
+- **Valideer wat iemand voelt bij verlies en wees specifiek.** — Je bevestigt dat hun gevoel klopt en dat je echt aanwezig bent. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:19:32`
+- **Valideer je idee met een snelle goedkope test voordat je alles inzet.** — Verliefd worden op een idee zonder marktvalidatie is waarom beginners falen; zijn minder geliefde idee kreeg 4.500 in plaats van 750 aanmeldingen. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `21:36`
 - **Gebruik validatie bij conflicten met je partner.** — Als je je gehoord voelt, neemt de spanning af; negatieve spiralen werden gelinkt aan moeilijkere geboortes. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `26:29`
 
 ## Inzichten
@@ -66,12 +75,25 @@ afleveringen: 15
 - Ze 'detoxte' van behoefte aan voldoening en validatie van buiten (Will, huwelijk, familie, carrière) en liep door 'exiled lands': valse ideeën over wat een huwelijk en een vrouw hoort te zijn. — [[0290 - Jada Pinkett Smith (EXCLUSIVE) “I just wanted to stay ALIVE until 4pm!”,]] `01:23:07`
 - Zonder sociale vaardigheden of vrienden raken jonge mannen gefrustreerd en vatbaar voor extremisme, verslaving en vijandig gedrag; shamebased samenlevingen versterken dat. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `50:39`
 - Andrew Tate werkt omdat hij gevoelens van slachtofferschap valideert en daarna een uitweg biedt; het contrast tussen verlagen en verheffen maakt hem tot redder. ⚠️ — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `52:12`
+- Reageren met 'dat is gek, ik ga winnen' veroorzaakt verdediging en vijandigheid en breekt het gesprek; receptiviteit begint met valideren. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `37:45`
+- Zeg 'het is logisch dat je je zo voelt' (gevoel, niet gedachte) voordat je iets anders doet; validatie voelt goed, zelfs als het overdreven is, zoals Brooks' studenten met Taylor Swift-liedjes ervoeren. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `38:17`
+- Overtuigen gebeurt over meerdere gesprekken: wie je vertrouwt, mag en bewondert, volg je. Valideer, begrijp en blijf de ander betrekken om op lange termijn te overtuigen. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:57:00`
+- Mensen verwarren luisteren met instemming; validatie is niet instemming en kan voorafgaan aan onenigheid; zo stopt het 'kapotte plaat'-effect. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:58:32`
+- Validatie is herstel, geen zwakte; relaties vallen uiteen door honderd momenten waarop herstel mogelijk was en je koos er niet voor. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:00:27`
+- Als je je gevoelens voor validatie opzijzet, verdwijnt vaak ook je eigen frustratie; pas daarna breng je je eigen punt op. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:02:35`
+- Valideren betekent niet toegeven: je kunt het gevoel erkennen zonder je standpunt op te geven; geef de behoefte onder het verzoek (zoals verbinding) een plek. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `1:06:14`
+- In relaties: valideer eerst, frustratie komt later; wie als eerste met frustratie reageert, verliest. — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:32:05`
+- Beginnende ondernemers falen omdat ze zich verliefd op een idee storten zonder validatie; ervaren ondernemers doen snelle goedkope experimenten. Priestley's favoriete idee kreeg 750 wachtlijstleden, het minder geliefde idee 4.500, en hij haalde een week later circa 250.000 pond op. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `21:06`
 - De schadelijke gedragingen zijn kritiek, minachting en stonewalling; een 'magisch ingrediënt' dat negatief naar positief omzet is validatie. Voel je je gehoord, dan verdwijnt de wind uit je zeilen. — [[0609 - Testosterone Expert The Truth About DAD BOD & Why Women Find Fathers More]] `26:29`
 
 ## Protocollen
 - **Drie tekenen dat je op het goede pad bent**: Is er plezier? → Is er wekelijks bewijs van 1% verbetering? → Is er validatie van je hypothese, zoals terugkerende gebruikers? — [[0103 - 6 BEST Pieces Of Business Advice That Made Me Millions]] `21:38`
 - **Kritiek toetsen**: Neem aan dat de criticus gelijk kan hebben. → Ga naar iemand slimmer om je positie te toetsen. → Pas aan of houd vast op basis van objectieve feiten. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `51:03`
 - **Actief luisteren in drie stappen**: Reflecteren: herhaal wat je hoorde zonder kleuring → Valideren: laat merken dat je begrijpt waarom de ander dat denkt → Bijdragen: pas dan je eigen standpunt of vraag — [[0180 - The Speaking Expert How To Speak So Everyone Hears You Julian Treasure]] `45:47`
+- **Valideren en doorvragen bij verschil**: Zeg 'het is logisch dat je je zo voelt' → Vraag 'vertel me meer, hoe kwam je daar?' → Hedge of splits jezelf in delen → Gebruik 'en' in plaats van 'maar' en geef pas daarna je mening — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `38:17`
+- **Relatie-reset in drie stappen**: Valideer eerst, frustratie komt later → Vraag om een reset ('mag ik dat opnieuw zeggen?') → Snijd het conflict dunner: een kwestie tegelijk — [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]] `2:32:05`
+- **Ondernemersproces (value creation loop)**: Founder-opportunity fit: vind iets wat je zelf wilt doen → Validatie: kan ik het bouwen en kan ik het verkopen? → Product-market fit: laat het product aan verwachtingen voldoen zodat kopers tevreden zijn → Go-to-market: eerste verkopen maken → Opschalen naar je bereikbare markt → Exit en daarna een nieuw idee — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `23:10`
+- **Wachtlijst-validatie van een idee**: Bedenk twee ideeën → Zet voor elk een wachtlijstcampagne op met vragen → Vergelijk aantal aanmeldingen (750 versus 4.500 in zijn voorbeeld) → Ga met de data naar angel-investeerders (in zijn geval circa 250.000 pond in een week of twee) — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `21:36`
 
 ## Verwant
-[[Resilience]], [[Happiness]], [[Purpose]], [[Authenticity]], [[Parenting]], [[Addiction]], [[Creativity]], [[Leadership]], [[Empathy]], [[Anxiety]], [[Friendship]], [[Company culture]], [[Childhood trauma]], [[Marketing]], [[Boundaries]]
+[[Resilience]], [[Authenticity]], [[Happiness]], [[Parenting]], [[Leadership]], [[Purpose]], [[Childhood trauma]], [[Addiction]], [[Boundaries]], [[Anxiety]], [[Empathy]], [[Creativity]], [[Communication]], [[Loneliness]], [[Friendship]]

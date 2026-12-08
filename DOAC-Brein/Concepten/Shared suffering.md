@@ -17,4 +17,4 @@ afleveringen: 1
 - Een bedrijf is ook zo'n team: gezamenlijk problemen oplossen, werken onder druk, en beloond worden. Bedrijven die samen een crisis (zoals 2008) doorstonden, blijven hechter samen. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `1:36:40`
 
 ## Verwant
-[[Detachment]], [[Emotion regulation]], [[Dopamine]], [[Dichotomy of leadership]], [[Purpose]], [[Habit]], [[Company culture]], [[Trauma]], [[Career]], [[Conflict]], [[Reversible decisions]], [[Balance]], [[Gratitude]], [[Delegation]], [[Exercise]]
+[[Extreme ownership]], [[Habit]], [[Career]], [[Exposure therapy]], [[Delegation]], [[Discipline]], [[Self-deception]], [[Speed]], [[Motivation]], [[Uncertainty]], [[Nostalgia]], [[Grit]], [[Rumination]], [[Bias for action]], [[Public speaking]]

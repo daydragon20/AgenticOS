@@ -169,3 +169,8 @@ Shawn Ryan vertelt over zijn weg van Navy SEAL en CIA-contractor via een gevaarl
 
 ## Concepten
 [[Psychedelics]], [[Ibogaine]], [[5-MeO-DMT]], [[Psilocybin]], [[Addiction]], [[Adrenaline addiction]], [[Therapy]], [[Exorcism]], [[Spiritual warfare]], [[Christianity]], [[Surveillance detection route]], [[Intelligence operations]], [[Media influence]], [[Misinformation]], [[Integrity]], [[Alignment]], [[Work-life balance]], [[Fatherhood]], [[Happiness]], [[Entrepreneurship]], [[Privacy]], [[Geopolitics]], [[Persistence]], [[Courage]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Redenen om in therapie te gaan]] *(8 afl.)*
+- [[Er echt zijn voor kinderen]] *(5 afl.)*
+- [[Alert op omgeving en achtervolging]] *(2 afl.)*

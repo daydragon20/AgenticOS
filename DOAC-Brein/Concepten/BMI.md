@@ -13,4 +13,4 @@ afleveringen: 1
 - BMI is op populatieniveau een bruikbare, gratis maat: meer BMI betekent gemiddeld meer vet en meer ziekte. Op individueel niveau zegt het weinig, omdat iedereen anders vet veilig kan dragen. — [[0218 - The Weight Loss Scientist You've Been LIED To About Calories, Dieting & L]] `33:07`
 
 ## Verwant
-[[Resistance training]], [[Fruit juice]], [[MC4R]], [[Food environment]], [[Muscle mass]], [[Protein]], [[Added sugar]], [[Weight stigma]], [[Caloric availability]], [[Veganism]], [[Obesity]], [[Metabolism]], [[Leptin]], [[Alkaline diet]], [[Safe fat carrying capacity]]
+[[Body positivity]], [[Satiety]], [[Fruit juice]], [[Added sugar]], [[Veganism]], [[Gluten intolerance]], [[Leptin]], [[Muscle mass]], [[Set point]], [[MC4R]], [[Weight stigma]], [[Safe fat carrying capacity]], [[Resistance training]], [[Fiber]], [[Calorie]]

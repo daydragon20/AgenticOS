@@ -12,4 +12,4 @@ afleveringen: 1
 - Likes, volgers en retweets geven een stimulans om mensen verkeerd te willen begrijpen; controverse maakt je significant. Alles menselijk gedrag volgt prikkels. — [[0512 - Matthew McConaughey The Silent Crisis No One Is Talking About! The Harsh]] `01:53:19`
 
 ## Verwant
-[[Creativity]], [[Self-reliance]], [[Habit]], [[Cynicism]], [[Meaning]], [[Involvement]], [[Career]], [[Courage]], [[Intent]], [[Hope]], [[Gratitude]], [[Forgiveness]], [[Independence]], [[Risk-taking]], [[Optionality]]
+[[Parenting]], [[Courage]], [[Habit]], [[Career]], [[Positivity]], [[Meaning]], [[Sin]], [[Cynicism]], [[Resistance]], [[Independence]], [[Self-awareness]], [[Talent]], [[Ownership mindset]], [[Intent]], [[Ethics]]

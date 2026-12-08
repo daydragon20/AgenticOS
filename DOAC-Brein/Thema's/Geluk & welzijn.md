@@ -3,10 +3,10 @@ type: thema
 ---
 # Geluk & welzijn
 
-137 afleveringen.
+144 afleveringen.
 
 ## Kernconcepten
-[[Resilience]], [[Gratitude]], [[Anxiety]], [[Social media]], [[Purpose]], [[Grief]], [[Authenticity]], [[Loneliness]], [[Happiness]], [[Imposter syndrome]], [[Hedonic adaptation]], [[Burnout]], [[Therapy]], [[Work-life balance]], [[Parenting]], [[Identity]], [[Meditation]], [[Depression]], [[Trauma]], [[Addiction]], [[Creativity]], [[Fame]], [[Relationships]], [[Self-awareness]], [[Childhood trauma]], [[Mental health]], [[Sleep]], [[Dopamine]], [[Social comparison]], [[Friendship]], [[Stress]], [[Entrepreneurship]], [[Leadership]], [[Comfort zone]], [[Meaning]], [[Vulnerability]], [[Boundaries]], [[Artificial intelligence]], [[Self-esteem]], [[Mentorship]]
+[[Resilience]], [[Gratitude]], [[Social media]], [[Purpose]], [[Anxiety]], [[Grief]], [[Loneliness]], [[Authenticity]], [[Happiness]], [[Imposter syndrome]], [[Hedonic adaptation]], [[Burnout]], [[Therapy]], [[Work-life balance]], [[Parenting]], [[Identity]], [[Trauma]], [[Meditation]], [[Depression]], [[Addiction]], [[Creativity]], [[Relationships]], [[Sleep]], [[Fame]], [[Self-awareness]], [[Childhood trauma]], [[Mental health]], [[Dopamine]], [[Artificial intelligence]], [[Stress]], [[Social comparison]], [[Meaning]], [[Friendship]], [[Self-compassion]], [[Entrepreneurship]], [[Leadership]], [[Comfort zone]], [[Vulnerability]], [[Boundaries]], [[Self-esteem]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -17,6 +17,13 @@ type: thema
 - [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
+- [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]]
+- [[0556 - Greatest Climber Alive The Climb That Should Never Have Been Attempted]]
+- [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]]
+- [[0545 - Passive Income Expert Buying A House Makes You Poorer Than Renting! Crypt]]
+- [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]]
+- [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]]
+- [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]]
 - [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
 - [[0517 - Financial Expert Passive Income Is A Scam! Post-Traumatic Broke Syndrome]]
 - [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]]
@@ -146,3 +153,6 @@ type: thema
 - [[0060 - Lessons From 50 Of The Worlds Greatest Minds with Jake Humphrey]]
 - [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
 - [[0002 - E2 Happiness, Meditation & Weird Wins]]
+
+## ↓ Onderwerpen
+- [[Geluk, genieten en betekenis]]

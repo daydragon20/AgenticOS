@@ -27,4 +27,4 @@ afleveringen: 2
 - **Metabolic switching met tijdsvenster**: Kies een eetvenster en een vastenvenster van minstens 12 uur, bij voorkeur bij daglicht. → Drink in het vastenvenster alleen water, zwarte koffie of thee. → Meet eventueel ketonen met een vingerprik. → Breek het vasten met een maaltijd rijk aan probiotica, prebiotica en polyfenolen, bv. avocado met zuurkool en hennepzaad. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `34:22`
 
 ## Verwant
-[[Menstrual cycle]], [[Dopamine]], [[Insulin resistance]], [[Estrogen]], [[Obesogen]], [[Ketone]], [[Cortisol]], [[Feast-famine cycling]], [[Autophagy]], [[Continuous glucose monitor]], [[Hormonal hierarchy]], [[Progesterone]], [[Intermittent fasting]], [[Resistance training]], [[Toxins]]
+[[Insulin resistance]], [[Ketone]], [[Progesterone]], [[Feast-famine cycling]], [[Dopamine]], [[Estrogen]], [[Autophagy]], [[Intermittent fasting]], [[Cortisol]], [[Obesogen]], [[Hormonal hierarchy]], [[Continuous glucose monitor]], [[Menstrual cycle]], [[Menopause]], [[Blood sugar]]

@@ -17,4 +17,4 @@ afleveringen: 1
 - Alcohol is nooit gezondheidsbevorderend; zie het als dessert, spek of zonnen: een risicovolle activiteit die je bewust kunt kiezen, niet iets dat gelijkstaat aan 30 minuten sporten. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `28:00`
 
 ## Verwant
-[[Alcohol use disorder]], [[Dopamine]], [[Cancer risk]], [[Naltrexone]], [[Trauma]], [[Neuroplasticity]], [[Social connection]], [[Habit change]], [[Adverse childhood experiences]], [[Hangover]], [[Rat Park]], [[Opioid system]], [[Binge drinking]], [[Liver disease]], [[Person-first language]]
+[[Alcohol use disorder]], [[Alcohol unit]], [[Psilocybin]], [[Habit change]], [[Social connection]], [[Craft]], [[Motivational interviewing]], [[GLP-1]], [[Rat Park]], [[Trauma]], [[Person-first language]], [[Naltrexone]], [[Neuroplasticity]], [[Adverse childhood experiences]], [[Opioid system]]

@@ -23,4 +23,4 @@ afleveringen: 1
 - Zonder beweging wordt je gezicht en stem minder charismatisch: gebaren, gezichtsuitdrukking en stemvariatie versterken elkaar. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `48:32`
 
 ## Verwant
-[[Resting face]], [[Cue cycle]], [[Vulnerability]], [[Weak ties]], [[Friendship]], [[Facial feedback]], [[Habit]], [[Nonverbal bridge]], [[Emotional contagion]], [[Career]], [[Levels of intimacy]], [[Proxemics]], [[Priming]], [[Ambiversion]], [[Question inflection]]
+[[Conversation]], [[First impression]], [[Attraction]], [[Affect labeling]], [[Warmth and competence]], [[Ambiversion]], [[Self-narrative]], [[Career]], [[Stress]], [[Habit]], [[Introversion]], [[Lie detection]], [[Public speaking]], [[Levels of intimacy]], [[Loneliness]]

@@ -160,3 +160,8 @@ Busta groeide op in een streng maar liefdevol huis in Brooklyn, werd getrokken d
 
 ## Concepten
 [[Passion]], [[Addiction to applause]], [[Mastery]], [[Showmanship]], [[Creativity]], [[Mentorship]], [[Grief]], [[Substance abuse]], [[Sleep apnea]], [[Physical fitness]], [[Self-belief]], [[Sacrifice]], [[Fatherhood]], [[Parenting]], [[Divorce]], [[Community]], [[Hip-hop]], [[Collaboration]], [[Resilience]], [[Spirituality]], [[Mental health]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Jonge talenten begeleiden]] *(3 afl.)*
+- [[Steunsysteem bij zwaar werk]] *(2 afl.)*
+- [[Blijven bij wat je liefhebt]] *(2 afl.)*

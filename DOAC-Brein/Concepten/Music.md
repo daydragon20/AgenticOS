@@ -15,4 +15,4 @@ afleveringen: 1
 - Hij leerde jazz, reggae, fusion, gospel en klassiek; dat brede aanbod bleek achteraf een voorbereiding en maakte het mogelijk in 2010 met een orkest van 24 man voor 8.000 mensen te spelen. — [[0183 - How I Became The Worlds Best DJ With Only One Arm Black Coffee]] `19:18`
 
 ## Verwant
-[[Brachial plexus injury]], [[Work ethic]], [[Creativity]], [[Acceptance]], [[Role model]], [[Divorce]], [[Childhood trauma]], [[Authenticity]], [[Intention]], [[Loneliness]], [[Ambition]], [[Public speaking]], [[Parenting]], [[Identity]], [[Therapy]]
+[[Parenting]], [[Role model]], [[Brachial plexus injury]], [[Public speaking]], [[Loneliness]], [[Divorce]], [[Quality over popularity]], [[Childhood trauma]], [[Intention]], [[Authenticity]], [[Therapy]], [[Work ethic]], [[Acceptance]], [[Identity]], [[Happiness]]

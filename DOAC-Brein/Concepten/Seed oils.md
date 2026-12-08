@@ -22,4 +22,4 @@ afleveringen: 2
 - Een meta-analyse van ongeveer 42 RCT's laat zien dat zaadolie in vergelijking met andere vetten het cardiovasculaire risico verlaagt, via cholesterolverlaging; rundertalg (veel palmitinezuur) is slechter. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:11:26`
 
 ## Verwant
-[[Ultra-processed food]], [[Behavior change]], [[Insulin resistance]], [[ADHD]], [[Elimination diet]], [[Bipolar disorder]], [[Metabolic psychiatry]], [[Gut microbiome]], [[Carnivore diet]], [[Food addiction]], [[Neuroinflammation]], [[Anxiety]], [[Oxidative stress]], [[Weight loss]], [[Vegan diet]]
+[[Ultra-processed food]], [[Keto flu]], [[Insulin resistance]], [[Epilepsy]], [[Metabolic psychiatry]], [[Bipolar disorder]], [[Weight loss]], [[Electrolytes]], [[Neuroinflammation]], [[Food addiction]], [[Dietary fibre]], [[Metabolic flexibility]], [[Oxidative stress]], [[ADHD]], [[Anxiety]]

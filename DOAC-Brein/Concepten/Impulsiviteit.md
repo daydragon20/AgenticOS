@@ -13,4 +13,4 @@ afleveringen: 1
 - Wie waarschijnlijk nooit zijn rijke leven bereikt: omringd door mensen die je kleinhouden, impulsief zonder lange termijn en zonder persoonlijke visie ('ik wil een rode Ferrari, gewoon omdat het cool is'). — [[0265 - The Money Expert Do Not Buy A House!... The 10 Ways To Make REAL Money! R]] `1:30:34`
 
 ## Verwant
-[[Automatisering]], [[Emergency fund]], [[Rich life]], [[Carrière & werk]], [[Trader vs investor]], [[Prenup]], [[Opportunity cost]], [[Compound interest]], [[Scarcity of skills]], [[Phantom costs]], [[Income growth]], [[Status]], [[Target date fund]], [[Buy vs rent]], [[Diversificatie]]
+[[Compound interest]], [[Status]], [[Buy vs rent]], [[Cryptocurrency]], [[Automatisering]], [[Phantom costs]], [[Fees]], [[Prenup]], [[Index fund]], [[Emergency fund]], [[Target date fund]], [[Scarcity of skills]], [[Conscious spending plan]], [[Carrière & werk]], [[Rich life]]

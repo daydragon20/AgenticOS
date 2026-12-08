@@ -18,4 +18,4 @@ afleveringen: 1
 - Het besef van eindigheid en onbelangrijkheid maakt vrij van kleine dingen zoals een Instagram-reactie of je haar, en geeft ruimte voor wat jou echt betekenis geeft en anderen helpt. Kosmisch gezien doet het er niet toe, maar dat betekent niet dat het niet ertoe doet voor mensen hier en nu. — [[0125 - How To Finally Stop Procrastinating Oliver Burkeman]] `1:13:36`
 
 ## Verwant
-[[Finitude]], [[Productivity]], [[Radical incrementalism]], [[Meaning]], [[Positive thinking]], [[Prioritisation]], [[Procrastination]], [[Enoughness]], [[Discomfort tolerance]], [[Opportunity cost]], [[Ambition]], [[Passion]], [[Middling priorities]], [[Self-worth]], [[Focus]]
+[[Finitude]], [[Passion]], [[Meaning]], [[Efficiency trap]], [[Addiction to speed]], [[Patience]], [[Self-awareness]], [[Journaling]], [[Distraction]], [[Deferred happiness]], [[Discomfort tolerance]], [[Radical incrementalism]], [[Productivity]], [[Positive thinking]], [[Impatience]]

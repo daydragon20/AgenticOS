@@ -30,4 +30,4 @@ afleveringen: 2
 - **Snel afvallen (crash dieet)**: Stel een calorietekort in van 20-40% onder onderhoud (circa 500-1.000 kcal) → Houd eiwit hoog → Train regelmatig zonder jezelf te blesseren → Accepteer dat je wat kracht verliest — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `22:26`
 
 ## Verwant
-[[Hormone replacement therapy]], [[Insulin resistance]], [[Protein]], [[Muscle protein synthesis]], [[PCOS]], [[Menopause]], [[Creatine]], [[Intermittent fasting]], [[Resistance training]], [[Artificial sweeteners]], [[Visceral fat]], [[Muscle memory]], [[Metabolic adaptation]], [[Added sugar]], [[Weight loss plateau]]
+[[Menopause]], [[Creatine]], [[PCOS]], [[Insulin resistance]], [[Hormone replacement therapy]], [[Muscle protein synthesis]], [[Protein]], [[Intermittent fasting]], [[Artificial sweeteners]], [[Training to failure]], [[Added sugar]], [[Weight loss plateau]], [[NEAT]], [[Protein distribution]], [[Metabolic adaptation]]

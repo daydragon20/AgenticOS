@@ -19,4 +19,4 @@ afleveringen: 1
 - De wetgeving is eenvoudig: verbied het surveilleren van mensen om hun gegevens en aandacht te verkopen. Het is juridisch niet ingewikkeld maar politiek moeilijk. De inbreuk wordt bovendien erger, bijvoorbeeld met emotieherkenning via camera of stijloverdracht in e-mail. — [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]] `1:11:26`
 
 ## Verwant
-[[Anger]], [[Task switching]], [[Play]], [[Creativity]], [[Four-day work week]], [[Pre-commitment]], [[Mindfulness]], [[Flow state]], [[Ultra-processed food]], [[Business model]], [[Attention crisis]], [[Local sleep]], [[Negativity bias]], [[Nutrition]], [[Social media]]
+[[Screen inferiority]], [[Attention crisis]], [[Task switching]], [[Business model]], [[Negativity bias]], [[Anger]], [[Collective action]], [[Reading]], [[Flow state]], [[Mindfulness]], [[Attention economy]], [[Nutrition]], [[Social media]], [[Algorithm]], [[Local sleep]]

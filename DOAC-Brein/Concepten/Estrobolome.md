@@ -16,4 +16,4 @@ afleveringen: 2
 - Pelz pleit voor ketonen pulseren via vasten, niet voor langdurig keto. Bij keto worden fruit en groente vaak weggelaten, maar vrouwen hebben die vezels nodig om oestrogeen in de darm af te breken. — [[0363 - The Fasting Expert The Truth About Ozempic, These 3 Foods Are Leading To]] `33:20`
 
 ## Verwant
-[[Alcohol]], [[Gut microbiome]], [[Semaglutide]], [[Serotonin]], [[Bristol stool chart]], [[Social connection]], [[Childhood trauma]], [[F-goals]], [[Colorectal cancer]], [[Fecal microbiota transplant]], [[Short-chain fatty acids]], [[Ultra-processed food]], [[Fermented food]], [[Probiotics]], [[Chronic inflammation]]
+[[Semaglutide]], [[Gut microbiome]], [[Alcohol]], [[Gut barrier]], [[Calorie balance]], [[Social connection]], [[F-goals]], [[Gut-brain axis]], [[Gut transit time]], [[GLP-1]], [[Probiotics]], [[Childhood trauma]], [[Short-chain fatty acids]], [[Plant diversity]], [[Legumes]]

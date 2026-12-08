@@ -20,4 +20,4 @@ afleveringen: 1
 - Priestley: twee economieën bestaan naast elkaar, een stervende industriële (kantoor- en fabrieksbanen) en een digitale ondernemerseconomie. Ga bij de grootste geldstromen staan, bouw een persoonlijk merk gekoppeld aan een terugkerend omzetmodel en leer gratis op YouTube. — [[0453 - EMERGENCY DEBATE They Lied About The Economy Recovering! Is A Financial A]] `1:47:19`
 
 ## Verwant
-[[Remote work]], [[Inflation]], [[Personal agency]], [[Housing affordability]], [[Middle class]], [[Economic freedom]], [[Capital flight]], [[Government spending]], [[Social mobility]], [[Wealth creation]], [[Austerity]], [[Inheritance tax]], [[Survivorship bias]], [[Baby boomers]], [[Meritocracy]]
+[[Inflation]], [[Capital flight]], [[Monetary policy]], [[Education system]], [[Baby boomers]], [[Personal brand]], [[Profit shifting]], [[Social mobility]], [[Remote work]], [[Economic freedom]], [[Monopoly]], [[Meritocracy]], [[Wealth inequality]], [[Government spending]], [[Middle class]]

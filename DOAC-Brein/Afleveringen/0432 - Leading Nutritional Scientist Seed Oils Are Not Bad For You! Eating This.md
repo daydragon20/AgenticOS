@@ -219,3 +219,19 @@ Berry zegt dat voeding meer is dan voedingsstoffen: de structuur van het voedsel
 
 ## Concepten
 [[Food matrix]], [[Ultra-processed food]], [[Eating rate]], [[Satiety]], [[Blood sugar dip]], [[Nuts]], [[Bioaccessibility]], [[Dietary fiber]], [[Snacking]], [[Chrononutrition]], [[Time-restricted eating]], [[Sleep]], [[Social jet lag]], [[Seed oils]], [[Omega-6]], [[Trans fat]], [[Saturated fat]], [[Cholesterol]], [[Dairy]], [[Menopause]], [[Estrogen]], [[Hormone replacement therapy]], [[Soy isoflavones]], [[Mediterranean diet]], [[Nutrabolics]], [[Randomized controlled trial]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vaste eettijden en vroeg stoppen]] *(9 afl.)*
+- [[Wachten met ontbijt]] *(11 afl.)*
+- [[Vier pijlers in balans]] *(5 afl.)*
+- [[Dagelijkse eiwit- en vezeldoelen]] *(9 afl.)*
+- [[Time restricted eating]] *(5 afl.)*
+- [[Dertig planten per week]] *(7 afl.)*
+- [[Slaap, stress en vriendschap]] *(4 afl.)*
+- [[Zaadoliën versus olijfolie en boter]] *(3 afl.)*
+- [[Gezondheid eerst, toevoegen niet ontzeggen]] *(2 afl.)*
+- [[Eten waar je plezier aan beleeft]] *(2 afl.)*
+- [[Slaaphygiëne volgens onderzoek]] *(2 afl.)*
+- [[Klachten bij specialist bespreken]] *(2 afl.)*
+- [[Cholesterol wat je eet]] *(2 afl.)*
+- [[Noten als snack]] *(2 afl.)*

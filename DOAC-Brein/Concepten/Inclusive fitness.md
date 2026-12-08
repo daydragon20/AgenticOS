@@ -15,4 +15,4 @@ afleveringen: 1
 - Vier evolutionaire modules sturen veel consumentengedrag: survival (voorkeur voor vet voedsel), reproductie (statusproducten als seksuele signalen), kin selection en reciprocal altruism (cadeaus, uitnodigingen). — [[0383 - The Cancelled Professor Husbands Are More Dangerous Than You Think! Men A]] `38:30`
 
 ## Verwant
-[[Overconfidence bias]], [[Monogamy]], [[Humor]], [[Creativity]], [[Parental investment]], [[Pornography addiction]], [[Deontological ethics]], [[Equality of outcome]], [[Compensatory choice]], [[Scientific method]], [[Purpose and meaning]], [[Social connection]], [[Self-control]], [[Anti-fragility]], [[Golden mean]]
+[[Equality of outcome]], [[Overconfidence bias]], [[Theory of mind]], [[Assortative mating]], [[Free speech]], [[Humor]], [[Self-awareness]], [[Social connection]], [[Self-control]], [[Openness to experience]], [[Deontological ethics]], [[Birth order]], [[Adaptation vs exaptation]], [[Pornography addiction]], [[Sperm competition]]

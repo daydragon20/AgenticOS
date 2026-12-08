@@ -145,3 +145,12 @@ Steve-O legt uit hoe een kindertijd met een alcoholistische moeder, een afwezige
 
 ## Concepten
 [[Addiction]], [[Alcoholism]], [[Recovery]], [[Twelve-step program]], [[Attention seeking]], [[Fear of death]], [[Mortality]], [[Psychosis]], [[Grief]], [[Childhood trauma]], [[Attachment]], [[Hedonic adaptation]], [[Wealth]], [[Survivor guilt]], [[Self-worth]], [[Persona]], [[Relationships]], [[Honesty]], [[Stand-up comedy]], [[Driven vs dragged]], [[Parent-child relationship]], [[Fame]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gedreven versus gesleept]] *(7 afl.)*
+- [[Relaties boven hustle]] *(3 afl.)*
+- [[Zelfwaarde op roem bouwen]] *(3 afl.)*
+- [[Aandoening of probleem niet verbergen]] *(2 afl.)*
+- [[Jong leren relaties aangaan]] *(2 afl.)*
+- [[Combinaties en psychose]] *(2 afl.)*
+- [[Kennis beschermt niet]] *(2 afl.)*

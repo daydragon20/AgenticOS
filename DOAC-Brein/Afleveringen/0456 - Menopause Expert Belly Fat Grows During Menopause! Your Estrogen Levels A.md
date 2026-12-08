@@ -246,3 +246,24 @@ Hormonen zijn de boodschappers van het lichaam en cortisol is de dirigent die ee
 
 ## Concepten
 [[Cortisol]], [[Hormone balance]], [[Testosterone]], [[Estrogen]], [[Perimenopause]], [[Menopause]], [[Hormone replacement therapy]], [[Adverse childhood experiences]], [[Trauma]], [[Precision medicine]], [[Lifestyle medicine]], [[Continuous glucose monitor]], [[Insulin resistance]], [[Ketogenic diet]], [[Intermittent fasting]], [[Fiber]], [[Gut microbiome]], [[Heart rate variability]], [[Autonomic nervous system]], [[Breathwork]], [[Sleep]], [[Endocrine disruptor]], [[Strength training]], [[Vitamin D]], [[Polycystic ovary syndrome]], [[Birth control pill]], [[Psychedelic-assisted therapy]], [[Sexual response]], [[Codependency]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Slaap als eerste prioriteit]] *(22 afl.)*
+- [[Eerlijk praten over seks]] *(12 afl.)*
+- [[Alcohol minimaliseren of laten]] *(14 afl.)*
+- [[Continue glucosemeter gebruiken]] *(9 afl.)*
+- [[Eten en training voor spiermassa]] *(8 afl.)*
+- [[Ademen tegen acute stress]] *(7 afl.)*
+- [[Vezels en groentevariatie]] *(7 afl.)*
+- [[Keto aanpassen aan gewicht en prestatie]] *(4 afl.)*
+- [[Sympathisch versus parasympathisch]] *(5 afl.)*
+- [[Hormoonverstoorders beperken]] *(4 afl.)*
+- [[Vasten en dieet verstoren slaap]] *(3 afl.)*
+- [[Niet-oordelend helpen met grenzen]] *(2 afl.)*
+- [[Cortisol verlagen met rustige beweging]] *(2 afl.)*
+- [[Intensief sporten en stressreactie]] *(2 afl.)*
+- [[Veilige hormoonvorm kiezen]] *(2 afl.)*
+- [[Kiemen en kruisbloemigen]] *(2 afl.)*
+- [[Ashwagandha en rhodiola]] *(2 afl.)*
+- [[Dagelijks morgenlicht en natuur]] *(2 afl.)*
+- [[Hybride auto en spaarrekening]] *(2 afl.)*

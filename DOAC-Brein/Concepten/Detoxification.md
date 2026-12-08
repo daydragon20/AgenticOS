@@ -20,4 +20,4 @@ afleveringen: 3
 - In vetbiopten zitten honderden chemicaliën (PCB, dioxine, pesticiden, zware metalen); tijdens vasten mobiliseert en verwijdert het lichaam die. Hij stelt dat tot 90% van sommige toxinen uit dierlijk voedsel komt. ⚠️ — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]] `1:04:18`
 
 ## Verwant
-[[Endocrine disruptor]], [[Mitochondria]], [[Glutathione]], [[Stress]], [[Insulin resistance]], [[Autonomic nervous system]], [[Gut microbiome]], [[Intermittent fasting]], [[Cosmetics]], [[Dust]], [[Habit]], [[Epigenetics]], [[Exercise]], [[Ultrafine particles]], [[Obesogen]]
+[[Stress]], [[Glutathione]], [[Mitochondria]], [[Endocrine disruptor]], [[Autonomic nervous system]], [[Insulin resistance]], [[Gut microbiome]], [[Intermittent fasting]], [[Habit]], [[Microplastics]], [[Precautionary principle]], [[Transgenerational toxicity]], [[Cookware]], [[Non-monotonic dose response]], [[Fragrance]]

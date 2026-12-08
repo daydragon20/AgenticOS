@@ -21,4 +21,4 @@ afleveringen: 2
 - **Angst waarnemen zonder ermee te versmelten**: Merk de angstreactie op. → Accepteer dat je lichaam beschermt. → Stap terug en wees de waarnemer van de angst. → Laat de theorie over wie je bent los om gehechtheid te verminderen. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `55:50`
 
 ## Verwant
-[[Acceptance]], [[Trauma]], [[Meditation]], [[Suffering]], [[Celibacy]], [[Dopamine]], [[Retreat]], [[Purpose]], [[Neuroplasticity]], [[Mindfulness]], [[Forgiveness]], [[Compassion]], [[Desire]], [[Self-compassion]], [[Grief]]
+[[Meditation]], [[Suffering]], [[Trauma]], [[Acceptance]], [[Inner critic]], [[Retreat]], [[Purpose]], [[Burnout]], [[Compassion]], [[Mindfulness]], [[Neuroplasticity]], [[Reaction vs response]], [[Dopamine]], [[Attention]], [[Emptiness]]

@@ -14,4 +14,4 @@ afleveringen: 1
 - Zijn gentherapie wijzigt zijn genen niet maar verhoogt de expressie van follistatine, dat myostatine (de rem op spiergroei) onderdrukt; dit levert meer spiermassa maar ook andere effecten. — [[0297 - The Anti-Ageing Expert I Have The Erection Of An 18 Year Old!, This Food]] `40:52`
 
 ## Verwant
-[[Measurement]], [[Psychedelics]], [[Hair loss]], [[Oxidized LDL]], [[Extra virgin olive oil]], [[Priming]], [[Nocturnal erection]], [[Longevity]], [[Superintelligence]], [[NAD]], [[Parenting]], [[Discipline]], [[Social norms]], [[Heart rate variability]], [[Sleep]]
+[[Parenting]], [[Psychedelics]], [[Self-deception]], [[Discipline]], [[Air quality]], [[Polyphenol]], [[Biological age]], [[VO2 max]], [[Follistatin]], [[Social norms]], [[Nocturnal erection]], [[People pleasing]], [[Measurement]], [[Heart rate variability]], [[Superintelligence]]

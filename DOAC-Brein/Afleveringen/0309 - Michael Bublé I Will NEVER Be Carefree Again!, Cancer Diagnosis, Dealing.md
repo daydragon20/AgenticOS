@@ -208,3 +208,13 @@ Bublé vertelt hoe familie, tien jaar volhouden zonder erkenning en bijna geen k
 
 ## Concepten
 [[Perseverance]], [[Creativity]], [[Imitation]], [[Gatekeeper]], [[Priorities]], [[Ego]], [[Perspective]], [[Authenticity]], [[Personal branding]], [[Comfort zone]], [[Mastery]], [[Work-life balance]], [[Fatherhood]], [[Faith]], [[Therapy]], [[Humility]], [[Fear]], [[Late bloomer]], [[Mentorship]], [[Legacy]], [[Regret]], [[Social media]], [[Self-honesty]], [[Entrepreneurship]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Grote besluiten delen]] *(4 afl.)*
+- [[Delen hoe je je echt voelt]] *(5 afl.)*
+- [[Zelfbedrog en eigen waarde]] *(4 afl.)*
+- [[Bezit maakt niet gelukkig]] *(2 afl.)*
+- [[Kwaliteit en authenticiteit bewaken]] *(2 afl.)*
+- [[Werkritme aanpassen aan gezin]] *(2 afl.)*
+- [[Zoek een passie en begin]] *(2 afl.)*
+- [[Basis trouw blijven in dal]] *(2 afl.)*

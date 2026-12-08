@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 17
+afleveringen: 18
 ---
 # Dating
 
-*Komt voor in 17 aflevering(en).*
+*Komt voor in 18 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een groot pijnpunt (geen zelfvertrouwen om iemand te ontmoeten of om weg te gaan); James vergelijkt het met marketing en prospecting. — [[0174 - James Smith Become Confident In 100 Minutes]]
@@ -46,6 +46,7 @@ afleveringen: 17
 - **Vul je agenda met een sociaal leven en eigen plannen.** — Het maakt je charismatischer, 'beschikbaarheid' is vaak onaantrekkelijk. — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:46:18`
 - **Oefen afwijzing met een bewust 'nee'-doel.** — Succesvolle mensen hebben veel nee's overleefd; weerbaarheid tegen afwijzing is de vaardigheid. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:12:02`
 - **Ga in plaats van meteen af te haken naar een tweede date als de eerste 'oké' was.** — Slow burners, zoals Urys man, worden anders gemist. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `46:43`
+- **Werk aan jezelf en ga naar plekken waar je type partner komt.** — Wie niet aantrekkelijk is voor de persoon die hij wil, blijft verlangen naar wie hem niet terug wil. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:56:07`
 
 ## Inzichten
 - Kwetsbaar zijn bij daten betekent niet alle wonden meteen delen: een compliment, lachen om iemands grap, passie voor iets nerdy tonen of iets benoemen waar je aan werkt zijn kleine kwetsbare daden; naarmate iemand je beter kent kun je meer delen. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `1:01:25`
@@ -86,6 +87,9 @@ afleveringen: 17
 - Meer dan 50% van de 18-24-jarige mannen heeft nooit een vrouw persoonlijk uitgevraagd (Pew); sinds 2017 is online de belangrijkste manier om partners te ontmoeten. Ury ziet dat mensen niet durven benaderen uit angst voor 'creepy' en virale schaamvideo's. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:14:05`
 - Veel mannen denken dat ze perfect moeten zijn, maar vrouwen verwachten vooral inspanning: de naam van haar beste vriendin onthouden, vragen hoe haar vergadering ging, een doordachte date plannen. Daarmee zit je al boven 90% van de mannen. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:21:21`
 - Aantrekkelijke mannen die kunnen kiezen krijgen vaak beslissingsverlamming; sommigen zijn op 40 nog ongetrouwd en onderschatten de opportuniteitskosten van kinderen. Voor vrouwen is leeftijd sneller een nadeel dan voor mannen. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:26:29`
+- Om een relatie te vinden: eerst vraag je je af of je het soort persoon bent dat de gewenste partner zou willen. Zo niet, werk dan aan jezelf (garderobe, fitheid). Daarna ga je naar plekken waar jouw type mensen komt. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:56:07`
+- De sportschool is volgens Williamson een van de meest betrouwbare manieren voor een man om aantrekkelijker te worden en voor iedereen goed omdat je er onafhankelijk van een partner voordeel van hebt. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:58:46`
+- Vrouwen kunnen receptiviteit cultiveren: mannen durven na #MeToo minder aan te spreken, dus geef duidelijke signalen. Wijs een man die toch aanspreekt niet publiekelijk af; dat maakt het voor de volgende vrouw moeilijker. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `2:00:17`
 
 ## Protocollen
 - **Kwetsbaar zijn bij daten**: Begin met kleine echte daden: een compliment, lachen om een grap, een passie of nerdy hobby delen, iets benoemen waar je aan werkt. → Vermijd de PR-versie en zelfkritiek om de ander voor te zijn. → Deel diepere onzekerheden naarmate de ander je beter kent. → Onthul niet al je wonden meteen. — [[0142 - Matthew Hussey The Secret To Building A Perfect Relationship]] `1:03:00`
@@ -94,4 +98,4 @@ afleveringen: 17
 - **Zoveel mogelijk toevallige contacten voor een partner**: Accepteer altijd uitnodigingen voor etentjes → Praat met mensen in de koffierij en spreek interesse uit → Vraag iemand die je leuk vindt voor een koffie → Geef geen balans meer op voor die periode en investeer je overige energie in veel willekeurige contacten — [[0190 - The Number One Reason This Generation Is Struggling Scott Galloway]] `26:33`
 
 ## Verwant
-[[Parenting]], [[Relationships]], [[Purpose]], [[Communication]], [[Resilience]], [[Loneliness]], [[Vulnerability]], [[Trauma]], [[Confidence]], [[Empathy]], [[Attraction]], [[Alcohol]], [[Social media]], [[Authenticity]], [[Mental health]]
+[[Parenting]], [[Relationships]], [[Purpose]], [[Resilience]], [[Communication]], [[Alcohol]], [[Loneliness]], [[Attraction]], [[Vulnerability]], [[Confidence]], [[Trauma]], [[Empathy]], [[Social media]], [[Authenticity]], [[Mental health]]

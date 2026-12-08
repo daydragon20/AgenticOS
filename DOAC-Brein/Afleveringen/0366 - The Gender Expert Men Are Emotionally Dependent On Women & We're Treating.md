@@ -217,3 +217,13 @@ Reeves betoogt dat jongens en mannen in ontwikkelde landen achterblijven (onderw
 
 ## Concepten
 [[Masculinity]], [[Gender gap]], [[Male suicide]], [[Need to be needed]], [[Overlapping distribution]], [[Provider role]], [[Fatherhood]], [[Loneliness]], [[Male friendship]], [[Shoulder-to-shoulder communication]], [[Men's sheds]], [[Toxic masculinity]], [[Mature masculinity]], [[Dating apps]], [[Marriage]], [[Exit power]], [[Evolutionary psychology]], [[Gender equality]], [[Couples therapy]], [[Male therapists]], [[Role models]], [[Algorithm]], [[Education]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Werk kiezen op leren en liefde]] *(6 afl.)*
+- [[Investeer in vriendschappen]] *(4 afl.)*
+- [[Leren door voorbeeld]] *(4 afl.)*
+- [[Assertief in plaats van pleasend]] *(3 afl.)*
+- [[Taal rond zelfdoding]] *(2 afl.)*
+- [[Rolmodel zijn voor jongens]] *(2 afl.)*
+- [[Verantwoordelijkheid nemen (2)]] *(2 afl.)*
+- [[Beleid voor jongens en mannen]] *(2 afl.)*

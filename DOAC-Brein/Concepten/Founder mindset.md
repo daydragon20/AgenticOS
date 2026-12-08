@@ -16,4 +16,4 @@ afleveringen: 1
 - Elke CEO, generaal of bisschop is een politicus: je organiseert keuzes, loyaliteit en macht om dingen te bereiken. Founders zijn sterk in het zien van wat kan en doorbreken van muren, maar denken vaak dat ze overal goed in zijn; politiek vraagt nederigheid en slimmere mensen om je heen. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `34:06`
 
 ## Verwant
-[[Responsibility]], [[Democratic Party]], [[Conflict of interest]], [[Education]], [[Courage]], [[Government]], [[Policy entrepreneur]], [[Capital gains tax]], [[Stein's law]], [[Billionaire power]], [[Credibility]], [[Democracy]], [[Security]], [[Leadership]], [[Foreign policy]]
+[[Parenting]], [[Courage]], [[Stein's law]], [[National debt]], [[Credibility]], [[Gerrymandering]], [[Security]], [[Policy entrepreneur]], [[Leadership]], [[Bias for action]], [[Proportional representation]], [[Glass box transparency]], [[Competition]], [[Alliances]], [[Campaign finance]]

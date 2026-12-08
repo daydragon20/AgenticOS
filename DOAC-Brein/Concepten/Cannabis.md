@@ -23,4 +23,4 @@ afleveringen: 4
 - Na optredens maakte hij met Zayn een eigen normaliteit op de tourbus: gamen (Call of Duty Zombies), wiet roken en praten. Dat dempte het lawaai in zijn hoofd na een show. — [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]] `26:49`
 
 ## Verwant
-[[Grief]], [[Alcohol]], [[Work-life balance]], [[Exercise]], [[Stress]], [[Anger]], [[Storytelling]], [[Creativity]], [[Remote work]], [[Outsider]], [[Contribution]], [[Company culture]], [[Career]], [[Gratitude]], [[Insecurity as motivation]]
+[[Grief]], [[Alcohol]], [[Work-life balance]], [[Stress]], [[Exercise]], [[Parenting]], [[Career]], [[Role models]], [[Curiosity]], [[Public speaking]], [[Innovation]], [[Insecurity as motivation]], [[Timing]], [[Remote work]], [[Anger]]

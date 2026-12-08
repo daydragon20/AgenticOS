@@ -22,4 +22,4 @@ afleveringen: 1
 - Er bestaan artikelen die vrouwen adviseren hoe ze casual seks kunnen hebben zonder ellendig te zijn, bijvoorbeeld door ecstasy te nemen om emotionele binding te dempen. Perry vindt dat dystopisch: je hoeft je hersenen niet te hacken om iets te doorstaan wat je niet wilt. — [[0361 - Casual Sex Is Almost Always Dangerous For Women! This Is What Casual Sex]] `1:02:14`
 
 ## Verwant
-[[Gender roles]], [[Monogamy]], [[Dating apps]], [[Consent]], [[Contraception]], [[Testosterone]], [[Peer pressure]], [[Oxytocin]], [[Stepparent]], [[Marriage]], [[Hypergamy]], [[Fertility rate]], [[Parenting]], [[Sexual revolution]], [[Pornography]]
+[[Parenting]], [[Polygamy]], [[Attraction]], [[Divorce]], [[Peer pressure]], [[Gender roles]], [[Fertility rate]], [[Testosterone]], [[Consent]], [[Oxytocin]], [[Mimetic behavior]], [[Marriage]], [[Contraception]], [[Sex differences]], [[Dating apps]]

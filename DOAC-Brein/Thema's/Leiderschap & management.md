@@ -3,10 +3,10 @@ type: thema
 ---
 # Leiderschap & management
 
-105 afleveringen.
+117 afleveringen.
 
 ## Kernconcepten
-[[Leadership]], [[Resilience]], [[Work-life balance]], [[Company culture]], [[Hiring]], [[Entrepreneurship]], [[Authenticity]], [[Loneliness]], [[Grief]], [[Social media]], [[Empathy]], [[Purpose]], [[Remote work]], [[Delegation]], [[Imposter syndrome]], [[Focus]], [[Failure]], [[Parenting]], [[Mentorship]], [[Artificial intelligence]], [[Burnout]], [[Identity]], [[Product-market fit]], [[Self-awareness]], [[Creativity]], [[Innovation]], [[Storytelling]], [[Community]], [[Trust]], [[Vulnerability]], [[Team culture]], [[Happiness]], [[Anxiety]], [[Decision making]], [[Mental health]], [[Risk taking]], [[Active listening]], [[Perfectionism]], [[Trauma]], [[Fear of failure]]
+[[Leadership]], [[Resilience]], [[Work-life balance]], [[Company culture]], [[Hiring]], [[Authenticity]], [[Entrepreneurship]], [[Loneliness]], [[Grief]], [[Artificial intelligence]], [[Social media]], [[Purpose]], [[Delegation]], [[Imposter syndrome]], [[Empathy]], [[Remote work]], [[Focus]], [[Mentorship]], [[Failure]], [[Burnout]], [[Parenting]], [[Identity]], [[Trust]], [[Product-market fit]], [[Self-awareness]], [[Creativity]], [[Vulnerability]], [[Innovation]], [[Storytelling]], [[Active listening]], [[Decision making]], [[Community]], [[Team culture]], [[Happiness]], [[Anxiety]], [[Mental health]], [[Perfectionism]], [[Communication]], [[Risk taking]], [[Boundaries]]
 
 ## Afleveringen
 - [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]]
@@ -20,6 +20,18 @@ type: thema
 - [[0599 - Why Are You Still Letting Fear Control Your Future]]
 - [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 - [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]]
+- [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]]
+- [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]]
+- [[0571 - Are We Heading Into A Ground War With Iran The 70% Probability You Need T]]
+- [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]]
+- [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]]
+- [[0562 - Are We Trapped In An Unwinnable War With Iran]]
+- [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]]
+- [[0539 - The Gaslighting & Conversation Expert This Is A Sign You’ll Divorce in 10]]
+- [[0533 - Secret Service Agent Never Label Someone A Narcissist! This Habit Makes P]]
+- [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]]
+- [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]]
+- [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]]
 - [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
 - [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
 - [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
@@ -114,3 +126,7 @@ type: thema
 - [[0066 - I Won 11 World Titles Because They Said I Couldn't - Anna Hemmings MBE]]
 - [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]]
 - [[0002 - E2 Happiness, Meditation & Weird Wins]]
+
+## ↓ Onderwerpen
+- [[Snel handelen in leiderschap]]
+- [[Teams bouwen en leiden]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - De democratische kern moet draaiboeken klaar hebben voor het moment dat dictators sterven, zoals oorlogsplannen op de plank liggen. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `1:34:15`
 
 ## Verwant
-[[Problem vs situation]], [[Rules-based order]], [[Pivotal error]], [[Maritime order]], [[Limited vs unlimited objectives]], [[Continentalism]], [[Nuclear proliferation]], [[Alliance system]], [[Opportunity cost]], [[Monopsony]], [[Institution building]], [[American hubris]], [[Norms]], [[Death ground]], [[Compounding wealth]]
+[[Dictatorship]], [[Alliance system]], [[Half-court tennis]], [[Continentalism]], [[Nuclear proliferation]], [[Economic growth]], [[Monopsony]], [[Rules-based order]], [[Sanctions]], [[Disinformation]], [[Death ground]], [[Norms]], [[American hubris]], [[Negative objective]], [[Problem vs situation]]

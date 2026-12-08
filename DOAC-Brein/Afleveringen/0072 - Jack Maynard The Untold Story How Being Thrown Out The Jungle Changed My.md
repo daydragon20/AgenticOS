@@ -148,3 +148,13 @@ Jack vertelt hoe een cancel-moment (oude, domme tweets van op zijn 15e die midde
 
 ## Concepten
 [[Cancel culture]], [[PTSD]], [[Anxiety]], [[Depression]], [[Fight or flight]], [[Therapy]], [[Avoidance]], [[Social support]], [[Chunking]], [[Exercise]], [[Resilience]], [[Distraction]], [[Burnout]], [[Social media]], [[Algorithm]], [[Relationship]], [[Comfort zone]], [[Shame]], [[Emotional suppression]], [[Entrepreneurship]], [[Trauma]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Vroeg hulp zoeken]] *(3 afl.)*
+- [[Hoe angst werkt]] *(3 afl.)*
+- [[Groot doel in kleine stappen]] *(4 afl.)*
+- [[Angst serieus nemen en herkaderen]] *(3 afl.)*
+- [[Zwijgen en vermijden verergert]] *(3 afl.)*
+- [[Afleiding door het grappige]] *(2 afl.)*
+- [[Rust en vertrouwen uit relatie]] *(2 afl.)*

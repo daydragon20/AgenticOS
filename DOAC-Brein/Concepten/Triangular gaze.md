@@ -18,4 +18,4 @@ afleveringen: 1
 - Door de relatie met anderen te zien wordt je partner weer nieuw: je raakt 'verkalkt' in een vaste manier van omgaan, en hoe anderen haar zien laat je haar opnieuw zien. Het zijn 'nieuwe cellen'. — [[0439 - Notable Moment Love Expert Reveals Why 80% Of Modern Relationships Fail]] `13:28`
 
 ## Verwant
-[[Novelty]], [[Resentment]], [[Autonomy]], [[Erotic desire]], [[Loneliness]], [[Gender differences]], [[Enlightened self-interest]], [[Maintenance sex]], [[Infidelity]], [[Complacency]], [[Intimacy]], [[Relationship]], [[Sexual frustration]], [[Gratitude]]
+[[Resentment]], [[Gender differences]], [[Enlightened self-interest]], [[Relationship]], [[Infidelity]], [[Intimacy]], [[Novelty]], [[Maintenance sex]], [[Complacency]], [[Loneliness]], [[Erotic desire]], [[Gratitude]], [[Autonomy]], [[Sexual frustration]]

@@ -257,3 +257,22 @@ Volgens de Gottmans zijn compatibiliteit en 'de ene ware' mythes: elk stel heeft
 
 ## Concepten
 [[Compatibility]], [[Perpetual problems]], [[Four Horsemen]], [[Contempt]], [[Criticism]], [[Defensiveness]], [[Stonewalling]], [[Flooding]], [[Positive to negative ratio]], [[Bids for connection]], [[Turning toward]], [[Gratitude]], [[Atone-Attune-Attach]], [[Infidelity]], [[Trust]], [[PTSD]], [[Gaslighting]], [[Narcissism]], [[Domestic violence]], [[Coolidge effect]], [[Emotional connection]], [[Friendship]], [[Loneliness]], [[Self-esteem]], [[State of the Union meeting]], [[Non-defensive listening]], [[Good enough relationship]], [[Attachment style]], [[Sex]], [[Communication]], [[Longevity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Nieuwsgierig in plaats van oordelen]] *(7 afl.)*
+- [[Kwetsbaar en alert op de eerste date]] *(3 afl.)*
+- [[Delen hoe je je echt voelt]] *(5 afl.)*
+- [[Partnerkeuze als grote beslissing]] *(4 afl.)*
+- [[Luisteren als partner praat]] *(3 afl.)*
+- [[Dankbaarheid voor je partner]] *(3 afl.)*
+- [[Wekelijks relatiegesprek]] *(3 afl.)*
+- [[Geen afgedwongen vergeving of excuus]] *(2 afl.)*
+- [[Vier ruiters van Gottman]] *(3 afl.)*
+- [[Vrienden maken via nieuwsgierigheid]] *(3 afl.)*
+- [[Weinig noteren tijdens gesprekken]] *(2 afl.)*
+- [[Therapie voor ondernemers en bij affaire]] *(2 afl.)*
+- [[Rouwen en ontspannen daten]] *(2 afl.)*
+- [[Merk wat mensen met je doen]] *(2 afl.)*
+- [[Contempt voorspelt breuk]] *(2 afl.)*
+- [[Alcohol en grenzen bij daten]] *(2 afl.)*
+- [[Gedrag en oordeel bij nieuwe partner]] *(2 afl.)*

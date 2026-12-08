@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 20
+afleveringen: 23
 ---
 # Menopause
 
-*Komt voor in 20 aflevering(en).*
+*Komt voor in 23 aflevering(en).*
 
 ## Hoe gasten het zien
 - Perimenopauze gaf haar lage eigenwaarde, angst, hersenmist en minder plezier; ze herkende het pas door een gast in haar podcast. — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]]
@@ -22,6 +22,9 @@ afleveringen: 20
 - Moment waarop de menstruatie definitief stopt; Szal ziet veel klachten als voorkomelijk met hormoontherapie en leefstijl. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]]
 - Transitie (midden 40 tot midden 50) met klachten die naleving bemoeilijken; verwachtingen verlagen in plaats van het hele programma om te gooien. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]]
 - Medisch een enkele dag: één jaar na de laatste menstruatie; feitelijk het stoppen van de eierstokfunctie. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
+- Periode na het verdwijnen van oestrogeen, met versneld botverlies, insulineresistentie en meer ontsteking. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
+- Daling van oestrogeen verlaagt hersenglucose-metabolisme en verstoort slaap, wat het Alzheimer-risico verhoogt. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
+- Door dalende oestrogeen verschuift vetopslag naar de buik, wat vanaf ongeveer twee jaar voor de laatste menstruatie versnelt. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]]
 - Estrogeen speelt een rol in creatinemetabolisme; creatine kan spier- en botverlies rond de overgang helpen vertragen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 - Volgens Rubin een soort castratie-event: estrogeen zakt naar nul en dat raakt bot, brein, hart, blaas en seksuele gezondheid. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
 - In perimenopauze verandert slaap, zoutregulatie en trainingsrespons; hormoontherapie vervangt leefstijl niet. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
@@ -46,6 +49,8 @@ afleveringen: 20
 - **Wees kritisch op overgangssupplementen; sojaisoflavonen zijn de enige met enig bewijs.** — Berry waarschuwt voor 'menowashing'. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:54:15`
 - **Bespreek HRT met een arts als je overgangsklachten hebt.** — Bewijs voor symptoomverlichting is sterk; mogelijk gunstig voor bloeddruk, cholesterol en buikvet. — [[0432 - Leading Nutritional Scientist Seed Oils Are Not Bad For You! Eating This]] `1:51:40`
 - **Verlaag je verwachting in de overgang, maar houd eiwit en training gelijk.** — Klachten en stress maken naleving lastiger; er is niets speciaals nodig. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `34:20`
+- **Neem de regie over je eigen gezondheidszorg.** — Het systeem is niet voor de oudere vrouw gebouwd. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `2:29:59`
+- **Overweeg een ketogeen dieet of exogene ketonen bij Alzheimer of in de perimenopauze.** — Omzeilt het slechte glucosegebruik van de hersenen. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `44:41`
 
 ## Inzichten
 - Menopauze kan vrouwen met topcarrières doen stoppen door angst, lage eigenwaarde en hersenmist. Een hedgefondsvriendin nam testosteron om haar baan niet kwijt te raken; vrouwen hebben testosteron nodig dat daalt in de midlife. ⚠️ — [[0191 - Gabby Logan Opens Up About Her Heartbreaking Past]] `56:08`
@@ -122,6 +127,18 @@ afleveringen: 20
 - Voor een hooggetrainde perimenopauzale cliënte die de laatste 8 pond vet wilde verliezen was 1-2 pond per maand het realistische tempo; visualiseren met een gallon boter of 32 stukken boter maakt het tastbaar. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `1:06:28`
 - Minder dan 1% van het onderzoeksgeld gaat naar vrouwen boven de 40, terwijl vrouwen 51% van de bevolking en ± 80% van de gezondheidsbeslissingen vertegenwoordigen. Vrouwen leven gemiddeld 6 jaar langer maar ± 20% van hun leven in slechte gezondheid. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `6:44`
 - Perimenopause begint gemiddeld 7 tot 10 jaar voor de menopauze (bij ± 51 jaar), dus rond midden dertig tot veertig; een 46- tot 48-jarige met cyclus zit vrijwel zeker in perimenopauze. — [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]] `2:48:59`
+- Spier en eierstokken zijn de meest levensverlengende (geroprotectieve) organen bij vrouwen; de eierstokken hebben een houdbaarheidsdatum, dus later blijft vooral spier over. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `35:23`
+- Bot piekt tot 25-30 jaar; mannen verliezen ~1% per jaar, vrouwen dalen langzaam tot het oestrogeen weg valt en verliezen dan 15-20% van hun botdichtheid in de perimenopauze doordat oestrogeen ontsteking en de osteoclast (bot afbrekende cel) niet meer in toom houdt. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `37:29`
+- Drie doelen: levensduur (extreme calorierestrictie), topprestatie (kortere levensduur bij sommige contactsporten) en gezondheidsspanne (de middenweg waar de meeste mensen zitten); kies bewust. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `1:56:47`
+- Roken, chronische emotionele stress en BPA-blootstelling hangen samen met eerdere menopauze (BPA met lagere eicelvoorraad); soja kan BPA-effecten verminderen volgens een genoemde studie. ⚠️ — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `2:16:02`
+- Het medisch systeem is niet gebouwd voor de vrouw na de voortplanting; niemand 'bezit' de menopauze, dus je moet zelf de regie nemen en een goede zorgpartner zoeken. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `2:29:59`
+- Dementie hoort volgens de gast niet bij normaal ouder worden; vrouw zijn is op zich een risicofactor, het is niet alleen dat vrouwen langer leven. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `03:40`
+- Bij Alzheimer en in de perimenopauze kunnen hersencellen glucose slecht gebruiken (energiecrisis). Astrocyten breken dan myeline af om ketonen te maken. Ketonen zijn een alternatieve brandstof die de hersenen goed benutten. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `42:34`
+- Bij de start van de perimenopauze daalt het hersenglucosemetabolisme met ± 30%, wat hersenmist verklaart; hoogoplopende nachtzweten en opvliegers (60-65% van de vrouwen) verstoren bovendien de slaap. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `44:10`
+- Zonder oestrogeen raakt de hypothalamus de temperatuurregeling kwijt: bij een kleine temperatuurstijging schiet hij door en volgt een opvlieger. Dat fragmenteert de slaap. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `47:46`
+- Een kleine RCT bij perimenopauzale vrouwen vond dat een medium dosis (± 1,5 g/dag) mood en cognitie verbeterde, vergeleken met 750 mg en placebo; de gast benadrukt dat het een kleine studie is. ⚠️ — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:24:18`
+- Oestrogeen stuurt vetopslag naar heupen en billen in plaats van rond organen; bij daling in de peri-menopauze gaat vet binnen korte tijd naar de buik. Testosteron helpt visceraal vet te verbranden, dus de daling met leeftijd draagt bij bij mannen. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `13:24`
+- Het SWAN-onderzoek toont dat vrouwen een versnelde toename van visceraal vet krijgen vanaf ongeveer twee jaar voor de laatste menstruatie; de gast ervoer dit zelf bijna van de ene dag op de andere. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `35:40`
 - Bij postmenopauzale vrouwen verminderde creatine plus krachttraining het verlies van botdichtheid rond de heup en hield de botstructuur beter intact, maar het bouwt geen bot op en is geen osteoporosebehandeling. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `26:17`
 - Estrogeen is betrokken bij creatinemetabolisme in spier en brein; rond de overgang kan creatine botverlies, spierverlies en cognitie ondersteunen, en jongere vrouwen zouden misschien weefselreserves kunnen opbouwen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `55:09`
 - Zelfs de rijkste en beroemdste vrouwen krijgen geen goede hormoon- en seksuele zorg, omdat artsen er niet voor zijn opgeleid. De opleiding in medische school en residentie bevat het nauwelijks. — [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]] `03:35`
@@ -133,4 +150,4 @@ afleveringen: 20
 - **Mosconi's persoonlijke menopauze-voorbereiding**: Eet voedzaam en mediterraan met veel antioxidanten → Beweeg regelmatig op matige intensiteit → Zorg voor slaaphygiëne en neem decaf → Verminder stress → Vermijd plastic en andere toxines (glas in de keuken, gefilterd huiswater) → Laat regelmatig medische controles doen → Overweeg op het juiste moment hormoontherapie (nog niet besloten) — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `52:10`
 
 ## Verwant
-[[Hormone replacement therapy]], [[Estrogen]], [[Insulin resistance]], [[Sleep]], [[Perimenopause]], [[Testosterone]], [[Vitamin D]], [[Protein]], [[Communication]], [[Menstrual cycle]], [[Cortisol]], [[Circadian rhythm]], [[Intermittent fasting]], [[Creatine]], [[PCOS]]
+[[Estrogen]], [[Hormone replacement therapy]], [[Sleep]], [[Insulin resistance]], [[Vitamin D]], [[Perimenopause]], [[Creatine]], [[Testosterone]], [[Intermittent fasting]], [[Circadian rhythm]], [[Protein]], [[Resistance training]], [[Cortisol]], [[Menstrual cycle]], [[Inflammation]]

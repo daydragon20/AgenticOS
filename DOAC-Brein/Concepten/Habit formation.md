@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 19
+afleveringen: 22
 ---
 # Habit formation
 
-*Komt voor in 19 aflevering(en).*
+*Komt voor in 22 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een gewoonte opbouwen via ritualisering, zichtbaarheid (de fles op het nachtkastje), tijdstip kiezen en terugkoppeling. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -18,6 +18,7 @@ afleveringen: 19
 - Gewoonten doorbreek je met nieuwe, afwijkende prikkels en door het verhaal over jezelf uit te dagen; vaste herinneringen verliezen hun effect. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]]
 - Zet een vaste regel in zodat je niet telkens hoeft te beslissen, zoals tandenpoetsen na het ontbijt. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]]
 - Stop het onderhandelen met jezelf en zet de eerste stap (een opwarmset); het pad van de minste weerstand is anders aantrekkelijker. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]]
+- De eerste weken zijn het zwaarst; daarna slaat het om in een gewoonte die je leuk vindt. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]]
 - Consistentie hangt af van praktische hulpmiddelen: supplementen zichtbaar neerzetten, in koffie of yoghurt, of als gummy. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 
 ## Advies
@@ -58,6 +59,11 @@ afleveringen: 19
 - **Investeer 8 tot 12 uur per week uit je schermtijd in drie dingen.** — Galloway ziet tijd als kapitaal van jonge mannen en wil het herinvesteren in hoger rendement. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:09:30`
 - **Stop het onderhandelen en zet de eerste stap naar de training.** — Het pad van de minste weerstand is anders te aantrekkelijk. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `09:19`
 - **Begin klein en bouw uit; probeer niet alles tegelijk.** — Te veel tegelijk verlamt. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `2:09:40`
+- **Definieer vandaag één meetbaar doel en begin morgen.** — Pie-in-the-sky doelen mislukken; de eerste weken zijn het zwaarst. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:10:17`
+- **Houd vol in de eerste weken van een nieuwe gewoonte tot het inflectiepunt.** — Het harde werk zit aan het begin; daarna ga je het leuk vinden. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:10:48`
+- **Tijdens je hardste training: zeg tegen jezelf dat alles daarvoor makkelijk was.** — Het echte werk zit in wat je niet wil doen (geïnspireerd door David Goggins). — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:09:46`
+- **Neem elke dag 15 minuten voor micro-leren over iets nuttigs, in plaats van die tijd te scrollen.** — Leren houdt je wendbaar in een veranderende wereld en bouwt een nieuw patroon zonder overweldiging. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `43:43`
+- **Verander maximaal twee dingen tegelijk en geef jezelf 8 weken voordat je er twee bij doet.** — Het brein kan maar twee nieuwe veranderingen aan; mislukken van nieuwjaarsvoornemens komt door alles tegelijk doen. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:14:57`
 - **Maak creatine onderdeel van je routine door het zichtbaar en op je route te leggen.** — Consistentie is de grootste drempel; het effect is niet direct voelbaar. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `1:03:24`
 
 ## Inzichten
@@ -103,6 +109,12 @@ afleveringen: 19
 - Wat starten tegenhoudt is niet het obstakel maar dat het pad van de minste weerstand uitnodigender is. Als je het onderhandelen stopt en de eerste actie doet, trekt dat je meestal door de deur. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `08:48`
 - Starten in je 40-50 is moeilijker dan in je tienerjaren/20, maar nog altijd veel beter dan niet beginnen. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `08:16`
 - Het grootste misverstand: te veel willen doen en daardoor verlamd raken. Begin met de overduidelijke voedingsfouten, ga naar de sportschool, bouw een gewoonte van maanden en intensiveer later. — [[0470 - The Truth About Creatine, Belly Fat, and Getting Shredded! Jeff Cavaliere]] `2:09:08`
+- Inspiratie en motivatie zijn volgens Pearlman waardeloos als er geen actie op volgt; hij wil dat mensen minstens één ding uit een gesprek direct toepassen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `37:43`
+- Wat je verdient (sportprestaties zoals ultramarathons) wordt meer gewaardeerd dan wat gekocht of gekregen kan worden, zoals volgers. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:08:14`
+- Het zwaarste werk zit in het begin van een gewoonte; als het eenmaal een inflectiepunt passeert, wordt het zelfversterkend. Pearlman haatte hardlopen en geniet er nu van als vakantie en flow. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:10:17`
+- Veel chronische ziekten komen door leefstijl en inactiviteit; beter eten en meer bewegen lost veel op, ook al wil niemand dat horen. ⚠️ — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:11:19`
+- Blijvende verandering vraagt veranderde drijfveren en waarden, gebeurt in een veranderde bewustzijnstoestand (hypnose-achtig) en moet daarna getraind worden zoals een gewoonte. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:20:34`
+- Waarom de 'two at a time'-regel: het brein kan maar twee nieuwe veranderingen tegelijk aan; New Year's-voornemens falen omdat we alles tegelijk proberen. ⚠️ — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:14:57`
 - Creatine voel je niet meteen zoals cafeïne: spiereffecten merk je na een tot twee weken training, 3-5 g duurt ongeveer een maand; bij cognitie merk je het pas bij stress of slaaptekort. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `1:04:25`
 
 ## Protocollen
@@ -117,6 +129,7 @@ afleveringen: 19
 - **Gewoonte doorbreken via het verhaal**: Benoem het verhaal (bijvoorbeeld 'ik ben een rommelig persoon') → Schrijf een pagina met het tegenovergestelde verhaal → Stel vragen die het verhaal doorbreken en daag de vlotheid uit → Gebruik nieuwe, afwijkende signalen in plaats van herhaalde herinneringen — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `57:03`
 - **Vaste sociale gewoonte**: Kies iets wat je al alleen doet en graag doet (puzzel, hardlopen). → Zoek iemand die hetzelfde wil doen. → Koppel het aan een vast moment, zoals na het ontbijt. → Doe het zonder telkens te beslissen. — [[0440 - Behavioural Psychologist We're Not Having Enough Sex! Fat Makes You Attra]] `1:52:21`
 - **Galloways drie investeringen van schermtijd**: Open je schermtijd en vind 8 tot 12 uur per week → Train drie keer per week met gewichten → Begin klein met geld verdienen (klusjes, bijbaan, certificaat) → Zoek twee keer per week een groep onder vreemden (kerk, softbalclub, vrijwilligerswerk) → Oefen afwijzing: vraag iemand om koffie of een wedstrijd met 'nee' als doel — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:09:30`
+- **De regel van twee**: Kies twee veranderingen uit de tips. → Houd ze 8 weken vol (de tijd die neuroplasticiteit kost). → Voeg daarna twee nieuwe toe, enzovoort. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `2:14:57`
 
 ## Verwant
-[[Depression]], [[Sleep]], [[Relationships]], [[Social media]], [[Loneliness]], [[Parenting]], [[Communication]], [[Motivation]], [[Gratitude]], [[Intrinsic motivation]], [[Happiness]], [[Regret]], [[Discipline]], [[Self-awareness]], [[Resilience]]
+[[Depression]], [[Sleep]], [[Social media]], [[Parenting]], [[Loneliness]], [[Relationships]], [[Discipline]], [[Self-awareness]], [[Resilience]], [[Leadership]], [[Trauma]], [[Communication]], [[Motivation]], [[Dopamine]], [[Happiness]]

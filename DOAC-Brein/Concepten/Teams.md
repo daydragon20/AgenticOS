@@ -19,4 +19,4 @@ afleveringen: 1
 - Freelancers en mensen die alleen werken zijn volgens zijn data de minst betrokken en minst veerkrachtige groep; wat werkt is behandeld worden als lid van het team. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `34:33`
 
 ## Verwant
-[[Stammering]], [[Marketing & sales]], [[Ouderschap & opvoeding]], [[Relationship]], [[Carrière & werk]], [[Psychometrics]], [[Meditation]], [[Promotion]], [[Check-in]], [[Communicatie & invloed]], [[Red threads]], [[Person-job fit]], [[Growth mindset]], [[Strengths]], [[Manager]]
+[[Employee engagement]], [[Meditation]], [[Communicatie & invloed]], [[Marketing & sales]], [[Check-in]], [[Person-job fit]], [[Manager]], [[Burnout]], [[Open-ended questions]], [[Promotion]], [[Theory X and Y]], [[Feedback]], [[Psychometrics]], [[Growth mindset]], [[Active listening]]

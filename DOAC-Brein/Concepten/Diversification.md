@@ -1,29 +1,37 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 15
 ---
 # Diversification
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Door verschillende sectoren te blijven proberen overleefde Virgin technologische omwentelingen en COVID. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]]
 - Spreiden voorkomt dat één aandeel je opgebouwde vermogen vernietigt, zoals Amazon -90% in 24 maanden rond 1999. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]]
+- Niet meer dan een klein deel van je vermogen in een ding en in niet-gecorreleerde dingen; Galloway noemt het zijn kogelvrije vest. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]]
 - Spreiding over veel aandelen via een fonds in plaats van zelf twintig aandelen te kiezen. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
 - Maximaal 5% in een enkel aandeel of obligatie en maximaal 20% in een sector, de regel van zijn moeder. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]]
 - Weddenschappen spreiden zodat je risico sterk daalt zonder rendement te verliezen. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
 - Spreiden over vastgoed, aandelen, speculatieve posities en goud omdat je weet dat elk bezit op zeker moment instort. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
+- Spreiding over 8-12 ongecorreleerde beleggingen verlaagt risico sterk bij gelijk of beter rendement. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]]
+- Spreiden is de enige bescherming tegen het onbekende; hij investeert niet meer dan 3% van zijn vermogen in één ding. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]]
 - Regel nummer een: spreid over aandelen buiten de VS, obligaties, cash, edelmetaal en eventueel vastgoed. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]]
 - Spreiden over aandelen, obligaties, goud, vastgoed en bitcoin om risico te verlagen zonder rendement te verlagen. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]]
 - Spreiding van beleggingen in plaats van een AI-geconcentreerde portefeuille. — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]
 
 ## Advies
 - **Beleg in goedkope indexfondsen en ETF's.** — Individuele aandelen verslaan de markt zelden; tijd en spreiding doen het werk. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `41:08`
+- **Spreid zodra je kapitaal hebt.** — Het markt-effect verslaat individueel talent. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `16:35`
+- **Geef maximaal ongeveer 30% van je spaargeld aan eigen aandelenkeuzes.** — Je leert dat je de markt niet verslaat zonder je spaargeld te riskeren. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:22:42`
 - **Wees voorzichtig met crypto: hooguit 1-5% als speculatie.** — Je hoort alleen succesverhalen en bear markets laten mensen verdwijnen. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:35:28`
 - **Belegg met een strikte spreidingsregel: maximaal 5% per aandeel of obligatie en maximaal 20% per sector.** — Voorkomt dat één verkeerde gok je vermogen vernietigt; zijn moeder deed dit 55 jaar. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `50:46`
 - **Bouw financiele kracht en belegger slim.** — Financiele kracht plus flexibiliteit en kennis zijn de drie dingen die je nodig hebt. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `31:14`
 - **Spreid je weddenschappen.** — Het was een van de twee lessen die Dalio's succes na zijn fout in 1982 bepaalden. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:03:10`
 - **Beperk speculatieve posities tot een klein deel en houd cash buffer.** — Elk bezit crasht ooit; je hebt liquiditeit nodig om niet in een dal te hoeven verkopen. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `41:07`
+- **Spreid je beleggingen over 8 tot 12 ongecorreleerde posities.** — Dalio: vermindert risico met ongeveer 80% terwijl upside blijft. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:31:51`
+- **Diversifieer fors en stop niet meer dan circa 3% van je vermogen in één ding.** — Niemand weet wat gaat gebeuren; diversificatie is de enige kevlar tegen het onbekende. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:34:38`
+- **Kies bij investeren wat je kunt doorstaan: ga voor spreiding en geduld, voorspel geen volgende grote ding.** — Wie zegt te weten wat de volgende winnaar is, weet het niet. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:36:12`
 - **Spreid je beleggingen breed.** — Regel nummer een bij zeepbellen en crashes is diversificatie. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `12:59`
 - **Bezit als je aandelen houdt ze buiten de VS.** — Amerikaanse aandelen zijn volgens hem zwaar overgewaardeerd; buitenlandse zijn goedkoper en deden recent veel beter. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `18:16`
 - **Gebruik een voorbeeldverdeling voor een gewone belegger.** — Bescherming tegen cycli en een bubbelcrash. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:00:11`
@@ -40,6 +48,12 @@ afleveringen: 12
 - Door te diversifiëren overleefde Virgin: toen de iPod de muziekwinkels vernietigde, stapte hij op advies van twee ondernemers in mobiele telefonie. Alleen focussen op platenwinkels had het bedrijf doen verdwijnen. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `24:41`
 - Diversificatie redde de groep tijdens COVID: Virgin Atlantic werd geholpen door de verkoop van aandelen van Virgin Galactic. Het is ook leerzamer en nuttig in crises. — [[0203 - Richard Branson How A Dyslexic Drop-out Built A Billion Dollar Empire]] `26:12`
 - Diversificatie voorkomt dat je alles verliest: zelfs Amazon verloor rond 1999 binnen 24 maanden 90%, maar wie vasthield was later 30-50x rijker. — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `43:14`
+- Hij ging na een ipo in 2002 'all in' op Red Envelope en leende tegen zijn aandelen: door een havenstaking, softwareprobleem en kredietcrisis ging het bedrijf in drie weken van 7 dollar naar faillissement en had hij min 2 miljoen. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `14:32`
+- De markt verslaat prestatie van individuen; wie kapitaal heeft, moet spreiden. Hij investeert nu niet meer dan 3% van zijn vermogen in een ding en overleefde zo het verlies van 5 miljoen in een gezondheidsstartup. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `16:04`
+- Je hoeft de naald in de hooiberg niet te vinden: je kunt de hele hooiberg kopen. De S&P en Nasdaq filteren zichzelf (Kodak eruit, Salesforce erin). — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `17:06`
+- Hij verloor zijn vermogen in 2000 en 2008 door all-in te gaan; diversificatie is nu zijn regel, met bewust ongerelateerde bedrijven (zoals een vliegtuigonderhoudsbedrijf in El Salvador). — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:17:02`
+- Een indexfonds op de S&P 500 bevat ongeveer 24-25% in de Magnificent Seven en Nvidia 3-5%; je profiteert van winnaars en wordt niet vernietigd als zij dalen. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:19:09`
+- Neem 30% van je geld voor een leerzaam eigen-aandelenspel; de rest in een indexfonds. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:22:42`
 - Crypto kan als speculatie 1-5% van je portefeuille zijn, maar beleggers hebben vaak alles erin en houden zich niet aan diversificatie; je hoort alleen de winnaars (survivorship bias). ⚠️ — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:35:28`
 - Eén target date fund op je pensioenjaar is de eenvoudigste manier om te beleggen: het is automatisch gespreid en wordt conservatiever naarmate je ouder wordt. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `03:06`
 - Een fonds bezit honderden aandelen, dus spreiding vraagt geen werk; de belegger hoeft alleen automatisch geld in te leggen. Zelfs professionals zijn slecht in zelf aandelen kiezen. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `04:08`
@@ -51,6 +65,9 @@ afleveringen: 12
 - Singh en Pal verschillen: Pal zit volledig in crypto, Singh houdt crypto als speculatief deel naast eigen bedrijf, vastgoed, aandelen en 2 procent goud. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `23:22`
 - Diversifieer tegen jezelf: aandelen, vastgoed, crypto en goud crashen alle een keer; wat het ene doet kan het andere opvangen. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `32:13`
 - Voor 10.000 dollar beveelt Yang 90 procent indexfondsen en 10 procent speculatief aan, met het doel zo snel mogelijk 100.000 te bereiken; dat duurt circa 7,84 jaar bij 10.000 per jaar in de S&P. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `41:07`
+- De beste beleggers hebben vier gemene delers (Core Four): niet verliezen, asset allocation, asymmetrisch risico/rendement en diversificatie. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:28:45`
+- Ray Dalio: de heilige graal is 8 tot 12 ongecorreleerde beleggingen waar je sterk in gelooft; dat verlaagt het risico met ongeveer 80% en houdt de upside. ⚠️ — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:31:51`
+- Aandelen en obligaties zijn niet altijd ongecorreleerd (2008, 2020); voor echte spreiding heb je ook private equity, private credit en vastgoed nodig. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `1:32:23`
 - Cash lijkt veilig maar is op lange termijn de slechtste belegging: inflatie vreet het weg, rente is vergelijkbaar met inflatie en je betaalt er nog belasting over. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `18:23`
 - Aandelen kunnen 60-70% dalen in een bear market; diversificatie vermindert risico zonder rendement te verlagen. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `20:26`
 - Een huis geeft omgeving, gedwongen sparen en fiscaal voordeel, maar is geen argument voor alleen een huis. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `21:28`
@@ -64,9 +81,10 @@ afleveringen: 12
 - Verwachting voor 2027: een gediversifieerde S&P 500 levert met geluk 5-8%; de afgelopen jaren waren het 11-14% per jaar. Plan voor ongeveer de helft daarvan door populistische druk op rendementen van kapitaal. ⚠️ — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `1:47:19`
 
 ## Protocollen
+- **Algebra of Wealth in korte vorm**: Focus: vind iets waarin je top 1% kunt worden met meer dan 90% werkgelegenheid → Stoicisme: richt je op wat je kunt controleren, vooral uitgaven; gamify sparen → Begin vroeg en voel de kracht van tijd (compounding) → Diversifieer; investeer in goedkope indexfondsen → Gebruik gedwongen sparen → Bouw een kitchen cabinet en relaties → Word eigenaar en gebruik belastingregels legaal — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:18:06`
 - **Moeders beleggingsstrategie (Georgette)**: Neem 20% van je wekelijkse inkomen opzij → Zet het in twee soorten bezit: dividendbetalende large caps en lange Telco-obligaties (7 jaar, 6,5-8%) → Houd maximaal 5% in een enkel aandeel of obligatie en verkoop terug als het eroverheen loopt → Houd maximaal 20% in een sector → Raak het hoofdbedrag niet aan, leef alleen van dividend en rente → Houd dit tientallen jaren vol — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `49:43`
 - **Voorbeeldportefeuille voor een gewone belegger**: ±60% in brede index van aandelen buiten de VS → 5-10% in edelmetaal → Een beetje vastgoed als dat handig is → Rest in obligaties → Lang vasthouden en niet veel handelen — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:00:11`
 - **De vijf voorspellingen voor 2027**: AI-aandelen herstellen deels en leveren bescheiden rendement → Security and resilience investing (defensie, luchtvaart, scheepsbouw, landbouw, farma-grondstoffen, stroomnet) → Zorgaandelen aanhouden → AI-apparatuurbedrijven (net, stroom) zijn het interessantst binnen AI → Online sportweddenschappen en prediction markets lopen tegen een regelgevende terugslag aan — [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]] `54:24`
 
 ## Verwant
-[[Artificial intelligence]], [[Compound interest]], [[Index fund]], [[Entrepreneurship]], [[Real estate]], [[Leverage]], [[Resilience]], [[Bitcoin]], [[Parenting]], [[Focus]], [[Failure]], [[Motivation]], [[Mortgage]], [[Happiness]], [[Cryptocurrency]]
+[[Compound interest]], [[Artificial intelligence]], [[Index fund]], [[Real estate]], [[Leverage]], [[Resilience]], [[Entrepreneurship]], [[Focus]], [[Social media]], [[Geopolitics]], [[Bitcoin]], [[Hiring]], [[Parenting]], [[Leadership]], [[Failure]]

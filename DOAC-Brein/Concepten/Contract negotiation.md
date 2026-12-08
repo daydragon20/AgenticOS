@@ -18,4 +18,4 @@ afleveringen: 1
 - Hij gaf geld op voor vrijheid en kreeg het later terug: voor één gevecht tegen Tyson Fury verdiende hij meer dan in zijn hele UFC-loopbaan. Hij zegt dat vrijheid niet gratis is. — [[0374 - Francis Ngannou Breaks Down Sharing Heartbreaking Story I Don't Know The]] `01:31:00`
 
 ## Verwant
-[[Role model]], [[Wealth]], [[Purpose]], [[Gratitude]], [[Generosity]], [[Planning]], [[Poverty]], [[Growth mindset]], [[Grief]], [[Failure]], [[Masculinity]], [[Persistence]], [[Privacy]], [[Risk management]], [[Decision making]]
+[[Wealth]], [[Role model]], [[Generosity]], [[Persistence]], [[Purpose]], [[Failure]], [[Risk management]], [[Growth mindset]], [[Poverty]], [[Decision making]], [[Athletic career]], [[Privacy]], [[Exercise]], [[Resilience]], [[Freedom]]

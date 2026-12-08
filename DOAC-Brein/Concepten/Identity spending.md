@@ -13,4 +13,4 @@ afleveringen: 1
 - Wees voorzichtig met aankopen die deel van je identiteit worden (bv. een luxe auto); die zijn moeilijk terug te schroeven. Koop mooie dingen als je ze blijvend kunt betalen. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:22:04`
 
 ## Verwant
-[[Gender roles]], [[Budget]], [[Automatic investing]], [[Financial independence]], [[Mortgage]], [[Generosity]], [[Prenup]], [[Marriage]], [[Investing]], [[Diversification]], [[Children and money]], [[Housing]], [[Debt]], [[Opportunity cost]], [[Compound interest]]
+[[Compound interest]], [[Investing]], [[Generosity]], [[Automatic investing]], [[Housing]], [[Diversification]], [[Financial independence]], [[Gender roles]], [[Prenup]], [[Fixed costs]], [[Children and money]], [[Marriage]], [[Index fund]], [[Relationships]], [[Target date fund]]

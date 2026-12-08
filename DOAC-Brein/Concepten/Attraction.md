@@ -82,4 +82,4 @@ afleveringen: 16
 - **Beschikbaarheid signaleren op een feest**: Open torso, geen blokkades. → Croissant-voeten naar de ruimte. → Korte zijdelingse blikken met een glimlach. → Gebaren in de richting van de persoon die je wilt trekken. — [[0414 - The Body Language Expert Stop Using This, It’s Making People Dislike You,]] `2:10:36`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Loneliness]], [[Communication]], [[Leadership]], [[Parenting]], [[Dating]], [[Confidence]], [[Stress]], [[Social media]], [[Empathy]], [[Masculinity]], [[Entrepreneurship]], [[Divorce]], [[Addiction]]
+[[Relationships]], [[Resilience]], [[Loneliness]], [[Communication]], [[Parenting]], [[Leadership]], [[Stress]], [[Confidence]], [[Dating]], [[Social media]], [[Empathy]], [[Entrepreneurship]], [[Masculinity]], [[Divorce]], [[Addiction]]

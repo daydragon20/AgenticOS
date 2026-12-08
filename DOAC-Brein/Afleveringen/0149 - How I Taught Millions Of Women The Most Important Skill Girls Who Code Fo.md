@@ -152,3 +152,11 @@ Saujani vertelt hoe ze van advocaat bij een hedgefonds via twee verloren verkiez
 
 ## Concepten
 [[Gender gap]], [[Intensive parenting]], [[Hustle culture]], [[Burn-out]], [[Imposter syndrome]], [[Failure]], [[Risk taking]], [[Boundaries]], [[Childcare]], [[Paid leave]], [[Mental health]], [[Social entrepreneurship]], [[Leadership]], [[Systemic change]], [[Representation]], [[Storytelling]], [[Bhagavad Gita]], [[Sleep]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Slaap als eerste prioriteit]] *(22 afl.)*
+- [[Beter dan jij aannemen (2)]] *(8 afl.)*
+- [[Ruimte om te verwerken]] *(4 afl.)*
+- [[Eerlijk verdelen]] *(2 afl.)*
+- [[Starten met je kring]] *(2 afl.)*
+- [[A-, B- en C-spelers (2)]] *(2 afl.)*

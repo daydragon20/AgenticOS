@@ -48,4 +48,4 @@ afleveringen: 5
 - **Zoom-eerste-indruk**: Camera aan en minstens 90 cm van je neus. → Lichaam naar camera, zwaai of zeg een warme begroeting. → Heb een korte anekdote of vraag klaar. → Mik op 50% oogcontact met de persoon en 50% met camera. → Gebruik een echte achtergrond met gespreksprikkels. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `30:18`
 
 ## Verwant
-[[Communication]], [[Active listening]], [[Body language]], [[Confidence]], [[Charisma]], [[Intuition]], [[Authenticity]], [[Resilience]], [[Entrepreneurship]], [[Vulnerability]], [[Friendship]], [[Career]], [[Priming]], [[Loneliness]], [[Warmth and competence]]
+[[Communication]], [[Active listening]], [[Charisma]], [[Confidence]], [[Intuition]], [[Body language]], [[Authenticity]], [[Resilience]], [[Entrepreneurship]], [[Attraction]], [[Warmth and competence]], [[Career]], [[Lie detection]], [[Public speaking]], [[Loneliness]]

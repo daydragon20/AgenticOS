@@ -180,3 +180,13 @@ Weinstein stelt dat de wereld door een 'managed reality' is vervuild: instituten
 
 ## Concepten
 [[Artificial intelligence]], [[Artificial life]], [[Superintelligence]], [[Recursive self-improvement]], [[Agentic AI]], [[AI alignment]], [[Air gap]], [[Universal basic income]], [[Coase theorem]], [[Labor market]], [[Capitalism]], [[Managed reality]], [[Special access program]], [[Geometric Unity]], [[Mitochondria]], [[Transhumanism]], [[Peer review]], [[Normalization of deviance]], [[Nuclear weapons]], [[Geopolitics]], [[Hypocrisy budget]], [[Self-compassion]], [[Existential risk]], [[Race dynamics]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[AI leren en bouwen]] *(12 afl.)*
+- [[AI als gereedschap]] *(7 afl.)*
+- [[Misrekening als kernrisico]] *(4 afl.)*
+- [[Mild bij terugval]] *(2 afl.)*
+- [[Gouden tijdperk van complementariteit]] *(3 afl.)*
+- [[AI-oplichters en misleiding]] *(2 afl.)*
+- [[Omgang met AI en AI-bedrijven]] *(2 afl.)*
+- [[Lagen van geheimhouding]] *(2 afl.)*

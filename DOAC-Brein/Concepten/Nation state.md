@@ -13,4 +13,4 @@ afleveringen: 1
 - Natiestaten blijven de ruggengraat van onze beschaving en moeten zich snel updaten om zowel makers als open source te controleren; regulering is nog steeds een echt instrument. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `18:46`
 
 ## Verwant
-[[Open source]], [[Pessimism aversion trap]], [[Autonomous weapons]], [[Race condition]], [[Choke points]], [[Universal basic income]], [[Precautionary principle]], [[Public benefit corporation]], [[Transhumanism]], [[Proliferation]], [[Cybersecurity]], [[Superintelligence]], [[Containment]], [[Scaling laws]], [[Energy]]
+[[Mutually assured destruction]], [[Radical abundance]], [[Unemployment]], [[Precautionary principle]], [[Race condition]], [[Synthetic pathogens]], [[Public benefit corporation]], [[Pessimism aversion trap]], [[Quantum computing]], [[Containment]], [[Existential risk]], [[Autonomous weapons]], [[Transhumanism]], [[Regulation]], [[Proliferation]]

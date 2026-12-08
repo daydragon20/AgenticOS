@@ -17,4 +17,4 @@ afleveringen: 1
 - Het economisch systeem verdient aan financiële onwetendheid (banken, bedrijven, overheid), dus leer het te gebruiken en neem eigen verantwoordelijkheid, ook als je een slechte start had. — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `1:44:16`
 
 ## Verwant
-[[Dopamine]], [[Taxes]], [[Inflation]], [[Liability]], [[Mortgage]], [[Retirement]], [[Financial education]], [[Stereotype threat]], [[75-15-10 rule]], [[Cash-on-cash return]], [[Paycheck to paycheck]], [[Debt]], [[Opportunity cost]], [[Financial fitness]], [[Compound interest]]
+[[Compound interest]], [[Limiting belief]], [[Inflation]], [[Financial fitness]], [[Financial education]], [[Stereotype threat]], [[Cash-on-cash return]], [[Speculative assets]], [[Index fund]], [[75-15-10 rule]], [[Taxes]], [[Mortgage]], [[Gold]], [[Asset]], [[Real estate investing]]

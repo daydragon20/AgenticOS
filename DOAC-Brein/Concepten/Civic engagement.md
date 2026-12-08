@@ -12,4 +12,4 @@ afleveringen: 1
 - Boodschap die de wereld nodig heeft: het hoeft niet zo te zijn, maar het verandert niet vanzelf. Je kunt niet wachten tot een golf of technologie de dag redt; iedereen moet iets inleveren. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `1:52:18`
 
 ## Verwant
-[[Responsibility]], [[Democratic Party]], [[Conflict of interest]], [[Education]], [[Courage]], [[Government]], [[Policy entrepreneur]], [[Capital gains tax]], [[Stein's law]], [[Billionaire power]], [[Credibility]], [[Democracy]], [[Security]], [[Leadership]], [[Foreign policy]]
+[[Parenting]], [[Courage]], [[Stein's law]], [[National debt]], [[Credibility]], [[Gerrymandering]], [[Security]], [[Policy entrepreneur]], [[Leadership]], [[Bias for action]], [[Proportional representation]], [[Glass box transparency]], [[Competition]], [[Alliances]], [[Founder mindset]]

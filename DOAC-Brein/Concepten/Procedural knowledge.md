@@ -13,4 +13,4 @@ afleveringen: 1
 - Parrots versus practitioners: declaratieve kennis (weten over) is iets anders dan procedurele kennis (weten hoe). Je leert meer van je eerste 100 verkoopgesprekken dan van 100 boeken. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]] `2:37:17`
 
 ## Verwant
-[[Responsibility]], [[Storytelling]], [[Wealth]], [[Experimentation]], [[Company culture]], [[Career]], [[Courage]], [[Skill acquisition]], [[First principles]], [[Prioritization]], [[Mentorship]], [[Core four]], [[Marketing]], [[Opportunity cost]], [[Work-life balance]]
+[[Courage]], [[Skill acquisition]], [[Wealth]], [[Career]], [[Mentorship]], [[Personal brand]], [[Prioritization]], [[Metrics]], [[Product-market fit]], [[Work-life balance]], [[Failure tolerance]], [[Feedback]], [[Responsibility]], [[Storytelling]], [[Leverage]]

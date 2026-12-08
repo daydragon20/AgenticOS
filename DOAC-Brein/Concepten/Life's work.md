@@ -15,4 +15,4 @@ afleveringen: 1
 - Bij investeringen in oprichters let hij op veerkracht, optimisme, hard werken en hoog karakter, plus mensen die ook zonder geld hetzelfde zouden doen omdat het hun levenswerk is. Locatie en ervaring boeien hem niet. — [[0245 - Shopify President How To Become A Millionaire For The Price Of A Starbuck]] `1:10:58`
 
 ## Verwant
-[[Customer empathy]], [[Execution]], [[Vulnerability]], [[Remote work]], [[Alpha]], [[Company culture]], [[Spiky profile]], [[Peer group]], [[Anti-fragility]], [[Carrière]], [[Prioritization]], [[Mentorship]], [[Loneliness]], [[Skill stacking]], [[AI]]
+[[Parenting]], [[Rituals]], [[Ikigai]], [[Accountability]], [[Execution]], [[Mentorship]], [[Alpha]], [[Hobby]], [[Mission-driven work]], [[Self-awareness]], [[Skill stacking]], [[Loneliness]], [[Competition]], [[Imposter syndrome]], [[Creator economy]]

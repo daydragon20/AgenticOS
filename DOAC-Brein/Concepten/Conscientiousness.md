@@ -20,4 +20,4 @@ afleveringen: 4
 - Gewetensvolle en extraverte mensen leven volgens Vanessa het langst (gewoontes en steunnetwerk); hoog neurotische mensen het kortst door chronische stress, angst en depressie. ⚠️ — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:54:22`
 
 ## Verwant
-[[Active listening]], [[Dopamine]], [[Purpose]], [[Anxiety]], [[Happiness]], [[Vitamin D]], [[Prefrontal cortex]], [[Responsibility]], [[Remote work]], [[Habit]], [[Alienation]], [[Meaning]], [[Career]], [[Negotiation]], [[Authenticity]]
+[[Active listening]], [[Dopamine]], [[Purpose]], [[Anxiety]], [[Happiness]], [[Vitamin D]], [[Prefrontal cortex]], [[Habit]], [[Career]], [[Meaning]], [[Free speech]], [[Honesty]], [[Self-awareness]], [[Openness to experience]], [[Remote work]]

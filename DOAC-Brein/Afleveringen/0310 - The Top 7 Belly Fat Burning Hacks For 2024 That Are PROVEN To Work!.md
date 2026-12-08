@@ -233,3 +233,40 @@ Een bundel van zeven topmomenten over afvallen en gezondheid. Rode draad: buikve
 
 ## Concepten
 [[Weight gain with age]], [[Muscle mass]], [[Resistance training]], [[Protein]], [[Fiber]], [[Added sugar]], [[Intermittent fasting]], [[Autophagy]], [[Stem cells]], [[Dopamine]], [[Ketones]], [[Thrifty gene hypothesis]], [[Sleep]], [[Leptin and ghrelin]], [[Sleep hygiene]], [[Blood flow to the brain]], [[Inflammation]], [[Omega-3]], [[Grounding]], [[Breathwork]], [[Cold exposure]], [[Circadian rhythm]], [[Artificial sweeteners]], [[Ultra-processed food]], [[Cortisol]], [[Stress]], [[Happiness equation]], [[Expectation]], [[Belly fat]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Eet fruit, drink geen sap]] *(12 afl.)*
+- [[Koele donkere stille slaapkamer]] *(11 afl.)*
+- [[Elke dag zelfde opstaantijd]] *(9 afl.)*
+- [[Licht dimmen voor het slapen]] *(7 afl.)*
+- [[Alcohol en slaapapneu schaden slaap]] *(8 afl.)*
+- [[Meer menselijke verbondenheid]] *(7 afl.)*
+- [[Alcohol niet als medicijn]] *(5 afl.)*
+- [[Geluksvergelijking werkelijkheid min verwachting]] *(6 afl.)*
+- [[Daglicht kort na opstaan]] *(6 afl.)*
+- [[Betere dranken kiezen]] *(5 afl.)*
+- [[Drie voedingsgetallen]] *(2 afl.)*
+- [[Chronische stress actief aanpakken]] *(4 afl.)*
+- [[Dagelijks kort koud water]] *(2 afl.)*
+- [[Basis voor supplementen]] *(2 afl.)*
+- [[Wekelijkse 24-uursvast]] *(2 afl.)*
+- [[Opstaan als slapen niet lukt]] *(3 afl.)*
+- [[Blote voeten op aarde]] *(3 afl.)*
+- [[Ochtendademwerk Wim Hof]] *(3 afl.)*
+- [[Zuurstoftraining met masker]] *(2 afl.)*
+- [[Langere vast bij stilstand]] *(2 afl.)*
+- [[Soorten vastenmethodes]] *(3 afl.)*
+- [[Stuur op voeding en recompositie]] *(3 afl.)*
+- [[Verwachtingen aanpassen, niet beheersen]] *(3 afl.)*
+- [[Boxademhaling en Brecka-ademwerk]] *(2 afl.)*
+- [[Veel eiwit zonder training]] *(2 afl.)*
+- [[Slaapgebrek en eetlust]] *(2 afl.)*
+- [[Afkicken van suiker]] *(2 afl.)*
+- [[48-uurs vast voor dopamine]] *(2 afl.)*
+- [[Vastenstijlen overzicht]] *(2 afl.)*
+- [[Onderdrukte stress lekt toch uit]] *(2 afl.)*
+- [[Doorbloeding van de hersenen]] *(2 afl.)*
+- [[Stimulerende middelen en doorbloeding]] *(2 afl.)*
+- [[Cortisol en buikvet]] *(2 afl.)*
+- [[Slaaphygiëne volgens onderzoek]] *(2 afl.)*

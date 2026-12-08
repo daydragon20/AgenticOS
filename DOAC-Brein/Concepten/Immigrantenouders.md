@@ -13,4 +13,4 @@ afleveringen: 1
 - Zijn opvoeding in een Ghanese immigrantengezin leerde hem dat succes en geluk niet in materiële zaken zitten maar in prestaties waar het gezin trots op is; onderwijs was de weg naar een beter leven. — [[0090 - Reggie Yates Reveals The Secret To Staying Driven & Reaching Your Potenti]] `04:14`
 
 ## Verwant
-[[Teambuilding]], [[Vooroordeel]], [[Identiteit]], [[Veiligheid]], [[Therapie]], [[Intentie versus impact]], [[Roem]], [[Carrière]], [[Shadow work]], [[Mentorschap]], [[Relatie]], [[Geld]], [[Zelfvertrouwen]], [[Hechting]], [[Manifesteren]]
+[[Geld]], [[Controle]], [[Ouderlijke invloed]], [[Geluk]], [[Mentale gezondheid]], [[Impostersyndroom]], [[Trigger]], [[Empathie en begrip]], [[Vergeving]], [[Teambuilding]], [[Zelfkennis]], [[Intentie versus impact]], [[Luisteren]], [[Shadow work]], [[Manifesteren]]

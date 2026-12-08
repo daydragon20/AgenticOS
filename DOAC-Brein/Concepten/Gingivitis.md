@@ -16,4 +16,4 @@ afleveringen: 1
 - Bloedend tandvlees is geen normaal verschijnsel maar een ontstekingssignaal; je zou ook niet accepteren dat je oog of voet dagelijks bloedt. — [[0402 - The Functional Dentist New Research Linking Bleeding Gums & Cancer! If Yo]] `27:02`
 
 ## Verwant
-[[Systemic disease]], [[Genetic predisposition]], [[Tooth decay]], [[Xylitol]], [[Porphyromonas gingivalis]], [[Erectile dysfunction]], [[Oral microbiome]], [[Sugar]], [[Fusobacterium nucleatum]], [[Tooth erosion]], [[Pregnancy]], [[Mouth breathing]], [[Chronic inflammation]], [[Alzheimer's disease]], [[Smoking]]
+[[Dry mouth]], [[Systemic disease]], [[Green tea]], [[Cardiovascular disease]], [[Probiotic]], [[Periodontitis]], [[Fusobacterium nucleatum]], [[Rheumatoid arthritis]], [[Smoking]], [[Pregnancy]], [[Oral hygiene]], [[Chronic inflammation]], [[Xylitol]], [[Alzheimer's disease]], [[Tooth erosion]]

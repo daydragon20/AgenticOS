@@ -169,3 +169,20 @@ Steven beantwoordt een reeks luistervragen met zeven terugkerende lessen: tegens
 
 ## Concepten
 [[Resilience]], [[Acceptance]], [[Optimism]], [[Prioritization]], [[Earning potential]], [[Imposter syndrome]], [[Comfort zone]], [[Discipline]], [[Meaning of life]], [[Depression]], [[Addiction]], [[Hedonic adaptation]], [[Gratitude]], [[Goal setting]], [[Sales]], [[Self-awareness]], [[Impatience]], [[Relationships]], [[Envy]], [[Social comparison]], [[Compounding]], [[Identity]], [[Ambition]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Kritiek niet laten bepalen]] *(6 afl.)*
+- [[Prioriteer wat betekenis geeft]] *(4 afl.)*
+- [[Geen impulsieve reactie]] *(3 afl.)*
+- [[Vaardigheden gericht oefenen]] *(3 afl.)*
+- [[Imposter syndrome als groei]] *(3 afl.)*
+- [[Kies uitdaging boven comfort]] *(3 afl.)*
+- [[Vergelijk met wie het slechter heeft]] *(2 afl.)*
+- [[Bewust betekenis creëren]] *(2 afl.)*
+- [[Doelen stapelen]] *(2 afl.)*
+- [[Verkopen leren via koud bellen]] *(2 afl.)*
+- [[Comfort vriend en vijand]] *(2 afl.)*
+- [[Bespaarde tijd gaat verloren]] *(2 afl.)*
+- [[Imposter syndrome niet vermijden]] *(2 afl.)*
+- [[Omgeving bouwen op wie je wilt zijn]] *(2 afl.)*

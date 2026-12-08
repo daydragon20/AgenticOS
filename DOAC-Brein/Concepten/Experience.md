@@ -16,4 +16,4 @@ afleveringen: 1
 - Je comfortzone en de plek waar magie gebeurt overlappen niet; wie niet ongemakkelijk wordt, leeft 'op rekenmachine'. — [[0401 - The Investing & Crypto Expert We Only Have 6 Years Until Everything Chang]] `2:03:52`
 
 ## Verwant
-[[Dopamine]], [[Comfort zone]], [[Wealth]], [[Investing mistakes]], [[Inflation]], [[Lifestyle bank]], [[Secular trend]], [[Niche market]], [[Conflict of interest]], [[Meaning]], [[Career]], [[Long-term investing]], [[Fractional reserve banking]], [[Meme coin]], [[Solana]]
+[[Compound interest]], [[Saving]], [[Wealth]], [[Smart contract]], [[Career]], [[Exponential growth]], [[Fractional reserve banking]], [[Investing]], [[Niche market]], [[Cryptocurrency]], [[Inflation]], [[Suicide]], [[Central bank]], [[Housing]], [[Meaning]]

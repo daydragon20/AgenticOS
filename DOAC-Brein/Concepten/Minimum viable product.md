@@ -19,4 +19,4 @@ afleveringen: 1
 - **Ideeën testen als een wetenschapper**: Formuleer een hypothese → Bouw een minimum viable product → Test de waardepropositie vroeg → Bekijk het bewijs en pas het model aan — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `21:21`
 
 ## Verwant
-[[Hedonic adaptation]], [[Conformity]], [[Initiative]], [[Wisdom of the crowd]], [[Echo chamber]], [[Habit]], [[Personal brand]], [[Meaning]], [[Complacency]], [[Career]], [[Hierarchy]], [[Social connection]], [[Skill acquisition]], [[Proactivity]], [[Fame]]
+[[Parenting]], [[Complex problems]], [[Skill acquisition]], [[Habit]], [[Career]], [[Meaning]], [[Disruption]], [[Bias]], [[Collective intelligence]], [[Hypothesis testing]], [[Motivation]], [[Leadership]], [[Public speaking]], [[Innovation]], [[Social connection]]

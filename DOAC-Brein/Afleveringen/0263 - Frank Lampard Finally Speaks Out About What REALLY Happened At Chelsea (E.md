@@ -159,3 +159,19 @@ Lampard vertelt hoe een streng, perfectionistisch ouderlijk huis en faalangst he
 
 ## Concepten
 [[Fear of failure]], [[Overthinking]], [[Work ethic]], [[Impostor syndrome]], [[Authenticity]], [[Team culture]], [[Standards]], [[Bar raisers]], [[Man-management]], [[Delegation]], [[Squad size]], [[Recruitment]], [[Hindsight bias]], [[Grief]], [[Coping mechanism]], [[Comfort zone]], [[Social media]], [[Boundaries]], [[Mental resilience]], [[Parenting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Je eigen leiderschapsstijl kennen]] *(4 afl.)*
+- [[Teams bouwen en delegeren]] *(5 afl.)*
+- [[Bewegen tegen somberheid en stress]] *(4 afl.)*
+- [[Aanwezig bij je gezin]] *(5 afl.)*
+- [[Online reacties niet lezen]] *(4 afl.)*
+- [[Leiderschap versus management]] *(3 afl.)*
+- [[Afstand nemen met vakantie]] *(3 afl.)*
+- [[Rouw laat zich niet versnellen]] *(3 afl.)*
+- [[Nieuwe baan grondig onderzoeken]] *(3 afl.)*
+- [[Zelfspraak en rol spelen voor spanning]] *(2 afl.)*
+- [[Beslissen bij 70 procent]] *(2 afl.)*
+- [[Zeggen wat je zwaar valt]] *(2 afl.)*
+- [[Elegant vertrekken en leiden]] *(2 afl.)*
+- [[Zoek een passie en begin]] *(2 afl.)*

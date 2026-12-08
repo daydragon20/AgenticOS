@@ -228,3 +228,22 @@ Ons brein en lichaam zijn gebouwd voor schaarste, moeite en beweging; de moderne
 
 ## Concepten
 [[Evolutionary mismatch]], [[Comfort zone]], [[Scarcity loop]], [[Variable reward]], [[Near miss]], [[Addiction]], [[Ultra-processed food]], [[Satiety]], [[Snacking]], [[Intermittent fasting]], [[Rucking]], [[Exercise]], [[Sarcopenia]], [[Perceived exertion]], [[Hedonic adaptation]], [[Prevalence-induced concept change]], [[Status]], [[Dunbar's number]], [[Loneliness]], [[Solitude]], [[Noise]], [[Uncertainty]], [[Scarcity]], [[Hero's journey]], [[Gratitude]], [[Self-efficacy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Wachten met ontbijt]] *(11 afl.)*
+- [[Bewust rust nemen]] *(9 afl.)*
+- [[Eten en training voor spiermassa]] *(8 afl.)*
+- [[Moeilijke gesprekken aangaan]] *(5 afl.)*
+- [[Stap buiten je comfortzone]] *(6 afl.)*
+- [[Calorieën beperken als hulpmiddel]] *(5 afl.)*
+- [[Zoek de reden achter verslaving]] *(3 afl.)*
+- [[Two-percenter]] *(2 afl.)*
+- [[Zitten verzwakt je rug]] *(3 afl.)*
+- [[De sprong wagen]] *(2 afl.)*
+- [[Buiten op ruw terrein bewegen]] *(2 afl.)*
+- [[Bewust met schermtijd]] *(2 afl.)*
+- [[Rucking met rugzak]] *(2 afl.)*
+- [[Beloftes houden zonder toeschouwers]] *(2 afl.)*
+- [[Meer bewegen in het dagelijks leven]] *(2 afl.)*
+- [[Blijf niet in je comfortzone]] *(2 afl.)*

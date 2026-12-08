@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 15
 ---
 # Locus of control
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het gevoel dat je grip hebt op je leven; hogere controle hangt samen met betere en langere relaties, minder stress en langer leven. — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]]
@@ -16,6 +16,9 @@ afleveringen: 12
 - Focus op wat je zelf kunt beinvloeden (jouw optreden) en niet op uitkomsten daarbuiten (prijzen, carriereverloop). — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]]
 - Interne locus (je beinvloedt je lot) gaat samen met betere uitkomsten op alle welzijnsmaten dan externe locus. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]]
 - Zoek de oorzaak en oplossing bij jezelf; je zelfbeeld moet vooral op karakter rusten en weinig op reputatie. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]]
+- Mindset waarmee mensen problemen als kans zien en zelf uitzoeken (agency, figure-out-ability). — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]]
+- Internal locus (ik ben verantwoordelijk) is wat hij zoekt in jury's en medewerkers. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]]
+- Je bent de actor in plaats van de 'acted upon' als je je focust op wat binnen je macht ligt. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]]
 - Het gevoel van controle verhoogt tevredenheid en gezondheid, ook als de situatie niet verandert. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
 - Interne versus externe controle: voel je dat je zelf invloed hebt of hangt je waarde van anderen af. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 
@@ -30,6 +33,10 @@ afleveringen: 12
 - **Kies werk waar je echt van houdt en doe elke stap zo goed mogelijk.** — Je bent niet in controle over wat erna komt; liefde voor het werk maakt dat een luiere persoon toch hard gaat werken en meesterschap haalt. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `1:15:28`
 - **Stel doelen die je zelf kunt beinvloeden.** — Prijzen hangen af van een jury en andere factoren; het is onnodige kwelling. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `1:18:36`
 - **Behoud een intern gevoel van controle, ook in slechte omstandigheden.** — Interne locus of control hangt samen met betere uitkomsten op alle welzijnsmaten. — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `1:03:06`
+- **Speel met gratis AI-tools.** — Mindset en agency winnen van vaste vaardigheden. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:20:31`
+- **Stel jury's of kandidaten covert op locus of control.** — Een interne locus voorspelt verantwoordelijkheid, ambitie en geluk (Steven: 45% kiest ik). — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:10:47`
+- **Focus op wat je kunt beheersen en laat de rest los.** — Het is volgens hem het beste voor je mentale gezondheid en prestaties; je wordt de actor, niet de acted upon. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `1:27:10`
+- **Neem eigen verantwoordelijkheid voor je resultaat en zoek geen excuses.** — Voorkomt in melancholie rollen en houdt je handelingsbekwaam. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `1:28:11`
 - **Als je blijft in een baan, kies het dan bewust.** — Een gekozen situatie voelt als controle en maakt de baan beter. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:19:37`
 
 ## Inzichten
@@ -56,6 +63,11 @@ afleveringen: 12
 - Eyal ziet de morele paniek rond social media als overdreven (nu schuift het naar AI); bedrijven maken producten bewust boeiend, en wachten op regulering of Zuckerberg de schuld geven maakt je machteloos. ⚠️ — [[0249 - No.1 Habit & Procrastination Expert We've Got ADHD Wrong! Break Any Habit]] `1:05:40`
 - Je zelfwaardering moet vooral op karakter (wat je zelf van jezelf weet) rusten en weinig op reputatie (wat de wereld denkt). — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:01:27`
 - Niemand anders' geluk kan jouw verantwoordelijkheid zijn: maak jezelf gelukkig en dat is goed voor mensen om je heen; hou de locus of control bij jezelf. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `01:36:36`
+- Steven selecteert in zijn wervingsproces op bewijs dat kandidaten met AI experimenteren; een nieuwe medewerker zette zonder ervaring met Claude Cowork een agent op die honderden documenten analyseerde en sentiment per post toonde, tijdens het dessert. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:21:03`
+- Het verschil tussen werknemers- en ondernemersmindset: ondernemers zien problemen als kans en gebruiken alle tools, werknemers wijzen af omdat ze er niet voor getraind zijn. Een kernvaardigheid is figure-out-ability. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:24:11`
+- Als trial consultant selecteert hij jury's met een interne locus of control via covert vragen (bijv. hoe krijgt iemand een verkoudheid) en vermijdt slachtoffer-mentaliteit. — [[0564 - What Hidden Scripts Are Controlling Your Life Right Now]] `1:09:14`
+- Zijn aanpak na het verlies: zich focussen op wat je kunt beheersen, geen excuses zoeken en zijn resultaat dragen; speculeren over 'wat als' helpt niet. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `1:27:10`
+- Stoïcisme: wie zich richt op wat hij beheerst wordt de actor in plaats van het slachtoffer; hij verwijst naar Meditations en Invictus. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `1:29:13`
 - Wie vastzit in een baan om de auto, het huis en de status kan het 'maar' benoemen: dan is blijven een keuze en wordt de baan beter; je kunt ook kiezen minder te verdienen en het anders te doen. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:18:06`
 - Gevoel van controle is sterk gekoppeld aan welzijn: tevredenheid 7,4 versus 5,6, en een bekende studie uit 1976 in verzorgingstehuizen liet zien dat bewoners met plantenzorg en kleine keuzes 50% minder vaak overleden; in ziekenhuizen verlaagt een zelfbediende pijnknop de pijn zonder meer medicatie. ⚠️ — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:21:11`
 - Hulpeloosheid is deels een verhaal; wat je kunt veranderen is je narratief en wat je werkelijk kunt controleren; dat geeft agency, verantwoordelijkheid en keuze. — [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]] `1:23:47`
@@ -67,4 +79,4 @@ afleveringen: 12
 - **Doe elke stap zo goed mogelijk zonder naar het eindpunt te kijken**: Kies iets waar je echt van houdt. → Denk niet aan de beloning of het carrierepad erna. → Doe deze taak of dit optreden zo goed als je kunt. → Laat de rest over aan wat je niet kunt beinvloeden. — [[0220 - Romesh Ranganathan There's A Dark Voice In My Head That I've Learnt To Co]] `1:15:28`
 
 ## Verwant
-[[Trauma]], [[Resilience]], [[Authenticity]], [[Identity]], [[Vulnerability]], [[Communication]], [[Relationships]], [[Happiness]], [[Loneliness]], [[Sleep]], [[Stress]], [[Purpose]], [[Confidence]], [[Imposter syndrome]], [[Dopamine]]
+[[Authenticity]], [[Trauma]], [[Resilience]], [[Identity]], [[Vulnerability]], [[Relationships]], [[Communication]], [[Happiness]], [[Stress]], [[Loneliness]], [[Sleep]], [[Purpose]], [[Confidence]], [[Imposter syndrome]], [[Entrepreneurship]]

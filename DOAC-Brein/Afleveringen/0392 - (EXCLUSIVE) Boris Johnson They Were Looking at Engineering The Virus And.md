@@ -155,3 +155,7 @@ Johnson verdedigt zijn keuzes als leider van Leave, als premier tijdens de pande
 
 ## Concepten
 [[Levelling up]], [[Equality of opportunity]], [[Brexit]], [[Sovereignty]], [[Lab leak hypothesis]], [[Lockdown]], [[Zoonotic disease]], [[Leading by example]], [[Apology]], [[Crisis management]], [[Evidence-based policy]], [[Self-esteem]], [[Coping mechanism]], [[Divorce]], [[Sibling rivalry]], [[Humor]], [[Education policy]], [[Political leadership]], [[Social media]], [[Vaccine]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gedupeerden compenseren]] *(4 afl.)*
+- [[Verwachtingen expliciet maken]] *(2 afl.)*

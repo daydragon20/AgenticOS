@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 18
+afleveringen: 26
 ---
 # Universal basic income
 
-*Komt voor in 18 aflevering(en).*
+*Komt voor in 26 aflevering(en).*
 
 ## Hoe gasten het zien
 - Nodig als overheden de gevolgen moeten opvangen; vergelijkbaar met de furlough in COVID. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]]
@@ -19,6 +19,14 @@ afleveringen: 18
 - Een vast inkomen van de overheid voor iedereen; volgens Gawdat ideologisch dicht bij socialisme en kwetsbaar als de elite besluit het af te bouwen. — [[0499 - Ex-Google Exec (Mo Gawdat) on AI The Next 15 Years Will Be Hell Before We]]
 - Basisinkomen voor een wereld zonder banen, genoemd in verband met Worldcoin. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
 - Herverdeling nodig bij massale banenverdwijning, maar niet alleen geld, omdat nutteloosheid plus geld een slechte mix is. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]]
+- Een vast bedrag voor iedereen; Harris betwijfelt of wereldwijde herverdeling realistisch is nu rijkdom zich concentreert. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]]
+- Volgens Russell een erkenning van falen: het zegt dat mensen geen economische waarde of rol meer hebben. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]]
+- Kisin ziet in een wereld zonder banen uitbetaling 'voor het bestaan' als enige werkbare optie, vrijwillig of afgedwongen. — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]]
+- De gast stelt dat proeven met basisinkomen slechtere uitkomsten gaven omdat werk zelfwaarde geeft. — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]]
+- Mogelijke overbrugging als AI deflatie veroorzaakt; Priestley gelooft dat het economisch kan maar menselijk lastig is. — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]]
+- Voorstel om welvaart onder mensen te verdelen bij massaal banenverlies; de gast heeft geen plan maar principes. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]]
+- De staat geeft iedereen genoeg geld om te overleven; volgens de gast noodzakelijk als AI en robots banen wegnemen. — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]]
+- Bremmer denkt niet dat men in een jaar van fulltime banen naar basisinkomen gaat; hij pleit eerst voor pilots met een kortere werkweek met AI-training. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]]
 - Vaste uitkering voor iedereen; Uygur rekent voor dat 3.000 per maand een zware inkomensdaling is voor wie 120.000 verdiende. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
 - Gawdat vermoedt dat mensen met alleen UBI terugvallen op ruil, kleine gemeenschappen en bijverdiensten. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - Priestley is er geen fan van; Hanauer ziet een staatsfonds met aandelen in AI-bedrijven als een experiment om mensen te compenseren. — [[0587 - Death of the Middle Class Billionaire vs Entrepreneur DEBATE - Daniel Pri]]
@@ -27,6 +35,7 @@ afleveringen: 18
 
 ## Advies
 - **Maak AI duur zodat de opbrengst de gevolgen kan opvangen.** — Vertraagt AI en financiert opvang voor ontslagen werknemers. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `39:06`
+- **Investeer nu in het omscholen van werknemers wier werk door AI verstoord wordt, bijvoorbeeld met pilots van een kortere werkweek.** — Alleen wie AI-tools kan inzetten behoudt over drie tot vijf jaar een baan; start nu met betalen voor de overgang. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:14:57`
 - **Zorg dat je niet volledig afhankelijk bent van overheid of AI-bedrijven voor je levensonderhoud.** — Afhankelijkheid van een check van een ander geeft hem controle over je, bijvoorbeeld als hij je politiek niet bevalt. — [[0622 - AI Whistleblower We Haven't Trained Them To Be Good Or Ethical!]] `1:12:17`
 
 ## Inzichten
@@ -51,6 +60,14 @@ afleveringen: 18
 - De economische kant van massale werkloosheid lijkt makkelijk omdat gratis arbeid overvloed geeft en basisbehoeften goedkoop maakt. Het moeilijke deel is zingeving en wat miljoenen mensen met hun vrije tijd doen, inclusief effecten op criminaliteit en geboortecijfer. Overheden hebben daar geen programma's voor. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `17:32`
 - Volgens de gast wil Altman mogelijk controle over de 'light cone' van het universum: alles wat licht kan bereiken. Worldcoin past bij macht over geld en biometrie. ⚠️ — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `45:08`
 - Als humanoide robots en AI slimmer worden dan advocaten, accountants en artsen, zijn veel van die banen niet meer nodig. Er is een herverdelingsbeleid nodig, maar niet alleen van geld, omdat nutteloosheid en geld een slechte combinatie zijn; Dalio vreest dat we te gefragmenteerd zijn om dit op te lossen. — [[0510 - Ray Dalio We’re Heading Into Very, Very Dark Times! America & The UK’s De]] `1:21:21`
+- Nooit eerder heeft een kleine groep die alle rijkdom concentreerde die vrijwillig herverdeeld. UBI over acht miljard mensen vraagt een wereldwijd fonds van een handvol bedrijven; de berekening lijkt niet te kloppen. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `47:09`
+- UBI is een erkenning van falen: we geven iedereen geld om AI-bedrijven te betalen die alles produceren, omdat we geen rol voor mensen kunnen bedenken. Dan is 99% van de wereld economisch overbodig. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:07:39`
+- Geld doet er niet toe, productie en verdeling van goederen en diensten wel. Als productie in enkele bedrijven zit, kopen of leasen wij hun robots, en hebben wij geen geld tenzij er herverdeling is. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:06:34`
+- Als AI alle rijkdom creëert en die bij ongeveer 50 mensen terechtkomt, is herverdeling onvermijdelijk: vrijwillig of 'aan het einde van bajonetten'. Mensen betalen voor hun bestaan is volgens Kisin de enige realistische uitweg, geen nepbanen. ⚠️ — [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]] `30:50`
+- Universeel basisinkomen-proeven faalden volgens hem: de groep met inkomen deed het slechter; hij denkt omdat werk zelfwaarde en betekenis geeft. Het cijfer is zijn eigen weergave. ⚠️ — [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]] `1:29:15`
+- 65% van de rijkdom is in handen van mensen boven 65; terwijl AI deflatie veroorzaakt kunnen overheden stimulus pompen, daarom kan UBI economisch rond komen. Waarschijnlijker is dat falende datacenters worden gered door de overheid die dan eigenaar wordt en royalty's int. ⚠️ — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:11:43`
+- Een OpenResearch-studie (door Sam Altman gesteund, 2024) liet UBI-ontvangers minder werken en minder verdienen; Priestley zegt dat mensen meaningful struggle nodig hebben, dus UBI heeft een menselijk probleem. ⚠️ — [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]] `1:14:17`
+- AI en robots kunnen leiden tot een Star Trek-toekomst met overvloed of tot een Hunger Games-toekomst waarin een kleine elite alle robots bezit. Dat hangt af van wie de productiemiddelen heeft. — [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]] `1:19:48`
 - Uygur: een basisinkomen van ca. 3.000 per maand is voor een programmeur die 120.000 verdiende een val van 120.000 naar 36.000 per jaar; UBI lost de schok dus niet op, en de politieke kans erop is klein. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `19:45`
 - Bij 20% werkloosheid en inflatie kan civiele onrust ontstaan. Gawdat vindt dat overheden net als bij COVID een vangnet moeten klaarzetten tot omscholing werkt. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `23:57`
 - Het interessantste werk voorwaarts is ondernemer zijn: AI gebruiken om bestaande softwareindustrie te vervangen (ERP, Word, CRM). Bij universeel basisinkomen verwacht hij een terugkeer naar ruilhandel, kleinere gemeenschappen en zelfstandigen. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `01:16:43`
@@ -59,4 +76,4 @@ afleveringen: 18
 - UBI is volgens hem het verkeerde antwoord. Mensen zijn onderdeel van de AI geworden (hun data en werk), en moeten daarvoor worden betaald via een verhandelbaar eigendomsrecht op hun arbeid, niet via een uitkering. ⚠️ — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `20:11`
 
 ## Verwant
-[[Artificial intelligence]], [[Existential risk]], [[Social media]], [[AI alignment]], [[Autonomous weapons]], [[Superintelligence]], [[Geopolitics]], [[Job displacement]], [[Cybersecurity]], [[Parenting]], [[Regulation]], [[Misinformation]], [[AI safety]], [[Leadership]], [[Capitalism]]
+[[Artificial intelligence]], [[Regulation]], [[Leadership]], [[Social media]], [[Job displacement]], [[AI alignment]], [[Existential risk]], [[Geopolitics]], [[Parenting]], [[Cybersecurity]], [[Autonomous weapons]], [[Superintelligence]], [[Purpose]], [[AI safety]], [[Capitalism]]

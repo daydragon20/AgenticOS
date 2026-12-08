@@ -38,4 +38,4 @@ afleveringen: 2
 - **Grenzen stellen bij een agressief persoon (Secret Service)**: Erken de frustratie rustig → Leg kort uit wat je nodig hebt (feit of regel) → Geef een keuze: zelf verplaatsen of escalatie → Herhaal kalm, soms vele keren → Laat handen leggen het allerlaatste zijn — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:37:47`
 
 ## Verwant
-[[Cognitive load]], [[Career]], [[Authenticity]], [[Leadership]], [[Paralinguistics]], [[Empathy]], [[Boundaries]], [[Body language]], [[Confidence]], [[Family]], [[Communication]], [[Decision making]], [[Relationships]], [[Predators]], [[Animal wheel]]
+[[Predators]], [[Career]], [[Boundaries]], [[Paralinguistics]], [[Leadership]], [[Confidence]], [[Relationships]], [[Authenticity]], [[Decision making]], [[Empathy]], [[Family]], [[Communication]], [[Cognitive load]], [[Body language]], [[Parenting]]

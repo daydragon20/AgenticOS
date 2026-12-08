@@ -16,4 +16,4 @@ afleveringen: 2
 - Een reactie ('als je te laat komt, denk ik dat het je niet uitmaakt') is geldig omdat het van jou is; vertellen hoe iemand moet veranderen is feedback en dwingt een eigen stijl op. Iedereen heeft een andere bron van vertrouwen als verkoper. — [[0140 - How To Find Ultimate Fulfilment At Work Marcus Buckingham]] `50:29`
 
 ## Verwant
-[[Active listening]], [[Safe space]], [[Technologie & AI]], [[Self-care]], [[Vulnerability]], [[Child sexual abuse]], [[Trauma]], [[Emotional intelligence]], [[Pressure]], [[Relaties & liefde]], [[Leadership]], [[Forgiveness]], [[Authority]], [[Winning mentality]], [[Toxic masculinity]]
+[[Active listening]], [[Psychologie & gedrag]], [[Technologie & AI]], [[Leadership]], [[Safe space]], [[Emotional intelligence]], [[Vulnerability]], [[Pressure]], [[Winning mentality]], [[Child sexual abuse]], [[Relaties & liefde]], [[Sport & topprestatie]], [[Trauma]], [[Fatherhood]], [[Conflict resolution]]

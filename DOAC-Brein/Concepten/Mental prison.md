@@ -19,4 +19,4 @@ afleveringen: 1
 - Zelfexpressie op sociale media is de winst zelf, niet de volgers; dat geldt ook voor een podcast met tien luisteraars. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `1:09:05`
 
 ## Verwant
-[[Calorie deficit]], [[Attachment style]], [[Dopamine]], [[Luck]], [[Education]], [[Personal responsibility]], [[Personal training]], [[Validation]], [[Compound growth]], [[Adoption]], [[Anxiety]], [[Confidence]], [[Consistency]], [[Weight loss]], [[Sunk cost fallacy]]
+[[Consistency]], [[Attachment style]], [[Imposter syndrome]], [[Luck]], [[Weight loss]], [[Calorie deficit]], [[Confidence]], [[Validation]], [[Pleasure]], [[Sunk cost fallacy]], [[Cancel culture]], [[Goal setting]], [[Fatherhood]], [[Polarization]], [[Compound growth]]

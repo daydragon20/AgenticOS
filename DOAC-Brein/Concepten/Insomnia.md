@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 8
 ---
 # Insomnia
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zes maanden om 2 uur 's nachts wakker worden zonder terug te kunnen slapen, versterkt door angst om niet te slapen. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -13,6 +13,8 @@ afleveringen: 6
 - Slapeloosheid, gedreven door angst en overactief zenuwstelsel; eerste behandeling is CBT-I. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]]
 - Wakker liggen als 'wraak' van gedachten die overdag vermeden zijn; ook een mogelijke bron van inzicht. — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]]
 - Willen slapen maar niet kunnen; 30% heeft per jaar een periode, 10% chronisch (langer dan drie maanden). Verschilt van slaaptekort uit slecht plannen. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
+- Slapeloosheid met in- of doorslaapproblemen; vaak in stand gehouden door aangeleerde associaties. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]]
+- Vier vormen: niet inslapen, niet doorslapen, te vroeg wakker, niet uitgerust; primair versus secundair. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]]
 
 ## Advies
 - **Neem bij slapeloosheid en angst geen slaappillen als eerste stap maar onderzoek de oorzaak, en raadpleeg een diëtist.** — Medicatie die alleen die nacht helpt lost het probleem niet op; Dan lost het op via voeding. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `56:22`
@@ -31,6 +33,10 @@ afleveringen: 6
 - **Leg je slaaptracker weg als je al last hebt van insomnie.** — Trackers verhogen angst bij mensen met insomnie en zijn onnauwkeurig voor ontwakingen en slaapfasen. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `53:12`
 - **Gebruik je bed alleen om te slapen en niet om te werken of spannende dingen te kijken.** — Voorkomt dat je bed associeert met wakker en actief zijn en dus insomnie krijgt. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `38:41`
 - **Overweeg slaapmiddelen alleen na afweging door een arts als alle niet-medicamenteuze opties falen.** — Voor sommigen is het verschil tussen functioneren en instorten. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:03:38`
+- **Gebruik de 20-minutenregel bij wakker liggen.** — Voorkomt dat je brein leert dat het bed de plek is waar je wakker bent. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `57:57`
+- **Kijk niet op de klok als je 's nachts wakker wordt.** — Het maakt je angstiger en traint je brein om dat tijdstip als wekmoment te zien. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `59:00`
+- **Als je wakker ligt, leid je geest af van zichzelf.** — Slaap kun je niet forceren; je moet je geest van zichzelf afleiden, wat de inslaaptijd verkort. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `59:31`
+- **Overweeg DORA-slaapmedicijnen en CBT-I bij slapeloosheid.** — Ze verbeteren slaap zonder de reiniging van de hersenen te verminderen, anders dan Ambien. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:57:09`
 
 ## Inzichten
 - Angst en slapeloosheid versterken elkaar: je wordt bang om te gaan slapen, wat angst opbouwt, wat slapen onmogelijk maakt, een zichzelf bevestigende cirkel. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `53:47`
@@ -65,6 +71,15 @@ afleveringen: 6
 - CBT-I pakt bewuste zorgen aan en herstelt de onbewuste Pavlov-koppeling van bed met slaap; het is de gouden standaard en helpt tot ongeveer 80% van de mensen. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:06:12`
 - Slaaptekort en stemming zijn nauw verbonden: angst of depressie behandelen is veel moeilijker zonder de insomnie aan te pakken, en andersom. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:20:08`
 - Bij de meeste mensen met insomnie slapen ze objectief niet veel minder dan normaal; bij een kleine groep met echt 2-3 uur slaap blijven bewustzijnsgebieden van het brein wakker. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:35:18`
+- Slapeloosheid ontstaat door een trigger (zoals rouw) maar blijft door de aangeleerde associatie dat het bed een plek is waar je wakker bent (conditioned arousal), net als een tandartsstoel na veel slechte ervaringen. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `55:54`
+- Op de klok kijken bij een nachtelijk ontwaken maakt angstiger en leert je brein dat 3 uur het wekmoment is; slaap gebeurt met je, je kunt hem niet afdwingen. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `59:00`
+- Schapen tellen verslechtert slaap; een gedetailleerde mentale wandeling (Alison Harvey, Berkeley) verkort de tijd om weer in slaap te vallen, omdat de geest van zichzelf afgeleid wordt. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:00:33`
+- Bij slapeloosheid is het cortisolritme verstoord: voor bedtijd stijgt het weer (inslaapproblemen) en midden in de nacht pieken (doorslaapproblemen). — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `1:10:24`
+- DORA's kosten tot ongeveer 400 dollar per maand zonder vergoeding en zijn niet overal in Europa beschikbaar; Walker raadt ze en CBT-I aan bij slapeloosheid. — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `2:00:16`
+- Midden in de nacht staat het brein op negativiteit; je kunt je eerste gedachte niet stoppen maar je tweede wel, en jezelf toestemming geven om te rusten. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `56:21`
+- De grootste mythe bij insomnia: na een slechte nacht vroeg naar bed gaan. Je ritme is er niet klaar voor, waardoor je 'wired and tired' wakker ligt. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:14:30`
+- Anxiety en depressie vormen ± 75% van insomnia; CBT-i (rooster aanpassen plus catastrofale gedachten uitdagen) werkt. Pillen worden te snel voorgeschreven ('door-handle diagnosis'). — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:18:36`
+- Valeriaan is de best onderzochte slaapkruid en werkt via lagere angst; beter met hop. GABA kalmeert de hersenen in de avond. Tryptofaan uit kalkoen of melk is te weinig om te werken (46 lb kalkoen). — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:34:30`
 
 ## Protocollen
 - **Supplement-set tegen slapeloosheid en angst (Dans geval)**: Raadpleeg een diëtist en bespreek eten en gewoontes. → Neem omega-3 (DHA) in hoge, medische dosis. → Neem B-vitamines met langzame afgifte. → Neem bosbessenextract als antioxidant. → Resultaat bij Dan: binnen twee weken weer slapen en geen angst. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]] `57:53`
@@ -73,6 +88,8 @@ afleveringen: 6
 - **Gedetailleerde mentale wandeling (Allison Harvey)**: Sluit je ogen → Kies een bekende wandeling, bijvoorbeeld met de hond → Loop haar in zeer gedetailleerde stappen door (deur uit, links, trap, eerste links bij de den) — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]] `1:22:30`
 - **Avondreflectie op de eigen geest**: Ga 's avonds in een half verduisterde kamer zitten → Vraag: wat komt er in me op, wat is er echt in me gebeurd → Vraag: wie ben ik boos op, waar ben ik door opgewonden → Vraag het lichaam: als mijn rug/schouders/maag konden spreken, wat zouden ze zeggen? — [[0311 - The Love Expert We've Built A Loveless Society & It's Making Us Depressed]] `04:39`
 - **Intensive sleep retraining (Australisch)**: Kom na een nacht wakker blijven (circa 36 uur wakker) naar het slaaplab. → Elke 30 minuten mag je proberen te slapen met EEG-registratie. → Na 3 minuten slaap word je gewekt. → Herhaal over 25 uur, ongeveer 50 pogingen; inslapen gaat steeds sneller. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:10:51`
+- **Twintig-minutenregel**: Lig je ongeveer 20 minuten wakker, sta op → Ga naar een andere kamer met gedimd licht → Lees of luister iets rustigs → Ga pas terug als je slaperig bent → Herhaal zo nodig, zonder tijdlimiet — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `57:57`
+- **Weer in slaap vallen na nachtelijk ontwaken**: Kijk niet op de klok → Kies meditatie, boxademhaling (bijvoorbeeld 5 in, 6 vast, 7 uit), een lichaamsscan of een gedetailleerde mentale wandeling → Tel geen schapen — [[0529 - No.1 Sleep Expert Magnesium Isn’t Helping You Sleep! This Sleep Habit Inc]] `59:31`
 
 ## Verwant
-[[Anxiety]], [[Sleep]], [[Sleep hygiene]], [[Circadian rhythm]], [[REM sleep]], [[Trauma]], [[Depression]], [[Nutrition]], [[Entrepreneurship]], [[Longevity]], [[Sleep debt]], [[Caffeine]], [[Mental health]], [[Attachment style]], [[Parenting]]
+[[Sleep]], [[Circadian rhythm]], [[Anxiety]], [[REM sleep]], [[Sleep hygiene]], [[Melatonin]], [[Glymphatic system]], [[Sleep debt]], [[Caffeine]], [[Trauma]], [[Cognitive behavioral therapy for insomnia]], [[Chronotype]], [[Alcohol]], [[Sleep deprivation]], [[Magnesium]]

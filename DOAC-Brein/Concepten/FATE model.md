@@ -21,4 +21,4 @@ afleveringen: 1
 - **Zelf-hersenspoelen met FEAR**: Focus: maak je doel zichtbaar (visiebord, leeftijdsfoto). → Emotie: koppel een terugkerende emotionele reden eraan. → Agitatie: verstoor je omgeving en patronen. → Repetitie: blijf het continu herhalen. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `1:44:13`
 
 ## Verwant
-[[Novelty]], [[Dopamine]], [[Habit]], [[ACSS model]], [[Elicitation]], [[Composure]], [[Fractionation]], [[Mindfulness]], [[Five Cs of behavior profiling]], [[Loneliness]], [[Blink rate]], [[Authority]], [[Social needs]], [[Confidence]], [[Discipline]]
+[[Habit]], [[Discipline]], [[Habituation]], [[PCP model]], [[Bystander effect]], [[Loneliness]], [[Blink rate]], [[Milgram experiment]], [[Elicitation]], [[Confidence]], [[Novelty]], [[Mindfulness]], [[Comfort]], [[Composure]], [[Authority]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - Een verkenningsbudget voor gekke dingen levert onverwachte verbanden op; Steve Jobs volgde een calligrafieles die later Apple's typografie beïnvloedde. Maak een lijst van alles wat je wilt leren zonder jezelf te editen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `1:59:31`
 
 ## Verwant
-[[Storytelling]], [[Sales]], [[Precommitment]], [[Creativity]], [[Goal setting]], [[Customer research]], [[Habit]], [[Market validation]], [[Experimentation]], [[Customer lifetime value]], [[Prototyping]], [[Procrastination]], [[Skill acquisition]], [[Product strategy]], [[Counter-signaling]]
+[[Gall's law]], [[Skill acquisition]], [[Habit]], [[Social signaling]], [[Branding]], [[Product strategy]], [[Budgeting]], [[Repeat customer]], [[Friction]], [[Competition]], [[Scenario planning]], [[Finance]], [[Behavioral psychology]], [[Storytelling]], [[Management]]

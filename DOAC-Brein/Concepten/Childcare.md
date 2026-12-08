@@ -20,4 +20,4 @@ afleveringen: 1
 - **Empower, educate, revise, advocate (vier stappen voor verandering)**: Empower: stel tastbare grenzen thuis en eis dat bedrijven kinderopvang betalen en flexibiliteit bieden. → Educate: verander wat werkgevers doen (kinderopvang, betaald verlof voor mannen, remote werk). → Revise: herzie de cultuur, ouder openlijk en vertel de waarheid over moederschap. → Advocate: dring aan op overheidsbeleid (betaald verlof, betaalbare kinderopvang) en bouw een beweging van moeders voor moeders. — [[0149 - How I Taught Millions Of Women The Most Important Skill Girls Who Code Fo]] `1:03:45`
 
 ## Verwant
-[[Risk taking]], [[Storytelling]], [[Bhagavad Gita]], [[Hustle culture]], [[Career]], [[Leadership]], [[Systemic change]], [[Gender gap]], [[Hiring]], [[Boundaries]], [[Burn-out]], [[Failure]], [[Paid leave]], [[Social entrepreneurship]], [[Imposter syndrome]]
+[[Career]], [[Boundaries]], [[Burn-out]], [[Systemic change]], [[Leadership]], [[Imposter syndrome]], [[Risk taking]], [[Representation]], [[Bhagavad Gita]], [[Failure]], [[Storytelling]], [[Hiring]], [[Paid leave]], [[Hustle culture]], [[Intensive parenting]]

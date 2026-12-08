@@ -13,4 +13,4 @@ afleveringen: 1
 - Communaal narcisme haalt bevestiging uit goede daden, op het lichte uiteinde Instagram-redders, op het zware uiteinde cultleiders die mensen van hun zelfbeeld scheiden en zeggen dat ze dat voor hen doen. — [[0329 - The Narcissism Doctor 1 In 6 People Are Narcissists!, Are Narcissists Bet]] `22:52`
 
 ## Verwant
-[[Social support]], [[Manipulation]], [[Projection]], [[Narcissistic personality disorder]], [[Trauma]], [[Career]], [[Psychopathy]], [[Malignant narcissism]], [[Trauma bonding]], [[Authenticity]], [[Healing]], [[Leadership]], [[Social perceptiveness]], [[Domestic violence]], [[Workplace narcissism]]
+[[Privilege and entitlement]], [[Parenting]], [[Accountability]], [[Attraction]], [[Career]], [[Boundaries]], [[Politics]], [[Workplace narcissism]], [[Rumination]], [[Leadership]], [[Euphoric recall]], [[Geluk]], [[Self-awareness]], [[Radical acceptance]], [[Change]]

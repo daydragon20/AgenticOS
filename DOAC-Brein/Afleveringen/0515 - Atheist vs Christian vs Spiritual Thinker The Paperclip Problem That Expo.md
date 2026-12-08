@@ -228,3 +228,19 @@ Het gesprek gaat over de zingevingscrisis: veel jongeren voelen een gebrek aan d
 
 ## Concepten
 [[Meaning in life]], [[Purpose]], [[Self-determination theory]], [[Active vs passive challenges]], [[Alexithymia]], [[Ego]], [[Default mode network]], [[Psychedelics]], [[Meaning-making]], [[Logotherapy]], [[Karma]], [[Dharma]], [[Theism]], [[Naturalism]], [[Problem of suffering]], [[The Fall]], [[Death denial]], [[Genetic fallacy]], [[Absurdism]], [[Panpsychism]], [[Consciousness]], [[Moral intuition]], [[Gnosis]], [[Meditation]], [[Prayer]], [[Nihilism]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gevoelens voelen niet onderdrukken]] *(6 afl.)*
+- [[Psychedelica alleen met begeleiding]] *(4 afl.)*
+- [[Meditatie voor diep inzicht]] *(5 afl.)*
+- [[Dagelijks gebed en devotie]] *(5 afl.)*
+- [[Eigen waarom onderzoeken]] *(4 afl.)*
+- [[Doel bereikt, leegte volgt]] *(4 afl.)*
+- [[Psychedelica zijn geen wondermiddel]] *(3 afl.)*
+- [[Worstelen met God]] *(3 afl.)*
+- [[Kies bewust de les uit pijn]] *(3 afl.)*
+- [[Kleine aanpassing, groot effect]] *(2 afl.)*
+- [[Geen mentor, vraag iedereen]] *(2 afl.)*
+- [[Dharma als waarom]] *(2 afl.)*
+- [[Keuze bieden en verbinden]] *(2 afl.)*
+- [[Ego en identificaties]] *(2 afl.)*

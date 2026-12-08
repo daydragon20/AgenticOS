@@ -13,4 +13,4 @@ afleveringen: 1
 - De markt extrapoleert: bij ellende (1982) geeft ze lage waardering, bij topwinstmarges (2000) 35 keer winst. Wat nu goed is, lijkt voor altijd goed, maar de wereld roteert. — [[0592 - Billionaire's WARNING I'm SELLING. The Crash Is Already Here!]] `1:01:13`
 
 ## Verwant
-[[Endocrine disruptor]], [[AI alignment]], [[Emerging markets]], [[Sperm count]], [[Economic inequality]], [[Market efficiency]], [[Momentum]], [[Diversification]], [[Pesticide]], [[Value investing]], [[Microplastics]], [[Career risk]], [[Tragedy of the commons]], [[Social media]], [[Birth rate]]
+[[Microplastics]], [[Cryptocurrency]], [[AI alignment]], [[Diversification]], [[Bond]], [[Real estate]], [[Career risk]], [[Asset bubble]], [[Value investing]], [[Economic inequality]], [[Social media]], [[Artificial intelligence]], [[Social contract]], [[Fertility]], [[Resilience]]

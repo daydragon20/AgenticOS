@@ -18,4 +18,4 @@ afleveringen: 2
 - In de gevangenis kwam hij beter terecht dan verwacht omdat hij als racketeer kwam en niet als 'smeris die mensen mishandelde'; veel gevangenen waren Dominicaanse en Puerto Ricaanse drugsdealers met wie hij had gewerkt. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]] `1:08:40`
 
 ## Verwant
-[[Reintegration]], [[Honesty]], [[Influencer marketing]], [[Community building]], [[Shortcut]], [[Trauma]], [[Lying]], [[Fraud]], [[Trust]], [[Remorse]], [[Apology]], [[Delegation]], [[Timeline]], [[Team building]], [[Second chance]]
+[[Honesty]], [[Reintegration]], [[Accountability]], [[Status]], [[Stress]], [[Delegation]], [[Uncertainty]], [[Lying]], [[Trust]], [[Long-term thinking]], [[Self-awareness]], [[Imposter syndrome]], [[PTSD]], [[Misinformation]], [[Burnout]]

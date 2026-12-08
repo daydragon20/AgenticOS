@@ -16,4 +16,4 @@ afleveringen: 1
 - Verantwoordelijkheid is een van de voorspellers van succes: wie eigenaarschap neemt reageert effectief op onvoorspelbare omstandigheden. Omstandigheden voorspellen succes niet; er zijn rijke kinderen die verslaafd stierven en achtergestelde kinderen die enorm slaagden. — [[0062 - World Leading Psychologist How to Succeed in Life & Work - Jamil Qureshi]] `21:41`
 
 ## Verwant
-[[Responsibility]], [[Creativity]], [[Comfort zone]], [[Purpose]], [[Lifelong learning]], [[Procrastination]], [[Change management]], [[Reframing]], [[Leadership]], [[Innovation]], [[Focus]], [[Vision]], [[Consistency]], [[Strengths]], [[Failure]]
+[[Reframing]], [[Marginal gains]], [[Multitasking]], [[Consistency]], [[Vision]], [[Leadership]], [[Innovation]], [[Purpose]], [[Perspective]], [[Failure]], [[Responsibility]], [[Comfort zone]], [[Decision making]], [[Divergent thinking]], [[Practice]]

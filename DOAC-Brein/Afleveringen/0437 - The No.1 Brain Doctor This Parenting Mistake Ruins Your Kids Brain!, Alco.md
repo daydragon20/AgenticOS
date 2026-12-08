@@ -261,3 +261,29 @@ Je brein bepaalt alles wat je doet, voelt en beslist, dus de kernvraag is bij el
 
 ## Concepten
 [[Brain reserve]], [[Dopamine]], [[Prefrontal cortex]], [[Hippocampus]], [[Automatic negative thoughts]], [[Negativity bias]], [[Alcohol]], [[Marihuana]], [[Saffron]], [[Antidepressants]], [[Psychedelics]], [[SPECT scan]], [[Childhood trauma]], [[Post-traumatic growth]], [[Alzheimer's disease]], [[Insulin resistance]], [[Omega-3]], [[Vitamin D]], [[Exercise]], [[Meditation]], [[Breathwork]], [[Stress]], [[Sleep]], [[ADHD]], [[Parenting]], [[Active listening]], [[Purpose]], [[Grief]], [[Hope]], [[Conscientiousness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Alcohol minimaliseren of laten]] *(14 afl.)*
+- [[Dopamine knijpfles en pieken]] *(6 afl.)*
+- [[One Page Miracle]] *(3 afl.)*
+- [[15-seconden-ademhaling bij paniek]] *(3 afl.)*
+- [[Goed of slecht voor mijn brein]] *(3 afl.)*
+- [[Als koppel voorbereiden op ouderschap]] *(3 afl.)*
+- [[Koude baden met mate]] *(3 afl.)*
+- [[Brein beschermen tot 25]] *(2 afl.)*
+- [[Nieuwe dingen blijven leren]] *(2 afl.)*
+- [[Vier cirkels]] *(2 afl.)*
+- [[Bright Minds in aflevering 236 en 437]] *(2 afl.)*
+- [[Eerst natuurlijke alternatieven]] *(2 afl.)*
+- [[Giftige stoffen in woonomgeving]] *(2 afl.)*
+- [[Combinaties en psychose]] *(2 afl.)*
+- [[Oorzaak onderzoeken voor medicatie]] *(2 afl.)*
+- [[Geen hoofdslagen voor kinderen]] *(2 afl.)*
+- [[ANTs doden met Byron Katie]] *(2 afl.)*
+- [[Beweging en leren combineren]] *(2 afl.)*
+- [[Oordeelsvermogen en kunstmatige connecties]] *(2 afl.)*
+- [[Bescherm je gehoor]] *(2 afl.)*
+- [[Positieve dagstart en avondvraag]] *(2 afl.)*
+- [[ChatGPT-advies controleren]] *(2 afl.)*

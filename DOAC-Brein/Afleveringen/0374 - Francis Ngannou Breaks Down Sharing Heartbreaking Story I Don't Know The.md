@@ -150,3 +150,15 @@ Francis groeide op in diepe armoede in een Kameroens dorp en besloot op zijn 13e
 
 ## Concepten
 [[Resilience]], [[Purpose]], [[Grief]], [[Failure]], [[Poverty]], [[Persistence]], [[Contract negotiation]], [[Freedom]], [[Role model]], [[Generosity]], [[Masculinity]], [[Gratitude]], [[Mental health]], [[Migration]], [[Athletic career]], [[Growth mindset]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Duidelijk vragen wat je nodig hebt]] *(2 afl.)*
+- [[Vrijheid boven geld kiezen]] *(2 afl.)*
+- [[Blijf in beweging bij tegenslag]] *(3 afl.)*
+- [[Risico en beloning tegen elkaar wegen]] *(2 afl.)*
+- [[Selectief je verhaal delen]] *(2 afl.)*
+- [[Leer door te doen]] *(2 afl.)*
+- [[Handelen alsof er geen alternatief is]] *(2 afl.)*
+- [[Niet wachten op zekerheid]] *(2 afl.)*
+- [[Leer van je eerste nederlaag]] *(2 afl.)*
+- [[De berg achter de berg]] *(2 afl.)*

@@ -27,4 +27,4 @@ afleveringen: 2
 - **Koude outreach naar een drukbezet iemand**: Schrijf op hoe hun dag eruitziet en wat ze willen. → Kies het minst verzadigde kanaal (post, Twitter in plaats van Instagram-DM). → Maak het persoonlijk en toon waardering (ik heb je afleveringen gehoord). → Vraag bijna niets (bijvoorbeeld een keer op de achtergrond staan zonder te praten). → Bied iets terug (een transcript of artikel op een kanaal van een kennis). → Eindig zonder aanname of druk. — [[0103 - 6 BEST Pieces Of Business Advice That Made Me Millions]] `18:01`
 
 ## Verwant
-[[Self-awareness]], [[Audience building]], [[Vulnerability]], [[Autonomy]], [[Habit]], [[Networking]], [[Team building]], [[Quality standards]], [[Authenticity]], [[Monetization]], [[Compound interest]], [[Consistency]], [[Journaling]], [[Podcast growth]], [[Content marketing]]
+[[Self-awareness]], [[Compound interest]], [[Reach versus depth]], [[Habit]], [[Consistency]], [[Journaling]], [[Vulnerability]], [[Quality standards]], [[Authenticity]], [[Team building]], [[Autonomy]], [[Audience building]], [[Networking]], [[Sponsorship]], [[Monetization]]

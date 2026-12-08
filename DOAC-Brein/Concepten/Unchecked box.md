@@ -19,4 +19,4 @@ afleveringen: 1
 - De live tour was zijn diepste onaangevinkte vakje; na afloop (inclusief New York Times-bestseller graphic novel) voelt hij geen groot doel meer, wat hem uitdaagt een nieuwe richting te vinden. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `1:23:20`
 
 ## Verwant
-[[Responsibility]], [[Rock bottom]], [[Storytelling]], [[Vulnerability]], [[Media]], [[Purpose]], [[Luck]], [[Trauma]], [[Networking]], [[Paralysis by analysis]], [[Trust]], [[Reputation]], [[PTSD]], [[Regret]], [[Public speaking]]
+[[Motivation]], [[Trust]], [[Bias for action]], [[Public speaking]], [[Self-awareness]], [[Content creation]], [[PTSD]], [[Vulnerability]], [[Luck]], [[Rock bottom]], [[Purpose]], [[Burnout]], [[Failure]], [[Storytelling]], [[Responsibility]]

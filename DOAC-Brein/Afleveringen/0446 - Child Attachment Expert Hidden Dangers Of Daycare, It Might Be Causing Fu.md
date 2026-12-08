@@ -158,3 +158,17 @@ Dit is een deel (clip, ongeveer 33 minuten) van het gesprek en gaat vooral over 
 
 ## Concepten
 [[ADHD]], [[Amygdala]], [[Hippocampus]], [[Fight or flight]], [[Cortisol]], [[Daycare]], [[Sleep training]], [[Attachment]], [[Primary attachment figure]], [[Epigenetics]], [[Serotonin transporter gene]], [[Parent guidance]], [[Empathy]], [[Broken record technique]], [[Emotional regulation]], [[Trauma]], [[Stimulant medication]], [[ACE]], [[Anxiety]], [[Depression]], [[Sensitivity]], [[Divorce]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Omgaan met ADHD]] *(10 afl.)*
+- [[Eigen stress niet doorgeven]] *(3 afl.)*
+- [[Gevoel erkennen, dan grens]] *(2 afl.)*
+- [[Niet schreeuwen of onderdrukken]] *(3 afl.)*
+- [[Big T en small t trauma]] *(3 afl.)*
+- [[Vader bindt met baby]] *(2 afl.)*
+- [[Grenzen en nee zeggen]] *(2 afl.)*
+- [[Acute tegenover chronische stress]] *(2 afl.)*
+- [[Medicatie met mate]] *(2 afl.)*
+- [[Eerste drie jaar aanwezig]] *(2 afl.)*
+- [[Baby's en ouders]] *(2 afl.)*
+- [[Stimulantia en psychedelica zonder begeleiding]] *(2 afl.)*

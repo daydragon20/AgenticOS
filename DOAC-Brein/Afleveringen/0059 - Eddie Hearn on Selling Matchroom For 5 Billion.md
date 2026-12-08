@@ -157,3 +157,14 @@ Eddie Hearn legt uit waarom hij meedogenloos wil winnen: zijn vader leerde hem d
 
 ## Concepten
 [[Competitiveness]], [[Success]], [[Relentlessness]], [[Work-life balance]], [[Family business]], [[Legacy]], [[Fear of failure]], [[Post-achievement emptiness]], [[Short-term focus]], [[Repetition]], [[Mental health]], [[Anxiety]], [[Social media]], [[Self-awareness]], [[Self-acceptance]], [[Chaos as stability]], [[Parenting]], [[Boxing business]], [[Celebrity]], [[Passion]], [[Deathbed regret]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Succes als drug]] *(4 afl.)*
+- [[Eerlijk over wie je bent]] *(4 afl.)*
+- [[Doel bereikt, leegte volgt]] *(4 afl.)*
+- [[Vaste avond voor je partner]] *(3 afl.)*
+- [[Manieren en respect]] *(2 afl.)*
+- [[Sociale media schaden kinderen]] *(3 afl.)*
+- [[Gedachten en opener simpel houden]] *(2 afl.)*
+- [[Doelen als marathon]] *(2 afl.)*
+- [[Stappen en eindwens in balans]] *(2 afl.)*

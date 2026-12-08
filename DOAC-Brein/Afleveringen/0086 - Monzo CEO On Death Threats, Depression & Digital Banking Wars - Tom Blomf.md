@@ -214,3 +214,16 @@ Tom Blomfield bouwde Monzo van een gin-bar in Londen tot een bank met miljoenen 
 
 ## Concepten
 [[First principles thinking]], [[Naivety]], [[Resilience]], [[Co-founder]], [[Brand]], [[Authenticity]], [[Unit economics]], [[Profitability]], [[Investor relations]], [[Customer service]], [[Hiring]], [[Organizational politics]], [[Press]], [[Anxiety]], [[Sleep]], [[Burnout]], [[Emotional detachment]], [[Vulnerability]], [[Compartmentalization]], [[Purpose]], [[Risk taking]], [[Angel investing]], [[Cryptocurrency]], [[Financial crime]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Telefoon buiten de slaapkamer]] *(7 afl.)*
+- [[Crypto vermijden of klein houden]] *(7 afl.)*
+- [[Eerlijke kwetsbaarheid als leider]] *(5 afl.)*
+- [[Identiteit gelijk aan je bedrijf]] *(3 afl.)*
+- [[Afspraken met mede-oprichters vastleggen]] *(2 afl.)*
+- [[Authentiek en transparant merk]] *(2 afl.)*
+- [[Nieuws en melodrama mijden]] *(2 afl.)*
+- [[Zorgen opschrijven en voorbereiden]] *(2 afl.)*
+- [[Leg afspraken schriftelijk vast]] *(2 afl.)*
+- [[Uitputting van oprichters]] *(2 afl.)*
+- [[Slechte slaap, slechte keuzes]] *(2 afl.)*

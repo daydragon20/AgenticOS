@@ -25,4 +25,4 @@ afleveringen: 2
 - Karmische relaties (zoals met zijn zoon) beïnvloeden je vrede; hoe je zoon zich voelt raakt jou, en dat vraagt regulatie, ook bij slaapgebrek. — [[0464 - Shaolin Warrior Monk The Hidden Epidemic Nobody Is Talking About! This Mo]] `1:37:13`
 
 ## Verwant
-[[Parenting]], [[Grief]], [[Anger]], [[Alcohol]], [[Online harassment]], [[Creativity]], [[Purpose]], [[Depression]], [[Trauma]], [[Social media comments]], [[Negotiation]], [[Authenticity]], [[Insecurity]], [[Validation]], [[Leadership]]
+[[Parenting]], [[Grief]], [[Boundaries]], [[Money]], [[Social media comments]], [[Motivation]], [[Impulse spending]], [[Leadership]], [[Careers]], [[Creator economy]], [[Valuation]], [[Purpose]], [[Anger]], [[Bipolar disorder]], [[Online harassment]]

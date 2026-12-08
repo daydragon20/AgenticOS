@@ -24,4 +24,4 @@ afleveringen: 3
 - Bij de $5-challenge won het team dat zowel de $5 als de twee uur negeerde en de drie minuten presentatietijd als advertentie verkocht voor $650. Kansen zijn overal maar onzichtbaar; kijk naar wat je hebt in plaats van wat je mist. — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:32:01`
 
 ## Verwant
-[[Creativity]], [[Hiring]], [[Attention]], [[Risk taking]], [[Storytelling]], [[Creative collaboration]], [[Prototyping]], [[Authenticity]], [[Curiosity]], [[Branding]], [[Adoption]], [[Failure]], [[Team culture]], [[Design]], [[Emotion]]
+[[Creativity]], [[Hiring]], [[Attention]], [[Branding]], [[Curiosity]], [[Risk taking]], [[Creative collaboration]], [[Failure]], [[Storytelling]], [[Team culture]], [[Brand identity]], [[Authenticity]], [[Emotion]], [[Empathy]], [[Prototyping]]

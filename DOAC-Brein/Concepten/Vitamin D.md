@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 19
+afleveringen: 25
 ---
 # Vitamin D
 
-*Komt voor in 19 aflevering(en).*
+*Komt voor in 25 aflevering(en).*
 
 ## Hoe gasten het zien
 - Tekort kan bij een baby tot lage calcium en een convulsie leiden; centraal in het levensverhaal van de gast. — [[0129 - Dr Rangan Chatterjee 3 Steps To Core Happiness]]
@@ -20,6 +20,10 @@ afleveringen: 19
 - Een vetoplosbaar vitamine en hormoon dat via de celkern de DNA-transcriptie beïnvloedt; volgens de gast deels een marker van hoeveel buitenlicht iemand krijgt. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]]
 - Wordt in de huid gemaakt uit UVB en omgezet in een steroidhormoon dat meer dan 5% van het genoom reguleert. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
 - Tekort is wijdverbreid in landen met weinig zon; suppletie in de winter wordt door artsen steeds vaker geadviseerd. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]]
+- Vaak tekort; tot 4000 IU per dag veilig volgens de arts, belangrijk voor hormonen en vruchtbaarheid. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
+- Hormoon dat in vetcellen vast kan zitten bij hoge insuline; stijgt als insuline daalt. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]]
+- Receptoren overal in de hersenen; tekort verhoogt dementierisico. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
+- Werkt als circadiane pacemaker en regelt het melatonineritme; 15 minuten zon of dagelijks supplement. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]]
 - Een prohormoon voor sekshormonen, ontsteking en cognitie; ook mensen in zonnige streken zijn vaak tekort. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - Volgens Gominak een hormoon (geen vitamine) dat de huid maakt onder UVB-licht; binnen een smalle bandbreedte houden, want te veel en te weinig zijn allebei slecht. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 - Betrokken bij hersenen, darm, hormonen, immuunsysteem, bot en spiergroei; vaak (sub)klinisch laag; eerst zonlicht en voeding, anders supplement. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
@@ -40,6 +44,15 @@ afleveringen: 19
 - **Eet vitamine D-bronnen zoals paddenstoelen en vette vis.** — Voedsel bevat ook vitamine D. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:23:25`
 - **Laat je vitamine D-spiegel meten en suppleer als je tekort hebt.** — Tekort verhoogt het dementierisico met 80% en suppletie verlaagde het met 40%. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:05:15`
 - **Overweeg vitamine D in de winter en ga 15 minuten buiten in de zon.** — Tekort is wijdverbreid en zwakt de weerstand. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `54:16`
+- **Neem vitamine D als je een tekort hebt.** — Vaak tekort en belangrijk voor hormonen en vruchtbaarheid. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `2:04:04`
+- **Neem bij een kinderwens foliumzuur.** — Bewezen tegen neuralebuisdefecten. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `2:05:05`
+- **Neem vitamine D en magnesium (of eet vette vis).** — Vitamine D werkt als hormoon in elke cel; magnesium is nodig voor ATP en enzymen en de grond is arm eraan. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:07:22`
+- **Neem je ochtendsupplementen consistent op dezelfde tijd, na testen op tekort.** — Ontstekingsremming; supplementen zijn alleen nodig bij een tekort, en consistentie past bij het circadiaanse ritme. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:25:06`
+- **Gebruik vitamine D en omega-3 alleen na een test op tekort.** — Bij voldoende niveau is suppletie niet nodig. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:25:36`
+- **Zorg voor een goed vitamine D-niveau.** — Tekort verhoogt dementierisico met 40%; hoog niveau verlaagt het mogelijk met 80%. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:13:50`
+- **Laat bloed prikken en vul tekorten aan voor je slaapsupplementen neemt.** — Bij ± 15% van zijn patiënten verbetert slaap vanzelf. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:36:35`
+- **Volg een ochtendroutine met zon, water en ademhaling.** — Dehydratatie, vitamine D en circadiane reset. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:42:49`
+- **Gebruik vitamine D3 en bij vegetarisme D3 uit korstmos.** — D2 werkt minder goed; het effect op veroudering geldt vooral bij een tekort. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:10:27`
 - **Neem vitamine D3 met K2, minimaal 4.000 IE per dag.** — Prohormoon voor sekshormonen, ontsteking en cognitie. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `51:03`
 - **Neem geen supplementen, zeker geen vitamine D, als er niets mis met je is.** — Supplementen zijn volgens de gast net zo riskant als medicijnen. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:29:48`
 - **Meet je vitamine D-bloedwaarde en pas je dosis aan op je bloedspiegel.** — Hormonen horen in een smalle band; iedereen heeft een eigen dosis nodig. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:13:43`
@@ -76,6 +89,14 @@ afleveringen: 19
 - In 30+ studies hebben mensen met vitamine D-bloedwaarden van 40-60 (tot ± 80) ng/mL de laagste totale sterfte. Insufficientie begint onder ± 30 ng/mL, deficientie bij 20 ng/mL of lager. Elke daling van 10 nmol/L hangt samen met meer witte-stofschade in de hersenen. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:05:15`
 - Vitamine D-tekort is wijdverbreid in landen met weinig zon, ook zonder donkere huid; veel artsen adviseren suppletie in de winter. 15 minuten buiten in de zon levert al veel op. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `54:16`
 - Vitamine D, vitamine C en zink dienen als back-up voor de weerstand bij infecties, niet als vervanging van antibiotica. — [[0501 - No.1 Herbal Medicine Expert This Over The Counter Drug Is Quietly Killing]] `53:46`
+- De meeste vrouwen hebben een tekort aan vezels en vitamine D; ongeveer 80% van de patiënten van een arts is deficiënt. ⚠️ — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `2:04:04`
+- Foliumzuur is de enige bewezen supplement tegen neuralebuisdefecten; ook vitamine D, omega-3, magnesium en voor infertiliteit co-enzym Q10 (eikwaliteit, mitochondriën) worden genoemd. De eicel stuurt de eerste drie dagen van de embryo-ontwikkeling. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `2:05:05`
+- Casus Jane: 100 dagen alleen sardines; vitamine D steeg van 30 tot 40 naar ongeveer 105 tot 108 zonder supplementen, selenium en arseen bleven normaal, en zij verwerkte haar emotionele eetpatroon. ⚠️ — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:00:37`
+- Vitamine D is een hormoon dat in vet vast kan zitten; bij lagere insuline komt het vrij. Daarom zijn waarden boven 100 volgens haar bij haar casus niet zorgwekkend. ⚠️ — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:07:22`
+- Vitamin D-receptoren zitten overal in de hersenen, vooral in de hippocampus. Een studie bij Chinese honderdjarige vrouwen: wie cognitief gezond bleef had hoge vitamine D. Tekort geeft 40% hoger risico op dementie; een hoog niveau (± 60 ng/dL) kan het risico met zo'n 80% verlagen. ⚠️ — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:13:18`
+- Supplementen losse enkelvoudig kopen geeft de juiste dosis; mengsels bevatten vaak te weinig. Eerst bloedwaarden meten en tekorten aan vitamine D, magnesium en ijzer corrigeren, wat bij ± 15% van zijn patiënten de slaap oplost. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:35:01`
+- Vitamine D werkt als circadiane pacemaker en regelt wanneer melatonine wordt aangemaakt; 15 minuten zon of dagelijks supplement. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:42:17`
+- Vitamine D3 werkt beter dan D2; veganisten kunnen D3 uit korstmos nemen. Een grote studie vond dat mensen met een vitamine D-tekort hun biologische veroudering met bijna 2 jaar vertraagden met D3, maar dit trad niet op bij wie al voldoende had. Mensen met donkere huid hebben meer zon nodig. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:10:27`
 - Vitamine D werkt als prohormoon voor sekshormonen, ontsteking en cognitie; ook patiënten in zonnige streken zoals Florida blijken tekort. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `51:03`
 - Veel moderne aandoeningen (ADHD, depressie, vette lever, diabetes, slaapproblemen) verschijnen vanaf het midden van de jaren '80, toen zonnebrandcreme, computers en airco de mens naar binnen brachten. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `17:16`
 - In haar groep van ± 500 patienten (sept-dec 2009) waren alle vitamine D-spiegels laag; twee CPAP-gebruikers met aanhoudende hoofdpijn knapten pas op na vitamine D. ⚠️ — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `34:17`
@@ -107,4 +128,4 @@ afleveringen: 19
 - **Huberman's supplementenkeuze**: Magnesium threonaat of bisglycinaat voor slaap (niet nodig bij goede slaap) → Minstens 1 g EPA omega-3 per dag → 5.000 tot 10.000 IU vitamine D → Alpha-GPC 600 tot 900 mg met 600 mg knoflook → Creatine 5 tot 10 g — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:59:35`
 
 ## Verwant
-[[Sleep]], [[Circadian rhythm]], [[Insulin resistance]], [[Omega-3]], [[Cortisol]], [[Intermittent fasting]], [[Inflammation]], [[Protein]], [[Creatine]], [[Menopause]], [[Mitochondria]], [[Caffeine]], [[Stress]], [[Muscle mass]], [[Exercise]]
+[[Sleep]], [[Circadian rhythm]], [[Insulin resistance]], [[Omega-3]], [[Creatine]], [[Intermittent fasting]], [[Cortisol]], [[Inflammation]], [[Menopause]], [[Protein]], [[Gut microbiome]], [[Magnesium]], [[Melatonin]], [[Mitochondria]], [[Caffeine]]

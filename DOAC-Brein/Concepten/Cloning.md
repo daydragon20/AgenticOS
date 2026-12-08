@@ -22,4 +22,4 @@ afleveringen: 1
 - **Startup naast een baan**: Behoud je baan en zorg voor een stabiele kasstroom → Presteer net boven ontslagniveau en gebruik je vrije tijd en reistijd voor je bedrijf → Kloon een bestaand model en laat een prototype aan echte klanten zien → Luister naar waar de klant echt pijn heeft en bouw dat uit → Meet je funnel (brieven, gesprekken, afsluitingen) → Zeg pas op als de kasstroom ruim voldoende is, met een terugweg naar je oude werkgever — [[0504 - Mohnish Pabrai (Billionaire Investor) The $100 Investment Hack That's Dis]] `10:56`
 
 ## Verwant
-[[Moat]], [[Customer feedback]], [[Customer lock-in]], [[Dollar cost averaging]], [[Rapid prototyping]], [[Dhandho]], [[Leadership]], [[Givers and takers]], [[Recruiting]], [[Rule of 72]], [[Law of large numbers]], [[Compound interest]], [[Circle the wagons]], [[Cost discipline]], [[Mental model]]
+[[Compound interest]], [[Law of large numbers]], [[Dhandho]], [[Recruiting]], [[Givers and takers]], [[Leadership]], [[Customer feedback]], [[Rule of 72]], [[Integrity]], [[Risk management]], [[Index fund]], [[Offering gap]], [[Mental model]], [[Leverage]], [[Cost discipline]]

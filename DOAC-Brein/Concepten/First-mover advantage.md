@@ -24,4 +24,4 @@ afleveringen: 1
 - **Technologie-S-curve toepassen bij het kiezen van een studie of bedrijf**: Teken waar een technologie op de S-curve zit: verdubbelt het nog of zijn er afnemende meeropbrengsten? → Kies iets aan het begin van de curve (bijv. digitale intelligentie of digitale activa). → Zoek het moment waarop iets net commercieel haalbaar is (venster 12-24 maanden). → Wees de eerste die de technologie op een nieuw idee toepast en blijf bijsturen na tegenslag. — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `39:28`
 
 ## Verwant
-[[Keeping promises]], [[Creativity]], [[Inflation]], [[Abundance]], [[Purpose]], [[Moat]], [[Education]], [[Exercise]], [[Credibility]], [[Applied statistics]], [[Domain expertise]], [[Preferred stock]], [[Diversification]], [[Fiat currency]], [[Scarcity]]
+[[Compound interest]], [[Status hierarchy]], [[Credibility]], [[Inflation]], [[Diversification]], [[Scarcity]], [[Digital transformation]], [[Capital asset]], [[Real estate]], [[Purpose]], [[Product-market fit]], [[Failure]], [[Index fund]], [[Convertible bond]], [[Engineering]]

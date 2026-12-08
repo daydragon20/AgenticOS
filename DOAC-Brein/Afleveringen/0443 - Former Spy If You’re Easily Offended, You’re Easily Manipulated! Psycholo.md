@@ -252,3 +252,24 @@ Evy Poumpouras betoogt dat de meeste problemen bij onszelf beginnen: wie we om o
 
 ## Concepten
 [[Victimhood]], [[Environment]], [[Intuition]], [[Decision making]], [[Kinesis]], [[Instrumental mindset]], [[Identity mindset]], [[Self-regulation]], [[Boundaries]], [[Body language]], [[Paralinguistics]], [[Illustrators]], [[Lie detection]], [[Cognitive load]], [[Neutrality mindset]], [[Self-talk]], [[Animal wheel]], [[Bullying]], [[Rejection]], [[Authenticity]], [[Resilience]], [[Narcissistic personality disorder]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Beslissen met helderheid]] *(3 afl.)*
+- [[Afstand voor je reageert]] *(3 afl.)*
+- [[Beslis zelf en beoordeel het proces]] *(3 afl.)*
+- [[Afwijzing bewust oefenen]] *(3 afl.)*
+- [[Luisteren naar naasten]] *(4 afl.)*
+- [[Niet te aardig zijn]] *(3 afl.)*
+- [[Pijn die je vasthoudt]] *(2 afl.)*
+- [[Je omgeving kritisch kiezen]] *(3 afl.)*
+- [[Blijf in beweging bij tegenslag]] *(3 afl.)*
+- [[Eén gewoonte tegelijk]] *(2 afl.)*
+- [[Zelf leren en oplossen]] *(2 afl.)*
+- [[Voorzichtig met oordeel van anderen]] *(2 afl.)*
+- [[Gevoel over mensen vertrouwen]] *(2 afl.)*
+- [[Kijken naar daden, niet woorden]] *(2 afl.)*
+- [[Spreek met gegronde stem]] *(2 afl.)*
+- [[Je bent niet speciaal]] *(2 afl.)*
+- [[Pester en verhoor aanpakken]] *(2 afl.)*
+- [[Niet blind vertrouwen]] *(2 afl.)*
+- [[Kalmte bewaren]] *(2 afl.)*

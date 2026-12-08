@@ -16,4 +16,4 @@ afleveringen: 1
 - De pandemie tastte het mentale evenwicht aan omdat mensen zijn gebouwd voor crises van enkele maanden: surge capacity raakt op, gevolgd door regressie, ontkoppeling en verlies van doel, bij een crisis die drie jaar duurde met steeds terugvallen. — [[0277 - The Body Language Expert 4 Body Language Tricks That Will Make Them Love]] `41:19`
 
 ## Verwant
-[[Facial feedback]], [[Habit]], [[Depression]], [[Trust]], [[Embodied cognition]], [[Negotiation]], [[Bystander intervention]], [[Relaxation response]], [[Nudge]], [[Authenticity]], [[Culture]], [[Leadership]], [[Self-perception theory]], [[Behavioral approach system]], [[Longevity]]
+[[Behavioral approach system]], [[Upward spiral]], [[Habit]], [[Status]], [[Attraction]], [[Self-perception theory]], [[Stress]], [[Workplace]], [[Trust]], [[Leadership]], [[Public speaking]], [[Sense of power]], [[Imposter syndrome]], [[Posttraumatic stress disorder]], [[Bullying]]

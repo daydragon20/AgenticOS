@@ -16,4 +16,4 @@ afleveringen: 1
 - Wellnesscultuur wordt snel dogmatisch: één groene smoothie lost alles niet op. Balans is belangrijk; af en toe uitgaan en de kater voelen herinnert hem waarom hij het niet vaak doet. — [[0080 - Professor Green - How To Overcome Life’s Hardest Challenges & Find A Purp]] `43:38`
 
 ## Verwant
-[[Anger]], [[Expectations]], [[Mindfulness]], [[Challenge]], [[Mentorship]], [[Breakup]], [[Intergenerational trauma]], [[Self-diagnosis]], [[Learning]], [[Resilience]], [[Validation seeking]], [[Hedonic adaptation]], [[Friendship]], [[Purpose]], [[Depression]]
+[[Relationship patterns]], [[Motivation]], [[Conflict]], [[Purpose]], [[Gut-brain axis]], [[Authenticity]], [[Hedonic adaptation]], [[Cumulative trauma]], [[Self-diagnosis]], [[Catastrophizing]], [[Gut microbiome]], [[Guilt]], [[Sleep]], [[Reframing]], [[Mentorship]]

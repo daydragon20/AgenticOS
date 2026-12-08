@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 49
+afleveringen: 53
 ---
 # Motivation
 
-*Komt voor in 49 aflevering(en).*
+*Komt voor in 53 aflevering(en).*
 
 ## Hoe gasten het zien
 - Volgens Steven valt motivatie weg als de reden extern en tijdgebonden is. Hij herdefinieert zijn eigen verlies van motivatie als een doel- en zingevingsprobleem. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]]
@@ -28,6 +28,9 @@ afleveringen: 49
 - Je echte, ook ego-gedreven motivatie moet worden erkend en afgevinkt om te verdwijnen. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]
 - Steven spiegelt: ondernemers worden vaak gedreven door een wond, zoals een ouder die niet genoeg liefde gaf. — [[0458 - Corrupt Police Officer I Arrested Drug Dealers, Then Sold Their Drugs! Th]]
 - Een chip op de schouder, bewijsdrang en betekenis houden hem gaande, ook na veel geld. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]]
+- Uit crisismodus komen en je diepste 'waarom' of onzekerheid omzetten in drijfkracht. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]]
+- Komt volgens Clear na het starten, niet ervoor; maak starten zo makkelijk dat je het ook zonder motivatie doet. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]]
+- Volgens interne CIA-studies werkt 95% van de bronnen voor geld, de rest voor familie, ideologie, wraak en spanning. — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]]
 - Waarom mensen verraden: geld (±90% volgens John), ideologie, spanning, wraak, legacy. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
 
 ## Advies
@@ -61,6 +64,12 @@ afleveringen: 49
 - **Gebruik 'shower thoughts' om je echte drijfveren te vinden.** — Een onaangevinkt vakje blijft en leidt tot spijt. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `34:39`
 - **Beperk porn en kijk eerlijk naar het effect.** — Frictieloze porn neemt de drive weg om mensen te ontmoeten. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:03:18`
 - **Blijf trainen en toegewijd na een groot bedrag verdienen.** — Veel vechters verliezen honger zodra ze rijk zijn. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `56:43`
+- **Kom uit crisismodus en vind je diepste drijfveer.** — Crisis motiveert kort, een diepere reden houdt het vol. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:31:13`
+- **Schrijf een lijst met alle manieren om je gewoonte te doen en vraag je af welke het leukst is.** — Plezier verhoogt de kans dat je volhoudt als het moeilijk wordt. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `05:40`
+- **Begin elk project met de vraag hoe je je dagen wilt besteden.** — Wie het werk niet leuk vindt, houdt het niet vol. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `26:20`
+- **Begin de dag met een mentale mindset-shift.** — Het primet de dag met momentum. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:59:34`
+- **Vind de echte hefboom achter geld: wat iemand er echt mee wil bereiken.** — Geld is vaak een proxy voor familie en veiligheid. — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]] `31:04`
+- **Vind uit wat jou op korte termijn motiveert voor een lange doel (zoals een marathon).** — Nieuwjaarsvoornemens falen; motivatie moet gestructureerd worden en het vliegwiel heeft een aandrijving nodig. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `22:20`
 
 ## Inzichten
 - Steven verloor elk jaar na de zomer zijn motivatie om te sporten omdat zijn doel was 'er goed uitzien voor de zomer': extrinsiek (oordeel van anderen) en gebonden aan een tijdsframe. Zodra de zomer en de complimenten voorbij waren, was het doel bereikt en verdween de motivatie. — [[0056 - Why We're Getting More Depressed, Anxious and Lonely]] `06:14`
@@ -156,6 +165,14 @@ afleveringen: 49
 - De scepsis van zijn vader werkte als een chip op de schouder en dreef hem om hem te bewijzen dat hij ongelijk had; hij vraagt zich af of dat bluf was om hem harder te laten werken. — [[0468 - Chris Eubank Jr I Was Paid $ For The Fight! The Night Before, My Dad Fina]] `1:40:40`
 - Hij is gedreven, niet gesleept: zijn onzekerheid als kind in een overwegend witte omgeving vormde een wilskracht om zichzelf te bewijzen. Hij vindt dyslexie een superkracht. — [[0489 - Kevin O'Leary This Daily Habit Is Keeping You Poor. Here's What You Shoul]] `01:41:31`
 - Motivatie is het tegengestelde van deprivatie: hoe meer iemand mist, hoe sterker de drang; vraag naar eerdere pijn en pogingen om dat bewust te maken. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:32:59`
+- Casus Jane: 100 dagen alleen sardines; vitamine D steeg van 30 tot 40 naar ongeveer 105 tot 108 zonder supplementen, selenium en arseen bleven normaal, en zij verwerkte haar emotionele eetpatroon. ⚠️ — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:00:37`
+- Motivatie komt van uit de crisismodus stappen en je diepste onzekerheid omzetten in kracht; zij gebruikt een 21-dagen programma met 'beste en slechtste dag'-oefeningen. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:31:13`
+- Als je gewoonte leuk is, hou je hem langer vol en ben je in moeilijke tijden veerkrachtiger; wie het als lastig ziet, geeft sneller op zodra het zwaar wordt. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `06:12`
+- Grit is fit: volharding toon je in gebieden waar je goed bij past en die je interesseren; de grootste horde bij gewoonten is of je geïnteresseerd en betrokken bent. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `06:42`
+- Zelfvertrouwen is getoonde vaardigheid (een coach van Clear): doe reps, bijvoorbeeld tien vrije worpen achter elkaar, dan voel je je zekerder; motivatie komt na het starten, niet ervoor. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:11:42`
+- Volgens interne CIA-studies doet 95% van de gerekruteerde bronnen het voor geld; de rest voor liefde en familie, ideologie, wraak en spanning. ⚠️ — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]] `28:27`
+- Geld is vaak een proxy voor iets anders, zoals het onderhouden van familie; de overlopende bron wilde eigenlijk naar huis bij zijn gezin. — [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]] `31:04`
+- Voornemens alleen werken niet (nieuwjaarsvoornemens zijn in februari vergeten): je moet uitzoeken wat je op korte termijn motiveert en een Ulysses-contract sluiten, zoals elke ochtend om 7 uur met Bob gaan rennen. — [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]] `22:20`
 - De poster 'Poverty sucks' hing in elk huis van Cuban; de drijfveer was armoede ontlopen. Hij schreef soms 25-26 uur achter elkaar software en leerde alles zelf. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `01:13:30`
 - Motieven om te verraden: in ±90% van de gevallen geld; verder ideologie, spanning, wraak (gepasseerd voor promotie) en de wens een legacy na te laten. — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `1:02:54`
 - Een Russische diplomaat verdiende volgens het gesprek ±100 dollar per maand; Alya kreeg zelf ongeveer 100 dollar per maand en werd gemotiveerd door patriottisme en het idee dat sterven op missie een eer is. ⚠️ — [[0633 - How Did Jensen Huang Fall For A Chinese Spy]] `33:48`
@@ -168,4 +185,4 @@ afleveringen: 49
 - **Doel kiezen bij onzekerheid**: Neem eigenaarschap: erken dat jouw gedrag je situatie heeft veroorzaakt. → Stel jezelf de 'shower thought'-vraag: wat wil ik echt, zonder wat anderen vinden? → Kies iets dat genoeg vakjes afvinkt, geen perfect idee. → Begin meteen; een 80%-oplossing nu is beter dan 100% morgen. → Leer van wat mislukt en pas aan. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `32:05`
 
 ## Verwant
-[[Resilience]], [[Communication]], [[Happiness]], [[Parenting]], [[Anxiety]], [[Self-awareness]], [[Leadership]], [[Mental health]], [[Entrepreneurship]], [[Trauma]], [[Exercise]], [[Relationships]], [[Purpose]], [[Gratitude]], [[Social media]]
+[[Resilience]], [[Happiness]], [[Communication]], [[Parenting]], [[Anxiety]], [[Self-awareness]], [[Leadership]], [[Mental health]], [[Exercise]], [[Relationships]], [[Entrepreneurship]], [[Trauma]], [[Purpose]], [[Social media]], [[Confidence]]

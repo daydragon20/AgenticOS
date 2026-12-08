@@ -216,3 +216,17 @@ Plezier en pijn zitten in dezelfde hersengebieden en werken als een weegschaal d
 
 ## Concepten
 [[Dopamine]], [[Pleasure-pain balance]], [[Homeostasis]], [[Neuroadaptation]], [[Tolerance]], [[Withdrawal]], [[Addiction]], [[Reward pathway]], [[Drug of choice]], [[Dopamine fasting]], [[Self-binding]], [[Cue]], [[Relapse]], [[Stress]], [[Codependency]], [[Victimhood]], [[Personal responsibility]], [[Narrative identity]], [[Pornography addiction]], [[Cannabis]], [[Exercise]], [[Sugar addiction]], [[Neuroplasticity]], [[Acceptance]], [[Digital media addiction]], [[Mindfulness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Een verslaafde naaste helpen]] *(8 afl.)*
+- [[Dopamine fast van weken]] *(5 afl.)*
+- [[Dopamine knijpfles en pieken]] *(6 afl.)*
+- [[Bewegen tegen somberheid en stress]] *(4 afl.)*
+- [[Ongemak toelaten]] *(2 afl.)*
+- [[Gevaar bij dopaminevasten]] *(2 afl.)*
+- [[Barrières tegen verleiding]] *(2 afl.)*
+- [[Verslaving analyseren en meten]] *(2 afl.)*
+- [[HALT-momenten voorkomen]] *(2 afl.)*
+- [[Eigen aandeel erkennen]] *(2 afl.)*
+- [[Plezier-pijnweegschaal]] *(2 afl.)*
+- [[HALT als signaalmodel]] *(2 afl.)*

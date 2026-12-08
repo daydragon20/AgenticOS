@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 2
+afleveringen: 3
 ---
 # Value creation
 
-*Komt voor in 2 aflevering(en).*
+*Komt voor in 3 aflevering(en).*
 
 ## Hoe gasten het zien
 - Eerste van de vijf delen van een bedrijf: onvervulde behoeften vinden en daarop inspelen met een aanbod. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]]
@@ -21,6 +21,8 @@ afleveringen: 2
 - Kleine details zoals geur bij een brandende versus niet-brandende kaars (cold throw) bepalen aankopen voor bepaalde kopers; wie daarop let, vindt onvervulde behoeften. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `26:37`
 - Een onderneming die geen echte waarde voor anderen levert, is een scam; een goed draaiend bedrijf is een generatieve daad: probleem vinden, oplossing maken, aandacht trekken, overtuigen, betaald krijgen. — [[0368 - Josh Kaufman The Shocking Link Between MBA & Career Success! The Easy Hac]] `40:35`
 - Wat een drukke persoon laat reageren is expertise: een voorstel met data (bijv. 542 analyse van thumbnails met mockups en geboekte gasten), geen aanbod om de vloer te vegen. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `30:12`
+- Waarde in de markt komt uit meer waarde toevoegen; mensen zijn gelijk als ziel maar niet in de markt. Jim Rohn leerde Robbins dat inkomen volgt uit hoeveel waarde je toevoegt. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `41:07`
+- Jongeren vragen 'wat krijg ik' terwijl het leven vraagt 'wat geef ik, en wat hebben mensen nodig'; geef eerst wat mensen willen, dan wat ze nodig hebben. — [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]] `42:09`
 
 ## Verwant
-[[Hiring]], [[Storytelling]], [[Sales]], [[Precommitment]], [[Creativity]], [[Goal setting]], [[Customer research]], [[Habit]], [[Market validation]], [[Experimentation]], [[Customer lifetime value]], [[Prototyping]], [[Procrastination]], [[Skill acquisition]], [[Product strategy]]
+[[Hiring]], [[Creativity]], [[Leverage]], [[Gall's law]], [[Skill acquisition]], [[Habit]], [[Social signaling]], [[Exploration]], [[Branding]], [[Product strategy]], [[Budgeting]], [[Repeat customer]], [[Friction]], [[Competition]], [[Scenario planning]]

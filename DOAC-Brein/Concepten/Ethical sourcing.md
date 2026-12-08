@@ -15,4 +15,4 @@ afleveringen: 1
 - Hij verkoopt Feastables niet, ook niet voor miljarden, omdat een koper om de marge te verhogen waarschijnlijk meteen het ethisch inkopen zou schrappen. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]] `1:08:25`
 
 ## Verwant
-[[After-action review]], [[Productivity]], [[Purpose]], [[Experimentation]], [[Company culture]], [[Social impact]], [[Production]], [[Networking]], [[Gratitude]], [[Exercise]], [[Reinvesting]], [[Leadership]], [[Beast Games]], [[Ownership]], [[Environment]]
+[[Parenting]], [[Product design]], [[Online criticism]], [[Attention to detail]], [[Mentorship]], [[Child labor]], [[Motivation]], [[Leadership]], [[Crohn's disease]], [[Creator economy]], [[Ownership]], [[Purpose]], [[Burnout]], [[Perseverance]], [[Relationships]]

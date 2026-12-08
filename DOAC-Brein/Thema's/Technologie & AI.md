@@ -3,10 +3,10 @@ type: thema
 ---
 # Technologie & AI
 
-63 afleveringen.
+86 afleveringen.
 
 ## Kernconcepten
-[[Artificial intelligence]], [[Universal basic income]], [[Social media]], [[Superintelligence]], [[AI alignment]], [[Job displacement]], [[Loneliness]], [[Existential risk]], [[Consciousness]], [[Entrepreneurship]], [[Parenting]], [[Large language model]], [[Inequality]], [[Geopolitics]], [[Wealth tax]], [[Resilience]], [[Deepfake]], [[Meditation]], [[Autonomous weapons]], [[Inflation]], [[Recursive self-improvement]], [[Grief]], [[Algorithm]], [[Empathy]], [[Work-life balance]], [[Creativity]], [[Cybersecurity]], [[Authenticity]], [[Product-market fit]], [[Hiring]], [[Bitcoin]], [[Capitalism]], [[Religion]], [[Simulation hypothesis]], [[Sleep]], [[Leadership]], [[AGI]], [[Regulation]], [[Competition]], [[Artificial general intelligence]]
+[[Artificial intelligence]], [[Universal basic income]], [[Social media]], [[Job displacement]], [[Loneliness]], [[AI alignment]], [[Superintelligence]], [[Geopolitics]], [[Consciousness]], [[Regulation]], [[Existential risk]], [[Inequality]], [[Entrepreneurship]], [[Parenting]], [[Resilience]], [[Deepfake]], [[Large language model]], [[Autonomous weapons]], [[Purpose]], [[Product-market fit]], [[Inflation]], [[Wealth tax]], [[Recursive self-improvement]], [[Grief]], [[Algorithm]], [[Leadership]], [[Creativity]], [[Cybersecurity]], [[Artificial general intelligence]], [[Narrow AI]], [[Echo chamber]], [[Meditation]], [[AI safety]], [[Authenticity]], [[Automation]], [[Bitcoin]], [[Capitalism]], [[Religion]], [[Simulation hypothesis]], [[Sleep]]
 
 ## Afleveringen
 - [[0638 - AI Bubble JPMorgan's Michael Cembalest on the Risk of a Market Crash]]
@@ -37,6 +37,29 @@ type: thema
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 - [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
+- [[0582 - World-Renowned Physicist The Truth About Aliens! UFOs Are Definitely Robo]]
+- [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]]
+- [[0579 - Pulitzer Prize Historian You Won't Notice Until It's Too Late!]]
+- [[0578 - WW3 Expert This Could Trigger Global Starvation]]
+- [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]]
+- [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]]
+- [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]]
+- [[0569 - Will Iran's War Trigger A Global Famine In 3 Months]]
+- [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]]
+- [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]]
+- [[0563 - Daniel Priestley Plumbers Out-Earning Lawyers and a Warning About 2029]]
+- [[0560 - WW3 Threat Assessment How Trump Bombing Iran Raised the Nuclear War Threa]]
+- [[0557 - Why Did 9 Million Uber Drivers Just Get This Warning From Their CEO]]
+- [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]]
+- [[0548 - The Man Warning The West Trump Is Changing The World Behind The Scenes!]]
+- [[0547 - CIA Whistleblower They Can See All Your Messages! I Was Under Surveillanc]]
+- [[0546 - Tony Robbins No One Is Ready For What's Coming! Why The Next Decade Will]]
+- [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]]
+- [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]]
+- [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]]
+- [[0535 - Passive Income Expert How To Make 10k Per Month In 90 Days!]]
+- [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]]
+- [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]]
 - [[0519 - Neil deGrasse Tyson The Brutal Truth About Astrology! Our Breath Contains]]
 - [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
 - [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
@@ -72,3 +95,8 @@ type: thema
 - [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]]
 - [[0114 - How To Fix Your Focus & Stop Procrastinating Johann Hari]]
 - [[0101 - The Happiness Expert That Made 51 Million People Happier Mo Gawdat]]
+
+## ↓ Onderwerpen
+- [[AI-chatbots en digitale risico's]]
+- [[Kunstmatige intelligentie en de mens]]
+- [[Technologie, afleiding en risico]]

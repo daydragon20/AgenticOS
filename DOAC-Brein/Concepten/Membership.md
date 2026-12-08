@@ -19,4 +19,4 @@ afleveringen: 1
 - **Fysieke community laten ontstaan als lidmaatschapsbedrijf**: Bel mensen zelf en leg uit wat je wilt doen om een eerste commissie te vormen → Verzamel de eerste 500 leden via die commissie → Luister naar wat leden vragen (een huis op het platteland, een pop-up in Cannes, een huis in New York) → Laat leden mee investeren om nieuwe locaties te financieren → Begin elke nieuwe locatie met een leeg vel papier en verbeter wat je kunt voor het lid — [[0163 - Soho House Founder How I Built The World’s Most Exclusive Club Nick Jones]] `25:46`
 
 ## Verwant
-[[Customer feedback]], [[Hospitality]], [[Delegation]], [[Dyslexia]], [[Public company]], [[Leadership]], [[Innovation]], [[Work-life balance]], [[Shyness]], [[Mentoring]], [[Word of mouth]], [[Simplicity]], [[Failure]], [[Community]], [[Customer obsession]]
+[[Shyness]], [[Delegation]], [[Public company]], [[Mentoring]], [[Simplicity]], [[Leadership]], [[Innovation]], [[Customer obsession]], [[Customer feedback]], [[Work-life balance]], [[Word of mouth]], [[Failure]], [[Fundraising]], [[Dyslexia]], [[Imposter motivation]]

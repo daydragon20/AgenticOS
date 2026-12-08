@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 21
+afleveringen: 24
 ---
 # Self-compassion
 
-*Komt voor in 21 aflevering(en).*
+*Komt voor in 24 aflevering(en).*
 
 ## Hoe gasten het zien
 - Jezelf behandelen zoals je een kind of huisdier zou behandelen; sta aan je eigen kant. — [[0108 - Mel Robbins This One Hack Will Unlock Your Happier Life]]
@@ -24,6 +24,7 @@ afleveringen: 21
 - Zelfmedeleven geeft meer verantwoordelijkheid en verandering dan zelfkastijding. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]]
 - Vriendelijk, uitnodigend zelfpraten tegen het angstige deel van jezelf, zoals je een bang hondje zou benaderen. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
 - Jezelf vasthouden zoals je een rouwende vriend zou vasthouden; geen egomanie maar vriendelijkheid voor jezelf. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
+- Vriendelijk zijn voor jezelf en kleine overwinningen erkennen; geen 'plus 10' nodig om waardevol te zijn. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]]
 - Wees mild voor eigen fouten in een digitaal geheugen dat niets vergeet, en geef die mildheid door aan anderen. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]]
 
 ## Advies
@@ -64,6 +65,11 @@ afleveringen: 21
 - **Als je jezelf aanvalt vanwege angst, stop daarmee en vraag niet om 'weg' of 'omlaag' met chemie of dwang.** — Angst is geen kapotte machine maar een bang dier. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `40:34`
 - **Zoek hulp en vergeef jezelf in de zware jaren (18-45).** — Iedereen worstelt; online beeld van succes is niet echt. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `2:14:26`
 - **Gebruik lichamelijke pijn of emotie als meditatieobject: voel het zonder oordeel en stuur er liefde in.** — Wegduwen maakt het erger; door ernaartoe te bewegen en het met liefde te omarmen smelt de scherpte en ontstaat het gevoel 'ik kan oké zijn met niet oké zijn'. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:10:02`
+- **Begin met een stap die zo klein is dat het bijna beschamend is.** — Grote sprongen veroorzaken cognitieve dissonantie en ongemak. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `55:27`
+- **Gun jezelf rust en bewuste kleine vreugde.** — Er is geen minimaal productiviteitsniveau om waardevol te zijn. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `2:19:35`
+- **Begin met zelfcompassie: onze omgeving van overvloed maakt iedereen kwetsbaar.** — Toegang is een belangrijke risicofactor; schaamte maakt het erger. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `04:37`
+- **Pas bij all-or-nothing falen zelfcompassie en een doel van minder gebruiken toe.** — Voorkomt zelfverwijt dat tot terugval leidt. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:38:52`
+- **Geef jezelf zelfcompassie als je terugvalt; je hersenen doen wat ze moeten doen.** — Terugvallen hoort bij gewoontevorming en je bent niet kapot. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:10:15`
 - **Wees mild voor je eigen fouten en geef die mildheid door.** — In een digitaal geheugen dat niets vergeet stapelen fouten zich op. — [[0623 - Are We Living In A Managed Reality The Truth About AI, Iran & Human Extin]] `1:51:20`
 
 ## Inzichten
@@ -117,6 +123,14 @@ afleveringen: 21
 - Acceptatie betekent volgens de gast diep mededogen en zelfacceptatie, niet berusting; geluk is oké zijn met je lijden en liefde sturen naar de plek die je haatte. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:00:47`
 - Onze geest is van nature mededogend; we zijn geen vecht-of-vluchtmachines. Als je het gevoel voelt zonder woorden en het met liefde omarmt, 'smelt' de scherpte. ⚠️ — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:10:36`
 - Het is een doorlopend proces: de gast is 'nog steeds een rommeltje', maar oké met die rommel en vriendelijk voor zichzelf; dat is het geluk. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:41:36`
+- Mensen die zichzelf ruw tot actie dwingen hebben dat vaak eerder geholpen, maar na een tijd moet je jezelf een pauze gunnen; een coach die alleen wijst op fouten motiveert niet. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `49:13`
+- De eerste stap naar verandering is vaak beschamend klein (een stofzuiger in de kamer zetten). Elk begin is klein, ook Williamsons eerste podcast met een tweedehands Blue Yeti. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `55:27`
+- Onderdrukking is niet hetzelfde als kracht: mannen die hun emoties voelen en tonen doen goed. Verhard niet en grind niet 'tot je ogen bloeden', maar ga voor balans met mindfulness en fysieke praktijk. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:34:54`
+- Raketmetafoor: bij de lancering is de weerstand het grootst, dus gebruik wat je hebt (chip op je schouder, behoefte aan validatie). Maar die brandstof wordt toxisch als je haar te lang gebruikt; combineer later met zelfliefde. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `1:50:26`
+- Type-A-mensen hebben vaak een type-B-probleem: ze moeten leren ontspannen. Het ontbreekt aan sympathie voor succesvolle maar ongelukkige mensen, maar sommigen hebben een 'parasympathische Goggins' nodig. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `2:04:31`
+- Moderne angsten zijn kleiner maar het zenuwstelsel is van 'beren naar grenzen' omgezet: een appje voelt als verstoting uit de stam. Schaam je niet voor je angst; schaamte voor angst voor schaamte is een eindeloze regressie van eigen leed. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `2:09:10`
+- Kleine, 'saaie' overwinningen (een wandeling, vriendelijk zijn, mild zijn voor jezelf) verdienen vreugde. Wachten tot de 'bankstorting' groot genoeg is om blij te zijn is geluk gegijzeld houden. — [[0541 - Chris Williamson If You Don't Fix This Now, 2026 Is Already Over!]] `2:19:35`
+- Alles-of-niets-denken geeft schaamte; matigen is vaak succesvoller na een periode van onthouding, en zelfs minder gebruiken is lovenswaardig. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:38:52`
 
 ## Protocollen
 - **High Five Habit (ochtend)**: Poets je tanden → Leg de tandenborstel neer en kijk jezelf in de ogen in de spiegel → Steek je hand op en geef jezelf een high five → Ga je dag in met het besef dat je je eigen rug dekt (woorden zijn niet nodig) — [[0108 - Mel Robbins This One Hack Will Unlock Your Happier Life]] `1:03:56`
@@ -130,4 +144,4 @@ afleveringen: 21
 - **Liefde sturen naar pijn in het lichaam**: Zoek waar je het gevoel (knoop, vlam, zinkend gevoel) in je lichaam voelt. → Focus er alleen op, zoals je op de adem focust. → Omzeil gedachten zoals 'ik wil dat dit weggaat' of 'waarom gebeurde dit'; voel alleen het gevoel. → Houd het met mededogen, als bij een rouwende vriend; stuur liefde in het gevoel. → Merk dat de scherpte smelt en je oké kunt zijn met niet oké zijn. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]] `1:10:02`
 
 ## Verwant
-[[Trauma]], [[Social media]], [[Resilience]], [[Purpose]], [[Authenticity]], [[Relationships]], [[Leadership]], [[Burnout]], [[Depression]], [[Loneliness]], [[Stress]], [[Communication]], [[Parenting]], [[Self-worth]], [[Imposter syndrome]]
+[[Trauma]], [[Social media]], [[Resilience]], [[Purpose]], [[Relationships]], [[Loneliness]], [[Parenting]], [[Authenticity]], [[Stress]], [[Addiction]], [[Leadership]], [[Imposter syndrome]], [[Burnout]], [[Dopamine]], [[Depression]]

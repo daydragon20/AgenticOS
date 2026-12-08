@@ -20,4 +20,4 @@ afleveringen: 2
 - Vrouwen hebben vier keer vaker auto-immuunziekte; de oorzaak is onduidelijk maar waarschijnlijk een combinatie van hormonen, X-chromosoom en een reactiever immuunsysteem plus sociale patronen als niet 'nee' kunnen zeggen en overfunctioneren. — [[0456 - Menopause Expert Belly Fat Grows During Menopause! Your Estrogen Levels A]] `1:35:53`
 
 ## Verwant
-[[Alcohol]], [[Breathwork]], [[Sugar]], [[Insulin resistance]], [[Adverse childhood experiences]], [[Autonomic nervous system]], [[Meditation]], [[Homocysteine]], [[Metabolic flexibility]], [[Intermittent fasting]], [[Seed oil]], [[Dairy]], [[MTHFR]], [[Gluten]], [[Forest bathing]]
+[[Meditation]], [[Autonomic nervous system]], [[Homocysteine]], [[Insulin resistance]], [[Metabolic flexibility]], [[Adverse childhood experiences]], [[Intermittent fasting]], [[Alcohol]], [[Sugar]], [[Breathwork]], [[Chronic stress]], [[Boundaries]], [[Veganism]], [[Intergenerational trauma]], [[MTHFR]]

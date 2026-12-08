@@ -20,4 +20,4 @@ afleveringen: 1
 - **Vijf C's van gedragsanalyse**: Change: zoek een verandering ten opzichte van normaal gedrag. → Context: wat in de situatie verklaart het gedrag (kou, allergie)? → Clusters: zoek meerdere signalen samen. → Culture: sluit culturele gewoonten uit. → Checklist: gebruik bekende leugensignalen alleen als laatste en in waarschijnlijkheden. — [[0421 - The Leading Body Language & Behaviour Expert Manipulation Tricks The Mili]] `33:16`
 
 ## Verwant
-[[Novelty]], [[Dopamine]], [[Habit]], [[ACSS model]], [[Elicitation]], [[Composure]], [[Fractionation]], [[Mindfulness]], [[Loneliness]], [[Blink rate]], [[Authority]], [[FATE model]], [[Social needs]], [[Confidence]], [[Discipline]]
+[[Habit]], [[Discipline]], [[Habituation]], [[PCP model]], [[Bystander effect]], [[Loneliness]], [[FATE model]], [[Blink rate]], [[Milgram experiment]], [[Elicitation]], [[Confidence]], [[Novelty]], [[Mindfulness]], [[Comfort]], [[Composure]]

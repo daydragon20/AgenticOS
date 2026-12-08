@@ -13,4 +13,4 @@ afleveringen: 1
 - Gelijkheid in relaties betekent geen machtsverschil, niet dezelfde taken; twee identieke partners missen soms iemand voor zorg en logistiek. — [[0332 - The Relationship Therapist This Statistically Is The Best Age To Get Marr]] `45:04`
 
 ## Verwant
-[[Gender roles]], [[Vulnerability]], [[Dating apps]], [[Vitality]], [[Stages of change]], [[Satisficer vs maximizer]], [[Repetition compulsion]], [[Wise compassion]], [[Flexibility]], [[Loneliness]], [[Emotional maturity]], [[Heartbreak]], [[Regret]], [[Self-worth]], [[Emotional generosity]]
+[[Menopause]], [[Relationship expectations]], [[Rumination]], [[Flexibility]], [[Loneliness]], [[Vitality]], [[Gender roles]], [[Vulnerability]], [[Repetition compulsion]], [[Defense mechanism]], [[Heartbreak]], [[Satisficer vs maximizer]], [[Dating apps]], [[Social media]], [[Marriage age]]

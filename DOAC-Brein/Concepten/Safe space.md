@@ -22,4 +22,4 @@ afleveringen: 1
 - **Ruzie bijleggen zonder te winnen**: Zeg meteen dat je nog niet klaar bent om te praten en vraag om ruimte → Kom terug als je rustig bent en zeg: laten we erover praten → Maak excuses omdat je het meent, niet omdat de ander het eist → Probeer niet te winnen, probeer te begrijpen → Sluit af met waardering voor elkaar — [[0105 - Patrice Evra Learning How To Cry Saved My Life]] `32:19`
 
 ## Verwant
-[[Technologie & AI]], [[Self-care]], [[Vulnerability]], [[Child sexual abuse]], [[Trauma]], [[Emotional intelligence]], [[Pressure]], [[Relaties & liefde]], [[Leadership]], [[Forgiveness]], [[Communicatie & invloed]], [[Authority]], [[Winning mentality]], [[Toxic masculinity]], [[Geluk & welzijn]]
+[[Psychologie & gedrag]], [[Communicatie & invloed]], [[Technologie & AI]], [[Leadership]], [[Emotional intelligence]], [[Vulnerability]], [[Pressure]], [[Winning mentality]], [[Child sexual abuse]], [[Relaties & liefde]], [[Sport & topprestatie]], [[Active listening]], [[Trauma]], [[Fatherhood]], [[Conflict resolution]]

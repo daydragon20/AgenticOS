@@ -218,3 +218,14 @@ Rubin ziet creativiteit niet als talent van enkelen maar als een manier van leve
 
 ## Concepten
 [[Creativity]], [[Intuition]], [[Risk taking]], [[Indefensibility]], [[Creative process]], [[Deadline]], [[Meditation]], [[Self-trust]], [[Comparison]], [[Identity]], [[Reset]], [[Quitting]], [[Perfectionism]], [[Procrastination]], [[Synchronicity]], [[Spirituality]], [[Artificial intelligence]], [[Point of view]], [[Work ethic]], [[Feedback]], [[Time horizon]], [[Mental health]], [[Intrinsic motivation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[AI leren en bouwen]] *(12 afl.)*
+- [[Stap buiten je comfortzone]] *(6 afl.)*
+- [[Meditatie voor diep inzicht]] *(5 afl.)*
+- [[Intuitie oefenen in kleine keuzes]] *(4 afl.)*
+- [[Vragen voor band en ideeen]] *(3 afl.)*
+- [[Fasen en niveaus van creativiteit]] *(3 afl.)*
+- [[Dierbaren toelaten]] *(2 afl.)*
+- [[Twijfel houdt je gegrond]] *(2 afl.)*
+- [[Transcendentale meditatie leren]] *(2 afl.)*

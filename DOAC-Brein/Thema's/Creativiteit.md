@@ -3,10 +3,10 @@ type: thema
 ---
 # Creativiteit
 
-34 afleveringen.
+35 afleveringen.
 
 ## Kernconcepten
-[[Creativity]], [[Authenticity]], [[Resilience]], [[Social media]], [[Imposter syndrome]], [[Therapy]], [[Parenting]], [[Gratitude]], [[Happiness]], [[Fame]], [[Burnout]], [[Anxiety]], [[Mentorship]], [[Self-awareness]], [[Purpose]], [[Fatherhood]], [[Artificial intelligence]], [[Storytelling]], [[Work-life balance]], [[Grief]], [[Mental health]], [[Relationship]], [[Entrepreneurship]], [[Addiction]], [[ADHD]], [[Perfectionism]], [[Luck]], [[Consistency]], [[Vulnerability]], [[Loneliness]], [[People pleasing]], [[Persistence]], [[Work ethic]], [[Legacy]], [[Curiosity]], [[Risk taking]], [[Alcohol]], [[Deliberate practice]], [[Trauma]], [[Identity]]
+[[Creativity]], [[Authenticity]], [[Resilience]], [[Social media]], [[Imposter syndrome]], [[Therapy]], [[Parenting]], [[Gratitude]], [[Happiness]], [[Fame]], [[Burnout]], [[Anxiety]], [[Mentorship]], [[Artificial intelligence]], [[Self-awareness]], [[Purpose]], [[Fatherhood]], [[Storytelling]], [[Work-life balance]], [[Grief]], [[Mental health]], [[Relationship]], [[Entrepreneurship]], [[Addiction]], [[ADHD]], [[Perfectionism]], [[Luck]], [[Consistency]], [[Vulnerability]], [[Loneliness]], [[People pleasing]], [[Persistence]], [[Work ethic]], [[Legacy]], [[Curiosity]], [[Risk taking]], [[Alcohol]], [[Deliberate practice]], [[Trauma]], [[Identity]]
 
 ## Afleveringen
 - [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]]
@@ -14,6 +14,7 @@ type: thema
 - [[0618 - Druski They're Lying To You About Overnight Success!]]
 - [[0617 - How Do You Know When Your Art Is Actually Finished]]
 - [[0605 - Are You Stuck Because You're Afraid To Quit The Truth About When To Walk]]
+- [[0574 - Stanford Neuroscientist What Forgetting Your Dreams Says About Your Brain]]
 - [[0455 - Snapchat CEO Exact Formula Used To Build A $130 Billion Company! I Said N]]
 - [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]]
 - [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]]

@@ -18,4 +18,4 @@ afleveringen: 1
 - Foto's waar je op de achtergrond staat (bijvoorbeeld bij een sportwedstrijd van je kind) kunnen via omgekeerde gezichtsherkenning jou, je gezin en de school van je kinderen verraden. — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `08:44`
 
 ## Verwant
-[[RFID]], [[Identity theft]], [[Captive portal]], [[Credit freeze]], [[Data broker]], [[Hardware security key]], [[Remote access trojan]], [[Data breach]], [[Faraday bag]], [[Rolling code]], [[Online grooming]], [[Two-factor authentication]], [[Cybersecurity]], [[Parental monitoring]], [[Spyware]]
+[[Identity theft]], [[Mobile advertising ID]], [[Faraday bag]], [[Data breach]], [[Two-factor authentication]], [[Session cookie]], [[Credit freeze]], [[Data broker]], [[VLAN]], [[OSINT]], [[Sextortion]], [[Internet of things]], [[Artificial intelligence]], [[RFID]], [[Phishing]]

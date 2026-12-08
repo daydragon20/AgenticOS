@@ -27,4 +27,4 @@ afleveringen: 5
 - Mensen nemen hun mobiliteit voor lief; Greene, die na een beroerte moeilijk loopt, ziet de gave van lopen en balanceren als een wonder en zou huilen van geluk om weer een heuvel op te lopen. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `2:35:38`
 
 ## Verwant
-[[Mental health]], [[Communication]], [[Creativity]], [[Vulnerability]], [[Career]], [[Parenting]], [[Identity]], [[Trauma]], [[Relationship]], [[Work-life balance]], [[Pornography]], [[Self-awareness]], [[Culture]], [[Leadership]], [[Curiosity]]
+[[Mental health]], [[Communication]], [[Parenting]], [[Career]], [[Vulnerability]], [[Identity]], [[Creativity]], [[Self-awareness]], [[Work-life balance]], [[Trauma]], [[Relationship]], [[Pornography]], [[Motivation]], [[Leadership]], [[Curiosity]]

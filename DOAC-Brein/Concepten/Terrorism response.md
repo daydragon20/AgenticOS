@@ -20,4 +20,4 @@ afleveringen: 1
 - **Reageren op een terroristische aanslag**: Bereid je vooraf voor met training en scenario's → Leer van aanslagen elders → Zorg voor kalme, rationele communicatie (feiten, genomen maatregelen, omleidingen) → Stel de bevolking gerust zodat er geen paniek ontstaat → Voorkom vergeldingsacties tegen onschuldige groepen — [[0216 - Sadiq Khan Why Are Police Officers Attacking Women How Safe Are We REALLY]] `43:06`
 
 ## Verwant
-[[Mental fitness]], [[Work ethic]], [[Role model]], [[Remote work]], [[Online abuse]], [[Depression]], [[Authenticity]], [[Leadership]], [[Islamophobia]], [[Work-life balance]], [[Ambition]], [[Regret]], [[Mentoring]], [[Police reform]], [[Collective responsibility]]
+[[Role model]], [[Mentoring]], [[Air quality]], [[Emotion vs logic]], [[Leadership]], [[Remote work]], [[Family support]], [[Police reform]], [[Work-life balance]], [[Collective responsibility]], [[Online abuse]], [[Authenticity]], [[Islamophobia]], [[Public service]], [[Mental fitness]]

@@ -22,4 +22,4 @@ afleveringen: 3
 - Het probleem is niet totaal-LDL maar kleine dichte geoxideerde LDL, veroorzaakt door suiker, omega-6, AGE's, toxines en lekkende darm. Macrofagen eten deze deeltjes, worden schuimcellen en vormen plaque. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:33:11`
 
 ## Verwant
-[[Insulin resistance]], [[Visceral fat]], [[Sleep]], [[Intermittent fasting]], [[Supplements]], [[Resistance training]], [[Blood pressure]], [[Sugar]], [[Metabolic health]], [[Triglycerides]], [[Longevity]], [[Carnivore diet]], [[Cholesterol]], [[Gary Taubes]], [[Processed food]]
+[[Insulin resistance]], [[Visceral fat]], [[Sleep]], [[Intermittent fasting]], [[Calories in calories out]], [[Fasting glucose]], [[Sleep apnea]], [[Metabolic health]], [[HDL cholesterol]], [[Cardio]], [[Triglycerides]], [[Blood pressure]], [[Whole food]], [[Resistance training]], [[Vegan diet]]

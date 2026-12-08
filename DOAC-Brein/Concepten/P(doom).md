@@ -15,4 +15,4 @@ afleveringen: 1
 - McAfee wil geen groep technocraten laten beslissen welke AI ons doodt en welke Alzheimer geneest; stoppen betekent leven met de huidige ziekte, armoede en footprint. Hij zou bij 1000 knoppen, waarvan één uitsterven en de rest genezing, 'ja' zeggen; Soares zegt ook ja bij 1000 maar nee bij twee knoppen waarvan één zeker doodt. — [[0616 - Are We Racing Toward Human Extinction The AI Scientists Who Say We Must S]] `1:38:53`
 
 ## Verwant
-[[Reward hacking]], [[AI alignment]], [[Fast takeoff]], [[Narrow AI]], [[Superintelligence]], [[Agentic AI]], [[Deception]], [[AI control problem]], [[AI regulation]], [[Technological unemployment]], [[Compute governance]], [[Recursive self-improvement]], [[AI agent]], [[Sandbox escape]], [[Zero-day exploit]]
+[[AI alignment]], [[Sandbox escape]], [[Zero-day exploit]], [[Narrow AI]], [[Technological unemployment]], [[Fast takeoff]], [[Recursive self-improvement]], [[Treacherous turn]], [[Chain-of-thought monitoring]], [[AI regulation]], [[Reward hacking]], [[S-curve]], [[Superintelligence]], [[AI agent]], [[Large language model]]

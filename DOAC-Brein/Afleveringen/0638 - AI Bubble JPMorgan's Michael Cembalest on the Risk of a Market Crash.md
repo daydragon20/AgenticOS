@@ -227,3 +227,6 @@ Cembalest ziet in de AI-investeringsgolf een kapitaaluitgavenboom die sinds de s
 
 ## Concepten
 [[AI capex boom]], [[Hyperscaler]], [[Free cash flow]], [[Credit spread]], [[Cost of capital]], [[Neocloud]], [[Open-weight model]], [[Token routing]], [[Recession]], [[Yield curve]], [[Entitlement spending]], [[Means testing]], [[Total factor productivity]], [[Security and resilience investing]], [[PEG ratio]], [[Circular financing]], [[Kessler effect]], [[Diversification]], [[Retirement savings rate]], [[Sports betting]], [[Reserve currency]], [[Price discovery]], [[Labor market AI impact]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Voorzichtig met IP-eisen en IPO's]] *(2 afl.)*

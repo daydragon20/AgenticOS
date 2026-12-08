@@ -18,4 +18,4 @@ afleveringen: 3
 - De tariefoorlog van 1930 (Hoover tegen het advies van economen) verdiepte de Grote Depressie en dreef Japan naar het veroveren van Manchurije in 1931 en uiteindelijk Pearl Harbor; handelsbeperkingen kunnen oorlogen voeden. — [[0628 - 90 Million People Why Iran Is The Most Incompetent War In Human History]] `58:33`
 
 ## Verwant
-[[Purpose]], [[Opportunity cost]], [[Grief]], [[Communication]], [[Relationships]], [[Attachment style]], [[Scripts]], [[Comfort zone]], [[Creativity]], [[Productivity]], [[Friendship]], [[Four modalities of stress]], [[Priorities]], [[Career change]], [[Trauma]]
+[[Purpose]], [[Relationships]], [[Opportunity cost]], [[Grief]], [[Communication]], [[Parenting]], [[Four modalities of stress]], [[Status]], [[Boundaries]], [[Stress]], [[Scripts]], [[Money]], [[Attachment style]], [[Parasympathetic nervous system]], [[Journaling]]

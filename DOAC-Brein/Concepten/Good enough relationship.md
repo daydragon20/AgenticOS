@@ -16,4 +16,4 @@ afleveringen: 1
 - 'Goed genoeg' kan gezond zijn: wie een perfecte relatie zoekt wordt teleurgesteld; wat goed genoeg is, verschilt per mens, voor John vertrouwen en commitment. — [[0385 - The Gottman Doctors Affairs Can Actually Save Your Relationship! But If Y]] `45:03`
 
 ## Verwant
-[[Attachment style]], [[State of the Union meeting]], [[Non-defensive listening]], [[Friendship]], [[Atone-Attune-Attach]], [[Trust]], [[Gratitude]], [[Contempt]], [[Positive to negative ratio]], [[Compatibility]], [[Self-esteem]], [[Loneliness]], [[PTSD]], [[Longevity]], [[Narcissism]]
+[[Infidelity]], [[Attachment style]], [[Trust]], [[Loneliness]], [[PTSD]], [[Gaslighting]], [[Emotional connection]], [[State of the Union meeting]], [[Flooding]], [[Compatibility]], [[Atone-Attune-Attach]], [[Positive to negative ratio]], [[Turning toward]], [[Perpetual problems]], [[Defensiveness]]

@@ -17,4 +17,4 @@ afleveringen: 3
 - We overschatten steeds hoeveel we in een tijdsblok kunnen doen (planning fallacy), dus plan minder taken en een buffer. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `57:23`
 
 ## Verwant
-[[Creativity]], [[Anxiety]], [[Relationships]], [[Product-market fit]], [[Social support]], [[Monogamy]], [[Storytelling]], [[Acceptance]], [[Sales]], [[True north]], [[Trade-offs]], [[Purpose]], [[Luck]], [[Meaning]], [[Career]]
+[[Relationships]], [[Anxiety]], [[Creativity]], [[Product-market fit]], [[Mental health stigma]], [[Parenting]], [[Reframing]], [[Career]], [[Boundaries]], [[Meaning]], [[Listening]], [[Intentionality]], [[Introversion]], [[Curiosity]], [[Innovation]]

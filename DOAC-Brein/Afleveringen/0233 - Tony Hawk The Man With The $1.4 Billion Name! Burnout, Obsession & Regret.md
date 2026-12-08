@@ -162,3 +162,11 @@ Hawk laat zien hoe een obsessie met een vak je door pesterijen en tegenslag heen
 
 ## Concepten
 [[Burnout]], [[Obsession]], [[Deliberate practice]], [[Comfort zone]], [[Perfectionism]], [[Intrinsic motivation]], [[Identity]], [[Fame]], [[Imposter syndrome]], [[Intimacy]], [[Vulnerability]], [[Therapy]], [[Generational patterns]], [[Risk taking]], [[Resilience]], [[Entrepreneurship]], [[Failure]], [[Collaboration]], [[Family]], [[Mental health]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Zelf kiezen en toetsen]] *(3 afl.)*
+- [[Hard werken voor zinvol doel]] *(4 afl.)*
+- [[Kwetsbaarheid tonen]] *(4 afl.)*
+- [[Hulp bij relatiepatronen]] *(3 afl.)*
+- [[Roem maakt je los van jezelf]] *(2 afl.)*
+- [[Leer door te doen]] *(2 afl.)*

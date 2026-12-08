@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 12
+afleveringen: 15
 ---
 # Insulin
 
-*Komt voor in 12 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Hormoon van de alvleesklier dat extra glucose opbergt in spieren, lever en vetcellen; veel insuline maakt vetcellen een 'eenrichtingsstraat' naar binnen. — [[0243 - The Scary New Research On Sugar & How They Made You Addicted To It! Jessi]]
@@ -15,6 +15,9 @@ afleveringen: 12
 - Niet alleen bloedsuikerregelaar maar een meester-hormoon dat stress-, voortplantings-, verzadigings- en hongerhormonen aanstuurt in elke cel. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
 - Hormoon dat als thermostaat de bloedsuiker regelt, voedingsstoffen in weefsel brengt en vetafbraak remt. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]]
 - Groeifactor die bij hoge waarden kanker en mitochondriale dysfunctie bevordert; glucose is er een proxy voor. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
+- Hormoon dat glucose in cellen brengt en energie opslaat als glycogeen of vet; in overmaat laat het weefsel groeien en maskeert het afval. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]]
+- Hormoon uit de pancreas dat het lichaam vertelt wat het met energie moet doen (opslaan, bouwen) en dat werkt als 'kunstmest' voor groei. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]]
+- Hormoon dat glucose uit het bloed in cellen duwt voor energie, en overschot als vet opslaat omdat dat veiliger is dan glucose in de bloedbaan. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]]
 - Hoog insuline drukt ketonen omlaag; samen met hoge glucose zit je in de rode zone. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]]
 
 ## Advies
@@ -31,6 +34,9 @@ afleveringen: 12
 - **Drink geen vloeibare calorieën zoals frisdrank, sap en smoothies.** — Ze geven grote glucose- en insulinepieken en maken hongeriger; blenden versnelt de opname. — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `1:08:14`
 - **Bij prediabetes: haal twee weken lang alle ultrabewerkt voedsel uit je dieet.** — Weg met suiker en UPF is de eerste hefboom voor metabole gezondheid. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:37:31`
 - **Overweeg een glucosemeter of een voedseldagboek om je reactie op eten te leren kennen.** — Het is een proxy voor insuline en leidt tot betere metabole gezondheid na ongeveer drie maanden. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:38:03`
+- **Stop met laat 's avonds eten en eet je calorieën vroeg in de dag.** — Late maaltijden houden insuline minstens ongeveer 8 uur hoog en onderdrukken ketonen. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `08:44`
+- **Laat je insuline meten, niet alleen glucose.** — Veel mensen met insulineresistentie hebben normale glucose; insuline is het eerste dat afwijkt. Ook slanke mensen kunnen insulineresistent zijn. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:01:34`
+- **Eet alleen als je honger hebt en laat caloriecontrole een gevolg zijn van lagere insuline.** — Eet minder en beweeg meer verhoogt honger; lage insuline laat je eigen vet branden. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:46:23`
 - **Vermijd sterk bewerkte koolhydraten, maisstroop met hoge fructose en snacken de hele dag.** — Ze jagen bloedsuiker en insuline omhoog en beschadigen chronisch de mitochondrien. — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:16:41`
 
 ## Inzichten
@@ -76,6 +82,25 @@ afleveringen: 12
 - Suiker en kanker: insuline is een groeifactor; insuline veroorzaakt mitochondriale dysfunctie en voedt de routes die kankercellen nodig hebben (pentosefosfaat, Randle-cyclus, de novo lipogenese); sommige tumoren zoals pancreaskanker hebben transketolase dat fructose naar glucose omzet; fructose zou delingssignalen geven. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:22:31`
 - Sap is geen gezond voedsel; fruit wel. Vezel vertraagt opname, verlaagt insuline- en glucoserespons, beschermt de lever, voedt de darm en maakt korteketenvetzuren; sap is suikerwater. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:28:45`
 - Een glucosemeter is een proxy voor insuline. Critici willen er niet van weten voor niet-diabetici omdat time-in-range dan geen verschil toont, maar de uitkomst drie maanden later (metabole gezondheid) wel verbetert. Voedseldagboek werkt ook. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:38:03`
+- Hoge insuline is de gemeenschappelijke wortel van veel chronische problemen: hoge bloeddruk, kanker, hersenvervuiling (depressie, hersenmist, Alzheimer, Parkinson) en veroudering. Daarom richt Bosworth zich op insuline verlagen. ⚠️ — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `00:30`
+- Insuline isoleert en slaat energie op: eerst in cellen, dan in lever, dan als vet, en geeft groeisignalen (vet, huidflapjes, verdikte huid). Zolang insuline hoog is, wordt het 'afval' niet opgeruimd. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `11:48`
+- Laat eten is slecht omdat insuline na een late grote maaltijd minstens ongeveer 8 uur hoog blijft, en 's ochtends laat cortisol bij zonsopgang de lever glucose vrijgeven; wie laat eet start de dag met nog veel insuline en dus geen ketonen. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `42:59`
+- Als ketose niet lukt ondanks weinig koolhydraten, zit het vet 'opgesloten' onder insuline; vet eten of sardines in olie geeft ketonen binnen 48 tot 72 uur. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `56:29`
+- Vitamine D is een hormoon dat in vet vast kan zitten; bij lagere insuline komt het vrij. Daarom zijn waarden boven 100 volgens haar bij haar casus niet zorgwekkend. ⚠️ — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:07:22`
+- Door zes eetmomenten met veel koolhydraten per dag blijft insuline de hele dag verhoogd, want insuline daalt pas drie tot vier uur na een koolhydraatrijke maaltijd. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `21:16`
+- Vet groeit pas als twee dingen samenkomen: het insulinesignaal om te groeien en calorieën als bouwmateriaal. Zonder insuline kan een type-1-diabeet met 10.000 calorieën per dag niet dik worden. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `27:59`
+- Diabulimia, een eetstoornis waarbij type-1-patiënten insuline overslaan om af te vallen, bewijst volgens Bikman dat vetgroei meer is dan calorieën in versus uit. In petrischalen groeien vetcellen pas als insuline wordt toegevoegd. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `28:29`
+- Bij gelijke calorieën leidt een lagere-koolhydraat, vetrijkere maaltijd tot lagere insulinerespons en minder vetopslag. Je stofwisseling ligt dan bijna 300 calorieën per dag hoger en je verliest energie via ketonen in adem en urine. ⚠️ — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `32:35`
+- Borstkankerweefsel heeft zeven keer meer insulinereceptoren dan normaal borstweefsel. Omdat insuline groei aanstuurt, kan hoge insuline tumorgroei versnellen, wat een deel van de stijging van kanker bij jonge vrouwen kan verklaren. ⚠️ — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `49:13`
+- Kinderen krijgen, en borstvoeding geven, verlaagt het risico op borstkanker; het mechanisme kent Bikman niet. Uitgestelde of minder zwangerschappen kunnen dus meespelen in de stijging. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `47:41`
+- Insuline is de remmer van autophagy. In een diervoedingsstudie leefden dieren op een ketogeen dieet langer, zonder dat ze calorieën beperkten of vastten. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:14:58`
+- We meten glucose en LDL omdat daar medicijnen voor bestaan, niet omdat het de beste markers zijn: insuline en triglyceriden voorspellen volgens Bikman beter, maar er is geen lucratief medicijn voor. ⚠️ — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:21:10`
+- Eet minder en beweeg meer maakt je juist hongerig, waardoor het niet houdbaar is. Bij The Biggest Loser-deelnemers bleef de stofwisseling laag terwijl het gewicht terugkwam. Een caloriearme maaltijd die insuline laat pieken maakt hongeriger dan een die dat niet doet (David Ludwig). — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:42:17`
+- Als insuline laag is, kun je honderdduizenden calorieën aan eigen vet aanspreken; honger neemt vanzelf af en calorieën regelen zichzelf, zonder dat je jezelf hoeft uit te hongeren. — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:46:53`
+- Een snel stijgende bloedsuiker na bijvoorbeeld sap of koekjes lokt een snelle, te grote insulinerespons uit; de bloedsuiker zakt daarna te ver, je krijgt honger en een paniekachtig gevoel en grijpt weer naar suiker. Zo ontstaat een vicieuze cirkel. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `46:15`
+- Te veel koolhydraten betekent dat insuline het overschot als vet opslaat, eerst in de buik en daarna in de lever. Een vette lever maakt insuline minder effectief (insulineresistentie), waardoor de alvleesklier méér insuline moet maken. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `09:20`
+- In je hele bloedvolume van vijf liter zit bij een normale bloedsuiker maar ongeveer één suikerklontje aan glucose. Glucose is nodig én giftig bij te veel, dus het lichaam regelt het uiterst nauw; daarom is een hele banaan al te veel voor iemand met diabetes. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `49:51`
+- Met meer koolhydraten word je hongeriger, niet minder: wie ketogeen of low-carb eet, merkt dat trek en honger verdwijnen. Unwin en Bartlett beschrijven allebei dat bij vasten de honger niet exponentieel stijgt. — [[0581 - Fatty Liver Expert Your Liver Is Filling With Fat Right Now - Dr David Un]] `1:03:51`
 - Een lage GKI betekent dat je in de zones leeft waar de paleolithische mens leefde; daar is het erg moeilijk chronische ziekten of kanker te krijgen. Hoge glucose met lage ketonen (insuline drijft glucose op) is de risicozone. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `52:11`
 - Voedingsadvies in ziekenhuizen is vaak 'eet wat je binnenkrijgt', met suikerrijke shakes en ijs; dat voedt volgens de gast en de presentator de tumor juist, omdat het glucose en insuline opjaagt. ⚠️ — [[0598 - Cancer Researcher The Overlooked Research Cancer Patients Should Know]] `1:10:58`
 
@@ -83,6 +108,7 @@ afleveringen: 12
 - **Insuline-voorbeeld: dezelfde 1500 calorieen, andere uitkomst**: Eet 1500 calorieen verspreid over de hele dag met veel koolhydraten: insuline blijft hoog en je verbruik zakt mee → Eet dezelfde 1500 calorieen met intermittent fasting: insuline daalt → Het lichaam verbrandt 2000 en haalt 500 uit lichaamsvet → Terug naar 2000 geeft geen gewichtstoename — [[0318 - The Fasting Doctor “Fasting Cures Obesity!”, This Controversial New Drug]] `29:24`
 - **Sinaasappeltest met CGM**: Draag een CGM en insulinepomp → Noteer de startwaarde van de bloedsuiker (ongeveer 100-109 mg/dl) → Eet drie sinaasappelen (70-90 gram koolhydraten) → Volg live hoe glucose stijgt en hoe de pomp reageert met insuline — [[0509 - The Diabetes Doctor 80% Of Adults Are Heading For Chronic Disease! Keto’s]] `21:49`
 - **Prediabetes-aanpak**: Haal twee weken alle ultrabewerkt voedsel (en dus suiker) uit je dieet → Werkt dat niet: voeg beweging toe, bijvoorbeeld wandelen met je hond → Gebruik eventueel een glucosemeter of voedseldagboek om voeding te leren kennen — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:37:31`
+- **Vetcellen laten krimpen**: Verlaag insuline door koolhydraten te beperken → Eet eiwit en vet tot je verzadigd bent → Eet alleen bij honger → Laat de stofwisseling en honger zich aanpassen — [[0544 - Top Insulin Expert Insulin Is More Dangerous Than Sugar! This Will Strip]] `1:45:22`
 
 ## Verwant
-[[Sleep]], [[Exercise]], [[Dopamine]], [[Insulin resistance]], [[Mitochondria]], [[Ultra-processed food]], [[Ketogenic diet]], [[Fiber]], [[Cortisol]], [[Intermittent fasting]], [[Inflammation]], [[Alzheimer's disease]], [[Sugar]], [[Cancer]], [[Glucose]]
+[[Insulin resistance]], [[Ketogenic diet]], [[Mitochondria]], [[Exercise]], [[Sleep]], [[Inflammation]], [[Dopamine]], [[Alzheimer's disease]], [[Intermittent fasting]], [[Ultra-processed food]], [[Fiber]], [[Sugar]], [[GLP-1]], [[Cortisol]], [[Continuous glucose monitor]]

@@ -15,4 +15,4 @@ afleveringen: 1
 - **Kookworkshop in een voedselwoestijn**: Inspecteer samen de keuken en gooi bewerkt voedsel eruit → Gebruik de EWG-gids voor goedkoop eten → Kook samen een eenvoudige maaltijd (kalkoenchili, salade met olijfolie en azijn, geroosterde zoete aardappel, gebakken groenten) → Zorg voor basisgereedschap als snijplank en mes — [[0341 - The Longevity Expert The Truth About Ozempic, The Magic Weight Loss Drug]] `21:44`
 
 ## Verwant
-[[Attachment style]], [[Psychedelics]], [[Artificial sweeteners]], [[Sarcopenia]], [[AMPK]], [[Strength training]], [[Biomarkers]], [[Willpower]], [[Purpose]], [[Dairy]], [[Blue zone]], [[Trauma]], [[Lifespan]], [[Phytochemicals]], [[Epigenetics]]
+[[Artificial sweeteners]], [[Psychedelics]], [[Meditation]], [[Stress]], [[Attachment style]], [[Loneliness]], [[Insulin resistance]], [[Biomarkers]], [[Muscle mass]], [[Anabolic resistance]], [[Ozempic]], [[Metabolic dysfunction]], [[Purpose]], [[mTOR]], [[AMPK]]

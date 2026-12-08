@@ -26,4 +26,4 @@ afleveringen: 3
 - **Pijn na een operatie voorkomen met dosering van voorspellingsfouten**: Vooraf een schema opstellen om nieuwe sensaties gedoseerd te ervaren → Het schema volgen en nieuwe gedragingen oefenen → Het brein zijn voorspellingen laten bijwerken zodat sensaties niet langer als pijn worden geduid — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `1:07:14`
 
 ## Verwant
-[[Trauma]], [[Locus of control]], [[Confidence]], [[Identity]], [[Communication]], [[Burnout]], [[Stress]], [[Dopamine]], [[Exposure therapy]], [[Sleep]], [[Addiction]], [[Hedonic adaptation]], [[Attachment style]], [[Connection]], [[Vulnerability]]
+[[Trauma]], [[Stress]], [[Burnout]], [[Confidence]], [[Identity]], [[Locus of control]], [[Communication]], [[Exposure therapy]], [[Dopamine]], [[Addiction]], [[Sleep]], [[Habit]], [[Attraction]], [[Attachment style]], [[Trust]]

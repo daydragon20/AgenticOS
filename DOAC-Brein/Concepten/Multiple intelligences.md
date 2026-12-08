@@ -19,4 +19,4 @@ afleveringen: 2
 - Je type intelligentie kennen (bv. linguïstisch, interpersoonlijk) geeft richting: een interpersoonlijk type moet een baan zoeken met mensen, anders ben je ongelukkig. Het geeft ook honderden mogelijke banen binnen die lijn. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `45:54`
 
 ## Verwant
-[[Creativity]], [[Purpose]], [[Motivation]], [[Zeigarnik effect]], [[Breathwork]], [[Habit]], [[Lifelong learning]], [[Cognitive types]], [[Procrastination]], [[Neuroplasticity]], [[Reticular activating system]], [[Sugar]], [[Omega-3]], [[Six thinking hats]], [[Mindfulness]]
+[[Motivation]], [[Purpose]], [[Creativity]], [[Zeigarnik effect]], [[Habit]], [[Dominant question]], [[Six thinking hats]], [[Omega-3]], [[Methods]], [[Stress]], [[Limiting beliefs]], [[Mnemonics]], [[Speed reading]], [[Air pollution]], [[Habit stacking]]

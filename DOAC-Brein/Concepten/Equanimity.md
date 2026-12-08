@@ -18,4 +18,4 @@ afleveringen: 1
 - **Vipassana 10-daags retraite (Goenka)**: Neem deel aan een stil 10-daags retraite met een leraar, geen praten of oogcontact met anderen → Dag 1-3: observeer de natuurlijke ademhaling (Anapana) → Daarna: breng aandacht naar het lichaam van kruin naar beneden en voel sensaties (pijn, trillingen, energiestroom) → Observeer met gelijkmoedigheid zonder te verlangen of af te wijzen → Thuis: mediteer dagelijks, bij hem 1 uur ochtend en 1 uur in de late middag of avond — [[0255 - Yung Pueblo How To Let Go Of The Past, Connect With The Present, & Expand]] `28:33`
 
 ## Verwant
-[[Vulnerability]], [[Productivity]], [[Trauma]], [[Impermanence]], [[Relationship]], [[Emotional regulation]], [[Delegation]], [[Craving]], [[Healing]], [[Meditation]], [[Compassion]], [[Emotional maturity]], [[Dating]], [[Compassionate design]], [[Screen time]]
+[[Screen time]], [[Meditation]], [[Delegation]], [[Self-love]], [[Self-awareness]], [[Impermanence]], [[Vulnerability]], [[Healing]], [[Vipassana]], [[Craving]], [[Distraction]], [[Compassion]], [[Dissatisfaction]], [[Emotional regulation]], [[Productivity]]

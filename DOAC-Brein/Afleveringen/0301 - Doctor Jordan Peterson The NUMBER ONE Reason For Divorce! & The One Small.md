@@ -213,3 +213,24 @@ Wie ergens onderaan zit, komt omhoog door de eerste stap zo klein te maken dat j
 
 ## Concepten
 [[Small steps]], [[Collaborative empiricism]], [[Exposure therapy]], [[Agoraphobia]], [[Active listening]], [[Problem definition]], [[Free association]], [[Trauma]], [[Neuroticism]], [[Bullying]], [[Attachment style]], [[Honesty]], [[Conflict resolution]], [[Marriage]], [[Identity]], [[Responsibility]], [[Self-consciousness]], [[Meaning]], [[Religion]], [[Evil]], [[Listening in business]], [[Education]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Altijd de waarheid vertellen]] *(8 afl.)*
+- [[Eerste stap belachelijk klein]] *(8 afl.)*
+- [[Kleine doses blootstelling]] *(6 afl.)*
+- [[Wegen naar traumaherstel]] *(2 afl.)*
+- [[Frame het probleem eerst]] *(2 afl.)*
+- [[Wekelijks relatiegesprek]] *(3 afl.)*
+- [[Echte vragen en echt luisteren]] *(2 afl.)*
+- [[Vragen en gesprek bij relatieconflict]] *(3 afl.)*
+- [[Ruzie meteen bespreken]] *(2 afl.)*
+- [[Analyseer het probleem concreet]] *(2 afl.)*
+- [[Vraag en oplossing, geen aanname]] *(2 afl.)*
+- [[Wees zelf de verandering]] *(2 afl.)*
+- [[Snel en bondig zeggen]] *(2 afl.)*
+- [[Vragen wat de ander nodig had]] *(2 afl.)*
+- [[Stoppen met liegen]] *(2 afl.)*
+- [[Verantwoordelijkheid nemen (2)]] *(2 afl.)*
+- [[Hiërarchie van identiteit]] *(2 afl.)*
+- [[Dante-model van afdaling]] *(2 afl.)*
+- [[Niet naar oplossing springen]] *(2 afl.)*

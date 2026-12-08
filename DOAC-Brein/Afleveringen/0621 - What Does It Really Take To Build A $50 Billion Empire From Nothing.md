@@ -182,3 +182,19 @@ Dana White legt uit hoe hij de UFC van een verguisde randsport tot een merk van 
 
 ## Concepten
 [[Entrepreneurship]], [[Team building]], [[Company culture]], [[Leadership]], [[Focus]], [[Signal vs noise]], [[Killer instinct]], [[Manifestation]], [[Resilience]], [[Risk taking]], [[Timing]], [[Regret]], [[Victim mentality]], [[Entitlement]], [[Work ethic]], [[Customer obsession]], [[Sponsorship]], [[Competition]], [[Gut instinct]], [[Karma]], [[Health optimization]], [[Sleep apnea]], [[Self-awareness]], [[Family]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerlijke directe feedback]] *(5 afl.)*
+- [[Tijd voor jezelf inplannen]] *(3 afl.)*
+- [[Verleden bepaalt je niet]] *(3 afl.)*
+- [[Jezelf en anderen kennen]] *(3 afl.)*
+- [[Groot doel boven berusting]] *(2 afl.)*
+- [[Sponsors die bij je passen]] *(2 afl.)*
+- [[Verwacht niets van anderen]] *(2 afl.)*
+- [[Nee zeggen tegen werk]] *(2 afl.)*
+- [[Gezin en vrienden onder druk]] *(2 afl.)*
+- [[Niet blijven piekeren]] *(2 afl.)*
+- [[Klein risico nemen]] *(2 afl.)*
+- [[Ego en identificaties]] *(2 afl.)*
+- [[Time-out tegen spijtige woorden]] *(2 afl.)*
+- [[Praktisch nuttig werk]] *(2 afl.)*

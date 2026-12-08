@@ -20,4 +20,4 @@ afleveringen: 1
 - Bartlett erkent dat hij waarschijnlijk gelukkiger zou zijn met een religie (structuur bij beslissingen, troost bij verlies) maar kan zichzelf niet laten geloven wat hij niet voor waar houdt, omdat mensen slecht zijn in zichzelf voorliegen. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `1:25:05`
 
 ## Verwant
-[[Psychedelics]], [[Default mode network]], [[Genetic fallacy]], [[Gnosis]], [[Acceptance]], [[Purpose]], [[Logotherapy]], [[Problem of suffering]], [[Dharma]], [[Meditation]], [[Death denial]], [[Moral intuition]], [[Active vs passive challenges]], [[Prayer]], [[Ego]]
+[[Genetic fallacy]], [[The Fall]], [[Prayer]], [[Problem of suffering]], [[Psychedelics]], [[Meditation]], [[Naturalism]], [[Active vs passive challenges]], [[Panpsychism]], [[Purpose]], [[Meaning-making]], [[Gnosis]], [[Alexithymia]], [[Meaning in life]], [[Death denial]]

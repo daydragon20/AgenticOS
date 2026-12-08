@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 87
+afleveringen: 95
 ---
 # Loneliness
 
-*Komt voor in 87 aflevering(en).*
+*Komt voor in 95 aflevering(en).*
 
 ## Hoe gasten het zien
 - Als CEO leef je in je eigen hoofd en kun je veel zorgen met niemand delen, zelfs niet met je zakenpartner. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]]
@@ -59,6 +59,7 @@ afleveringen: 87
 - Isolatie na verlies kostte hem levenslange vriendschappen. — [[0355 - Dr Mike The Hidden Side Effects Of Vaping! The Dark Side Of Being A Docto]]
 - Mensen zijn sociale dieren die we hebben ingericht op eenzaamheid via technologie, individualisme en afstand; goede vriendschap voorkomt het. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]]
 - Mannelijke vriendschapsrecessie: 15% van de Amerikaanse mannen onder de 30 zegt geen enkele hechte vriend te hebben, tegen 3% in 1990. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]]
+- Jongeren raken geisoleerd door schermtijd; weinig dating en fysieke contacten. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]]
 - Een groeiende epidemie die gezondheid schaadt. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]]
 - Moderne isolatie en het wegvallen van gemeenschap leggen te veel op de partner. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]]
 - Isolatie is een crisis; een dier of kleine routines kunnen al verbinding geven. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]]
@@ -82,6 +83,12 @@ afleveringen: 87
 - Isolement en gebrek aan community drijven jongeren naar bewegingen die zin bieden. — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - De eenzaamheidsepidemie maakt mensen kwetsbaar voor digitale metgezellen. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
 - Gevoel van afwezige verbinding, door serotoninetekort, versus bewust gekozen solitude. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
+- Eenzaamheid is hoog, vooral bij mannen met weinig of geen goede vrienden. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]]
+- Gevoel van verbinding missen; volgens de gast qua gezondheidsimpact vergelijkbaar met roken. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]]
+- Zowel risicofactor als gevolg van verslaving; gen Z rapporteert veel eenzaamheid. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]]
+- Individualistische, schermgerichte levens maken mensen 'alone together' en schaden volgens Huff de ziel. — [[0561 - Christianity Expert The Historical Case for Jesus]]
+- De WHO noemt eenzaamheid een epidemie; seks en verbondenheid werken ertegen. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]]
+- Volgens Galloway het grootste gevaar van AI: een schijnbare vervanging van vriendschap, werk en romantiek op een scherm. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]]
 - Eenzaamheid als gevolg van minder gesprekken; een van de zes mensen wereldwijd is getroffen. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]]
 - Wat mensen eigenlijk vrezen is isolatie en losgekoppeld zijn, meer dan de dood zelf. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]]
 
@@ -124,6 +131,8 @@ afleveringen: 87
 - **Zorg dat je nodig bent voor anderen: zoek rollen waarin mensen op je rekenen.** — Nodig zijn is een constante menselijke behoefte en onnodig voelen is de meest fatale plek. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `53:24`
 - **Bouw actief vriendschappen op en investeer in instellingen waar je mensen ontmoet.** — Vrouwen onderhielden vroeger het sociale netwerk; mannen moeten dat nu zelf doen en zijn er nog niet goed in. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:28:27`
 - **Neem de eenzame man in je buurt serieus.** — Reeves is hierdoor geraakt: eenzaamheid breekt zijn hart, en een kleine uitnodiging maakt mensen nodig. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `54:27`
+- **Kom uit huis en weg van schermen.** — Niets echt goeds gebeurt achter een scherm; je verliest sociale spieren. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `12:57`
+- **Oefen kleine gesprekken met vreemden.** — Schermen verzwakken sociale vaardigheid. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `52:42`
 - **Onderhoud kwalitatieve sociale relaties en knuffel.** — Vermindert cortisol, versterkt het immuunsysteem en beschermt tegen eenzaamheid. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:54:08`
 - **Stuur elke ochtend een goedemorgenbericht naar een vriend of familielid.** — Voorspelbare, betrouwbare verbinding geeft het gevoel bij de stam te horen. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `2:44:47`
 - **Neem een dier als je niemand hebt voor sociale verbinding.** — Zorg en wederkerigheid activeren veel sociale hersencircuits. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `2:47:52`
@@ -139,6 +148,9 @@ afleveringen: 87
 - **Als je laag extravert bent, haal energie uit een activiteit en ontmoet mensen als bijproduct.** — Het ritueel maakt contact makkelijker. — [[0460 - NEW Body Language Expert When You Do This You Look like A Loser...(Sorry]] `1:58:32`
 - **Help iemand anders met eenzaamheid in plaats van eerst je eigen probleem op te lossen.** — Dienstbaarheid verlicht je eigen eenzaamheid en je hoeft geen energie voor risico's te hebben. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:25:50`
 - **Bepaal wie je bent en wat primair belangrijk is (liefde, relaties), en pas daarna je plezier.** — Anders blijft ultrabewerkt voedsel je enige bron van plezier. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `57:44`
+- **Eet lunch met een ander mens, ongeveer 45 minuten met gesprek, en niet achter je telefoon.** — Tegen eenzaamheid, die de levensduur schaadt; buitenlicht in de middag verhoogt serotonine en wandelen verlaagt bloedsuiker. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:27:10`
+- **Zoek gemeenschap en blijf niet alleen achter een scherm.** — We zijn gemaakt voor relatie; onverankerde levens leiden sneller tot mentale problemen. — [[0561 - Christianity Expert The Historical Case for Jesus]] `8:51`
+- **Investeer in relaties al in je dertiger jaren.** — Isolement verkort het leven; hij verloor twintig jaar door te focussen op werk. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:45:02`
 
 ## Inzichten
 - Als CEO leef je in je eigen hoofd, wat erg eenzaam is omdat je veel zaken niet kunt bespreken; zijn toenmalige vriendin zei dat ze zich alleen voelde terwijl hij naast haar zat. — [[0001 - E1 Sacrifice, WorkLife Balance & Purpose]] `08:05`
@@ -286,6 +298,10 @@ afleveringen: 87
 - Na pensioen en bij alleen wonen lopen oudere mannen groot risico; ze moeten opnieuw nodig worden via vrijwilligerswerk, buurt en kerk. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `53:24`
 - Het wegvallen van instituties (kerk, gemeenschapsgroepen, scouting) en van vrouwen thuis die de gemeenschap organiseerden, trof mannen extra omdat vrouwen historisch beter waren in het onderhouden van sociale netwerken. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `55:28`
 - In de VS zegt 15% van de mannen onder de 30 geen hechte vriend te hebben, tegen 3% in 1990; vriendschapswerk werd historisch uitbesteed aan vrouwen en mannen free-riden daarop. — [[0366 - The Gender Expert Men Are Emotionally Dependent On Women & We're Treating]] `1:28:27`
+- Succes is een functie van hoe goed je afwijzing doorstaat en hoeveel tijd je buiten huis en van schermen doorbrengt; op een scherm gebeurt niets echt waardevols. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `12:25`
+- Geldstress raakt kinderen: de rustbloeddruk van kinderen in lagere inkomens ligt hoger omdat ze de angst van hun ouders voelen. Geld is een middel; het doel zijn diepe relaties. ⚠️ — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `30:02`
+- Een generatie wordt angstiger, depressiever, zwaarder en verslaafder (Jonathan Haidt); 210 keer per dag worden jongeren herinnerd aan andermans nepsucces en in de VS heeft eenderde van de mannen onder 30 een vriendin. ⚠️ — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `55:17`
+- Een goede vader engageert zich met de interesses van zijn kinderen; Galloway werd voetbalfan voor zijn zonen, en voetbal is een van de weinige plaatsen waar mannen emotie tonen. — [[0367 - The Investing Expert We’re Raising The Most Unhappy Generation In History]] `01:44:31`
 - Sociale kwaliteit beschermt: in koude-virusstudies kreeg slechts 1 op 3 mensen met de hoogste sociale scores een verkoudheid na inoculatie, tegen 2 op 3 bij de meest eenzamen. Knuffelen verlaagt volgens hem cortisol en activeert kalmerende hersenmechanismen. — [[0370 - The Doctor That Got Banned For Speaking Out “We've Been Lied To About Med]] `1:55:12`
 - Jonge mannen zijn onzichtbaar omdat ze geen geld, vaardigheden of ervaring hebben die vrouwen of ervaren mannen nodig hebben; dat is een Catch-22. Zeggen dat ze nodig zijn helpt niet, echte kansen om nodig te zijn helpen wel. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `14:04`
 - Mensen willen te veel van een partner: stabiliteit en passie, spontaan en veilig. Vroeger gaven dorp en uitgebreide familie veel van die behoeften; de kerngezinnen en isolatie zetten die last op een persoon. De liefdesrelatie is een paradox die je alleen kunt managen door te pendelen tussen veiligheid en spanning. — [[0379 - The Dating Doctor Start Dating Like It's Your Job!, Dating Apps Are Impac]] `54:41`
@@ -348,6 +364,22 @@ afleveringen: 87
 - De crisis onder jongens en mannen (zelfdoding, overdoses, opleiding, eenzaamheid) is 'code rood'; de Democraten waren er te terughoudend over omdat mannen historisch macht hebben. ⚠️ — [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]] `50:12`
 - Amen: de generatie kinderen is de meest in de problemen in de geschiedenis door voeding, apparaten, negatief nieuws, polarisatie, chronisch cortisol en eenzaamheid. ⚠️ — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `58:05`
 - Eenzaamheid en solitude verschillen door serotonine: bij serotoninetekort voel je je eenzaam, ook op een feest; bij voldoende serotonine kies je voor alleen zijn en ben je tevreden. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:05:55`
+- Meer praten is niet altijd het antwoord; sommige mensen zijn oververbonden en hebben strategieën nodig om overpraten te beperken. Eenzaamheid is een groot probleem voor anderen. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:23:19`
+- Mannen worstelen met kwetsbaarheid in nieuwe vriendschappen: in live-geobserveerde gesprekken tussen onbekende mannen ging het over sport en omstandigheden, niet over strijd of dromen. Vriendschap vraagt consistentie, positiviteit en vooral kwetsbaarheid. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:46:09`
+- Mannen met nul goede vrienden: ongeveer 40% (Brooks noemt het 'potentieel'); mannen zeggen 400% vaker dat ze niemand hebben in een crisis, de helft is ontevreden en het aantal goede vrienden is sinds 1990 met 30-40% gedaald. ⚠️ — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:47:41`
+- Mannen leunen na een huwelijk op de partner voor emotionele steun; vrouwen houden hun vriendschappen. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `1:48:47`
+- Digitale communicatie is veel meer geworden (misschien tien keer zoveel als twintig jaar geleden); studenten ervaren alleen aangezicht-tot-aangezicht gesprek als echt. Veel van ons gespreksleven is onecht geworden en dat versterkt eenzaamheid. — [[0537 - Harvard’s Behaviour Expert The Psychology Of Why People Don't Like You!]] `2:09:23`
+- Eenzaamheid heeft een effect op gezondheid en levensduur vergelijkbaar met dagelijks roken; het gaat om gevoelde verbinding, niet om alleen zijn. Stress door eenzaamheid werkt via de brein-darm-as door. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:27:10`
+- AI-chatbots valideren en flatteren je, zonder wrijving; je hebt controle over wanneer je je gevoel verandert (actie-perceptielus), wat een middel potent maakt. Mensen die AI voor advies bij relatieconflicten gebruiken raken verder van hun partner. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `09:20`
+- Ook de gast herkent zichzelf in een patient die een masturbatiemachine bouwde: we gebruiken allemaal apparaten voor emotionele, seksuele en intellectuele behoeften en investeren minder in echte relaties; gen Z rapporteert veel eenzaamheid. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `12:54`
+- Experiment: ratten bevrijden een gevangen rat uit een fles, maar niet meer als ze zichzelf heroine kunnen toedienen; verslaving kaapt de behoefte aan menselijke verbinding en isoleert. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:17:24`
+- Tijd alleen en tijd met vrienden waren tussen jaren zestig en 2014 stabiel; in 2014 kantelde dat, het jaar waarin de meeste Amerikanen een smartphone kregen. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:41:48`
+- Gen Z en millennials zijn opgevoed met individualisme (eigen baas, remote werk, later relaties en minder kinderen), maar wie nergens aan verankerd is krijgt sneller mentale problemen; wie het meest lijdt zoekt dus ook meer antwoorden. — [[0561 - Christianity Expert The Historical Case for Jesus]] `07:17`
+- Mensen zijn gemaakt voor gemeenschap: de Drie-eenheid is een relatie, dus wie naar Gods beeld is geschapen is voor relatie gemaakt. Een leven achter schermen, 'alone together', schaadt volgens Huff de ziel. — [[0561 - Christianity Expert The Historical Case for Jesus]] `08:51`
+- Als je seks overslaat omdat je partner niet wil, is dat een rode vlag: goede seksuele functie betekent dat bloedvaten, zenuwen en hormonen werken, en seks is ook een manier van verbinding. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `15:21`
+- De bedreigde vaardigheid is het kunnen verdragen van afwijzing: door frictieloze online relaties verliezen vooral jonge mannen veerkracht om nee te horen bij vriendschap, sollicitaties en romantiek. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `33:48`
+- Anders dan sociale media duwt AI mensen eerder naar het midden: het modelleert het gemiddelde, is vriendelijk en matigt volgens Galloway standpunten. Voor ouderen in zorg zou AI-gezelschap een rol kunnen spelen. ⚠️ — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:00:42`
+- Het grootste gevaar van AI is volgens Galloway eenzaamheid: een schijnbaar volwaardig leven op een scherm (Discord, Reddit, crypto-handel, synthetische porno). Hij voorspelt grote welvaart maar ook meer eenzaamheid, depressie, angst en obesitas. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `01:02:18`
 - Gesprekken worden uitgehold door podcasts (geen echte gesprekken), asynchrone voice notes (een monoloog, 'de meest egoïstische vorm van gesprek'), minder socialiseren en praten met technologie; volgens haar atrofieert onze gespreksspier daardoor. — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `42:20`
 - Slechts 3 op de 10 Amerikanen socializen dagelijks en 1 op de 6 mensen wereldwijd voelt zich eenzaam; ze verbindt dit met minder gesprekken. ⚠️ — [[0614 - Vanessa Van Edwards The Conversation Habit That Makes Smart People Unlika]] `43:53`
 - De beste voorspeller van vrede bij sterven is gegeven en ontvangen liefde; mensen met een simpel leven maar pure liefde stierven gelukkiger dan prestatiegerichte levens. Wie nooit liefde kende, stierf leeg en vol spijt. — [[0625 - What Do 1,500 Dying Patients Reveal About Love, Regret & The Afterlife]] `43:56`
@@ -360,4 +392,4 @@ afleveringen: 87
 - **Sociale spier trainen**: Leg je telefoon weg → Ga ongeveer tien keer per maand naar echte sociale situaties → Voel lichaamstaal en non-verbale signalen → Accepteer dat het in het begin moeilijk is — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:00:30`
 
 ## Verwant
-[[Social media]], [[Communication]], [[Parenting]], [[Sleep]], [[Purpose]], [[Happiness]], [[Gratitude]], [[Resilience]], [[Relationships]], [[Addiction]], [[Dopamine]], [[Leadership]], [[Anxiety]], [[Creativity]], [[Stress]]
+[[Social media]], [[Sleep]], [[Parenting]], [[Communication]], [[Purpose]], [[Happiness]], [[Gratitude]], [[Relationships]], [[Resilience]], [[Addiction]], [[Dopamine]], [[Trauma]], [[Stress]], [[Leadership]], [[Anxiety]]

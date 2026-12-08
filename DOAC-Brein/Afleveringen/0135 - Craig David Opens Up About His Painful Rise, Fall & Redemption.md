@@ -143,3 +143,12 @@ Craig David vertelt hoe pesten, een gebrekkig voorbeeld van relaties thuis en ee
 
 ## Concepten
 [[Bullying]], [[Childhood imprint]], [[Body image]], [[Attachment style]], [[Heartbreak]], [[Relationship]], [[Fame]], [[Expectations]], [[Intuition]], [[Self-abandonment]], [[Depression]], [[Mental health]], [[Dark night of the soul]], [[Burnout]], [[Back pain]], [[Rest]], [[Creativity]], [[Authenticity]], [[Entrepreneurship]], [[Music industry]], [[Patriarchy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Bewust rust nemen]] *(9 afl.)*
+- [[Open praten over problemen]] *(7 afl.)*
+- [[Partner begrijpen en laten zien]] *(7 afl.)*
+- [[Zelfvertrouwen op prestaties]] *(3 afl.)*
+- [[Hart en hoofd]] *(3 afl.)*
+- [[Luisteren naar pijnsignalen]] *(2 afl.)*
+- [[Lokkertjes van korte termijn]] *(2 afl.)*

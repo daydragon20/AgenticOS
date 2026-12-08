@@ -191,3 +191,16 @@ Gad Saad verklaart menselijk gedrag (partnerkeuze, trouwheid, jaloezie, consumpt
 
 ## Concepten
 [[Evolutionary psychology]], [[Paternity uncertainty]], [[Parental investment]], [[Mate value]], [[Assortative mating]], [[Social status]], [[Compensatory choice]], [[Sexual selection]], [[Inclusive fitness]], [[Reciprocal altruism]], [[Mismatch hypothesis]], [[Proximate vs ultimate explanation]], [[Adaptation vs exaptation]], [[Pornography addiction]], [[Golden mean]], [[Theory of mind]], [[Self-awareness]], [[Overconfidence bias]], [[Birth order]], [[Happiness]], [[Purpose and meaning]], [[Social connection]], [[Deontological ethics]], [[Free speech]], [[Empathy]], [[Postmodernism]], [[Perfectionism]], [[Anti-fragility]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Porno verslaat en vervormt]] *(8 afl.)*
+- [[Pornogebruik beperken of stoppen]] *(8 afl.)*
+- [[Prioriteiten en waarden gelijk]] *(4 afl.)*
+- [[Partnerkeuze als grote beslissing]] *(4 afl.)*
+- [[Partnerbeeld en -waarde bijstellen]] *(4 afl.)*
+- [[Relaties als vaardigheid]] *(4 afl.)*
+- [[Creatief werk met eigen tijd]] *(2 afl.)*
+- [[Signalen van de ander lezen]] *(2 afl.)*
+- [[Houd verwachtingen laag]] *(2 afl.)*
+- [[Schadelijk benaderen en losse dating]] *(2 afl.)*
+- [[Niet blijven hangen]] *(2 afl.)*

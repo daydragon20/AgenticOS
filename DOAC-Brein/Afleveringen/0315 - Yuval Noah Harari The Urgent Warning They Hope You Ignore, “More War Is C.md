@@ -200,3 +200,16 @@ Harari waarschuwt dat AI de eerste technologie is die zelf beslist en zelf ideee
 
 ## Concepten
 [[Fiction (shared myths)]], [[Cooperation]], [[Artificial intelligence]], [[AI safety]], [[AI arms race]], [[Consciousness]], [[Intelligence]], [[Free will]], [[Manipulation]], [[Intimacy]], [[Attention economy]], [[Information diet]], [[Meditation]], [[Boredom]], [[Happiness]], [[Sleep]], [[Immortality]], [[Bioengineering]], [[Inequality]], [[Universal basic income]], [[Global order]], [[War]], [[History]], [[Reskilling]], [[Trust]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Aanwezig zijn zonder telefoon]] *(6 afl.)*
+- [[Chatbots geen mensen laten vervangen]] *(4 afl.)*
+- [[Mentale gezondheid als lichamelijke]] *(2 afl.)*
+- [[Vipassana en stiltretraite]] *(2 afl.)*
+- [[Content over je vakgebied]] *(3 afl.)*
+- [[Sociale agenda beschermt slaap]] *(2 afl.)*
+- [[Informatiedieet]] *(2 afl.)*
+- [[Flexibel blijven]] *(2 afl.)*
+- [[Buiten tijd en Kirtan Kriya]] *(2 afl.)*
+- [[Intelligentie is geen bewustzijn]] *(2 afl.)*
+- [[Nagebootste intimiteit als manipulatie]] *(2 afl.)*

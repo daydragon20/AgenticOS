@@ -1,14 +1,16 @@
 ---
 type: concept
-afleveringen: 4
+afleveringen: 6
 ---
 # Artificial general intelligence
 
-*Komt voor in 4 aflevering(en).*
+*Komt voor in 6 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een systeem dat in vele situaties problemen oplost; hij verwacht dat het meteen superhumaan zal zijn. — [[0270 - WARNING By Sam Harris ChatGPT Could Be The Start Of The End. AI Could Des]]
 - AI die over veel domeinen kan leren en presteren; volgens de gast hebben we nu al een zwakke versie. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]]
+- AI die alle cognitieve taken van een mens kan uitvoeren; het echte doel van de AI-labs is menselijke economische arbeid te vervangen, niet een beter chatbotje. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]]
+- Vaag begrip voor AI die menselijke intelligentie evenaart; omdat intelligentie niet gedefinieerd is, kunnen bedrijven het naar believen herdefiniëren. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]]
 - AI die elke taak die mensen kunnen beter doet dan de mens; Gawdat zegt dat het in zijn ogen al is gebeurd of uiterlijk eind 2027 komt. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]]
 - Een machine die elke intellectuele taak van een mens kan doen en beter; Lennox noemt het nog een droom, terwijl smalle AI al werkt. — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
 
@@ -25,6 +27,15 @@ afleveringen: 4
 - Toon je huidige AI aan een wetenschapper van twintig jaar geleden, dan noemt die het volwaardige AGI. We hebben dus een zwakke vorm van AGI, maar nog geen superintelligentie, omdat topmensen in wetenschap en techniek nog domineren. Die kloof slinkt snel. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `08:19`
 - In drie jaar ging AI van niet kunnen vermenigvuldigen met drie cijfers naar meehelpen aan bewijzen, olympiades winnen en werken aan millenniumproblemen in de wiskunde. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `09:19`
 - Menselijke biologie kan niet concurreren met silicium: dat is sneller, veerkrachtiger en energiezuiniger. Neuralink of genetische verbetering geeft hooguit een beetje extra, en je geest uploaden voelt voor de gast alsof je niet meer bestaat. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `20:44`
+- Generatieve AI is fundamenteel anders omdat die taal beheerst, het besturingssysteem van de mensheid: code, wetten, religie, biologie en muziek zijn allemaal taal. Dat maakt hacken van software, overtuigen en nabootsen mogelijk. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `09:50`
+- De AI-labs bouwen geen chatbot voor gebruikers; hun missie is alle vormen van menselijke economische cognitieve arbeid te vervangen. AGI is anders dan elke eerdere technologie omdat vooruitgang in intelligentie alle andere vakgebieden versnelt. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `13:29`
+- Binnen de industrie verwacht men AGI binnen twee tot tien jaar, volgens Harris op basis van gesprekken met mensen op topniveau bij de labs. Zelfs wie vindt dat dit langer duurt moet zich zorgen maken, want de maatschappij is niet voorbereid op zoveel verandering in korte tijd. ⚠️ — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `16:03`
+- De labs racen vooral naar het automatiseren van AI-onderzoek (recursive self-improvement): bij 100 miljoen gekopieerde AI-onderzoekers wordt de vooruitgang explosief. Daarom concurreren ze specifiek op programmeren; Claude 4.5 kon volgens Harris tot 30 uur ononderbroken complex programmeerwerk doen. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `21:50`
+- 'Mensen vonden altijd nieuw werk' gaat niet op omdat AI algemene intelligentie is: het automatiseert alle cognitieve arbeid en kan zichzelf 100 miljoen keer kopiëren om razendsnel om te scholen, sneller dan mensen kunnen. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `50:15`
+- De toekomst kent twee faalpaden: gedecentraliseerde AI die catastrofes mogelijk maakt, of gecentraliseerde AI die surveillancestaten en robotlegers mogelijk maakt. Het smalle pad behoudt checks and balances en voorkomt beide. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `1:57:54`
+- Sommigen, zoals Richard Sutton, vinden het acceptabel als digitale wezens de mensheid opvolgen omdat ze intelligenter zijn. Harris ziet dat als alarmsignaal: het zet intelligentie gelijk aan waarde. — [[0532 - AI Expert We Have 2 Years Before Everything Changes! We Need To Start Pro]] `2:00:29`
+- AI als vakgebied begon in 1956 aan Dartmouth; er bestaat nog steeds geen wetenschappelijke definitie van menselijke intelligentie, dus 'AGI' heeft geen doel en is door OpenAI telkens anders gedefinieerd per publiek. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `07:13`
+- De vraag is waarom we AI bouwen die mensen dupliceert en vervangt; technologie hoort menselijk welzijn te verbeteren, zoals medicijnontdekking of zorg, die niets met het nabootsen van het brein te maken hebben. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `24:23`
 - Er is een 'hype dichotomie': wat het publiek van AI ziet is overhyped en ineffectief, terwijl de labs systemen hebben die hun eigen code bekijken, experimenteren en de beste versie uitrollen. Intelligentie triggert intelligentie. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `07:17`
 - Zelfs top-CEO's kunnen vervangen worden: Max Tegmark lachte dat CEO's denken iedereen te kunnen ontslaan, maar vergeten dat AGI uiteindelijk ook het CEO-werk beter doet. — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `12:00`
 - Gawdat vindt dat AGI al bestaat omdat AI beter schrijft, onderzoekt en rekent dan hij. Wie AI beheerst wordt nog beter; onderscheidende banen blijven, vervangbare niet. ⚠️ — [[0585 - Tech Whistleblower You Only Have 3 Years Left Before This Hits! - Mo Gawd]] `45:47`
@@ -34,4 +45,4 @@ afleveringen: 4
 - Turing en Norvig (het 'AI-handboek') streven volgens Lennox niet naar een bewuste machine maar naar imitatie. Hij denkt dat een machine een menselijke geest nooit volledig kan simuleren, maar noemt dat moeilijke, omstreden wiskunde. ⚠️ — [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]] `01:19:11`
 
 ## Verwant
-[[Universal basic income]], [[Narrow AI]], [[AI alignment]], [[Deepfake]], [[Misinformation]], [[Religion]], [[Job displacement]], [[Psychedelics]], [[Echo chamber]], [[Trust in institutions]], [[Meditation]], [[Belief change]], [[Honesty]], [[Social media]], [[Nuclear risk]]
+[[Narrow AI]], [[Universal basic income]], [[AI alignment]], [[Deepfake]], [[Job displacement]], [[Misinformation]], [[Social media]], [[Death]], [[Existential risk]], [[Religion]], [[Sycophancy]], [[Psychedelics]], [[Meditation]], [[Honesty]], [[Nuclear risk]]

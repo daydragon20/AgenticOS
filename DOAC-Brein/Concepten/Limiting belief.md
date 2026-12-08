@@ -43,4 +43,4 @@ afleveringen: 4
 - **Negen-puntenoefening**: Teken negen punten in een 3x3-rooster → Verbind alle punten met vier rechte lijnen zonder de pen op te tillen → Ga met de lijnen buiten het vak om de grens te doorbreken — [[0406 - The Savings Expert Are You Under 45 You Probably Aren’t Getting A Pension]] `1:02:39`
 
 ## Verwant
-[[Identity]], [[Visualization]], [[Addiction]], [[Dopamine]], [[Vulnerability]], [[Growth through adversity]], [[Self-confidence]], [[Trust]], [[Chronic fatigue syndrome]], [[Social connection]], [[Emotional suppression]], [[Process focus]], [[Leadership]], [[Healthy conflict]], [[Environment]]
+[[Visualization]], [[Identity]], [[Addiction]], [[Dopamine]], [[Trust]], [[Extroversion]], [[Chronic fatigue syndrome]], [[Leadership]], [[Social connection]], [[Vulnerability]], [[Emotional suppression]], [[Growth through adversity]], [[Growth mindset]], [[Sport & topprestatie]], [[Goal setting]]

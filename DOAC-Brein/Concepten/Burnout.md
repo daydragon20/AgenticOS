@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 49
+afleveringen: 50
 ---
 # Burnout
 
-*Komt voor in 49 aflevering(en).*
+*Komt voor in 50 aflevering(en).*
 
 ## Hoe gasten het zien
 - Treedt vooral op bij extrinsieke motivatie of een bedrijf dat niet bij je doel past; bij Dan een maand niet uit bed komen. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -47,6 +47,7 @@ afleveringen: 49
 - Veel creators stoppen na het bereiken van een doel; hij overweegt vaak te stoppen maar doet het niet. — [[0441 - MrBeast If You Want To Be Liked, Don't Help People! I Lost Tens Of Millio]]
 - Zijn eigen burnout op 21 was een gecombineerde fysieke en mentale ontploffing na jaren feesten en ontkennen. — [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 - Klopp voelde dat hij niet meer de energiegever kon zijn en stopte, in plaats van een jaar pauze te vragen. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
+- Natalie ziet burn-out als gevolg van werk dat niet naar je doel leidt, niet van hard werken zelf; 'je bent geen kaars'. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]]
 - Chronische vermoeidheid en verlies van enthousiasme als teken van energetische uitputting. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]]
 - Wie alleen buitenwaarts dient raakt uitgeput; innerlijk leven en actie moeten samengaan. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]]
 
@@ -218,6 +219,7 @@ afleveringen: 49
 - Hij realiseerde zich pas na zijn vertrek hoe bekend hij was; in de baan los je elke dag de problemen voor je neus op. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:44:52`
 - Hij vertrok omdat hij niet langer de energiegever kon zijn die de baan eist, en je kunt niet aan een club vragen om een jaar pauze; tijdens COVID viel de structuur weg en lag alles op zijn bord. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `1:51:06`
 - Hij wil niet trainer blijven omdat hij het kan; hij kijkt niet links of rechts en leerde altijd waar hij was. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `2:19:47`
+- Hard werken is het belangrijkste en niet burn-out veroorzakend; burn-out ontstaat als het werk niet leidt naar je doel. Met een helder doel (bijvoorbeeld een six-pack) is de inspanning een noodzakelijke stap. ⚠️ — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `30:39`
 - Hoge stress met cashflowproblemen kan leiden tot tijdelijk verlies van motivatie; Steven herkent dat als een chronisch energietekort in plaats van falen. — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:27:22`
 - Mitochondriale inefficiëntie voelt als vermoeidheid, burnout, verlies van enthousiasme en pessimisme; Picard denkt dat veel depressie een verlies van coherentie is. ⚠️ — [[0594 - Anti-Aging Expert This Reverses Gray Hair & Boosts Your Energy!]] `1:45:24`
 - Wie zich alleen op de naaste richt brandt op, wie zich alleen op God richt wordt egocentrisch; innerlijk leven en handelen (gebed en actie) moeten samengaan. — [[0629 - James Talarico America's Corrupt System Is Designed To Keep You Poor!]] `1:26:24`
@@ -228,4 +230,4 @@ afleveringen: 49
 - **Terugkomen uit een burn-out in competitie (Hawk)**: Erken dat je in een richting vastloopt die je niet vol kunt houden → Stap uit de competitieve rol, ook als sponsors zeggen dat het einde betekent → Waardeer het proces van leren en creatief zijn weer → Kom op eigen voorwaarden terug en laat het idee van perfectie los → Neem meer risico's en voer uit op een niveau waar je trots op bent — [[0233 - Tony Hawk The Man With The $1.4 Billion Name! Burnout, Obsession & Regret]] `32:16`
 
 ## Verwant
-[[Resilience]], [[Relationships]], [[Social media]], [[Sleep]], [[Entrepreneurship]], [[Purpose]], [[Loneliness]], [[Authenticity]], [[Leadership]], [[Mental health]], [[Creativity]], [[Happiness]], [[Therapy]], [[Anxiety]], [[Work-life balance]]
+[[Resilience]], [[Relationships]], [[Leadership]], [[Social media]], [[Sleep]], [[Entrepreneurship]], [[Loneliness]], [[Purpose]], [[Authenticity]], [[Mental health]], [[Creativity]], [[Happiness]], [[Therapy]], [[Anxiety]], [[Communication]]

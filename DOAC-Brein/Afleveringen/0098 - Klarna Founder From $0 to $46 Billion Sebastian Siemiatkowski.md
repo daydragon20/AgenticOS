@@ -201,3 +201,11 @@ Sebastian laat zien hoe een immigrantenkind zonder technische kennis Klarna bouw
 
 ## Concepten
 [[Immigrant entrepreneurship]], [[Entrepreneurship]], [[Founder commitment]], [[Co-founder alignment]], [[Equity]], [[Contracts]], [[Technical hiring]], [[Advisors]], [[CTO]], [[Benchmarking]], [[Company culture]], [[Challenge]], [[Learning by doing]], [[Agile]], [[Remote work]], [[Rules]], [[Crisis management]], [[Stress]], [[Competition]], [[Media scrutiny]], [[Work-life balance]], [[Money and happiness]], [[Alcoholism]], [[Positive spiral]], [[Boundaries]], [[Forgiveness]], [[Parenting]], [[Inheritance]], [[Self-confidence]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Werk en gezin combineren]] *(2 afl.)*
+- [[Externe vergelijking]] *(2 afl.)*
+- [[Eerlijk zijn bij werving]] *(2 afl.)*
+- [[Grenzen en voorwaarden]] *(2 afl.)*
+- [[Weerstand en mislukken]] *(2 afl.)*
+- [[Consistent gedrag boven strikte regels]] *(2 afl.)*

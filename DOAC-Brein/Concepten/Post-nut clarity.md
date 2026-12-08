@@ -16,4 +16,4 @@ afleveringen: 2
 - Tijdens opwinding objectiveren mannen biologisch hun partner; dat is begrijpelijk maar niet goed te praten, en wat telt is hoe je ermee omgaat. — [[0491 - Dr K (Bad Habit Addiction Doctor) The Truth About Dopamine, Addiction, Po]] `17:39`
 
 ## Verwant
-[[Dopamine]], [[Sexual communication]], [[Orgasm]], [[Ouderschap & opvoeding]], [[Penile health]], [[Squirting]], [[Spontaneous desire]], [[Testosterone]], [[Trauma]], [[Erectile dysfunction]], [[Sperm count]], [[Sex education]], [[Masturbation]], [[Mindfulness]], [[Refractory period]]
+[[Dopamine]], [[Sex therapy]], [[Refractory period]], [[Stress]], [[Masturbation]], [[Testosterone]], [[Spontaneous desire]], [[Endocrine disruptors]], [[Relationships]], [[Mindfulness]], [[Trauma]], [[Foreplay]], [[Lubricant]], [[Voeding]], [[Erectile dysfunction]]

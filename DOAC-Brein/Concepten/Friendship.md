@@ -170,4 +170,4 @@ afleveringen: 26
 - **Vrienden inplannen als meeting**: Plan een vriend in de agenda midden op de dag, bijvoorbeeld 16:00 thee → Verlaat het kantoor alsof je naar een meeting gaat → Annuleer niet omdat er een telefoontje wacht → Geef het dezelfde weging als werkafspraken en vraag je af of werk echt vandaag moet — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:42:26`
 
 ## Verwant
-[[Purpose]], [[Authenticity]], [[Leadership]], [[Resilience]], [[Communication]], [[Gratitude]], [[Loneliness]], [[Trauma]], [[Social media]], [[Entrepreneurship]], [[Therapy]], [[Sleep]], [[Happiness]], [[Parenting]], [[Relationships]]
+[[Purpose]], [[Authenticity]], [[Leadership]], [[Resilience]], [[Communication]], [[Loneliness]], [[Gratitude]], [[Trauma]], [[Social media]], [[Entrepreneurship]], [[Therapy]], [[Sleep]], [[Parenting]], [[Happiness]], [[Relationships]]

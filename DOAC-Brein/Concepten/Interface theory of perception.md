@@ -14,4 +14,4 @@ afleveringen: 1
 - Met de Grand Theft Auto-analogie: de speler ziet een stuur en straten, terwijl in werkelijkheid miljoenen voltages in een computer schakelen. Het spel is een zelfstandige wereld, maar volledig anders dan de machine erachter. — [[0498 - Top Psychologist & Scientist (Donald Hoffman) Science Has the Answer to W]] `06:13`
 
 ## Verwant
-[[Ethics of technology]], [[Hard problem of consciousness]], [[Creativity]], [[Acceptance]], [[Non-attachment]], [[Trauma]], [[Physicalism]], [[Evolution by natural selection]], [[Dreaming]], [[Perception]], [[Meditation]], [[Spirituality]], [[Active inference]], [[Christianity]], [[Simulation theory]]
+[[Meditation]], [[Perception]], [[Curiosity]], [[Non-attachment]], [[Ethics of technology]], [[Simulation theory]], [[Spacetime]], [[Suffering]], [[Conscious agent theory]], [[Christianity]], [[Meaning of life]], [[Dreaming]], [[Trauma]], [[Artificial intelligence]], [[Evolution by natural selection]]

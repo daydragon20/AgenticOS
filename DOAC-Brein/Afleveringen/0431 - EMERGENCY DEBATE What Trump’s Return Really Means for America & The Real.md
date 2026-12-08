@@ -165,3 +165,8 @@ Drie sprekers uit verschillende hoeken duiden de eerste dagen van Trumps terugke
 
 ## Concepten
 [[Masculinity]], [[Loneliness]], [[Surplus value]], [[DEI]], [[Meritocracy]], [[Identity politics]], [[Free speech]], [[Section 230]], [[Social media]], [[Echo chamber]], [[Bots]], [[Tax]], [[Entrepreneurship]], [[Energy]], [[Net zero]], [[Education]], [[Artificial intelligence]], [[Parenting]], [[Inequality]], [[Young men]], [[Inflation]], [[Age verification]], [[Communication]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Meer menselijke verbondenheid]] *(7 afl.)*
+- [[Rolmodel voor je kind]] *(5 afl.)*
+- [[Surplus value]] *(2 afl.)*

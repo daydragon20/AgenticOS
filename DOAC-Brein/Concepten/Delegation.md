@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 27
+afleveringen: 29
 ---
 # Delegation
 
-*Komt voor in 27 aflevering(en).*
+*Komt voor in 29 aflevering(en).*
 
 ## Hoe gasten het zien
 - Experts aannemen die beter zijn dan jij, zodat het bedrijf niet beperkt blijft tot de grootte van één persoon. — [[0070 - Grace Beverley How To Build A Multi-Million Pound Empire At 24]]
@@ -26,6 +26,8 @@ afleveringen: 27
 - Mensen aanstellen die dingen beter doen zodat je kunt doen wat alleen jij kunt. — [[0280 - Trinny Woodall How She Went From Drug Addict To Building A $300m Business]]
 - Musk delegeert moeilijk en focust maniakaal op specifieke zaken. — [[0303 - The Man Who Followed Elon Musk Everywhere Elon's Dad Abused Him, His Tran]]
 - Doe waar je het best in bent en delegeer de rest; micromanagen haalt je weg bij je beste talent. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]]
+- Je haalt jezelf uit het werk door je processen te documenteren en iemand te trainen via tell-show-let-coach. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]]
+- Stoppen alles zelf te willen controleren en talent een rol geven om het werk goed te doen. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]]
 - Zoek geen eenhoorn maar drie specialisten die samen het werk doen. — [[0599 - Why Are You Still Letting Fear Control Your Future]]
 
 ## Advies
@@ -56,6 +58,8 @@ afleveringen: 27
 - **Kies een enkel ding en word er goed in in plaats van portfolio-werk.** — Halve inzet verliest van volle inzet en leidt tot wrok. — [[0342 - Jimmy Carr I Was Laughing & Crying When He Died. Jimmy Opens Up About Bei]] `52:09`
 - **Laat je team of onderleiders zelf de plannen maken.** — Eigenaarschap, jij ziet vanaf afstand de gaten, en je kunt omhoog en naar buiten kijken. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `27:02`
 - **Doe wat je het beste kunt en delegeer de rest, en motiveer je mensen.** — Je kunt niet alles goed doen en micromanagen haalt je weg van je sterkste bijdrage. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `2:01:01`
+- **Haal jezelf uit je bedrijf door je werk te documenteren en te trainen met tell-show-let-coach.** — Je moet zelf kunnen trainen; een magische medewerker bestaat niet. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `51:01`
+- **Laat taken los en plaats talent in de rol waarvoor het is aangenomen.** — Zonder de juiste mensen loop je tegen een plafond aan. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:01:12`
 - **Controleer eerst je marge als je tijd tekortkomt.** — Dunne marges zijn het symptoom van een verkeerd aanbod of prijs. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `17:58`
 - **Zoek drie mensen in plaats van een eenhoorn.** — Een kloon van jezelf bestaat niet. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `20:31`
 
@@ -106,11 +110,16 @@ afleveringen: 27
 - Goede SEAL-leiders staan open voor ideeën en laten onderleiders de plannen maken. Redenen: ze krijgen eigenaarschap, de leider kan als buitenstaander gaten zien, en hij kan omhoog en naar buiten kijken (vervolgacties, inlichtingen, andere eenheden) terwijl het team naar binnen en omlaag kijkt. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `26:30`
 - Bij delegeren geldt een bijsturing naar kwaliteit: een 80-procentsplan van je medewerker loop je gewoon uit; bij 70 procent stel je een vraag; bij 20 procent stel je een paar vragen en laat je hem opnieuw bouwen. Het trainen van medewerkers kost nu tijd maar levert na maanden betere plannen dan de leider zelf. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `30:12`
 - Micromanagen haalt je weg van je beste talent; doe waar je het beste in bent, delegeer de rest en motiveer mensen zodat je het meeste uit hen haalt. — [[0377 - Former Mafia Boss I Was Running The Biggest Scam In The World! $1.4 Milli]] `2:01:01`
+- Een ondernemer met circa een miljoen omzet die vastloopt is niet uniek: de overgang naar anderen die het werk doen is een verwachte breekpunt en een vaardigheid die je nog niet hebt. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `49:28`
+- Ondernemers denken dat alleen zij hun klanten kunnen bedienen; wie dit loslaat door te documenteren en te trainen, krijgt tijd voor zijn echte taak: omzet genereren. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `51:01`
+- Hart moest leren stoppen met alles controleren en talent plaatsen in rollen waarvoor het is aangenomen. Er komt een plafond als je zelf alles blijft doen. — [[0530 - Kevin Hart They're Lying To You About How To Become A Millionaire! I Was]] `1:01:12`
 - 'Ik kan niemand vertrouwen' is vaak ego: bedrijven bestaan voor klanten, niet voor onze emotionele behoefte om nodig te zijn; je kunt het in een tiende van de tijd leren overdragen. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `19:30`
 - Wie een kloon van zichzelf zoekt (eenhoorn) vindt niemand; zoek drie mensen die samen die rol dekken, zoals een neushoorn voor de hoorn, een paard en vuurvliegjes voor de glans. — [[0599 - Why Are You Still Letting Fear Control Your Future]] `20:31`
 
 ## Protocollen
 - **Delegeren van planning met kwaliteitscheck**: Vraag het team een plan te maken en te verdedigen. → Beoordeel waar het plan staat: 80 procent, laat staan; 70 procent, stel een bijsturende vraag; 20 procent, stel enkele vragen en laat opnieuw bouwen. → Gebruik de tijd om vooruit en naar buiten te kijken (vervolgacties, inlichtingen, andere eenheden). → Blijf coachen zodat ze zelf steeds betere plannen maken. — [[0343 - Special Forces Commander's Weird Trick For Overcoming Anxiety, This Is Th]] `27:02`
+- **Tell-Show-Let-Coach**: Vertel wat er moet gebeuren (het proces). → Laat zien hoe het in het echt wordt gedaan. → Laat de ander het doen. → Coach en geef feedback tot het niveau gehaald is. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `52:36`
+- **Jezelf uit het werk halen**: Bekijk je agenda en kies wat je kwijt wilt voor drie maanden. → Documenteer wat je doet met Vision-Commitment-Execution. → Train met tell-show-let-coach. → Meet dat de taak wordt gedaan zoals jij het deed. → Herhaal voor de volgende taak. — [[0527 - The Woman Who Makes Millionaires Only 1% of People Do This! The PPF Frame]] `51:32`
 
 ## Verwant
-[[Work-life balance]], [[Leadership]], [[Resilience]], [[Entrepreneurship]], [[Purpose]], [[Parenting]], [[Imposter syndrome]], [[Trauma]], [[Communication]], [[Mental health]], [[Self-awareness]], [[Relationships]], [[Hiring]], [[Focus]], [[Innovation]]
+[[Leadership]], [[Work-life balance]], [[Resilience]], [[Parenting]], [[Entrepreneurship]], [[Communication]], [[Purpose]], [[Imposter syndrome]], [[Focus]], [[Hiring]], [[Self-awareness]], [[Burnout]], [[Relationships]], [[Trauma]], [[Mental health]]

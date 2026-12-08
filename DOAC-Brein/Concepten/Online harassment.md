@@ -29,4 +29,4 @@ afleveringen: 2
 - **Omgaan met online haat**: Neem aan dat de haat niet persoonlijk is (het is je werk). → Reageer niet en leg niets uit (never explain, never complain). → Reageer met humor op milde reacties. → Bij een echte grensoverschrijding: reageer eenmalig en maak een voorbeeld zonder namen, na een kosten-batenafweging. — [[0078 - Jim Chapman Overcoming Failure Anxiety, Finding Love & Life-Changing Ther]] `1:02:21`
 
 ## Verwant
-[[Parenting]], [[Anxiety]], [[Resilience]], [[Money]], [[Empathy]], [[Mental health]], [[Love language]], [[Generational trauma]], [[Trust]], [[Codependency]], [[Contentment]], [[Independence]], [[Workaholism]], [[Work-life balance]], [[Stereotyping]]
+[[Parenting]], [[Money]], [[Anxiety]], [[Empathy]], [[Resilience]], [[Mental health]], [[Independence]], [[Trust]], [[Stereotyping]], [[Self-awareness]], [[Imposter syndrome]], [[Work-life balance]], [[Failure]], [[Workaholism]], [[Contentment]]

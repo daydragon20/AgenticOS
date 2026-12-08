@@ -190,3 +190,10 @@ Scott Harrison liet na tien jaar leegte in de nachtclubwereld zijn hele leven om
 
 ## Concepten
 [[Radical transparency]], [[Overhead]], [[Nonprofit business model]], [[Fundraising]], [[Brand building]], [[Service]], [[Generosity]], [[Environment design]], [[Identity]], [[Addiction]], [[Resilience]], [[Integrity]], [[Mentorship]], [[Clean water]], [[Storytelling]], [[Early adopters]], [[Work-life balance]], [[Fear of failure]], [[Fundraising ask]], [[Dark side]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Een mentor kiezen en winnen]] *(4 afl.)*
+- [[Idee klein testen]] *(4 afl.)*
+- [[Je woord houden ondanks kosten]] *(4 afl.)*
+- [[Geef als giver]] *(4 afl.)*
+- [[Vaardigheid voor een concreet doel]] *(2 afl.)*

@@ -188,3 +188,16 @@ Trauma is volgens Conti de verborgen grondoorzaak achter een groot deel van depr
 
 ## Concepten
 [[Trauma]], [[Post-trauma syndrome]], [[Epigenetics]], [[Biological age]], [[Acute trauma]], [[Chronic trauma]], [[Vicarious trauma]], [[Multiple hit hypothesis]], [[Shame]], [[Limbic system]], [[Cognitive blind spot]], [[Repetition compulsion]], [[Otherness]], [[Curiosity]], [[Life narrative]], [[Sleep]], [[Hyperarousal]], [[Addiction]], [[Self-soothing]], [[Opioid]], [[Inflammation]], [[Amygdala]], [[Neuroplasticity]], [[Victimhood]], [[Self-talk]], [[Intergenerational trauma]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Nieuwsgierig in plaats van oordelen]] *(7 afl.)*
+- [[Pillen verbergen oorzaak]] *(4 afl.)*
+- [[Levensnarratief met verhaalboog]] *(3 afl.)*
+- [[Oorzaak boven symptoom]] *(3 afl.)*
+- [[Vertel je trauma aan een veilig persoon]] *(3 afl.)*
+- [[Onuitgesproken trauma werkt door]] *(3 afl.)*
+- [[Behoefte achter een klacht]] *(2 afl.)*
+- [[Hulp vragen ondanks schaamte]] *(2 afl.)*
+- [[Beperk nieuws en andermans leed]] *(2 afl.)*
+- [[Omgeving verhoogt traumarisico]] *(2 afl.)*
+- [[Oude traumareacties toetsen]] *(2 afl.)*

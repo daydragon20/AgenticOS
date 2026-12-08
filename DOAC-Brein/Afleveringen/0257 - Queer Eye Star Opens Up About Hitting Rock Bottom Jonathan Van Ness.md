@@ -156,3 +156,11 @@ Jonathan vertelt over opgroeien als queer kind in landelijk Illinois, seksueel m
 
 ## Concepten
 [[Trauma]], [[Sexual abuse]], [[Shame]], [[Therapy]], [[Addiction]], [[Sex addiction]], [[Rock bottom]], [[Harm reduction]], [[12-step program]], [[Internal Family Systems]], [[Window of tolerance]], [[PACT therapy]], [[Secure attachment]], [[Authenticity]], [[Boundaries]], [[Escapism]], [[Pets]], [[Resilience]], [[Methamphetamine]], [[Sex positivity]], [[Grief]], [[Intersex]], [[Allyship]], [[Negativity bias]], [[Vulnerability]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gevoelens hardop benoemen]] *(4 afl.)*
+- [[Prikkels en invloedloze onderwerpen mijden]] *(3 afl.)*
+- [[Cycli van schaamte en excuses]] *(2 afl.)*
+- [[Therapie normaliseren]] *(2 afl.)*
+- [[Een huisdier nemen]] *(2 afl.)*
+- [[Concurreren met jezelf]] *(2 afl.)*

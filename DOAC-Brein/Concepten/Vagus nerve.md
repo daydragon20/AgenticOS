@@ -1,15 +1,16 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Vagus nerve
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zenuwbundel door het lichaam die hartslag kalmeert en samenhangt met mededogen, awe en aanraking. — [[0219 - The Happy Life Scientist How To FINALLY Beat Stress, Worry & Uncertainty!]]
 - Grootste hersenzenuw, van hersenen naar darm, motor van het parasympathische rust-en-verteringssysteem; een zwakke vagale tonus is veel voorkomend. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]]
 - Zenuw die kalmerend werkt; neuriën stimuleert hem volgens Nestor. — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]]
+- Langste zenuw van schedel via hals en middenrif naar darm; belangrijkste weg tussen brein en darm. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]]
 - Grootste zenuw, verbindt darm, hart en hersenen; stuurt herstel (parasympathisch) aan. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
 - Zenuw die darm- en breincommunicatie ('onderbuikgevoel') draagt; ontsteking in de darm verstoort haar. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
 - Gemengde zenuw die zowel waakzaamheid als, via de neerwaartse tak, hartslagvertraging regelt. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
@@ -31,6 +32,7 @@ afleveringen: 6
 - De nervus vagus loopt van hersenen naar darm en drijft het parasympathische rust-en-verteringssysteem aan. Veel mensen hebben een zwakke vagale tonus omdat hun sympathische systeem overactief is. Eindstadium is dysautonomie, waarbij het zenuwstelsel in vecht/vlucht blijft steken. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `43:36`
 - Ademwerk, meditatie, bosbaden en andere 'rustdaden' versterken de vagale tonus en daarmee de gut-brain axis, onder meer via het migrerend motorisch complex dat bacteriën in de dikke darm houdt. — [[0231 - The Food Doctor The 4 Foods You MUST Avoid If You Want To Be Healthy! - D]] `57:08`
 - Neuriën verhoogt de nitric oxide-productie in de neus 15-voudig en kalmeert via de nervus vagus; één studie beschreef iemand die zijn rhinitis kwijtraakte door vier keer per dag ongeveer 10 minuten te neuriën. ⚠️ — [[0279 - The Breathing Expert Breathing Through Your Mouth Can Cause ADHD, Diabete]] `33:19`
+- De darm is de directste weg om je brein te beinvloeden; het driewegsysteem van brein, darmneuronen en microbioom communiceert via de nervus vagus, afferente darmzenuwen, hormonen en cytokines, en immuuncellen produceren zelfs neurotransmitters. — [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]] `52:50`
 - Bij gezonde mensen komen hartkloppingen vaak door een disbalans tussen sympathisch en parasympathisch; een slechte nervus vagus door een lekkende darm kan tachycardie en POTS veroorzaken en verbetert als de darm herstelt. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:19:47`
 - Te veel inspanning (zoals 100 km fietsen) trekt bloed uit de darm naar de spieren, een relatieve ischemie die de nervus vagus kan verstoren en hartkloppingen geeft. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:24:57`
 - De nervus vagus loopt vooral naar de darm; herstel van de darm verbetert de hartslagvariabiliteit en zorgt dat het lichaam na stress kan herstellen. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:25:57`
@@ -45,4 +47,4 @@ afleveringen: 6
 - **Vagus-activering**: Adem 4 tellen in en 8 tellen uit, circa 10 minuten per dag → Kijk rechts, links, boven en onder (oogbeweging) → Koud water of ijs op de voorkant van de nek → 10 minuten neuriën of zingen → Lachen of Valsalva-manoeuvre — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:29:01`
 
 ## Verwant
-[[Heart rate variability]], [[Sleep]], [[Omega-3]], [[Exercise]], [[Oxytocin]], [[Gratitude]], [[Loneliness]], [[Inflammation]], [[Grief]], [[Breathwork]], [[Sugar]], [[Insulin resistance]], [[Meditation]], [[Intermittent fasting]], [[Stress]]
+[[Inflammation]], [[Grief]], [[Gratitude]], [[Heart rate variability]], [[Sleep]], [[Omega-3]], [[Exercise]], [[Loneliness]], [[Oxytocin]], [[Creativity]], [[Meditation]], [[Insulin resistance]], [[Gut-brain axis]], [[Intermittent fasting]], [[Sugar]]

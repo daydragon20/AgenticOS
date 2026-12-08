@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Stigma
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Het ziektemodel (net als diabetes) haalt het stigma niet weg; erkennen dat jouw pijn logisch is wel. — [[0082 - Johann Hari - Everything You Think You Know About Meaning & Happiness Is]]
@@ -12,6 +12,7 @@ afleveringen: 7
 - Het idee dat obesitas een zonde is (gluttony) en dat afvallen met een middel valsspelen is. — [[0346 - Ozempic Expert Ozempic Increases This Disease By A Factor Of 9! They're L]]
 - Het taboe op het woord UFO ('aluminium hoedjes') hield piloten en militairen af van melden en maakte onderzoek moeilijk. — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]]
 - Verslaving is zwaar gestigmatiseerd, waardoor mensen niet over hun probleem praten of hulp zoeken. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]]
+- Het cultureel taboe waarmee onderzoek naar UFO's belachelijk werd gemaakt, volgens de gasten bewust gecreeerd door desinformatie. — [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]]
 
 ## Advies
 - **Maak een product dood simpel en laat je eerste gebruikers elkaar het zien gebruiken.** — Zichtbaar gebruik door de coole mensen doorbrak het stigma en gaf een sneeuwbaleffect. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `22:15`
@@ -34,6 +35,8 @@ afleveringen: 7
 - Er werd actief gestigmatiseerd zodat niemand het woord UFO durfde te gebruiken; die campagne was zo succesvol dat het gesprek nu moeilijk te openen is. ⚠️ — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `40:20`
 - Het stigma op verslaving is zo groot (verlies van kinderen, werk, huisvesting) dat mensen hun pijn hooguit fluisteren; taal als 'de behandeling faalde hem' i.p.v. 'hij faalde' verschuift de schuld naar het systeem. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `1:03:10`
 - Woorden als 'substance abuser' leiden zelfs bij getrainde clinici tot meer straf-adviezen dan 'persoon met een stoornis'; taal beïnvloedt beslissingen en publieke houding. — [[0473 - How Alcohol Rewires Your Brain and Increases Cancer Risk by 40%! The Alco]] `1:37:14`
+- De geheimhouding heeft ertoe geleid dat de wetenschappelijke wereld en academia het onderwerp niet als geldig onderzoeksgebied zien; de slimste afgestudeerden gaan er dus niet aan werken. — [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]] `11:25`
+- Volgens de gasten is het stigma bewust gecreeerd: een CIA-bijeenkomst besloot desinformatie te verspreiden en films werden gefinancierd om aliens belachelijk te maken. Dat noemen ze de meest effectieve desinformatiecampagne in de geschiedenis van de Amerikaanse overheid. ⚠️ — [[0580 - UFO Roundtable CIA Physicist Proves Aliens Exist]] `17:07`
 
 ## Verwant
-[[Social media]], [[Exercise]], [[Addiction]], [[Vulnerability]], [[Fear of failure]], [[Growth]], [[Grief]], [[Identity]], [[Communication]], [[Mental health]], [[Relationship]], [[Failure]], [[Depression]], [[Anxiety]], [[Social connection]]
+[[Social media]], [[Exercise]], [[Addiction]], [[Fear of failure]], [[Vulnerability]], [[Growth]], [[Identity]], [[Mental health]], [[Grief]], [[Communication]], [[Authenticity]], [[Social connection]], [[Anxiety]], [[Relationship]], [[Depression]]

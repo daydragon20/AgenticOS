@@ -1,15 +1,19 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Concentration of power
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
+- Het risico dat een paar bedrijven of landen met geavanceerde AI economische, politieke en militaire dominantie krijgen. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]]
 - Risico dat een kleine groep (CEO's, president) via de AI-controle oligarchen of dictators worden. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]]
 
 ## Inzichten
+- Bengio's keerpunt kwam in vroeg 2023 met ChatGPT: machines begrijpen nu taal, wat Turing al als gevaarlijk zag, en ze kunnen concurrent van mensen worden of enorme macht geven aan wie ze controleert. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `03:39`
+- Het meest onderbelichte nabije risico is machtsconcentratie: een bedrijf of land met geavanceerde AI domineert economisch, politiek en militair, en rijkdom versterkt zichzelf via politieke invloed. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `49:15`
+- Mensen domineren dieren door coordinatie; ook AI-systemen gaan samenwerken, dus intelligentie levert macht op en die kan misbruikt worden door mensen of door de AI zelf. — [[0538 - Creator of AI We Have 2 Years Before Everything Changes! These Jobs Won't]] `52:54`
 - Zelfs als AI volledig gecontroleerd blijft, is de vraag wie het controleert: een paar bedrijven die alle banen automatiseren krijgen enorme economische, politieke en militaire macht; AI-kopieen van een model volgen allemaal dezelfde bevelen, een single point of failure. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `06:10`
 - De gast noemt Dario's 'land van genieen in een datacenter' misleidend: het is eerder een leger van genieen, want het zijn kopieen van een model dat het bedrijf bezit. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `06:40`
 - De drijfveer van de CEO's is macht, niet alleen geld: uit e-mails in de rechtszaak Musk tegen OpenAI blijkt dat de oprichters in 2017 vreesden dat iemand bij Google dictator zou worden met AGI. Ze vertrouwen elkaar niet en racen daarom. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `11:47`
@@ -20,4 +24,4 @@ afleveringen: 1
 - Lie detectors die echt werken zijn een voorbeeld van wat superintelligentie kan uitvinden: goed als ze gebruikt worden op de machtigen, gevaarlijk (totalitarisme) als de machtigen ze gebruiken op iedereen. — [[0597 - Will AI Take Your Job Before 2030 OpenAI Whistleblower's Warning!]] `1:29:01`
 
 ## Verwant
-[[AI 2040 Plan A]], [[Intelligence explosion]], [[Neural network]], [[Pre-training]], [[AI alignment]], [[Race dynamics]], [[Citizens dividend]], [[AGI]], [[Reinforcement learning]], [[Loss of control]], [[Rationalization]], [[Inference]], [[Superintelligence]], [[AI regulation]], [[Safety case]]
+[[AI alignment]], [[AI regulation]], [[Superintelligence]], [[Race dynamics]], [[Sycophancy]], [[Precautionary principle]], [[Robotics]], [[Job automation]], [[AI therapy]], [[Public opinion]], [[Mirror life]], [[Cognitive bias]], [[LawZero]], [[CBRN risk]], [[Self-preservation]]

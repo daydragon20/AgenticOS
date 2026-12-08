@@ -227,3 +227,19 @@ Maté betoogt dat trauma niet draait om gruwelijke gebeurtenissen maar om het ve
 
 ## Concepten
 [[Trauma]], [[Attachment]], [[Authenticity]], [[People pleasing]], [[Healthy anger]], [[Emotional repression]], [[Psychoneuroimmunology]], [[Autoimmune disease]], [[Gut feeling]], [[Triggers]], [[Trauma response]], [[Mindfulness]], [[Breathing]], [[Vulnerability]], [[Inner peace]], [[Workaholism]], [[Stress]], [[Childhood development]], [[Gender dynamics]], [[Intimacy]], [[Self-compassion]], [[Healing]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Sociale media beperken als suiker]] *(10 afl.)*
+- [[Ademwerk tegen hypervigilantie]] *(6 afl.)*
+- [[Pijn wordt wijsheid]] *(3 afl.)*
+- [[Gevoelens hardop benoemen]] *(4 afl.)*
+- [[Afstand van internet en e-mail]] *(3 afl.)*
+- [[Partner geen ouder]] *(2 afl.)*
+- [[Innerlijke en blijvende doelen]] *(2 afl.)*
+- [[Relatie lost problemen niet op]] *(2 afl.)*
+- [[Intimiteit boven seks]] *(2 afl.)*
+- [[Gezonde boosheid en onderdrukking]] *(2 afl.)*
+- [[Afhankelijk van externe validatie]] *(2 afl.)*
+- [[Lussen zonder identificatie observeren]] *(2 afl.)*
+- [[Digitale sabbatical]] *(2 afl.)*
+- [[Temperament en kwetsbaarheid]] *(2 afl.)*

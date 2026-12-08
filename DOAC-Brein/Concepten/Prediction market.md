@@ -17,4 +17,4 @@ afleveringen: 1
 - Redenen waarom Harris volgens hem kan winnen: bodily autonomy mobiliseert vrouwen, vrouwen zijn beter georganiseerd en dus eerder stemmend, jonge mannen hebben een prefrontale cortex die pas rond 25 volgroeid is en 'komen er niet toe', en het Puerto Rico-incident. Hij waarschuwt dat dit voor een deel bevestigingsvooroordeel is. ⚠️ — [[0400 - Scott Galloway (US ELECTION SPECIAL) “I bet $358,000 That They Win The El]] `1:00:28`
 
 ## Verwant
-[[Confirmation bias]], [[Storytelling]], [[Young men crisis]], [[Deficit]], [[Primary election]], [[Authenticity]], [[Loneliness]], [[Marketing]], [[Dating]], [[Narcissism]], [[Podcasting]], [[Vibecession]], [[Social media]], [[Masculinity]], [[Polarization]]
+[[Primary election]], [[Suicide]], [[Vibecession]], [[Loneliness]], [[Confirmation bias]], [[Storytelling]], [[Relationships]], [[Authenticity]], [[Deficit]], [[Cancel culture]], [[Affirmative action]], [[Polarization]], [[Social media]], [[Inequality]], [[Algorithm]]

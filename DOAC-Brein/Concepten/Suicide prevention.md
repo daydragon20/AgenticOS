@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 1
+afleveringen: 2
 ---
 # Suicide prevention
 
-*Komt voor in 1 aflevering(en).*
+*Komt voor in 2 aflevering(en).*
 
 ## Hoe gasten het zien
 - Kemp stelt dat suïcide niet aan symptomen te herkennen is en dat vrienden daarom actief moeten checken, twee keer vragen en het gesprek zelf initiëren. — [[0123 - Roman Kemp Why Communication Is More Important Than Ever]]
@@ -24,9 +24,11 @@ afleveringen: 1
 - De 'street triage'-teams (politie plus verpleegkundige) in Nottinghamshire krijgen volgens Kemp circa 90% van hun crisisoproepen van vrouwen. Mannen sterven vaker omdat ze definitievere methodes kiezen, niet omdat ze vaker in crisis zijn. ⚠️ — [[0123 - Roman Kemp Why Communication Is More Important Than Ever]] `51:41`
 - Na de documentaire schoot het aantal bellers bij hulplijnen volgens Kemp met circa 700-720% omhoog: openlijk praten vergroot de bereidheid hulp te zoeken. ⚠️ — [[0123 - Roman Kemp Why Communication Is More Important Than Ever]] `52:44`
 - Taal telt: 'commit suicide' impliceert een misdrijf en stigmatiseert nabestaanden; gebruik 'zijn/haar eigen leven nemen'. Kemp vergelijkt de schaarste aan campagnes met de talloze kankercampagnes terwijl zelfdoding de grootste doodsoorzaak bij mannen zijn leeftijd is. — [[0123 - Roman Kemp Why Communication Is More Important Than Ever]] `55:49`
+- Zelfmoordgedachten zijn schokkend gebruikelijk en maar al te vaak tijdelijk; het is geruststellend dat je niet uniek gebrekkig bent en dat anderen er een oplossing voor vonden. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `36:17`
+- Isolatie, zoals een jaar thuis alleen werken aan een scriptie, was een slechte basis voor mentale gezondheid en droeg bij aan zijn bijna-zelfdoding in 1999. — [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]] `32:08`
 
 ## Protocollen
 - **Twee keer vragen (twee-oké-regel)**: Kies drie mensen die je regelmatig spreekt. → Begin het gesprek met 'Ben je oké?'. → Voer het gesprek en keer er daarna naar terug. → Vraag opnieuw: 'Vertel, ben je écht oké?'. → Neem de uitkomst serieus en blijf in contact. — [[0123 - Roman Kemp Why Communication Is More Important Than Ever]] `47:04`
 
 ## Verwant
-[[Initiative]], [[Creativity]], [[Romantic relationships]], [[Friendship]], [[Male mental health]], [[Luck]], [[Mental health education]], [[Depression]], [[Career growth]], [[Trauma]], [[Fame]], [[Work-life balance]], [[Toxic masculinity]], [[Anxiety]], [[Grief]]
+[[Career growth]], [[Male mental health]], [[Romantic relationships]], [[Imposter syndrome]], [[Luck]], [[Mental health education]], [[Mental health language]], [[Grounding]], [[Work-life balance]], [[Fame]], [[Trauma]], [[Initiative]], [[Anxiety]], [[Digital detox]], [[Happiness]]

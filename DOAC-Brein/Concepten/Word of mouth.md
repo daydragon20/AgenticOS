@@ -29,4 +29,4 @@ afleveringen: 6
 - De beste motivatie voor 'designed to be deleted': als alleen de maatstaf is of mensen op goede dates komen, hoeft de app niet bang te zijn dat gebruikers vertrekken; zolang er singles zijn, blijft de vraag naar een app die echt werkt. — [[0325 - Hinge Dating App CEO Everyone Said Hinge Was A TERRIBLE idea! The 7 Love]] `47:39`
 
 ## Verwant
-[[Leadership]], [[Creativity]], [[Purpose]], [[Innovation]], [[Work-life balance]], [[Hiring]], [[Failure]], [[Product-market fit]], [[Relationships]], [[Company culture]], [[Sales]], [[Delegation]], [[Curiosity]], [[Mental model]], [[Grief]]
+[[Leadership]], [[Innovation]], [[Purpose]], [[Work-life balance]], [[Product-market fit]], [[Failure]], [[Relationships]], [[Creativity]], [[Hiring]], [[Company culture]], [[Delegation]], [[Curiosity]], [[Mental model]], [[Sales]], [[Hard work]]

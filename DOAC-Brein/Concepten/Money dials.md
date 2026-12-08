@@ -16,4 +16,4 @@ afleveringen: 1
 - Mensen zijn vaak weinig creatief met geld: kies een 'money dial' (koffie, eten, reizen) en ga dieper, bv. een barista inhuren om je koffie te verfijnen of naar koffielanden reizen. Betaal daarna voor wat je waardeert en snoei de rest. — [[0394 - Ramit Sethi Never Split The Bill, It's A Red Flag & Renting Isn't Wasting]] `01:42:13`
 
 ## Verwant
-[[Gender roles]], [[Identity spending]], [[Budget]], [[Automatic investing]], [[Financial independence]], [[Mortgage]], [[Generosity]], [[Prenup]], [[Marriage]], [[Investing]], [[Diversification]], [[Children and money]], [[Housing]], [[Debt]], [[Opportunity cost]]
+[[Compound interest]], [[Investing]], [[Generosity]], [[Automatic investing]], [[Housing]], [[Diversification]], [[Identity spending]], [[Financial independence]], [[Gender roles]], [[Prenup]], [[Fixed costs]], [[Children and money]], [[Marriage]], [[Index fund]], [[Relationships]]

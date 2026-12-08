@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 10
+afleveringen: 13
 ---
 # Sleep apnea
 
-*Komt voor in 10 aflevering(en).*
+*Komt voor in 13 aflevering(en).*
 
 ## Hoe gasten het zien
 - Nauw verbonden met metabole ziekte; verdwijnt vaak bij herstel van metabole gezondheid, ook zonder gewichtsverlies. — [[0240 - No.1 Heart Surgeon Cardio Is A Waste Of Time For Weight Loss! Philip Ovad]]
@@ -14,6 +14,9 @@ afleveringen: 10
 - Ademstops in de slaap; volgens Lieberman door oorzaken als afwijkend neustussenschot of obesitas, dus oorzaak behandelen. — [[0320 - World's No. 1 Exercise Professor Our Comfortable Lives Are Causing Cancer]]
 - Obstructie van de keel tijdens de slaap met korte onbewuste ontwakingen; 10-12% van mannen en 6% van vrouwen, ongeveer 80% in het VK ongediagnosticeerd. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
 - Gedeeltelijke of volledige instorting van de luchtweg tijdens de slaap, wat gefragmenteerde slaap geeft; behandelbaar met CPAP. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]]
+- Wordt bij vrouwen vaak niet herkend; kan worden gemist omdat de symptomen stiller zijn. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]]
+- Onderbroken ademhaling in slaap die diepe slaap verstoort; wereldwijd ± 1 op 7 volwassenen, 80-90% onontdekt. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]]
+- Ademstops in de slaap; halsomtrek boven 17 inch (man) of 16 inch (vrouw) wijst op waarschijnlijke apneu. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]]
 - Ademstops in de slaap, vaak alleen in REM; CPAP hielp een deel, maar de meeste van haar patienten hadden het niet. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]]
 - Ademstops in de nacht die niet altijd wakker maken maar wel samenhangen met kortere levensduur, slechtere cognitie, stemming, herstel en stofwisseling; enorm onderdiagnosticeerd, vooral bij vrouwen. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - White werd bijna elke nacht wakker en braakte; na zes weken in het programma was het weg. — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]]
@@ -28,6 +31,9 @@ afleveringen: 10
 - **Beperk operaties aan een scheef neustussenschot tot duidelijke afwijkingen.** — Apneu zit in de keel, niet in de neus. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:14:58`
 - **Bespreek weinig slaap en gelijktijdige moeheid met een arts, omdat het ook aan slaapstoornissen kan liggen.** — We zijn slechte getuigen van onze eigen slaap. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `48:04`
 - **Laat snurken, stoppen met ademen of gesnak onderzoeken door je huisarts, met mogelijk een slaaponderzoek.** — Slaapapneu komt veel voor (ongeveer 26% bij 30-70 jaar), is goed te behandelen en wordt vaak laat ontdekt. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:19:37`
+- **Laat slaapapneu testen als je wakker blijft worden ondanks alle maatregelen.** — Bij vrouwen wordt apneu vaak gemist. — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `2:27:53`
+- **Neem de slaaptest (HST) als je snurkt, naar adem snakt of ochtendhoofdpijn hebt.** — Apneu is veel voorkomend en onopgemerkt. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:04:39`
+- **Slaap voldoende en controleer op slaapapneu.** — Vijf uur slaap verlaagt testosteron 15 procent; behandelen van apneu verhoogt het met tot 200 ng/dL. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `44:18`
 - **Zoek professionele hulp bij narcolepsie of apneu in plaats van alleen buiten zijn en kimchi.** — Zware slaapschakelaar-stoornissen zitten in het eindstadium. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `1:50:27`
 - **Doe eerst een gratis gevalideerde vragenlijst voor slaapproblemen.** — Apneu is enorm onderdiagnosticeerd en een slaaponderzoek is de echte test. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `17:07`
 
@@ -45,6 +51,14 @@ afleveringen: 10
 - Een scheef neustussenschot veroorzaakt zelf geen slaapapneu (die zit in de keel); operatie is alleen zinvol bij duidelijke afwijking of neusverstopping die mondademhaling uitlokt, en veel operaties zijn volgens hem onnodig. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:14:58`
 - Ryan Jensen werd bij de Ravens geschrapt en op de practice squad gezet; zijn vader merkte dat hij 'niet zichzelf' was. Hij bleek slaapapneu te hebben en kreeg CPAP; vier jaar later tekende hij een contract van $42 miljoen en won in 2021 de Super Bowl met Tom Brady bij de Buccaneers. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `38:02`
 - Snurken is niet per se onschuldig: ga naar je huisarts voor een slaaponderzoek. Slaapapneu komt voor bij ongeveer 26% van de mensen van 30 tot 70 jaar, vaak jaren niet gediagnosticeerd. Signalen: niet uitgerust wakker worden, veel cafeïne nodig, vroege ontwakingen om 3-5 uur, stoppen met ademen of snakken (zoals gezien door een bedpartner). Overgewicht verhoogt het risico, maar ook jonge fitte atleten kunnen het hebben door anatomie. — [[0373 - The Woman Who Helps Athletes Sleep Stop Having Showers Just Before Bed! N]] `1:19:37`
+- Slaapapneu wordt bij vrouwen vaak gemist omdat de symptomen stiller zijn dan bij mannen; meer dan 50% van de vrouwen blijft ongediagnosticeerd, met meer Alzheimer en kortere levensduur. ⚠️ — [[0523 - Longevity Debate The Truth About Weight Loss, Muscle, and Creatine!]] `2:26:52`
+- Overgewicht en verwerkt voedsel zijn volgens de gast grote oorzaken van slaapproblemen via apneu; mannen komen aan rond de nek. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `58:56`
+- Apneu: 5-15 stops per uur is mild; het houdt je uit diepe slaap zodat de hersenen niet worden opgeruimd. Typische signalen: snurken, naar adem snakken, ochtendhoofdpijn, wisselende stemming. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:02:35`
+- Ongeveer 936 miljoen tot 1 miljard volwassenen (1 op 7) hebben obstructieve slaapapneu, vergelijkbaar met diabetes; 80-90% is niet gediagnosticeerd (in VS 18-20% onontdekt). — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:03:38`
+- Apneu bij vrouwen toont zich anders: minder snurken, meer arousals en ochtendhoofdpijn, vaak als insomnia gelabeld en daardoor ondergediagnosticeerd. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:07:46`
+- Behandeling van apneu: CPAP, mondstuk (kaak naar voren), een trillende tongapparaat, chirurgie, en binnenkort een pil (meerdere bedrijven werken eraan). — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:08:48`
+- Onbehandelde apneu geeft 45% hoger risico op Alzheimer (Queensland Brain Institute); dagelijks gebruik van PM-slaapmiddelen met difenhydramine wordt geassocieerd met Alzheimer, volgens de gast. ⚠️ — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `01:11:54`
+- Het oplossen van slaapapneu kan testosteron met tot 200 ng/dL verhogen. — [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]] `44:50`
 - Dagelijkse hoofdpijn bij jonge gezonde vrouwen ging bij haar samen met slaapstoornissen; een patient met apneu werd na CPAP na 2 maanden na 5 jaar dagelijkse hoofdpijn pijnvrij. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `05:12`
 - De meeste vrouwen met hoofdpijn in haar slaaponderzoeken hadden geen apneu, maar uitgestelde of ontbrekende REM-slaap, of apneu alleen in REM. — [[0601 - Vitamin D Expert Why Common Supplement Advice Is Wrong]] `07:48`
 - Slaapapneu is een enorm onopgemerkte ziekte: 70-80% van de mensen met klinische apneu blijft ongediagnosticeerd, en zowel bij vrouwen (90-95%) als bij sporters speelt het; de gevolgen reiken van stemming en herstel tot sterfterisico. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `08:48`
@@ -53,4 +67,4 @@ afleveringen: 10
 - Het programma van Gary Brecka veranderde zijn leven: na zes weken voelde hij zich beter, kreeg hij helderheid en verdween zijn slaapapneu waarvoor hij bijna elke nacht moest braken. ⚠️ — [[0621 - What Does It Really Take To Build A $50 Billion Empire From Nothing]] `37:21`
 
 ## Verwant
-[[Sleep]], [[Alcohol]], [[Circadian rhythm]], [[Insulin resistance]], [[Longevity]], [[Vitamin D]], [[Caffeine]], [[Chronotype]], [[Melatonin]], [[REM sleep]], [[Supplements]], [[Visceral fat]], [[Sugar]], [[Cholesterol]], [[Heart disease]]
+[[Sleep]], [[Circadian rhythm]], [[Vitamin D]], [[Alcohol]], [[Insulin resistance]], [[Caffeine]], [[Melatonin]], [[Chronotype]], [[Resistance training]], [[Visceral fat]], [[Longevity]], [[Stress]], [[Parasympathetic nervous system]], [[Inflammation]], [[Glymphatic system]]

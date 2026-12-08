@@ -14,4 +14,4 @@ afleveringen: 2
 - Iedereen is een acteur, al vanaf drie jaar; kinderen zijn consummate manipulatoren. Taal maakt liegen mogelijk en als iedereen zei wat hij voelde zouden we elkaar hebben uitgeroeid. — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `1:28:23`
 
 ## Verwant
-[[Social media]], [[Addiction]], [[Happiness]], [[Friendship]], [[Gold medal depression]], [[Depression]], [[Meaning]], [[Creativiteit]], [[Bipolar disorder]], [[Flow state]], [[Mania]], [[Medication]], [[Self-identity]], [[Therapy]], [[Art]]
+[[Social media]], [[Happiness]], [[Addiction]], [[Gold medal depression]], [[Meaning]], [[Free speech]], [[Craft]], [[Prosopagnosia]], [[Bipolar disorder]], [[Free will]], [[Medication]], [[Flow state]], [[Mania]], [[Suicidal ideation]], [[Chronic illness]]

@@ -216,3 +216,15 @@ Volgens Von Hippel kiezen moderne, rijke, stedelijke mensen telkens voor autonom
 
 ## Concepten
 [[Evolutionary psychology]], [[Autonomy]], [[Social connection]], [[Hunter-gatherers]], [[Happiness]], [[Easterlin paradox]], [[Status]], [[Sexual selection]], [[Honest signals]], [[Kindness]], [[Sexual plasticity]], [[Dating apps]], [[Pornography]], [[Fertility rate]], [[Marriage]], [[Religion]], [[Anxiety]], [[Neurodiversity]], [[Allomothering]], [[Power]], [[Experiences vs possessions]], [[Habit formation]], [[Exercise]], [[Sleep]], [[Alcohol]], [[Heart rate variability]], [[Loneliness]], [[Pets]], [[Justice]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Cafeïne alleen 's ochtends]] *(9 afl.)*
+- [[Deadline en einddatum]] *(3 afl.)*
+- [[Niet impulsief opzeggen]] *(3 afl.)*
+- [[Ga erop uit voor ontmoetingen]] *(3 afl.)*
+- [[Tips en vuistregels voor geluk]] *(2 afl.)*
+- [[Keuzes tussen nu en later]] *(2 afl.)*
+- [[Een huisdier nemen]] *(2 afl.)*
+- [[Familie eerst bij moeilijkheden]] *(2 afl.)*
+- [[Aanwezig zijn in het gesprek]] *(2 afl.)*
+- [[Wandelen na zware maaltijd]] *(2 afl.)*

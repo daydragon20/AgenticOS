@@ -17,4 +17,4 @@ afleveringen: 1
 - Voor de beslissende race vertelde hij zijn team: wat er ook gebeurt, wees trots op wat je bereikte en geniet ervan. Hoe een leider zich gedraagt, loopt door de hele organisatie; leiden uit angst is niet gezond. — [[0186 - Christian Horner The Truth Behind Red Bull Racing's Success!]] `22:01`
 
 ## Verwant
-[[Comfort zone]], [[Locus of control]], [[Complacency]], [[Adaptability]], [[Blame culture]], [[Delegation]], [[Leadership]], [[Continuous improvement]], [[Innovation]], [[Work-life balance]], [[Youth in leadership]], [[Breathing]], [[Attention to detail]], [[Anxiety]], [[Recruitment]]
+[[Attention to detail]], [[Delegation]], [[Stress]], [[Motivation]], [[Adaptability]], [[Youth in leadership]], [[Leadership]], [[Innovation]], [[Breathing]], [[Blame culture]], [[Work-life balance]], [[Team culture]], [[Comfort zone]], [[Complacency]], [[Visualization]]

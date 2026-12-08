@@ -231,3 +231,21 @@ Jay Shetty legt uit dat liefdesrelaties pas gezond worden als je eerst je eigen 
 
 ## Concepten
 [[Dharma]], [[Four pursuits of life]], [[Intimacy]], [[Pyramid of intimacy]], [[Vulnerability]], [[Self-worth]], [[Empathy]], [[Fixer and project roles]], [[Boundaries]], [[Long-distance relationship]], [[Pornography]], [[Dopamine]], [[Delayed gratification]], [[Celibacy]], [[Self-reflection]], [[Ego]], [[Coaching]], [[Quality time]], [[Self-sacrifice]], [[Paradox of choice]], [[Monk mindset]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Porno verslaat en vervormt]] *(8 afl.)*
+- [[Onzekerheid niet op partner afschuiven]] *(4 afl.)*
+- [[Wees jezelf zonder zelfkritiek]] *(4 afl.)*
+- [[Eerlijk over jezelf bij de start]] *(4 afl.)*
+- [[Prioriteiten en waarden gelijk]] *(4 afl.)*
+- [[Nee zeggen tegen goede ideeën]] *(3 afl.)*
+- [[Check-in over de relatie]] *(2 afl.)*
+- [[Eigenwaarde door iets moeilijks]] *(4 afl.)*
+- [[Tijd voor stilte]] *(4 afl.)*
+- [[Open over porno met partner]] *(3 afl.)*
+- [[Partner niet dwingen mee te gaan]] *(2 afl.)*
+- [[Liefde in vijf of drie]] *(2 afl.)*
+- [[Zelfgenoegzaamheid doodt succes]] *(2 afl.)*
+- [[Afstand en hereniging plannen]] *(2 afl.)*
+- [[Wachten met seks]] *(2 afl.)*
+- [[Onbewust gedrag in relatie]] *(2 afl.)*

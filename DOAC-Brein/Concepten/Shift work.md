@@ -19,4 +19,4 @@ afleveringen: 2
 - Ploegendienst is slecht voor de gezondheid; de zwaarste vorm is wisselende dag-nacht-diensten. Vaste maaltijd- en beweegtijden en roodverschoven licht kunnen helpen. — [[0380 - Andrew Huberman You Must Control Your Dopamine! The Shocking Truth About]] `1:48:42`
 
 ## Verwant
-[[Dopamine]], [[Gratitude]], [[Habit formation]], [[Circadian rhythm]], [[Sleep]], [[Cortisol]], [[Motivation]], [[Alcohol]], [[Morning light]], [[Oxytocin]], [[Social jet lag]], [[Zone 2 training]], [[Insulin resistance]], [[Protein]], [[Circadian disruption]]
+[[Motivation]], [[Dopamine]], [[Habit formation]], [[Cortisol]], [[Sleep]], [[Circadian rhythm]], [[Gratitude]], [[Circadian disruption]], [[Melatonin]], [[Discipline equation]], [[Intimacy]], [[Sleep debt]], [[Polarized training]], [[Zone 2 training]], [[Parasympathetic nervous system]]

@@ -197,3 +197,15 @@ Will Cole stelt dat geestelijke en lichamelijke gezondheid niet te scheiden zijn
 
 ## Concepten
 [[Chronic inflammation]], [[Gut-brain axis]], [[Microbiome]], [[Autoimmunity]], [[Functional medicine]], [[Bio-individuality]], [[Evolutionary mismatch]], [[Chronic stress]], [[Intergenerational trauma]], [[Polyvagal theory]], [[Vagus nerve]], [[Autonomic nervous system]], [[Insulin resistance]], [[Metabolic flexibility]], [[Intermittent fasting]], [[Hormesis]], [[Gluten]], [[Seed oil]], [[Dairy]], [[Sugar]], [[Alcohol]], [[Homocysteine]], [[MTHFR]], [[Meditation]], [[Breathwork]], [[Self-compassion]], [[Adverse childhood experiences]], [[Forest bathing]], [[Veganism]], [[Boundaries]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Suiker weglaten]] *(9 afl.)*
+- [[Intermittent fasting toepassen]] *(6 afl.)*
+- [[Alcohol als hersengif]] *(4 afl.)*
+- [[Chronische stress zet lichaam in noodstand]] *(4 afl.)*
+- [[Eetschema's van gasten]] *(3 afl.)*
+- [[Langzaam eten en invoeren]] *(2 afl.)*
+- [[EMDR en somatische therapie]] *(3 afl.)*
+- [[ACE-vragenlijst invullen]] *(2 afl.)*
+- [[Vegan dieet controleren]] *(2 afl.)*
+- [[Steunsysteem bij zwaar werk]] *(2 afl.)*

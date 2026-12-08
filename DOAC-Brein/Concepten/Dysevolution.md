@@ -16,4 +16,4 @@ afleveringen: 1
 - Steunzolen behandelen alleen symptomen (dysevolution); wie de voet versterkt voorkomt het structureel, dus verdwijnt het probleem en komt het niet terug. — [[0262 - Harvard Professor 10,000 Steps A Day Is A LIE! Revealing The 7 BIG LIES A]] `53:00`
 
 ## Verwant
-[[Social support]], [[Dopamine]], [[Sarcopenia]], [[Strength training]], [[Play]], [[Mismatch disease]], [[Depression]], [[Retirement]], [[Senescence]], [[Sugar]], [[Commitment contract]], [[Muscle mass]], [[Steps]], [[Physical activity]], [[Running]]
+[[Senescence]], [[Workplace]], [[Blood sugar]], [[Physical activity]], [[Commitment contract]], [[Inflammation]], [[Muscle mass]], [[Weight loss]], [[Diet]], [[Plantar fasciitis]], [[Running]], [[Prevention]], [[Hyperbolic discounting]], [[Aging]], [[Steps]]

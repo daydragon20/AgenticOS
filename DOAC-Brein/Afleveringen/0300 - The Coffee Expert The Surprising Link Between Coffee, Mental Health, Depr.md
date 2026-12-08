@@ -192,3 +192,13 @@ Koffie lijkt in grote observatiestudies gezond (minder sterfte, minder cognitiev
 
 ## Concepten
 [[Coffee]], [[Caffeine]], [[Sleep]], [[Caffeine tolerance]], [[Caffeine withdrawal]], [[Adenosine]], [[Dietary fiber]], [[Polyphenol]], [[Gut microbiome]], [[All-cause mortality]], [[Epidemiology]], [[Cognitive decline]], [[Alzheimer's disease]], [[Anxiety]], [[Depression]], [[Cancer]], [[Decaf coffee]], [[Coffee grinder]], [[Freshness]], [[Specialty coffee]], [[Climate change]], [[Habit]], [[Communication skills]], [[Empathy]], [[Passion]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Late cafeïne verstoort slaap]] *(13 afl.)*
+- [[Cafeïne alleen 's ochtends]] *(9 afl.)*
+- [[Koffie slim drinken]] *(7 afl.)*
+- [[Aantal koppen koffie per dag]] *(5 afl.)*
+- [[Per decennium andere taak]] *(4 afl.)*
+- [[Communicatie trainen en voorbereiden]] *(2 afl.)*
+- [[Cafeïnepauze en rustmoment]] *(2 afl.)*
+- [[Koffie zonder gedoe]] *(2 afl.)*

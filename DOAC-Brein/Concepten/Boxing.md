@@ -16,4 +16,4 @@ afleveringen: 1
 - Boksen gaf hem zelfwaardering tijdens zijn depressie: 'ik ben niet alleen een grote jongen, ik ben hard'. Hij vindt dat elke ondernemer een vechter is. — [[0087 - The Rise, The Fall & The Rebuild Of True Geordie]] `1:29:18`
 
 ## Verwant
-[[Anger]], [[Alcohol]], [[Online harassment]], [[Creativity]], [[Purpose]], [[Depression]], [[Trauma]], [[Social media comments]], [[Negotiation]], [[Authenticity]], [[Insecurity]], [[Validation]], [[Leadership]], [[Bipolar disorder]], [[Forgiveness]]
+[[Parenting]], [[Boundaries]], [[Money]], [[Social media comments]], [[Motivation]], [[Impulse spending]], [[Leadership]], [[Careers]], [[Creator economy]], [[Valuation]], [[Purpose]], [[Anger]], [[Bipolar disorder]], [[Online harassment]], [[Antidepressants]]

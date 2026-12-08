@@ -227,3 +227,21 @@ Brecka stelt dat de meeste veelvoorkomende klachten (angst, depressie, brain fog
 
 ## Concepten
 [[Methylation]], [[MTHFR]], [[COMT]], [[Catecholamine]], [[Serotonin]], [[Homocysteine]], [[Gut motility]], [[Vitamin D3]], [[Modifiable risk factor]], [[Hypoxia]], [[Breathwork]], [[Cold exposure]], [[Grounding]], [[Circadian rhythm]], [[First light]], [[Ketogenic diet]], [[Insulin resistance]], [[Triglycerides]], [[Folic acid]], [[Methylfolate]], [[Vitamin B12]], [[Comfort]], [[Emotional regulation]], [[Superhuman protocol]], [[Oxygen therapy]], [[Fasting]], [[ADHD]], [[Mortality science]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Geen zware maaltijd voor bed]] *(7 afl.)*
+- [[Daglicht kort na opstaan]] *(6 afl.)*
+- [[Stapsgewijze start met keto]] *(5 afl.)*
+- [[Dagelijks kort koud water]] *(2 afl.)*
+- [[Jetlag en reizen]] *(3 afl.)*
+- [[Blote voeten op aarde]] *(3 afl.)*
+- [[Ochtendademwerk Wim Hof]] *(3 afl.)*
+- [[Zuurstoftraining met masker]] *(2 afl.)*
+- [[Voedsel geeft of steelt energie]] *(2 afl.)*
+- [[Eenmalige methylatietest]] *(2 afl.)*
+- [[Methylfolaat en actieve B12]] *(2 afl.)*
+- [[Ongemak leren accepteren]] *(2 afl.)*
+- [[Magnetisme, zuurstof en licht]] *(2 afl.)*
+- [[Corticosteroïden bij verkeerde diagnose]] *(2 afl.)*
+- [[Gast is geen arts]] *(2 afl.)*

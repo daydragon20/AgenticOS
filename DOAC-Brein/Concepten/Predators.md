@@ -16,4 +16,4 @@ afleveringen: 2
 - Roofdieren kiezen makkelijke doelen (kinderen, ouderen, zachte mensen) en mijden wie terugvecht; ze zijn zelden de enge figuren uit films. Uitstraling van weerbaarheid beschermt. ⚠️ — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `2:07:50`
 
 ## Verwant
-[[Cognitive load]], [[Career]], [[Authenticity]], [[Leadership]], [[Paralinguistics]], [[Self-regulation]], [[Empathy]], [[Boundaries]], [[Body language]], [[Confidence]], [[Family]], [[Communication]], [[Decision making]], [[Relationships]], [[Animal wheel]]
+[[Career]], [[Boundaries]], [[Paralinguistics]], [[Leadership]], [[Confidence]], [[Self-regulation]], [[Relationships]], [[Authenticity]], [[Decision making]], [[Empathy]], [[Family]], [[Communication]], [[Cognitive load]], [[Body language]], [[Parenting]]

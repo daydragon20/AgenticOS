@@ -14,4 +14,4 @@ afleveringen: 1
 - Amen: een perfecte partner die nooit geïrriteerd is vermindert cognitieve belasting, en dat is niet goed voor je brein; het brein rijpt door worstelen, fouten maken en je gedrag aanpassen aan een echte relatie. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `35:19`
 
 ## Verwant
-[[Use it or lose it]], [[Artificial sweeteners]], [[Dopamine]], [[Cognitive load]], [[Depression]], [[Procrastination]], [[Hope]], [[Epigenetics]], [[Brain reserve]], [[ADHD]], [[Loneliness]], [[Gut microbiome]], [[Memory consolidation]], [[Negativity bias]], [[Cognitive debt]]
+[[Brain reserve]], [[Artificial sweeteners]], [[Multitasking]], [[Omega-3 fatty acids]], [[Loneliness]], [[Negativity bias]], [[Limbic system]], [[Basal ganglia]], [[Hope]], [[ADHD]], [[Social media]], [[Use it or lose it]], [[Memory consolidation]], [[Dopamine]], [[Epigenetics]]

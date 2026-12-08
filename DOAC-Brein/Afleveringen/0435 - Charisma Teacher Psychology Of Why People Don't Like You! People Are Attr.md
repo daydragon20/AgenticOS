@@ -257,3 +257,22 @@ Houpert stelt dat charisma een aanleerbare vaardigheid is en een zwaar onderscha
 
 ## Concepten
 [[Charisma]], [[Confidence]], [[First impression]], [[Body language]], [[Status]], [[Small talk]], [[Vulnerability]], [[Active listening]], [[Integrity]], [[Persuasion]], [[Narcissism]], [[Shame]], [[Trauma]], [[Public speaking]], [[Interview]], [[Negotiation]], [[Status games]], [[Dating]], [[Resilience]], [[Authenticity]], [[Empathy]], [[Humor]], [[Energy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Zakelijke afhankelijkheid van bekenden]] *(3 afl.)*
+- [[Oordelen zonder te veroordelen]] *(2 afl.)*
+- [[Stilte gebruiken]] *(3 afl.)*
+- [[Gevoelens hardop benoemen]] *(4 afl.)*
+- [[Levensnarratief met verhaalboog]] *(3 afl.)*
+- [[Dienen zonder verwachting]] *(3 afl.)*
+- [[Vragen om opslag]] *(3 afl.)*
+- [[Bewering los van bron]] *(3 afl.)*
+- [[Doel met intentie delen]] *(3 afl.)*
+- [[Misleidende marketing]] *(2 afl.)*
+- [[Aannemen dat de ander meer weet]] *(2 afl.)*
+- [[Mantra bij tegenslag]] *(2 afl.)*
+- [[Rustiger bewegen]] *(2 afl.)*
+- [[Kleine leugens slijten vertrouwen]] *(2 afl.)*
+- [[Waarheid met liefde vertellen]] *(2 afl.)*
+- [[Franchise of nooit-verkopen-vraag]] *(2 afl.)*
+- [[Ruimte innemen met gebaren]] *(2 afl.)*

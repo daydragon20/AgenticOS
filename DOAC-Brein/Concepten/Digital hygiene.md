@@ -22,4 +22,4 @@ afleveringen: 1
 - **Digitale hygiëne: omgekeerde neurowetenschap**: Verlaag de stimulatie: zet de telefoon in grijstinten en meldingen uit. → Verhoog de wrijving: telefoon uit zicht of in een lockbox; geen eindeloze feeds. → Verhoog de verzadiging: leer iets nieuws en zie echte mensen. → Kies lange boven korte content. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `44:03`
 
 ## Verwant
-[[Dopamine]], [[Brain break]], [[Focus sprint]], [[Neuroplasticity]], [[Switch cost]], [[Social connection]], [[Default settings]], [[Attentional residue]], [[Grayscale]], [[Chronotype]], [[Variable reward]], [[Cognitive bias]], [[Emotional avoidance]], [[Strategic automaticity]], [[Insight]]
+[[Multitasking]], [[Most important tasks]], [[Rumination]], [[Social connection]], [[Default settings]], [[Chronotype]], [[Grayscale]], [[Parkinson's law]], [[VIP notifications]], [[Cognitive bias]], [[Meaning of life]], [[Short-form content]], [[Neuroplasticity]], [[Emotional avoidance]], [[Insight]]

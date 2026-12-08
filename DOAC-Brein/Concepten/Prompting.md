@@ -18,4 +18,4 @@ afleveringen: 1
 - **AI in een rol laten spelen**: Plak je argument in de AI → Laat de AI de rol van criticus nemen en je argument tegenspreken → Laat de AI vervolgens je kant versterken → Kies een specifieke rol (bijv. historicus van technologie) om je argument te laten analyseren — [[0417 - Reid Hoffman, LinkedIn Founder It’s Time To Quit Your Job When You Feel T]] `1:53:39`
 
 ## Verwant
-[[Reference check]], [[Blitzscaling]], [[Plan ABZ]], [[Friendship]], [[General purpose technology]], [[Meaning]], [[Career]], [[Networking]], [[Relationship]], [[Pivot]], [[Co-founder]], [[Contrarian bet]], [[Culture]], [[Leadership]], [[Marriage counseling]]
+[[Compound interest]], [[Parenting]], [[Career]], [[Meaning]], [[Politics]], [[Critical mass]], [[Pitching]], [[Leadership]], [[Self-awareness]], [[Soft assets]], [[Contrarian bet]], [[Character]], [[Infinite learner]], [[Blitzscaling]], [[Tour of duty]]

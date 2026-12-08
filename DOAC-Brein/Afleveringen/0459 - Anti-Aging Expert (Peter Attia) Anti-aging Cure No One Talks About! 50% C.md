@@ -242,3 +242,17 @@ Attia legt uit dat achteruitgang onvermijdelijk is maar het tempo grotendeels bi
 
 ## Concepten
 [[Marginal decade]], [[Centenarian decathlon]], [[Healthspan]], [[Physiologic headroom]], [[VO2 max]], [[Zone 2]], [[Muscle mass]], [[Strength training]], [[Power]], [[Grip strength]], [[Bone density]], [[Osteoporosis]], [[Estrogen]], [[Testosterone]], [[Aromatization]], [[Sleep]], [[Insulin resistance]], [[Visceral fat]], [[Fuel partitioning]], [[Intermittent fasting]], [[Alcohol]], [[Protein]], [[Electrolytes]], [[Dynamic neuromuscular stabilization]], [[Injury prevention]], [[Heart rate recovery]], [[Dunning-Kruger effect]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Basis weekbeweging]] *(16 afl.)*
+- [[Slaap als eerste prioriteit]] *(22 afl.)*
+- [[Alcohol minimaliseren of laten]] *(14 afl.)*
+- [[Dagelijkse eiwit- en vezeldoelen]] *(9 afl.)*
+- [[Ademwerk tegen hypervigilantie]] *(6 afl.)*
+- [[Zone 2 en sprints]] *(5 afl.)*
+- [[Zwaar, krachtig en uit de benen]] *(5 afl.)*
+- [[Wat insulineresistentie veroorzaakt]] *(4 afl.)*
+- [[Evenwicht en loopstijl trainen]] *(3 afl.)*
+- [[VO2 max meten en trainen]] *(3 afl.)*
+- [[Kies wat je tien jaar volhoudt]] *(2 afl.)*
+- [[Complotten zonder bewijs afwijzen]] *(2 afl.)*

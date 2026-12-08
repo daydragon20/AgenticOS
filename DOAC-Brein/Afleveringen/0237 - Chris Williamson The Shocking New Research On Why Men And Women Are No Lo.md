@@ -228,3 +228,19 @@ Williamson laat zien dat de drijfveer achter veel succes angst voor tekortschiet
 
 ## Concepten
 [[Imposter syndrome]], [[Self-confidence]], [[Discipline]], [[Motivation]], [[Habit formation]], [[Self-trust]], [[Fear of failure]], [[Status]], [[Loneliness]], [[Authenticity]], [[Dating apps]], [[Hypergamy]], [[Mating market]], [[Tall girl problem]], [[Fertility window]], [[Male sedation hypothesis]], [[Young male syndrome]], [[Regret]], [[Opportunity cost]], [[Anxiety cost]], [[Trade-offs]], [[Embodiment]], [[Social skills]], [[Morning routine]], [[Learning by teaching]], [[Shame]], [[Pornography]], [[Gender differences]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Elke dag zelfde opstaantijd]] *(9 afl.)*
+- [[Telefoon buiten de slaapkamer]] *(7 afl.)*
+- [[Kleine beloftes aan jezelf]] *(7 afl.)*
+- [[Bewijs boven positief denken]] *(4 afl.)*
+- [[Spijt als beslisvraag]] *(2 afl.)*
+- [[Giftige drijfveren en faken]] *(3 afl.)*
+- [[Open over porno met partner]] *(3 afl.)*
+- [[Discipline boven motivatie]] *(3 afl.)*
+- [[Gemak en swipen helpen niet]] *(3 afl.)*
+- [[Negatieve verwachting zet op mislukking]] *(2 afl.)*
+- [[Nooit twee keer missen]] *(2 afl.)*
+- [[Toekomstige spijt voorspellen]] *(2 afl.)*
+- [[Ochtendfundament met weinig moeite]] *(2 afl.)*
+- [[Geheimhouden en moralisme]] *(2 afl.)*

@@ -158,3 +158,13 @@ Hinton houdt vol dat AI naast misbruik door mensen ook een existentieel risico v
 
 ## Concepten
 [[Artificial intelligence]], [[Neural network]], [[Superintelligence]], [[Existential risk]], [[AI safety]], [[AI regulation]], [[Cyber attack]], [[Phishing]], [[Echo chamber]], [[Lethal autonomous weapons]], [[Job displacement]], [[Universal basic income]], [[Wealth inequality]], [[Knowledge distillation]], [[Digital vs analog intelligence]], [[Consciousness]], [[Subjective experience]], [[Emotion]], [[Capitalism]], [[Intuition]], [[Work-life balance]], [[Purpose]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezinstijd bewust inplannen]] *(9 afl.)*
+- [[Soorten AI-risico]] *(7 afl.)*
+- [[Intuitie volgen]] *(6 afl.)*
+- [[Menselijke controle over AI]] *(3 afl.)*
+- [[Zakelijke vriendschappen met voorzichtigheid]] *(2 afl.)*
+- [[Overheid dwingt AI-veiligheid af]] *(3 afl.)*
+- [[Deepfake-scams herkennen]] *(2 afl.)*
+- [[Spreiden en beleggen, niet alleen sparen]] *(2 afl.)*

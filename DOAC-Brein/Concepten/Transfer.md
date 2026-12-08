@@ -19,4 +19,4 @@ afleveringen: 1
 - Studie aan de US Air Force Academy (ca. 10.000 studenten, willekeurig toegewezen aan docenten): docenten wiens studenten het best scoorden voor hun eigen toets, hadden studenten die in vervolgvakken onderpresteerden; docenten met lagere beoordelingen hadden studenten die later beter presteerden. — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `45:27`
 
 ## Verwant
-[[Desirable difficulties]], [[Zeigarnik effect]], [[Task switching]], [[Generation effect]], [[Match quality]], [[Creativity]], [[Forecasting]], [[Lifelong learning]], [[Self-regulated learning]], [[Constraints]], [[Hot streak]], [[Einstellung effect]], [[Hypercorrection effect]], [[ADHD]], [[Prioritization]]
+[[Zeigarnik effect]], [[Generation effect]], [[Constraints]], [[Match quality]], [[Task switching]], [[Grit]], [[Geluk]], [[Career development]], [[Openness to experience]], [[Prioritization]], [[Desirable difficulties]], [[Forecasting]], [[Product-market fit]], [[ADHD]], [[Kind and wicked learning environments]]

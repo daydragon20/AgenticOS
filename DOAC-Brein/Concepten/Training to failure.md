@@ -22,4 +22,4 @@ afleveringen: 2
 - Mensen die 'tot falen' trainen laten in werkelijkheid vaak 2-3 herhalingen over; voor isolatie- en machineoefeningen en lichtere gewichten kun je gerust tot falen gaan, bij zware compoundlifts (squat, deadlift, bankdrukken) liever 1-2 reps in reserve. — [[0505 - Fat Burning Expert The Real Reason You Can’t Lose Weight! PCOS, Menopause]] `2:00:02`
 
 ## Verwant
-[[Protein]], [[Hypertrophy]], [[Creatine]], [[Calorie deficit]], [[Sarcopenia]], [[Training frequency]], [[Food dye]], [[Sugar]], [[Body fat]], [[Mobility]], [[Joint stability]], [[Grip strength]], [[Brain health]], [[Training volume]], [[Progressive overload]]
+[[Creatine]], [[Protein]], [[Hypertrophy]], [[Thoracic spine]], [[Melatonin]], [[Hip abduction]], [[Discipline]], [[Flexibility]], [[Brain health]], [[Calorie deficit]], [[Testosterone replacement therapy]], [[Sleep consistency]], [[Training volume]], [[Grip strength]], [[Mobility]]

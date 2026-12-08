@@ -16,4 +16,4 @@ afleveringen: 1
 - Wil je dat mensen als eigenaar handelen, maak ze dan eigenaar. BrewDog gaf bijna 100 miljoen pond eigen aandelen weg (ongeveer 120.000 pond per salarisdragend teamlid over vier jaar) en deelt 50 procent van de winst van elke bar met het team. — [[0157 - Brewdog Founder The Untold Story Of One Britain’s Fastest Growing Compani]] `46:10`
 
 ## Verwant
-[[Bezos philosophy]], [[Breathwork]], [[Vulnerability]], [[Autism]], [[Company culture]], [[Brand building]], [[Team building]], [[Negotiation]], [[Childhood trauma]], [[Leadership]], [[Diversity]], [[Loneliness]], [[Marketing]], [[Stockdale paradox]], [[Sustainability]]
+[[Accountability]], [[Crowdfunding]], [[Stockdale paradox]], [[Motivation]], [[Politics]], [[Leadership]], [[Self-awareness]], [[Loneliness]], [[Imposter syndrome]], [[Strategy]], [[Finance]], [[Vulnerability]], [[Burnout]], [[Bezos philosophy]], [[Product-market fit]]

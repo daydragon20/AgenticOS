@@ -214,3 +214,17 @@ Dalio ziet vijf krachten (schulden en geld, interne politieke strijd, geopolitie
 
 ## Concepten
 [[Big debt cycle]], [[Wealth gap]], [[World order]], [[Geopolitics]], [[Technology war]], [[Capital markets]], [[Radical open-mindedness]], [[Pain plus reflection]], [[Principles]], [[Transcendental meditation]], [[Subconscious mind]], [[Diversification]], [[Leverage]], [[Idea meritocracy]], [[Radical transparency]], [[Company culture]], [[Hiring]], [[Meaningful work]], [[Community]], [[Second-order consequences]], [[Artificial intelligence]], [[Universal basic income]], [[Spirituality]], [[Geographic flexibility]], [[Autocracy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Meditatietechnieken in de praktijk]] *(8 afl.)*
+- [[Passie en geld combineren]] *(3 afl.)*
+- [[Gemeenschap om je heen]] *(3 afl.)*
+- [[Kies bewust de les uit pijn]] *(3 afl.)*
+- [[Open en eerlijke cultuur bouwen]] *(2 afl.)*
+- [[Status weggeven en leveragen]] *(2 afl.)*
+- [[Starter kiest leerkansen]] *(2 afl.)*
+- [[Levenscyclus en seizoen kennen]] *(2 afl.)*
+- [[Transcendentale meditatie leren]] *(2 afl.)*
+- [[Breed en eclectisch lezen]] *(2 afl.)*
+- [[De grote cyclus]] *(2 afl.)*
+- [[Grootmachtconflict en signaalwerking]] *(2 afl.)*

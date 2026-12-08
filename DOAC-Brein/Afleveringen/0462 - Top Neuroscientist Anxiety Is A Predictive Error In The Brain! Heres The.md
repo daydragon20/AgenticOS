@@ -215,3 +215,18 @@ Je brein reageert niet op de wereld maar voorspelt: het bereidt acties voor op b
 
 ## Concepten
 [[Predictive brain]], [[Prediction error]], [[Body budget]], [[Allostasis]], [[Emotion]], [[Mood]], [[Trauma]], [[Cultural inheritance]], [[Social contagion]], [[Agency]], [[Anxiety]], [[Depression]], [[Chronic pain]], [[Stress]], [[Inflammation]], [[Sleep]], [[Circadian rhythm]], [[Exposure therapy]], [[Social support]], [[Dopamine]], [[Serotonin]], [[Interval training]], [[Essentialism]], [[Identity]], [[Hormonal contraception]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gevarieerde mix van beweging]] *(10 afl.)*
+- [[Sociale media beperken als suiker]] *(10 afl.)*
+- [[Kleine doses blootstelling]] *(6 afl.)*
+- [[Kind eigen wil laten volgen]] *(4 afl.)*
+- [[Hartig ontbijt]] *(3 afl.)*
+- [[Zwakste pijler eerst]] *(4 afl.)*
+- [[Verantwoordelijkheid is geen schuld]] *(3 afl.)*
+- [[Geen ongevraagd advies]] *(3 afl.)*
+- [[Geduldig in kleine stappen]] *(3 afl.)*
+- [[Los van het verleden]] *(2 afl.)*
+- [[Empathie voor oplossen]] *(2 afl.)*
+- [[Angst herduiden als vastberadenheid]] *(2 afl.)*
+- [[Pil en peptiden met arts bespreken]] *(2 afl.)*

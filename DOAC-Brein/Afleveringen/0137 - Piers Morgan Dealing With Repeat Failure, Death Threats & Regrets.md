@@ -165,3 +165,16 @@ Morgan pleit voor mentale weerbaarheid en doorzettingsvermogen ("keep pounding")
 
 ## Concepten
 [[Resilience]], [[Mental health]], [[Mental illness]], [[Anxiety]], [[Self-pity]], [[Perspective]], [[Grief]], [[Social media]], [[Cancel culture]], [[Free speech]], [[Echo chamber]], [[Self-confidence]], [[Risk taking]], [[Failure]], [[Personal brand]], [[Self-awareness]], [[Bullying]], [[Long COVID]], [[Resetting]], [[Parenting]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezondheid niet voor lief nemen]] *(4 afl.)*
+- [[Back yourself]] *(4 afl.)*
+- [[Leer van falen, niet persoonlijk]] *(4 afl.)*
+- [[Mentale gezondheid als spectrum]] *(3 afl.)*
+- [[Tegenspraak zoeken]] *(2 afl.)*
+- [[Overbelasting en FOMO]] *(3 afl.)*
+- [[Overlabelen en zelfdiagnose]] *(2 afl.)*
+- [[Empathie voor oplossen]] *(2 afl.)*
+- [[Levensstress versus ziekte]] *(2 afl.)*
+- [[Vooruit blijven bewegen]] *(2 afl.)*
+- [[Echokamer door algoritmes]] *(2 afl.)*

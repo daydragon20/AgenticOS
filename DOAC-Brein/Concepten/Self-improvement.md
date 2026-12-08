@@ -17,4 +17,4 @@ afleveringen: 3
 - Een goede 'bootcamp' voor mannen: humor, houding (rechtop staan), manieren (deur openhouden), sporten, geld verdienen en conflictoplossing. — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `1:39:32`
 
 ## Verwant
-[[Alcohol]], [[Loneliness]], [[Dating]], [[Parenting]], [[Pornography]], [[Resilience]], [[Relationships]], [[Networking]], [[Marriage]], [[Listening]], [[Therapy]], [[Communication]], [[Politics]], [[Conflict resolution]], [[Male role model]]
+[[Parenting]], [[Loneliness]], [[Relationships]], [[Dating]], [[Alcohol]], [[Resilience]], [[Pornography]], [[Listening]], [[Politics]], [[Marriage]], [[Conflict resolution]], [[Therapy]], [[Networking]], [[Communication]], [[Attraction]]

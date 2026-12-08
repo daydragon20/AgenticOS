@@ -18,4 +18,4 @@ afleveringen: 2
 - Ademfrequentie, HRV en slaapkwaliteit hangen samen maar zijn onafhankelijke variabelen. Een studie bij eerstejaarsstudenten vond dat elke extra ademhaling per minuut gepaard ging met 25 procent meer kans op matige tot hoge stress, terwijl dat niet in HRV of slaap-maten zichtbaar was. — [[0328 - The Muscle Growth Doctor The Anti-Ageing Cure No One Is Talking About!, E]] `1:25:14`
 
 ## Verwant
-[[Longevity]], [[Heart rate variability]], [[Recovery]], [[Sleep]], [[Sleep consistency]], [[Supplements]], [[Dopamine]], [[Breathwork]], [[Alcohol]], [[Team]], [[Athlete endorsement]], [[Productivity]], [[Customer feedback]], [[Behavior change]], [[Company culture]]
+[[Sleep consistency]], [[Heart rate variability]], [[Recovery]], [[Sleep]], [[Longevity]], [[REM sleep]], [[Meditation]], [[Fear of failure]], [[Sauna]], [[Stress]], [[Strain]], [[Athlete endorsement]], [[Motivation]], [[Autonomic nervous system]], [[Competition]]

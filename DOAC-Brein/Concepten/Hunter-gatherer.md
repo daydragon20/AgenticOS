@@ -21,4 +21,4 @@ afleveringen: 2
 - Rond 3500 v.Chr. ontstaan opeens gelijktijdig beschavingen in Sumer, Egypte, de Indusvallei en Caral-Supe (Peru, circa 5.500 jaar oud, piramides, aardbevingsbestendig met stenen in textielzakken, zonder landbouwbasis). Volgens Hancock wijst die gelijktijdigheid op een gedeelde oorsprong. ⚠️ — [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]] `25:57`
 
 ## Verwant
-[[Menstrual cycle]], [[Dieting]], [[Visceral fat]], [[Autoimmune disease]], [[Mismatch disease]], [[Dis-evolution]], [[Body fat]], [[Insulin resistance]], [[Paleo fantasy]], [[Physical activity]], [[Bone density]], [[Myopia]], [[Nasal breathing]], [[Chronic stress]], [[Sedentary behaviour]]
+[[Chronic stress]], [[Osteoporosis]], [[Hygiene hypothesis]], [[Sedentary behaviour]], [[Puberty]], [[Starvation response]], [[Physical activity]], [[Bone density]], [[Myopia]], [[Sleep apnea]], [[Insulin resistance]], [[Energy balance]], [[Allergy]], [[Dieting]], [[Paleo fantasy]]

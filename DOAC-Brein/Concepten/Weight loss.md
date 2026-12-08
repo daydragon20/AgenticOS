@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 8
 ---
 # Weight loss
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 8 aflevering(en).*
 
 ## Hoe gasten het zien
 - Afvallen komt volgens James neer op energiebalans, niet op toxines of een wondermethode. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]]
@@ -13,6 +13,7 @@ afleveringen: 7
 - Zij verloor ongeveer 35 kilo in 2020 door werk te laten vallen, 2 tot 2,5 uur per dag te trainen, hoog eiwit zelf te koken en emotioneel werk. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]]
 - Voeding doet ongeveer 80% van het werk, beweging ongeveer 20% (heuristiek). — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]]
 - Volgens Ede hangt vetverlies af van lage insuline: zonder lage insuline verbrand je geen vet. — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]]
+- GLP-1-medicatie als dichtstbijzijnde 'shortcut'; zonder leefstijlverandering komt het gewicht terug. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]]
 
 ## Advies
 - **Begin met het principe, niet met een methode: eet iets minder dan je verbrandt.** — Alle diëten zijn verpakkingen van het calorietekort; het principe leren maakt je onafhankelijk. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `31:54`
@@ -26,6 +27,7 @@ afleveringen: 7
 - **Zoek een motivatie groter dan jezelf als gewichtsverlies telkens mislukt.** — Na 20 mislukte pogingen werkte het pas met die motivatie. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `58:31`
 - **Luister naar je innerlijke gevoel ook als je team het afraadt.** — Haar team adviseerde zijn miljoenenniche te behouden, maar ze wist dat ze ongezond at. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:00:02`
 - **Pak afvallen vooral via je dieet aan en gebruik beweging als aanvulling.** — Dieet bepaalt ongeveer 80% van het effect en is makkelijker vol te houden dan wegtrainen. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:08:07`
+- **Pas leefstijl aan terwijl je GLP-1 gebruikt, zodat je het gewicht behoudt na stoppen.** — Het middel verschuift de balans maar vervangt geen gedrag. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `1:02:18`
 
 ## Inzichten
 - Eenheidsplannen laten mensen falen en zichzelf de schuld geven, terwijl het plan niet bij hen paste; veel mensen gaven hun ambities op door verkeerd advies. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `29:21`
@@ -57,10 +59,14 @@ afleveringen: 7
 - Een veelgemaakte fout bij afvallen is 'perfect of mislukt': een cheeseburger maakt je dieet niet kapot en kan zelfs herstel helpen. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:03:31`
 - Afvallen is ongeveer 80% voeding en 20% beweging. Door de 'constrained energy hypothesis' (Pontzer) compenseert het lichaam extra beweging; en een donut van 300 kcal eet je in 5 seconden, terwijl je gemiddeld 100-150 kcal per mijl verbrandt, dus je kunt een slecht dieet niet wegtrainen. — [[0384 - The Muscle Building Expert “Creatine Loading Is a Waste Of Time!”, They’r]] `1:07:06`
 - Je kunt geen vet verbranden als insuline te hoog is; als je niet in ketose bent, ziet het brein de lichaamsvetvoorraad niet als beschikbare energie en blijft het om koolhydraten vragen. Vetverlies hangt dus aan insuline, niet alleen aan calorieën. ⚠️ — [[0429 - Keto Diet Specialist What The Keto Diet Is Really Doing To Your Body! Can]] `1:29:14`
+- Tatem gebruikt zelf alleen een lage dosis tirzepatide: hij woog ± 240 lb, powerliftte en kreeg last van trappen lopen, dus koos hij voor langer leven en afvallen. Andere peptiden gebruikt hij niet omdat er geen legaal kader is en hij een voorbeeld wil zijn. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `34:16`
+- Obesitas ligt in de VS tussen 40 en 70% afhankelijk van de BMI-grens; 'groenten eten en sporten' werkt voor de bevolking niet, door voedselwoestijnen en calorierijk maar voedingsarm voedsel. Patiënten met obesitas kunnen tegelijk eiwittekort hebben, waardoor het bindweefsel papierdun is. ⚠️ — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `46:11`
+- Tesamorelin is commercieel beschikbaar, stimuleert groeihormoon en is uniek goed in het wegnemen van buik- en viscerraal vet; bij stoppen komt het vet terug als de leefstijl niet verandert. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `51:51`
+- Na stoppen met GLP-1 komt het gewicht terug als je niets anders verandert. Met leefstijlverandering komt een deel terug; mogelijk kun je met een veel lagere dosis het gewicht behouden. — [[0573 - Why Are Peptides Suddenly Everywhere The FDA Ban That Backfired]] `1:02:18`
 
 ## Protocollen
 - **Afvallen met het principe**: Schat je dagelijkse energieverbruik. → Eet ongeveer 15 procent minder. → Stel een eiwitdoel. → Werkt het niet, dan zit je nog te hoog; word je zwaarder, dan heb je het gemist. → Leer begrijpen hoe het werkt zodat je coach overbodig wordt. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]] `31:54`
 - **Rebels gezondheidsjaar 2020**: Kies 2020 als het jaar van gezondheid en neem geen werk aan. → Maak het publiek op Instagram voor verantwoording. → Bel elke twee weken een arts die emoties en lichaam koppelt en verwerk emoties. → Train 2 tot 2,5 uur per dag. → Kook zelf en eet hoog-eiwit. — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:02:06`
 
 ## Verwant
-[[Sleep]], [[Insulin]], [[Protein]], [[Intermittent fasting]], [[Dopamine]], [[Anxiety]], [[Strength training]], [[Aging]], [[Inflammation]], [[Gut microbiome]], [[Ultra-processed food]], [[Circadian rhythm]], [[Progressive overload]], [[Longevity]], [[Recovery]]
+[[Sleep]], [[Insulin]], [[Protein]], [[Circadian rhythm]], [[Intermittent fasting]], [[Anxiety]], [[Dopamine]], [[Inflammation]], [[Aging]], [[Strength training]], [[Gut microbiome]], [[Ultra-processed food]], [[Creatine]], [[Testosterone]], [[Progressive overload]]

@@ -15,4 +15,4 @@ afleveringen: 2
 - Er is een omgekeerde loonkloof onder 16-24 jarigen: jonge mannen verdienen 10% minder in voltijd dan vrouwen, en hun werkloosheid is bijna twee keer zo hoog. De kloof kantelt rond 30 wanneer vrouwen kinderen krijgen en de zorglast dragen. ⚠️ — [[0457 - Masculinity Debate Are Dating Apps Creating A Generation Of Incels! Lonel]] `26:34`
 
 ## Verwant
-[[Listening]], [[Communication]], [[Resilience]], [[Kindness]], [[Love language]], [[Sales]], [[Company culture]], [[Persuasion]], [[Relationship]], [[Leadership]], [[Independence]], [[Core values]], [[Difficult decisions]], [[Work-life balance]], [[Ambition]]
+[[Listening]], [[Kindness]], [[Resilience]], [[Communication]], [[Independence]], [[Leadership]], [[Candor]], [[Equality]], [[Feminism]], [[Work-life balance]], [[Rejection]], [[Management]], [[Entrepreneurship]], [[Sales]], [[Love language]]

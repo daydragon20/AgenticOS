@@ -18,4 +18,4 @@ afleveringen: 1
 - Fytonciden van bomen (Japans onderzoek in hinoki-cipressenbossen) verhoogden natuurlijke killercellen en hun enzymen; het effect hield ongeveer 7 dagen aan, ook bij verneveling in een hotelkamer. — [[0494 - Vitamin D Expert The Fastest Way To Dementia & The Dangerous Lie You've B]] `1:36:23`
 
 ## Verwant
-[[Cold exposure]], [[NEWSTART]], [[Forgiveness]], [[Infrared light]], [[Vitamin D]], [[Phytoncides]], [[Longevity]], [[Mitochondria]], [[Melatonin]], [[Seasonal affective disorder]], [[Oxidative stress]], [[Faith]], [[Sauna]], [[Dementia]], [[Sleep]]
+[[Melanoma]], [[Melatonin]], [[Sauna]], [[Air quality]], [[Sunlight]], [[Fever]], [[Photobiomodulation]], [[Infrared light]], [[Blue light]], [[Phytoncides]], [[Faith]], [[Mitochondria]], [[Oxidative stress]], [[Vitamin D]], [[Seasonal affective disorder]]

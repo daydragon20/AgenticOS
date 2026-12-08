@@ -26,4 +26,4 @@ afleveringen: 2
 - Na haar gewichtsverlies vreesde men dat ze minder grappig zou zijn, maar Senior Year werd in 10 dagen op ongeveer 89 miljoen Netflix-accounts bekeken; haar comedy hangt van meer af dan lichaamsbouw. Sommige mensen reageren negatief op verandering omdat het hen confronteert met hun eigen keuzes. ⚠️ — [[0348 - Rebel Wilson I Experimented With Ozempic! Childhood Trauma Was The Reason]] `1:13:33`
 
 ## Verwant
-[[Workaholism]], [[Anger]], [[Emotional communication]], [[Reputation]], [[Forgiveness]], [[Inner voice]], [[Father absence]], [[Rejection]], [[Couples therapy]], [[Self-worth]], [[Intergenerational trauma]], [[Grief]], [[Imposter syndrome]], [[Method acting]], [[Belonging]]
+[[Workaholism]], [[Inner voice]], [[Imposter syndrome]], [[Emotional communication]], [[Intergenerational trauma]], [[Anger]], [[Rejection]], [[Couples therapy]], [[Directing]], [[Method acting]], [[Reputation]], [[Fatherhood]], [[Self-worth]], [[Belonging]], [[Perfectionism]]

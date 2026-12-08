@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 13
+afleveringen: 15
 ---
 # Prefrontal cortex
 
-*Komt voor in 13 aflevering(en).*
+*Komt voor in 15 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bij sterke emotie gaat het deel voor oordeel, besluitvorming en impulsbeheersing offline. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
@@ -17,6 +17,8 @@ afleveringen: 13
 - Het voorste derde deel van het brein (frontale kwab) voor remming, oordeel en zelfbeheersing; pas rond 25 jaar volgroeid en kalmeert de emotionele hersenen. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]]
 - Sociale, bewuste hersenregio die gesprek, vertrouwen en empathie verwerkt en onbewuste aantrekking kan overrulen. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
 - Het rationele brein dat bij kinderen nog niet volgroeid is; kwetsbaar voor dopamineprikkels van porno en AI-partners. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]]
+- Hersengebied achter het voorhoofd voor plannen en uitgesteld genot. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]]
+- Hersengebied achter het voorhoofd voor executieve functies zoals impulscontrole, geheugen, planning en probleemoplossing, dat stiller wordt als de amygdala de leiding neemt. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]]
 - Gebied voor impulsbeheersing en strategie; wordt onderdrukt door vermoeidheid, stress en eerste seconden van acute stress. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
 - De 'volwassene in de kamer' die de impulsieve amygdala remt; wordt verzwakt door ontsteking. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]]
 
@@ -24,6 +26,8 @@ afleveringen: 13
 - **Schrijf een 'one page miracle': wat wil je in relaties, werk, geld en fysieke, emotionele en spirituele gezondheid.** — Het activeert de prefrontale cortex en helpt impulsieve typen. — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `01:43:21`
 - **Bescherm je brein tot je 25e en laat tieners niet vrij drinken, blowen of gamen.** — De prefrontal cortex is pas rond 25 klaar. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `07:51`
 - **Begin gewoontes met brein-voorbereiding: slaap, regelmatig eten en bescherm je frontale kwab.** — Terugval komt door slaaptekort, lage bloedsuiker, cyclus, stress, alcohol. — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `49:23`
+- **Plan moeilijke gewoonten (bijv. sportschool) de dag van tevoren.** — Op het moment zelf kiezen we meestal voor niet doen; plannen activeert de prefrontale cortex. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `59:06`
+- **Houd je telefoon buiten handbereik, zeker bij werk of studie.** — Alleen al de aanwezigheid veroorzaakt 'brain drain' en bij nabijheid grijp je erheen. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `25:45`
 
 ## Inzichten
 - Bij emotie schakelt de prefrontale cortex (oordeel, beslissingen, impulsbeheersing, planning) uit volgens neuroimagingstudies, waardoor je geen toegang meer hebt tot creativiteit en wijsheid. — [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]] `39:29`
@@ -55,6 +59,10 @@ afleveringen: 13
 - Aantrekking heeft twee fasen: een onbewuste (limbisch systeem, miljoenen jaren oud) met geur, stem en lichaam, en een bewuste fase in de prefrontale cortex. De bewuste fase kan de onbewuste biologie overrulen zodra iemand iets onaardigs zegt. — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `13:50`
 - Bij menselijke liefde werken het onbewuste striatum en de bewuste prefrontale cortex samen, plus empathie- en mentalizing-gebieden achteraan het brein (inschatten van intenties, ook om bedriegers te spotten). — [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]] `24:14`
 - AI-personages zoals Annie (Grok) activeren het limbisch systeem en kunnen de prefrontale cortex verminderen, vergelijkbaar met Vegas: gratis alcohol en knappe vrouwen verlagen het rationele denken en je geeft meer geld uit. Voor een eenzame 12-jarige met een onvolgroeide prefrontale cortex is dit extra risicovol. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `26:29`
+- Vooraf plannen activeert de prefrontale cortex voor lange termijn beloning (Sam McClure: directe beloning activeert emotiebrein); dit maakt moeilijke dingen doen mogelijk. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:00:37`
+- Bij stress triggert je amygdala de neiging om te scrollen als moderne 'nachtwacht'; de amygdala wordt chronisch geactiveerd en dempt de prefrontale cortex, waardoor impulscontrole, planning en complex denken verslechteren. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `14:23`
+- Een Munichse studie (60 deelnemers): na een 10 minuten pauze met TikTok daalde de nauwkeurigheid van prospectief geheugen van 80 naar 49 procent, terwijl Twitter- en YouTube-groepen niet significant veranderden; verklaard door dempen van de prefrontale cortex en activeren van amygdala en beloningssysteem. — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:16:30`
+- Het brein rijpt: puberteit is snelle verandering en de prefrontale cortex was tot ongeveer 25 jaar aan het myeliniseren; een recente studie van ongeveer 1000 mensen vond vijf fasen, met adolescentie tot 32, volwassenheid 33 tot 66, vroeg ouder worden 66 tot 83. ⚠️ — [[0555 - Are Short-Form Videos Destroying Your Brain The Science Behind Digital Ad]] `1:29:24`
 - In de eerste 20 tot 30 seconden van acute stress is de prefrontale cortex sterk onderdrukt; je bent als het ware hersenbeschadigd, dus niets zeggen of sturen is vaak het beste, en 's avonds laat is de prefrontale cortex al verzwakt. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `33:06`
 - Mensen die moe, gestrest of dronken zijn hebben een onderdrukte prefrontale cortex en slechtere impulscontrole: niet doen of zeggen als je moe bent. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `35:40`
 - Besluitvorming hangt af van de prefrontale cortex (de volwassene in de kamer) die de impulsieve amygdala remt; ontsteking verzwakt die controle. Het wereldwijde ultrabewerkte dieet verhoogt ontsteking en dus mogelijk impulsief, eigenbelang-gedreven gedrag. ⚠️ — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `38:15`
@@ -63,4 +71,4 @@ afleveringen: 13
 - **One page miracle**: Schrijf wat je wilt in relaties, werk, geld en fysieke, emotionele en spirituele gezondheid → Leer het uit je hoofd → Toets elke beslissing: past dit bij mijn doelen? — [[0236 - Doctor & Therapist To The Worlds Superstars Justin Bieber, Miley Cyrus &]] `01:43:21`
 
 ## Verwant
-[[Exercise]], [[Sleep]], [[Dopamine]], [[Loneliness]], [[Amygdala]], [[Cortisol]], [[Alcohol]], [[Meditation]], [[Social media]], [[Relationships]], [[Neuroplasticity]], [[Vitamin D]], [[Gratitude]], [[ADHD]], [[Omega-3]]
+[[Dopamine]], [[Exercise]], [[Sleep]], [[Loneliness]], [[Amygdala]], [[Social media]], [[Neuroplasticity]], [[ADHD]], [[Parenting]], [[Relationships]], [[Cortisol]], [[Trauma]], [[Meditation]], [[Stress]], [[Alcohol]]

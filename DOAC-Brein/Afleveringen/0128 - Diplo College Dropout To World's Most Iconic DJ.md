@@ -185,3 +185,11 @@ Diplo, een slecht presterende scholier die van school werd gestuurd, bouwde zijn
 
 ## Concepten
 [[Discipline]], [[Work ethic]], [[Uniqueness]], [[Niche market]], [[Curation]], [[Imposter syndrome]], [[Trendsetting]], [[Mental health]], [[Burnout]], [[Work-life balance]], [[Gold medal depression]], [[Fatherhood]], [[Critics]], [[Social media]], [[Team]], [[Mentorship]], [[Songwriting]], [[Resilience]], [[Exercise]], [[Relationship]], [[Gratitude]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Bewust rust nemen]] *(9 afl.)*
+- [[Omring je met supporters]] *(6 afl.)*
+- [[Ga in het unieke volledig mee]] *(2 afl.)*
+- [[Alleen vertrouwde meningen]] *(2 afl.)*
+- [[Dagelijks zweten]] *(2 afl.)*

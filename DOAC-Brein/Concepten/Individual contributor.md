@@ -13,4 +13,4 @@ afleveringen: 1
 - Een promotie weigeren kan zelfbewustzijn tonen; je hoeft niet elke volgende sport op de ladder te nemen. Meta heeft een individual contributor-pad zodat toptalent senior kan worden zonder mensen te managen. — [[0169 - VP Of Meta Running A Trillion Dollar Business With An Incurable Illness N]] `32:38`
 
 ## Verwant
-[[Inclusion]], [[Vision writing]], [[Preparation]], [[Catastrophizing]], [[Vulnerability]], [[Habit]], [[Locus of control]], [[Education]], [[Adaptability]], [[Networking]], [[Authenticity]], [[Leadership]], [[Diversity]], [[Curiosity]], [[Mentorship]]
+[[Parenting]], [[Habit]], [[Vision]], [[Mentorship]], [[Intentionality]], [[Adaptability]], [[Leadership]], [[Curiosity]], [[Workplace culture]], [[Career development]], [[Inflammation]], [[Imposter syndrome]], [[Vulnerability]], [[Personalized advertising]], [[Ethics]]

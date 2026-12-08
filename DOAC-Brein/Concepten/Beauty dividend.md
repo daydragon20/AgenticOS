@@ -13,4 +13,4 @@ afleveringen: 1
 - Schoonheidsdividend: aantrekkelijke mensen verdienen volgens hem 8% per jaar meer gedurende het leven. Mensen van 6 ft 2 zijn ongeveer 3% van de Amerikaanse bevolking maar 39% van de Fortune 500-CEO's. ⚠️ — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:15:20`
 
 ## Verwant
-[[Synchrony]], [[Observation]], [[Psychological comfort]], [[Thin-slice judgment]], [[Still face experiment]], [[Psychopathy]], [[Negotiation]], [[Leadership]], [[Nonverbal communication]], [[Handshake]], [[Comfort and discomfort]], [[Self-mastery]], [[Body language]], [[Narcissism]], [[Control of time]]
+[[Stress]], [[Synchrony]], [[Glabella furrowing]], [[Leadership]], [[Handshake]], [[Self-mastery]], [[Observation]], [[Comfort and discomfort]], [[Confidence]], [[Psychopathy]], [[Thin-slice judgment]], [[Eye contact]], [[Mirroring]], [[Height dividend]], [[Pacifying behavior]]

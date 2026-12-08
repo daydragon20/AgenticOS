@@ -236,3 +236,21 @@ Malhotra wil gezondheidszorg verschuiven van een medicijngedreven naar een leefs
 
 ## Concepten
 [[Statin]], [[LDL cholesterol]], [[Cholesterol]], [[Insulin resistance]], [[Metabolic syndrome]], [[Added sugar]], [[Ultra-processed food]], [[Heart disease]], [[Myocardial infarction]], [[Cardiac arrest]], [[Chronic inflammation]], [[Stress]], [[Meditation]], [[Breathwork]], [[Relative risk reduction]], [[Absolute risk reduction]], [[Informed consent]], [[Pharmaceutical industry]], [[Conflict of interest]], [[COVID-19 vaccine]], [[Myocarditis]], [[Exercise]], [[Mediterranean diet]], [[Social connection]], [[Loneliness]], [[Fasting]], [[Sleep]], [[Saturated fat]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Zeven tot negen uur slaap]] *(13 afl.)*
+- [[Mijd verpakt en claimvoedsel]] *(7 afl.)*
+- [[Wekelijkse bewegingsdosis]] *(9 afl.)*
+- [[Praten met wie het oneens is]] *(9 afl.)*
+- [[Mediterraan eten]] *(7 afl.)*
+- [[Dagelijkse limiet toegevoegde suiker]] *(6 afl.)*
+- [[Vijf metabole markers]] *(2 afl.)*
+- [[Vasten en dieet verstoren slaap]] *(3 afl.)*
+- [[Ademhaling bij stress]] *(4 afl.)*
+- [[Respons kiezen in plaats van reflex]] *(3 afl.)*
+- [[Vriendschap als anker]] *(3 afl.)*
+- [[Fouten openlijk erkennen]] *(3 afl.)*
+- [[Stuur op voeding en recompositie]] *(3 afl.)*
+- [[Sap telt als vrije suiker]] *(2 afl.)*
+- [[Relatief versus absoluut risico]] *(2 afl.)*
+- [[Te veel intensief sporten]] *(2 afl.)*

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 8
+afleveringen: 9
 ---
 # Control
 
-*Komt voor in 8 aflevering(en).*
+*Komt voor in 9 aflevering(en).*
 
 ## Hoe gasten het zien
 - Je vindt geen rust zolang je mensen of situaties probeert te beheersen. — [[0002 - E2 Happiness, Meditation & Weird Wins]]
@@ -37,6 +37,7 @@ afleveringen: 8
 - Een eetstoornis kan beginnen met een obsessie met beweging: bij haar startte het toen ze als thuisonderwijsleerling uren oefening moest loggen voor gym, daarna volgde restrictie van eten. — [[0224 - Lucy Hale Opens Up For The First Time About Eating Disorders, Relationshi]] `30:30`
 - De eetstoornis begon al op 13 of 14 jaar, vóór het succes. Succes veroorzaakte het niet; het zette het wel op 10 doordat haar leven onder een vergrootglas lag en ze weer controle zocht over haar uiterlijk. — [[0224 - Lucy Hale Opens Up For The First Time About Eating Disorders, Relationshi]] `37:15`
 - Je verspilt enorm veel energie met pogingen anderen te controleren; de snelste manier om je leven te sturen is stoppen anderen te willen sturen. — [[0304 - Mel Robbins Saying These 2 Words Will Fix Your Anxiety! The New Trick For]] `40:19`
+- Brown's eigen pantser als leider: perfectionisme, micromanagement en roekeloos beslissen; privé: controle, wat volgens haar angst is en onmogelijk, want je kunt het schaakbord van andermans leven niet controleren. — [[0525 - Brené Brown We're In A Spiritual Crisis! The Hidden Epidemic No One Wants]] `1:24:01`
 
 ## Verwant
-[[Authenticity]], [[Social media]], [[Happiness]], [[Hedonic adaptation]], [[Depression]], [[Mindfulness]], [[Anxiety]], [[Resilience]], [[Gratitude]], [[Forgiveness]], [[Leadership]], [[Relationships]], [[Money]], [[Expectations]], [[Purpose]]
+[[Authenticity]], [[Social media]], [[Happiness]], [[Resilience]], [[Leadership]], [[Relationships]], [[Mindfulness]], [[Anxiety]], [[Hedonic adaptation]], [[Depression]], [[Gratitude]], [[Parenting]], [[Boundaries]], [[Therapy]], [[Communication]]

@@ -20,4 +20,4 @@ afleveringen: 1
 - **Forest bathing**: Ga naar een bos zonder koptelefoon → Stop met lopen en ga liggen of zitten → Kijk naar het bladerdak en luister naar het geritsel → Wacht tot dieren tevoorschijn komen en je kleuren en details opmerkt — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `1:26:51`
 
 ## Verwant
-[[Self-fulfilling prophecy]], [[Journey vs destination]], [[Building blocks]], [[Relationship]], [[Fame]], [[Mindfulness]], [[Altruism]], [[Couples therapy]], [[Failure]], [[Panic attack]], [[Risk management]], [[Human connection]], [[Skill]], [[Education system]], [[Urban living]]
+[[Jealousy]], [[Fear of failure]], [[Independence]], [[Loss of control]], [[Education system]], [[Preventive therapy]], [[Purpose]], [[Narrative control]], [[Authenticity]], [[Mood]], [[Hedonic adaptation]], [[Self-confidence]], [[Human connection]], [[Default state]], [[Death anxiety]]

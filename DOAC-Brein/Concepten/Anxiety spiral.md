@@ -17,4 +17,4 @@ afleveringen: 1
 - De angstspiraal lijkt op een spijkerstrip (tire ripper) die je niet terug kunt rijden; eerst moet je stoppen en de strip weghalen, dat is de 'calm'-stap. Dan wordt het mogelijk om te vertrekken. — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `47:27`
 
 ## Verwant
-[[Awakening]], [[Quitting]], [[Creativity]], [[Purpose]], [[Expressive writing]], [[Trauma]], [[Career]], [[Relationship]], [[Rites of passage]], [[Forgiveness]], [[Ubuntu]], [[Socialization]], [[Amygdala]], [[Nature]], [[Near-death experience]]
+[[Career]], [[Suicide]], [[Negativity bias]], [[Expressive writing]], [[Purpose]], [[Socialization]], [[Integrity]], [[Suffering]], [[Sensory imagination]], [[Ubuntu]], [[One degree turns]], [[Trauma]], [[Nature]], [[True nature]], [[Amygdala]]

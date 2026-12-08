@@ -20,4 +20,4 @@ afleveringen: 1
 - Roger Federer (veel sporten, later gespecialiseerd) is het typische pad van topsporters; Tiger Woods (extreem vroege specialisatie) is de uitzondering. Serena Williams deed als kind ook balletjes, atletiek, gymnastiek en taekwondo. Golf is een uitzonderlijk slecht model voor de meeste dingen die mensen willen leren (kind omgeving). — [[0381 - David Epstein 10,000 Hours Is A Lie! The Morning Habit That’s Secretly Ru]] `1:06:09`
 
 ## Verwant
-[[Desirable difficulties]], [[Zeigarnik effect]], [[Task switching]], [[Generation effect]], [[Match quality]], [[Creativity]], [[Forecasting]], [[Lifelong learning]], [[Self-regulated learning]], [[Constraints]], [[Hot streak]], [[Einstellung effect]], [[Hypercorrection effect]], [[ADHD]], [[Prioritization]]
+[[Zeigarnik effect]], [[Generation effect]], [[Constraints]], [[Match quality]], [[Task switching]], [[Grit]], [[Geluk]], [[Career development]], [[Transfer]], [[Openness to experience]], [[Prioritization]], [[Desirable difficulties]], [[Forecasting]], [[Product-market fit]], [[ADHD]]

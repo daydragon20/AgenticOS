@@ -189,3 +189,16 @@ Five Guys bouwde een Europees merk zonder reclame, door te focussen op één pro
 
 ## Concepten
 [[Focus]], [[Word of mouth]], [[Customization]], [[Freshness]], [[Company culture]], [[Hiring]], [[Negative selling]], [[Firing]], [[Mystery shopping]], [[Incentive compensation]], [[Joint venture]], [[Long-term thinking]], [[Operational leadership]], [[Vulnerability]], [[Circle of control]], [[Shadow self]], [[Self-awareness]], [[Therapy]], [[Divorce]], [[Feedback culture]], [[Technology in service]], [[Delivery]], [[Internal promotion]], [[Location strategy]], [[Emotional connection]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Focus op wat je kunt controleren]] *(5 afl.)*
+- [[Dagelijks blijven verschijnen]] *(3 afl.)*
+- [[Snel afscheid van wie niet past]] *(3 afl.)*
+- [[Fouten openlijk erkennen]] *(3 afl.)*
+- [[Vaste gesprekken met medewerkers]] *(3 afl.)*
+- [[Vraag naar liefdestaal]] *(3 afl.)*
+- [[Waardenlijsten als kompas]] *(2 afl.)*
+- [[Aannemen op cultuurfit]] *(2 afl.)*
+- [[Investeren in opleiding]] *(2 afl.)*
+- [[Controleerbaar versus niet controleerbaar]] *(2 afl.)*
+- [[Werk als zelfbedrog]] *(2 afl.)*

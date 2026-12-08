@@ -206,3 +206,18 @@ Vrouwen krijgen te weinig goede zorg voor hormonen, menopauze en seksuele gezond
 
 ## Concepten
 [[Hormone therapy]], [[Menopause]], [[Perimenopause]], [[Testosterone]], [[Estrogen]], [[Progesterone]], [[Genitourinary syndrome of menopause]], [[Vaginal estrogen]], [[Urinary tract infection]], [[Vaginal microbiome]], [[Hormonal contraception]], [[GLP-1]], [[Clitoris]], [[Orgasm gap]], [[Pelvic floor]], [[Libido]], [[Sexual pain]], [[Responsive desire]], [[Communication]], [[Pornography]], [[Sex therapy]], [[Women's Health Initiative]], [[Informed consent]], [[Shared decision-making]], [[Sex recession]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerlijk praten over seks]] *(12 afl.)*
+- [[Professionele hulp bij seksuele problemen]] *(7 afl.)*
+- [[Hormoontherapie vroeg bespreken]] *(6 afl.)*
+- [[Clitorale stimulatie centraal]] *(3 afl.)*
+- [[Vaginaal estrogeen bij klachten]] *(4 afl.)*
+- [[Behandelstappen bij klachten]] *(2 afl.)*
+- [[Vrouw eerst laten komen]] *(2 afl.)*
+- [[Medicatie en seksuele bijwerkingen]] *(2 afl.)*
+- [[Partner meenemen naar consult]] *(2 afl.)*
+- [[Pijn bij seks onderzoeken]] *(2 afl.)*
+- [[Gevaarlijke en verborgen patronen]] *(2 afl.)*
+- [[Libidoverlies uitzoeken]] *(2 afl.)*
+- [[Seks of tijd voor elkaar plannen]] *(2 afl.)*

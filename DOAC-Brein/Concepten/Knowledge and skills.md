@@ -18,4 +18,4 @@ afleveringen: 1
 - Steven's vijf emmers (kennis, vaardigheden, netwerk, middelen, reputatie): kennis en vaardigheden zijn niet af te nemen en het leven brengt je terug naar dat niveau; Sinek bevestigt dat. — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:48:07`
 
 ## Verwant
-[[Money and happiness]], [[Friendship]], [[Purpose]], [[Gratitude]], [[Fear of failure]], [[Authenticity]], [[Universal basic income]], [[Hypergrowth]], [[Leadership]], [[Innovation]], [[Mentorship]], [[Loneliness]], [[Work-life balance]], [[Infinite game]], [[Human skills]]
+[[Fear of failure]], [[Emotional awareness]], [[Mentorship]], [[Self-love]], [[Leadership]], [[Innovation]], [[Loneliness]], [[Human skills]], [[Purpose]], [[Wabi-sabi]], [[Work-life balance]], [[Authenticity]], [[Brand]], [[Active listening]], [[Infinite game]]

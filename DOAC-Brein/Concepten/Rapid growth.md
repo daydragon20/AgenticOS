@@ -17,4 +17,4 @@ afleveringen: 1
 - Ondernemers die snel een product laten groeien zijn niet automatisch goed in het leiden van een groot bedrijf; dat zijn heel verschillende vaardigheden. — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `2:02:35`
 
 ## Verwant
-[[Tariff]], [[Specialization of labor]], [[Recession]], [[Contentment]], [[Independence]], [[Housing]], [[Debt]], [[Regret]], [[Compound interest]], [[Social comparison]], [[Parenting]], [[Status]], [[Risk]], [[Cryptocurrency]], [[Artificial intelligence]]
+[[Compound interest]], [[Parenting]], [[Status]], [[Independence]], [[Cryptocurrency]], [[Housing]], [[Social comparison]], [[Tariff]], [[Savings]], [[Specialization of labor]], [[Index fund]], [[Recession]], [[Contentment]], [[Margin of safety]], [[Artificial intelligence]]

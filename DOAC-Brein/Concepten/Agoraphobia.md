@@ -20,4 +20,4 @@ afleveringen: 1
 - **Blootstelling aan een angst**: Doe een probleemanalyse en vind de kernangst (bijvoorbeeld lift) → Kijk eerst naar afbeeldingen en stel je afstand voor → Zoek de afstand waar de persoon het net aankan → Blijf kijken, vermijd niet → Ga een voet verder en wacht tot de angst afneemt — [[0301 - Doctor Jordan Peterson The NUMBER ONE Reason For Divorce! & The One Small]] `16:38`
 
 ## Verwant
-[[Attachment style]], [[Responsibility]], [[Free association]], [[Education]], [[Meaning]], [[Trauma]], [[Carrière & werk]], [[Small steps]], [[Evil]], [[Listening in business]], [[Marriage]], [[Neuroticism]], [[Collaborative empiricism]], [[Self-consciousness]], [[Bullying]]
+[[Exposure therapy]], [[Meaning]], [[Small steps]], [[Attachment style]], [[Honesty]], [[Free association]], [[Bullying]], [[Marriage]], [[Responsibility]], [[Active listening]], [[Trauma]], [[Carrière & werk]], [[Conflict resolution]], [[Identity]], [[Collaborative empiricism]]

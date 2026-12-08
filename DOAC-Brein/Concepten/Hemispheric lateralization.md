@@ -19,4 +19,4 @@ afleveringen: 1
 - **Spiegelschrift van je naam**: Schrijf je voornaam zoals je normaal tekent → Zet het schrijfpunt links van je handtekening → Schrijf je naam in spiegelbeeld, achterstevoren; neem alle tijd en mag opnieuw → Voel de ritme van je hand in de omgekeerde richting → Gebruik evt. pen en papier voor meer tactiele toegang tot het rechterbrein — [[0418 - Dr. Martha Beck (Oprah's Life Coach) I Nearly Died, So I Stopped Lying! W]] `34:17`
 
 ## Verwant
-[[Awakening]], [[Quitting]], [[Creativity]], [[Purpose]], [[Expressive writing]], [[Trauma]], [[Career]], [[Relationship]], [[Rites of passage]], [[Forgiveness]], [[Ubuntu]], [[Socialization]], [[Amygdala]], [[Nature]], [[Near-death experience]]
+[[Career]], [[Suicide]], [[Negativity bias]], [[Expressive writing]], [[Purpose]], [[Socialization]], [[Integrity]], [[Suffering]], [[Sensory imagination]], [[Ubuntu]], [[One degree turns]], [[Trauma]], [[Nature]], [[True nature]], [[Amygdala]]

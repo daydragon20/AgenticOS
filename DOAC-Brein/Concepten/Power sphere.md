@@ -16,4 +16,4 @@ afleveringen: 1
 - Executive presence is eenvoudig: vocale plus fysieke presence. Wie gebaren onder de power sphere houdt (T-rex-armen, ellebogen tegen de zij) speelt klein; breed binnen de sphere gebaren geeft fysieke presence. — [[0449 - The Public Speaking Expert This Speaking Mistake Makes People Ignore You!]] `1:06:36`
 
 ## Verwant
-[[Yes and technique]], [[Storytelling]], [[Filler words]], [[Small talk]], [[Volume]], [[Pause]], [[Record and review]], [[Tonality]], [[Proxemics]], [[Rate of speech]], [[Rapport]], [[Introversion]], [[Accent]], [[Vocal foundations]], [[Public speaking]]
+[[Contextual confidence]], [[Executive presence]], [[Volume]], [[Yes and technique]], [[Vocal foundations]], [[Introversion]], [[Public speaking]], [[Rapport]], [[Tonality]], [[Storytelling]], [[Accent]], [[Pause]], [[Filler words]], [[Mirroring]], [[Social anxiety]]

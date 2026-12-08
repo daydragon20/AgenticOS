@@ -380,3 +380,18 @@ Drie ondernemers delen hun raamwerken voor het kiezen van een goed bedrijf, prij
 
 ## Concepten
 [[MOAT framework]], [[Net margin]], [[Total addressable market]], [[Unfair advantage]], [[Pricing]], [[Value metrics]], [[Customer segmentation]], [[Proof]], [[Influence (SPCL)]], [[Performance asset]], [[Passive income]], [[Leverage]], [[Key person of influence]], [[Sales framework]], [[Pitching]], [[Fundraising]], [[Content creation]], [[Parasocial relationship]], [[Authenticity]], [[Marketing affinity loop]], [[Friction]], [[Private equity]], [[Financial engineering]], [[Client financed acquisition]], [[Supply and demand]], [[Partnerships]], [[Offer]], [[Hiring]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Zelfvertrouwen in kleine stappen]] *(5 afl.)*
+- [[Drie P's voor een bedrijfsidee]] *(2 afl.)*
+- [[Toon en stem die gezag geven]] *(3 afl.)*
+- [[Content over je vakgebied]] *(3 afl.)*
+- [[Capstone-pitch]] *(2 afl.)*
+- [[Ambachtsman of ondernemer kiezen]] *(2 afl.)*
+- [[Pitchen met Capstone-volgorde]] *(2 afl.)*
+- [[Franchise of nooit-verkopen-vraag]] *(2 afl.)*
+- [[Educator of entertainer kiezen]] *(2 afl.)*
+- [[Kennis voor netwerk en reputatie]] *(2 afl.)*
+- [[Pitch op drie lagen]] *(2 afl.)*
+- [[Investeer in leverage op inkomen]] *(2 afl.)*
+- [[Volumespel en slechte retentie]] *(2 afl.)*

@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 40
+afleveringen: 42
 ---
 # Confidence
 
-*Komt voor in 40 aflevering(en).*
+*Komt voor in 42 aflevering(en).*
 
 ## Hoe gasten het zien
 - Zelfvertrouwen is voor James deels een noodzakelijke façade, en iedereen heeft gaten in zijn zelfvertrouwen. — [[0120 - James Smith How To Create The Life You’ve Always Wanted]]
@@ -31,6 +31,8 @@ afleveringen: 40
 - Volgens Terry Real: jezelf als gebrekkig zien en toch hoog in aanzien houden; geen zekerheid, maar bereid zijn fouten te maken en opnieuw te proberen. — [[0482 - The Sex Expert (Esther Perel) The Relationship Crisis No One Talks About]]
 - Zelfverzekerde mensen praten er nauwelijks over; het komt uit beslissen, opdagen, een goede kring en zich niet overanalyseren. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]]
 - Zelfvertrouwen is als een kwetsbaar plantje; een leider geloof meer in je dan jijzelf tot je het zelf kunt. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]]
+- Zelfvertrouwen groeit met tijd, maar kan versneld worden door angst-triggers te testen en je persoonlijkheid te scheiden van je rol. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]]
+- Zelfvertrouwen is getoonde vaardigheid: het komt voort uit herhalingen en bewijs dat je het kunt. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]]
 
 ## Advies
 - **Wees nederig tijdens het evalueren en zelfverzekerd tijdens het uitvoeren.** — Dat is het hybride model van de beste leiders; zonder evaluatie verbeter je niet. — [[0084 - World Leading Mindset Expert How To Reach Your Full Potential - Matthew S]] `01:32:09`
@@ -84,6 +86,11 @@ afleveringen: 40
 - **Neem tijd alleen en beweeg dagelijks.** — Presidenten deden dit om helder te beslissen; lichaam en geest zijn verbonden. — [[0514 - Secret Agent (Evy Poumpouras) Never Be Yourself At Work! Authenticity Is]] `1:07:15`
 - **Geloof in mensen en zeg dat hardop.** — Zelfvertrouwen groeit als iemand anders eerst in je gelooft. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `33:44`
 - **Bescherm mensen tegen publieke druk en soms tegen zichzelf.** — Publieke kritiek is genadeloos en vertrouwen is breekbaar. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `37:25`
+- **Voorspel hoe je je morgen over een gevreesde taak voelt en doe het nu.** — Het breekt uitstelgedrag en bouwt zelfvertrouwen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `34:04`
+- **Scheid in je hoofd jezelf van je professionele rol als je afwijzing voelt.** — Het neemt de angel uit afwijzing en laat je doelen najagen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `35:06`
+- **Tijdens je hardste training: zeg tegen jezelf dat alles daarvoor makkelijk was.** — Het echte werk zit in wat je niet wil doen (geïnspireerd door David Goggins). — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:09:46`
+- **Bepaal een persoonlijk doel en wees eerlijk tegenover jezelf over wat je innerlijke stem zegt.** — Iedereen heeft twijfels; het doel bepalen is de eerste stap. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `1:09:16`
+- **Benadruk je wins als je in een negatieve spiraal zit.** — Het bouwt momentum en vertrouwen. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:13:45`
 
 ## Inzichten
 - Met een lage zelfverwachting faal je: bij elk rijexamen hoorde hij een stem die zei dat hij zou falen, en hij botste dan op de stoeprand. Werken met olympiërs leerde hem dat je een zelfvertrouwen nodig hebt dat verwant is aan arrogantie om een berg te beklimmen. — [[0081 - Ben Fogle - Overcoming My Lifelong Battle With Self-doubt]] `51:53`
@@ -211,6 +218,14 @@ afleveringen: 40
 - Mainz-spelers antwoordden op de vertrouwensvraag van hun trainer eerlijk 'nee'; Klopp (toen speler) werd interim-trainer, won meteen en zei dat hij het team als beste ooit zag. Hij gaf de ploeg iets om in te geloven. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `25:55`
 - Zelfvertrouwen is een plantje waar steeds iemand op stapt; als je het niet zelf hebt, vertrouw dan op de leider tot je het zelf hebt. Als coach geef je iemand die ruimte, maar uiteindelijk moet de speler zelf vliegen. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `35:19`
 - Je beschermt spelers tegen de publieke opinie en soms tegen zichzelf; training is waar vertrouwen terugkomt. — [[0521 - Jürgen Klopp Would You Go Back To Manage LFC... The Real Reason I Fell In]] `37:25`
+- Een kleine opmerking van een CFO ('wat doe jij hier eigenlijk?') veranderde Pearlmans loopbaan: kleine, terloopse momenten kunnen iemands koers verleggen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `24:14`
+- Statistisch is de kans op succes als mentalist erg laag, maar de vraag 'waarom niet ik?' en de interne dialoog bepalen of je jezelf op succes of op falen instelt. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `25:46`
+- Uitstelgedrag komt doordat je de gevreesde taak nu veel erger inschat dan je morgen zult voelen; de dag erna is het gevoel meestal 2-3 op 10. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `34:35`
+- Wie zijn persoonlijkheid splitst in een rol (Oz de entertainer) en een privé-zelf, voelt afwijzing minder persoonlijk, zoals een plastic wand in een bak zout water één kant zoet houdt. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `35:06`
+- Mensen die hun doel bereiken (ondernemers, atleten) hebben een enkelvoudige focus en stoppen met denken over falen. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `36:08`
+- Zelfvertrouwen is getoonde vaardigheid (een coach van Clear): doe reps, bijvoorbeeld tien vrije worpen achter elkaar, dan voel je je zekerder; motivatie komt na het starten, niet ervoor. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:11:42`
+- Wie een negatieve spiraal wil keren, benadrukt wins: na elk seizoen praatten Clear en zijn vader over de beste momenten. Een voormalige Navy SEAL-sniperinstructeur (Brandon Webb) traint positieve instelling en visualisatie; als standaard geeft hij 100% als goede score. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:13:15`
+- Kies de empowerende versie van het verhaal zonder de realiteit te negeren; dat voedt momentum. Brailsford: bij British Cycling bleven mensen tot 2 uur 's nachts omdat ze voelden dat ze ergens naartoe gingen. — [[0536 - Discipline Expert The Habit That Will Make Or Break Your Entire 2026! Jam]] `1:15:16`
 
 ## Protocollen
 - **Zin vinden via de vraag 'als geld geen rol speelde'**: Vraag jezelf hoe je morgen zou besteden als je alle geld van de wereld had → Noteer wat je energie geeft en wat je als kind liefhad → Let op naar wie of wat je langer dan een paar seconden kijkt en met wie je langer wilt praten → Probeer die richting uit in kleine experimenten (les, ontmoeting, optreden) → Schaal alleen op als de vorige stap slaagde — [[0141 - Classpass Founder Quitting My 9-5 Led To A $1 Billion Business Payal Kada]] `24:24`
@@ -222,6 +237,7 @@ afleveringen: 40
 - **Zes charismatische mindsets**: No matter what, I will be okay → Ik geef meer om mijn karakter dan mijn reputatie → Ik heb onberispelijke eerlijkheid en integriteit → Ik hoef niemand van iets te overtuigen → Ik deel proactief mijn doel → Ik ga als eerste in het humaniseren van de interactie — [[0435 - Charisma Teacher Psychology Of Why People Don't Like You! People Are Attr]] `1:01:11`
 - **Zelfvertrouwen opbouwen**: Zoek een eerder moment waarin je echt goed was (bv. een touchdown) → Roep de emotie van dat moment op → Doe alsof je zelfverzekerd bent, ook lichamelijk → Bouw een track record van resultaten op — [[0444 - The Manipulation Expert Most People Don't Realise They're Narcissists! Yo]] `2:26:42`
 - **Zelfvertrouwen opbouwen**: Kies één klein ding en word daarin beter dan wie ook → Breid uit naar een tweede en derde ding → Lees alles over een onderwerp voor je een vergadering ingaat → Leer je commandostem: lager, dalende toon, nee als complete zin → Leer spreken in cadans en neem de ruimte in die je toekomt — [[0463 - Former FBI Agent If They Do This Please RUN! Narcissists Favourite Trick]] `1:27:53`
+- **Fast-forward je gevoel (uitstel overwinnen)**: Kies de taak die je uitstelt (bijv. een slecht nieuws-telefoontje). → Zet een wekker over 24 uur en schrijf op hoe bang je er nu voor bent (1-10). → Doe de taak nu. → Beoordeel de volgende dag hoe je je voelt; meestal 2-3, wat je brein leert dat het meevalt. — [[0522 - Oz Pearlman (Mentalist) This Small Mistake Makes People Dislike You! They]] `34:04`
 
 ## Verwant
-[[Resilience]], [[Communication]], [[Authenticity]], [[Leadership]], [[Anxiety]], [[Relationships]], [[Purpose]], [[Happiness]], [[Motivation]], [[Trauma]], [[Imposter syndrome]], [[Mental health]], [[Parenting]], [[Loneliness]], [[Identity]]
+[[Resilience]], [[Communication]], [[Authenticity]], [[Leadership]], [[Relationships]], [[Anxiety]], [[Happiness]], [[Motivation]], [[Purpose]], [[Trauma]], [[Mental health]], [[Imposter syndrome]], [[Parenting]], [[Habit]], [[Loneliness]]

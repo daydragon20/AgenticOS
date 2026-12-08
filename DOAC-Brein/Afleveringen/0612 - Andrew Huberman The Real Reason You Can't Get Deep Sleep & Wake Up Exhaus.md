@@ -284,3 +284,28 @@ Huberman bespreekt tien dagelijkse protocollen uit zijn boek, geordend door de d
 
 ## Concepten
 [[Cortisol]], [[Cortisol awakening response]], [[Circadian rhythm]], [[Morning sunlight]], [[Melatonin]], [[Adenosine]], [[Long-wavelength light]], [[Mitochondria]], [[Physiological sigh]], [[Heart rate variability]], [[Vagus nerve]], [[Anterior midcingulate cortex]], [[Prefrontal cortex]], [[Neuroplasticity]], [[Self-testing]], [[Glymphatic system]], [[Deliberate cold exposure]], [[Stress tolerance]], [[Top-down inhibition]], [[Protein]], [[Starch]], [[Fermented food]], [[Vitamin D]], [[Omega-3]], [[GLP-1]], [[Peptides]], [[Prayer]], [[Gratitude]], [[Walking]], [[NEAT]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Basis weekbeweging]] *(16 afl.)*
+- [[Koele donkere stille slaapkamer]] *(11 afl.)*
+- [[Eiwit bij elke maaltijd]] *(10 afl.)*
+- [[Omega-3 via voeding of supplement]] *(10 afl.)*
+- [[Bewust rust nemen]] *(9 afl.)*
+- [[Eten op honger en moeheid]] *(8 afl.)*
+- [[Dagelijks mediteren]] *(7 afl.)*
+- [[Dagelijks wandelen]] *(5 afl.)*
+- [[Overzicht ademtechnieken]] *(5 afl.)*
+- [[Dagelijks gebed en devotie]] *(5 afl.)*
+- [[Magnesium voor slaap]] *(4 afl.)*
+- [[Ochtendroutines van experts]] *(4 afl.)*
+- [[Stappenaantal per dag]] *(4 afl.)*
+- [[Licht in de ogen en wandelingen]] *(3 afl.)*
+- [[Zaadoliën versus olijfolie en boter]] *(3 afl.)*
+- [[Gespreide herhaling]] *(3 afl.)*
+- [[CO2 meten en ventileren]] *(3 afl.)*
+- [[Realistische lat zetten]] *(2 afl.)*
+- [[Monitoring bij GLP-1]] *(2 afl.)*
+- [[Zon op de huid doseren]] *(2 afl.)*
+- [[Compulsie en leerprotocol]] *(2 afl.)*
+- [[Alcohol en stress beperken]] *(2 afl.)*

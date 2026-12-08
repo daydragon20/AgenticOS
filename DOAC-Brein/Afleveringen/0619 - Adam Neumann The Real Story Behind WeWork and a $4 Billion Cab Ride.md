@@ -196,3 +196,12 @@ Neumann vertelt zijn verhaal over WeWork: een missiegedreven bedrijf dat explosi
 
 ## Concepten
 [[Success]], [[Ego]], [[Mission]], [[Resilience]], [[Belief]], [[Self-forgiveness]], [[Founder]], [[Investor]], [[Focus]], [[First principles]], [[Paper wall]], [[Leadership]], [[Hard work]], [[Personal growth]], [[Digital detox]], [[Partner choice]], [[Childhood trauma]], [[Venture capital]], [[Unit economics]], [[Spirituality]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dag zonder telefoon]] *(3 afl.)*
+- [[Groot denken en vooraf regelen]] *(3 afl.)*
+- [[Ruis dempen met meditatie]] *(4 afl.)*
+- [[Groeitempo en risicospreiding van oprichters]] *(2 afl.)*
+- [[Blijven bij wat je liefhebt]] *(2 afl.)*
+- [[Schulden eerlijk met partner delen]] *(2 afl.)*
+- [[Vertrouwen opbouwen en herstellen]] *(2 afl.)*

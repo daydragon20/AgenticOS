@@ -157,3 +157,12 @@ Will Shu bouwde Deliveroo vanuit een persoonlijk probleem (slecht eten leveren i
 
 ## Concepten
 [[Product-market fit]], [[Founder-problem fit]], [[Timing]], [[Bootstrapping]], [[Beperking als voordeel]], [[Marketplace]], [[Network effect]], [[Medeoprichter]], [[Fundraising]], [[Antitrust-onderzoek]], [[Ontslag]], [[Onzekerheid]], [[Angst en stress]], [[Eenzaamheid]], [[Obsessie]], [[Schaamte]], [[Verantwoordelijkheid]], [[Gig economy]], [[Emotionele connectie met eten]], [[Marktpenetratie]], [[Concurrentie]], [[Rust nemen]], [[Schaal en cultuur]], [[Identiteit en werk]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Ademhaling bij stress]] *(4 afl.)*
+- [[Starten vanuit voelbaar probleem]] *(2 afl.)*
+- [[Eén project volledig]] *(2 afl.)*
+- [[Klein en lokaal beginnen]] *(2 afl.)*
+- [[Vakantie zonder werk]] *(2 afl.)*
+- [[Vriendelijk in dagelijkse contacten]] *(2 afl.)*
+- [[Niet starten uit status of angst]] *(2 afl.)*

@@ -208,3 +208,14 @@ De Botton stelt dat veel psychische en relatieproblemen voortkomen uit onverwerk
 
 ## Concepten
 [[Romanticism]], [[Attachment style]], [[Childhood trauma]], [[Projection]], [[Self-awareness]], [[Unprocessed emotion]], [[Psychosomatic symptoms]], [[Insomnia]], [[Meritocracy]], [[Shame]], [[Active listening]], [[Conflict resolution]], [[Intimacy]], [[Sexless relationship]], [[Habituation]], [[Resilience]], [[Good enough parent]], [[Perfectionism]], [[Psychotherapy]], [[Mental health]], [[Religion]], [[Individualism]], [[Suicide]], [[Love]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Luister meer dan je praat]] *(7 afl.)*
+- [[Therapeut voor patronen]] *(3 afl.)*
+- [[Excuses en correcties afstemmen]] *(2 afl.)*
+- [[Mild bij terugval]] *(2 afl.)*
+- [[Valse affirmaties en ware-mythe]] *(2 afl.)*
+- [[Denken voelen doen vergelijken]] *(2 afl.)*
+- [[Gevoelens niet wegpraten]] *(2 afl.)*
+- [[Hersengezondheid in stappen]] *(2 afl.)*
+- [[Je lichaam vragen]] *(2 afl.)*

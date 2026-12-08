@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 20
 ---
 # Omega-3
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 20 aflevering(en).*
 
 ## Hoe gasten het zien
 - Vetzuur (DHA) dat een groot deel van de hersenvetten uitmaakt; één van de drie dingen die de diëtist adviseerde. — [[0055 - Overcoming Depression, Burnout, Anxiety and Insomnia with Dan Murray-Sert]]
@@ -18,6 +18,8 @@ afleveringen: 16
 - EPA en DHA uit zeevoedsel of algenolie; ontstekingsremmend en gekoppeld aan levensduur, hart en stemming. — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]]
 - Nodig voor de nervus vagus; verhouding met omega-6 is volgens hem scheef. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]]
 - Vetzuren nodig voor opbouw van het brein en neurotransmissie; schaars in ultrabewerkt voedsel. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]]
+- DHA-rijke vetzuren voor celmembraan, ontstekingsremming en bloed-hersenbarrière. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]]
+- EPA en DHA uit visolie; een hoge omega-3-index hangt samen met langer leven, minder Alzheimer en vertraagde epigenetische veroudering. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]]
 - Vermindert ontsteking en ondersteunt cognitie; 2-4 g per dag. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]]
 - Laag omega-3-getal samen met hoog kwik wijst op een slechte bron; verbeter de kwaliteit van vis of supplement. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]]
 - Minstens 1 g EPA per dag voor hersenen, hart en ontstekingsremming. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]]
@@ -40,6 +42,13 @@ afleveringen: 16
 - **Gooi zaadoliën weg en kies olijfolie, boter, ghee of kokosolie.** — Zaadoliën zijn rijk aan omega-6. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:12:02`
 - **Koop vlees dat van begin tot eind op gras is gehouden en biologisch.** — Meer omega-3 en K2, minder omega-6 en toxines. — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:42:02`
 - **Zorg voor genoeg omega-3, vezels en B-vitamines (B6, B12, folaat).** — Tekorten verhogen ROS en dementierisico; vezels onderdrukken ontsteking. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `27:42`
+- **Overweeg omega-3 als je geen vis eet.** — Algemene aanbeveling. — [[0531 - Insulin Doctor This Is The First Sign Of Dementia! The Shocking Link Betw]] `1:11:03`
+- **Neem je ochtendsupplementen consistent op dezelfde tijd, na testen op tekort.** — Ontstekingsremming; supplementen zijn alleen nodig bij een tekort, en consistentie past bij het circadiaanse ritme. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:25:06`
+- **Eet volle gezonde vetten zoals avocado, noten, zaden en vette vis; beperk wel olie bij overgewicht.** — Monoverzadigde vetten en omega-3 hebben groot voordeel. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:56:06`
+- **Gebruik vitamine D en omega-3 alleen na een test op tekort.** — Bij voldoende niveau is suppletie niet nodig. — [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]] `1:25:36`
+- **Kies omega-3 uit een gecertificeerd, vers product en bewaar het in de koelkast.** — Ongeveer 95% van 85 geteste populaire Amerikaanse omega-3-supplementen overschreed de oxidatiegrens; ranzige olie schaadt. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:09:33`
+- **Neem visolie voor 1,6 tot 2 gram omega-3 per dag.** — Vertraagt veroudering, 5 jaar langer leven bij hoge index, minder Alzheimer. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:19:45`
+- **Meet je omega-3-index en gebruik een glucosemeter.** — Zonder meten weet je niet of je supplement werkt of hoe slaap je metabolisme beïnvloedt. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `2:35:08`
 - **Neem omega-3, circa 2-4 g per dag, en bewaar het in de koelkast.** — Minder ontsteking, betere cognitie, minder bederf. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `50:32`
 - **Verbeter de kwaliteit van je omega-3-bron als omega-3 laag en kwik hoog is.** — Meer omega-3 uit slechte bronnen duwt kwik te hoog. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:17:28`
 - **Neem minstens 1 g EPA omega-3 per dag.** — Hersenen, hart en ontsteking; Huberman eet geen vette vis. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `2:00:06`
@@ -61,6 +70,10 @@ afleveringen: 16
 - Zaadoliën zijn rijk aan omega-6 en verstoren de omega-6/omega-3-verhouding; gooi ze weg. ⚠️ — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:11:32`
 - Omgevingsfactoren: luchtvervuiling, ioniserende straling en microplastics (niet te beïnvloeden); wel te beïnvloeden zijn slaapgebonden ademhalingsstoornissen, medicatie, ultrabewerkt voedsel, fructose, te weinig omega-3, te weinig vezel, emulgatoren en B-vitaminetekort (B6, B12, folaat). — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `27:11`
 - Ultrabewerkt voedsel heeft vijf problemen: te veel suiker, te weinig vezel, te weinig omega-3, te veel emulgatoren (darmontsteking) en kleur-/hulpstoffen die petroleum-gebaseerd en mutageen zouden zijn. Het is gekoppeld aan elke psychische aandoening, vooral dementie. — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `32:52`
+- Omega-3: 60% van de hersenen is vet, 70% daarvan is DHA. Omega-3 houdt celmembranen vloeibaar voor synaptische transmissie, werkt ontstekingsremmend en is volgens de gast het meest effectief bij milde cognitieve stoornis, APOE4-dragers en Alzheimer. Pericyten van de bloed-hersenbarrière hebben DHA nodig. — [[0552 - Cognitive Decline Expert The Disease That Starts in Your 30s but Kills Yo]] `01:11:09`
+- Een hoge omega-3-index geeft 5 jaar hogere levensverwachting, een rokerseffect dat wordt opgeheven (rokers met hoge index leven even lang als niet-rokers met lage), en 66% minder kans op Alzheimer. In een Zwitserse studie vertraagde alleen omega-3 de epigenetische veroudering (vier maanden na een jaar) en gaf 60% minder kans op pre-fragiliteit. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:17:44`
+- Visolie oxideert snel; bewaar in koelkast of vriezer en kies een merk met derdepartijtests en totale oxidatie onder 10. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:19:45`
+- Aerobe training, omega-3 en nieuwe cognitieve ervaringen verhogen BDNF en cognitieve reserve; leren van een taal of de 25.000 straten (The Knowledge) bij Londense taxichauffeurs geeft een groter hippocampusvolume. — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:56:06`
 - Omega-3 is goed onderbouwd: vermindert ontsteking en helpt cognitie. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `50:32`
 - Omega-3 en kwik lopen vaak samen op: veel omega-3-bronnen bevatten kwik. Wie een laag omega-3-getal en bijna te hoog kwik heeft, moet de bron veranderen in plaats van meer van hetzelfde slikken. — [[0606 - Dr Andy Galpin Why Weight Loss Is Easy but People Still Don't Do It]] `1:16:57`
 - Perlmutter gebruikt gemethyleerde B-vitamines vanwege MTHFR en verhoogd homocysteïne (±25% van de wereldbevolking), en ±1.000 mg DHA per dag. — [[0632 - What Are The Five Lifestyle Habits Destroying Your Brain Right Now]] `1:40:24`
@@ -70,8 +83,9 @@ afleveringen: 16
 - **Ochtendroutine van Gary Brecka**: Bij het opstaan 10 oz water met Baja Gold zeezout, Celtic zout of roze Himalayazout drinken. → Een omega-3 (DHA/EPA) of MCT-olie supplement nemen. → Naar buiten gaan met blote voeten op aarde, gras of zand (grounding). → Drie rondes van 30 Wim Hof-ademhalingen met een verlengde adempauze, ten minste binnen 30 minuten na het opstaan. → Zonlicht in de eerste 45 minuten van de dag; optioneel koude douche. → Optioneel rood licht (panel of bed) en 's avonds opnieuw rood licht. — [[0344 - World No. 1 Biohacking Expert I Tested 100,000 People's DNA. This Diet Wi]] `53:01`
 - **Natuurlijke aanpak van depressie**: Wandel 45 minuten, 4 keer per week → Omega-3-supplement → Saffraan → Leer ANTs doven → Laat zo mogelijk de oorzaak onderzoeken — [[0437 - The No.1 Brain Doctor This Parenting Mistake Ruins Your Kids Brain!, Alco]] `35:11`
 - **Dagelijkse supplementen van de gast**: D3 en K2 → Omega-3 (visolie, twee capsules per dag) → Vitamine C 1 g → Inuline met FOS en kefir → Magnesium → Nattokinase circa 8.000 eenheden per dag → Sporenprobiotica (bacillus) — [[0513 - The Insulin & Heart Doctor The Fastest Way To Burn Dangerous Visceral Fat]] `01:43:02`
+- **Omega-3 bewaren en doseren**: Neem 1,6-2 g EPA/DHA per dag → Kies een merk met derdepartijtest en oxidatie onder 10 → Bewaar voorraad in de vriezer en de lopende fles in de koelkast → Meet de omega-3-index via een vingerprik en mik op ongeveer 8% — [[0567 - Are You Aging Faster Than You Think The Peak Span Test You've Never Heard]] `1:19:45`
 - **Supplementenstapel (tier 1)**: Magnesiumglycinaat 250 mg lunch en avond. → Omega-3 2-4 g per dag. → Vitamine D3 plus K2 minimaal 4.000 IE. → Creatine 3-5 g per dag. → Collageen 10-15 g plus vitamine C. — [[0593 - Women's Fitness Expert Dr. Stephanie Estima Dieting and Exercise]] `49:30`
 - **Huberman's supplementenkeuze**: Magnesium threonaat of bisglycinaat voor slaap (niet nodig bij goede slaap) → Minstens 1 g EPA omega-3 per dag → 5.000 tot 10.000 IU vitamine D → Alpha-GPC 600 tot 900 mg met 600 mg knoflook → Creatine 5 tot 10 g — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `1:59:35`
 
 ## Verwant
-[[Sleep]], [[Vitamin D]], [[Exercise]], [[Inflammation]], [[Cortisol]], [[Insulin resistance]], [[Circadian rhythm]], [[Mitochondria]], [[Stress]], [[Dopamine]], [[Protein]], [[Fiber]], [[Creatine]], [[Depression]], [[Breathwork]]
+[[Sleep]], [[Vitamin D]], [[Circadian rhythm]], [[Inflammation]], [[Cortisol]], [[Insulin resistance]], [[Exercise]], [[Mitochondria]], [[Creatine]], [[Protein]], [[Stress]], [[Alzheimer's disease]], [[Dopamine]], [[Fiber]], [[Intermittent fasting]]

@@ -203,3 +203,7 @@ Bijna alles wat met internet verbonden is, is te hacken: telefoons, slimme lampe
 
 ## Concepten
 [[Cybersecurity]], [[Data breach]], [[Data broker]], [[Digital footprint]], [[OSINT]], [[Credit freeze]], [[Identity theft]], [[Zero-day exploit]], [[Spyware]], [[Remote access trojan]], [[Wi-Fi security]], [[Captive portal]], [[Internet of things]], [[VLAN]], [[Bluetooth]], [[RFID]], [[Rolling code]], [[Mobile advertising ID]], [[Faraday bag]], [[Mesh network]], [[Hardware security key]], [[Two-factor authentication]], [[Session cookie]], [[Phishing]], [[Deepfake]], [[Sextortion]], [[Online grooming]], [[Parental monitoring]], [[Artificial intelligence]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Kwetsbaarheid en open gesprek]] *(2 afl.)*
+- [[AI laten toetsen]] *(2 afl.)*

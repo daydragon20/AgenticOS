@@ -20,4 +20,4 @@ afleveringen: 1
 - **Vier C's van invloed**: Consideration: denk vanuit het leven van de ander → Consistency: wees voorspelbaar in woorden en daden → Collaboration: maak samen een derde, betere uitkomst → Control: besteed het opgebouwde sociaal kapitaal en vraag wat je wilt — [[0371 - The Manipulation Expert CIA Spy Reveals You're Being Controlled! You're B]] `2:26:50`
 
 ## Verwant
-[[Sense making]], [[Sales]], [[Windows and doors]], [[Know-like-trust]], [[Conspiracy theory]], [[Social capital]], [[Trauma]], [[Courage]], [[Persuasion]], [[Negotiation]], [[Leadership]], [[Labeling theory]], [[Marketing]], [[Reciprocity]], [[Proxy war]]
+[[Courage]], [[Sense making]], [[Know-like-trust]], [[Leadership]], [[Perception vs perspective]], [[Get quiet]], [[Trauma]], [[Windows and doors]], [[Polarization]], [[Geopolitics]], [[RICE framework]], [[Sales]], [[Mortality]], [[Labeling theory]], [[Transactional relationships]]

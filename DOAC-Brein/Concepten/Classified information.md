@@ -17,4 +17,4 @@ afleveringen: 1
 - Of presidenten worden geïnformeerd is willekeurig; er is volgens hem niemand die bepaalt wie een briefing krijgt. Hij noemt Carter en Bush senior als geïnformeerd, en Trump die zegt weerstand te hebben ondervonden bij het vrijgeven van de bestanden. ⚠️ — [[0399 - Ex-Pentagon Official The U.S Isn't Telling The Truth! Top-Secret UFO Enco]] `48:04`
 
 ## Verwant
-[[Instantaneous acceleration]], [[Threat assessment]], [[Trans-medium travel]], [[AATIP]], [[Observables]], [[Pale blue dot]], [[Military-industrial complex]], [[Hypersonic velocity]], [[Pre-publication review]], [[Scale of the universe]], [[Sensor fusion]], [[UAP]], [[Anthropomorphism]], [[Intelligence sharing]], [[Open-mindedness]]
+[[Hypersonic velocity]], [[Sensor fusion]], [[Pre-publication review]], [[Pale blue dot]], [[Trans-medium travel]], [[Military-industrial complex]], [[Intelligence sharing]], [[Instantaneous acceleration]], [[Whistleblower protection]], [[Scale of the universe]], [[Observables]], [[AATIP]], [[Anthropomorphism]], [[Fear]], [[UAP]]

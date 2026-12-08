@@ -256,3 +256,19 @@ Geluk (luck) is niet hetzelfde als fortuin (fortune): fortuin overkomt je, geluk
 
 ## Concepten
 [[Luck]], [[Fortune]], [[Agency]], [[Risk profile]], [[Resilience]], [[Failure resume]], [[Reciprocity]], [[Five-minute favor]], [[Gratitude]], [[Reputation]], [[Narrative identity]], [[Positive labeling]], [[Flaring and focusing]], [[Experimentation]], [[Framing]], [[Incentives]], [[Networking]], [[Values]], [[Conflict resolution]], [[Experience design]], [[Constraints]], [[Manifestation]], [[Goal setting]], [[Mindset]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Risico afwegen tegen rendement]] *(7 afl.)*
+- [[Vriendelijk voor jezelf en anderen]] *(5 afl.)*
+- [[Frame het probleem eerst]] *(2 afl.)*
+- [[Waarderende brieven en bedankjes]] *(3 afl.)*
+- [[Doel met intentie delen]] *(3 afl.)*
+- [[Waarom zit ik vast]] *(2 afl.)*
+- [[Maak een failure resume]] *(2 afl.)*
+- [[Weten wat je wilt]] *(2 afl.)*
+- [[Hulp vragen en geven]] *(2 afl.)*
+- [[Specifiek doel achterwaarts plannen]] *(2 afl.)*
+- [[Een kwestie tegelijk]] *(2 afl.)*
+- [[Bedank en help je toekomstige zelf]] *(2 afl.)*
+- [[Experimenteer en herstart]] *(2 afl.)*
+- [[Voorzichtig met nieuwe technologie]] *(2 afl.)*

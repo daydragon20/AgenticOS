@@ -291,3 +291,31 @@ Amen stelt dat de meeste psychiatrische problemen hersenproblemen zijn en dat je
 
 ## Concepten
 [[Brain health]], [[SPECT imaging]], [[Four circles]], [[Brain envy]], [[Tiny habits]], [[BRIGHT MINDS]], [[ANTs]], [[Prefrontal cortex]], [[Anterior cingulate gyrus]], [[Cerebellum]], [[Cortisol]], [[Adenosine]], [[Delayed gratification]], [[Conscientiousness]], [[ACE score]], [[EMDR]], [[Forgiveness]], [[Neuroplasticity]], [[Myelination]], [[Vitamin D]], [[Hormone disruptors]], [[Progesterone]], [[Brain types]], [[Dopamine]], [[Intermittent fasting]], [[Mild traumatic brain injury]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Late cafeïne verstoort slaap]] *(13 afl.)*
+- [[Cafeïne alleen 's ochtends]] *(9 afl.)*
+- [[Bloedsuiker stabiel houden]] *(8 afl.)*
+- [[Intermittent fasting toepassen]] *(6 afl.)*
+- [[One Page Miracle]] *(3 afl.)*
+- [[Hormoonverstoorders beperken]] *(4 afl.)*
+- [[Alcohol als hersengif]] *(4 afl.)*
+- [[Goed of slecht voor mijn brein]] *(3 afl.)*
+- [[Afstand nemen van je brein]] *(2 afl.)*
+- [[EMDR en somatische therapie]] *(3 afl.)*
+- [[Floss en verzorg tandvlees]] *(2 afl.)*
+- [[Drie stappen voor betere slaap]] *(3 afl.)*
+- [[Brein beschermen tot 25]] *(2 afl.)*
+- [[Stuur je verwachting bij]] *(2 afl.)*
+- [[Veranderd gedrag van een geliefde]] *(2 afl.)*
+- [[Nieuwe dingen blijven leren]] *(2 afl.)*
+- [[Vis en bladgroente wekelijks]] *(2 afl.)*
+- [[Producten op hormoonverstoorders controleren]] *(2 afl.)*
+- [[Avondritueel van terugblik]] *(2 afl.)*
+- [[Vier cirkels]] *(2 afl.)*
+- [[Bright Minds in aflevering 236 en 437]] *(2 afl.)*
+- [[Hersengezondheid in stappen]] *(2 afl.)*
+- [[Risicofactoren voor jongeren en psyche]] *(2 afl.)*
+- [[Eenzijdige diëten schaden gezondheid]] *(2 afl.)*

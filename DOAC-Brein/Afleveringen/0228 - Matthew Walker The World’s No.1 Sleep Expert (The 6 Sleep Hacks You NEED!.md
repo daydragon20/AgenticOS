@@ -251,3 +251,24 @@ Slaap is volgens Walker het krachtigste wat je kunt doen om hersenen en lichaam 
 
 ## Concepten
 [[Sleep]], [[Sleep deprivation]], [[Chronotype]], [[Circadian rhythm]], [[Adenosine]], [[Caffeine]], [[Melatonin]], [[Blue light]], [[Deep sleep]], [[REM sleep]], [[Glymphatic system]], [[Alzheimer's disease]], [[Insomnia]], [[Cognitive behavioral therapy for insomnia]], [[Sleep hygiene]], [[Napping]], [[Sleep inertia]], [[Sleep debt]], [[Appetite hormones]], [[Alcohol]], [[Sleep divorce]], [[Dreaming]], [[Meditation]], [[Anxiety]], [[Productivity]], [[Obesity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Late cafeïne verstoort slaap]] *(13 afl.)*
+- [[Koele donkere stille slaapkamer]] *(11 afl.)*
+- [[Elke dag zelfde opstaantijd]] *(9 afl.)*
+- [[Licht dimmen voor het slapen]] *(7 afl.)*
+- [[Alcohol en slaapapneu schaden slaap]] *(8 afl.)*
+- [[Telefoon buiten de slaapkamer]] *(7 afl.)*
+- [[Ontspanningsroutines voor slaap]] *(4 afl.)*
+- [[Gevolgen van slaaptekort]] *(7 afl.)*
+- [[Alcohol niet als medicijn]] *(5 afl.)*
+- [[CBT-I als eerste keuze]] *(4 afl.)*
+- [[Aantal koppen koffie per dag]] *(5 afl.)*
+- [[Slaapschuld als rekening]] *(3 afl.)*
+- [[Basisregels slaaphygiëne]] *(3 afl.)*
+- [[Basis voor supplementen]] *(2 afl.)*
+- [[Slaappartner oplossen]] *(2 afl.)*
+- [[Twintig-minutenregel wakker]] *(2 afl.)*
+- [[Weer slapen na nachtwaken]] *(3 afl.)*
+- [[Cafeïne-reset en laatste kop]] *(2 afl.)*
+- [[Slaapgebrek en eetlust]] *(2 afl.)*

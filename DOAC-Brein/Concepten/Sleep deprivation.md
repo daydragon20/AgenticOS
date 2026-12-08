@@ -1,20 +1,22 @@
 ---
 type: concept
-afleveringen: 6
+afleveringen: 7
 ---
 # Sleep deprivation
 
-*Komt voor in 6 aflevering(en).*
+*Komt voor in 7 aflevering(en).*
 
 ## Hoe gasten het zien
 - Weinig slapen als versneller van de afglijding naar psychose. — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]]
 - Te weinig slaap verstoort bloedsuiker, hormonen, immuniteit, stemming en geheugen en geeft meer ziekte- en ongelukkenrisico. — [[0228 - Matthew Walker The World’s No.1 Sleep Expert (The 6 Sleep Hacks You NEED!]]
 - Chronisch te weinig slapen; volgens schatting 20% van de volwassenen, gevolgen voor eetlust, glucose, stemming en cognitie. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]]
+- Onder 6 uur verslechtert rijden en alertheid; kwaliteit is belangrijker dan duur. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]]
 - Slaaptekort verstoort cognitie en maakt een gezond brein tijdelijk metabolisch gestrest; hoge creatinedoses lijken effecten te verminderen. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]]
 
 ## Advies
 - **Behandel slaaptekort, overdenken en drinken als alarmsignalen.** — Dit combineerde bij hem tot een spiraal naar psychose. — [[0185 - David Harewood The Chilling Story Of How A Hollywood Star Lost His Mind]] `57:07`
 - **Bespreek weinig slaap en gelijktijdige moeheid met een arts, omdat het ook aan slaapstoornissen kan liggen.** — We zijn slechte getuigen van onze eigen slaap. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `48:04`
+- **Ouders: gebruik de on-call-methode bij een kind dat 's nachts wakker wordt.** — Slechts één ouder is wakker. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `33:10`
 - **Verhoog je creatinedosis tijdelijk (ongeveer 20 g) tijdens periodes van zware metabolische stress, zoals slaaptekort of lange reizen.** — Een gestrest brein heeft een hogere behoefte dan een uitgerust brein; studies tonen betere cognitie bij slaaptekort. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `29:24`
 - **Beperk cafeïne na de middag als je slecht slaapt.** — Slaap is zijn eigen zwakke punt en een basis voor herstel. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `1:07:01`
 
@@ -44,6 +46,9 @@ afleveringen: 6
 - Bij slaaptekort vallen er steeds meer en langer kleine plekken van de hersenschors stil ('local sleep'), wat cognitieve achteruitgang verklaart. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:18:34`
 - Slaaptekort en stemming zijn nauw verbonden: angst of depressie behandelen is veel moeilijker zonder de insomnie aan te pakken, en andersom. — [[0364 - The Sleep Scientist (NEW RESEARCH) Sleeping Patterns Can Predict Future D]] `1:20:08`
 - Het brein profiteert van creatine vooral bij stress: slaaptekort, emotionele of cognitieve belasting, depressie of neurodegeneratie. Na 21 uur wakker blijven neutraliseerde 25-30 g creatine de cognitieve achteruitgang en presteerden mensen zelfs beter dan uitgeruste mensen (onderzoek van Darren Candow). ⚠️ — [[0497 - Anti-Aging Expert on How Missing This Vitamin Is As Bad As Smoking, and W]] `1:42:13`
+- Slaapkwaliteit weegt zwaarder dan duur: 5 uur goede slaap is beter dan 7 uur lichte slaap. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `25:51`
+- 8 uur slaap is een mythe uit een Stanford-meting (8u13); 7-9 uur is de range. Onder 6 uur verslechtert rijgedrag en is machinebediening onverstandig. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `30:32`
+- Een 2025/2026-stat: een op drie volwassenen en bijna 80% van tieners is chronisch slaapgedeprimeerd (CDC/Stanford); 93% van Gen Z verliest slaap door social media; 71% van werknemers belt weleens ziek door slecht slapen (AASM). — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `57:24`
 - Het brein maakt zelf creatine en gebruikt ongeveer 20 procent van de rustenergie; een gezond, uitgeruste brein heeft waarschijnlijk geen supplement nodig, een gestrest brein (slaaptekort, nachtdienst, tentamenweek) wel. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `28:21`
 - Studies met slaaptekort: 20 g gaf acuut effect op MRI-metingen; één studie met 30 g (21 uur slaaploos) verhoogde hersencreatine en verminderde negatieve effecten, een lagere dosis (~14 g) deed dat niet. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `30:24`
 - Je merkt hogere doses niet direct als slaperigheid wegnemen; het effect zit in taken de volgende dag zoals geheugen, puzzels en de Stroop-test. Hij benadrukt dat creatine het brein niet boost maar terugbrengt naar normaal. — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `34:28`
@@ -51,7 +56,8 @@ afleveringen: 6
 - Een enkele mega-dosis (~20 g) kan acuut helpen bij een slaaploze nacht, maar continu 20-30 g per dag wordt ontraden: onbekend of neuronen opzwellen met water en of de eigen aanmaak neerwaarts wordt geregeld. ⚠️ — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `1:05:58`
 
 ## Protocollen
+- **Ouderlijke on-call-methode**: Ouder A: ma, wo, vr. → Ouder B: di, do, za. → Zondag met een muntje. — [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]] `33:10`
 - **Creatineprotocol voor spier, bot en hersenen (Candow zelf)**: Neem dagelijks ongeveer 10 g creatine verspreid over de dag, bijvoorbeeld 5 g in je bidon tijdens het trainen en wat in de ochtend → Doe krachttraining drie tot vier dagen per week en gematigde cardio voor het bot-effect → Verhoog tijdelijk naar 20-25 g bij zware stress of tijdzone-reizen → Ga daarna terug naar de normale dosis — [[0589 - Creatine Expert Creatine Is The Secret To Weight Loss]] `24:14`
 
 ## Verwant
-[[Alcohol]], [[Circadian rhythm]], [[Creativity]], [[Sleep]], [[Trauma]], [[Insulin resistance]], [[Melatonin]], [[Alzheimer's disease]], [[Glymphatic system]], [[Depression]], [[Meditation]], [[Authenticity]], [[Parenting]], [[Anxiety]], [[Self-medication]]
+[[Alcohol]], [[Circadian rhythm]], [[Melatonin]], [[Glymphatic system]], [[Meditation]], [[Creativity]], [[Sleep]], [[Trauma]], [[Cognitive behavioral therapy for insomnia]], [[Insulin resistance]], [[Sleep hygiene]], [[Chronotype]], [[Insomnia]], [[Alzheimer's disease]], [[Depression]]

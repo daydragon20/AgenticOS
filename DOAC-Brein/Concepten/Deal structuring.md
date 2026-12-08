@@ -1,19 +1,22 @@
 ---
 type: concept
-afleveringen: 3
+afleveringen: 4
 ---
 # Deal structuring
 
-*Komt voor in 3 aflevering(en).*
+*Komt voor in 4 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een deal zo opbouwen dat beide partijen winnen, bijvoorbeeld met een earn-out of uitgestelde betaling. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]]
+- Naast verkopen de tweede kernvaardigheid van vermogensbouwers: weten welke constructie bestaat. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]]
 - Beloning koppelen aan upside (aandelen, percentage boven target) in plaats van een vast salaris. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]]
 - Beloning koppelen aan opbrengst (percentage, opties) in plaats van een vast loon. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]]
 
 ## Advies
 - **Structureer de koop met verkopersfinanciering.** — Er zijn weinig kopers; de verkoper wil tegen een lage belastingdruk afbouwen. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `17:27`
 - **Neem een earn-out op in de deal.** — Maakt het een win-win en dempt onzekerheid. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `19:00`
+- **Gebruik een taalmodel als CFO voor een dealstructuur.** — Laat een beginner snel structuur kennen. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:40:05`
+- **Richt een adviesraad in om expertise snel binnen te halen.** — Het is een bestaande structuur die snel deskundigheid levert. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:38:58`
 - **Onderhandel aandelen op basis van geleverde groei.** — Een no-brainer voor de eigenaar omdat zijn huidige winst blijft. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `01:21:33`
 - **Onderhandel beloning met een lager basissalaris en een percentage van de extra opbrengst.** — Je deelt in de upside die je zelf drijft. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `01:50:40`
 - **Onderhandel over een percentage van de extra opbrengst.** — Beloning gekoppeld aan resultaat heeft veel meer opwaarts potentieel. — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `32:51`
@@ -24,6 +27,8 @@ afleveringen: 3
 - Ze kocht bedrijven voor $3.000, $8.000 en vaak voor $0 via de structuur van de deal (uitgestelde betaling of verkopersfinanciering), al kost dat wel werk. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `16:56`
 - Deals zijn geen nulsomspel, anders dan aandelen verhandelen: bij een bedrijfsverkoop kan een earn-out ervoor zorgen dat beide partijen winnen. — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `19:00`
 - Bekende ondernemers vertellen zelden over hun dealstructuur terwijl dat juist leerzaam is; zij noemt Reese Witherspoon (optierechten op verfilming via boekenclub) en schat dat circa 80% van The Rocks Instagram eigen product placement is. ⚠️ — [[0258 - The Money Expert From $0 to Millions In 2 Years Without Any Hard Work! Co]] `39:10`
+- De beste vermogensbouwers beheersen twee dingen: verkopen en deals structureren. Alles wat je wil ligt achter een structuur die bestaat; een adviesraad met AI-hoogleraar zette hij in twee weken op. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:38:28`
+- Je hebt tegenwoordig geen CFO nodig om te beginnen: vraag een taalmodel om als CFO een dealstructuur uit te leggen, de intentieverklaring op te stellen, te controleren en een e-mail aan de directeur te schrijven. — [[0327 - The Money Making Expert The Exact Formula For Turning $100 Into $100k Per]] `01:40:05`
 - Om aandelen te vragen, bepaal eerst wat het bedrijf waard is: een gemiddelde wasserette in Charleston haalt ± 200.000 dollar omzet bij 15% marge, dus ± 30.000 winst. Bied aan de winst te verdubbelen voor 15-20% van het bedrijf; als je niet verdubbelt, krijg je niets. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `01:21:33`
 - Structureer je beloning: neem een lager basissalaris en vraag een percentage van de extra opbrengst. Steven kreeg 400.000 aandelen in een biotechbedrijf voor 6 maanden werk, dat naar 3,2 miljard dollar IPO ging, ongeveer 10 miljoen rendement. ⚠️ — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `01:50:40`
 - Leren deals doen is de waardevolste vaardigheid, ook als je nooit een bedrijf koopt; niemand houdt die informatie nog tegen. Haar boek Main Street Millionaire legt het kort uit, plus cursussen op contrariantthinking.com. — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `01:52:16`
@@ -36,4 +41,4 @@ afleveringen: 3
 - **Vaardigheden-geld-whiteboard**: Schrijf links al je vaardigheden en netwerk → Schrijf rechts sectoren met hoge omzet en marge → Beoordeel grootte van het probleem en waarde van de oplossing → Kies de sector met de grootste marge en het meeste cash → Structureer je beloning met een percentage of opties — [[0423 - The Top 7 Money Making Hacks For 2025 That Are PROVEN To Work! Do Not Buy]] `26:06`
 
 ## Verwant
-[[Ownership]], [[Networking]], [[Delayed gratification]], [[Mentorship]], [[Sweat equity]], [[Seller financing]], [[Compound interest]], [[Skill stacking]], [[Leverage]], [[Sales]], [[Who not how]], [[Personal P&L review]], [[Boring business]], [[Leadership]], [[Business acquisition]]
+[[Ownership]], [[Compound interest]], [[Mentorship]], [[Sweat equity]], [[Business acquisition]], [[Delayed gratification]], [[Networking]], [[Seller financing]], [[Product-market fit]], [[Skill stacking]], [[Leverage]], [[Outbound sales]], [[Motivated seller]], [[Leadership]], [[Divorce]]

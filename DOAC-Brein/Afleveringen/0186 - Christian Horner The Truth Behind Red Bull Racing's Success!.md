@@ -172,3 +172,13 @@ Horner legt uit hoe hij een falend team met een blamecultuur omvormde tot een wi
 
 ## Concepten
 [[Team culture]], [[Leadership]], [[Attention to detail]], [[Continuous improvement]], [[Visualization]], [[Delegation]], [[Blame culture]], [[Decision-making speed]], [[Complacency]], [[Comfort zone]], [[Pressure management]], [[Locus of control]], [[Anxiety]], [[Breathing]], [[Resilience]], [[Youth in leadership]], [[Work-life balance]], [[Motivation]], [[Innovation]], [[Adaptability]], [[Recruitment]], [[Philanthropy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezinstijd bewust inplannen]] *(9 afl.)*
+- [[Giftige drijfveren en faken]] *(3 afl.)*
+- [[Leiden door voorbeeld]] *(2 afl.)*
+- [[Vier successen samen]] *(3 afl.)*
+- [[Beginnende angst temperen]] *(2 afl.)*
+- [[Fouten snel toegeven]] *(2 afl.)*
+- [[Kalm blijven, geen negativiteit]] *(2 afl.)*
+- [[Collectieve verantwoordelijkheid tegen blamecultuur]] *(2 afl.)*

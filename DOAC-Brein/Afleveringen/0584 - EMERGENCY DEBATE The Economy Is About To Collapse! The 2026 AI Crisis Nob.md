@@ -161,3 +161,7 @@ Twee tegengestelde stemmen debatteren over AI, banen, geopolitiek en de Amerikaa
 
 ## Concepten
 [[Artificial intelligence]], [[Unemployment]], [[Universal basic income]], [[Data center]], [[Energy grid]], [[Regulation]], [[Lobbying]], [[Campaign finance]], [[Middle-out economics]], [[Trickle-down economics]], [[Consumer demand]], [[Humanoid robot]], [[Robotics]], [[AI proficiency]], [[Creative destruction]], [[Interregnum]], [[Capitalism]], [[Socialism]], [[Mixed economy]], [[Wealth tax]], [[Geopolitics]], [[Strait of Hormuz]], [[Oil price]], [[Drone warfare]], [[Midterm elections]], [[Populism]], [[Income inequality]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Banenverlies vraagt een plan]] *(2 afl.)*
+- [[Datacenters drijven kosten op]] *(2 afl.)*

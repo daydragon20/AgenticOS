@@ -251,3 +251,20 @@ Liefde is volgens Machin de kern van het mens-zijn en de grootste voorspeller va
 
 ## Concepten
 [[Attachment style]], [[Oxytocin]], [[Dopamine]], [[Beta-endorphin]], [[Limbic system]], [[Prefrontal cortex]], [[Biological market value]], [[Major histocompatibility complex]], [[Monogamy]], [[Polyamory]], [[Fatherhood]], [[Rough-and-tumble play]], [[Testosterone]], [[Paternal bonding]], [[Transition to parenthood]], [[Neuroplasticity]], [[Paradox of choice]], [[Dating app]], [[ADHD]], [[Autism]], [[Masking]], [[Empathy]], [[Biobehavioral synchrony]], [[Artificial intelligence]], [[Love drugs]], [[Social connection]], [[Infidelity]], [[Father figure]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Omgaan met ADHD]] *(10 afl.)*
+- [[Partner begrijpen en laten zien]] *(7 afl.)*
+- [[Apps plus echte ontmoetingen]] *(5 afl.)*
+- [[Investeer actief in relaties]] *(4 afl.)*
+- [[Chatbots geen mensen laten vervangen]] *(4 afl.)*
+- [[Veilig gehechte partner]] *(4 afl.)*
+- [[Modellen van liefde en monogamie]] *(3 afl.)*
+- [[Als koppel voorbereiden op ouderschap]] *(3 afl.)*
+- [[Hechtingsstijlen en veiligheid versus avontuur]] *(3 afl.)*
+- [[Gemak en swipen helpen niet]] *(3 afl.)*
+- [[Vader bindt met baby]] *(2 afl.)*
+- [[Vaderrol vanaf dag één]] *(2 afl.)*
+- [[Voorbereiden op vaderschap]] *(2 afl.)*
+- [[Facultatieve vaderrol]] *(2 afl.)*
+- [[Sociale media en dopaminehits]] *(2 afl.)*

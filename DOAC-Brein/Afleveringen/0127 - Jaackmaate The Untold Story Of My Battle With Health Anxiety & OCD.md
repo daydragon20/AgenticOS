@@ -169,3 +169,12 @@ Jack vertelt hoe een chaotische thuissituatie, een moeder met alcoholproblemen e
 
 ## Concepten
 [[Health anxiety]], [[OCD]], [[Arrival fallacy]], [[Overjustification effect]], [[Authenticity]], [[Purpose]], [[Money]], [[Freedom]], [[Imposter syndrome]], [[Boundaries]], [[Parental relationship]], [[Self-deprecating humor]], [[Alcohol]], [[Sleep]], [[Social media]], [[Therapy]], [[Panic attack]], [[Partner support]], [[Comedy]], [[Fatherhood]], [[Podcasting]], [[Burnout]], [[Anger]], [[Career]], [[Content creation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Arrival fallacy]] *(7 afl.)*
+- [[Hobby professionaliseren]] *(3 afl.)*
+- [[Specifiek doel met waarom]] *(3 afl.)*
+- [[Trollen met rust laten]] *(2 afl.)*
+- [[Een rol spelen put uit]] *(2 afl.)*
+- [[Drinken tegen angst]] *(2 afl.)*
+- [[Trollen en haat op Twitter]] *(2 afl.)*

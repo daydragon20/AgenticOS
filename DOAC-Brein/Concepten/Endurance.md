@@ -43,4 +43,4 @@ afleveringen: 4
 - **Vanguard-simpel vermogen van de gast**: Huis afbetaald → 20-25% in contanten → Vanguard-indexfondsen (vooral Total Stock Market, VTI) → Aandelen Markel (hij is commissaris) → Geen gokken op AI of sectoren; maximaliseer uithoudingsvermogen — [[0465 - The Savings Expert They're Lying To You About Buying A House! Tariffs Are]] `1:40:47`
 
 ## Verwant
-[[Independence]], [[Social comparison]], [[Compound interest]], [[Index fund]], [[Hedonic adaptation]], [[Regret]], [[Dollar cost averaging]], [[Risk]], [[Cryptocurrency]], [[Self-fulfilling prophecy]], [[Journey vs destination]], [[Building blocks]], [[Relationship]], [[Fame]], [[Mindfulness]]
+[[Independence]], [[Social comparison]], [[Compound interest]], [[Index fund]], [[Hedonic adaptation]], [[Regret]], [[Dollar cost averaging]], [[Risk]], [[Cryptocurrency]], [[Jealousy]], [[Fear of failure]], [[Loss of control]], [[Education system]], [[Preventive therapy]], [[Purpose]]

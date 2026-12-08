@@ -236,3 +236,24 @@ Gewichtsverlies draait om een calorietekort dat je volhoudt; het beste dieet is 
 
 ## Concepten
 [[Calorie deficit]], [[Energy balance]], [[Basal metabolic rate]], [[Thermic effect of food]], [[NEAT]], [[Metabolic adaptation]], [[Calorie tracking]], [[Adherence]], [[Artificial sweetener]], [[Sugar addiction]], [[Intermittent fasting]], [[Autophagy]], [[Ketogenic diet]], [[Visceral fat]], [[GLP-1 agonist]], [[Creatine]], [[Caffeine]], [[Whey protein]], [[Hypertrophy]], [[Progressive overload]], [[Resistance training]], [[Healthy user bias]], [[Randomized controlled trial]], [[Habit identity]], [[Discipline]], [[Binge eating]], [[Trauma]], [[Pain science]], [[Failure]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Krachttraining als basis]] *(22 afl.)*
+- [[Late cafeïne verstoort slaap]] *(13 afl.)*
+- [[Eerste stap belachelijk klein]] *(8 afl.)*
+- [[GLP-1 alleen met begeleiding]] *(6 afl.)*
+- [[Calorieën beperken als hulpmiddel]] *(5 afl.)*
+- [[Leefstijl aanpassen tijdens GLP-1]] *(4 afl.)*
+- [[Blijf in beweging bij tegenslag]] *(3 afl.)*
+- [[Train dicht bij falen]] *(2 afl.)*
+- [[Angst en eten beïnvloeden elkaar]] *(2 afl.)*
+- [[Coach inhuren voor emoties]] *(2 afl.)*
+- [[Terugwerken vanuit je ideale zelf]] *(2 afl.)*
+- [[Eerst ingrijpen, dan loslaten]] *(2 afl.)*
+- [[Afwegen en weglaten]] *(2 afl.)*
+- [[Creatinemonohydraat als keuze]] *(2 afl.)*
+- [[Whey en caseine als hulp]] *(2 afl.)*
+- [[Falen is feedback]] *(2 afl.)*
+- [[Energiebalans in en uit]] *(2 afl.)*
+- [[Relatief versus absoluut risico]] *(2 afl.)*
+- [[Niet stoppen uit pijnvermijding]] *(2 afl.)*

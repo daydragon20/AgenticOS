@@ -13,4 +13,4 @@ afleveringen: 1
 - Spyware zoals Pegasus (NSO Group) hackt een telefoon met alleen het nummer en geeft toegang tot camera, berichten en gesprekken zonder zichtbaar teken. Met nieuwe AI-modellen volgen volgens de gast de aanvallen op iOS elkaar nu razendsnel op. — [[0636 - The Hacker Who Hunts Predators Do These 3 Things Before You Get Hacked!]] `24:42`
 
 ## Verwant
-[[RFID]], [[Identity theft]], [[Captive portal]], [[Credit freeze]], [[Data broker]], [[Hardware security key]], [[Remote access trojan]], [[Data breach]], [[Faraday bag]], [[Rolling code]], [[Online grooming]], [[Digital footprint]], [[Two-factor authentication]], [[Cybersecurity]], [[Parental monitoring]]
+[[Identity theft]], [[Mobile advertising ID]], [[Faraday bag]], [[Digital footprint]], [[Data breach]], [[Two-factor authentication]], [[Session cookie]], [[Credit freeze]], [[Data broker]], [[VLAN]], [[OSINT]], [[Sextortion]], [[Internet of things]], [[Artificial intelligence]], [[RFID]]

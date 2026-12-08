@@ -187,3 +187,17 @@ Wilson legt uit hoe een kindertijd vol verwaarlozing, gaslighting en emotionele 
 
 ## Concepten
 [[Spirituality]], [[Childhood trauma]], [[Gaslighting]], [[Humor]], [[Gratitude]], [[Dukkha]], [[Present moment]], [[Hedonic adaptation]], [[Ego]], [[Shadow]], [[Meditation]], [[Surrender]], [[Twelve-step program]], [[Higher power]], [[Static]], [[Attachment]], [[Soul Boom]], [[Therapy]], [[Love]], [[Anxiety]], [[Bullying]], [[Mortality]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Meditatietechnieken in de praktijk]] *(8 afl.)*
+- [[Arrival fallacy]] *(7 afl.)*
+- [[Lachen om moeilijkheden]] *(6 afl.)*
+- [[Dankbaar beginnen aan de dag]] *(4 afl.)*
+- [[Stel geluk niet uit]] *(4 afl.)*
+- [[Ruis dempen met meditatie]] *(4 afl.)*
+- [[Niet elk argument winnen]] *(2 afl.)*
+- [[Overgave en tijd geven]] *(2 afl.)*
+- [[Spiritualiteit als verbinding]] *(2 afl.)*
+- [[Dankbaarheid bij somberheid]] *(2 afl.)*
+- [[Fouten snel toegeven]] *(2 afl.)*
+- [[Overgave aan een grotere macht]] *(2 afl.)*

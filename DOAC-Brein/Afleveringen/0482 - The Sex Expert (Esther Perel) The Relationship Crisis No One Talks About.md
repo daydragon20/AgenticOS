@@ -190,3 +190,16 @@ Perel waarschuwt voor sociale atrofie: we verliezen sociale vaardigheden omdat w
 
 ## Concepten
 [[Social atrophy]], [[Loneliness]], [[Dating apps]], [[Rejection]], [[Sexual recession]], [[Ambiguous loss]], [[Attention]], [[Desire]], [[Eroticism]], [[Monogamy]], [[Infidelity]], [[Trust]], [[Belonging]], [[Resilience]], [[Confidence]], [[Empathic witness]], [[Identity]], [[Self-care]], [[Masculinity]], [[Connection]], [[Pornography]], [[Workplace culture]], [[Conflict]], [[Trauma]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vaste tijd voor partner]] *(7 afl.)*
+- [[Anderen helpen en toelaten]] *(5 afl.)*
+- [[Apps plus echte ontmoetingen]] *(5 afl.)*
+- [[Praten met vreemden]] *(5 afl.)*
+- [[Gemak en swipen helpen niet]] *(3 afl.)*
+- [[Waarvoor vecht je]] *(2 afl.)*
+- [[Klein contact na een ontmoeting]] *(3 afl.)*
+- [[Schone tijd na afwezigheid]] *(2 afl.)*
+- [[Vertrouwen erkenning controle]] *(2 afl.)*
+- [[Probeer iets anders bij falen]] *(2 afl.)*
+- [[Bericht met nieuwsgierigheidskloof]] *(2 afl.)*

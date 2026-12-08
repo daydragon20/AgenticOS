@@ -234,3 +234,23 @@ Carr zegt dat dankbaarheid en een goed doel dichtbij (wat je morgen blij maakt) 
 
 ## Concepten
 [[Gratitude]], [[Hedonic treadmill]], [[Envy]], [[Imposter syndrome]], [[Systems vs goals]], [[Locus of control]], [[Agency]], [[Anxiety]], [[Grief]], [[Cancel culture]], [[Overton window]], [[Free speech]], [[Risk taking]], [[Resilience]], [[Self-esteem]], [[Confidence]], [[Specialization]], [[Flow state]], [[Community]], [[Dopamine]], [[Luck]], [[Innovator's dilemma]], [[Trade-offs]], [[Mortality]], [[Artificial intelligence]], [[Public speaking]], [[Alcohol]], [[Self-image]], [[Eating disorder]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Dankbaarheid als gewoonte]] *(18 afl.)*
+- [[Gezinstijd bewust inplannen]] *(9 afl.)*
+- [[Praten met wie het oneens is]] *(9 afl.)*
+- [[Praten over rouw]] *(5 afl.)*
+- [[Kleine beloftes aan jezelf]] *(7 afl.)*
+- [[Imposter syndrome als groei]] *(3 afl.)*
+- [[Ambitie versus onzekerheid]] *(3 afl.)*
+- [[Gezinstijd verloren aan werk]] *(3 afl.)*
+- [[Krachttraining drie keer per week]] *(3 afl.)*
+- [[Eerlijke vrienden en tegenslag]] *(2 afl.)*
+- [[Afleiding en iets leuks]] *(2 afl.)*
+- [[Zes maanden als kader]] *(2 afl.)*
+- [[Overambitieuze doelen en deadlines]] *(2 afl.)*
+- [[Goedkope dopamine online]] *(2 afl.)*
+- [[Vandaag voor morgen]] *(2 afl.)*
+- [[Zon vermijden of niet inkijken]] *(2 afl.)*
+- [[Loopbaan en intelligentie]] *(2 afl.)*
+- [[Innovatiepatronen herkennen]] *(2 afl.)*

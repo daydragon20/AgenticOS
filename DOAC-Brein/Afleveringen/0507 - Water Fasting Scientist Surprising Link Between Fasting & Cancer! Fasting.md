@@ -223,3 +223,15 @@ Goldhamer stelt dat water-only vasten, in rust en onder medisch toezicht, een un
 
 ## Concepten
 [[Fasting]], [[Intermittent fasting]], [[Ketosis]], [[Ketones]], [[Visceral fat]], [[Autophagy]], [[BDNF]], [[Hypertension]], [[Insulin resistance]], [[Gut microbiome]], [[Hormesis]], [[Refeeding syndrome]], [[Ultra-processed food]], [[Dopamine]], [[Salt]], [[Taste adaptation]], [[Whole food plant-based diet]], [[Autoimmune disease]], [[PCOS]], [[Detoxification]], [[Autonomic nervous system]], [[Learned helplessness]], [[Delayed gratification]], [[Gluconeogenesis]], [[Lymphoma]], [[Longevity]], [[Inflammation]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Te weinig eten stopt menstruatie]] *(8 afl.)*
+- [[Time restricted eating]] *(5 afl.)*
+- [[Eten op honger en moeheid]] *(8 afl.)*
+- [[Bloeddruk behandelen en bewaken]] *(4 afl.)*
+- [[Aanpak bij PCOS]] *(4 afl.)*
+- [[Verander in kleine stappen]] *(2 afl.)*
+- [[Cyclisch eten en refeeding]] *(2 afl.)*
+- [[Waterrapport en screening]] *(2 afl.)*
+- [[Medisch toezicht blijft nodig]] *(2 afl.)*

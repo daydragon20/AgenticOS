@@ -222,3 +222,16 @@ Greene stelt dat de meeste mensen slecht zijn in omgaan met anderen omdat ze den
 
 ## Concepten
 [[Self-awareness]], [[Shadow self]], [[Narcissism]], [[Persona]], [[Reinvention]], [[Death ground strategy]], [[Sense of urgency]], [[Purpose]], [[Mastery]], [[Envy]], [[Frenemy]], [[Schadenfreude]], [[Body language]], [[Micro-expression]], [[Emotional contagion]], [[Confidence]], [[Strategy]], [[Amor fati]], [[Mortality]], [[The sublime]], [[Emotional regulation]], [[Plan B]], [[Critical thinking]], [[Stoicism]], [[Politics]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezondheid niet voor lief nemen]] *(4 afl.)*
+- [[Succes van anderen gunnen]] *(3 afl.)*
+- [[Jezelf herscheppen in andermans ogen]] *(2 afl.)*
+- [[Details en basislijn opmerken]] *(3 afl.)*
+- [[Omring je met doeners]] *(2 afl.)*
+- [[Plan B ondermijnt plan A]] *(2 afl.)*
+- [[Neem eng kansen op eigen weg]] *(2 afl.)*
+- [[Jezelf niet afbreken]] *(2 afl.)*
+- [[Hoog vragen met overtuiging]] *(2 afl.)*
+- [[Situaties vooraf doorspelen]] *(2 afl.)*
+- [[Reageren op provocatie en agressie]] *(2 afl.)*

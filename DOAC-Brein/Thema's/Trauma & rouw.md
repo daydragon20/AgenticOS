@@ -3,10 +3,10 @@ type: thema
 ---
 # Trauma & rouw
 
-116 afleveringen.
+122 afleveringen.
 
 ## Kernconcepten
-[[Grief]], [[Resilience]], [[Trauma]], [[Therapy]], [[Parenting]], [[Authenticity]], [[Forgiveness]], [[Anxiety]], [[Identity]], [[Depression]], [[Purpose]], [[Childhood trauma]], [[Addiction]], [[Social media]], [[Loneliness]], [[Vulnerability]], [[Gratitude]], [[Work-life balance]], [[Mental health]], [[Imposter syndrome]], [[Boundaries]], [[People pleasing]], [[Happiness]], [[Emotional regulation]], [[Shame]], [[Self-awareness]], [[Fatherhood]], [[Empathy]], [[Masculinity]], [[Trust]], [[Alcohol]], [[Acceptance]], [[Entrepreneurship]], [[Self-worth]], [[Meditation]], [[Attachment style]], [[Marriage]], [[Mindfulness]], [[Sleep]], [[Creativity]]
+[[Grief]], [[Resilience]], [[Trauma]], [[Therapy]], [[Parenting]], [[Authenticity]], [[Forgiveness]], [[Anxiety]], [[Purpose]], [[Identity]], [[Depression]], [[Childhood trauma]], [[Addiction]], [[Loneliness]], [[Social media]], [[Gratitude]], [[Vulnerability]], [[Work-life balance]], [[Imposter syndrome]], [[Mental health]], [[Boundaries]], [[People pleasing]], [[Self-awareness]], [[Happiness]], [[Emotional regulation]], [[Shame]], [[Trust]], [[Alcohol]], [[Fatherhood]], [[Empathy]], [[Masculinity]], [[Entrepreneurship]], [[Sleep]], [[Acceptance]], [[Mindfulness]], [[Self-worth]], [[Meditation]], [[Creativity]], [[Attachment style]], [[Marriage]]
 
 ## Afleveringen
 - [[0635 - Financial Crash Expert Biggest Money Mistake You'll Make, Everyone Gets T]]
@@ -19,7 +19,13 @@ type: thema
 - [[0590 - How Did You Go From Calling Trump 'America's Hitler' To Vice President]]
 - [[0588 - Archaeology WARNING They Secretly Found Antarctica 300 Years Before Us -]]
 - [[0586 - Christian Apologist The Truth About Christianity (And Why Atheism Is Fadi]]
+- [[0570 - Ivanka Trump Her Dad Told Her He'd Run for President Two Weeks Before]]
+- [[0542 - Leaky Gut Expert This Gut Mistake Leads To Cancer. The Cheap Spice That H]]
+- [[0528 - Tim Ferriss 4 Science-Backed Tools That Rewired Decades of Childhood Trau]]
+- [[0526 - No.1 Brain Scientist Your Brain Is Lying To You! Here's How I Discovered]]
+- [[0524 - Kamala Harris America Is At Breaking Point & I'm Deeply Concerned About T]]
 - [[0518 - Louis Tomlinson The Room Was Cold That Day. When The Police Knocked... I]]
+- [[0502 - Neuroscience Expert Dr. Tara Swart on Evidence We Can Communicate After D]]
 - [[0496 - Gavin Newsom, The Next President Of The US America's At Breaking Point &]]
 - [[0486 - Buddhist Teacher No One Is Talking About This Hidden Epidemic! The Wester]]
 - [[0477 - Jimmy Fallon I Wasn’t Prepared For The Hate… It Was Brutal. I Was Starvin]]
@@ -125,3 +131,6 @@ type: thema
 - [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]]
 - [[0061 - Joe Wicks on Addiction, Childhood Trauma, Depression And World Domination]]
 - [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
+
+## ↓ Onderwerpen
+- [[Hulp zoeken, steun en rouw]]

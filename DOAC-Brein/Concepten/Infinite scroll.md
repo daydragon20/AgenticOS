@@ -14,4 +14,4 @@ afleveringen: 1
 - Het verwijderen van natuurlijke eindpunten (paginering, einde van de feed) is het wegnemen van het 'back stop' bij infinite scroll. — [[0624 - Neuroscientist Dr Sahar Yousef How to Break Phone Addiction and Focus]] `39:29`
 
 ## Verwant
-[[Dopamine]], [[Brain break]], [[Focus sprint]], [[Neuroplasticity]], [[Switch cost]], [[Social connection]], [[Default settings]], [[Attentional residue]], [[Grayscale]], [[Chronotype]], [[Variable reward]], [[Cognitive bias]], [[Emotional avoidance]], [[Strategic automaticity]], [[Insight]]
+[[Multitasking]], [[Most important tasks]], [[Rumination]], [[Social connection]], [[Default settings]], [[Chronotype]], [[Grayscale]], [[Parkinson's law]], [[VIP notifications]], [[Cognitive bias]], [[Meaning of life]], [[Short-form content]], [[Neuroplasticity]], [[Emotional avoidance]], [[Insight]]

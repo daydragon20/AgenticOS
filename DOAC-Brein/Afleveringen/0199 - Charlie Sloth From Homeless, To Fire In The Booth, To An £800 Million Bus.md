@@ -158,3 +158,14 @@ Charlie Sloth ging van opgroeien in een arme wijk en wonen in een schuur zonder 
 
 ## Concepten
 [[Self-belief]], [[Self-doubt]], [[Visualisation]], [[Branding]], [[Integrity]], [[Intellectual property]], [[Ownership]], [[Work ethic]], [[Audience understanding]], [[Shadow marketing]], [[Delegation]], [[Imposter syndrome]], [[Work-life balance]], [[Workaholism]], [[Growth mindset]], [[Class]], [[Role model]], [[Reputation]], [[Team building]], [[Resilience]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Tijd voor zelfreflectie]] *(2 afl.)*
+- [[Gezinstijd verloren aan werk]] *(3 afl.)*
+- [[Reputatie en privéleven beschermen]] *(2 afl.)*
+- [[Eerst jezelf op gang trappen]] *(3 afl.)*
+- [[Zelfwaarde aan werk gekoppeld]] *(3 afl.)*
+- [[Kwaliteit boven kanaal]] *(2 afl.)*
+- [[Val op door anders te zijn]] *(2 afl.)*
+- [[Merk voor een gemeenschap]] *(2 afl.)*
+- [[Twijfel houdt je gegrond]] *(2 afl.)*

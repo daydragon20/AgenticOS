@@ -198,3 +198,10 @@ Amoruso vertelt hoe een rebelse, depressieve schoolverlater zonder geld of plan 
 
 ## Concepten
 [[Valuation]], [[Venture capital]], [[Bootstrapping]], [[Product validation]], [[Imposter syndrome]], [[First principles thinking]], [[Reverse engineering]], [[Brand]], [[Hiring]], [[Leadership]], [[Intuition]], [[Self-criticism]], [[Depression]], [[ADHD]], [[Rebellion]], [[Authority]], [[Failure]], [[Resilience]], [[Founder-market fit]], [[Angel investing]], [[Magical thinking]], [[Imposter advantage]], [[Pre-existing condition]], [[Hoffman process]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Groot denken en vooraf regelen]] *(3 afl.)*
+- [[Neem bedenktijd]] *(4 afl.)*
+- [[Adviseur met eigen belang]] *(2 afl.)*
+- [[Eigen stem boven experts]] *(2 afl.)*
+- [[CEO ziet maar een fractie]] *(2 afl.)*

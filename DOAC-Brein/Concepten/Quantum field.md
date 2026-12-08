@@ -16,4 +16,4 @@ afleveringen: 1
 - Gedachte is de elektrische lading en verheven emotie de magnetische lading; met een coherent brein en hart zendt je volgens hem een nieuw signaal in het veld en verandert je ervaring. Dit is een mystieke, onbewezen claim. ⚠️ — [[0450 - Dr. Joe Dispenza Secret To Living Without Fear & Anxiety Forever! Your Mi]] `1:38:48`
 
 ## Verwant
-[[Homeostasis]], [[Psychedelics]], [[Metacognition]], [[Default mode network]], [[Emotional addiction]], [[Trauma]], [[Gamma waves]], [[Epigenetics]], [[Neuroplasticity]], [[Oxytocin]], [[Autonomic nervous system]], [[Forgiveness]], [[Meditation]], [[Spirituality]], [[Survival mode]]
+[[Meditation]], [[Psychedelics]], [[Mystical experience]], [[Metacognition]], [[Autonomic nervous system]], [[Immune system]], [[Survival mode]], [[Oxytocin]], [[Mental rehearsal]], [[Subconscious mind]], [[Trauma]], [[Brain waves]], [[Gamma waves]], [[Emotional addiction]], [[Neuroplasticity]]

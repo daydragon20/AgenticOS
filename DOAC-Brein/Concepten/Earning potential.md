@@ -18,4 +18,4 @@ afleveringen: 1
 - Een stewardess bij Emirates zou volgens Steven tot 10 keer meer kunnen verdienen op privéjets door tips. Dezelfde skills, een andere markt. ⚠️ — [[0071 - Extremely Honest Q&A]] `09:18`
 
 ## Verwant
-[[Hedonic adaptation]], [[Sales]], [[Acceptance]], [[Comfort zone]], [[Depression]], [[Gratitude]], [[Envy]], [[Carrière]], [[Prioritization]], [[Ambition]], [[Geluk]], [[Social comparison]], [[Compounding]], [[Discipline]], [[Identity]]
+[[Discipline]], [[Geluk]], [[Self-awareness]], [[Imposter syndrome]], [[Prioritization]], [[Social comparison]], [[Compounding]], [[Comfort zone]], [[Relationships]], [[Meaning of life]], [[Goal setting]], [[Optimism]], [[Hobbies]], [[Sales]], [[Impatience]]

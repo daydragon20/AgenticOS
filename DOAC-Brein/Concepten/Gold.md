@@ -22,4 +22,4 @@ afleveringen: 3
 - Het voorbeeld van Rusland toont dat andere vormen van reserves bevroren konden worden, goud niet. — [[0602 - Ray Dalio I Predicted The 2008 Crash, I Know What Comes Next]] `29:45`
 
 ## Verwant
-[[Inflation]], [[Index fund]], [[Entrepreneurship]], [[Artificial intelligence]], [[Dopamine]], [[Taxes]], [[Liability]], [[Mortgage]], [[Retirement]], [[Financial education]], [[Stereotype threat]], [[75-15-10 rule]], [[Cash-on-cash return]], [[Paycheck to paycheck]], [[Debt]]
+[[Inflation]], [[Index fund]], [[Entrepreneurship]], [[Artificial intelligence]], [[Compound interest]], [[Limiting belief]], [[Financial fitness]], [[Financial education]], [[Stereotype threat]], [[Cash-on-cash return]], [[Speculative assets]], [[75-15-10 rule]], [[Taxes]], [[Mortgage]], [[Asset]]

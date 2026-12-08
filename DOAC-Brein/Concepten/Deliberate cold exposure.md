@@ -14,4 +14,4 @@ afleveringen: 1
 - Koude als vrijwillige stress traint het kalm blijven bij een adrenalinevloed, wat overgaat naar onvrijwillige stress; je krijgt geen tien stresssystemen maar één. — [[0612 - Andrew Huberman The Real Reason You Can't Get Deep Sleep & Wake Up Exhaus]] `31:00`
 
 ## Verwant
-[[Stress tolerance]], [[Long-wavelength light]], [[Starch]], [[Top-down inhibition]], [[Purpose]], [[Peptides]], [[Neuroplasticity]], [[Gratitude]], [[Exercise]], [[Protein]], [[Meditation]], [[Spirituality]], [[Morning sunlight]], [[Vitamin D]], [[Physiological sigh]]
+[[Prayer]], [[Meditation]], [[Omega-3]], [[Melatonin]], [[Top-down inhibition]], [[Creatine]], [[Self-testing]], [[Long-wavelength light]], [[NEAT]], [[Alpha-GPC]], [[Starch]], [[Muscle]], [[Purpose]], [[Stress tolerance]], [[Vagus nerve]]

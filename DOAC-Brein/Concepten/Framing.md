@@ -33,4 +33,4 @@ afleveringen: 2
 - **Frame voor je brainstormt**: Formuleer de vraag op meerdere manieren → Vraag welk probleem je echt oplost voor de gebruiker → Brainstorm pas daarna antwoorden — [[0639 - Neuroscientist Who Studies Luck These Small Habits Are Deciding Your Love]] `1:33:36`
 
 ## Verwant
-[[Reciprocity]], [[Novelty]], [[Storytelling]], [[Customer service]], [[Remote work]], [[Habit]], [[Price elasticity]], [[Education]], [[Career]], [[Brand building]], [[Friction]], [[Counter-signaling]], [[Uncertainty]], [[Perceived value]], [[Innovation]]
+[[Reciprocity]], [[Habit]], [[Career]], [[Experience good]], [[Uncertainty]], [[Scarcity]], [[Data]], [[Friction]], [[Psychological moonshot]], [[Self-awareness]], [[Innovation]], [[Curiosity]], [[Customer service]], [[Customer need]], [[Remote work]]

@@ -257,3 +257,27 @@ Jamnadas stelt dat hartziekte vooral het gevolg is van ontsteking, en dat hoge i
 
 ## Concepten
 [[Insulin resistance]], [[Hyperinsulinemia]], [[Visceral fat]], [[Inflammation]], [[Atherosclerosis]], [[Coronary calcium score]], [[Fasting]], [[Intermittent fasting]], [[Ketosis]], [[Autophagy]], [[Stem cell]], [[Gut microbiome]], [[Leaky gut]], [[Fatty liver]], [[Dietary fiber]], [[Vitamin K2]], [[Vitamin D3]], [[Toxins]], [[Mold]], [[Small dense LDL]], [[Statin]], [[Vagus nerve]], [[Heart rate variability]], [[Advanced glycation end products]], [[Resistant starch]], [[Omega-3]], [[Sleep]], [[Caffeine]], [[Mindfulness]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vitamine D meten en aanvullen]] *(24 afl.)*
+- [[Zeven tot negen uur slaap]] *(13 afl.)*
+- [[Suiker weglaten]] *(9 afl.)*
+- [[Omega-3 via voeding of supplement]] *(10 afl.)*
+- [[Vezels en groentevariatie]] *(7 afl.)*
+- [[Zone 2 en sprints]] *(5 afl.)*
+- [[Gefermenteerd voedsel en fermenteerbare vezel]] *(5 afl.)*
+- [[Aantal koppen koffie per dag]] *(5 afl.)*
+- [[Wat insulineresistentie veroorzaakt]] *(4 afl.)*
+- [[Ontbijt niet automatisch]] *(3 afl.)*
+- [[Aerobe en krachtige training combineren]] *(3 afl.)*
+- [[Zaadoliën versus olijfolie en boter]] *(3 afl.)*
+- [[Soorten vastenmethodes]] *(3 afl.)*
+- [[Vloeibare calorieën verhogen insuline]] *(3 afl.)*
+- [[Vagus activeren met 4-8 ademhaling]] *(2 afl.)*
+- [[Accepteer wat niet te veranderen is]] *(2 afl.)*
+- [[Voeding op behoefte en begeleid vasten]] *(2 afl.)*
+- [[Te veel intensief sporten]] *(2 afl.)*
+- [[Hybride auto en spaarrekening]] *(2 afl.)*
+- [[Supplementenstapel van de gast]] *(2 afl.)*
+- [[Suiker leidt tot vetlever]] *(2 afl.)*
+- [[Lipidentests en LDL laag]] *(2 afl.)*

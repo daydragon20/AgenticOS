@@ -168,3 +168,13 @@ Sadhguru betoogt dat lijden en de naderende mentale-gezondheidspandemie voortkom
 
 ## Concepten
 [[Consciousness]], [[Compulsion]], [[Identification]], [[Mental health]], [[Suffering]], [[Inner engineering]], [[Meditation]], [[Endocannabinoid]], [[Breathing]], [[Trauma]], [[Purpose]], [[Meaning of life]], [[Artificial intelligence]], [[Intellect]], [[Competition]], [[Emotional regulation]], [[Stress]], [[Soil health]], [[Nutrition]], [[Suicide]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Kind niet bijzaak laten voelen]] *(2 afl.)*
+- [[Gedachten niet onderdrukken]] *(4 afl.)*
+- [[Wees jezelf met littekens]] *(2 afl.)*
+- [[Handhouding en laag-naar-hoog ademen]] *(2 afl.)*
+- [[Geluk niet buiten jezelf hangen]] *(2 afl.)*
+- [[Eerst vreugde van binnenuit]] *(2 afl.)*
+- [[Uitputting van oprichters]] *(2 afl.)*
+- [[Blijf kalm in een crisis]] *(2 afl.)*

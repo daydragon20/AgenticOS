@@ -1,10 +1,10 @@
 ---
 type: concept
-afleveringen: 16
+afleveringen: 17
 ---
 # Delayed gratification
 
-*Komt voor in 16 aflevering(en).*
+*Komt voor in 17 aflevering(en).*
 
 ## Hoe gasten het zien
 - Een directe prikkel kunnen laten staan voor een betere beloning later; sterk gelinkt aan succes in het leven. — [[0208 - 5 Scientific Rules for Making & Breaking Habits!]]
@@ -19,6 +19,7 @@ afleveringen: 16
 - Delay discounting werkt twee kanten op: we stellen de pijn van beginnen uit en onderschatten een leven van ellende. — [[0438 - The Man That Makes Millionaires Turn $100 to $10k With This Step By Step]]
 - Doen wat goed is voor de lange termijn in plaats van korte termijn genot. — [[0507 - Water Fasting Scientist Surprising Link Between Fasting & Cancer! Fasting]]
 - Rijke mensen denken in decennia en investeren in plaats van consumeren; een decennium van opoffering. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]]
+- Uitgestelde beloning, mogelijk gemaakt door de prefrontale cortex die plant en toekomst projecteert. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]]
 - Eerst het werk doen voor de beloning komt; Cuban verwijst naar Munger en Buffett. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]]
 
 ## Advies
@@ -64,9 +65,11 @@ afleveringen: 16
 - Voor extreme verandering is extreme opoffering nodig: schrap abonnementen, werk extra (Uber, McDonald's), omdat het gemiddelde Netflix-uren per dag beter naar inkomen kunnen. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:02:13`
 - Los voor inkomen op, niet alleen voor kosten: je komt sneller bij je doel door je inkomen te vergroten dan door steeds minder uit te geven, tenzij je in nood zit. Het blijft wel een afweging van tijd tegen geld. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:44:13`
 - Wat het uur kost telt: Singh laat zich 45 minuten per rit rijden om te werken, wat 1,5 uur terugwint dat meer waard is dan de ritkosten. — [[0511 - No.1 Money Saving Experts Do Not Buy A House! Putting Money In A Bank Mak]] `1:46:17`
+- Moeilijke gewoonten (sporten) zetten druk op de pijnkant; het brein compenseert met dopamine, endorfine en endocannabinoiden aan de plezierkant, maar vertraagd: je betaalt vooraf. Oefening is op celniveau eerst toxisch. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `56:30`
+- Vooraf plannen activeert de prefrontale cortex voor lange termijn beloning (Sam McClure: directe beloning activeert emotiebrein); dit maakt moeilijke dingen doen mogelijk. — [[0543 - Dopamine Expert Short Form Videos Are Frying Your Brain! This Is A Dopami]] `1:00:37`
 - Offer is eigenlijk uitgestelde bevrediging: Cuban sliep op de vloer, werkte nachtelijk als barman en leerde software beter dan wie ook behalve de maker zelf. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `22:28`
 - Delayed gratification ontbreekt tegenwoordig; wie niet eerst het werk doet krijgt de beloning niet. Lange-termijndenken is de tegenhanger van get-rich-quick. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `29:42`
 - Buffett en Munger investeerden soms jaren niet; Cuban doet hetzelfde: spring niet in de markt, er komt altijd een bear market en daar is het geld verdiend. Tijdens COVID kocht hij alles op toen het crashte. — [[0627 - Mark Cuban The Next Market Crash Is Where The Real Money Is Made!]] `30:14`
 
 ## Verwant
-[[Dopamine]], [[Happiness]], [[Compound interest]], [[Parenting]], [[Gratitude]], [[Anxiety]], [[Communication]], [[Purpose]], [[Career]], [[Focus]], [[Entrepreneurship]], [[Goal setting]], [[Meaning]], [[Motivation]], [[Sales]]
+[[Dopamine]], [[Happiness]], [[Compound interest]], [[Parenting]], [[Anxiety]], [[Communication]], [[Gratitude]], [[Loneliness]], [[Purpose]], [[Career]], [[Focus]], [[Entrepreneurship]], [[Artificial intelligence]], [[Goal setting]], [[Meaning]]

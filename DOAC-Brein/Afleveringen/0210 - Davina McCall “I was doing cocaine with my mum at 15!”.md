@@ -185,3 +185,14 @@ Davina vertelt hoe een jeugd met een instabiele moeder een diepe verlatingsangst
 
 ## Concepten
 [[Fear of abandonment]], [[People pleasing]], [[Addiction]], [[Narcotics Anonymous]], [[Hypnosis]], [[Inner child]], [[Fame]], [[Grief]], [[Terminal illness]], [[Menopause]], [[Hormone replacement therapy]], [[Manifestation]], [[Proactivity]], [[Attachment style]], [[Forgiveness]], [[Boundaries]], [[Cancel culture]], [[Gratitude]], [[Self-care]], [[Emotional intimacy]], [[Legacy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Een verslaafde naaste helpen]] *(8 afl.)*
+- [[Gestructureerde steun zoeken]] *(5 afl.)*
+- [[Laat je gezondheid onderzoeken]] *(3 afl.)*
+- [[Wachten met reageren]] *(2 afl.)*
+- [[Initiatief nemen met waarde]] *(2 afl.)*
+- [[Leef nu, geen bucketlist]] *(2 afl.)*
+- [[Toxische mensen en gewoonten loslaten]] *(2 afl.)*
+- [[Ondergoed dat comfortabel zit]] *(2 afl.)*
+- [[Liefde zeggen voor het te laat is]] *(2 afl.)*

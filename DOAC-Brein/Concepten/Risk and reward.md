@@ -18,4 +18,4 @@ afleveringen: 1
 - Ten Hag liet hem data zien: schoten van afstand uit het midden misten het vaakst, dichter bij de box en links of rechts scoorde hij beter. Daarom neemt hij minder schoten van 25 meter en meer vanaf 18 meter. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `51:32`
 
 ## Verwant
-[[Fearlessness]], [[Work ethic]], [[Autonomy]], [[Leadership]], [[Manager relationship]], [[Media misrepresentation]], [[Stability]], [[Loyalty]], [[Parenting]], [[Criticism]], [[Growth mindset]], [[Character]], [[Recruitment]], [[Focus]], [[Respect]]
+[[Parenting]], [[Media misrepresentation]], [[Data-driven feedback]], [[Leadership]], [[Character]], [[Fearlessness]], [[Respect]], [[Family support]], [[Role balance]], [[Social media discipline]], [[Growth mindset]], [[Loyalty]], [[Autonomy]], [[Manager relationship]], [[Work ethic]]

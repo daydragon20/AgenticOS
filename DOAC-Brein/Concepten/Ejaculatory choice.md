@@ -21,4 +21,4 @@ afleveringen: 1
 - **ME-breath (ejaculatory choice)**: Knijp de PC-spier samen. → Gebruik de 'cool draw'-ademhaling (Taoïstisch). → Maak een ontspannen bekkenrotatie in plaats van piston-beweging. → Oefen eerst tijdens masturbatie met trage tijd. → Pas het toe tijdens vrijen en blijf aanwezig, uit je hoofd. — [[0412 - Orgasm Queen Do This For 20 Minutes Before Having Sex & Have Sex With The]] `1:03:24`
 
 ## Verwant
-[[Safety and novelty]], [[Libido vs desire vs arousal]], [[Oxytocin]], [[Sex education]], [[Body image]], [[Non-monogamy]], [[Sexual biohacking]], [[Platinum rule]], [[Erectile tissue]], [[Pelvic floor]], [[Yoni massage]], [[Couples therapy]], [[Mercy sex]], [[Arousal]], [[Communication]]
+[[Mercy sex]], [[Safety and novelty]], [[Libido vs desire vs arousal]], [[Expanded orgasm]], [[Non-monogamy]], [[Arousal]], [[Platinum rule]], [[Oxytocin]], [[Dissociation]], [[STI testing]], [[Couples therapy]], [[Foreplay]], [[Sexual trauma]], [[Yoni massage]], [[Body image]]

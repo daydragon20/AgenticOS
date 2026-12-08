@@ -18,4 +18,4 @@ afleveringen: 1
 - Stille ontevredenheid in teams en gezinnen is voorspelbaar uit het vermogen om oncomfortabele gesprekken te voeren. — [[0360 - Simon Sinek Strong Thigh Muscles = More friends, This Is Why You Can't Ma]] `1:38:06`
 
 ## Verwant
-[[Mental fitness]], [[Storytelling]], [[Friendship]], [[Remote work]], [[Trust]], [[Residual beneficiary]], [[Giving mindset]], [[Insecurity]], [[Service]], [[Validation]], [[Leadership]], [[Loneliness]], [[Longevity]], [[Public speaking]], [[Individualism]]
+[[Consistency]], [[Trust]], [[Money as fuel]], [[Leadership]], [[Public speaking]], [[Loneliness]], [[Workplace culture]], [[Student mindset]], [[Remote work]], [[Giving mindset]], [[Service]], [[Validation]], [[Storytelling]], [[Active listening]], [[Conflict resolution]]

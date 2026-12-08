@@ -161,3 +161,17 @@ Hinge werd pas succesvol toen McLeod het doel verlegde van engagement naar één
 
 ## Concepten
 [[Online dating]], [[Vulnerability]], [[Authenticity]], [[Empathy]], [[Loneliness]], [[Social media]], [[Mental model]], [[North Star metric]], [[Product-market fit]], [[Stigma]], [[Word of mouth]], [[First principles thinking]], [[Company culture]], [[Decision-making]], [[Failure]], [[Hiring]], [[Addiction recovery]], [[Artificial intelligence]], [[Matchmaking]], [[Gen Z]], [[Marketplace liquidity]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerlijk over wie je bent]] *(4 afl.)*
+- [[Eenzaamheid en vergelijking]] *(4 afl.)*
+- [[Partnerbeeld en -waarde bijstellen]] *(4 afl.)*
+- [[Cultuur waarin falen mag]] *(3 afl.)*
+- [[Cultuur vroeg beschrijven]] *(2 afl.)*
+- [[Eerlijk en authentiek daten]] *(3 afl.)*
+- [[Neem het initiatief]] *(2 afl.)*
+- [[Cultuur terugredeneren]] *(2 afl.)*
+- [[Foto's tonen wie je bent]] *(2 afl.)*
+- [[Relatiemodel aan werkelijkheid toetsen]] *(2 afl.)*
+- [[Kernwaarden van karakter]] *(2 afl.)*
+- [[Te smal partnerbeeld]] *(2 afl.)*

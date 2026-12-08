@@ -16,4 +16,4 @@ afleveringen: 1
 - **CLOSER verkoopgesprek (Alex)**: Clarify: vraag waarom ze er zijn en luister. → Label: bevestig het probleem dat je kunt oplossen. → Overview: vraag naar eerdere pogingen en pijn. → Sell: noem drie punten met korte analogie, maximaal 90 seconden. → Explain: behandel bezwaren. → Reinforce: bevestig de beslissing en overdracht aan onboarding. — [[0500 - Money Making Experts This 3-Step 'Offer' Formula Makes $20k Per Month! Al]] `01:31:58`
 
 ## Verwant
-[[Positioning]], [[Supply and demand]], [[Market positioning]], [[Sales]], [[P&L]], [[MOAT framework]], [[Offer]], [[Parasocial relationship]], [[Outreach]], [[Email marketing]], [[Networking]], [[Frameworks]], [[Financial engineering]], [[Franchise]], [[Proof]]
+[[First impression]], [[Arbitrage]], [[Status]], [[Mentorship]], [[Motivation]], [[Positioning]], [[Unfair advantage]], [[Pitching]], [[Total addressable market]], [[Friction]], [[Content creation]], [[Passive income]], [[Targeting]], [[Partnerships]], [[Confidence]]

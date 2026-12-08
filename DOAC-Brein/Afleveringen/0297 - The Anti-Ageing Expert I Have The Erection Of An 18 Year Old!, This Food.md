@@ -196,3 +196,11 @@ Brian Johnson meet vrijwel elk biologisch proces in zijn lichaam en laat een alg
 
 ## Concepten
 [[Sleep]], [[Blueprint]], [[Biological age]], [[NAD]], [[Extra virgin olive oil]], [[Polyphenol]], [[Oxidized LDL]], [[Nocturnal erection]], [[Shockwave therapy]], [[Gene therapy]], [[Follistatin]], [[Hair loss]], [[Priming]], [[Self-deception]], [[Social norms]], [[People pleasing]], [[Superintelligence]], [[Longevity]], [[Psychedelics]], [[Air quality]], [[Measurement]], [[Discipline]], [[VO2 max]], [[Heart rate variability]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Elke dag zelfde opstaantijd]] *(9 afl.)*
+- [[Zelfbedrog en eigen waarde]] *(4 afl.)*
+- [[Basisgedrag tegen veroudering]] *(3 afl.)*
+- [[Eerst aan jezelf werken (2)]] *(3 afl.)*
+- [[Verleiding uit de omgeving halen]] *(2 afl.)*
+- [[Haarbehoud-protocol]] *(2 afl.)*

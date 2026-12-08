@@ -154,3 +154,13 @@ Roman Kemp vertelt hoe de zelfdoding van zijn beste vriend en radioproducer Joe 
 
 ## Concepten
 [[Suicide prevention]], [[Depression]], [[Male mental health]], [[Toxic masculinity]], [[Friendship]], [[Grief]], [[Trauma]], [[Mental health education]], [[Luck]], [[Preparation]], [[Career growth]], [[Initiative]], [[Fame]], [[Grounding]], [[Happiness]], [[Romantic relationships]], [[Work-life balance]], [[Imposter syndrome]], [[Digital detox]], [[Mental health language]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Vaste vriendengroep]] *(5 afl.)*
+- [[Luck als voorbereiding plus kans]] *(2 afl.)*
+- [[Eenzaamheid en vergelijking]] *(4 afl.)*
+- [[Train je geluk]] *(3 afl.)*
+- [[Blij werk of gewoon goed worden]] *(2 afl.)*
+- [[Neem het initiatief]] *(2 afl.)*
+- [[Taal rond zelfdoding]] *(2 afl.)*
+- [[Neem initiatief bij terugtrekkers]] *(2 afl.)*

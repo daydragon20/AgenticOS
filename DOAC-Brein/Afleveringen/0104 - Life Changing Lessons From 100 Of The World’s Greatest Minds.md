@@ -195,3 +195,34 @@ Zes fragmenten, één lijn: je prestaties en je welzijn hangen af van hoe je den
 
 ## Concepten
 [[Consistency]], [[Decision-making]], [[One degree of change]], [[Strengths]], [[Reframing]], [[Perspective]], [[Failure]], [[Vulnerability]], [[Growth mindset]], [[Fixed mindset]], [[Self-esteem]], [[Resilience]], [[Praise]], [[Visualization]], [[Chimp model]], [[Grief]], [[Rebound relationship]], [[Happiness equation]], [[Expectations]], [[Neuroplasticity]], [[Radical acceptance]], [[Personal responsibility]], [[Therapy]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Bouwen op je sterktes]] *(5 afl.)*
+- [[Focus op wat je kunt controleren]] *(5 afl.)*
+- [[Het chimp-model leren]] *(5 afl.)*
+- [[Geluksvergelijking werkelijkheid min verwachting]] *(6 afl.)*
+- [[Doelen dagelijks visualiseren]] *(4 afl.)*
+- [[Chimp niet misleiden]] *(3 afl.)*
+- [[Beslis zelf en beoordeel het proces]] *(3 afl.)*
+- [[Kwetsbaarheid tonen]] *(4 afl.)*
+- [[Onzekerheid versus wat je wilt]] *(4 afl.)*
+- [[Consistentie boven intensiteit]] *(3 afl.)*
+- [[Zwakte repareren kan sterkte verzwakken]] *(2 afl.)*
+- [[Visualisatie voor prestatie]] *(3 afl.)*
+- [[Veerkracht boven zelfvertrouwen]] *(2 afl.)*
+- [[Chimp, mens en computer]] *(3 afl.)*
+- [[Happiness flowchart]] *(2 afl.)*
+- [[Negatief nieuws vervormt je brein]] *(3 afl.)*
+- [[Zelfkennis als basis]] *(3 afl.)*
+- [[Afstand nemen na tegenslag]] *(3 afl.)*
+- [[Rouw laat zich niet versnellen]] *(3 afl.)*
+- [[Eén graad verandering]] *(2 afl.)*
+- [[Oordeel niet op uitkomst]] *(2 afl.)*
+- [[Fragiel zelfvertrouwen vermijden]] *(2 afl.)*
+- [[Faalprincipes]] *(2 afl.)*
+- [[Prijs inzet, niet talent]] *(2 afl.)*
+- [[Fixed versus growth mindset]] *(2 afl.)*
+- [[Drie maanden rouwen]] *(2 afl.)*
+- [[Vragen bij negatieve gedachten]] *(2 afl.)*
+- [[Kleine aanpassing, groot effect]] *(2 afl.)*
+- [[Verwachtingen en standaardgezicht]] *(2 afl.)*

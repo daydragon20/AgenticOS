@@ -27,4 +27,4 @@ afleveringen: 2
 - Suiker en kanker: insuline is een groeifactor; insuline veroorzaakt mitochondriale dysfunctie en voedt de routes die kankercellen nodig hebben (pentosefosfaat, Randle-cyclus, de novo lipogenese); sommige tumoren zoals pancreaskanker hebben transketolase dat fructose naar glucose omzet; fructose zou delingssignalen geven. ⚠️ — [[0516 - No. 1 Sugar Expert 17 Seconds Of Pleasure Can Rewire Your Brain!]] `1:22:31`
 
 ## Verwant
-[[Dopamine]], [[Serotonin]], [[Metabolic Matrix]], [[Ultra-processed food]], [[Amygdala]], [[Mitochondria]], [[Cortisol]], [[Addiction]], [[Fiber]], [[Omega-3]], [[Insulin]], [[Artificial sweeteners]], [[Visceral fat]], [[Insulin resistance]], [[Corporate interference]]
+[[Omega-3]], [[Metabolic Matrix]], [[Mitochondria]], [[Amygdala]], [[Fiber]], [[Dopamine]], [[Insulin]], [[Addiction]], [[Cortisol]], [[Serotonin]], [[Ultra-processed food]], [[Artificial sweeteners]], [[Corporate interference]], [[Obesogens]], [[Fatty liver]]

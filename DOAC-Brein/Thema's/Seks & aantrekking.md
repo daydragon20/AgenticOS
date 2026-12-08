@@ -3,14 +3,16 @@ type: thema
 ---
 # Seks & aantrekking
 
-44 afleveringen.
+46 afleveringen.
 
 ## Kernconcepten
-[[Pornography]], [[Communication]], [[Loneliness]], [[Infidelity]], [[Attachment style]], [[Resilience]], [[Marriage]], [[Testosterone]], [[Sleep]], [[Monogamy]], [[Dating apps]], [[Dopamine]], [[Intimacy]], [[Vulnerability]], [[Narcissism]], [[Menopause]], [[Cortisol]], [[Hypergamy]], [[Oxytocin]], [[Grief]], [[Novelty]], [[Self-esteem]], [[Gratitude]], [[Social connection]], [[Paradox of choice]], [[Empathy]], [[Responsive desire]], [[Estrogen]], [[Erectile dysfunction]], [[Alcohol]], [[Gender roles]], [[Acceptance]], [[Mindfulness]], [[Sex education]], [[Identity]], [[Trauma]], [[Conflict resolution]], [[Orgasm gap]], [[Artificial intelligence]], [[Progesterone]]
+[[Pornography]], [[Communication]], [[Loneliness]], [[Infidelity]], [[Attachment style]], [[Resilience]], [[Marriage]], [[Testosterone]], [[Sleep]], [[Dopamine]], [[Monogamy]], [[Dating apps]], [[Cortisol]], [[Intimacy]], [[Vulnerability]], [[Narcissism]], [[Responsive desire]], [[Menopause]], [[Erectile dysfunction]], [[Hypergamy]], [[Alcohol]], [[Oxytocin]], [[Grief]], [[Novelty]], [[Self-esteem]], [[Gratitude]], [[Social connection]], [[Paradox of choice]], [[Empathy]], [[Estrogen]], [[Stress]], [[Gender roles]], [[Pelvic floor]], [[Acceptance]], [[Mindfulness]], [[Performance anxiety]], [[Sex education]], [[Identity]], [[Trauma]], [[Conflict resolution]]
 
 ## Afleveringen
 - [[0633 - How Did Jensen Huang Fall For A Chinese Spy]]
 - [[0591 - Are You Having Sex Wrong The Biology Women Aren't Told About]]
+- [[0575 - Sex Scientist Phone Addiction Is Killing Your Sex Life More Than Porn!]]
+- [[0553 - Human Sleep Expert Don't Pee In The Middle Of The Night & Why Night Time]]
 - [[0520 - Women's Fertility & Lifestyle Debate Dangers Of Not Having A Period! Fast]]
 - [[0490 - World Expert on Fatherhood & Love The Truth About Monogamy, Breakups & Th]]
 - [[0485 - THE FEMINISM DEBATE Is Feminism Betraying Women The Hidden Risk Of Casual]]
@@ -53,3 +55,6 @@ type: thema
 - [[0160 - Victimhood & Self-sabotage Is Destroying The World In 2022 Africa Brooke]]
 - [[0074 - World Leading Sex Therapist - How To Avoid Having Bad Sex - Kate Moyle]]
 - [[0057 - E56 She Cheated On Me and Thats Not All - with Dr. Aria]]
+
+## ↓ Onderwerpen
+- [[Seks en intimiteit in relaties]]

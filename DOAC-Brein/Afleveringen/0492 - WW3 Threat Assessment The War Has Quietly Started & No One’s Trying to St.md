@@ -226,3 +226,10 @@ De drie experts stellen dat een nieuw soort wereldoorlog al bezig is: proxy-oorl
 
 ## Concepten
 [[Proxy war]], [[Information warfare]], [[Polarization]], [[Nuclear deterrence]], [[Nuclear threshold state]], [[Uranium enrichment]], [[Tactical nuclear weapon]], [[Dirty bomb]], [[MIRV]], [[Launch on warning]], [[Nuclear attribution]], [[Dead hand system]], [[Nuclear winter]], [[Cognitive dissonance]], [[Open-source intelligence]], [[Deepfake]], [[Media literacy]], [[Autonomous weapons]], [[Unipolar world]], [[Rare earth minerals]], [[Civic literacy]], [[Intelligence]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Focus op wat je kunt controleren]] *(5 afl.)*
+- [[Natuur voor ideeën en aanwezigheid]] *(4 afl.)*
+- [[Misrekening als kernrisico]] *(4 afl.)*
+- [[Proliferatie en nucleaire escalatie]] *(3 afl.)*
+- [[Drie pijlers van het Iraanse regime]] *(2 afl.)*

@@ -13,4 +13,4 @@ afleveringen: 1
 - Seksuele tevredenheid correleert niet met seksfrequentie. Kwaliteit gaat boven kwantiteit: een keer per jaar seks die je omver blaast is beter dan dagelijks seks waar je er niet bij bent. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `1:04:26`
 
 ## Verwant
-[[Novelty]], [[Monogamy]], [[Spontaneous desire]], [[Arousal non-concordance]], [[Mental load]], [[Pressure]], [[Conditions for good sex]], [[Mindfulness]], [[Sexual currency]], [[Sexual script]], [[Sexual satisfaction]], [[Open relationship]], [[Communication]], [[Sleep]], [[Orgasm gap]]
+[[Sexual script]], [[Stress]], [[Arousal non-concordance]], [[Conditions for good sex]], [[Sexual currency]], [[Initiation]], [[Parenthood]], [[Pressure]], [[Sexual desire]], [[Novelty]], [[Spontaneous desire]], [[Mindfulness]], [[Long-term relationship]], [[Sexual satisfaction]], [[Orgasm gap]]

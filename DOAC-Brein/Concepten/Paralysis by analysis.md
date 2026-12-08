@@ -18,4 +18,4 @@ afleveringen: 1
 - In de militaire cultuur is een 80%-oplossing nu vaak beter dan een 100%-oplossing morgen: snelheid boven zekerheid, ook voor wie in het leven nog niets heeft opgebouwd. — [[0415 - MrBallen (Former Navy SEAL) I Wasn't Sleeping, I Became A Raging Alcoholi]] `33:37`
 
 ## Verwant
-[[Responsibility]], [[Rock bottom]], [[Storytelling]], [[Vulnerability]], [[Media]], [[Purpose]], [[Luck]], [[Trauma]], [[Networking]], [[Trust]], [[Reputation]], [[PTSD]], [[Regret]], [[Public speaking]], [[Navy SEAL]]
+[[Motivation]], [[Trust]], [[Bias for action]], [[Public speaking]], [[Self-awareness]], [[Content creation]], [[PTSD]], [[Vulnerability]], [[Luck]], [[Rock bottom]], [[Purpose]], [[Burnout]], [[Failure]], [[Storytelling]], [[Responsibility]]

@@ -12,4 +12,4 @@ afleveringen: 1
 - Hij wilde leren een gezonde relatie te hebben omdat hij bang was om als oude aandachtszoeker alleen te eindigen. — [[0261 - JACKASS Star Steve-O A SHOCKING Story Of Unaddressed Childhood Trauma, 3-]] `1:28:40`
 
 ## Verwant
-[[Hedonic adaptation]], [[Alcoholism]], [[Wealth]], [[Attention seeking]], [[Parent-child relationship]], [[Psychosis]], [[Attachment]], [[Childhood trauma]], [[Guilt]], [[Fame]], [[Mindfulness]], [[Spirituality]], [[Longevity]], [[Honesty]], [[Self-worth]]
+[[Twelve-step program]], [[Stand-up comedy]], [[Wealth]], [[Alcoholism]], [[Honesty]], [[Attachment]], [[Survivor guilt]], [[Psychosis]], [[Childhood trauma]], [[Relationships]], [[Mindfulness]], [[Fame]], [[Anxiety]], [[Hedonic adaptation]], [[Self-worth]]

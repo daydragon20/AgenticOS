@@ -203,3 +203,18 @@ Je bent het instrument van je eigen leven: geluk komt niet van externe prestatie
 
 ## Concepten
 [[Introspection]], [[Externalized attention]], [[Meditation]], [[Impulse control]], [[Frontal lobe]], [[Addiction]], [[Dopamine]], [[Pornography addiction]], [[Thwarted belongingness]], [[Loneliness]], [[Suicide]], [[Masculinity]], [[Anger]], [[Ego]], [[Social media]], [[Body dysmorphia]], [[Motivational interviewing]], [[Ambivalence]], [[Goal setting]], [[25% rule]], [[Trauma]], [[Non-judgmental listening]], [[Emotional regulation]], [[Meaning]], [[Trataka]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Porno verslaat en vervormt]] *(8 afl.)*
+- [[Een verslaafde naaste helpen]] *(8 afl.)*
+- [[Emoties toelaten zonder te worden]] *(7 afl.)*
+- [[Relaties boven hustle]] *(3 afl.)*
+- [[Trataka kaarsstaren]] *(2 afl.)*
+- [[Motivatie niet aan één doel hangen]] *(3 afl.)*
+- [[Typen en betekenissen van meditatie]] *(3 afl.)*
+- [[Niet-oordelend helpen met grenzen]] *(2 afl.)*
+- [[Introspectie boven kopiëren]] *(2 afl.)*
+- [[Een andere leraar of weg zoeken]] *(2 afl.)*
+- [[Meditatie in drie stappen]] *(2 afl.)*
+- [[Verslavingsmodellen]] *(2 afl.)*
+- [[Online radicalisering]] *(2 afl.)*

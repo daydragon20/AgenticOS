@@ -1,21 +1,31 @@
 ---
 type: concept
-afleveringen: 7
+afleveringen: 12
 ---
 # Regulation
 
-*Komt voor in 7 aflevering(en).*
+*Komt voor in 12 aflevering(en).*
 
 ## Hoe gasten het zien
 - Bruce verwacht regelgeving en opsplitsing van grote platformbedrijven. — [[0067 - The Secret To Loving Your Work with Bruce Daisley]]
 - Goedbedoelde regels stapelen zich op en remmen innovatie; voorbeeld: 50 Amerikaanse licenties voor crypto, vliegtuigen niet sneller sinds de jaren zestig. — [[0161 - Coinbase Founder The Crazy Journey Of Building A $100 Billion Company Bri]]
 - Reguleren kan tot AI slimmer is dan wij; daarna niet meer ('je kunt een boze tiener niet reguleren'). — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]]
 - Noodzakelijk (EU AI Act, plannen van VS en VK) maar niet genoeg; ook cultuur, beweging en experimenteren nodig. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]]
+- Effectieve regulering: naleving moet het risico tot een aanvaardbaar niveau brengen, zoals bij kerncentrales. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]]
+- Ongeveer 80% van de Amerikanen wil regulering van AI, volgens Hao een peiling uit het gesprek. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]]
+- Vergunningen, ontwikkelingsheffingen en bureaucratie die volgens de gast bouw, voedselproductie en energie blokkeren. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]]
+- Overregulering (EU) remt innovatie; ongereguleerde macht (VS) concentreert voordelen. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]]
+- Techbedrijven doen wat winst verhoogt; vangrails moeten van gekozen overheden komen, zoals bij tabak en de EPA. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]]
 - Uygur: zonder regulering loopt AI uit de hand; hij ziet dat politiek onmogelijk door gelegaliseerde omkoping. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]]
 - Zoals de FAA veilig luchtverkeer mogelijk maakt zonder innovatie te blokkeren, zo moet AI regels krijgen die schade voorkomen. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]]
 
 ## Advies
 - **Maak AI duur zodat de opbrengst de gevolgen kan opvangen.** — Vertraagt AI en financiert opvang voor ontslagen werknemers. — [[0252 - EMERGENCY EPISODE Ex-Google Officer Finally Speaks Out On The Dangers Of]] `39:06`
+- **Neem contact op met je volksvertegenwoordiger (parlementslid, congreslid) over AI-veiligheid.** — Politici houden de wind in de gaten; het kiezerssignaal kan tegenwicht bieden. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:48:23`
+- **Steun de eis dat AI-bedrijven eerst bewijzen dat hun systemen veilig zijn.** — Zoals bij kerncentrales; bedrijven zeggen nu 'we weten niet hoe'. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:37:24`
+- **Voer het gesprek over AI-beleid op school of werk en vraag om bewuste keuzes in plaats van automatische adoptie.** — Bedrijven hebben volgens interne bronnen brede adoptie nodig voor hun omzetdoelen; als dat niet vlekkeloos gaat, wankelt het model. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `2:03:16`
+- **Laat het niet vlekkeloos gaan als je het niet eens bent met wat bedrijven doen; bouw alternatieven.** — De huidige economie rond AI is de oorzaak van de schade, niet de technologie. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `2:03:48`
+- **Laat huizenbouw sneller en goedkoper gaan door vergunningen en heffingen weg te nemen.** — Dit verlaagt woningprijzen zonder subsidies, volgens de gast. — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `40:05`
 - **Laat AI-bedrijven mee betalen aan de kosten van de werkloosheid.** — Uygur: zij veroorzaken de kosten, dus horen ze die te dragen, anders volgt woede. — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `26:02`
 - **Zorg dat de bevolking meedeelt in AI-winst.** — Anders concentreren rijkdom en macht nog verder. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `43:24`
 
@@ -33,6 +43,22 @@ afleveringen: 7
 - Belasting op AI-bedrijven vertraagt en bestuurt de technologie, maar vereist internationale coördinatie; bedrijven kunnen naar Dubai verhuizen, al blijft de concentratie van talent (Silicon Valley) voorlopig sterker. — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `1:18:04`
 - Bedrijven gebruiken 'de waan van complexiteit': Twitter-verbanning van één account haalde 40-60% desinformatie weg, leeftijdsgrenzen zouden tienerdepressie verminderen en het afschaffen van Section 230 zou YouTube radicalisering laten aanpakken. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:09:12`
 - Galloway noemt de oproep van AI-bedrijven om regulering schijn: ze lobbyen intussen tegen wetgeving, en er zijn meer lobbyisten in Washington dan senatoren. ⚠️ — [[0286 - The Relationships Professor “This Is An Emergency!” The Number Of Men Hav]] `01:39:49`
+- Een CEO van een toonaangevend AI-bedrijf ziet een ramp op Tsjernobyl-schaal als het beste scenario, omdat alleen dat regeringen tot regulering zou dwingen. Het alternatief is totaal controleverlies. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `04:03`
+- AI-bedrijven kunnen niet stoppen: een CEO die dat zou doen wordt vervangen, omdat investeerders AGI willen. De race is een val waar iedereen weet dat er een klif ligt maar niemand remt. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `06:41`
+- Bedrijven ontwikkelen niets veiligs tenzij de overheid ze dwingt; de VS reguleert niet en probeert staten zelfs te blokkeren, op verzoek van accelerationisten die daarvoor geld gaven. — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:13:49`
+- De Amerikaanse stelling 'als wij niet gaan, wint China' klopt niet: China's AI-regelgeving is strenger dan die van de EU en verbiedt systemen die aan menselijke controle kunnen ontsnappen. China zet vooral in op AI als gereedschap in de economie, niet op de eerste AGI. ⚠️ — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:16:30`
+- De pauzebrief van maart 2023 werd weggelachen, maar in de zes maanden erna kwam geen systeem krachtiger dan GPT-4 uit. De extinctieverklaring van mei 2023 deed regeringen kort omkeren (VK, 28 landen incl. VS en China), maar de lobby draaide dat terug. ⚠️ — [[0534 - The Man Who Wrote The Book On AI 2030 Might Be The Point Of No Return! We]] `1:31:07`
+- Het gaat niet om de vraag of CEO's goed of slecht zijn, maar om een structuur waarin enkelen beslissen voor miljarden; bedrijven geven ook honderden miljoenen uit om wetgeving te dwarsbomen. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `1:04:46`
+- Verzet werkt al: ca. 80% van de Amerikanen wil AI-regulering, er zijn tientallen datacenterprotesten, auteurs en kunstenaars klagen aan en rechtszaken (zoals de zaak van Megan Garcia) hebben het publieke debat gedraaid. — [[0566 - AI Whistleblower How AI Companies Are Misleading the Public]] `1:58:36`
+- Hij stelt dat er nu 'socialisme voor de rijken' is: overheidsingrepen (zoals bouwbeperkingen) herverdelen rijkdom omhoog, waardoor huizen van eigenaren in waarde stijgen terwijl jongeren niet kunnen kopen. ⚠️ — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `37:58`
+- Canada heeft tien keer meer land per persoon dan het op één na grootste G7-land maar de minste woningen per hoofd; de meeste bouwkosten gaan volgens de gast naar overheidsbelastingen, heffingen, bureaucratie en adviseurs, niet naar land, arbeid en hout. ⚠️ — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `39:02`
+- Er is volgens hem geen goed argument voor trage vergunningen; na de Tweede Wereldoorlog waren vergunningen bijna direct en huizen staan er nog. Hij wil de snelste vergunningen ter wereld en belastingvrij bouwen. ⚠️ — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `41:36`
+- Canada zakte volgens de gast van 5e naar 25e in de wereldwijde geluksranglijst sinds 2015, deels door voedselprijzen die door verborgen belastingen (koolstofheffing, verbod op plastic) stijgen. ⚠️ — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `44:13`
+- De gast noemt Duitsland als voorbeeld van falend energiebeleid: kernenergie en gas afbouwen leidde tot hoge energiekosten, banenverlies en weer kolen, terwijl subsidiegevers rijk werden. ⚠️ — [[0568 - Pierre Poilievre Why He Says the Economy Is About to Collapse]] `47:49`
+- Europa's tekorten zijn structureel: het geloofde na 1989 in blijvende vrede, investeerde te weinig in defensie en technologie, is geen land maar 27 staten plus het VK (geen schaal), en kreeg te hoge energiekosten door een niet-allesomvattende groenestrategie zonder kernenergie. Het Draghi-plan van 800 pagina's bestaat maar wordt moeilijk uitgevoerd. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `48:31`
+- Drie systemen hebben elk een zwakte: de VS (private sector vangt regelgeving, veel groei, ongelijkheid), China (staat vangt de private sector, groei maar geen stem), Europa (sociaal contract maar te veel regels en te weinig groei). Het probleem is de extremiteit. — [[0572 - Ian Bremmer Why the Real Crisis Comes After Trump]] `01:17:32`
+- Technologiebazen zijn niet je vriend: ze hebben tot taak elke kwartaal winst per aandeel te verhogen en nemen stapsgewijs besluiten die schade aan o.a. tienermeisjes rechtvaardigen. Het patroon Cheryl Sandberg, Zuckerberg, nu Altman is steeds hetzelfde: held, daarna ontmaskerd, daarom hoort toezicht van gekozen politici te komen. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `41:29`
+- Regulering werkt: zonder regels zouden sigarettenreclame voor 12-jarigen en kwik in rivieren nog bestaan. Galloway vindt dat overheden AI moeten testen en moeten garanderen dat het niet voor surveillance van burgers gebruikt wordt. — [[0577 - Scott Galloway AI Wasn’t Built For You. The Rich Don’t Need You Anymore!]] `42:34`
 - Uygur: AI-bedrijven die de werkloosheid veroorzaken zouden minstens een gezonde werkloosheidsverzekering moeten financieren; zonder zo'n deal ziet hij maatschappelijke woede ('pitchforks'). — [[0584 - EMERGENCY DEBATE The Economy Is About To Collapse! The 2026 AI Crisis Nob]] `26:02`
 - Het deel van Bernie's plan om publiek aandeel in AI-winsten te hebben vindt hij zinnig, maar of de overheid in het bestuur moet zitten is minder duidelijk; regels (zoals de FAA) zodat bedrijven kunnen innoveren maar mensen niet schaden zijn effectiever. — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `47:00`
 - Luchtvaart is het bewijs dat regelgeving en innovatie samengaan: tijdens zijn tijd als minister stapten 4 miljard mensen in een vliegtuig met nul doden. Dat kader is een model om AI veilig te ontwikkelen zonder 'AI-vliegtuigcrash'. ⚠️ — [[0603 - Pete Buttigieg Saving the American Dream Before Time Runs Out]] `47:30`
@@ -41,4 +67,4 @@ afleveringen: 7
 - **Tien containment-gebieden (genoemde: veiligheid, audits, choke points, belasting)**: Veiligheid: AI's ontwikkelen die andere AI's helpen beheersen → Audits: auditen wat in open-sourcemodellen wordt gebouwd → Choke points: toegang tot kabels, chips en cloud beperken → Belasting op AI-bedrijven om herscholing en onderwijs te financieren en de technologie af te remmen (internationaal gecoördineerd) — [[0278 - Google DeepMind Co-founder AI Could Release A Deadly Virus - It’s Getting]] `1:15:24`
 
 ## Verwant
-[[Artificial intelligence]], [[Parenting]], [[Universal basic income]], [[Remote work]], [[Loneliness]], [[Resilience]], [[Creativity]], [[Burnout]], [[Happiness]], [[Security]], [[Leadership]], [[Hiring]], [[Motivation]], [[Relationships]], [[Cybersecurity]]
+[[Artificial intelligence]], [[Universal basic income]], [[Loneliness]], [[Parenting]], [[Unemployment]], [[Geopolitics]], [[Remote work]], [[Resilience]], [[Happiness]], [[Inflation]], [[Leadership]], [[Relationships]], [[Cybersecurity]], [[Purpose]], [[Populism]]

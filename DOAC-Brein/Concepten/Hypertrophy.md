@@ -46,4 +46,4 @@ afleveringen: 5
 - **Spiertraining voor hypertrofie**: Minimaal 3 dagen per week → 10 tot 20 sets per spiergroep per week → Kies full body, boven/onder of push/pull → Gebruik compound-oefeningen (squat, deadlift) of bands, lichaamsgewicht — [[0388 - The Anti-Obesity Doctor If You Don't Exercise, This Is What's Happening T]] `45:39`
 
 ## Verwant
-[[Resistance training]], [[Creatine]], [[Protein]], [[Sarcopenia]], [[Progressive overload]], [[Discipline]], [[Intermittent fasting]], [[Calorie deficit]], [[Visceral fat]], [[Trauma]], [[Metabolic adaptation]], [[NEAT]], [[GLP-1 agonist]], [[Sleep]], [[Motivation]]
+[[Creatine]], [[Resistance training]], [[Protein]], [[Discipline]], [[Progressive overload]], [[Intermittent fasting]], [[Sarcopenia]], [[Motivation]], [[NEAT]], [[Metabolic adaptation]], [[Calorie deficit]], [[Trauma]], [[GLP-1 agonist]], [[Autophagy]], [[Ketogenic diet]]

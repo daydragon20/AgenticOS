@@ -35,4 +35,4 @@ afleveringen: 5
 - Als seks 'triviaal en vaak' is in plaats van 'zeldzaam en cruciaal' is er weinig druk. Gurney weet dat haar werk klaar is als partners makkelijk uitnodigen en makkelijk afwijzen. Rust alles op één initiatie (jubileum, weekend weg), dan voelt de ander de druk en blijft het uit. — [[0326 - The Orgasm Expert Women Don’t Like Penetrative Sex As Much As Men! This I]] `39:15`
 
 ## Verwant
-[[Leadership]], [[Mental health]], [[Resilience]], [[Vulnerability]], [[Emotional intelligence]], [[Parenting]], [[Focus]], [[Identity]], [[Social media]], [[Communication]], [[Motivation]], [[Fatherhood]], [[Racism]], [[Sleep]], [[Accountability]]
+[[Leadership]], [[Mental health]], [[Resilience]], [[Parenting]], [[Motivation]], [[Emotional intelligence]], [[Vulnerability]], [[Social media]], [[Identity]], [[Focus]], [[Communication]], [[Fatherhood]], [[Racism]], [[Accountability]], [[Defense mechanism]]

@@ -253,3 +253,18 @@ Goede relaties vragen geen grote inspanning maar veel kleine, consequente moment
 
 ## Concepten
 [[Bid for connection]], [[Turning toward]], [[Four Horsemen]], [[Contempt]], [[Stonewalling]], [[Flooding]], [[Repair attempt]], [[Perpetual problem]], [[Gridlock]], [[Love maps]], [[Attunement]], [[Empathy]], [[Active listening]], [[Oxytocin]], [[Cortisol]], [[Social epidemiology]], [[Loneliness]], [[Compromise]], [[Trust]], [[Commitment]], [[Shared meaning]], [[Physical touch]], [[Sexual intimacy]], [[Attachment style]], [[Gender roles]], [[Conflict management]], [[Accepting influence]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Eerlijk praten over seks]] *(12 afl.)*
+- [[Partner begrijpen en laten zien]] *(7 afl.)*
+- [[Conflicten in de relatie]] *(4 afl.)*
+- [[Luisteren als partner praat]] *(3 afl.)*
+- [[Luisteren met kaders]] *(3 afl.)*
+- [[Vier ruiters van Gottman]] *(3 afl.)*
+- [[Vrienden maken via nieuwsgierigheid]] *(3 afl.)*
+- [[Slachtofferrol blokkeert]] *(2 afl.)*
+- [[Reparatie en mediator]] *(2 afl.)*
+- [[Avondbeelden en nieuws beperken]] *(2 afl.)*
+- [[Zeg dat je houdt van]] *(2 afl.)*
+- [[Dagelijkse rituelen van verbinding]] *(2 afl.)*
+- [[Kus- en knuffelduur]] *(2 afl.)*

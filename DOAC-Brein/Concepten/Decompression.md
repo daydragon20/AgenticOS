@@ -14,4 +14,4 @@ afleveringen: 1
 - Dagelijks leven met een IED-dreiging laat sporen na: Ben werd boos over de manier waarop zijn partner de bonenblikken stapelde, een teken van hyperwaakzaamheid die moeilijk 'decomprimeert'. — [[0069 - Suicidal Drug Addict To Elite Military Commando with Ben Williams]] `1:29:29`
 
 ## Verwant
-[[Role model]], [[Striving]], [[Courage]], [[Emotional regulation]], [[Childhood trauma]], [[Excellence]], [[Running]], [[Validation]], [[Core values]], [[Trauma & rouw]], [[PTSD]], [[Sense of purpose]], [[Entitlement]], [[Identity]], [[Masculinity]]
+[[Courage]], [[Role model]], [[Marginal gains]], [[Trauma & rouw]], [[Entitlement]], [[PTSD]], [[Integrity]], [[Childhood trauma]], [[Validation]], [[Emotional regulation]], [[Running]], [[Suicidal ideation]], [[Cheerfulness]], [[Identity]], [[Resilience]]

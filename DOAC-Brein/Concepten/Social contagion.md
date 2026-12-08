@@ -23,4 +23,4 @@ afleveringen: 2
 - Op sociale media zijn er weinig signalen en veel onzekerheid; mensen vullen die met eigen gissingen in en laten zich bewust of onbewust leiden en beïnvloeden, wat hun voorspellingen voor later vormt. — [[0462 - Top Neuroscientist Anxiety Is A Predictive Error In The Brain! Heres The]] `58:20`
 
 ## Verwant
-[[Stress]], [[Sleep]], [[Generational trauma]], [[Metacognition]], [[Purpose]], [[Oxytocin]], [[Neuroplasticity]], [[Epigenetics]], [[Myelination]], [[Neurogenesis]], [[Psychological priming]], [[BDNF]], [[Neuroaesthetics]], [[Heart rate variability]], [[Gut-brain axis]]
+[[Stress]], [[Sleep]], [[Accountability]], [[Metacognition]], [[Neuroaesthetics]], [[Purpose]], [[Oxytocin]], [[Gut-brain axis]], [[Psychological priming]], [[Myelination]], [[Neurogenesis]], [[Neuroplasticity]], [[Epigenetics]], [[Glymphatic system]], [[Heart rate variability]]

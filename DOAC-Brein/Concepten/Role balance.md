@@ -16,4 +16,4 @@ afleveringen: 1
 - Risk and reward: als nummer 10 moet hij risicovolle passes spelen. Als hij twee of drie keer mist maar één keer raak is dat een kans op een doelpunt. In een team moet één type de risico's nemen (hij vier keer per wedstrijd), anderen (Casemiro, Mount) één keer. — [[0583 - Bruno Fernandes Roy Keane Twisted My Words. They Offered Me £200M, I Said]] `48:57`
 
 ## Verwant
-[[Fearlessness]], [[Work ethic]], [[Autonomy]], [[Leadership]], [[Manager relationship]], [[Media misrepresentation]], [[Stability]], [[Loyalty]], [[Parenting]], [[Criticism]], [[Growth mindset]], [[Character]], [[Recruitment]], [[Focus]], [[Respect]]
+[[Parenting]], [[Media misrepresentation]], [[Data-driven feedback]], [[Leadership]], [[Character]], [[Fearlessness]], [[Respect]], [[Family support]], [[Social media discipline]], [[Growth mindset]], [[Loyalty]], [[Autonomy]], [[Manager relationship]], [[Work ethic]], [[Risk and reward]]

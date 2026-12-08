@@ -16,4 +16,4 @@ afleveringen: 1
 - Voor 2100 verwacht de gast twee uitersten: geen mensen meer, of een wereld die zo anders is dat we haar niet kunnen voorstellen. — [[0508 - Roman Yampolskiy These Are The Only 5 Jobs That Will Remain In 2030 & Pro]] `46:10`
 
 ## Verwant
-[[Humanoid robot]], [[AI alignment]], [[Universal basic income]], [[Longevity escape velocity]], [[Loyalty]], [[Longevity]], [[Narrow AI]], [[Superintelligence]], [[AI safety]], [[Geluk & welzijn]], [[Artificial general intelligence]], [[Informed consent]], [[Technological unemployment]], [[Existential risk]], [[Bitcoin]]
+[[Artificial general intelligence]], [[AI alignment]], [[Informed consent]], [[Narrow AI]], [[Technological unemployment]], [[Existential risk]], [[Loyalty]], [[Simulation hypothesis]], [[Longevity escape velocity]], [[Universal basic income]], [[Bitcoin]], [[Black box]], [[Superintelligence]], [[Religion]], [[Geluk & welzijn]]

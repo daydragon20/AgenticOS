@@ -17,4 +17,4 @@ afleveringen: 2
 - Lees liever tien biografieën van miljardairs dan tweehonderd zelfhulpboeken, want zij hebben het gedaan. Elon Musk gaat volgens Steven (via Walter Isaacson) bij elke termijn uit van de kern van het probleem en wijst de gangbare deadline af. ⚠️ — [[0375 - Codie Sanchez They're Lying To You About How To Get Rich! How To Turn $1,]] `57:17`
 
 ## Verwant
-[[Hiring]], [[Surge]], [[Risk taking]], [[Storytelling]], [[The Algorithm]], [[Health]], [[Trauma]], [[Career]], [[Deadline]], [[Childhood]], [[Delegation]], [[Mission]], [[Reputation]], [[Culture]], [[Leadership]]
+[[Hiring]], [[Parenting]], [[Accountability]], [[Childhood]], [[Career]], [[Attention to detail]], [[Relationship patterns]], [[Delegation]], [[Disruption]], [[Mission]], [[Autism spectrum]], [[Iteration]], [[Leadership]], [[Curiosity]], [[Loneliness]]

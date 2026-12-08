@@ -13,4 +13,4 @@ afleveringen: 1
 - Zijn nachtclubvrienden reageerden hartelijker dan hij verwachtte: de lijst kromp eerst een beetje door uitschrijvers, daarna groeide hij omdat mensen de mails doorstuurden. Een tentoonstelling van 108 foto's bracht ongeveer honderdduizend dollar op voor het schip. — [[0153 - How I Raised $700 Million Charity Water Founder]] `49:14`
 
 ## Verwant
-[[Marketing & sales]], [[Storytelling]], [[Brand building]], [[Generosity]], [[Fear of failure]], [[Service]], [[Nonprofit business model]], [[Environment design]], [[Mentorship]], [[Work-life balance]], [[Clean water]], [[Dark side]], [[Overhead]], [[Radical transparency]], [[Identity]]
+[[Fear of failure]], [[Generosity]], [[Mentorship]], [[Nonprofit business model]], [[Marketing & sales]], [[Service]], [[Dark side]], [[Integrity]], [[Work-life balance]], [[Fundraising]], [[Storytelling]], [[Overhead]], [[Brand building]], [[Identity]], [[Clean water]]

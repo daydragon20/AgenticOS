@@ -16,4 +16,4 @@ afleveringen: 1
 - Gevoel van controle hangt niet alleen af van passieve uitdagingen die het leven oplegt, maar van de verhouding tot actieve uitdagingen die je zelf kiest. Wie overweldigd is, moet dus juist meer actieve moeilijke dingen oppakken in plaats van vluchten. — [[0515 - Atheist vs Christian vs Spiritual Thinker The Paperclip Problem That Expo]] `32:27`
 
 ## Verwant
-[[Psychedelics]], [[Default mode network]], [[Genetic fallacy]], [[Gnosis]], [[Acceptance]], [[Purpose]], [[Logotherapy]], [[Problem of suffering]], [[Dharma]], [[Meditation]], [[Death denial]], [[Moral intuition]], [[Prayer]], [[Ego]], [[Alexithymia]]
+[[Genetic fallacy]], [[The Fall]], [[Prayer]], [[Problem of suffering]], [[Psychedelics]], [[Meditation]], [[Naturalism]], [[Panpsychism]], [[Purpose]], [[Meaning-making]], [[Gnosis]], [[Alexithymia]], [[Meaning in life]], [[Death denial]], [[Default mode network]]

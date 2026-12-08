@@ -13,4 +13,4 @@ afleveringen: 1
 - Alzheimer begint in de middelbare leeftijd, niet pas op hoge leeftijd; vrouwen tonen al in de perimenopauze meer Alzheimer-plaques dan mannen van dezelfde leeftijd, terwijl premenopauzale vrouwen dat niet doen. — [[0359 - The Menopause Doctor This Diet Delays Menopause! They're Lying To You Abo]] `13:33`
 
 ## Verwant
-[[Alcohol]], [[Endocrine disruptor]], [[Hormone replacement therapy]], [[Neuroendocrine system]], [[Glucose metabolism]], [[Zone 2 training]], [[Estrogen]], [[Women's Health Initiative]], [[Brain fog]], [[Amygdala]], [[Mitochondria]], [[Alzheimer's disease]], [[Hydration]], [[Mediterranean diet]], [[Surgical menopause]]
+[[Mediterranean diet]], [[Menopause]], [[Selective estrogen receptor modulator]], [[Omega-3 fatty acids]], [[Women's Health Initiative]], [[Zone 2 training]], [[Cardiorespiratory fitness]], [[Hydration]], [[Glucose metabolism]], [[Hormone replacement therapy]], [[Mitochondria]], [[Amygdala]], [[Antioxidant]], [[Neuroendocrine system]], [[Grandmother hypothesis]]

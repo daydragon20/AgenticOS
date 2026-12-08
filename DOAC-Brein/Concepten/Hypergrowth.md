@@ -14,4 +14,4 @@ afleveringen: 1
 - Hypergroei wordt gedreven door investeerders en ego, niet door goede bedrijfsvoering; Sinek daagt uit om één betrouwbaar artikel te vinden dat dit gezond noemt. Een goed bedrijf of een goede relatie is beter dan een snelle. ⚠️ — [[0474 - Simon Sinek You're Being Lied To About AI's Real Purpose And We're Teachi]] `1:06:50`
 
 ## Verwant
-[[Money and happiness]], [[Friendship]], [[Purpose]], [[Gratitude]], [[Fear of failure]], [[Authenticity]], [[Universal basic income]], [[Leadership]], [[Innovation]], [[Mentorship]], [[Loneliness]], [[Work-life balance]], [[Infinite game]], [[Human skills]], [[Scale]]
+[[Fear of failure]], [[Emotional awareness]], [[Mentorship]], [[Self-love]], [[Leadership]], [[Innovation]], [[Loneliness]], [[Human skills]], [[Purpose]], [[Wabi-sabi]], [[Work-life balance]], [[Authenticity]], [[Brand]], [[Active listening]], [[Infinite game]]

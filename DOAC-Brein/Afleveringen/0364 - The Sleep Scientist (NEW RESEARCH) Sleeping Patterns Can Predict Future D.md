@@ -218,3 +218,22 @@ Leschziner legt uit dat slaap voor vrijwel elk lichaamssysteem belangrijk is, ma
 
 ## Concepten
 [[Sleep]], [[Sleep deprivation]], [[Insomnia]], [[Cognitive behavioral therapy for insomnia]], [[Sleep restriction]], [[Sleep hygiene]], [[Circadian rhythm]], [[Chronotype]], [[Melatonin]], [[Blue light]], [[Sleep apnea]], [[Restless legs syndrome]], [[Narcolepsy]], [[Sleepwalking]], [[Parasomnia]], [[REM sleep]], [[Slow wave sleep]], [[Glymphatic system]], [[Alzheimer's disease]], [[Sleep tracker]], [[Sleep reactivity]], [[Local sleep]], [[Synesthesia]], [[Predictive brain]], [[Cognitive decline]], [[Free will]], [[Alcohol]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Koele donkere stille slaapkamer]] *(11 afl.)*
+- [[Zeven tot negen uur slaap]] *(13 afl.)*
+- [[Geen zware maaltijd voor bed]] *(7 afl.)*
+- [[Alcohol en slaapapneu schaden slaap]] *(8 afl.)*
+- [[Gevolgen van slaaptekort]] *(7 afl.)*
+- [[Melatonine vermijden als gewoonte]] *(4 afl.)*
+- [[CBT-I als eerste keuze]] *(4 afl.)*
+- [[Magnesium voor slaap]] *(4 afl.)*
+- [[Slaaprestrictie]] *(2 afl.)*
+- [[Slaapdruk en klok]] *(4 afl.)*
+- [[Slaaptrackers met mate]] *(4 afl.)*
+- [[Laat slaapapneu testen]] *(4 afl.)*
+- [[Slaapmiddelen als laatste optie]] *(2 afl.)*
+- [[Slaapkamerlucht en lichtlekken]] *(2 afl.)*
+- [[Bed alleen om te slapen]] *(2 afl.)*
+- [[Bescherm je gehoor]] *(2 afl.)*
+- [[Fouten en angst door trackers]] *(2 afl.)*

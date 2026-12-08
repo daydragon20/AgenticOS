@@ -18,4 +18,4 @@ afleveringen: 2
 - Virale roem betekent een resonantiefrequentie in de samenleving raken (artistiek, politiek of technisch). Ondanks gepersonaliseerde algoritmes zijn er nog steeds mensen met miljoenen volgers en snel gegroeide bedrijven (OpenAI). — [[0604 - Michael Saylor How to Use AI Instead of Trying to Out-Work It]] `57:18`
 
 ## Verwant
-[[Purpose]], [[Exercise]], [[Focus]], [[Entrepreneurship]], [[After-action review]], [[Productivity]], [[Experimentation]], [[Company culture]], [[Social impact]], [[Production]], [[Networking]], [[Gratitude]], [[Reinvesting]], [[Leadership]], [[Beast Games]]
+[[Purpose]], [[Focus]], [[Exercise]], [[Entrepreneurship]], [[Parenting]], [[Product design]], [[Online criticism]], [[Attention to detail]], [[Mentorship]], [[Child labor]], [[Motivation]], [[Leadership]], [[Crohn's disease]], [[Creator economy]], [[Ownership]]

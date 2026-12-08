@@ -23,4 +23,4 @@ afleveringen: 4
 - AI-personages zoals Annie (Grok) activeren het limbisch systeem en kunnen de prefrontale cortex verminderen, vergelijkbaar met Vegas: gratis alcohol en knappe vrouwen verlagen het rationele denken en je geeft meer geld uit. Voor een eenzame 12-jarige met een onvolgroeide prefrontale cortex is dit extra risicovol. — [[0503 - ChatGPT Brain Rot Debate The Fastest Way to Get Dementia, Watch This Befo]] `26:29`
 
 ## Verwant
-[[Dopamine]], [[Prefrontal cortex]], [[Oxytocin]], [[Loneliness]], [[Negativity bias]], [[Parenting]], [[Jealousy]], [[Addiction]], [[Relationships]], [[Exercise]], [[Epigenetics]], [[Neuroplasticity]], [[Amygdala]], [[Sleep]], [[ADHD]]
+[[Dopamine]], [[Prefrontal cortex]], [[Parenting]], [[Jealousy]], [[Loneliness]], [[Negativity bias]], [[Oxytocin]], [[Relationships]], [[Exercise]], [[Addiction]], [[Amygdala]], [[Neuroplasticity]], [[Epigenetics]], [[Sleep]], [[ADHD]]

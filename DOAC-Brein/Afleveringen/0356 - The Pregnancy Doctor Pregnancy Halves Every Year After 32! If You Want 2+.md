@@ -260,3 +260,21 @@ Vruchtbaarheid is een gezondheidsmarker waar je preventief mee moet omgaan: eice
 
 ## Concepten
 [[Fertility]], [[Infertility]], [[Ovarian reserve]], [[Egg quality]], [[Egg freezing]], [[IVF]], [[Embryo banking]], [[Sperm health]], [[Testosterone replacement therapy]], [[PCOS]], [[Endometriosis]], [[Menstrual cycle]], [[Ovulation]], [[Hypothalamic dysfunction]], [[Estrogen]], [[Progesterone]], [[Sleep]], [[Stress]], [[Inflammation]], [[Endocrine disruptors]], [[Alcohol]], [[Cannabis]], [[Smoking]], [[Birth control pill]], [[Family planning]], [[Regret]], [[Miscarriage]], [[Preimplantation genetic testing]], [[Menopause]], [[Third-party reproduction]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Gezond eten zonder suiker en junk]] *(22 afl.)*
+- [[Afvallen via voeding, sport als aanvulling]] *(15 afl.)*
+- [[Zeven tot negen uur slaap]] *(13 afl.)*
+- [[Alcohol minimaliseren of laten]] *(14 afl.)*
+- [[Praten over rouw]] *(5 afl.)*
+- [[Vruchtbaarheid vroeg laten onderzoeken]] *(3 afl.)*
+- [[Menstruatieklachten laten onderzoeken]] *(3 afl.)*
+- [[Dagelijkse minuten zonder scherm]] *(2 afl.)*
+- [[Gezond en vaak seks voor conceptie]] *(2 afl.)*
+- [[Toxines beperken met apps]] *(2 afl.)*
+- [[Spermakwaliteit verbeteren]] *(2 afl.)*
+- [[Stoppen met anticonceptie en schadelijke gewoontes]] *(2 afl.)*
+- [[Vruchtbaarheid wacht niet]] *(2 afl.)*
+- [[Warmte verlaagt spermaproductie]] *(2 afl.)*
+- [[Schadelijke stoffen uit plastic en teflon]] *(2 afl.)*
+- [[Zwangerschap is niet risicoloos]] *(2 afl.)*

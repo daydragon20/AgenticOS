@@ -195,3 +195,13 @@ Een week voor de Amerikaanse verkiezing van 2024 legt Galloway uit waarom de Ame
 
 ## Concepten
 [[Vibecession]], [[Inequality]], [[Young men crisis]], [[Masculinity]], [[Identity politics]], [[Affirmative action]], [[Deficit]], [[Algorithm]], [[Polarization]], [[Social media]], [[Podcasting]], [[Marketing]], [[Authenticity]], [[Cancel culture]], [[Pornography]], [[Loneliness]], [[Artificial intelligence]], [[Dating]], [[Suicide]], [[Confirmation bias]], [[Prediction market]], [[Narcissism]], [[Primary election]], [[Institutional trust]], [[Storytelling]]
+
+## Principes die ook in andere afleveringen terugkomen
+- [[Pornogebruik beperken of stoppen]] *(8 afl.)*
+- [[Algoritmes belonen woede]] *(4 afl.)*
+- [[Koffie als sociaal moment]] *(3 afl.)*
+- [[AI-gezelschap tegen eenzaamheid]] *(3 afl.)*
+- [[Pijlers van mannelijkheid]] *(3 afl.)*
+- [[Ga erop uit voor ontmoetingen]] *(3 afl.)*
+- [[Onvolmaakt beginnen]] *(2 afl.)*
+- [[High heels effect]] *(2 afl.)*
