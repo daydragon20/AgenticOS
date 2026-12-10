@@ -1,0 +1,33 @@
+{
+  "_uitleg": "Pas hier aan wat je wilt en draai daarna: python3 bouw.py   Alles met 'invullen' in de tekst komt geel gemarkeerd in het papier te staan.",
+
+  "VRIJE_DAG": "maandag",
+  "STARTUUR": "9u20",
+  "AANSLUITING": "vijf minuten vóór het begin van het tweede lesuur (9u25)",
+  "CHECKIN_DAG": "vrijdag",
+
+  "DIRECTEUR": "Bart Roels",
+  "BEGELEIDER": "Karen Van Staeyen",
+  "DATUM": "[datum gesprek invullen]",
+
+  "LEEFTIJD": "16",
+  "LEERJAAR": "[leerjaar invullen]",
+  "STUDIERICHTING": "[studierichting invullen]",
+  "STUDIEPLEK": "open-leercentrum of studiezaal",
+
+  "PROEF_VAN": "4 januari 2027",
+  "PROEF_TOT": "[einddatum proefperiode invullen, bv. 26 maart 2027]",
+  "EVALUATIE_1": "[eerste evaluatie invullen, bv. na 6 weken]",
+
+  "STREEFDOEL": "mijn schooltraject afronden vóór de zomervakantie van 2027",
+  "FALLBACK": "[uiterste datum invullen, bv. einde schooljaar 2027-2028]",
+  "MIN_STUDIE_UREN": "18",
+  "DREMPEL": "[drempel invullen, bv. minder dan de helft van de vakken in de eerste reeks]",
+
+  "PROJECT_KORT": "een bedrijf waar ik samenwerk met een ondernemer",
+  "PROJECT_OMSCHRIJVING": "[omschrijving invullen: wie, waar (Huis op den Berg?), wat je er doet, betaald of onbetaald]",
+  "PROJECT_STATUUT": "[invullen: studentenovereenkomst of onbezoldigde leer-/projectdag]",
+
+  "SLAAPDATA": "[eigen slaaplog invullen: gemiddelde slaapduur bij 8u20 versus 9u20]",
+  "AANBOD": "een korte film (ongeveer 60 seconden) over het college, door mij gemaakt, voor de website of de opendeurdag"
+}

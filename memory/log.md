@@ -1,5 +1,11 @@
 # Dagelijks Log
 
+## 2026-12-10
+- **Pleitnota voor de directeur van Vita et Pax** gemaakt in `wiki/pleitnota-directeur/`: het voorstel (`voorstel-aan-de-directie.pdf`, gebouwd met `python3 bouw.py` uit `instellingen.json`) en een privé-gespreksplan (`gespreksplan-prive.md`)
+- **Voorstel**: examencommissie studeren op school (vanaf 4 jan 2027), één vaste vrije dag buiten school (nu maandag, instelbaar) en een vast beginuur van 9u20; proefperiode met evaluatie en stopclausule
+- **Kader gevonden**: onder de 18 volstaat de Examencommissie niet voor de leerplicht; een gecombineerd traject kan met goedkeuring van directie én klassenraad. Schoolreglement 26-27: 3.1.7 (toestemming directeur voor schoolvervangende projecten), 3.1.6 (examendagen gewettigd), 2.3 (derde graad mag een lesuur later starten)
+- **Open**: statuut (regelmatig of vrije leerling) en gevolgen voor leerplicht/schooltoeslag laten bevestigen door school en AgODi/CLB; geen officieel schoolmotto op vitaetpax.be gevonden; juiste titels directeur en leerlingbegeleiding zelf bevestigen
+
 ## 2026-10-07
 - **Scout Atlas v3**: de eerste film als basis genomen en veel leesbaarder gemaakt (grotere tekst, langere leestijd, 2:20). Erbij uit v2: draaiende 3D-rugzak, kubuslandschap, startscherm en afspeelbalk, en de dataverkenner die na de film opent. Stem eruit, het slotstuk met het notitieblok eruit, een land minder (24 landen; Portugal 89,96 bovenaan). PR #3 bijgewerkt
 - **Les**: in de race moet de getoonde score gelijk zijn aan waarop de rijen sorteren (tussenstand), anders lijkt de volgorde fout. Alle uitkomsttekst in de film wordt uit de data afgeleid
