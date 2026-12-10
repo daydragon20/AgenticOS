@@ -15,7 +15,7 @@ title: "Voorstel voor een individueel leertraject"
 
 ## 1. Mijn vraag in één blik
 
-Ik vraag toestemming voor een **proefperiode van 4 januari 2027 tot <mark>[einddatum proefperiode invullen, bv. 26 maart 2027]</mark>** met drie afspraken:
+Ik vraag toestemming voor een **proefperiode van 4 januari 2027 tot 26 maart 2027** met drie afspraken:
 
 1. **Ik studeer op school.** Ik volg mijn leerstof via de Examencommissie en studeer daarvoor op school (open-leercentrum of studiezaal), met vaste uren, een weekplan en een wekelijks gesprek.
 2. **Eén vaste leerdag buiten school: maandag.** Die dag besteed ik aan een leer- en werkervaring in een eigen project samen met een mede-oprichter, met toestemming van de directeur volgens punt 3.1.7 van het schoolreglement.
@@ -59,7 +59,7 @@ Na de proefperiode evalueren we samen. Elk van ons kan het traject stopzetten.
 - Schriftelijke toestemming voor de maandag (punt 3.1.7) en voor het beginuur van 9u20.
 - Een plek om te studeren met een vast aanspreekpunt.
 - Een afspraak over mijn statuut als leerling (zie punt 5), zodat leerplicht, schooltoeslag en verzekering kloppen.
-- Een evaluatiemoment: <mark>[eerste evaluatie invullen, bv. na 6 weken]</mark>, en op het einde van de proefperiode.
+- Een evaluatiemoment: maandag 15 februari 2027 (na 6 weken), en op het einde van de proefperiode.
 
 ## 4. Zes redenen waarom dit werkt
 
