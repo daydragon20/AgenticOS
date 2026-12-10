@@ -1,5 +1,5 @@
 @page { size: A4; }
-html { font-size: 10.5pt; }
+html { font-size: 10.2pt; }
 body {
   font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif;
   color: #1c1c1c;
@@ -12,7 +12,7 @@ header#title-block-header { display: none; }
 h1 { font-size: 22pt; line-height: 1.15; margin: 0 0 4pt; color: #14213d; }
 h1 + p { font-size: 12pt; color: #444; margin-top: 0; }
 h2 {
-  font-size: 13.5pt; color: #14213d; margin: 20pt 0 6pt;
+  font-size: 13.5pt; color: #14213d; margin: 16pt 0 5pt;
   padding-bottom: 3pt; border-bottom: 1.5pt solid #14213d; break-after: avoid;
 }
 h3 { font-size: 11pt; color: #14213d; margin: 12pt 0 3pt; break-after: avoid; }

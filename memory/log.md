@@ -4,6 +4,7 @@
 - **Pleitnota voor de directeur van Vita et Pax** gemaakt in `wiki/pleitnota-directeur/`: het voorstel (`voorstel-aan-de-directie.pdf`, gebouwd met `python3 bouw.py` uit `instellingen.json`) en een privé-gespreksplan (`gespreksplan-prive.md`)
 - **Voorstel**: examencommissie studeren op school (vanaf 4 jan 2027), één vaste vrije dag buiten school (nu maandag, instelbaar) en een vast beginuur van 9u20; proefperiode met evaluatie en stopclausule
 - **Kader gevonden**: onder de 18 volstaat de Examencommissie niet voor de leerplicht; een gecombineerd traject kan met goedkeuring van directie én klassenraad. Schoolreglement 26-27: 3.1.7 (toestemming directeur voor schoolvervangende projecten), 3.1.6 (examendagen gewettigd), 2.3 (derde graad mag een lesuur later starten)
+- **Vrije dag = eigen project** (AI-recruitmenttool) samen met Matthias in Heist-op-den-Berg, onbetaald, mogelijk een toekomstige onderneming. Onbetaald werk bij een commercieel bedrijf valt niet onder de vrijwilligerswet (alleen non-profit) en kan als verkapte arbeid gelden; daarom in het voorstel als *eigen project met mede-oprichter*. Juridische vorm nog laten nakijken (ouders + arbeidsjurist of FOD WASO) en schriftelijk vastleggen met Matthias
 - **Open**: statuut (regelmatig of vrije leerling) en gevolgen voor leerplicht/schooltoeslag laten bevestigen door school en AgODi/CLB; geen officieel schoolmotto op vitaetpax.be gevonden; juiste titels directeur en leerlingbegeleiding zelf bevestigen
 
 ## 2026-10-07

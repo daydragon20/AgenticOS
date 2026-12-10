@@ -80,7 +80,7 @@ Ik vraag ook geen uitslapen. Ik vraag een **vast** uur: dezelfde opstaantijd, el
 
 ### 4. Leren door te doen: mijn {{VRIJE_DAG}}
 
-Het schoolreglement erkent "schoolvervangende projecten" uitdrukkelijk als reden voor toegestane afwezigheid (3.1.7). Op mijn {{VRIJE_DAG}} werk ik mee aan {{PROJECT_OMSCHRIJVING}}. Wat dat oplevert: echte opdrachten, echte deadlines, communicatie met volwassenen. Het is een vorm van leren die in de klas moeilijk te organiseren valt. Ik leg dit vast met een logboek, een contactpersoon, schriftelijke toestemming van mijn ouders, en {{PROJECT_STATUUT}}.
+Het schoolreglement erkent "schoolvervangende projecten" uitdrukkelijk als reden voor toegestane afwezigheid (3.1.7). Op mijn {{VRIJE_DAG}} werk ik mee aan {{PROJECT_OMSCHRIJVING}}. Wat dat oplevert: echte opdrachten, echte deadlines, communicatie met volwassenen. Het is een vorm van leren die in de klas moeilijk te organiseren valt. Ik leg dit vast met een logboek, een contactpersoon, schriftelijke toestemming van mijn ouders en een schriftelijke omschrijving van het project.
 
 ### 5. Geen last voor anderen, binnen bestaande regels
 
@@ -99,7 +99,7 @@ Ik kies bewust niet voor huisonderwijs. Ik werk beter en voel me beter in een om
 - **Goedkeuring.** De officiële informatie zegt: *"De directie en de begeleidende klassenraad moeten een gecombineerd traject goedkeuren in samenspraak met jou en je ouders."* Dit voorstel is dus een erkende route, geen omweg.
 - **Afwezigheid.** Voor afwezigheden die niet automatisch gewettigd zijn is toestemming van de directeur nodig (3.1.7). Met een schriftelijke toestemming is mijn {{VRIJE_DAG}} gewettigd. Dat beschermt ook de schooltoeslag, die vervalt boven 29 ongewettigde halve dagen.
 - **Statuut.** In het schoolreglement staat dat een "vrije leerling" geen studiebewijs van de school krijgt. Dat is voor mij geen probleem, want mijn diploma komt van de Examencommissie. Welk statuut het best past (gecombineerd traject of vrije leerling) bepaal ik graag samen met u en het CLB, zodat leerplicht, schooltoeslag en lestijden sluitend zijn.
-- **Werken op mijn leeftijd.** Volgens de overheid kan een jongere vanaf 16 jaar met een schriftelijke studentenovereenkomst werken, ook tijdens het schooljaar (maximaal 650 uur per kalenderjaar). Ik leg {{PROJECT_STATUUT}} vooraf schriftelijk vast.
+- **Aard van de dag.** Mijn {{VRIJE_DAG}} is geen betaalde job: het is een eigen project samen met een mede-oprichter. Omdat ik minderjarig ben, laat ik de juridische vorm vooraf nakijken en leg ik schriftelijk vast dat {{PROJECT_STATUUT}}, met toestemming van mijn ouders. (Betaald werk zou een schriftelijke studentenovereenkomst vereisen: dat kan vanaf 16 jaar, tot 650 uur per kalenderjaar.)
 
 **Open punten die ik graag samen afklop:** statuut en leerplicht, verzekering tijdens de {{VRIJE_DAG}}, en de schriftelijke regeling voor het project.
 

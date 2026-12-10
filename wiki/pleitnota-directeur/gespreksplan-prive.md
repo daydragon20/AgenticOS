@@ -21,6 +21,7 @@ status: concept
 - **Een officieel schoolmotto.** Er staat er geen op vitaetpax.be. Het dichtst bij komt de homepage: *"Jonge mensen laten groeien naar meer mens zijn, in een klimaat van vrijheid en verantwoordelijkheid."* Ken jij een motto dat leerkrachten gebruiken? Dan zetten we dat erin.
 - **Welk statuut** je krijgt (regelmatige leerling met gecombineerd traject of vrije leerling) en wat dat betekent voor leerplicht, schooltoeslag en de lestijden van de school. In het reglement betekent "vrije leerling" iets anders: een leerling die niet voldoet aan de toelatings- of overgangsvoorwaarden, zonder recht op een studiebewijs van de school. Laat de school dit bevestigen bij AgODi of het CLB.
 - **Huisonderwijs halverwege het schooljaar.** De deadline "derde schooldag" geldt voor het begin van een schooljaar. Wat geldt tijdens het jaar is niet gecontroleerd. Wacht daarom met je noodoptie tot je het zeker weet.
+- **De juridische vorm van je {vrije dag}.** Onbetaald werk bij een commercieel bedrijf valt niet onder de vrijwilligerswet (die geldt alleen voor organisaties zonder winstoogmerk) en kan als verkapte arbeidsovereenkomst gezien worden. Over minderjarigen vond ik niets specifieks. Daarom staat het in het papier als *eigen project met een mede-oprichter*, niet als werken voor een bedrijf. **Laat dit nakijken** door je ouders en een arbeidsjurist of de FOD WASO, en maak met Matthias een korte schriftelijke afspraak over de aard van het project, vóór je het aan de school belooft.
 - Of de **AAP-aanbeveling van 2014** letterlijk zo staat. Ze komt uit zoekresultaten, niet uit het origineel. Controleer dat of laat het weg.
 
 ## 1. Tijdlijn: dit is tijdsgevoelig
@@ -91,6 +92,8 @@ Een school kan welwillend zijn en toch vastlopen op regels of verantwoordelijkhe
 |---|---|---|---|
 | "Dat wordt een precedent" | Eerlijkheid naar andere leerlingen, werklast | "Elk dossier apart, schriftelijk, met voorwaarden. Ik vraag niets wat het reglement niet al kent (3.1.7, 3.1.6, 2.3)." | Beperk het tot leerlingen met een goedgekeurd Examencommissie-traject |
 | "Wie is verantwoordelijk op {vrije dag}?" | Aansprakelijkheid, verzekering | "Schriftelijke toestemming van mijn ouders, een contactpersoon, adres, en een verzekering die we samen controleren." | Niveau B (halve dag) of C; check-in per sms bij aankomst en vertrek |
+| "Is dat geen werken voor een bedrijf, en nog gratis?" | Verkapte arbeid, regels voor minderjarigen | "Het is een eigen project met een mede-oprichter, geen loondienst en geen job. Ik laat de juridische vorm nakijken en leg het schriftelijk vast." | Wacht met het voorstel tot je het juridisch advies hebt, of maak er tijdelijk een eigen projectdag van zonder bedrijfsstructuur |
+| "Je werkt bij iemand thuis, bij een volwassene?" | Zorgplicht, veiligheid | "Mijn ouders kennen het adres en het nummer van Matthias, ik geef een seintje bij aankomst en vertrek, en het loopt via een schriftelijke afspraak." | Werk sommige weken vanuit huis of een neutrale plek. **Zorg dat je ouders hem eerst hebben gesproken** |
 | "Is dit wel toegestaan? Leerplicht?" | Angst voor een fout tegenover AgODi | "Ik blijf ingeschreven, en een gecombineerd traject staat op vlaanderen.be. Wilt u het laten bevestigen?" | Proefperiode start pas na bevestiging, maar spreek **een datum** af |
 | "Wat met onze lestijden/financiering?" | Het schoolbudget hangt aan leerlingen | "Ik weet niet hoe dat voor u werkt. Welke aanwezigheid of welk statuut lost dit op?" | Ik volg één of twee vakken mee als dat het statuut oplost |
 | "Schooltoeslag, ongewettigd afwezig" | Gevolgen voor het gezin | "Met schriftelijke toestemming onder 3.1.7 is de afwezigheid gewettigd." | Maak de toestemming per maand hernieuwbaar |
@@ -110,7 +113,7 @@ Een school kan welwillend zijn en toch vastlopen op regels of verantwoordelijkhe
 - Niet beloven wat je niet kunt waarmaken. Een eerlijke "ik weet het niet, ik zoek het uit" scoort beter dan een bluf.
 - Geen vergelijking met andere scholen of leerlingen.
 - Je psychologisch rapport of je werkgeheugen **niet** noemen tenzij je dat zelf wilt en je ouders het eens zijn. Het staat bewust niet in het papier.
-- Niets verzwijgen dat later boven water komt (bv. betaald werk op {vrije dag}).
+- Niets verzwijgen dat later boven water komt (bv. dat de dag onbetaald is, of dat het bij iemand thuis is).
 
 ## 8. Controlelijst tegen slordigheidsfouten
 
