@@ -50,20 +50,20 @@ De kern is **A**. De rest zijn toegevingen, in deze volgorde.
 
 | Niveau | Wat | Wanneer je het aanbiedt |
 |---|---|---|
-| **A. Volledig** | Studeren op school + {vrije dag} + vast beginuur 9u20 | Je opent hiermee |
+| **A. Volledig** | {vrije dag} vrij + elke dag een uur later (9u20), binnen je traject op school | Je opent hiermee, zonder de proefperiode te noemen |
 | **B. Vrije dag deels** | Studeren op school + vrije dag maar halve dag + 9u20 | Als de volledige dag het knelpunt is |
 | **C. Alleen later beginnen** | Studeren op school + 9u20, geen vrije dag | Als toezicht of verzekering de vrije dag blokkeert |
 | **D. Alleen studeren op school** | Gecombineerd traject, gewone uren | Als de directeur alleen de basis wil goedkeuren |
 | **E. Proef eerst** | Elk niveau, maar eerst 4 weken met evaluatie | Altijd beschikbaar als "ja, als" |
 
-**Jouw kern** is dat het gecombineerde traject op school goedgekeurd wordt. De vrije dag en het uur later zijn nuttig, maar het traject mag er niet aan hangen.
+**Jouw topprioriteit** (in je eigen woorden): de vrije dag en elke dag een uur later. Het gecombineerde traject op school is het **kader** waarbinnen dat kan: zonder goedkeuring daarvan valt er niets te regelen. Beslis daarom vóór het gesprek wat je loslaat als niet alles kan: de volgorde hierboven (B tot D) is mijn voorstel. De proefperiode kom je pas laat in het gesprek mee: het is een veiligheidsnet voor de directeur, niet je opening.
 
 **Je noodoptie** is huisonderwijs, maar die is duur: je moet je uitschrijven, je verliest de dagelijkse schoolomgeving en het sociale isolement is volgens je eigen brein-notities het grootste risico voor jou. Gebruik het **nooit als dreiging**. Het is een plan B dat je alleen verkent als de school echt nee zegt, na controle van de regels halverwege het jaar.
 
 ## 4. Je pitch van 90 seconden (oefen hem hardop, 3 keer)
 
-> "Dank u dat u tijd maakt. Ik wil mijn schooltraject sneller afronden via de Examencommissie, en ik wil dat op school doen, bij mensen, met afspraken. Ik vraag drie dingen: dat ik op school mag studeren, dat ik op {vrije dag} buiten school leer en werk, en dat ik een uur later begin, elke dag op hetzelfde uur.
-> Ik weet dat dit een uitzondering is, en dat u daar verantwoordelijkheid voor draagt. Daarom heb ik het uitgeschreven: vaste uren, een weekplan, een wekelijks gesprek, en een proefperiode met een stopknop die ik zelf voorstel. De regels laten dit toe: de directie en de klassenraad kunnen een gecombineerd traject goedkeuren, en uw eigen reglement kent al de afwezigheid voor schoolvervangende projecten.
+> "Dank u dat u tijd maakt. Ik vraag twee dingen: dat ik op {vrije dag} buiten school mag leren en werken, en dat ik elke schooldag een uur later mag beginnen, op een vast uur.
+> Dat past binnen mijn traject: ik doe de Examencommissie op school, bij mensen, om mijn schooltraject sneller af te ronden. Ik weet dat dit een uitzondering is en dat u daar verantwoordelijkheid voor draagt. Daarom heb ik het uitgeschreven, met argumenten en afspraken: vaste uren, een weekplan, een wekelijks gesprek, en een proefperiode met een stopknop die ik zelf voorstel. De regels laten dit toe: de directie en de klassenraad kunnen een gecombineerd traject goedkeuren, en uw eigen reglement kent al de afwezigheid voor schoolvervangende projecten.
 > Wat zou er voor u moeten kloppen om hier ja op te zeggen?"
 
 Let op de laatste zin. Die is bewust een vraag, geen eis.

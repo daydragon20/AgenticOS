@@ -13,19 +13,58 @@ title: "Voorstel voor een individueel leertraject"
 | **Van** | Nathan Charita, {{LEERJAAR}}, samen met mijn ouders |
 | **Datum** | {{DATUM}} |
 
-## 1. Mijn vraag in één blik
+## 1. Wat ik vraag
 
-Ik vraag toestemming voor een **proefperiode van {{PROEF_VAN}} tot {{PROEF_TOT}}** met drie afspraken:
+Ik vraag twee dingen, voor elke schoolweek:
 
-1. **Ik studeer op school.** Ik volg mijn leerstof via de Examencommissie en studeer daarvoor op school ({{STUDIEPLEK}}), met vaste uren, een weekplan en een wekelijks gesprek.
-2. **Eén vaste leerdag buiten school: {{VRIJE_DAG}}.** Die dag besteed ik aan een leer- en werkervaring in {{PROJECT_KORT}}, met toestemming van de directeur volgens punt 3.1.7 van het schoolreglement.
-3. **Eén vast beginuur: {{STARTUUR}}** in plaats van 8u20, elke schooldag, zonder uitzondering.
+1. **Eén vaste dag vrij van school: {{VRIJE_DAG}}.** Die dag besteed ik aan een leer- en werkervaring in {{PROJECT_KORT}}, met uw toestemming volgens punt 3.1.7 van het schoolreglement.
+2. **Elke schooldag een uur later beginnen: om {{STARTUUR}} in plaats van 8u20**, op een vast uur, zonder uitzondering.
 
-Na de proefperiode evalueren we samen. Elk van ons kan het traject stopzetten.
+Dit past binnen mijn traject: ik volg mijn leerstof via de Examencommissie en studeer daarvoor op school, zodat ik mijn schooltraject sneller kan afronden. Hieronder leg ik uit waarom ik dit vraag en hoe het er concreet uitziet.
 
 > *"Ik vraag niet minder onderwijs. Ik vraag om meer verantwoordelijkheid voor mijn onderwijs."*
 
-## 2. Waar ik sta en wat ik wil
+## 2. Waarom ik dit vraag
+
+### 1. Dezelfde leerstof, minder zitten *(voor de {{VRIJE_DAG}})*
+
+In een klas volgt de leerstof het tempo van de groep. Via de Examencommissie bepaal ik zelf het tempo en rond ik een vak af zodra ik het beheers. Als ik vijf volle dagen dezelfde uren zou blijven zitten, ben ik met veel vakken lang klaar en vul ik de rest van de tijd met herhalen of wachten. Dit voorstel brengt mijn aanwezigheid van {{UREN_NU}} naar {{UREN_VOORSTEL}} per week, en legt de vrijgekomen tijd vast in plaats van ze open te laten.
+
+### 2. Leren door te doen: mijn {{VRIJE_DAG}}
+
+Het schoolreglement erkent "schoolvervangende projecten" uitdrukkelijk als reden voor toegestane afwezigheid (3.1.7). Op mijn {{VRIJE_DAG}} werk ik mee aan {{PROJECT_OMSCHRIJVING}}. Wat dat oplevert: echte opdrachten, echte deadlines, communicatie met volwassenen. Het is een vorm van leren die in de klas moeilijk te organiseren valt. Ik leg dit vast met een logboek, een contactpersoon, schriftelijke toestemming van mijn ouders en een schriftelijke omschrijving van het project.
+
+### 3. Een uur later beginnen is goed onderbouwd *(voor het beginuur)*
+
+Tieners hebben een verschoven biologische klok: ze worden later moe en komen 's ochtends moeilijker op gang. Daarom adviseerde de American Academy of Pediatrics in 2014 om middelbare scholen niet vóór 8u30 te laten beginnen. Onderzoek bij echte schoolwijzigingen bevestigt dat:
+
+- **Seattle (2018):** na een verschuiving van 7u50 naar 8u45 sliepen leerlingen gemiddeld **34 minuten langer** (van 6u50 naar 7u24), gemeten met polsbandjes in plaats van zelfrapportage.
+- **Minnesota (2020):** leerlingen op scholen met een latere start sliepen ongeveer **43 minuten langer** op schoolavonden (455 leerlingen gevolgd).
+
+Dit zijn onderzoeken op schoolniveau, geen bewijs voor mijn persoonlijke geval. Daarom meet ik zelf: {{SLAAPDATA}}
+
+Ik vraag ook geen uitslapen. Ik vraag een **vast** uur: dezelfde opstaantijd, elke schooldag. Ik kom binnen om {{STARTUUR}}, {{AANSLUITING}}, zodat geen enkele les gestoord wordt. Het college zegt zelf: *"Wie zich goed voelt op school kan beter studeren."*
+
+### 4. Het past bij wat het college zelf zegt te willen *(voor beide)*
+
+Het opvoedingsproject van het college wil jonge mensen laten groeien "in een klimaat van vrijheid en verantwoordelijkheid voor zichzelf en voor de andere". Het wil een opvoeding die "interesse en creativiteit stimuleert". De missie spreekt over jongeren die "zelfstandig op eigen benen" staan, met "zin voor verantwoordelijkheid" en die "creatief nieuwe wegen" verkennen. Het college vertelt van zichzelf dat het een "leerlingvriendelijke aanpak met oog voor elk individu" heeft, een "open-leercentrum" waar leerlingen "samen, maar toch zelfstandig" werken, en dat het "steeds meer naar alternatieve lesvormen" evolueert.
+
+Mijn voorstel is geen breuk met die visie. Het is een toepassing ervan, mét vaste afspraken, een weekplan en een stopknop.
+
+### 5. Geen last voor anderen, binnen bestaande regels *(voor beide)*
+
+- Ik studeer in een ruimte die het college al heeft ({{STUDIEPLEK}}). Er zijn geen extra lesuren of leerkrachten nodig.
+- Het reglement zegt dat onregelmatig komen en gaan klassen stoort. Mijn uren zijn net **vast en voorspelbaar**.
+- Het reglement maakt afwezigheid op dagen waarop je proeven aflegt voor de examencommissie al **gewettigd** (3.1.6). Het kent de Examencommissie dus al.
+- Het reglement laat leerlingen van de derde graad bij afwezigheid van een leerkracht een lesuur later starten (2.3). Het principe "een uur later" bestaat dus al. Ik vraag het alleen vast en voor mezelf.
+
+### 6. Ik blijf bij de mensen *(voor beide)*
+
+Ik kies bewust niet voor huisonderwijs. Ik werk beter en voel me beter in een omgeving met mensen. Daarom blijf ik op school, met een vaste plek, een aanspreekpunt en een wekelijks gesprek.
+
+## 3. Hoe het er concreet uitziet
+
+**Waar ik sta**
 
 - Ik ben {{LEEFTIJD}} jaar en zit in het {{LEERJAAR}}.
 - **Streefdoel:** {{STREEFDOEL}}. **Uiterste grens:** {{FALLBACK}}. Als ik later klaar ben dan gehoopt, levert dat het college geen extra werk op.
@@ -33,7 +72,7 @@ Na de proefperiode evalueren we samen. Elk van ons kan het traject stopzetten.
 - Naast school werk ik mee aan {{PROJECT_OMSCHRIJVING}}. Daar leer ik wat een klas maar beperkt kan bieden.
 - Mijn ouders staan achter dit plan en ondertekenen mee.
 
-## 3. Het voorstel: een gewone week
+**Een gewone week**
 
 {{WEEKTABEL}}
 
@@ -52,48 +91,10 @@ Na de proefperiode evalueren we samen. Elk van ons kan het traject stopzetten.
 
 - Schriftelijke toestemming voor de {{VRIJE_DAG}} (punt 3.1.7) en voor het beginuur van {{STARTUUR}}.
 - Een plek om te studeren met een vast aanspreekpunt.
-- Een afspraak over mijn statuut als leerling (zie punt 5), zodat leerplicht, schooltoeslag en verzekering kloppen.
+- Een afspraak over mijn statuut als leerling (zie punt 4), zodat leerplicht, schooltoeslag en verzekering kloppen.
 - Een evaluatiemoment: {{EVALUATIE_1}}, en op het einde van de proefperiode.
 
-## 4. Zes redenen waarom dit werkt
-
-### 1. Dezelfde leerstof, minder zitten
-
-In een klas volgt de leerstof het tempo van de groep. Via de Examencommissie bepaal ik zelf het tempo en rond ik een vak af zodra ik het beheers. Als ik vijf volle dagen dezelfde uren zou blijven zitten, ben ik met veel vakken lang klaar en vul ik de rest van de tijd met herhalen of wachten. Dit voorstel brengt mijn aanwezigheid van {{UREN_NU}} naar {{UREN_VOORSTEL}} per week, en legt de vrijgekomen tijd vast in plaats van ze open te laten.
-
-### 2. Het past bij wat het college zelf zegt te willen
-
-Het opvoedingsproject van het college wil jonge mensen laten groeien "in een klimaat van vrijheid en verantwoordelijkheid voor zichzelf en voor de andere". Het wil een opvoeding die "interesse en creativiteit stimuleert". De missie spreekt over jongeren die "zelfstandig op eigen benen" staan, met "zin voor verantwoordelijkheid" en die "creatief nieuwe wegen" verkennen. Het college vertelt van zichzelf dat het een "leerlingvriendelijke aanpak met oog voor elk individu" heeft, een "open-leercentrum" waar leerlingen "samen, maar toch zelfstandig" werken, en dat het "steeds meer naar alternatieve lesvormen" evolueert.
-
-Mijn voorstel is geen breuk met die visie. Het is een toepassing ervan, mét vaste afspraken, een weekplan en een stopknop.
-
-### 3. Een uur later beginnen is goed onderbouwd
-
-Tieners hebben een verschoven biologische klok: ze worden later moe en komen 's ochtends moeilijker op gang. Daarom adviseerde de American Academy of Pediatrics in 2014 om middelbare scholen niet vóór 8u30 te laten beginnen. Onderzoek bij echte schoolwijzigingen bevestigt dat:
-
-- **Seattle (2018):** na een verschuiving van 7u50 naar 8u45 sliepen leerlingen gemiddeld **34 minuten langer** (van 6u50 naar 7u24), gemeten met polsbandjes in plaats van zelfrapportage.
-- **Minnesota (2020):** leerlingen op scholen met een latere start sliepen ongeveer **43 minuten langer** op schoolavonden (455 leerlingen gevolgd).
-
-Dit zijn onderzoeken op schoolniveau, geen bewijs voor mijn persoonlijke geval. Daarom meet ik zelf: {{SLAAPDATA}}
-
-Ik vraag ook geen uitslapen. Ik vraag een **vast** uur: dezelfde opstaantijd, elke schooldag. Ik kom binnen om {{STARTUUR}}, {{AANSLUITING}}, zodat geen enkele les gestoord wordt. Het college zegt zelf: *"Wie zich goed voelt op school kan beter studeren."*
-
-### 4. Leren door te doen: mijn {{VRIJE_DAG}}
-
-Het schoolreglement erkent "schoolvervangende projecten" uitdrukkelijk als reden voor toegestane afwezigheid (3.1.7). Op mijn {{VRIJE_DAG}} werk ik mee aan {{PROJECT_OMSCHRIJVING}}. Wat dat oplevert: echte opdrachten, echte deadlines, communicatie met volwassenen. Het is een vorm van leren die in de klas moeilijk te organiseren valt. Ik leg dit vast met een logboek, een contactpersoon, schriftelijke toestemming van mijn ouders en een schriftelijke omschrijving van het project.
-
-### 5. Geen last voor anderen, binnen bestaande regels
-
-- Ik studeer in een ruimte die het college al heeft ({{STUDIEPLEK}}). Er zijn geen extra lesuren of leerkrachten nodig.
-- Het reglement zegt dat onregelmatig komen en gaan klassen stoort. Mijn uren zijn net **vast en voorspelbaar**.
-- Het reglement maakt afwezigheid op dagen waarop je proeven aflegt voor de examencommissie al **gewettigd** (3.1.6). Het kent de Examencommissie dus al.
-- Het reglement laat leerlingen van de derde graad bij afwezigheid van een leerkracht een lesuur later starten (2.3). Het principe "een uur later" bestaat dus al. Ik vraag het alleen vast en voor mezelf.
-
-### 6. Ik blijf bij de mensen
-
-Ik kies bewust niet voor huisonderwijs. Ik werk beter en voel me beter in een omgeving met mensen. Daarom blijf ik op school, met een vaste plek, een aanspreekpunt en een wekelijks gesprek.
-
-## 5. Het kader: waarom dit binnen de regels past
+## 4. Het kader: waarom dit binnen de regels past
 
 - **Leerplicht.** Volgens de officiële leidraad van de Vlaamse overheid volstaat deelname aan de examens niet om aan de leerplicht te voldoen voor wie jonger is dan 18. Daarom blijf ik ingeschreven op school.
 - **Goedkeuring.** De officiële informatie zegt: *"De directie en de begeleidende klassenraad moeten een gecombineerd traject goedkeuren in samenspraak met jou en je ouders."* Dit voorstel is dus een erkende route, geen omweg.
@@ -103,25 +104,26 @@ Ik kies bewust niet voor huisonderwijs. Ik werk beter en voel me beter in een om
 
 **Open punten die ik graag samen afklop:** statuut en leerplicht, verzekering tijdens de {{VRIJE_DAG}}, en de schriftelijke regeling voor het project.
 
-## 6. Planning en mijlpalen
+## 5. Planning en mijlpalen
 
 | Periode | Doel | Hoe ik het toon |
 |---|---|---|
 | Januari 2027 | Ingeschreven bij de Examencommissie, vakfiches en studieplan klaar | Studieplan aan {{BEGELEIDER}} |
 | Elke examenreeks | Examens voor de vakken uit mijn weekplan | Puntenrapport aan {{BEGELEIDER}} |
 | {{EVALUATIE_1}} en op {{PROEF_TOT}} | Evaluatie met directie, leerlingenbegeleiding en ouders | Weekplannen, logboek en resultaten |
-| Zomer 2027 | Streefdoel: derde graad afgerond | Diploma secundair onderwijs |
-| September 2027 | Uiterste grens | n.v.t. |
+| Zomer 2027 (streefdoel), september 2027 (uiterste grens) | Derde graad afgerond | Diploma secundair onderwijs |
 
 *(De examenreeksen en data volgen uit het kandidatenplatform van de Examencommissie. Ik plan ze in samen met {{BEGELEIDER}}.)*
 
-## 7. Wat als het niet lukt?
+## 6. Proefperiode en veiligheidsnet
+
+Ik stel voor dit te starten als **proefperiode van {{PROEF_VAN}} tot {{PROEF_TOT}}**, met een eerste evaluatie op {{EVALUATIE_1}}. Elk van ons kan het traject stopzetten.
 
 Ik leg zelf een veiligheidsnet vast. Als mijn resultaten in de eerste examenreeks niet volstaan om op koers te blijven voor mijn streefdoel, of als ik twee weken na elkaar mijn weekplan niet haal, dan bekijken we samen of ik terugkeer naar het gewone lesprogramma of dat we het plan aanpassen. Daarmee loopt het college geen enkel risico dat ik "wegglij".
 
-## 8. Mijn vraag aan u
+## 7. Mijn vraag aan u
 
-Wilt u deze proefperiode goedkeuren? Als iets nog niet kan, zeg me dan graag **wat er zou moeten kloppen** zodat het wel kan. Dan werk ik dat uit.
+Wilt u de {{VRIJE_DAG}} en het beginuur van {{STARTUUR}} goedkeuren, te beginnen met deze proefperiode? Als iets nog niet kan, zeg me dan graag **wat er zou moeten kloppen** zodat het wel kan. Dan werk ik dat uit.
 
 | | |
 |---|---|

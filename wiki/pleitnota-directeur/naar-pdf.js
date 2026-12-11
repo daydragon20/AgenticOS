@@ -15,7 +15,7 @@ const { chromium } = require('playwright');
     path: uitvoer,
     format: 'A4',
     printBackground: true,
-    margin: { top: '20mm', bottom: '22mm', left: '20mm', right: '20mm' },
+    margin: { top: '20mm', bottom: '18mm', left: '20mm', right: '20mm' },
     displayHeaderFooter: true,
     headerTemplate: '<span></span>',
     footerTemplate:
