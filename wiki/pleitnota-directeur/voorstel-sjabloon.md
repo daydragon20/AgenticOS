@@ -27,7 +27,7 @@ Na de proefperiode evalueren we samen. Elk van ons kan het traject stopzetten.
 
 ## 2. Waar ik sta en wat ik wil
 
-- Ik ben {{LEEFTIJD}} jaar en zit in {{LEERJAAR}}.
+- Ik ben {{LEEFTIJD}} jaar en zit in het {{LEERJAAR}}.
 - **Streefdoel:** {{STREEFDOEL}}. **Uiterste grens:** {{FALLBACK}}. Als ik later klaar ben dan gehoopt, levert dat het college geen extra werk op.
 - Ik leg daarvoor examens af bij de **Examencommissie secundair onderwijs**, studierichting {{STUDIERICHTING}}. Dat is de officiële Vlaamse weg naar het diploma secundair onderwijs.
 - Naast school werk ik mee aan {{PROJECT_OMSCHRIJVING}}. Daar leer ik wat een klas maar beperkt kan bieden.
@@ -108,15 +108,16 @@ Ik kies bewust niet voor huisonderwijs. Ik werk beter en voel me beter in een om
 | Periode | Doel | Hoe ik het toon |
 |---|---|---|
 | Januari 2027 | Ingeschreven bij de Examencommissie, vakfiches en studieplan klaar | Studieplan aan {{BEGELEIDER}} |
-| [periode invullen] | Eerste examenreeks: [vakken invullen] | Puntenrapport |
-| [periode invullen] | Tweede examenreeks: [vakken invullen] | Puntenrapport |
-| [periode invullen] | Volgende reeksen en afronding | Puntenrapport |
+| Elke examenreeks | Examens voor de vakken uit mijn weekplan | Puntenrapport aan {{BEGELEIDER}} |
+| {{EVALUATIE_1}} en op {{PROEF_TOT}} | Evaluatie met directie, leerlingenbegeleiding en ouders | Weekplannen, logboek en resultaten |
+| Zomer 2027 | Streefdoel: derde graad afgerond | Diploma secundair onderwijs |
+| September 2027 | Uiterste grens | n.v.t. |
 
-*(De exacte examendata staan op het kandidatenplatform van de Examencommissie.)*
+*(De examenreeksen en data volgen uit het kandidatenplatform van de Examencommissie. Ik plan ze in samen met {{BEGELEIDER}}.)*
 
 ## 7. Wat als het niet lukt?
 
-Ik leg zelf een veiligheidsnet vast. Als ik in de eerste examenreeks scoor op {{DREMPEL}}, of als ik twee weken na elkaar mijn weekplan niet haal, dan keer ik terug naar het gewone lesprogramma of we passen het plan samen aan. Daarmee loopt het college geen enkel risico dat ik "wegglij".
+Ik leg zelf een veiligheidsnet vast. Als mijn resultaten in de eerste examenreeks niet volstaan om op koers te blijven voor mijn streefdoel, of als ik twee weken na elkaar mijn weekplan niet haal, dan bekijken we samen of ik terugkeer naar het gewone lesprogramma of dat we het plan aanpassen. Daarmee loopt het college geen enkel risico dat ik "wegglij".
 
 ## 8. Mijn vraag aan u
 

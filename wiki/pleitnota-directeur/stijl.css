@@ -28,5 +28,7 @@ blockquote {
 }
 blockquote p { margin: 0; }
 mark { background: #fff2a8; padding: 0 2pt; }
-a { color: #14213d; text-decoration: underline; word-break: break-all; }
+a { color: #14213d; text-decoration: underline; overflow-wrap: break-word; }
+#bronnen ~ ul { font-size: 8.5pt; line-height: 1.35; }
+#bronnen ~ ul li { margin: 1pt 0; }
 em { color: #333; }

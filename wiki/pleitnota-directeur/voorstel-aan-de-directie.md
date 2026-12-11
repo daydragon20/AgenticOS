@@ -10,8 +10,8 @@ title: "Voorstel voor een individueel leertraject"
 |---|---|
 | **Aan** | Bart Roels, directeur Vita et Pax-College |
 | **Kopie** | Karen Van Staeyen, leerlingenbegeleiding |
-| **Van** | Nathan Charita, <mark>[leerjaar invullen]</mark>, samen met mijn ouders |
-| **Datum** | <mark>[datum gesprek invullen]</mark> |
+| **Van** | Nathan Charita, 5e middelbaar, samen met mijn ouders |
+| **Datum** | …………………………………………… |
 
 ## 1. Mijn vraag in één blik
 
@@ -27,10 +27,10 @@ Na de proefperiode evalueren we samen. Elk van ons kan het traject stopzetten.
 
 ## 2. Waar ik sta en wat ik wil
 
-- Ik ben 16 jaar en zit in <mark>[leerjaar invullen]</mark>.
-- **Streefdoel:** mijn schooltraject afronden vóór de zomervakantie van 2027. **Uiterste grens:** <mark>[uiterste datum invullen, bv. einde schooljaar 2027-2028]</mark>. Als ik later klaar ben dan gehoopt, levert dat het college geen extra werk op.
-- Ik leg daarvoor examens af bij de **Examencommissie secundair onderwijs**, studierichting <mark>[studierichting invullen]</mark>. Dat is de officiële Vlaamse weg naar het diploma secundair onderwijs.
-- Naast school werk ik mee aan de ontwikkeling van een AI-tool voor recruitment, samen met Matthias <mark>[achternaam en gsm-nummer van Matthias invullen]</mark>, in Heist-op-den-Berg. Het is een eigen, onbetaald project dat mogelijk uitgroeit tot een onderneming. Daar leer ik wat een klas maar beperkt kan bieden.
+- Ik ben 16 jaar en zit in het 5e middelbaar.
+- **Streefdoel:** mijn schooltraject afronden vóór de zomervakantie van 2027. **Uiterste grens:** uiterlijk september 2027. Als ik later klaar ben dan gehoopt, levert dat het college geen extra werk op.
+- Ik leg daarvoor examens af bij de **Examencommissie secundair onderwijs**, studierichting wiskunde-wetenschappen (derde graad, ASO). Dat is de officiële Vlaamse weg naar het diploma secundair onderwijs.
+- Naast school werk ik mee aan de ontwikkeling van een AI-tool voor recruitment, samen met Matthias in Heist-op-den-Berg. Het is een eigen, onbetaald project dat mogelijk uitgroeit tot een onderneming. Daar leer ik wat een klas maar beperkt kan bieden.
 - Mijn ouders staan achter dit plan en ondertekenen mee.
 
 ## 3. Het voorstel: een gewone week
@@ -80,13 +80,13 @@ Tieners hebben een verschoven biologische klok: ze worden later moe en komen 's 
 - **Seattle (2018):** na een verschuiving van 7u50 naar 8u45 sliepen leerlingen gemiddeld **34 minuten langer** (van 6u50 naar 7u24), gemeten met polsbandjes in plaats van zelfrapportage.
 - **Minnesota (2020):** leerlingen op scholen met een latere start sliepen ongeveer **43 minuten langer** op schoolavonden (455 leerlingen gevolgd).
 
-Dit zijn onderzoeken op schoolniveau, geen bewijs voor mijn persoonlijke geval. Daarom meet ik zelf: <mark>[eigen slaaplog invullen: gemiddelde slaapduur bij 8u20 versus 9u20]</mark>
+Dit zijn onderzoeken op schoolniveau, geen bewijs voor mijn persoonlijke geval. Daarom meet ik zelf: ik houd een slaaplog bij, van 22u 's avonds tot het begin van school: wanneer ik inslaap en opsta, en hoe uitgerust ik ben.
 
 Ik vraag ook geen uitslapen. Ik vraag een **vast** uur: dezelfde opstaantijd, elke schooldag. Ik kom binnen om 9u20, vijf minuten vóór het begin van het tweede lesuur (9u25), zodat geen enkele les gestoord wordt. Het college zegt zelf: *"Wie zich goed voelt op school kan beter studeren."*
 
 ### 4. Leren door te doen: mijn maandag
 
-Het schoolreglement erkent "schoolvervangende projecten" uitdrukkelijk als reden voor toegestane afwezigheid (3.1.7). Op mijn maandag werk ik mee aan de ontwikkeling van een AI-tool voor recruitment, samen met Matthias <mark>[achternaam en gsm-nummer van Matthias invullen]</mark>, in Heist-op-den-Berg. Het is een eigen, onbetaald project dat mogelijk uitgroeit tot een onderneming. Wat dat oplevert: echte opdrachten, echte deadlines, communicatie met volwassenen. Het is een vorm van leren die in de klas moeilijk te organiseren valt. Ik leg dit vast met een logboek, een contactpersoon, schriftelijke toestemming van mijn ouders en een schriftelijke omschrijving van het project.
+Het schoolreglement erkent "schoolvervangende projecten" uitdrukkelijk als reden voor toegestane afwezigheid (3.1.7). Op mijn maandag werk ik mee aan de ontwikkeling van een AI-tool voor recruitment, samen met Matthias in Heist-op-den-Berg. Het is een eigen, onbetaald project dat mogelijk uitgroeit tot een onderneming. Wat dat oplevert: echte opdrachten, echte deadlines, communicatie met volwassenen. Het is een vorm van leren die in de klas moeilijk te organiseren valt. Ik leg dit vast met een logboek, een contactpersoon, schriftelijke toestemming van mijn ouders en een schriftelijke omschrijving van het project.
 
 ### 5. Geen last voor anderen, binnen bestaande regels
 
@@ -114,15 +114,16 @@ Ik kies bewust niet voor huisonderwijs. Ik werk beter en voel me beter in een om
 | Periode | Doel | Hoe ik het toon |
 |---|---|---|
 | Januari 2027 | Ingeschreven bij de Examencommissie, vakfiches en studieplan klaar | Studieplan aan Karen Van Staeyen |
-| <mark>[periode invullen]</mark> | Eerste examenreeks: <mark>[vakken invullen]</mark> | Puntenrapport |
-| <mark>[periode invullen]</mark> | Tweede examenreeks: <mark>[vakken invullen]</mark> | Puntenrapport |
-| <mark>[periode invullen]</mark> | Volgende reeksen en afronding | Puntenrapport |
+| Elke examenreeks | Examens voor de vakken uit mijn weekplan | Puntenrapport aan Karen Van Staeyen |
+| maandag 15 februari 2027 (na 6 weken) en op 26 maart 2027 | Evaluatie met directie, leerlingenbegeleiding en ouders | Weekplannen, logboek en resultaten |
+| Zomer 2027 | Streefdoel: derde graad afgerond | Diploma secundair onderwijs |
+| September 2027 | Uiterste grens | n.v.t. |
 
-*(De exacte examendata staan op het kandidatenplatform van de Examencommissie.)*
+*(De examenreeksen en data volgen uit het kandidatenplatform van de Examencommissie. Ik plan ze in samen met Karen Van Staeyen.)*
 
 ## 7. Wat als het niet lukt?
 
-Ik leg zelf een veiligheidsnet vast. Als ik in de eerste examenreeks scoor op <mark>[drempel invullen, bv. minder dan de helft van de vakken in de eerste reeks]</mark>, of als ik twee weken na elkaar mijn weekplan niet haal, dan keer ik terug naar het gewone lesprogramma of we passen het plan samen aan. Daarmee loopt het college geen enkel risico dat ik "wegglij".
+Ik leg zelf een veiligheidsnet vast. Als mijn resultaten in de eerste examenreeks niet volstaan om op koers te blijven voor mijn streefdoel, of als ik twee weken na elkaar mijn weekplan niet haal, dan bekijken we samen of ik terugkeer naar het gewone lesprogramma of dat we het plan aanpassen. Daarmee loopt het college geen enkel risico dat ik "wegglij".
 
 ## 8. Mijn vraag aan u
 
