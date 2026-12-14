@@ -21,7 +21,6 @@ _(people, places, organizations, products — pages that describe a thing)_
 - [[Eclipse Unreal Native]] — De dag dat de ECLIPSE-pipeline omdraaide: Unreal als bouwomgeving i.p.v. renderer; 52 MCP-toolsets, 3500 ongebruikte meshes, de eerste echte scene
 - [[De Wachter]] — Altijd-aan bewaker voor RAM/commit/VRAM/CPU + wachtrij met voorrang, laadtijd en duur; waarom Laya gemeten maar niet aangesloten is; twee keuringen
 - [[Thuis TV]] — Eigen tv-systeem (Philips + gsm-remote + JARVIS): waar de bron staat, Outlook via PKCE, kunstwerk-rustscherm, muziek, startscherm-design (30-10)
-- [[Fitness]] — Gymroutine als vijfde deel van HALO: waar de app, de trainingsgegevens (LIFE_OS) en de notities per training/week staan; start bij [[fitness-overzicht]] (14-12)
 
 ## Concepts
 
