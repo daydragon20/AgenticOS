@@ -659,3 +659,6 @@ Touched: none
 
 ## [2026-12-08 16:00] session | EL CARTEL laatste deploy, taken uit
 Touched: none
+
+## [2026-12-14 12:05] session | Fitness in HALO, notities per training
+Touched: Fitness, index
