@@ -662,3 +662,6 @@ Touched: none
 
 ## [2026-12-14 12:05] session | Fitness in HALO, notities per training
 Touched: Fitness, index
+
+## [2026-12-14 15:22] session | Fitness live in HALO, keuring brief 01-02
+Touched: none
