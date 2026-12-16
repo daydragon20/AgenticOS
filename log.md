@@ -671,3 +671,6 @@ Touched: none
 
 ## [2026-12-16 14:23] session | Thuis TV gsm-koppelen hersteld (branch fix/koppelen-gsm, nog niet online)
 Touched: none
+
+## [2026-12-16 17:28] session | Thuis TV build 2026-12-16h online: filmgevoel, koppelen, ontwerpkeuzes; 24u-meting loopt, oorzaak geluid nog niet gevonden
+Touched: none
