@@ -677,3 +677,6 @@ Touched: none
 
 ## [2026-12-16 19:12] session | Thuis TV build 2026-12-16i: haperen bij bladeren opgelost (proef), koppelen over gescheiden wifi klaar, wacht op Cloudflare-sleutel
 Touched: none
+
+## [2026-12-16 20:14] session | Thuis TV: metingen op beide pcs gestopt, project opgeruimd, build 2026-12-16k live. Open: koppelen (tv op wifi of 2 Cloudflare-codes)
+Touched: none
