@@ -665,3 +665,6 @@ Touched: Fitness, index
 
 ## [2026-12-14 15:22] session | Fitness live in HALO, keuring brief 01-02
 Touched: none
+
+## [2026-12-16 13:39] session | Thuis TV v24 terug, volumeblokkade Telenet
+Touched: none
