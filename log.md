@@ -674,3 +674,6 @@ Touched: none
 
 ## [2026-12-16 17:28] session | Thuis TV build 2026-12-16h online: filmgevoel, koppelen, ontwerpkeuzes; 24u-meting loopt, oorzaak geluid nog niet gevonden
 Touched: none
+
+## [2026-12-16 19:12] session | Thuis TV build 2026-12-16i: haperen bij bladeren opgelost (proef), koppelen over gescheiden wifi klaar, wacht op Cloudflare-sleutel
+Touched: none
