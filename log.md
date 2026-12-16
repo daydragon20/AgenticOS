@@ -680,3 +680,6 @@ Touched: none
 
 ## [2026-12-16 20:14] session | Thuis TV: metingen op beide pcs gestopt, project opgeruimd, build 2026-12-16k live. Open: koppelen (tv op wifi of 2 Cloudflare-codes)
 Touched: none
+
+## [2026-12-16 22:50] session | Meeting Matthias punten-pdf eerste versie
+Touched: none (pdf in OneDrive-vault AI-notities\taken\2026-12-14 Meeting Rocadelo)
