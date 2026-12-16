@@ -668,3 +668,6 @@ Touched: none
 
 ## [2026-12-16 13:39] session | Thuis TV v24 terug, volumeblokkade Telenet
 Touched: none
+
+## [2026-12-16 14:23] session | Thuis TV gsm-koppelen hersteld (branch fix/koppelen-gsm, nog niet online)
+Touched: none
